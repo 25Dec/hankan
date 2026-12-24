@@ -1,0 +1,78 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 2,
+  "moduleTitle": "汉语知识与技能二  语法词汇篇（一）",
+  "itemId": "DnmRt",
+  "lessonTitle": "第9课 语法词汇（四）连词2、助词 (固然 · 反之 · 不料 · 凡是 · 倘若 · 连同 · 而已)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/DnmRt/zhi-shi-yu-ji-neng-di-9ke",
+  "durationSec": 493,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "固然", "p": "gùrán", "mEn": "conj. admittedly; it is true that (paired with 但是/可是)", "mVi": "tuy rằng, cố nhiên là (固然…但是…)" },
+    { "w": "反之", "p": "fǎnzhī", "mEn": "conj. on the other hand; conversely; vice versa", "mVi": "ngược lại, trái lại" },
+    { "w": "不料", "p": "bùliào", "mEn": "conj. unexpectedly; to one's surprise", "mVi": "không ngờ, chẳng dè" },
+    { "w": "凡是", "p": "fánshì", "mEn": "conj. every; any; all (paired with 都)", "mVi": "phàm là, hễ là (凡是…都…)" },
+    { "w": "倘若", "p": "tǎngruò", "mEn": "conj. if; supposing; in case (formal = 如果)", "mVi": "giả sử, nếu như (văn viết)" },
+    { "w": "连同", "p": "liántóng", "mEn": "conj. together with; along with", "mVi": "cùng với, kèm theo" },
+    { "w": "而已", "p": "éryǐ", "mEn": "part. that's all; nothing more (sentence-final)", "mVi": "mà thôi, chỉ vậy thôi (只是…而已)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Liên từ chuyển ngoặt & đối lập HSK 6: 固然…但是/可是… · 反之 · 不料 + 却/竟/倒/还",
+      "structure": "……固然……，但是/可是…… | 情况1及结果1，反之 + 结果2（cùng hoặc ngược chiều） | ……，不料 + 却/竟/倒/还……",
+      "useVi": "① '固然' đặt ở vế 1 thừa nhận một phần sự thật/ý người khác rồi chuyển ngoặt ở vế 2 bằng 但是/可是; ② '反之' = nói/làm ngược lại, kết quả phía sau có thể trái chiều (反之就越难) hoặc tương đồng quy luật (反之也是一样); ③ '不料' biểu thị sự việc xảy ra ngoài dự đoán, hay đi kèm phó từ chuyển ngoặt 却/竟/倒/还.",
+      "timeLabel": "03:59",
+      "examples": [
+        {
+          "zh": "你说的固然不错，但是也要考虑别人的意见。| 这里的商品固然便宜，可是质量一般。",
+          "p": "Nǐ shuō de gùrán bùcuò, dànshì yě yào kǎolǜ biérén de yìjiàn. | Zhèlǐ de shāngpǐn gùrán piányi, kěshì zhìliàng yībān.",
+          "en": "What you say is admittedly right, but we must also consider others' views. | Goods here are cheap, yet quality is average.",
+          "vi": "Bạn nói cố nhiên đúng, nhưng cũng cần xem xét ý kiến người khác. | Hàng ở đây tuy rẻ nhưng chất lượng bình thường."
+        },
+        {
+          "zh": "越容易理解的事物越容易记忆，反之就越难。| 上级没有主见的话，下级做事就会犹豫不决，反之也是一样。",
+          "p": "Yuè róngyì lǐjiě de shìwù yuè róngyì jìyì, fǎnzhī jiù yuè nán.",
+          "en": "The easier something is to understand, the easier to remember; conversely, the harder.",
+          "vi": "Sự vật càng dễ hiểu càng dễ nhớ, ngược lại càng khó."
+        },
+        {
+          "zh": "早上还是大晴天，不料现在却下起雨来了。| 我以为能提前到达，不料路上堵车，竟迟到了。",
+          "p": "Zǎoshang hái shì dà qíngtiān, bùliào xiànzài què xiàqǐ yǔ lái le.",
+          "en": "It was bright and sunny this morning; unexpectedly it started raining now.",
+          "vi": "Sáng còn nắng to, chẳng ngờ giờ lại đổ mưa. | Tưởng đến sớm được, không ngờ tắc đường lại đến muộn."
+        }
+      ]
+    },
+    {
+      "t": "Liên từ bao quát/giả thiết/liên kết & Trợ từ cuối câu: 凡是…都… · 倘若…就… · 连同 · 只是/不过…而已",
+      "structure": "凡是 + phạm vi，都 + V | 倘若 + giả thiết，就 + kết quả | N1 + 连同 + N2 + 都… | 只是/不过/无非 + … + 而已。",
+      "useVi": "① '凡是' bao quát toàn bộ phạm vi, vế sau luôn hô ứng với '都'; ② '倘若' là dạng văn viết của 如果/假如, hô ứng với '就'; ③ '连同' nối hai danh từ đi kèm nhau (= 跟/和); ④ trợ từ '而已' đứng cuối câu trần thuật, luôn đi cặp với 只是/不过/无非 để hạ nhẹ mức độ ('chỉ là … mà thôi').",
+      "timeLabel": "06:42",
+      "examples": [
+        {
+          "zh": "凡是一年级新生，都要住在学校的宿舍里。| 凡是符合公司要求的应聘者，都会进入面试阶段。",
+          "p": "Fánshì yī niánjí xīnshēng, dōu yào zhù zài xuéxiào de sùshè lǐ.",
+          "en": "All freshmen must live in school dormitories. | All applicants meeting requirements advance to interviews.",
+          "vi": "Phàm là sinh viên năm nhất đều phải ở ký túc xá trường."
+        },
+        {
+          "zh": "你倘若不相信，就自己去看看吧。| 倘若没有朋友的帮助，我就不可能成功。",
+          "p": "Nǐ tǎngruò bù xiāngxìn, jiù zìjǐ qù kànkan ba. | Tǎngruò méiyǒu péngyou de bāngzhù, wǒ jiù bù kěnéng chénggōng.",
+          "en": "If you don't believe it, go see for yourself. | Without friends' help, I could not succeed.",
+          "vi": "Nếu bạn không tin thì tự đi xem thử. | Giả sử không có bạn bè giúp đỡ, tôi không thể thành công."
+        },
+        {
+          "zh": "货物连同发票都送来了。| 他只是说说而已，你别在意啊。| 这里不过是县城而已，没有很多大饭店。",
+          "p": "Huòwù liántóng fāpiào dōu sònglái le. | Tā zhǐshì shuōshuo éryǐ, nǐ bié zàiyì a.",
+          "en": "Goods along with the invoice have arrived. | He was just saying it—don't mind him.",
+          "vi": "Hàng hóa kèm hóa đơn đều đã gửi tới. | Anh ấy chỉ nói vậy thôi, bạn đừng để bụng."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Bảng cặp từ hô ứng bắt buộc trong đề điền từ HSK 6: 固然 ↔ 但是/可是 · 不料 ↔ 却/竟/倒/还 · 凡是 ↔ 都 · 倘若 ↔ 就 · 只是/不过/无非 ↔ 而已."
+  ]
+}

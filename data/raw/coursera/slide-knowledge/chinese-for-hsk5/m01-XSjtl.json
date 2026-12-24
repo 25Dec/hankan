@@ -1,0 +1,121 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 1,
+  "moduleTitle": "汉语知识与技能·一 听力理解篇（一）",
+  "itemId": "XSjtl",
+  "lessonTitle": "第3课 出行 (Nghe hiểu — Đi lại & Chuyến bay)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/XSjtl/zhi-shi-yu-ji-neng-di-3ke",
+  "durationSec": 625,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "中心", "p": "zhōngxīn", "mEn": "n. center", "mVi": "trung tâm" },
+    { "w": "票务", "p": "piàowù", "mEn": "n. ticketing", "mVi": "bán vé, dịch vụ vé" },
+    { "w": "订", "p": "dìng", "mEn": "v. to book; to order", "mVi": "đặt (vé, phòng)" },
+    { "w": "香港", "p": "Xiānggǎng", "mEn": "n. Hong Kong", "mVi": "Hồng Kông" },
+    { "w": "机票", "p": "jīpiào", "mEn": "n. plane ticket", "mVi": "vé máy bay" },
+    { "w": "辛苦", "p": "xīnkǔ", "mEn": "adj. hard; toilsome", "mVi": "vất vả" },
+    { "w": "机场", "p": "jīchǎng", "mEn": "n. airport", "mVi": "sân bay" },
+    { "w": "接", "p": "jiē", "mEn": "v. to pick sb. up", "mVi": "đón" },
+    { "w": "航班", "p": "hángbān", "mEn": "n. scheduled flight", "mVi": "chuyến bay" },
+    { "w": "准时", "p": "zhǔnshí", "mEn": "adj. on time; punctual", "mVi": "đúng giờ" },
+    { "w": "行李", "p": "xíngli", "mEn": "n. baggage; luggage", "mVi": "hành lý" },
+    { "w": "到达", "p": "dàodá", "mEn": "v. to arrive at", "mVi": "đến nơi, tới (địa điểm)" },
+    { "w": "达到", "p": "dádào", "mEn": "v. to achieve; to reach", "mVi": "đạt tới (mục tiêu, tiêu chuẩn)" },
+    { "w": "晕", "p": "yūn", "mEn": "adj./v. dizzy; seasick/carsick/airsick", "mVi": "chóng mặt, say (xe/tàu/máy bay)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phân biệt cặp động từ dễ nhầm 到达 vs 达到 & cách dùng 晕 (say tàu xe)",
+      "structure": "到达 + Địa điểm (到达北京) | 达到 + Mục tiêu/Tiêu chuẩn/Mức độ (达到目的 / 达到标准) | 晕车 / 晕船 / 晕机",
+      "useVi": "到达 chỉ đi tới một nơi chốn cụ thể; 达到 chỉ đạt tới trình độ, mục đích, yêu cầu trừu tượng (không dùng cho địa điểm). Động từ/tính từ 晕 ghép trực tiếp với phương tiện: 晕车 (say xe), 晕船 (say tàu thủy), 晕机 (say máy bay).",
+      "timeLabel": "08:51",
+      "examples": [
+        {
+          "zh": "我到达了北京。",
+          "p": "Wǒ dàodále Běijīng.",
+          "en": "I arrived in Beijing.",
+          "vi": "Tôi đã đến Bắc Kinh."
+        },
+        {
+          "zh": "他达到了目的。",
+          "p": "Tā dádàole mùdì.",
+          "en": "He achieved his goal.",
+          "vi": "Anh ấy đã đạt được mục đích."
+        },
+        {
+          "zh": "他晕船，也晕车，但是不晕机。",
+          "p": "Tā yūnchuán, yě yūnchē, dànshì bù yūnjī.",
+          "en": "He gets seasick and carsick, but not airsick.",
+          "vi": "Anh ấy say tàu thủy, cũng say ô tô, nhưng không say máy bay."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听对话 1 — 订机票 (Đặt vé máy bay)",
+      "timeLabel": "04:20",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "您好，这里是彩虹票务中心。",
+          "p": "Nínhǎo, zhèlǐ shì Cǎihóng piàowù zhōngxīn.",
+          "vi": "Xin chào, đây là Trung tâm bán vé Cầu Vồng."
+        },
+        {
+          "speaker": "男",
+          "zh": "你好，我要订一张二十五号去香港的机票。",
+          "p": "Nǐhǎo, wǒ yào dìng yì zhāng èrshíwǔ hào qù Xiānggǎng de jīpiào.",
+          "vi": "Chào bạn, tôi muốn đặt một vé máy bay đi Hồng Kông ngày 25."
+        },
+        {
+          "speaker": "问",
+          "zh": "男的在做什么？（A 排队 B 订机票 C 征求意见 D 办登机手续 → Đáp án: B）",
+          "p": "Nánde zài zuò shénme?",
+          "vi": "Người nam đang làm gì? → B. Đặt vé máy bay."
+        }
+      ]
+    },
+    {
+      "title": "听对话 2 — 机场接王教授 (Đón giáo sư Vương ở sân bay)",
+      "timeLabel": "08:19",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "王教授您好，路上辛苦了。",
+          "p": "Wáng jiàoshòu nínhǎo, lùshang xīnkǔle.",
+          "vi": "Chào giáo sư Vương, đi đường vất vả rồi ạ."
+        },
+        {
+          "speaker": "女",
+          "zh": "还好还好，谢谢你来机场接我，等了很长时间吧？",
+          "p": "Háihǎo háihǎo, xièxie nǐ lái jīchǎng jiē wǒ, děngle hěn cháng shíjiān ba?",
+          "vi": "Cũng ổn thôi, cảm ơn cậu đã ra sân bay đón tôi, đợi lâu lắm rồi phải không?"
+        },
+        {
+          "speaker": "男",
+          "zh": "没有，您的航班很准时。车在外面，我来帮您拿行李。",
+          "p": "Méiyǒu, nín de hángbān hěn zhǔnshí. Chē zài wàimiàn, wǒ lái bāng nín ná xíngli.",
+          "vi": "Không đâu ạ, chuyến bay của cô rất đúng giờ. Xe ở bên ngoài, để em xách hành lý giúp cô."
+        },
+        {
+          "speaker": "女",
+          "zh": "不用，别客气，我的包不重，我自己来。",
+          "p": "Búyòng, bié kèqi, wǒ de bāo bú zhòng, wǒ zìjǐ lái.",
+          "vi": "Không cần đâu, đừng khách sáo, túi tôi không nặng, tôi tự xách được."
+        },
+        {
+          "speaker": "问",
+          "zh": "关于女的，下列哪项正确？（A 刚下飞机 B 觉得很遗憾 C 在邮寄包裹 D 还没出海关 → Đáp án: A）",
+          "p": "Guānyú nǚde, xiàliè nǎ xiàng zhèngquè?",
+          "vi": "Về người nữ, phương án nào sau đây đúng? → A. Vừa xuống máy bay."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu chào hỏi lịch sự chuẩn khi đón khách đi xa về: 路上辛苦了 (Đi đường vất vả rồi).",
+    "Phân biệt 办登机手续 (làm thủ tục lên máy bay) và 出海关 (ra khỏi hải quan) trong các đáp án nhiễu nghe hiểu."
+  ]
+}

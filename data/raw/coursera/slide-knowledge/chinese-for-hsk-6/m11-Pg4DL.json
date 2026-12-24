@@ -1,0 +1,42 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 11,
+  "moduleTitle": "考试指导  三  阅读考试指导篇（二）",
+  "itemId": "Pg4DL",
+  "lessonTitle": "第13课 阅读四题目分析 (Đọc Phần 4 — Đọc hiểu dài 1: Đặc điểm 5 bài 20 câu & Phân loại 3 nhóm câu hỏi Chi tiết · Đoán nghĩa · Quy nạp)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/Pg4DL/kao-shi-zhi-dao-di-13ke",
+  "durationSec": 983,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "语料", "p": "yǔliào", "mEn": "n. authentic language corpus/material (来自真实语料)", "mVi": "ngữ liệu thực tế" },
+    { "w": "蕴含", "p": "yùnhán", "mEn": "v. to contain; to embody (玩具中蕴含的哲理)", "mVi": "hàm chứa, ẩn chứa" },
+    { "w": "推论", "p": "tuīlùn", "mEn": "n./v. inference; deduction (画线词语“这一推论”指的是)", "mVi": "suy luận" },
+    { "w": "际遇", "p": "jìyù", "mEn": "n. lot in life; encounters/circumstances (“这些际遇”最可能指的是)", "mVi": "cơ duyên, cảnh ngộ cuộc đời" },
+    { "w": "因地制宜", "p": "yīndì zhìyí", "mEn": "idiom. adapt measures to local conditions", "mVi": "tùy địa phương mà ứng biến phù hợp" },
+    { "w": "慧眼识人", "p": "huìyǎn shírén", "mEn": "idiom. discerning eye for judging people/talent", "mVi": "tinh mắt nhìn người" },
+    { "w": "主旨", "p": "zhǔzhǐ", "mEn": "n. main theme; central purport (总结主旨)", "mVi": "chủ chỉ, ý chính toàn bài" },
+    { "w": "超纲", "p": "chāogāng", "mEn": "v./adj. beyond the syllabus (超纲词汇 — đoán qua ngữ cảnh)", "mVi": "vượt ngoài đề cương" },
+    { "w": "代糖", "p": "dàitáng", "mEn": "n. sugar substitute; artificial sweetener (研究表明，代糖：)", "mVi": "đường thay thế (đường ăn kiêng)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc Phần 4 (Câu 81–100: 5 bài × 4 câu = 20 câu) — Bản đồ 2 cách đặt câu hỏi & 3 nhóm năng lực kiểm tra",
+      "structure": "① Đặc điểm bài đọc: 450–850 chữ/bài + 1 ảnh minh họa; ngữ liệu thực tế (có từ vượt đề cương 超纲), nội dung tích cực, nhiều nhất là Khoa học–Công nghệ (科技) & Truyện kể (故事) · ② 2 cách hỏi: (1) Câu nghi vấn (什么/哪项/怎样/如何/为什么?); (2) Nửa đầu câu kết bằng dấu hai chấm ':' (根据第4段，可以知道： / 研究表明，代糖： → ghép liền đáp án để kiểm tra) · ③ 3 nhóm lớn (6 tiểu loại): [1. 细节 Chi tiết] (1a) 查找细节 (tìm câu trả lời cụ thể), (1b) 判断信息 (đối chiếu 4 đáp án với bài: 关于…可以知道 / 下列哪项正确), (1c) 询问指代 (hỏi '这一推论 / 这些际遇 / 传统观点' trỏ gì); [2. 猜测 Đoán nghĩa] từ/câu gạch chân vượt đề cương (因地制宜, 慧眼识人); [3. 归纳 Quy nạp] (3a) 总结主旨 (ý chính đoạn / toàn bài / mục đích dẫn ví dụ), (3b) 起标题 (最适合做上文标题的是)",
+      "useVi": "Nắm chắc 6 tiểu loại câu hỏi của Đọc Phần 4 giúp chọn đúng chiến thuật ngay khi nhìn đề: câu Tìm chi tiết & Chỉ đại định vị được ngay trước khi đọc bài; câu Phán đoán 4 thông tin cần đối chiếu từng đáp án; câu Đoán từ gạch chân không hoảng khi gặp từ lạ (đề cố tình ra từ ngoài đề cương để kiểm tra kỹ năng suy luận ngữ cảnh); câu Chủ chỉ & Đặt tiêu đề luôn tổng kết ý lớn chứ không bám chi tiết vụn.",
+      "timeLabel": "08:57",
+      "examples": [
+        {
+          "zh": "【三大类六小题型速览】① 细节(查找“为什么被称为…” / 判断“下列哪项正确” / 指代“这一推论指的是”)；② 猜测(“画线词语‘因地制宜’最可能是什么意思”)；③ 归纳(总结“上文主要讲的是” / 起标题“最适合做上文标题的是”)。",
+          "p": "① Xìjié (cházhǎo / pànduàn / zhǐdài); ② Cāicè (tuīcè cíyì jùyì); ③ Guīnà (zǒngjié zhǔzhǐ / qǐ biāotí).",
+          "en": "Three core skills: Detail (locate / verify / reference), Inference (guess underlined words), and Synthesis (main idea / title).",
+          "vi": "3 nhóm năng lực cốt lõi: Chi tiết (tìm / đối chiếu / chỉ đại), Đoán nghĩa (từ/câu gạch chân), và Quy nạp (ý chính / đặt tiêu đề)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Mẹo với dạng câu hỏi kết bằng dấu hai chấm (:) như '研究表明，代糖：': sau khi chọn đáp án A/B/C/D, hãy đọc ghép liền với nửa đầu câu hỏi thành 1 câu hoàn chỉnh để kiểm tra tính hợp lý."
+  ]
+}

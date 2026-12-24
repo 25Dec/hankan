@@ -1,0 +1,134 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 3,
+  "moduleTitle": "第3周 性格与情感 (WEEK 3 PERSONALITY AND EMOTION)",
+  "itemId": "oNwgq",
+  "lessonTitle": "第3课 脾气不好难交朋友 (Lesson 3 It’ s difficult for A bad-tempered person to make friends)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/oNwgq/pi-qi-bu-hao-nan-jiao-peng-you-piqi-bu-hao-nan-jiao-pengyou",
+  "durationSec": 549,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "脾气", "p": "píqi", "mEn": "n. temper", "mVi": "tính khí, tính tình" },
+    { "w": "讨厌", "p": "tǎoyàn", "mEn": "v. sick of; dislike; annoying", "mVi": "ghét, đáng ghét" },
+    { "w": "却", "p": "què", "mEn": "adv. yet; but; however", "mVi": "lại, nhưng lại" },
+    { "w": "真正", "p": "zhēnzhèng", "mEn": "adj. real; genuine", "mVi": "chân chính, thực sự" },
+    { "w": "镜子", "p": "jìngzi", "mEn": "n. mirror", "mVi": "chiếc gương" },
+    { "w": "永远", "p": "yǒngyuǎn", "mEn": "adv. forever; always", "mVi": "mãi mãi" },
+    { "w": "支持", "p": "zhīchí", "mEn": "v. to support", "mVi": "ủng hộ, hỗ trợ" },
+    { "w": "幽默", "p": "yōumò", "mEn": "adj. humorous", "mVi": "hài hước" },
+    { "w": "羡慕", "p": "xiànmù", "mEn": "v. admire; envy", "mVi": "ngưỡng mộ, ghen tị" },
+    { "w": "能力", "p": "nénglì", "mEn": "n. ability", "mVi": "năng lực, khả năng" },
+    { "w": "有趣", "p": "yǒuqù", "mEn": "adj. interesting", "mVi": "thú vị" },
+    { "w": "无聊", "p": "wúliáo", "mEn": "adj. boring", "mVi": "nhàm chán, tẻ nhạt" },
+    { "w": "笑话", "p": "xiàohua", "mEn": "n. joke", "mVi": "chuyện cười" },
+    { "w": "肚子", "p": "dùzi", "mEn": "n. belly; stomach", "mVi": "bụng" },
+    { "w": "不管", "p": "bùguǎn", "mEn": "conj. no matter", "mVi": "bất kể, cho dù" },
+    { "w": "心情", "p": "xīnqíng", "mEn": "n. mood", "mVi": "tâm trạng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "却 (nhưng lại / trái lại — phó từ chuyển ngoặt)",
+      "structure": "Mệnh đề 1，(可是/但是) + S + 却 + V/Adj",
+      "useVi": "Phó từ đặt sau chủ ngữ, trước vị ngữ biểu thị sự tương phản ngoài mong đợi; có thể kết hợp với 虽然/可是/但是.",
+      "timeLabel": "01:39",
+      "examples": [
+        {
+          "zh": "这个问题很重要，可是他却不重视。",
+          "p": "Zhège wèntí hěn zhòngyào, kěshì tā què bù zhòngshì.",
+          "en": "This is a very important problem, yet he thinks little of it.",
+          "vi": "Vấn đề này rất quan trọng, thế nhưng anh ta lại không coi trọng."
+        },
+        {
+          "zh": "一个脾气不好的人虽然不一定让人讨厌，但是却很难跟人交朋友。",
+          "p": "Yí ge píqi bù hǎo de rén suīrán bù yídìng ràng rén tǎoyàn, dànshì què hěn nán gēn rén jiāo péngyou.",
+          "en": "A bad-tempered person is not necessarily annoying, yet it's difficult for him to make friends.",
+          "vi": "Một người tính khí không tốt tuy chưa chắc khiến người khác ghét, nhưng lại rất khó kết bạn."
+        }
+      ]
+    },
+    {
+      "t": "永远 (mãi mãi)",
+      "structure": "S + 永远 + (都/不) + V",
+      "useVi": "Phó từ thời gian nhấn mạnh trạng thái hoặc cam kết kéo dài vĩnh viễn không đổi.",
+      "timeLabel": "03:32",
+      "examples": [
+        {
+          "zh": "妈妈对我的爱永远不会改变。",
+          "p": "Māma duì wǒ de ài yǒngyuǎn búhuì gǎibiàn.",
+          "en": "My mom's love for me will never change.",
+          "vi": "Tình yêu mẹ dành cho tôi sẽ mãi mãi không thay đổi."
+        },
+        {
+          "zh": "无论你成功或者失败，我永远都支持你。",
+          "p": "Wúlùn nǐ chénggōng huòzhě shībài, wǒ yǒngyuǎn dōu zhīchí nǐ.",
+          "en": "I will always support you no matter whether you succeed or fail.",
+          "vi": "Dù bạn thành công hay thất bại, tôi mãi mãi ủng hộ bạn."
+        }
+      ]
+    },
+    {
+      "t": "不管……，都…… (bất kể… đều…) & 再 + Adj + 都……",
+      "structure": "不管 + Đại từ nghi vấn / A还是B，S + 都 + V | 再 + Adj + 的N + 都 + V",
+      "useVi": "不管…都… đồng nghĩa với 无论…都… (mang sắc thái khẩu ngữ hơn); 再+Adj…都… nhấn mạnh dù mức độ cao đến đâu kết quả vẫn không đổi.",
+      "timeLabel": "06:28",
+      "examples": [
+        {
+          "zh": "再无聊的事经过他们的嘴都可能变成笑话，甚至让人笑得肚子疼。",
+          "p": "Zài wúliáo de shì jīngguò tāmen de zuǐ dōu kěnéng biànchéng xiàohua, shènzhì ràng rén xiào de dùzi téng.",
+          "en": "No matter how boring the thing is, through their mouth it can become a joke, even making people laugh till their sides split.",
+          "vi": "Chuyện nhàm chán đến mấy qua miệng họ cũng có thể biến thành chuyện cười, thậm chí khiến người ta cười đau cả bụng."
+        },
+        {
+          "zh": "一个有幽默感的人不管走到哪里，都会给别人带去愉快的心情，所以总是受到大家的欢迎。",
+          "p": "Yí ge yǒu yōumògǎn de rén bùguǎn zǒudào nǎli, dōu huì gěi biérén dàiqù yúkuài de xīnqíng, suǒyǐ zǒngshì shòudào dàjiā de huānyíng.",
+          "en": "A person with a sense of humor will bring happiness to others no matter where he goes, so he is always welcome.",
+          "vi": "Một người có khiếu hài hước bất kể đi tới đâu đều mang lại tâm trạng vui vẻ cho người khác nên luôn được mọi người chào đón."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41004-67)",
+      "timeLabel": "02:12",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "一个脾气不好的人虽然不一定让人讨厌，但是却很难跟人交朋友。因为没有人会喜欢跟一个总是容易生气的人在一起。",
+          "p": "Yí ge píqi bù hǎo de rén suīrán bù yídìng ràng rén tǎoyàn, dànshì què hěn nán gēn rén jiāo péngyou. Yīnwèi méiyǒu rén huì xǐhuan gēn yí ge zǒngshì róngyì shēngqì de rén zài yìqǐ.",
+          "vi": "Một người tính khí không tốt tuy chưa chắc khiến người khác ghét, nhưng lại rất khó kết bạn. Vì không ai thích ở cạnh một người lúc nào cũng dễ nổi nóng."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41001-79)",
+      "timeLabel": "04:03",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "什么是真正的朋友？有些人觉得就是能和自己一起快乐的人，其实朋友应该像镜子，能帮你看清自己的缺点；无论你成功或者失败，永远都支持你。",
+          "p": "Shénme shì zhēnzhèng de péngyou? Yǒuxiē rén juéde jiùshì néng hé zìjǐ yìqǐ kuàilè de rén, qíshí péngyou yīnggāi xiàng jìngzi, néng bāng nǐ kànqīng zìjǐ de quēdiǎn; wúlùn nǐ chénggōng huòzhě shībài, yǒngyuǎn dōu zhīchí nǐ.",
+          "vi": "Thế nào là người bạn chân chính? Có người cho rằng chỉ cần là người có thể vui vẻ cùng mình, thực ra bạn bè nên giống như tấm gương giúp bạn nhìn rõ khuyết điểm của bản thân; bất kể bạn thành công hay thất bại, mãi mãi luôn ủng hộ bạn."
+        }
+      ]
+    },
+    {
+      "title": "听力短文 (Listening · H41005-40)",
+      "timeLabel": "07:32",
+      "lines": [
+        {
+          "speaker": "听力",
+          "zh": "幽默是一种让人羡慕的能力，有这种能力的人能在任何事情中发现有趣的东西。再无聊的事经过他们的嘴都可能变成笑话，甚至让人笑得肚子疼。一个有幽默感的人不管走到哪里，都会给别人带去愉快的心情，所以总是受到大家的欢迎。",
+          "p": "Yōumò shì yì zhǒng ràng rén xiànmù de nénglì, yǒu zhè zhǒng nénglì de rén néng zài rènhé shìqing zhōng fāxiàn yǒuqù de dōngxi. Zài wúliáo de shì jīngguò tāmen de zuǐ dōu kěnéng biànchéng xiàohua, shènzhì ràng rén xiào de dùzi téng. Yí ge yǒu yōumògǎn de rén bùguǎn zǒudào nǎli, dōu huì gěi biérén dàiqù yúkuài de xīnqíng, suǒyǐ zǒngshì shòudào dàjiā de huānyíng.",
+          "vi": "Hài hước là một năng lực đáng ngưỡng mộ, người có năng lực này có thể tìm thấy điều thú vị trong bất kỳ việc gì. Chuyện nhàm chán đến đâu qua miệng họ cũng có thể biến thành chuyện cười, thậm chí khiến người ta cười đau bụng. Người hài hước dù đi đâu cũng mang lại tâm trạng vui vẻ nên luôn được mọi người đón chào."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (03:15): 脾气不好的人：→ C. 容易生气 (Dễ tức giận).",
+    "Câu hỏi Đọc hiểu 2 (05:08): 这段话主要谈：→ D. 什么是真朋友 (Thế nào là bạn thật sự).",
+    "Câu hỏi Nghe hiểu (08:04): 幽默的人怎么样？→ C. 会讲笑话 (Biết kể chuyện cười)."
+  ]
+}

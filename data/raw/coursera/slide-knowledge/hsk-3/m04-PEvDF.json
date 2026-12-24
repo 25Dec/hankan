@@ -1,0 +1,57 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Campus Life and Weather",
+  "itemId": "PEvDF",
+  "lessonTitle": "第五课 习惯那儿的天气 (Lesson 5 Be used to the weather out there)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/PEvDF/xi-guan-na-er-de-tian-qi-xiguan-nar-de-tianqi",
+  "durationSec": 448,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "船", "p": "chuán", "mEn": "ship; boat", "mVi": "thuyền, tàu thủy" },
+    { "w": "习惯", "p": "xíguàn", "mEn": "to be used to; habit", "mVi": "quen với (v.); thói quen (n.)" },
+    { "w": "蓝", "p": "lán", "mEn": "blue", "mVi": "màu xanh lam" },
+    { "w": "树", "p": "shù", "mEn": "tree", "mVi": "cây cối" },
+    { "w": "草", "p": "cǎo", "mEn": "grass", "mVi": "cỏ" },
+    { "w": "经过", "p": "jīngguò", "mEn": "to pass; to pass by", "mVi": "đi qua, đi ngang qua" },
+    { "w": "城市", "p": "chéngshì", "mEn": "city", "mVi": "thành phố" },
+    { "w": "越", "p": "yuè", "mEn": "more and more (in 越来越)", "mVi": "càng ngày càng (越来越)" },
+    { "w": "甜", "p": "tián", "mEn": "sweet", "mVi": "ngọt" },
+    { "w": "胖", "p": "pàng", "mEn": "fat; plump", "mVi": "béo, mập" },
+    { "w": "公斤", "p": "gōngjīn", "mEn": "kilogram (measure word)", "mVi": "ki-lô-gam (kg)" },
+    { "w": "后来", "p": "hòulái", "mEn": "afterwards; since then", "mVi": "sau đó, về sau" },
+    { "w": "离开", "p": "líkāi", "mEn": "to leave", "mVi": "rời khỏi, chia tay" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Biểu thị mức độ tăng dần theo thời gian「越来越 + Adj./VP」(càng ngày càng...)",
+      "structure": "Subj. + 越来越 (yuè lái yuè) + Adj. / Động từ tâm lý (喜欢, 习惯...)",
+      "useVi": "Diễn tả mức độ thay đổi tăng dần theo thời gian (\"càng ngày càng...\"). Không dùng thêm phó từ chỉ mức độ như「很、非常」sau「越来越」.",
+      "examples": [
+        { "zh": "我最近越来越胖。", "p": "Wǒ zuìjìn yuè lái yuè pàng.", "en": "I have been gaining more and more weight recently.", "vi": "Gần đây tôi càng ngày càng béo." },
+        { "zh": "我越来越喜欢画画。", "p": "Wǒ yuè lái yuè xǐhuan huà huà.", "en": "I am becoming more and more fond of painting.", "vi": "Tôi càng ngày càng thích vẽ tranh." }
+      ],
+      "timeLabel": "05:23"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Quen thời tiết miền Nam",
+      "timeLabel": "03:32",
+      "lines": [
+        { "speaker": "A", "zh": "你上个月坐船去南方了？习惯那儿的天气吗？", "p": "Nǐ shàng ge yuè zuò chuán qù nánfāng le? Xíguàn nàr de tiānqì ma?", "en": "Did you take a boat to the south last month? Are you used to the weather there?", "vi": "Tháng trước bạn đi tàu xuống miền Nam à? Có quen thời tiết ở đó không?" },
+        { "speaker": "B", "zh": "习惯。虽然是冬天，但是那儿天是蓝的，树和草是绿的。", "p": "Xíguàn. Suīrán shì dōngtiān, dànshì nàr tiān shì lán de, shù hé cǎo shì lǜ de.", "en": "Yes, I am. Although it's winter, the sky there is blue and the trees and grass are green.", "vi": "Quen chứ. Tuy là mùa đông nhưng bầu trời ở đó xanh ngắt, cây và cỏ đều xanh tươi." },
+        { "speaker": "A", "zh": "你坐船的时候，经过了哪些城市？", "p": "Nǐ zuò chuán de shíhou, jīngguò le nǎxiē chéngshì?", "en": "Which cities did you pass by on your boat trip?", "vi": "Lúc đi tàu bạn đã đi qua những thành phố nào?" },
+        { "speaker": "B", "zh": "经过了上海。", "p": "Jīngguò le Shànghǎi.", "en": "Passed by Shanghai.", "vi": "Đi qua Thượng Hải." },
+        { "speaker": "A", "zh": "那儿的菜很甜吧！", "p": "Nàr de cài hěn tián ba!", "en": "The food there is quite sweet, right!", "vi": "Món ăn ở đó ngọt lắm phải không!" },
+        { "speaker": "B", "zh": "是啊，我最近越来越胖，胖了两公斤。", "p": "Shì a, wǒ zuìjìn yuè lái yuè pàng, pàng le liǎng gōngjīn.", "en": "Yes, I've been getting fatter and fatter lately—gained two kilograms.", "vi": "Đúng vậy, dạo này mình càng ngày càng béo, tăng hai cân rồi." },
+        { "speaker": "A", "zh": "你在那儿住了几天？后来是什么时候离开的？", "p": "Nǐ zài nàr zhù le jǐ tiān? Hòulái shì shénme shíhou líkāi de?", "en": "How many days did you stay there? When did you leave afterwards?", "vi": "Bạn ở đó mấy ngày? Sau đó rời đi lúc nào?" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「习惯」(v. quen: 你习惯那儿的天气了吗？ vs n. thói quen: 早睡早起是一个好习惯 / 坏习惯); 「经过」(đi qua): 经过了上海; 「离开」(rời khỏi): 你是什么时候离开的？/ 她离开了我的房间.",
+    "Exercise (06:28): 1. 你习惯这儿的天气吗？→ b. 不习惯 | 2. 她打算什么时候离开上海？→ c. 明天 | 3. 你觉得这个饭店的菜怎么样？→ a. 有点儿甜。"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 7,
+  "moduleTitle": "汉语知识与技能·七 阅读理解篇（二）",
+  "itemId": "9Ja47",
+  "lessonTitle": "第32课 健康医疗 (Đọc hiểu — Sức khỏe & Y tế: rau củ quả, ăn uống theo cảm xúc & bẫy suy luận theo thường thức)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/9Ja47/zhi-shi-yu-ji-neng-di-32ke",
+  "durationSec": 957,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "含有", "p": "hányǒu", "mEn": "v. to contain", "mVi": "chứa đựng, có chứa" },
+    { "w": "营养", "p": "yíngyǎng", "mEn": "n. nutrition; nourishment", "mVi": "dinh dưỡng" },
+    { "w": "成分", "p": "chéngfèn", "mEn": "n. ingredient; component", "mVi": "thành phần" },
+    { "w": "相似", "p": "xiāngsì", "mEn": "adj. similar; alike", "mVi": "tương tự, giống nhau" },
+    { "w": "维生素", "p": "wéishēngsù", "mEn": "n. vitamin", "mVi": "vitamin" },
+    { "w": "情绪", "p": "qíngxù", "mEn": "n. emotion; mood", "mVi": "cảm xúc, tâm trạng" },
+    { "w": "进食", "p": "jìnshí", "mEn": "v. to eat; to take food (formal)", "mVi": "ăn uống (văn viết/y học)" },
+    { "w": "肥胖", "p": "féipàng", "mEn": "adj./n. obese; overweight", "mVi": "béo phì" },
+    { "w": "普遍", "p": "pǔbiàn", "mEn": "adj. widespread; universal; common", "mVi": "phổ biến" },
+    { "w": "抑郁", "p": "yìyù", "mEn": "adj. depressed; gloomy", "mVi": "trầm cảm, u uất" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc bài đọc y tế – khoa học: 虽然……但又各有特点, 对……进行分析后发现, 均易导致……",
+      "structure": "虽然在……上有很多相似之处，但又各有特点 | 研究者对……进行分析后发现…… | 无论男女，……均易导致……，且更难……",
+      "useVi": "Đặc điểm cực quan trọng của chủ đề 健康医疗 (01:40): KHÔNG ĐƯỢC đoán theo thường thức cá nhân (不能用常识判断 — ví dụ đáp án D '饮食不规律容易引起胃病' tuy đúng ngoài đời nhưng không hề có trong bài). Khi gặp câu dài học thuật 对……进行分析后发现, hãy tách nhanh khung cốt lõi để bỏ qua cụm định ngữ phụ và bám thẳng vào kết luận sau 发现.",
+      "timeLabel": "11:47",
+      "examples": [
+        {
+          "zh": "虽然它们在营养成分和健康效果上有很多相似之处，但又各有特点。",
+          "p": "Suīrán tāmen zài yíngyǎng chéngfèn hé jiànkāng xiàoguǒ shàng yǒu hěn duō xiāngsì zhī chù, dàn yòu gè yǒu tèdiǎn.",
+          "en": "Although they share many similarities in nutrients and health effects, each has its own characteristics.",
+          "vi": "Tuy chúng có nhiều điểm tương đồng về thành phần dinh dưỡng và tác dụng sức khỏe, nhưng mỗi loại lại có đặc điểm riêng."
+        },
+        {
+          "zh": "无论男女，情绪化进食均易导致肥胖，而且这一现象在女性中更为普遍。",
+          "p": "Wúlùn nánnǚ, qíngxùhuà jìnshí jūn yì dǎozhì féipàng, érqiě zhè yí xiànxiàng zài nǚxìng zhōng gèng wéi pǔbiàn.",
+          "en": "Regardless of gender, emotional eating easily leads to obesity, and this phenomenon is even more common among women.",
+          "vi": "Bất kể nam hay nữ, ăn uống theo cảm xúc đều dễ dẫn tới béo phì, và hiện tượng này càng phổ biến hơn ở nữ giới."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "短文 1 — 每天吃蔬菜和水果 (Khuyến nghị ăn rau và trái cây mỗi ngày)",
+      "timeLabel": "03:32",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "蔬菜和水果通常含有大量维生素，虽然它们在营养成分和健康效果上有很多相似之处，但又各有特点。因此，现代营养学推荐“每餐有蔬菜，每天有水果”，建议成年人每天吃蔬菜300-500克，水果200-400克。",
+          "p": "Shūcài hé shuǐguǒ tōngcháng hányǒu dàliàng wéishēngsù...",
+          "vi": "Rau và trái cây đều giàu vitamin, có nhiều điểm tương đồng nhưng mỗi loại có đặc điểm riêng. Dinh dưỡng học hiện đại khuyên “mỗi bữa có rau, mỗi ngày có trái cây” (người lớn: 300–500g rau, 200–400g trái cây/ngày)."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 蔬菜和水果应该一起吃 B 蔬菜和水果的成分相同 C 蔬菜的营养价值比水果大 D 每天都应该吃水果和蔬菜 → Đáp án: D）",
+          "p": "D měitiān dōu yīnggāi chī shuǐguǒ hé shūcài",
+          "vi": "Đáp án D: Mỗi ngày đều nên ăn trái cây và rau củ (每餐有蔬菜 + 每天有水果 → 每天都吃)."
+        }
+      ]
+    },
+    {
+      "title": "短文 2 — 情绪化进食与肥胖 (Ăn uống theo cảm xúc và béo phì)",
+      "timeLabel": "09:55",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "研究者对5000多名调查对象的体检结果以及生活饮食习惯、心理和社会因素问卷调查结果进行分析后发现，情绪是影响人们进食的关键因素。无论男女，情绪化进食均易导致肥胖，而且这一现象在女性中更为普遍。研究还发现，心情抑郁者更容易情绪化进食，且更难坚持体育锻炼，因此更易肥胖。",
+          "p": "Yánjiūzhě duì wǔqiān duō míng diàochá duìxiàng de tǐjiǎn jiéguǒ...",
+          "vi": "Nghiên cứu trên hơn 5.000 người cho thấy cảm xúc là yếu tố then chốt ảnh hưởng việc ăn uống; ăn theo cảm xúc dễ gây béo phì (phổ biến hơn ở nữ), người trầm cảm càng dễ ăn theo cảm xúc và khó tập thể dục nên càng dễ béo phì."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 环境对健康影响很大 B 男性比女性更容易肥胖 C 情绪与肥胖程度密切相关 D 饮食不规律容易引起胃病 → Đáp án: C）",
+          "p": "C qíngxù yǔ féipàng chéngdù mìqiè xiāngguān",
+          "vi": "Đáp án C: Cảm xúc có liên quan mật thiết với mức độ béo phì (D là bẫy thường thức không có trong bài)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "3 đặc điểm chủ đề 健康医疗 (01:40): ① 常有一些科学知识; ② 不能用常识判断; ③ 有少数医学专业词语.",
+    "Phó từ văn viết ngắn gọn xuất hiện dày trong bài đọc khoa học: 均 (= 都), 易 (= 容易), 且 (= 而且)."
+  ]
+}

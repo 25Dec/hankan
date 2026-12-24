@@ -1,0 +1,70 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 5,
+  "moduleTitle": "Week 5 Ask for opinions, comments and suggestion",
+  "itemId": "BwIvL",
+  "lessonTitle": "Lesson 20 请您说慢一点儿 Qǐnɡ Nín Shuō Màn Yìdiǎnr",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/BwIvL/di-20ke",
+  "durationSec": 540,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "为什么", "p": "wèishénme", "mEn": "why", "mVi": "tại sao, vì sao" },
+    { "w": "得", "p": "de", "mEn": "structural particle (complement of degree)", "mVi": "trợ từ kết cấu (bổ ngữ trình độ)" },
+    { "w": "汉字", "p": "Hànzì", "mEn": "Chinese character", "mVi": "chữ Hán" },
+    { "w": "错", "p": "cuò", "mEn": "wrong", "mVi": "sai, nhầm" },
+    { "w": "意思", "p": "yìsi", "mEn": "meaning", "mVi": "ý nghĩa" },
+    { "w": "快", "p": "kuài", "mEn": "fast; quickly", "mVi": "nhanh" },
+    { "w": "慢", "p": "màn", "mEn": "slow; slowly", "mVi": "chậm" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Từ để hỏi nguyên nhân「为什么」(wèishénme — tại sao)",
+      "structure": "Subj. + 为什么 (wèishénme) + Predicate?",
+      "useVi": "Đặt「为什么」trước vị ngữ (hoặc đầu câu) để hỏi lý do, nguyên nhân của một hành động hay cảm xúc.",
+      "examples": [
+        { "zh": "你为什么笑？", "p": "Nǐ wèishénme xiào?", "en": "Why are you laughing?", "vi": "Tại sao bạn lại cười?" },
+        { "zh": "你为什么不高兴？", "p": "Nǐ wèishénme bù gāoxìng?", "en": "Why are you unhappy?", "vi": "Tại sao bạn lại không vui?" },
+        { "zh": "小王为什么没来？", "p": "Xiǎo Wáng wèishénme méi lái?", "en": "Why didn't Xiao Wang come?", "vi": "Tại sao Tiểu Vương không đến?" }
+      ],
+      "timeLabel": "04:51"
+    },
+    {
+      "t": "Bổ ngữ trình độ với「得」(Complement of Degree): V + 得 + (很/太/不) + Adj.",
+      "structure": "Khẳng định: V + 得 (de) + (很/太) + Adj. | Phủ định: V + 得 (de) + 不 + Adj.",
+      "useVi": "Dùng trợ từ「得」nối sau động từ để đánh giá, miêu tả mức độ hoặc cách thức thực hiện hành động (lưu ý: dạng phủ định đặt「不」SAU「得」, không đặt trước động từ).",
+      "examples": [
+        { "zh": "你说得太快，我没听懂。可以慢一点儿吗？", "p": "Nǐ shuō de tài kuài, wǒ méi tīngdǒng. Kěyǐ màn yìdiǎnr ma?", "en": "You speak too fast; I didn't understand. Could you slow down a bit?", "vi": "Bạn nói nhanh quá, tôi nghe không hiểu. Có thể nói chậm chút không?" },
+        { "zh": "这次考试我考得不好。", "p": "Zhè cì kǎoshì wǒ kǎo de bù hǎo.", "en": "I didn't do well on this exam.", "vi": "Kỳ thi lần này tôi thi không tốt." },
+        { "zh": "小王唱得最好。", "p": "Xiǎo Wáng chàng de zuì hǎo.", "en": "Xiao Wang sings the best.", "vi": "Tiểu Vương hát hay nhất." }
+      ],
+      "timeLabel": "05:39"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Thi viết chữ Hán bị sai nhiều",
+      "timeLabel": "01:23",
+      "lines": [
+        { "speaker": "A", "zh": "你为什么不高兴？", "p": "Nǐ wèishénme bù gāoxìng?", "en": "Why are you unhappy?", "vi": "Sao cậu không vui thế?" },
+        { "speaker": "B", "zh": "这次考试我考得不好，很多汉字都写错了。", "p": "Zhè cì kǎoshì wǒ kǎo de bù hǎo, hěn duō Hànzì dōu xiěcuò le.", "en": "I didn't do well on this exam; I wrote many Chinese characters wrong.", "vi": "Kỳ thi lần này mình làm không tốt, rất nhiều chữ Hán đều viết sai rồi." },
+        { "speaker": "A", "zh": "没关系，多写几次就对了。", "p": "Méiguānxi, duō xiě jǐ cì jiù duì le.", "en": "It's okay, write them a few more times and you'll get them right.", "vi": "Không sao đâu, viết thêm vài lần là đúng ngay thôi." }
+      ]
+    },
+    {
+      "title": "Text (二) — Xin thầy nói chậm lại",
+      "timeLabel": "01:39",
+      "lines": [
+        { "speaker": "A", "zh": "你怎么不说话？怎么了？", "p": "Nǐ zěnme bù shuōhuà? Zěnme le?", "en": "Why aren't you talking? What's wrong?", "vi": "Sao cậu không nói chuyện thế? Có chuyện gì à?" },
+        { "speaker": "B", "zh": "老师上课说得太快，我听不懂他说的意思。", "p": "Lǎoshī shàngkè shuō de tài kuài, wǒ tīngbudǒng tā shuō de yìsi.", "en": "The teacher speaks too fast in class; I can't understand what he means.", "vi": "Thầy giảng trên lớp nói nhanh quá, mình nghe không hiểu ý thầy nói." },
+        { "speaker": "A", "zh": "多听就好了。听不懂的时候，你可以对老师说：“请您说慢一点儿”。", "p": "Duō tīng jiù hǎo le. Tīngbudǒng de shíhou, nǐ kěyǐ duì lǎoshī shuō: \"Qǐng nín shuō màn yìdiǎnr.\"", "en": "Just listen more and it'll get better. When you don't understand, you can tell the teacher: 'Please speak a little slower.'", "vi": "Nghe nhiều là ổn thôi. Lúc nghe không hiểu, cậu có thể nói với thầy: 'Xin thầy nói chậm một chút ạ'." },
+        { "speaker": "B", "zh": "好，“请您说慢一点儿。”“请您说慢一点儿。”", "p": "Hǎo, \"Qǐng nín shuō màn yìdiǎnr.\" \"Qǐng nín shuō màn yìdiǎnr.\"", "en": "Okay, 'Please speak a little slower.'", "vi": "Ừ, 'Xin thầy nói chậm một chút ạ.'" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cụm bổ ngữ kết quả với「错」(02:44): 说错了 (nói sai), 写错了 (viết sai), 做错了 (làm sai), 看错了 (nhìn nhầm).",
+    "Exercise 1 — Điền từ (07:00): 1. 请你说(慢)一点儿，好吗？ | 2. 这是什么(意思)？我没看懂 | 3. 我已经学了300个(汉字)了 | 4. 这个题我做(错)了，我要再做一次 | 5. 现在是三点，不是三点十分，这个表(快)了。",
+    "Exercise 2 — Ghép hội thoại (08:03): 1. 小王为什么没来？→ D. 他今天有事 | 2. 谁唱歌好？→ A. 小王唱得最好 | 3. 你说得太快了 → B. 对不起，我慢一点儿说 | 4. 你觉得汉字难吗？→ C. 看 不难，写很难。"
+  ]
+}

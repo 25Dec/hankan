@@ -1,0 +1,65 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 6,
+  "moduleTitle": "Week 6 Discussion personal experience and feelings",
+  "itemId": "8OPs0",
+  "lessonTitle": "Lesson 23 我就要回国了 Wǒ Jiùyào Huíɡuó Le",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/8OPs0/di-23ke",
+  "durationSec": 579,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "生活", "p": "shēnghuó", "mEn": "to live; life", "mVi": "sống, cuộc sống" },
+    { "w": "回国", "p": "huíguó", "mEn": "to go back to one's home country", "mVi": "về nước" },
+    { "w": "机场", "p": "jīchǎng", "mEn": "airport", "mVi": "sân bay" },
+    { "w": "进步", "p": "jìnbù", "mEn": "to make progress; progress", "mVi": "tiến bộ" },
+    { "w": "交朋友", "p": "jiāo péngyou", "mEn": "to make friends", "mVi": "kết bạn" },
+    { "w": "西部", "p": "xībù", "mEn": "the west region", "mVi": "miền tây, khu vực phía tây" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Số ước lượng với「多₃」(duō — hơn...)",
+      "structure": "Số (<10) + Lượng từ + 多 + Danh từ (两个多月) | Số + 年/天 + 多 (两年多 ✓, KHÔNG nói 两个多年 ✗)",
+      "useVi": "Đặt「多」SAU lượng từ (với số <10) để diễn đạt \"hơn...\" (两个多月, 三个多小时); với「年 / 天」không cần lượng từ「个」nên đặt「多」trực tiếp sau「年 / 天」.",
+      "examples": [
+        { "zh": "两个多月 / 一个多星期 / 三个多小时 / 两年多", "p": "liǎng gè duō yuè / yí gè duō xīngqī / sān gè duō xiǎoshí / liǎng nián duō", "en": "over 2 months / over 1 week / over 3 hours / over 2 years", "vi": "hơn 2 tháng / hơn 1 tuần / hơn 3 tiếng / hơn 2 năm" },
+        { "zh": "我在这儿住了三年多。", "p": "Wǒ zài zhèr zhùle sān nián duō.", "en": "I have lived here for over three years.", "vi": "Tôi đã sống ở đây hơn ba năm rồi." },
+        { "zh": "我已经两个多星期没看见他了。", "p": "Wǒ yǐjīng liǎng gè duō xīngqī méi kànjiàn tā le.", "en": "I haven't seen him for over two weeks.", "vi": "Tôi đã hơn hai tuần không gặp anh ấy rồi." }
+      ],
+      "timeLabel": "04:36"
+    },
+    {
+      "t": "Cấu trúc tương lai gần:「要 / 快 / 快要 / 就要……了」(sắp sửa...)",
+      "structure": "Subj. + (Thời gian cụ thể) + 就要 / 要 / 快 / 快要 + Verb + 了 (le)",
+      "useVi": "Diễn tả sự việc sắp xảy ra ngay trước mắt; lưu ý nếu trong câu có mốc thời gian cụ thể (今天, 明天, 还有十分钟) thì dùng「就要……了」.",
+      "examples": [
+        { "zh": "要下雨了。（快下雨了 / 快要下雨了 / 就要下雨了）", "p": "Yào xiàyǔ le. (Kuài xiàyǔ le / Kuàiyào xiàyǔ le / Jiùyào xiàyǔ le)", "en": "It's about to rain.", "vi": "Trời sắp mưa rồi." },
+        { "zh": "我的生日快到了。（要到了 / 快要到了 / 就要到了）", "p": "Wǒ de shēngrì kuài dào le.", "en": "My birthday is almost here.", "vi": "Sinh nhật tôi sắp đến rồi." },
+        { "zh": "我今天就要回国了。", "p": "Wǒ jīntiān jiùyào huíguó le.", "en": "I am going back to my country today.", "vi": "Hôm nay tôi sắp về nước rồi." }
+      ],
+      "timeLabel": "04:51"
+    },
+    {
+      "t": "Giới từ「从₂」(cóng — từ địa điểm): 从 A 到 / 去 B",
+      "structure": "从 (cóng) + Địa điểm A + 到 / 去 + Địa điểm B + [Phương tiện / Thời lượng]",
+      "useVi": "Nhấn mạnh điểm xuất phát về không gian và khoảng cách di chuyển từ nơi A đến nơi B.",
+      "examples": [
+        { "zh": "从北京到西安坐飞机要多长时间？", "p": "Cóng Běijīng dào Xī'ān zuò fēijī yào duō cháng shíjiān?", "en": "How long does it take to fly from Beijing to Xi'an?", "vi": "Từ Bắc Kinh đi Tây An bằng máy bay mất bao lâu?" },
+        { "zh": "从学校到机场，坐出租车要一个小时。", "p": "Cóng xuéxiào dào jīchǎng, zuò chūzūchē yào yí gè xiǎoshí.", "en": "From school to the airport, it takes one hour by taxi.", "vi": "Từ trường ra sân bay đi taxi mất một tiếng." }
+      ],
+      "timeLabel": "05:40"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text — Cảm nghĩ ngày sắp về nước",
+      "timeLabel": "01:08",
+      "lines": [
+        { "speaker": "Narrator", "zh": "在中国生活了三个多月，我今天就要回国了。从学校去机场的路上，我想了很多。在这三个多月里，我的汉语进步了，也交了不少新朋友。我喜欢喝中国茶，也喜欢吃中国菜，我还去了很多地方。希望再来的时候，我能去中国西部看看。", "p": "Zài Zhōngguó shēnghuóle sān gè duō yuè, wǒ jīntiān jiùyào huíguó le. Cóng xuéxiào qù jīchǎng de lùshang, wǒ xiǎngle hěn duō. Zài zhè sān gè duō yuè lǐ, wǒ de Hànyǔ jìnbù le, yě jiāole bù shǎo xīn péngyou. Wǒ xǐhuan hē Zhōngguó chá, yě xǐhuan chī Zhōngguó cài, wǒ hái qùle hěn duō dìfang. Xīwàng zài lái de shíhou, wǒ néng qù Zhōngguó xībù kànkan.", "en": "After living in China for over three months, I am going back to my country today. On the way from school to the airport, I thought about a lot. During these three-plus months, my Chinese improved and I made quite a few new friends. I like drinking Chinese tea and eating Chinese food, and I also visited many places. I hope next time I come back, I can visit western China.", "vi": "Sống ở Trung Quốc hơn ba tháng, hôm nay tôi sắp về nước rồi. Trên đường từ trường ra sân bay, tôi đã nghĩ rất nhiều. Trong hơn ba tháng này, tiếng Hán của tôi đã tiến bộ, cũng kết thêm không ít bạn mới. Tôi thích uống trà Trung Quốc, thích ăn món Trung Quốc và còn đi nhiều nơi. Hy vọng lần sau quay lại tôi có thể đến miền tây Trung Quốc tham quan." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Hệ thống trạm/ga giao thông trên slide (02:43): 机场 (sân bay), 火车站 (ga tàu hỏa), 公共汽车站 (bến xe buýt), 出租车站 (bến taxi)."
+  ]
+}

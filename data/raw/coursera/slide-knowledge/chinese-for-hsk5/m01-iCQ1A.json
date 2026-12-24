@@ -1,0 +1,119 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 1,
+  "moduleTitle": "汉语知识与技能·一 听力理解篇（一）",
+  "itemId": "iCQ1A",
+  "lessonTitle": "第1课 家庭生活 (Nghe hiểu — Đời sống gia đình)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/iCQ1A/zhi-shi-yu-ji-neng-di-1ke",
+  "durationSec": 565,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "纪念", "p": "jìniàn", "mEn": "v. to commemorate", "mVi": "kỷ niệm" },
+    { "w": "纪念日", "p": "jìniànrì", "mEn": "n. anniversary", "mVi": "ngày kỷ niệm" },
+    { "w": "特殊", "p": "tèshū", "mEn": "adj. special", "mVi": "đặc biệt" },
+    { "w": "日子", "p": "rìzi", "mEn": "n. day; date", "mVi": "ngày, tháng ngày" },
+    { "w": "研究生", "p": "yánjiūshēng", "mEn": "n. graduate student", "mVi": "nghiên cứu sinh, học viên cao học" },
+    { "w": "出国留学", "p": "chūguó liúxué", "mEn": "to go abroad for studying", "mVi": "đi du học nước ngoài" },
+    { "w": "反对", "p": "fǎnduì", "mEn": "v. to oppose", "mVi": "phản đối" },
+    { "w": "相反", "p": "xiāngfǎn", "mEn": "conj./adj. the opposite", "mVi": "ngược lại, trái ngược" },
+    { "w": "尊重", "p": "zūnzhòng", "mEn": "v. to respect (sb.'s opinion)", "mVi": "tôn trọng" },
+    { "w": "选择", "p": "xuǎnzé", "mEn": "v./n. to choose; choice", "mVi": "lựa chọn" },
+    { "w": "娶", "p": "qǔ", "mEn": "v. to marry a woman", "mVi": "cưới vợ (nam lấy nữ)" },
+    { "w": "嫁", "p": "jià", "mEn": "v. to marry a man", "mVi": "lấy chồng, gả đi (nữ lấy nam)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phân biệt cặp động từ kết hôn 娶 vs 嫁 & khẩu ngữ đồng ý 听你的安排好了",
+      "structure": "Nam + 娶 + Nữ (他娶了她) | Nữ + 嫁给 + Nam (她嫁给了他) | S + 有什么打算？ / 我听你的安排好了",
+      "useVi": "Từ vựng chủ đề gia đình HSK 5: 娶 dùng khi đàn ông cưới vợ (đối tượng là phụ nữ); 嫁 dùng khi phụ nữ gả đi / lấy chồng (thường kết hợp 嫁给 + nam). Trong hội thoại gia đình, hỏi dự định dùng 你有什么打算 và giao quyền sắp xếp dùng 我听你的安排好了.",
+      "timeLabel": "08:20",
+      "examples": [
+        {
+          "zh": "他娶了她。",
+          "p": "Tā qǔle tā.",
+          "en": "He married her.",
+          "vi": "Anh ấy đã cưới cô ấy."
+        },
+        {
+          "zh": "她嫁给了他。",
+          "p": "Tā jiàgěile tā.",
+          "en": "She married him.",
+          "vi": "Cô ấy đã gả cho anh ấy."
+        },
+        {
+          "zh": "明天是咱俩的结婚纪念日，你有什么打算？",
+          "p": "Míngtiān shì zán liǎ de jiéhūn jìniànrì, nǐ yǒu shénme dǎsuàn?",
+          "en": "Tomorrow is our wedding anniversary; what plans do you have?",
+          "vi": "Ngày mai là kỷ niệm ngày cưới của hai vợ chồng mình, anh có dự định gì không?"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听对话 1 — 结婚纪念日 (Kỷ niệm ngày cưới)",
+      "timeLabel": "04:35",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "明天是咱俩的结婚纪念日，你有什么打算？",
+          "p": "Míngtiān shì zán liǎ de jiéhūn jìniànrì, nǐ yǒu shénme dǎsuàn?",
+          "vi": "Ngày mai là ngày kỷ niệm kết hôn của hai ta, anh có dự định gì không?"
+        },
+        {
+          "speaker": "男",
+          "zh": "这么特殊的日子，我听你的安排好了。",
+          "p": "Zhème tèshū de rìzi, wǒ tīng nǐ de ānpái hǎole.",
+          "vi": "Ngày đặc biệt như vậy, anh nghe theo sự sắp xếp của em hết."
+        },
+        {
+          "speaker": "问",
+          "zh": "明天是什么日子？（A 元旦 B 国庆节 C 结婚纪念日 D 男的的生日 → Đáp án: C）",
+          "p": "Míngtiān shì shénme rìzi?",
+          "vi": "Ngày mai là ngày gì? → C. Ngày kỷ niệm kết hôn."
+        }
+      ]
+    },
+    {
+      "title": "听对话 2 — 尊重孩子的选择 (Tôn trọng lựa chọn đi du học)",
+      "timeLabel": "07:48",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "爸，我不想读研究生了。",
+          "p": "Bà, wǒ bù xiǎng dú yánjiūshēng le.",
+          "vi": "Bố ơi, con không muốn học cao học nữa."
+        },
+        {
+          "speaker": "男",
+          "zh": "怎么了？你不是考得很好吗？想参加工作了？",
+          "p": "Zěnme le? Nǐ búshì kǎode hěn hǎo ma? Xiǎng cānjiā gōngzuò le?",
+          "vi": "Sao thế? Không phải con thi rất tốt sao? Muốn đi làm rồi à?"
+        },
+        {
+          "speaker": "女",
+          "zh": "我想出国留学，您会反对吗？",
+          "p": "Wǒ xiǎng chūguó liúxué, nín huì fǎnduì ma?",
+          "vi": "Con muốn đi du học nước ngoài, bố có phản đối không?"
+        },
+        {
+          "speaker": "男",
+          "zh": "正好相反，我会尊重你的选择。",
+          "p": "Zhènghǎo xiāngfǎn, wǒ huì zūnzhòng nǐ de xuǎnzé.",
+          "vi": "Hoàn toàn ngược lại, bố sẽ tôn trọng lựa chọn của con."
+        },
+        {
+          "speaker": "问",
+          "zh": "女的有什么打算？（A 上大学 B 考研究生 C 出国留学 D 参加工作 → Đáp án: C）",
+          "p": "Nǚde yǒu shénme dǎsuàn?",
+          "vi": "Người nữ có dự định gì? → C. Đi du học."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Khẩu ngữ câu hỏi phản vấn dùng trong hội thoại gia đình: 你不是考得很好吗？ (Không phải con thi rất tốt sao?).",
+    "Cụm diễn đạt đồng tình ngược với lo lắng của đối phương: 正好相反 (hoàn toàn ngược lại)."
+  ]
+}

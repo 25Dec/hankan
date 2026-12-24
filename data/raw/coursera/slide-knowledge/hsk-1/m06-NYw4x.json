@@ -1,0 +1,70 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 6,
+  "moduleTitle": "Traffic and directions",
+  "itemId": "NYw4x",
+  "lessonTitle": "Lesson 5 太美了 Tài měi le! So beautiful!",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/NYw4x/lecture",
+  "durationSec": 509,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "八达岭长城", "p": "Bādálǐng chángchéng", "mEn": "Badaling Great Wall", "mVi": "Vạn Lý Trường Thành Bát Đạt Lĩnh" },
+    { "w": "美", "p": "měi", "mEn": "beautiful", "mVi": "đẹp" },
+    { "w": "西北", "p": "xīběi", "mEn": "north-west", "mVi": "tây bắc" },
+    { "w": "几个", "p": "jǐ gè", "mEn": "a few, several", "mVi": "mấy cái, vài người" },
+    { "w": "叫", "p": "jiào", "mEn": "to ask / call someone to do", "mVi": "gọi, bảo, rủ (ai làm gì)" },
+    { "w": "开车", "p": "kāichē", "mEn": "drive", "mVi": "lái xe" },
+    { "w": "坐车", "p": "zuòchē", "mEn": "ride in a car", "mVi": "ngồi xe, đi xe" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu kiêm ngữ (Pivotal sentence): Chủ ngữ + V1 + Kiêm ngữ (O/S) + V2 + Tân ngữ",
+      "structure": "Subj. + V1 (请 / 叫) + Pivotal word (O/S) + V2 + Obj.",
+      "useVi": "Tân ngữ của động từ 1 (请 mời / 叫 gọi, bảo) đồng thời làm chủ ngữ cho động từ 2 phía sau.",
+      "examples": [
+        { "zh": "我请朋友来吃饭。", "p": "Wǒ qǐng péngyou lái chīfàn.", "en": "I invite friends to come for dinner.", "vi": "Tôi mời bạn đến ăn cơm." },
+        { "zh": "她叫女儿写汉字。", "p": "Tā jiào nǚ'ér xiě hànzì.", "en": "She asks her daughter to write Chinese characters.", "vi": "Cô ấy bảo con gái viết chữ Hán." },
+        { "zh": "我们叫几个同学一起去吧！", "p": "Wǒmen jiào jǐ gè tóngxué yìqǐ qù ba!", "en": "Let's ask a few classmates to go together!", "vi": "Chúng ta rủ thêm vài bạn học đi cùng nhé!" }
+      ],
+      "timeLabel": "06:12"
+    },
+    {
+      "t": "Trợ từ ngữ khí「呢」(ne) cuối câu hỏi có đại từ nghi vấn",
+      "structure": "... interrogative pronoun (怎么 / 什么 / 哪儿...) ... + 呢 (ne)?",
+      "useVi": "Đặt「呢」cuối câu hỏi có từ để hỏi giúp ngữ khí mềm mại, tự nhiên và thân mật hơn.",
+      "examples": [
+        { "zh": "我们怎么去呢？", "p": "Wǒmen zěnme qù ne?", "en": "How should we go?", "vi": "Chúng ta đi bằng cách nào nhỉ?" },
+        { "zh": "他们做什么呢？", "p": "Tāmen zuò shénme ne?", "en": "What are they doing?", "vi": "Họ đang làm gì thế?" },
+        { "zh": "我的汉语书在哪儿呢？", "p": "Wǒ de hànyǔ shū zài nǎr ne?", "en": "Where is my Chinese book?", "vi": "Sách tiếng Hán của tôi ở đâu rồi nhỉ?" }
+      ],
+      "timeLabel": "07:16"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue Part 1",
+      "timeLabel": "03:32",
+      "lines": [
+        { "speaker": "A", "zh": "这是八达岭长城吗？", "p": "Zhè shì Bādálǐng chángchéng ma?", "en": "Is this the Badaling Great Wall?", "vi": "Đây là Trường Thành Bát Đạt Lĩnh phải không?" },
+        { "speaker": "B", "zh": "是啊！", "p": "Shì a!", "en": "Yes!", "vi": "Đúng vậy!" },
+        { "speaker": "A", "zh": "太美了！八达岭长城在哪儿？", "p": "Tài měi le! Bādálǐng chángchéng zài nǎr?", "en": "So beautiful! Where is the Badaling Great Wall?", "vi": "Đẹp quá! Trường Thành Bát Đạt Lĩnh ở đâu vậy?" },
+        { "speaker": "B", "zh": "在北京的西北。我们叫几个同学一起去吧！", "p": "Zài Běijīng de xīběi. Wǒmen jiào jǐ gè tóngxué yìqǐ qù ba!", "en": "In the northwest of Beijing. Let's ask some classmates to go together!", "vi": "Ở phía tây bắc Bắc Kinh. Chúng ta rủ thêm vài bạn học đi cùng nhé!" },
+        { "speaker": "A", "zh": "好啊！哪天去？", "p": "Hǎo a! Nǎ tiān qù?", "en": "Great! Which day shall we go?", "vi": "Được đấy! Hôm nào đi?" },
+        { "speaker": "B", "zh": "这个星期六怎么样？", "p": "Zhège xīngqīliù zěnmeyàng?", "en": "How about this Saturday?", "vi": "Thứ Bảy tuần này thế nào?" }
+      ]
+    },
+    {
+      "title": "Dialogue Part 2",
+      "timeLabel": "05:39",
+      "lines": [
+        { "speaker": "A", "zh": "好！我们怎么去呢？", "p": "Hǎo! Wǒmen zěnme qù ne?", "en": "Okay! How shall we get there?", "vi": "Được! Chúng ta đi bằng gì nhỉ?" },
+        { "speaker": "B", "zh": "你学会开车了吗？我们开车去吧！", "p": "Nǐ xuéhuì kāichē le ma? Wǒmen kāichē qù ba!", "en": "Have you learned how to drive? Let's drive there!", "vi": "Bạn đã học lái xe xong chưa? Chúng ta lái xe đi nhé!" },
+        { "speaker": "A", "zh": "我学会开车了。好的，我开车，你们坐车，我们一起去八达岭长城！", "p": "Wǒ xuéhuì kāichē le. Hǎo de, wǒ kāichē, nǐmen zuòchē, wǒmen yìqǐ qù Bādálǐng chángchéng!", "en": "I have learned to drive. Okay, I'll drive, you guys ride, let's go to the Badaling Great Wall together!", "vi": "Mình học lái xe được rồi. Được thôi, mình lái xe, các bạn ngồi xe, chúng ta cùng đi Trường Thành Bát Đạt Lĩnh!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi đọc hiểu trên slide (03:00): Địa điểm: 八达岭长城 | Vị trí: 在北京的西北 | Thời gian: 这个星期六 | Phương tiện: 他们开车去 (A 开车，B và các bạn 坐车)."
+  ]
+}

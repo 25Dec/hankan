@@ -1,0 +1,118 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 6,
+  "moduleTitle": "第六周 教育与成功 (WEEK 6 EDUCATION AND SUCCESS)",
+  "itemId": "7chb9",
+  "lessonTitle": "第1课 教育孩子的方法 (Lesson 1 The best way to educate kids)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/7chb9/jiao-yu-hai-zi-de-fang-fa-jiaoyu-haizi-de-fangfa",
+  "durationSec": 569,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "教育", "p": "jiàoyù", "mEn": "v./n. to instruct; education", "mVi": "giáo dục" },
+    { "w": "批评", "p": "pīpíng", "mEn": "v. to criticize", "mVi": "phê bình" },
+    { "w": "鼓励", "p": "gǔlì", "mEn": "v. to encourage", "mVi": "khích lệ, động viên" },
+    { "w": "表扬", "p": "biǎoyáng", "mEn": "v. to praise", "mVi": "biểu dương, khen ngợi" },
+    { "w": "活泼", "p": "huópō", "mEn": "adj. lively; vivacious", "mVi": "hoạt bát, năng động" },
+    { "w": "讨论", "p": "tǎolùn", "mEn": "v. to discuss", "mVi": "thảo luận" },
+    { "w": "放松", "p": "fàngsōng", "mEn": "v. relaxed; to relax", "mVi": "thư giãn, thoải mái" },
+    { "w": "怀疑", "p": "huáiyí", "mEn": "v. to suspect; doubt", "mVi": "nghi ngờ, đặt câu hỏi" },
+    { "w": "害羞", "p": "hàixiū", "mEn": "adj. shy", "mVi": "ngại ngùng, xấu hổ" },
+    { "w": "表示", "p": "biǎoshì", "mEn": "v. to show; to express", "mVi": "biểu thị, bày tỏ" },
+    { "w": "祝贺", "p": "zhùhè", "mEn": "v. to congratulate", "mVi": "chúc mừng" },
+    { "w": "代表", "p": "dàibiǎo", "mEn": "v./n. on behalf of; represent", "mVi": "đại diện, thay mặt" },
+    { "w": "取得", "p": "qǔdé", "mEn": "v. to acquire; achieve", "mVi": "đạt được, giành được" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "批评 (phê bình) vs 表扬 (khen ngợi) — kết hợp 被 / 受到",
+      "structure": "被 + Người + 批评 | 受到 + (Người 的) + 表扬 / 鼓励",
+      "useVi": "Cặp động từ đối nghĩa 批评 / 表扬 hay xuất hiện với cấu trúc bị động 被 hoặc 受到……的表扬.",
+      "timeLabel": "01:08",
+      "examples": [
+        {
+          "zh": "在教育孩子时，我们应该少批评，多鼓励。",
+          "p": "Zài jiàoyù háizi shí, wǒmen yīnggāi shǎo pīpíng, duō gǔlì.",
+          "en": "When educating children, we should criticize less and encourage more.",
+          "vi": "Khi giáo dục trẻ em, chúng ta nên ít phê bình, nhiều khích lệ."
+        },
+        {
+          "zh": "我被老师批评了，而他却受到了老师的表扬。",
+          "p": "Wǒ bèi lǎoshī pīpíng le, ér tā què shòudàole lǎoshī de biǎoyáng.",
+          "en": "I was criticized by the teacher, whereas he was praised by the teacher.",
+          "vi": "Tôi bị cô giáo phê bình, còn anh ấy lại nhận được lời khen của cô."
+        }
+      ]
+    },
+    {
+      "t": "只有……，才…… (chỉ có trong điều kiện… mới…)",
+      "structure": "S + 只有在 + Điều kiện cần + 下，才 + Kết quả",
+      "useVi": "Nhấn mạnh điều kiện duy nhất bắt buộc để đạt được hành động hay kết quả mong muốn.",
+      "timeLabel": "03:31",
+      "examples": [
+        {
+          "zh": "学生只有在这样放松的环境下，才敢想、敢说、敢做、敢怀疑，不容易害羞。",
+          "p": "Xuésheng zhǐyǒu zài zhèyàng fàngsōng de huánjìng xià, cái gǎn xiǎng, gǎn shuō, gǎn zuò, gǎn huáiyí, bù róngyì hàixiū.",
+          "en": "Only in such a relaxed environment dare students think, speak, act and question without feeling shy.",
+          "vi": "Học sinh chỉ khi ở trong môi trường thoải mái như vậy mới dám nghĩ, dám nói, dám làm, dám đặt nghi vấn và không dễ ngại ngùng."
+        }
+      ]
+    },
+    {
+      "t": "向……表示祝贺 (gửi lời chúc mừng tới…)",
+      "structure": "S + 代表 + Tập thể + 向 + Đối tượng + 表示 + 祝贺 / 感谢 / 欢迎",
+      "useVi": "Mẫu câu trang trọng dùng trong phát biểu, lễ tốt nghiệp hoặc sự kiện để thay mặt bày tỏ lời chúc mừng/cảm ơn.",
+      "timeLabel": "07:00",
+      "examples": [
+        {
+          "zh": "我代表学校向同学们表示祝贺！",
+          "p": "Wǒ dàibiǎo xuéxiào xiàng tóngxuémen biǎoshì zhùhè!",
+          "en": "On behalf of the university, I extend my congratulations to all students!",
+          "vi": "Tôi thay mặt nhà trường gửi lời chúc mừng tới các em học sinh!"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41005-67)",
+      "timeLabel": "01:40",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "在教育孩子时，我们应该少批评、多鼓励。孩子在受到表扬时，往往会对自己更有信心，性格也会更活泼，对学习的兴趣也会更大，成绩当然会提高。",
+          "p": "Zài jiàoyù háizi shí, wǒmen yīnggāi shǎo pīpíng, duō gǔlì. Háizi zài shòudào biǎoyáng shí, wǎngwǎng huì duì zìjǐ gèng yǒu xìnxīn, xìnggé yě huì gèng huópō, duì xuéxí de xìngqù yě huì gèng dà, chéngjì dāngrán huì tígāo.",
+          "vi": "Khi giáo dục con trẻ, chúng ta nên ít phê bình, nhiều động viên. Khi được khen ngợi trẻ thường tự tin hơn, tính cách hoạt bát hơn, hứng thú học tập cao hơn và thành tích đương nhiên tiến bộ."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41004-70)",
+      "timeLabel": "03:31",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "小组讨论教学，不仅让学生学到了知识，更重要的是提供了一种愉快的学习环境。学生只有在这样放松的环境下，才敢想、敢说、敢做、敢怀疑，不容易害羞。",
+          "p": "Xiǎozǔ tǎolùn jiàoxué, bùjǐn ràng xuésheng xuédàole zhīshi, gèng zhòngyào de shì tígōngle yì zhǒng yúkuài de xuéxí huánjìng. Xuésheng zhǐyǒu zài zhèyàng fàngsōng de huánjìng xià, cái gǎn xiǎng, gǎn shuō, gǎn zuò, gǎn huáiyí, bù róngyì hàixiū.",
+          "vi": "Giảng dạy theo nhóm thảo luận không chỉ giúp học sinh tiếp thu kiến thức mà quan trọng hơn còn mang lại môi trường học tập vui vẻ. Chỉ trong môi trường thoải mái như vậy học sinh mới dám nghĩ, dám nói, dám làm, dám nghi vấn và không ngại ngùng."
+        }
+      ]
+    },
+    {
+      "title": "听力短文 (Listening)",
+      "timeLabel": "07:15",
+      "lines": [
+        {
+          "speaker": "听力",
+          "zh": "今天，你们终于完成了大学四年的学习任务，马上就要开始新的生活了。我代表学校向同学们表示祝贺！祝你们在今后取得更大的成绩，也希望你们以后有时间多回学校来看看。",
+          "p": "Jīntiān, nǐmen zhōngyú wánchéngle dàxué sì nián de xuéxí rènwu, mǎshàng jiùyào kāishǐ xīn de shēnghuó le. Wǒ dàibiǎo xuéxiào xiàng tóngxuémen biǎoshì zhùhè! Zhù nǐmen zài jīnhòu qǔdé gèng dà de chéngjì, yě xīwàng nǐmen yǐhòu yǒu shíjiān duō huí xuéxiào lái kànkan.",
+          "vi": "Hôm nay các em cuối cùng đã hoàn thành nhiệm vụ học tập 4 năm đại học và sắp bước sang cuộc sống mới. Tôi thay mặt nhà trường chúc mừng các em! Chúc các em đạt nhiều thành tích lớn hơn nữa và mong các em sau này có thời gian thường xuyên về thăm trường."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (02:44): 应该怎样教育孩子？→ B. 要多鼓励 (Cần khích lệ nhiều hơn).",
+    "Câu hỏi Nghe hiểu (08:19): ① 说话人最可能是谁？→ B. 校长 (Hiệu trưởng); ② 这段话最可能是在什么时候说的？→ C. 毕业 (Lễ tốt nghiệp)."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 10,
+  "moduleTitle": "考试指导 二 阅读考试指导篇（一）",
+  "itemId": "jmUQi",
+  "lessonTitle": "第7课 阅读一考点与难点（二） (Đọc Phần 1 — Tìm câu sai 病句 2: 9 dạng lỗi dùng sai từ loại & mâu thuẫn ngữ nghĩa)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/jmUQi/kao-shi-zhi-dao-di-7ke",
+  "durationSec": 495,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "奠基人", "p": "diànjīrén", "mEn": "n. founder; pioneer (夏王朝的奠基人)", "mVi": "người đặt nền móng, người khai sáng" },
+    { "w": "盈利", "p": "yínglì", "mEn": "v./n. profit; to make a profit (第四季度盈利达18.6亿元)", "mVi": "lợi nhuận, thu lãi" },
+    { "w": "预期", "p": "yùqī", "mEn": "v./n. expectation; to anticipate (完全超出了此前的预期)", "mVi": "kỳ vọng, dự kiến" },
+    { "w": "匮乏", "p": "kuìfá", "mEn": "adj./v. scarce; lacking (自然资源匮乏)", "mVi": "khan hiếm, thiếu thốn" },
+    { "w": "迅猛", "p": "xùnměng", "mEn": "adj. swift and vigorous; rapid (互联网技术的迅猛发展)", "mVi": "nhanh chóng, vũ bão" },
+    { "w": "以致", "p": "yǐzhì", "mEn": "conj. so that; as a result (usually negative outcome — contrast 以便)", "mVi": "đến nỗi, dẫn đến (hậu quả xấu)" },
+    { "w": "以便", "p": "yǐbiàn", "mEn": "conj. so that; in order that (purpose — 以便您能及时收到商品)", "mVi": "để (tiện cho mục đích tốt)" },
+    { "w": "出于", "p": "chūyú", "mEn": "prep. out of (a motive/feeling) — contrast 由于 (due to an objective cause)", "mVi": "xuất phát từ (động cơ/tình cảm)" },
+    { "w": "有的放矢", "p": "yǒudì fàngshǐ", "mEn": "idiom. shoot with a target in mind; have a clear aim", "mVi": "nhắm đúng đích mà bắn, học có trọng tâm" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc Phần 1 — 9 lỗi dùng sai nghĩa & chức năng từ loại (词的意义和用法) hay gặp nhất ở HSK 6",
+      "structure": "① 处所名词错用: × 从父母得到 → √ 从父母那里得到 (从 + nơi chốn) · ② 动词冗余错用: × 是属于…故里 → √ 是…故里 (không ghép 是 + 属于) · ③ 名词错用: × 大禹最大的功能 → √ 贡献 (người không có 功能) · ④ 量词错用: × 一把镜子 → √ 一面镜子 · ⑤ 副词错用: × 十分超出了预期 → √ 完全超出 (十分 + tính từ / động từ tâm lý) · ⑥ 代词错用: × 该个国家 → √ 该国家 (该 + thẳng danh từ, bỏ lượng từ) · ⑦ 介词错用: × 出于技术发展 → √ 是由于 (出于 + động cơ chủ quan; 由于 + nguyên nhân khách quan) · ⑧ 连词错用: × 以致您及时收到 → √ 以便 (以致 = hậu quả xấu; 以便 = để tiện) · ⑨ 前后语义矛盾: × 我估计他一定不会来 → √ 我估计他可能不会来 / 我想他一定不会来",
+      "useVi": "HSK 6 có 5.000 từ nhưng có tới 2.500 từ mới tăng thêm riêng cấp 6 (六级新增词). Đề Đọc Phần 1 thường gài bẫy đúng vào điều kiện kết hợp của hư từ và từ loại (从+nơi chốn, 该+danh từ không lượng từ, 十分 không đi với động từ hành động như 超出, 出于 vs 由于, 以致 vs 以便) hoặc cặp từ mâu thuẫn độ chắc chắn (估计 vs 一定).",
+      "timeLabel": "07:07",
+      "examples": [
+        {
+          "zh": "【病例6–8 代词·介词·连词错用】× 该个国家 → √ 该国家；× 地球村能成为现实主要出于技术发展 → √ 主要是由于；× 请填写真实姓名，以致您能及时收到商品 → √ 以便。",
+          "p": "√ Gāi guójiā; √ zhǔyào shì yóuyú jìshù fāzhǎn; √ yǐbiàn nín néng jíshí shōudào shāngpǐn.",
+          "en": "Drop measure word after 该; replace 出于 with 是由于 for objective cause; replace 以致 with 以便 for positive purpose.",
+          "vi": "Sửa 3 lỗi hư từ kinh điển: '该国家' (bỏ 个), '是由于' (nguyên nhân khách quan), '以便' (mục đích tốt, không dùng 以致)."
+        },
+        {
+          "zh": "【病例9 语义前后矛盾】× 已经10点了，我估计他今天一定不会来参加会议了。→ √ 我估计他今天可能不会来…… / √ 我想他今天一定不会来……",
+          "p": "× Wǒ gūjì tā yídìng bú huì lái. → √ Wǒ gūjì tā kěnéng bú huì lái.",
+          "en": "'Estimate' (uncertain) clashes with 'definitely' (certain); harmonize to 估计…可能 or 想…一定.",
+          "vi": "'估计' (ước đoán) mâu thuẫn với '一定' (chắc chắn) → sửa thành '估计…可能' hoặc '想…一定'."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Chiến lược ôn tập (07:30): Tập trung ưu tiên 2.500 từ mới riêng HSK 6 (六级新增词), đặc biệt cách kết hợp của giới từ, liên từ, phó từ, đại từ và lượng từ để đạt hiệu quả '有的放矢'."
+  ]
+}

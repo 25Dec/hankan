@@ -1,0 +1,86 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 3,
+  "moduleTitle": "Time and weather",
+  "itemId": "aReV3",
+  "lessonTitle": "Lesson 1 现在几点？Xiànzài jǐ diǎn? What time is it?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/aReV3/lecture",
+  "durationSec": 361,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "现在", "p": "xiànzài", "mEn": "now", "mVi": "bây giờ, hiện tại" },
+    { "w": "几", "p": "jǐ", "mEn": "how many", "mVi": "mấy (hỏi số lượng nhỏ / giờ)" },
+    { "w": "点", "p": "diǎn", "mEn": "o'clock", "mVi": "giờ" },
+    { "w": "分", "p": "fēn", "mEn": "minute", "mVi": "phút" },
+    { "w": "吃饭", "p": "chīfàn", "mEn": "to have meal", "mVi": "ăn cơm" },
+    { "w": "吧", "p": "ba", "mEn": "modal particle (suggestion)", "mVi": "nhé, đi (trợ từ đề nghị)" },
+    { "w": "好的", "p": "hǎo de", "mEn": "Okay", "mVi": "được thôi, đồng ý" },
+    { "w": "中午", "p": "zhōngwǔ", "mEn": "lunch time, noon", "mVi": "buổi trưa" },
+    { "w": "晚上", "p": "wǎnshang", "mEn": "evening", "mVi": "buổi tối" },
+    { "w": "电视", "p": "diànshì", "mEn": "TV", "mVi": "ti vi" },
+    { "w": "睡觉", "p": "shuìjiào", "mEn": "to sleep", "mVi": "đi ngủ" },
+    { "w": "什么时候", "p": "shénme shíhou", "mEn": "when, what time", "mVi": "khi nào, lúc nào" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Hỏi số lượng với「几」(jǐ) và cách nói giờ phút với「点 / 分」",
+      "structure": "几 (jǐ) + Measure word + Noun | [Số] + 点 (diǎn) + [Số] + 分 (fēn)",
+      "useVi": "Dùng「几 + lượng từ」để hỏi số lượng ít (<10) và「点 + 分」để nói giờ, phút.",
+      "examples": [
+        { "zh": "几个人", "p": "jǐ gè rén", "en": "how many people", "vi": "mấy người" },
+        { "zh": "几只猫", "p": "jǐ zhī māo", "en": "how many cats", "vi": "mấy con mèo" },
+        { "zh": "五点十分", "p": "wǔ diǎn shí fēn", "en": "5:10", "vi": "5 giờ 10 phút" },
+        { "zh": "一点二十五分", "p": "yì diǎn èrshíwǔ fēn", "en": "1:25", "vi": "1 giờ 25 phút" }
+      ],
+      "timeLabel": "01:08"
+    },
+    {
+      "t": "Câu đề nghị với trợ từ「吧」(ba) và cách đáp「好的」",
+      "structure": "Clause + 吧 (ba)! — 好的 (hǎo de).",
+      "useVi": "Thêm「吧」vào cuối câu để đưa ra lời đề nghị hoặc rủ rê nhẹ nhàng; đáp lại đồng ý bằng「好的」.",
+      "examples": [
+        { "zh": "我们吃饭吧！— 好的。", "p": "Wǒmen chīfàn ba! — Hǎo de.", "en": "Let's have dinner! — Okay.", "vi": "Chúng ta ăn cơm nhé! — Được thôi." },
+        { "zh": "你说汉语吧！— 好的。", "p": "Nǐ shuō hànyǔ ba! — Hǎo de.", "en": "Speak Chinese please! — Okay.", "vi": "Bạn nói tiếng Hán đi! — Được thôi." }
+      ],
+      "timeLabel": "01:56"
+    },
+    {
+      "t": "Hỏi thời gian với「什么时候」(shénme shíhou)",
+      "structure": "Subj. + 什么时候 (shénme shíhou) + Predicate?",
+      "useVi": "Trạng ngữ nghi vấn「什么时候」(khi nào) luôn đặt TRƯỚC động từ vị ngữ.",
+      "examples": [
+        { "zh": "你什么时候吃饭？", "p": "Nǐ shénme shíhou chīfàn?", "en": "When do you eat?", "vi": "Khi nào bạn ăn cơm?" },
+        { "zh": "你什么时候看电视？", "p": "Nǐ shénme shíhou kàn diànshì?", "en": "When do you watch TV?", "vi": "Khi nào bạn xem ti vi?" }
+      ],
+      "timeLabel": "03:48"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue 1",
+      "timeLabel": "05:08",
+      "lines": [
+        { "speaker": "A", "zh": "小月，现在几点了？", "p": "Xiǎoyuè, xiànzài jǐ diǎn le?", "en": "Xiaoyue, what time is it now?", "vi": "Tiểu Nguyệt, bây giờ mấy giờ rồi?" },
+        { "speaker": "B", "zh": "七点二十分。", "p": "Qī diǎn èrshí fēn.", "en": "7:20.", "vi": "7 giờ 20 phút." },
+        { "speaker": "A", "zh": "我们现在吃饭吧？", "p": "Wǒmen xiànzài chīfàn ba?", "en": "Let's eat now, shall we?", "vi": "Bây giờ chúng ta ăn cơm nhé?" },
+        { "speaker": "B", "zh": "好的。", "p": "Hǎo de.", "en": "Okay.", "vi": "Được thôi." },
+        { "speaker": "A", "zh": "李明，你中午几点吃饭？", "p": "Lǐ Míng, nǐ zhōngwǔ jǐ diǎn chīfàn?", "en": "Li Ming, what time do you have lunch?", "vi": "Lý Minh, buổi trưa mấy giờ bạn ăn cơm?" },
+        { "speaker": "B", "zh": "十二点。", "p": "Shí'èr diǎn.", "en": "12 o'clock.", "vi": "12 giờ." }
+      ]
+    },
+    {
+      "title": "Dialogue 2",
+      "timeLabel": "05:39",
+      "lines": [
+        { "speaker": "A", "zh": "李明，你几点看电视？", "p": "Lǐ Míng, nǐ jǐ diǎn kàn diànshì?", "en": "Li Ming, what time do you watch TV?", "vi": "Lý Minh, mấy giờ bạn xem ti vi?" },
+        { "speaker": "B", "zh": "我九点看电视。", "p": "Wǒ jiǔ diǎn kàn diànshì.", "en": "I watch TV at 9 o'clock.", "vi": "Tôi xem ti vi lúc 9 giờ." },
+        { "speaker": "A", "zh": "你什么时候睡觉？", "p": "Nǐ shénme shíhou shuìjiào?", "en": "When do you go to sleep?", "vi": "Khi nào bạn đi ngủ?" },
+        { "speaker": "B", "zh": "十一点四十五分。", "p": "Shíyī diǎn sìshíwǔ fēn.", "en": "11:45.", "vi": "11 giờ 45 phút." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Bài tập nghe hiểu lịch sinh hoạt của Lý Minh (04:36): Ăn trưa (中午吃饭): 12:00 | Xem ti vi (看电视): 21:00 (9:00 PM) | Đi ngủ (睡觉): 23:45 (11:45 PM)."
+  ]
+}

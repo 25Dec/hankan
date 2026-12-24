@@ -1,0 +1,52 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 7,
+  "moduleTitle": "汉语知识与技能  七  阅读理解篇（二）",
+  "itemId": "nxWtb",
+  "lessonTitle": "第34课 科普知识 (Đọc hiểu P3 Q71–75 điền câu: Âm thanh trên Mặt Trăng & Khóa cặp liên từ)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/nxWtb/zhi-shi-yu-ji-neng-di-34ke",
+  "durationSec": 994,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "沐浴", "p": "mùyù", "mEn": "v. to bathe; to be immersed in (沐浴在太阳风之中)", "mVi": "tắm mình trong (ánh nắng / gió Mặt Trời)" },
+    { "w": "辐射", "p": "fúshè", "mEn": "v./n. to radiate; radiation", "mVi": "bức xạ, phát xạ" },
+    { "w": "台风", "p": "táifēng", "mEn": "n. typhoon", "mVi": "bão lớn, cuồng phong" },
+    { "w": "撞击", "p": "zhuàngjī", "mEn": "v. to strike; to collide with; to impact", "mVi": "va đập mạnh, đâm vào" },
+    { "w": "宇航服", "p": "yǔhángfú", "mEn": "n. spacesuit", "mVi": "bộ đồ phi hành gia" },
+    { "w": "固体", "p": "gùtǐ", "mEn": "n. solid; solid body", "mVi": "chất rắn" },
+    { "w": "液体", "p": "yètǐ", "mEn": "n. liquid", "mVi": "chất lỏng" },
+    { "w": "本身", "p": "běnshēn", "mEn": "pron. itself; in itself", "mVi": "bản thân (sự vật đó)" },
+    { "w": "密度", "p": "mìdù", "mEn": "n. density (空气密度 / 人口密度)", "mVi": "mật độ" },
+    { "w": "稀薄", "p": "xībó", "mEn": "adj. thin; rarefied (空气稀薄 / 密度稀薄)", "mVi": "loãng (không khí loãng)" },
+    { "w": "寂静", "p": "jìjìng", "mEn": "adj. quiet; still; silent", "mVi": "tĩnh lặng, yên ắng" },
+    { "w": "波动", "p": "bōdòng", "mEn": "n./v. fluctuation; wave; undulation (引起波动)", "mVi": "dao động, sóng lan truyền" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc hiểu Phần 3 (Q71–75 bài Khoa học phổ thông): 5 bước khóa câu bằng cặp liên từ & từ lặp chỉ định",
+      "structure": "71→C (…因为没有空气无法传播声音 → giải thích '月球是个非常寂静的地方') | 72→D (其实，[72] 那声音像是风雨声 → hồi chỉ '声音') | 73→A (虽然…，但它的速度很快 → cặp 虽然…但…) | 74→E (不仅通过空气传递，固体、液体同样可以 → cặp 不仅…同样可以) | 75→B (引起波动 → hồi chỉ '这种波动')",
+      "useVi": "Bài khoa học phổ thông thường giới thiệu kiến thức trái với trực giác thông thường ('nghe được âm thanh trên Mặt Trăng dù không có không khí') nên KHÔNG được đoán theo kiến thức đời thường. Với Đọc P3 điền 5 câu, đọc trước 5 phương án A–E để khoanh ngay liên từ (虽然 / 不仅) và danh từ cốt lõi (波动 / 声音 / 寂静), rồi ghép vào đúng móc nối văn bản.",
+      "timeLabel": "15:17",
+      "examples": [
+        {
+          "zh": "【73→A】虽然太阳风的密度十分稀薄，但它的速度很快……【74→E】要知道，声音并不仅通过空气传递，固体、液体同样可以。",
+          "p": "Suīrán tàiyángfēng de mìdù shífēn xībó, dàn tā de sùdù hěn kuài... Shēngyīn bìng bù jǐn tōngguò kōngqì chuándì, gùtǐ, yètǐ tóngyàng kěyǐ.",
+          "en": "Paired markers '虽然…但' (73-A) and '不仅…同样可以' (74-E) lock the exact sentence slots.",
+          "vi": "Cặp '虽然…但' khóa chặt 73-A; cặp tăng tiến '并不仅通过空气…固体、液体同样可以' khóa chặt 74-E."
+        },
+        {
+          "zh": "【75→B】带电的粒子流会在太阳风内引起波动，这种波动也会通过太阳风本身传递到耳中。",
+          "p": "Dàidiàn de lìzǐliú huì zài tàiyángfēng nèi yǐnqǐ bōdòng, zhè zhǒng bōdòng yě huì tōngguò tàiyángfēng běnshēn chuándì dào ěr zhōng.",
+          "en": "Demonstrative '这种波动' immediately refers back to '引起波动' in 75-B.",
+          "vi": "Cụm hồi chỉ '这种波动' (dao động này) phía sau buộc chỗ trống 75 phải nhắc tới '波动' → chọn B."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Khung 4 đoạn bài Khoa học phổ thông Mặt Trăng (slide 15:17): ① 月球上真的听不到声音吗？(71-C) → ② 可以的，但为什么呢？(72-D) → ③ 穿宇航服能听到的原理 (73-A, 74-E) → ④ 不穿宇航服也能听到的原理 (75-B).",
+    "Chủ đề mở rộng Khoa học phổ thông (slide 15:41): 地球重力 · 外星球上的雨 · 食物发酵原理 · 屋子里下雪的原理."
+  ]
+}

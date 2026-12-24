@@ -1,0 +1,59 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 11,
+  "moduleTitle": "考试指导·三 阅读考试指导&写作考试指导篇",
+  "itemId": "uuU4E",
+  "lessonTitle": "考试指导第13课 阅读二、三其他答题技巧 (Đọc P2–3: Danh từ riêng, 4 nhóm từ tín hiệu & Bẫy lặp từ)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/uuU4E/kao-shi-zhi-dao-di-13ke",
+  "durationSec": 727,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "专有名词", "p": "zhuānyǒu míngcí", "mEn": "n. proper noun", "mVi": "danh từ riêng (địa danh, nhân danh, triều đại...)" },
+    { "w": "朝代", "p": "cháodài", "mEn": "n. dynasty (唐朝, 汉朝, 清朝)", "mVi": "triều đại" },
+    { "w": "京剧", "p": "Jīngjù", "mEn": "n. Peking opera", "mVi": "Kinh kịch" },
+    { "w": "二胡", "p": "èrhú", "mEn": "n. erhu (two-stringed Chinese fiddle)", "mVi": "đàn nhị (nhị hồ)" },
+    { "w": "禁止", "p": "jìnzhǐ", "mEn": "v. to prohibit; to forbid; to ban", "mVi": "cấm, nghiêm cấm" },
+    { "w": "拒绝", "p": "jùjué", "mEn": "v. to refuse; to reject", "mVi": "từ chối" },
+    { "w": "怀疑", "p": "huáiyí", "mEn": "v./n. to doubt; to suspect", "mVi": "nghi ngờ" },
+    { "w": "宁愿", "p": "nìngyuàn", "mEn": "adv. would rather; prefer to", "mVi": "thà rằng, thà" },
+    { "w": "准确", "p": "zhǔnquè", "mEn": "adj. accurate; exact (准确地说)", "mVi": "chính xác (nói chính xác thì)" },
+    { "w": "积极向上", "p": "jījí xiàngshàng", "mEn": "phr. positive and uplifting", "mVi": "tích cực, hướng thượng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc hiểu Phần 2 & 3: 4 nhóm từ tín hiệu quan trọng (注意特殊词语)",
+      "structure": "① 关联词语 (但是/反而/而且/不过/原来/所以/为了/仍然) | ② 否定词 (不/没/别/不一定/禁止/拒绝/怀疑) | ③ 比较与选择 (比/不比/没有/与其…不如…/宁愿) | ④ 真实事实词 (实际上/事实上/其实/准确地说)",
+      "useVi": "Khi đọc lướt bài dài HSK 5, khoanh tròn 4 nhóm từ tín hiệu: ① thông tin cốt lõi nằm ngay sau liên từ chuyển ngoặt/kết quả; ② chú ý từ mang nghĩa phủ định ngầm (禁止/拒绝/怀疑) để tránh chọn ngược nghĩa; ③ xác định đúng đối tượng được ưu tiên trong câu so sánh/lựa chọn (与其A不如B / 宁愿); ④ sau 实际上/事实上/其实/准确地说 gần như chắc chắn là ý thật/chủ đề của tác giả.",
+      "timeLabel": "04:17",
+      "examples": [
+        {
+          "zh": "【真实事实词】实际上 / 事实上 / 其实 / 准确地说…… → Thông tin thật & trọng tâm tác giả muốn khẳng định nằm ngay vế sau.",
+          "p": "Shíjì shàng / Shìshí shàng / Qíshí / Zhǔnquè de shuō...",
+          "en": "Signal words introducing the true situation or thesis statement.",
+          "vi": "Các cụm dẫn nhập sự thật ('thực tế là', 'kỳ thực', 'nói chính xác là') đánh dấu câu chủ đề."
+        }
+      ]
+    },
+    {
+      "t": "Đọc hiểu Phần 2 & 3: Quy tắc Đồng nghĩa chuyển cách nói (同义词语) & Bẫy lặp từ",
+      "structure": "Đáp án đúng = 同一个意思，不同的说法 (难于保存 ↔ 不易保存) | Cảnh giác bẫy = gom nguyên từ trong bài nhưng ghép sai quan hệ (酸樱桃 + 价格 + 甜樱桃 + 高)",
+      "useVi": "Phương án đúng ở HSK 5 thường diễn đạt lại ý gốc bằng từ đồng nghĩa hoặc cấu trúc khác (paraphrase). Ngược lại, phương án lặp nguyên xi nhiều từ trong bài nhưng tráo chủ ngữ/quan hệ so sánh (胡乱组合) rất thường là đáp án nhiễu.",
+      "timeLabel": "06:42",
+      "examples": [
+        {
+          "zh": "原文：新鲜的樱桃【难于保存】 → 正确选项 A：樱桃【不易保存】（同义改写）| 错误选项 D：酸樱桃的价格比甜樱桃高（原词胡乱组合）",
+          "p": "Nányú bǎocún = bù yì bǎocún (đáp án đúng paraphrase); D lặp nguyên từ nhưng sai quan hệ.",
+          "en": "Correct answer paraphrases '难于保存' as '不易保存'; trap option D remixes original words wrongly.",
+          "vi": "Đáp án đúng thay '难于' bằng '不易'; đáp án nhiễu D dùng toàn từ có trong bài nhưng ghép sai đối tượng."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Kiến thức nền Trung Quốc giúp đọc nhanh hơn (slide 02:11): Lịch sử (唐朝/汉朝/清朝), Địa lý (tỉnh/thành phố), Văn hóa (京剧/二胡) — đề không khảo sát kiến thức lịch sử nhưng nhận mặt sẽ tiết kiệm thời gian.",
+    "7 loại danh từ riêng KHÔNG cần dừng lại đoán nghĩa (slide 02:48): ① 科学名词, ② 动植物名, ③ 地名, ④ 人名, ⑤ 物品名, ⑥ 书名, ⑦ 朝代名.",
+    "3 đặc điểm nguồn bài Đọc P2–3 (slide 10:17): ① bài báo/tạp chí/sách thật được biên tập; ② không lấy từ giáo trình Hán ngữ/đề cũ/văn học/chuyên ngành sâu; ③ chủ đề tích cực hướng thiện (积极向上)."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Introduction of HSK Level 3 and Test Strategies",
+  "itemId": "D5IJt",
+  "lessonTitle": "第四课 阅读第一和第二部分 Reading I and Reading II",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/D5IJt/yue-du-yue-du-di-41ti-di-60ti",
+  "durationSec": 587,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "刻", "p": "kè", "mEn": "a quarter (15 minutes)", "mVi": "khắc (15 phút: 三点一刻 = 3:15)" },
+    { "w": "双", "p": "shuāng", "mEn": "a pair of (measure word)", "mVi": "đôi (lượng từ: 这双鞋)" },
+    { "w": "音乐", "p": "yīnyuè", "mEn": "music", "mVi": "âm nhạc" },
+    { "w": "其他", "p": "qítā", "mEn": "other; else", "mVi": "khác, những cái khác" },
+    { "w": "干净", "p": "gānjìng", "mEn": "clean", "mVi": "sạch sẽ" },
+    { "w": "明白", "p": "míngbai", "mEn": "to understand; clear", "mVi": "hiểu rõ, rõ ràng" },
+    { "w": "角", "p": "jiǎo", "mEn": "jiao (0.1 yuan)", "mVi": "hào (đơn vị tiền tệ: 两角五分)" },
+    { "w": "被", "p": "bèi", "mEn": "passive marker (by)", "mVi": "bị, được (câu bị động)" },
+    { "w": "办法", "p": "bànfǎ", "mEn": "method; way", "mVi": "biện pháp, cách" },
+    { "w": "甜", "p": "tián", "mEn": "sweet", "mVi": "ngọt" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Đọc Phần 1 & 2 (Câu 41–60 Ghép câu & Điền từ): Bắt đầu từ lượng từ & quan hệ ngữ nghĩa",
+      "structure": "1. Start from measure words (刻、双、角) → 2. Xác định từ loại chỗ trống (v./adj./n./prep. 被) → 3. Đối chiếu ngữ nghĩa liên kết (甜 ↔ 放糖, 唱歌 ↔ 音乐, 听 ↔ 明白)",
+      "useVi": "Đọc Phần 1 (Câu 41–50, 10 phút) ghép 2 vế hội thoại dựa vào từ khóa liên kết (礼物 ↔ 生日快乐; 字典 ↔ 遇到不会的词; 饿 ↔ 先吃个苹果). Đọc Phần 2 (Câu 51–60, 10 phút) ưu tiên loại nhanh các ô có lượng từ cố định (三点一[刻], 这[双]鞋, 便宜两[角]五分) và cấu trúc ngữ pháp đặc thù (肉[被]那只黄猫吃了).",
+      "examples": [
+        { "zh": "现在是三点一（刻），别担心，我们不会迟到。/ 我特别想买这（双）鞋，问题是我的脚太大。", "p": "Xiànzài shì sān diǎn yí (kè), bié dānxīn, wǒmen bú huì chídào. / Wǒ tèbié xiǎng mǎi zhè (shuāng) xié.", "en": "It's 3:15 now, don't worry, we won't be late. / I really want to buy this pair of shoes.", "vi": "Bây giờ là 3 giờ 15, đừng lo, chúng ta sẽ không trễ đâu. / Tôi rất muốn mua đôi giày này." },
+        { "zh": "盘子里的肉（被）那只黄猫吃了。/ 菜有点儿（甜），但很好吃。— 我妈妈是上海人，她做菜喜欢放糖。", "p": "Pánzi lǐ de ròu (bèi) nà zhī huángmāo chī le. / Cài yǒudiǎnr (tián), dàn hěn hǎochī.", "en": "The meat on the plate was eaten by that yellow cat. / The dish is a bit sweet, because Mom likes adding sugar.", "vi": "Thịt trên đĩa bị con mèo vàng đó ăn mất rồi. / Món ăn hơi ngọt nhưng rất ngon vì mẹ thích cho đường." }
+      ],
+      "timeLabel": "09:07"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Sample Paper Reading I (Câu 41–45) — Ghép câu đối đáp",
+      "timeLabel": "01:24",
+      "lines": [
+        { "speaker": "41", "zh": "生日快乐！这是我给你买的礼物，喜欢不喜欢？ → C 我还以为你忘了呢，你真好！", "p": "Shēngrì kuàilè! Zhè shì wǒ gěi nǐ mǎi de lǐwù... → C Wǒ hái yǐwéi nǐ wàng le ne, nǐ zhēn hǎo!", "en": "Happy birthday! Here's a gift. -> C I thought you forgot, you're so sweet!", "vi": "Chúc mừng sinh nhật! Đây là quà mình mua cho bạn → C Mình còn tưởng bạn quên rồi cơ, bạn tốt quá!" },
+        { "speaker": "42", "zh": "天阴了，我怕一会儿要下雨，明天吧？ → D 决定了没？去还是不去？", "p": "Tiān yīn le, wǒ pà yíhuìr yào xiàyǔ, míngtiān ba? → D Juédìng le méi? Qù háishì bú qù?", "en": "It's overcast, afraid it'll rain soon, how about tomorrow? -> D Decided yet? Going or not?", "vi": "Trời âm u rồi, sợ lát nữa mưa, để ngày mai nhé? → D Quyết định chưa? Đi hay không đi?" },
+        { "speaker": "43", "zh": "现在去看字典吧，字典里有。 → B 做作业遇到不会的词语时，你用铅笔在旁边记一下。", "p": "Xiànzài qù kàn zìdiǎn ba, zìdiǎn lǐ yǒu. → B Zuò zuòyè yùdào bú huì de cíyǔ shí, nǐ yòng qiānbǐ zài pángbiān jì yíxià.", "en": "Look it up in the dictionary now. -> B When encountering unknown words in homework, mark them with a pencil.", "vi": "Giờ đi tra từ điển đi, trong từ điển có đấy → B Lúc làm bài gặp từ không biết hãy lấy bút chì ghi lại bên cạnh." },
+        { "speaker": "44", "zh": "你的游泳水平最近提高很快啊。 → A 爷爷教了我很多次。", "p": "Nǐ de yóuyǒng shuǐpíng zuìjìn tígāo hěn kuài a. → A Yéye jiāo le wǒ hěn duō cì.", "en": "Your swimming improved fast lately. -> A Grandpa taught me many times.", "vi": "Trình độ bơi của bạn dạo này tiến bộ nhanh quá → A Ông nội đã dạy mình rất nhiều lần." },
+        { "speaker": "45", "zh": "我饿了，冰箱里有什么吃的吗？ → F 你先吃个苹果吧，我去给你做面条儿。", "p": "Wǒ è le, bīngxiāng lǐ yǒu shénme chī de ma? → F Nǐ xiān chī ge píngguǒ ba, wǒ qù gěi nǐ zuò miàntiáor.", "en": "I'm hungry, anything to eat in the fridge? -> F Eat an apple first, I'll make noodles for you.", "vi": "Mình đói rồi, tủ lạnh có gì ăn không? → F Bạn ăn tạm quả táo đi, mình đi nấu mì cho." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Đáp án Đọc Phần 2 (Câu 51–55): 51-D (除了数学，弟弟的其他成绩都不错), 52-B (这双鞋), 53-F (洗过了，是干净的), 54-A (三点一刻), 55-C (音乐老师).",
+    "Đáp án Đọc Phần 2 (Câu 56–60): 56-E (正在想办法), 57-A (听明白了吗), 58-C (肉被那只黄猫吃了), 59-F (菜有点儿甜), 60-B (便宜两角五分)."
+  ]
+}

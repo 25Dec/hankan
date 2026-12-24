@@ -1,0 +1,71 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 3,
+  "moduleTitle": "Time and weather",
+  "itemId": "AKqKW",
+  "lessonTitle": "Lesson 4 我在上海 Wǒ zài Shànɡhǎi I am in Shanghai",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/AKqKW/lecture",
+  "durationSec": 461,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "来", "p": "lái", "mEn": "come", "mVi": "đến, tới" },
+    { "w": "多", "p": "duō", "mEn": "many, a lot", "mVi": "nhiều" },
+    { "w": "车", "p": "chē", "mEn": "vehicle, car", "mVi": "xe, ô tô" },
+    { "w": "这里", "p": "zhèlǐ", "mEn": "here", "mVi": "ở đây" },
+    { "w": "工作", "p": "gōngzuò", "mEn": "to work, job", "mVi": "làm việc, công việc" },
+    { "w": "……的时候", "p": "...... de shíhou", "mEn": "when", "mVi": "lúc..., khi..." },
+    { "w": "上海", "p": "Shànghǎi", "mEn": "Shanghai", "mVi": "Thượng Hải" },
+    { "w": "那里", "p": "nàlǐ", "mEn": "there", "mVi": "ở đó, đằng kia" },
+    { "w": "风景", "p": "fēngjǐng", "mEn": "scenery", "mVi": "phong cảnh" },
+    { "w": "什么时候", "p": "shénme shíhou", "mEn": "when", "mVi": "khi nào, bao giờ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Mệnh đề chỉ thời điểm: Subj. + Verb/Adj. + 的时候 (de shíhou)",
+      "structure": "Subj. + Verb / Adj. + 的时候 (de shíhou), Subj. + Verb + Obj.",
+      "useVi": "Đặt「的时候」sau hành động hoặc tính từ để diễn tả thời điểm \"khi / lúc ...\".",
+      "examples": [
+        { "zh": "昨天你打电话的时候，我不在家。", "p": "Zuótiān nǐ dǎ diànhuà de shíhou, wǒ bú zài jiā.", "en": "When you called me yesterday, I was not home.", "vi": "Hôm qua lúc bạn gọi điện thoại, tôi không ở nhà." },
+        { "zh": "中午吃饭的时候，我哥哥来了。", "p": "Zhōngwǔ chīfàn de shíhou, wǒ gēge lái le.", "en": "At lunchtime, my older brother came.", "vi": "Buổi trưa lúc ăn cơm, anh trai tôi đã tới." },
+        { "zh": "我去工作的时候，认识了很多朋友。", "p": "Wǒ qù gōngzuò de shíhou, rènshi le hěn duō péngyou.", "en": "When I went to work, I made many friends.", "vi": "Khi tôi đi làm, tôi đã quen được rất nhiều bạn bè." }
+      ],
+      "timeLabel": "01:55"
+    },
+    {
+      "t": "Câu vị ngữ tính từ (khẳng định & phủ định)",
+      "structure": "Subject + adverb of degree + adjective | Subject + 不 (bù) + adjective",
+      "useVi": "Khẳng định dùng phó từ mức độ trước tính từ (很大, 很好); phủ định đặt「不」trực tiếp trước tính từ (不热, 不冷不热).",
+      "examples": [
+        { "zh": "上海很大。", "p": "Shànghǎi hěn dà.", "en": "Shanghai is very big.", "vi": "Thượng Hải rất lớn." },
+        { "zh": "天气不热。", "p": "Tiānqì bú rè.", "en": "The weather is not hot.", "vi": "Thời tiết không nóng." }
+      ],
+      "timeLabel": "04:52"
+    },
+    {
+      "t": "Câu vị ngữ chủ vị: Subject + [Subject + Predicate]",
+      "structure": "Subject of the Sentence + Predicate of the Sentence (Subject + Predicate)",
+      "useVi": "Chủ ngữ lớn nêu chủ đề/địa điểm (这里, 那里, 上海), phía sau là một cụm chủ-vị nhỏ làm vị ngữ mô tả đặc điểm của chủ đề đó (人多, 车多, 天气很热).",
+      "examples": [
+        { "zh": "这里天气很热。", "p": "Zhèlǐ tiānqì hěn rè.", "en": "The weather here is very hot.", "vi": "Thời tiết ở đây rất nóng." },
+        { "zh": "那里风景很漂亮。", "p": "Nàlǐ fēngjǐng hěn piàoliang.", "en": "The scenery there is very pretty.", "vi": "Phong cảnh ở đó rất đẹp." }
+      ],
+      "timeLabel": "05:55"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Postcard / Text (大星 gửi 小美)",
+      "timeLabel": "04:04",
+      "lines": [
+        { "speaker": "大星", "zh": "小美：我来上海五个月了。上海很大，人多，车多，也很漂亮。", "p": "Xiǎoměi: Wǒ lái Shànghǎi wǔ gè yuè le. Shànghǎi hěn dà, rén duō, chē duō, yě hěn piàoliang.", "en": "Xiaomei: I have been in Shanghai for 5 months. Shanghai is very big, with lots of people and cars but also beautiful.", "vi": "Tiểu Mỹ: Mình đến Thượng Hải 5 tháng rồi. Thượng Hải rất rộng, đông người, nhiều xe nhưng cũng rất đẹp." },
+        { "speaker": "大星", "zh": "现在上海的天气很好，不冷不热。我去工作的时候，认识了很多朋友。", "p": "Xiànzài Shànghǎi de tiānqì hěn hǎo, bù lěng bú rè. Wǒ qù gōngzuò de shíhou, rènshi le hěn duō péngyou.", "en": "Now the weather here is really good, neither cold nor hot. When I went to work, I made many friends.", "vi": "Bây giờ thời tiết Thượng Hải rất đẹp, không lạnh không nóng. Khi đi làm, mình đã quen rất nhiều bạn." },
+        { "speaker": "大星", "zh": "你什么时候来上海？—— 大星 (2016年3月25日)", "p": "Nǐ shénme shíhou lái Shànghǎi? — Dàxīng (èr líng yī liù nián sān yuè èrshíwǔ rì)", "en": "When will you come to Shanghai? — Daxing (March 25, 2016)", "vi": "Khi nào bạn đến Thượng Hải? — Đại Tinh (25/03/2016)" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Tóm tắt Thượng Hải (03:16): Size (很大), People (人多), Cars (车多), Scenery (很漂亮), Weather (很好, 不冷不热).",
+    "Questions (06:59): 1. How long has Daxing been in Shanghai? (5 months) | 2. Has he got any friends? (Yes, many) | 3. When did he get to know them? (When he went to work) | 4. Date of postcard? (2016年3月25日)."
+  ]
+}

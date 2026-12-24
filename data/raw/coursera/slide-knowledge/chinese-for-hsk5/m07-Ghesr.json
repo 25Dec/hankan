@@ -1,0 +1,85 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 7,
+  "moduleTitle": "汉语知识与技能·七 阅读理解篇（二）",
+  "itemId": "Ghesr",
+  "lessonTitle": "第33课 自然生物 (Đọc hiểu — Sinh vật tự nhiên: Cá heo Trường Giang & quả anh đào)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/Ghesr/zhi-shi-yu-ji-neng-di-33ke",
+  "durationSec": 828,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "唯一", "p": "wéiyī", "mEn": "adj. only; sole", "mVi": "duy nhất" },
+    { "w": "分布", "p": "fēnbù", "mEn": "v. to be distributed in", "mVi": "phân bố" },
+    { "w": "上游", "p": "shàngyóu", "mEn": "n. upper reaches (of a river)", "mVi": "thượng lưu (中下游 = trung và hạ lưu)" },
+    { "w": "生存", "p": "shēngcún", "mEn": "v. to survive; to exist", "mVi": "sinh tồn" },
+    { "w": "生态", "p": "shēngtài", "mEn": "n. ecology; ecological environment", "mVi": "sinh thái" },
+    { "w": "目前", "p": "mùqián", "mEn": "n. at present; currently", "mVi": "hiện nay, trước mắt" },
+    { "w": "刻不容缓", "p": "kè bù róng huǎn", "mEn": "idiom: urgent; brooks no delay", "mVi": "cấp bách không thể chậm trễ" },
+    { "w": "保存", "p": "bǎocún", "mEn": "v. to preserve; to store", "mVi": "bảo quản, lưu giữ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc bài thuyết minh Sinh vật: 分布于……, 仅存/仅剩, 前者……而后者则……, 难于……因而……",
+      "structure": "主要分布于 + Địa điểm | 被称作“……” (phép ví von, không hiểu nghĩa đen!) | 前者主要用于……，而后者则…… | 难于 + V (= 不容易V)",
+      "useVi": "Trong bài đọc 自然生物 (thuyết minh khoa học động thực vật), cần nắm các cấu trúc phân loại đối chiếu: 前者……而后者则…… (cái trước dùng để… còn cái sau thì…), 难于保存 (= 不容易保存), và nhận diện phép ví von (水中大熊猫 chỉ mức độ quý hiếm chứ không phải hình dáng giống gấu trúc).",
+      "timeLabel": "10:27",
+      "examples": [
+        {
+          "zh": "长江江豚是全球唯一的江豚淡水品种，主要分布于长江中下游及附近湖区。",
+          "p": "Chángjiāng jiāngtún shì quánqiú wéiyī de jiāngtún dànshuǐ pǐnzhǒng, zhǔyào fēnbù yú Chángjiāng zhōngxiàyóu jí fùjìn húqū.",
+          "en": "The Yangtze finless porpoise is the world's only freshwater porpoise species, distributed mainly in the middle and lower Yangtze and nearby lakes.",
+          "vi": "Cá heo không vây Trường Giang là loài cá heo nước ngọt duy nhất thế giới, chủ yếu phân bố ở trung và hạ lưu sông Trường Giang cùng các hồ lân cận."
+        },
+        {
+          "zh": "它主要分为酸樱桃和甜樱桃两种，前者主要用于食品加工，而后者则通常是即食水果。",
+          "p": "Tā zhǔyào fēnwéi suān yīngtáo hé tián yīngtáo liǎng zhǒng, qiánzhě zhǔyào yòngyú shípǐn jiāgōng, ér hòuzhě zé tōngcháng shì jíshí shuǐguǒ.",
+          "en": "It is mainly divided into sour cherries and sweet cherries: the former are mainly for food processing, while the latter are usually eaten fresh.",
+          "vi": "Nó chủ yếu chia làm anh đào chua và anh đào ngọt: loại trước chủ yếu dùng chế biến thực phẩm, còn loại sau thường là trái cây ăn trực tiếp."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "短文 1 — 长江江豚 (Cá heo Trường Giang — hóa thạch sống quý hiếm)",
+      "timeLabel": "03:48",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "长江江豚是全球唯一的江豚淡水品种，主要分布于长江中下游及附近湖区。它们已经在地球上生存了2500万年，被称作“长江生态的活化石”和“水中大熊猫”。长江江豚是目前长江仅存的大型哺乳类动物，现仅剩1000多头。保护长江江豚，已经刻不容缓。",
+          "p": "Chángjiāng jiāngtún shì quánqiú wéiyī de jiāngtún dànshuǐ pǐnzhǒng...",
+          "vi": "Cá heo Trường Giang là loài nước ngọt duy nhất, đã tồn tại 25 triệu năm, được ví là “hóa thạch sống” và “gấu trúc dưới nước”, nay chỉ còn hơn 1.000 cá thể, cần bảo vệ cấp bách."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 长江江豚无法在浅水中生活 B 长江江豚目前严重缺乏食物 C 长江江豚外形与大熊猫相似 D 长江江豚是个很古老的动物 → Đáp án: D）",
+          "p": "D Chángjiāng jiāngtún shì ge hěn gǔlǎo de dòngwù",
+          "vi": "Đáp án D: Cá heo Trường Giang là loài động vật rất cổ xưa (生存了2500万年 / 活化石)."
+        }
+      ]
+    },
+    {
+      "title": "短文 2 — 樱桃的分类与保存 (Quả anh đào chua & ngọt)",
+      "timeLabel": "10:27",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "樱桃是一种季节性水果，它主要分为酸樱桃和甜樱桃两种，前者主要用于食品加工，而后者则通常是即食水果，也就是说可以直接吃。新鲜的樱桃难于保存，因而其市场价格也比较高。",
+          "p": "Yīngtáo shì yì zhǒng jìjiéxìng shuǐguǒ...",
+          "vi": "Anh đào là trái cây theo mùa, gồm anh đào chua (chế biến thực phẩm) và anh đào ngọt (ăn trực tiếp). Anh đào tươi khó bảo quản nên giá thị trường khá cao."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 樱桃不容易保存 B 樱桃的产量很大 C 酸樱桃有助于消化 D 酸樱桃的价格比甜樱桃高 → Đáp án: A）",
+          "p": "A yīngtáo bù róngyì bǎocún",
+          "vi": "Đáp án A: Anh đào không dễ bảo quản (đồng nghĩa với 难于保存)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "6 câu hỏi khung khi đọc bài về động/thực vật (05:08): 它是什么？生活在哪儿？吃什么？有什么生活习惯和特点？现在有很多吗？和我们人有什么关系？",
+    "Phó từ văn viết 仅 (仅存, 仅剩) = 只 (chỉ còn); cụm 难于 + V = 不容易 + V."
+  ]
+}

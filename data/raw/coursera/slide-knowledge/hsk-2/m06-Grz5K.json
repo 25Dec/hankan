@@ -1,0 +1,55 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 6,
+  "moduleTitle": "Week 6 Discussion personal experience and feelings",
+  "itemId": "Grz5K",
+  "lessonTitle": "Lesson 24 Review",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/Grz5K/di-24ke",
+  "durationSec": 1174,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [],
+  "grammarFromSlides": [
+    {
+      "t": "Tổng ôn hệ thống trợ từ động thái & ngữ khí HSK 2:「过 / 着 / 了 / 吧 / 正在……呢」",
+      "structure": "V + 过 (kinh nghiệm) | V1 + 着 + V2 / 正 + V + 着 + 呢 (tiếp diễn) | 正在 + V + 呢 | …吧 (suy đoán / đề nghị / đồng ý)",
+      "useVi": "Tổng hợp các câu mẫu chuẩn theo đề cương HSK 2 về trải nghiệm quá khứ, trạng thái đang duy trì, thể tiếp diễn và các sắc thái của trợ từ「吧」.",
+      "examples": [
+        { "zh": "我看过那个电影，还不错。", "p": "Wǒ kànguo nà gè diànyǐng, hái bú cuò.", "en": "I have seen that movie; it's pretty good.", "vi": "Tôi đã từng xem bộ phim đó, khá ổn." },
+        { "zh": "爸爸每天走着去公司。/ 有什么事吗？我正忙着呢。", "p": "Bàba měitiān zǒuzhe qù gōngsī. / Yǒu shénme shì ma? Wǒ zhèng mángzhe ne.", "en": "Dad walks to the company every day. / Is something up? I'm busy right now.", "vi": "Bố ngày nào cũng đi bộ đến công ty. / Có chuyện gì không? Tôi đang bận." },
+        { "zh": "她还没睡觉，正在床上看电视呢。", "p": "Tā hái méi shuìjiào, zhèngzài chuángshàng kàn diànshì ne.", "en": "She hasn't gone to sleep yet; she's watching TV on bed.", "vi": "Cô ấy vẫn chưa ngủ, đang xem ti vi trên giường." },
+        { "zh": "生病了就别去学校了，在家休息吧。", "p": "Shēngbìng le jiù bié qù xuéxiào le, zài jiā xiūxi ba.", "en": "Since you're sick, don't go to school; rest at home.", "vi": "Ốm rồi thì đừng đi học nữa, ở nhà nghỉ ngơi đi." }
+      ],
+      "timeLabel": "08:52"
+    },
+    {
+      "t": "Tổng ôn hệ thống bổ ngữ HSK 2: Thời lượng / Động lượng / Kết quả / Khả năng / Trình độ",
+      "structure": "V + Thời lượng (看了三天) | V + 次 (看过三次) | V + 得/不 + 懂/见 | V + 得 + Adj. (唱得很好)",
+      "useVi": "Phân biệt 5 loại bổ ngữ cốt lõi của HSK 2: bổ ngữ thời lượng, tần suất, kết quả, khả năng và bổ ngữ trình độ với「得」.",
+      "examples": [
+        { "zh": "这本书他看了三天。/ 这个电影我看过三次。", "p": "Zhè běn shū tā kànle sān tiān. / Zhège diànyǐng wǒ kànguo sān cì.", "en": "He read this book for 3 days. / I have seen this movie 3 times.", "vi": "Cuốn sách này anh ấy đọc 3 ngày. / Bộ phim này tôi xem 3 lần rồi." },
+        { "zh": "有两个问题我还看不懂，可以问你吗？/ 字太小了，我看不见。", "p": "Yǒu liǎng gè wèntí wǒ hái kànbudǒng, kěyǐ wèn nǐ ma? / Zì tài xiǎo le, wǒ kànbujiàn.", "en": "There are two questions I still can't understand; may I ask you? / The characters are too small, I can't see.", "vi": "Có hai câu hỏi mình vẫn chưa đọc hiểu, hỏi bạn được không? / Chữ nhỏ quá, tôi không nhìn thấy." },
+        { "zh": "她非常喜欢唱歌，唱得很好。", "p": "Tā fēicháng xǐhuan chànggē, chàng de hěn hǎo.", "en": "She loves singing very much and sings very well.", "vi": "Cô ấy vô cùng thích hát, hát rất hay." }
+      ],
+      "timeLabel": "13:24"
+    },
+    {
+      "t": "Tổng ôn câu so sánh「比」, câu kiêm ngữ「让」, câu nhấn mạnh「是……的」và câu phức「因为…所以… / 虽然…但是…」",
+      "structure": "A 比 B + Adj. (+ 多了 / Số lượng) | S + 让 + O/S + V | 是…的 | 因为…所以… | 虽然…但是… | 就要…了",
+      "useVi": "Tổng hợp các cấu trúc câu nâng cao trọng tâm HSK 2 dùng cho thi thử và giao tiếp trung sơ cấp.",
+      "examples": [
+        { "zh": "今年比去年冷。/ 那儿非常冷，比北京冷多了。/ 他比我大三岁。", "p": "Jīnnián bǐ qùnián lěng. / Nàr fēicháng lěng, bǐ Běijīng lěng duō le. / Tā bǐ wǒ dà sān suì.", "en": "This year is colder than last year. / It's much colder there than in Beijing. / He is 3 years older than me.", "vi": "Năm nay lạnh hơn năm ngoái. / Đằng đó lạnh hơn Bắc Kinh nhiều. / Anh ấy hơn tôi 3 tuổi." },
+        { "zh": "是张先生帮助我的。/ 公司让他去中国工作。", "p": "Shì Zhāng xiānsheng bāngzhù wǒ de. / Gōngsī ràng tā qù Zhōngguó gōngzuò.", "en": "It was Mr. Zhang who helped me. / The company sent him to work in China.", "vi": "Là ông Trương giúp tôi. / Công ty cử anh ấy sang Trung Quốc làm việc." },
+        { "zh": "虽然那块手表很漂亮，但是太贵了。/ 因为天气冷，所以她没去游泳。", "p": "Suīrán nà kuài shǒubiǎo hěn piàoliang, dànshì tài guì le. / Yīnwèi tiānqì lěng, suǒyǐ tā méi qù yóuyǒng.", "en": "Although that watch is pretty, it's too expensive. / Because it's cold, she didn't go swimming.", "vi": "Tuy chiếc đồng hồ đó rất đẹp nhưng đắt quá. / Vì trời lạnh nên cô ấy không đi bơi." },
+        { "zh": "船还有十分钟就要开了，你朋友怎么还没到？", "p": "Chuán hái yǒu shí fēnzhōng jiùyào kāi le, nǐ péngyou zěnme hái méi dào?", "en": "The boat is about to depart in 10 minutes; why hasn't your friend arrived yet?", "vi": "Tàu còn 10 phút nữa là khởi hành rồi, sao bạn của bạn vẫn chưa tới?" }
+      ],
+      "timeLabel": "17:56"
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Tổng ôn từ vựng HSK 2 phân loại theo từ loại trên slide (00:36–07:00): Danh từ (孩子, 妻子, 丈夫, 宾馆, 火车站, 机场...), Động từ (姓, 到, 起床, 准备, 帮助, 跳舞, 旅游, 让, 生病...), Động từ năng nguyện (可能, 可以, 要), Tính từ (对, 累, 忙, 晴, 阴, 贵, 便宜, 快乐...), Phó từ (也, 真, 最, 就, 已经, 再, 还, 正在, 别, 非常), Trợ từ (过, 着, 吧, 得), Giới từ (往, 比, 从), Liên từ (虽然…但是…, 因为…所以…).",
+    "Tổng ôn lặp từ HSK 2 trên slide: Động từ đơn âm (看看 / 读一读), Động từ song âm (运动运动), Lượng từ (这个商店的衣服件件都很漂亮), Tính từ (这个苹果红红的，真好吃).",
+    "Lưu ý「从」(thời gian & khoảng cách): 我从11岁开始踢足球，已经踢了10年了 | 从学校到机场，坐出租车要一个小时."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 5,
+  "moduleTitle": "汉语知识与技能  五 听力理解篇（二）",
+  "itemId": "DFHi8",
+  "lessonTitle": "第22课 说说艺术 (Nghe hiểu Q49–50: Nhạc đại chúng 流行音乐 vs Nhạc bác học 高雅音乐)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/DFHi8/shuo-shuo-yi-zhu",
+  "durationSec": 596,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "如今", "p": "rújīn", "mEn": "n. nowadays; at present (formal, contrasting with past)", "mVi": "ngày nay, hiện nay (văn viết)" },
+    { "w": "歌词", "p": "gēcí", "mEn": "n. lyrics (of a song)", "mVi": "lời bài hát" },
+    { "w": "贴近", "p": "tiējìn", "mEn": "v. to be close to; to press close to (贴近生活)", "mVi": "gần gũi, bám sát (đời sống)" },
+    { "w": "通俗易懂", "p": "tōngsú yìdǒng", "mEn": "idiom. popular and easy to understand", "mVi": "bình dân dễ hiểu" },
+    { "w": "易于传唱", "p": "yìyú chuánchàng", "mEn": "phr. easy to sing and spread widely", "mVi": "dễ hát dễ lan truyền" },
+    { "w": "不足为怪", "p": "bùzú wéiguài", "mEn": "idiom. not at all surprising; no wonder", "mVi": "không có gì đáng lạ" },
+    { "w": "红极一时", "p": "hóngjí yīshí", "mEn": "idiom. wildly popular for a brief period", "mVi": "nổi đình nổi đám một thời" },
+    { "w": "遗忘", "p": "yíwàng", "mEn": "v. to forget (formal: 很快被遗忘)", "mVi": "lãng quên (văn viết)" },
+    { "w": "增添", "p": "zēngtiān", "mEn": "v. to add; to increase (增添乐趣)", "mVi": "tăng thêm, góp thêm (niềm vui)" },
+    { "w": "乐迷", "p": "yuèmí", "mEn": "n. music lover; music fan (cf. 歌迷)", "mVi": "người mê âm nhạc" },
+    { "w": "营养", "p": "yíngyǎng", "mEn": "n. nutrition; nourishment (营养成分)", "mVi": "dinh dưỡng, giá trị bổ ích" },
+    { "w": "高雅", "p": "gāoyǎ", "mEn": "adj. elegant; refined; highbrow (高雅音乐)", "mVi": "tao nhã, bác học, cao quý" },
+    { "w": "界限", "p": "jièxiàn", "mEn": "n. boundary line; dividing line (界限分明)", "mVi": "ranh giới" },
+    { "w": "分明", "p": "fēnmíng", "mEn": "adj. clear-cut; distinct (黑白分明 / 界限分明)", "mVi": "rõ ràng, rành mạch" },
+    { "w": "推移", "p": "tuīyí", "mEn": "v. to pass; to elapse (随着时间的推移)", "mVi": "trôi qua (theo dòng thời gian)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc nghị luận nghệ thuật HSK 6: 受到欢迎不足为怪 · 并不是完全的界限分明 · 随着时间的推移 · 不能否认…",
+      "structure": "Vế 1 (khen ưu điểm) → 但所谓… (phê hạn chế) → 但是…二者之间并不是完全的界限分明 → 随着时间的推移，…有可能上升为… → 所以，我们不能否认…的积极作用",
+      "useVi": "Bài nghe nghệ thuật thể hiện cấu trúc 'ba bước chuyển ý' đặc trưng của HSK 6 (ưu điểm → hạn chế → tổng kết khách quan ở câu cuối sau '所以'). Đáp án Q49–50: Q49-B (流行音乐), Q50-C (不能否认流行音乐的作用 — chốt ngay ở câu cuối).",
+      "timeLabel": "08:30",
+      "examples": [
+        {
+          "zh": "流行音乐歌唱的大都是男女爱情，歌词贴近生活，通俗易懂，易于传唱，受到欢迎不足为怪。但所谓“流行”，就是红极一时却很快被遗忘的“快餐”文化。",
+          "p": "Liúxíng yīnyuè... tōngsú yìdǒng, yìyú chuánchàng, shòudào huānyíng bùzú wéiguài. Dàn suǒwèi \"liúxíng\", jiùshì hóngjí yīshí què hěn kuài bèi yíwàng de \"kuàicān\" wénhuà.",
+          "en": "Pop music is relatable, easy to understand and sing—no wonder it's popular; yet it's often short-lived 'fast-food' culture.",
+          "vi": "Nhạc đại chúng gần gũi, dễ hiểu dễ hát nên được yêu thích chẳng có gì lạ; nhưng mặt trái là văn hóa 'mì ăn liền' sớm nở tối tàn."
+        },
+        {
+          "zh": "但是比较流行音乐与高雅音乐，二者之间并不是完全的界限分明，随着时间的推移，流行音乐有可能上升为高雅音乐。所以，我们不能否认流行音乐的积极作用。→ Q50: C",
+          "p": "Èrzhě zhījiān bìng bùshì wánquán de jièxiàn fēnmíng, suízhe shíjiān de tuīyí... wǒmen bù néng fǒurèn liúxíng yīnyuè de jījí zuòyòng.",
+          "en": "The boundary between pop and highbrow music isn't absolute; over time pop can rise into classic art, so we cannot deny its positive role → Q50-C.",
+          "vi": "Ranh giới giữa nhạc đại chúng và nhạc bác học không tuyệt đối; theo thời gian nhạc đại chúng có thể trở thành kinh điển → không thể phủ nhận vai trò tích cực (Q50 chọn C)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听短文：流行音乐与高雅音乐 (Q49–50)",
+      "lines": [
+        { "speaker": "短文", "zh": "如果问如今的年轻一代，喜欢哪种类型的音乐，得到的绝大部分回答是“流行音乐”……但是比较流行音乐与高雅音乐，二者之间并不是完全的界限分明，随着时间的推移，流行音乐有可能上升为高雅音乐。所以，我们不能否认流行音乐的积极作用。", "p": "Rúguǒ wèn rújīn de niánqīng yīdài... suǒyǐ, wǒmen bù néng fǒurèn liúxíng yīnyuè de jījí zuòyòng.", "vi": "Phần lớn giới trẻ thích nhạc đại chúng (Q49-B); theo thời gian nhạc đại chúng có thể nâng tầm thành nhạc bác học nên không thể phủ nhận vai trò tích cực của nó (Q50-C)." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Chủ đề mở rộng Nghệ thuật HSK 6 (slide 09:18): ① 中国四大古典名著及主要人物 · ② 京剧特色 · ③ 相声与单口相声 · ④ 小说改编电影电视剧 · ⑤ 中国画特色."
+  ]
+}

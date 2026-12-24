@@ -1,0 +1,80 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Talk about your daily life 2",
+  "itemId": "liYuy",
+  "lessonTitle": "Lesson 7 这儿的菜最好吃 Zhèr De Cài Zuì Hǎochī",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/liYuy/di-7ke",
+  "durationSec": 490,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "饭馆儿", "p": "fànguǎnr", "mEn": "restaurant", "mVi": "quán ăn, nhà hàng" },
+    { "w": "这儿", "p": "zhèr", "mEn": "here", "mVi": "ở đây, chỗ này" },
+    { "w": "好吃", "p": "hǎochī", "mEn": "delicious", "mVi": "ngon (đồ ăn)" },
+    { "w": "已经", "p": "yǐjīng", "mEn": "already", "mVi": "đã (rồi)" },
+    { "w": "面条儿", "p": "miàntiáor", "mEn": "noodle", "mVi": "mì sợi" },
+    { "w": "鸡蛋", "p": "jīdàn", "mEn": "egg", "mVi": "trứng gà" },
+    { "w": "饺子", "p": "jiǎozi", "mEn": "dumpling", "mVi": "sủi cảo, bánh chẻo" },
+    { "w": "服务员", "p": "fúwùyuán", "mEn": "waiter/waitress", "mVi": "nhân viên phục vụ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phó từ「已经」(yǐjīng — đã ... rồi)",
+      "structure": "Subj. + 已经 (yǐjīng) + Predicate + 了 (le)",
+      "useVi": "Biểu thị hành động đã hoàn thành hoặc tình trạng đã đạt tới một mốc thời gian/số lượng nhất định, thường đi kèm「了」cuối câu.",
+      "examples": [
+        { "zh": "我已经来过五次了。", "p": "Wǒ yǐjīng láiguo wǔ cì le.", "en": "I have already been here five times.", "vi": "Tôi đã từng đến đây năm lần rồi." },
+        { "zh": "我已经五十岁了。", "p": "Wǒ yǐjīng wǔshí suì le.", "en": "I am already 50 years old.", "vi": "Tôi đã 50 tuổi rồi." }
+      ],
+      "timeLabel": "04:20"
+    },
+    {
+      "t": "Động từ năng nguyện「可以₂」(kěyǐ): điều kiện khách quan cho phép / gợi ý",
+      "structure": "Subj. + 可以 (kěyǐ) + Verb + Obj.",
+      "useVi": "Dùng「可以」trong câu trần thuật để diễn tả điều kiện hoàn cảnh cho phép làm gì hoặc đưa ra phương án khả thi.",
+      "examples": [
+        { "zh": "明天天气好，我们可以明天去。", "p": "Míngtiān tiānqì hǎo, wǒmen kěyǐ míngtiān qù.", "en": "The weather is nice tomorrow, so we can go tomorrow.", "vi": "Ngày mai thời tiết đẹp, chúng ta có thể đi vào ngày mai." },
+        { "zh": "我家在公司旁边，我每天可以走着去上班。", "p": "Wǒ jiā zài gōngsī pángbiān, wǒ měitiān kěyǐ zǒuzhe qù shàngbān.", "en": "My home is next to the company, so I can walk to work every day.", "vi": "Nhà tôi cạnh công ty, mỗi ngày tôi có thể đi bộ đi làm." }
+      ],
+      "timeLabel": "04:35"
+    },
+    {
+      "t": "Trợ từ ngữ khí「吧₃」trong「好吧」(hǎo ba — được thôi / đành vậy)",
+      "structure": "好吧 (hǎo ba), + [Quyết định nhượng bộ / đồng ý]",
+      "useVi": "「吧」đi sau「好」tạo thành「好吧」biểu thị sự chấp thuận, đồng ý hoặc nhượng bộ nhẹ nhàng trước đề nghị của người khác.",
+      "examples": [
+        { "zh": "A: 我累了，不想去了。— B: 好吧，今天不去了。", "p": "A: Wǒ lèi le, bù xiǎng qù le. — B: Hǎo ba, jīntiān bú qù le.", "en": "A: I'm tired, I don't want to go. — B: Alright, let's not go today.", "vi": "A: Mình mệt rồi, không muốn đi nữa. — B: Được thôi, hôm nay không đi nữa." },
+        { "zh": "A: 这个漂亮，买这个吧。— B: 好吧，买两个。", "p": "A: Zhège piàoliang, mǎi zhège ba. — B: Hǎo ba, mǎi liǎng gè.", "en": "A: This one is pretty, let's buy it. — B: Fine, let's buy two.", "vi": "A: Cái này đẹp, mua cái này đi. — B: Được thôi, mua hai cái." }
+      ],
+      "timeLabel": "05:07"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Quán ăn quen",
+      "timeLabel": "01:07",
+      "lines": [
+        { "speaker": "A", "zh": "你每次都来这个饭馆儿？", "p": "Nǐ měicì dōu lái zhège fànguǎnr?", "en": "Do you come to this restaurant every time?", "vi": "Lần nào bạn cũng đến quán ăn này à?" },
+        { "speaker": "B", "zh": "是啊，这儿的菜最好吃。", "p": "Shì a, zhèr de cài zuì hǎochī.", "en": "Yes, the food here is the most delicious.", "vi": "Đúng vậy, đồ ăn ở đây ngon nhất." },
+        { "speaker": "A", "zh": "我也喜欢这儿，我来过三次。", "p": "Wǒ yě xǐhuan zhèr, wǒ láiguo sān cì.", "en": "I like it here too; I've been here three times.", "vi": "Mình cũng thích ở đây, mình đến 3 lần rồi." },
+        { "speaker": "B", "zh": "我已经来过五次了。", "p": "Wǒ yǐjīng láiguo wǔ cì le.", "en": "I have already been here five times.", "vi": "Mình đã đến 5 lần rồi cơ." },
+        { "speaker": "A", "zh": "可以再来！", "p": "Kěyǐ zài lái!", "en": "We can come again!", "vi": "Có thể đến nữa!" }
+      ]
+    },
+    {
+      "title": "Text (二) — Gọi món ăn",
+      "timeLabel": "01:24",
+      "lines": [
+        { "speaker": "A", "zh": "你吃什么？", "p": "Nǐ chī shénme?", "en": "What are you having?", "vi": "Bạn ăn gì?" },
+        { "speaker": "B", "zh": "我吃面条儿，再要一个鸡蛋。", "p": "Wǒ chī miàntiáor, zài yào yí gè jīdàn.", "en": "I'll have noodles, plus one egg.", "vi": "Mình ăn mì, gọi thêm một quả trứng gà." },
+        { "speaker": "A", "zh": "我不喜欢面条儿，我想吃饺子！", "p": "Wǒ bù xǐhuan miàntiáor, wǒ xiǎng chī jiǎozi!", "en": "I don't like noodles; I want dumplings!", "vi": "Mình không thích mì, mình muốn ăn sủi cảo!" },
+        { "speaker": "B", "zh": "好吧，我吃面条儿，你吃饺子。服务员！", "p": "Hǎo ba, wǒ chī miàntiáor, nǐ chī jiǎozi. Fúwùyuán!", "en": "Alright, I'll have noodles and you have dumplings. Waiter!", "vi": "Được thôi, mình ăn mì, bạn ăn sủi cảo. Phục vụ ơi!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Phân biệt「这儿 / 那儿」vs「这 / 那」(02:44): 这儿的苹果很好 (táo ở chỗ này rất ngon — chỉ địa điểm) vs 这个苹果很好 (quả táo này rất ngon — chỉ đồ vật cụ thể).",
+    "Exercise 1 — Chọn từ đúng (06:12): 1. 我喜欢在这个(饭馆儿)吃饭 | 2. 这个饭店的(服务员)很好 | 3. 我吃面条儿的时候喜欢再要一个(鸡蛋) | 4. 中国人喜欢吃(饺子)。"
+  ]
+}

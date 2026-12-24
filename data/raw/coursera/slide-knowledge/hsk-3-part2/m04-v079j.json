@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Practices and Test Strategies",
+  "itemId": "v079j",
+  "lessonTitle": "第五课 书写 Writing",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/v079j/shu-xie-shu-xie-di-71ti-di-80ti",
+  "durationSec": 457,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "头发", "p": "tóufa", "mEn": "hair", "mVi": "tóc" },
+    { "w": "举行", "p": "jǔxíng", "mEn": "to hold (a meeting)", "mVi": "tổ chức (hội nghị)" },
+    { "w": "努力", "p": "nǔlì", "mEn": "hard-working", "mVi": "nỗ lực, chăm chỉ" },
+    { "w": "马", "p": "mǎ", "mEn": "horse", "mVi": "ngựa" },
+    { "w": "草", "p": "cǎo", "mEn": "grass", "mVi": "cỏ" },
+    { "w": "关心", "p": "guānxīn", "mEn": "to care about", "mVi": "quan tâm" },
+    { "w": "脚", "p": "jiǎo", "mEn": "foot", "mVi": "bàn chân (腿脚 = chân cẳng)" },
+    { "w": "鸟", "p": "niǎo", "mEn": "bird", "mVi": "chim (3只小鸟)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Tổng ôn cấu trúc nhấn mạnh「是……的」trong Viết Phần 1 (H31001/W4 Câu 71–75)",
+      "structure": "Subj. + 是 + [Tính chất / Màu sắc / Thời gian / Địa điểm] + 的  (李小姐的头发是黑色的。)",
+      "useVi": "Bài tổng kết Writing nhấn mạnh lại hai ứng dụng lớn của「是……的」: (1) Miêu tả đặc điểm, màu sắc (李小姐的头发是黑色的); (2) Nhấn mạnh thời gian/nơi chốn/cách thức của sự việc quá khứ (他是从美国来的). Kết hợp luyện trật tự cụm「什么时候举行会议？」「学习很努力」「要关心自己的腿脚」.",
+      "examples": [
+        { "zh": "李小姐的头发是黑色的。/ 什么时候举行会议？", "p": "Lǐ xiǎojiě de tóufa shì hēisè de. / Shénme shíhou jǔxíng huìyì?", "en": "Miss Li's hair is black. / When will the meeting be held?", "vi": "Tóc của cô Lý là màu đen. / Khi nào tổ chức cuộc họp?" },
+        { "zh": "他们班的学生学习很努力。/ 老年人要关心自己的腿脚。", "p": "Tāmen bān de xuésheng xuéxí hěn nǔlì. / Lǎoniánrén yào guānxīn zìjǐ de tuǐjiǎo.", "en": "The students in their class study very hard. / Elderly people should care about their legs and feet.", "vi": "Học sinh lớp họ học tập rất chăm chỉ. / Người cao tuổi cần quan tâm đến chân cẳng của mình." }
+      ],
+      "timeLabel": "06:43"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Week 4 Writing I & II (Câu 71–80) — Đáp án hoàn chỉnh",
+      "timeLabel": "05:23",
+      "lines": [
+        { "speaker": "71", "zh": "黑色 / 李小姐的头发 / 是 / 的 → 李小姐的头发是黑色的。", "p": "Lǐ xiǎojiě de tóufa shì hēisè de.", "en": "Miss Li's hair is black.", "vi": "Tóc của cô Lý màu đen." },
+        { "speaker": "72", "zh": "时候 / 举行 / 会议 / 什么 → 什么时候举行会议？", "p": "Shénme shíhou jǔxíng huìyì?", "en": "When will the meeting be held?", "vi": "Khi nào tổ chức cuộc họp?" },
+        { "speaker": "73", "zh": "努力 / 学习 / 很 / 他们班的学生 → 他们班的学生学习很努力。", "p": "Tāmen bān de xuésheng xuéxí hěn nǔlì.", "en": "The students in their class study very hard.", "vi": "Học sinh lớp họ học rất chăm chỉ." },
+        { "speaker": "74", "zh": "喜欢 / 吃 / 都 / 马和羊 / 草 → 马和羊都喜欢吃草。", "p": "Mǎ hé yáng dōu xǐhuan chī cǎo.", "en": "Both horses and sheep like eating grass.", "vi": "Ngựa và cừu đều thích ăn cỏ." },
+        { "speaker": "75", "zh": "自己的 / 腿脚 / 老年人 / 要 / 关心 → 老年人要关心自己的腿脚。", "p": "Lǎoniánrén yào guānxīn zìjǐ de tuǐjiǎo.", "en": "Elderly people should take care of their legs and feet.", "vi": "Người cao tuổi cần quan tâm đến chân cẳng của mình." },
+        { "speaker": "76–80", "zh": "76. 黑板（中 zhōng）间 | 77. 3（只 zhī）小鸟 | 78. 明天星期（日 rì） | 79. （右 yòu）边的那个帽子 | 80. 3角5（分 fēn）", "p": "76. zhōng(中) | 77. zhī(只) | 78. rì(日) | 79. yòu(右) | 80. fēn(分)", "en": "76. 中 | 77. 只 | 78. 日 | 79. 右 | 80. 分", "vi": "Điền chữ Hán theo Pinyin: 76-中, 77-只, 78-日, 79-右, 80-分." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Lưu ý Writing Part I (06:43): Nắm vững mẫu「是……的」(李小姐的头发是黑色的) và nhớ đặt dấu chấm hỏi「？」cho câu hỏi nghi vấn (什么时候举行会议？).",
+    "Chúc mừng hoàn thành toàn bộ khóa học Chinese for HSK 3 Part I & Part II (07:00 — 祝贺！)."
+  ]
+}

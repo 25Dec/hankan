@@ -1,0 +1,65 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Asking for sick leave & Sending one's blessing or comforting others",
+  "itemId": "Okn3A",
+  "lessonTitle": "第三课 感冒了 (Lesson 3 Have a cold)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/Okn3A/gan-mou-liao-ganmao-le",
+  "durationSec": 417,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "声音", "p": "shēngyīn", "mEn": "sound; voice", "mVi": "âm thanh, giọng nói" },
+    { "w": "应该", "p": "yīnggāi", "mEn": "should; ought to", "mVi": "nên, chắc là (suy đoán)" },
+    { "w": "感冒", "p": "gǎnmào", "mEn": "to catch a cold", "mVi": "bị cảm cúm" },
+    { "w": "耳朵", "p": "ěrduo", "mEn": "ear; ears", "mVi": "tai" },
+    { "w": "疼", "p": "téng", "mEn": "painful; to ache", "mVi": "đau, nhức" },
+    { "w": "发烧", "p": "fāshāo", "mEn": "to get a fever", "mVi": "bị sốt" },
+    { "w": "一会儿", "p": "yíhuìr", "mEn": "a little while; in a moment", "mVi": "một lát, lát nữa" },
+    { "w": "检查", "p": "jiǎnchá", "mEn": "to check; to examine", "mVi": "kiểm tra, khám bệnh" },
+    { "w": "担心", "p": "dānxīn", "mEn": "to worry", "mVi": "lo lắng" },
+    { "w": "秋季", "p": "qiūjì", "mEn": "autumn; fall", "mVi": "mùa thu" },
+    { "w": "变化", "p": "biànhuà", "mEn": "change; to change", "mVi": "sự thay đổi, thay đổi" },
+    { "w": "注意", "p": "zhùyì", "mEn": "to pay attention; to notice", "mVi": "chú ý" },
+    { "w": "健康", "p": "jiànkāng", "mEn": "healthy; health", "mVi": "khỏe mạnh, sức khỏe" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Động từ năng nguyện suy đoán「应该」(yīnggāi — chắc hẳn / hẳn là)",
+      "structure": "Subj. + 应该 + (不) + Adj./VP",
+      "useVi": "Ngoài nghĩa khuyên nhủ \"nên làm gì\",「应该」trong HSK 3 còn diễn tả sự suy đoán hợp lý dựa trên tình huống (\"chắc là / hẳn là\").",
+      "examples": [
+        { "zh": "他学了两个小时了，应该很累了。", "p": "Tā xué le liǎng ge xiǎoshí le, yīnggāi hěn lèi le.", "en": "He has been studying for two hours, and he ought to be very tired.", "vi": "Anh ấy đã học hai tiếng rồi, chắc hẳn là rất mệt rồi." },
+        { "zh": "这次考试会不会很难？— 应该不会很难。", "p": "Zhè cì kǎoshì huì bu huì hěn nán? — Yīnggāi bú huì hěn nán.", "en": "Will this test be very hard? — The test should not be very hard.", "vi": "Bài kiểm tra lần này có khó lắm không? — Chắc sẽ không khó lắm đâu." }
+      ],
+      "timeLabel": "04:36"
+    },
+    {
+      "t": "Trạng ngữ thời gian tương lai gần「一会儿 + V.」(lát nữa sẽ...)",
+      "structure": "Subj. + 一会儿 (yíhuìr) + (要) + V.",
+      "useVi": "Đặt TRƯỚC động từ biểu thị hành động sắp diễn ra ngay trong chốc lát nữa (\"lát nữa...\"). Khác với「V. + 一会儿」đặt sau động từ chỉ thời lượng \"một lát\".",
+      "examples": [
+        { "zh": "我们一会儿见！", "p": "Wǒmen yíhuìr jiàn!", "en": "Let's meet up in a moment!", "vi": "Lát nữa chúng ta gặp nhau nhé!" },
+        { "zh": "我一会儿要去跑步，你去不去？", "p": "Wǒ yíhuìr yào qù pǎobù, nǐ qù bu qù?", "en": "I am going to jog in a moment, do you want to come?", "vi": "Lát nữa tôi định đi chạy bộ, bạn có đi không?" }
+      ],
+      "timeLabel": "05:08"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Bị cảm rồi",
+      "timeLabel": "03:16",
+      "lines": [
+        { "speaker": "A", "zh": "你怎么了？说话声音这么小！", "p": "Nǐ zěnme le? Shuōhuà shēngyīn zhème xiǎo!", "en": "What's wrong with you? Your voice is so quiet!", "vi": "Bạn sao thế? Giọng nói nhỏ thế này!" },
+        { "speaker": "B", "zh": "我应该是感冒了，耳朵也有点儿疼，不过没发烧。", "p": "Wǒ yīnggāi shì gǎnmào le, ěrduo yě yǒudiǎnr téng, búguò méi fāshāo.", "en": "I probably caught a cold; my ears hurt a bit too, though I don't have a fever.", "vi": "Mình chắc là bị cảm rồi, tai cũng hơi đau, nhưng không bị sốt." },
+        { "speaker": "A", "zh": "需要一会儿去医院检查一下儿吗？", "p": "Xūyào yíhuìr qù yīyuàn jiǎnchá yíxiàr ma?", "en": "Do you need to go to the hospital for a checkup in a moment?", "vi": "Có cần lát nữa đi bệnh viện khám một chút không?" },
+        { "speaker": "B", "zh": "我吃过感冒药了，别担心。", "p": "Wǒ chī guo gǎnmàoyào le, bié dānxīn.", "en": "I already took cold medicine, don't worry.", "vi": "Mình uống thuốc cảm rồi, đừng lo." },
+        { "speaker": "A", "zh": "秋季天气变化很快，你要注意健康！", "p": "Qiūjì tiānqì biànhuà hěn kuài, nǐ yào zhùyì jiànkāng!", "en": "Autumn weather changes very quickly; you should take care of your health!", "vi": "Thời tiết mùa thu thay đổi nhanh lắm, bạn phải chú ý sức khỏe đấy!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「担心」(lo lắng): 我有点儿担心明天的考试。别担心！; 「变化」(thay đổi — n./v.): 中国的变化大不大？变化非常大。; 「注意」(chú ý): 请大家注意！这儿不可以吃东西。/ 我们都应该注意健康。",
+    "Exercise (06:12): 1. 他有什么变化？→ a. 瘦了 | 2. 你的耳朵怎么了？→ c. 有点儿疼 | 3. 一会儿见！→ c. 一会儿见！"
+  ]
+}

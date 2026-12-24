@@ -1,0 +1,69 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 2,
+  "moduleTitle": "Family and school/university",
+  "itemId": "tyF9W",
+  "lessonTitle": "Lesson 1 她是谁 Tā shì shéi？Who is she?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/tyF9W/lecture",
+  "durationSec": 402,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "谁", "p": "shéi", "mEn": "who", "mVi": "ai" },
+    { "w": "妈妈", "p": "māma", "mEn": "mother, mom", "mVi": "mẹ" },
+    { "w": "爸爸", "p": "bàba", "mEn": "father, dad", "mVi": "bố, ba" },
+    { "w": "妹妹", "p": "mèimei", "mEn": "younger sister", "mVi": "em gái" },
+    { "w": "今年", "p": "jīnnián", "mEn": "this year", "mVi": "năm nay" },
+    { "w": "漂亮", "p": "piàoliang", "mEn": "pretty", "mVi": "xinh đẹp" },
+    { "w": "这", "p": "zhè", "mEn": "this", "mVi": "này, đây" },
+    { "w": "个人", "p": "ge rén", "mEn": "person (with measure word 个)", "mVi": "người (cụm từ 这个人)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Hỏi danh tính bằng「谁」(shéi — ai)",
+      "structure": "Subj. + 是 + 谁？ / 这个人是谁？",
+      "useVi": "Đại từ nghi vấn「谁」đặt sau động từ「是」để hỏi \"... là ai?\"; lược bỏ「的」trước danh từ chỉ người thân gần gũi (我妈妈, 我妹妹, 你妹妹, 我爸爸).",
+      "examples": [
+        { "zh": "她是谁？", "p": "Tā shì shéi?", "en": "Who is she?", "vi": "Cô ấy là ai?" },
+        { "zh": "这个人是谁？", "p": "Zhè ge rén shì shéi?", "en": "Who is this person?", "vi": "Người này là ai?" },
+        { "zh": "这个人是我爸爸。", "p": "Zhè ge rén shì wǒ bàba.", "en": "This person is my dad.", "vi": "Người này là bố tôi." }
+      ],
+      "timeLabel": "03:32"
+    },
+    {
+      "t": "Câu vị ngữ tính từ với「很」: Subj. + 很 + Adj",
+      "structure": "Subj. + 很 (hěn) + Adjective",
+      "useVi": "Trong câu vị ngữ tính từ tiếng Trung (như「你妹妹很漂亮」), không dùng động từ「是」mà dùng phó từ mức độ「很」trước tính từ.",
+      "examples": [
+        { "zh": "你妹妹很漂亮。", "p": "Nǐ mèimei hěn piàoliang.", "en": "Your younger sister is very pretty.", "vi": "Em gái bạn rất xinh." }
+      ],
+      "timeLabel": "04:19"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue 1",
+      "timeLabel": "03:32",
+      "lines": [
+        { "speaker": "A", "zh": "旭东，她是谁？", "p": "Xùdōng, tā shì shéi?", "en": "Xudong, who is she?", "vi": "Húc Đông, cô ấy là ai?" },
+        { "speaker": "B", "zh": "她是我妈妈。她今年四十六岁。", "p": "Tā shì wǒ māma. Tā jīnnián sìshíliù suì.", "en": "She is my mom. She is 46 years old this year.", "vi": "Bà ấy là mẹ tôi. Năm nay mẹ tôi 46 tuổi." },
+        { "speaker": "A", "zh": "她是谁？", "p": "Tā shì shéi?", "en": "Who is she?", "vi": "Còn cô ấy là ai?" },
+        { "speaker": "B", "zh": "她是我妹妹。她今年十九岁。", "p": "Tā shì wǒ mèimei. Tā jīnnián shíjiǔ suì.", "en": "She is my younger sister. She is 19 years old this year.", "vi": "Cô ấy là em gái tôi. Năm nay em ấy 19 tuổi." }
+      ]
+    },
+    {
+      "title": "Dialogue 2",
+      "timeLabel": "04:19",
+      "lines": [
+        { "speaker": "A", "zh": "你妹妹很漂亮。", "p": "Nǐ mèimei hěn piàoliang.", "en": "Your younger sister is pretty.", "vi": "Em gái bạn rất xinh." },
+        { "speaker": "B", "zh": "谢谢！", "p": "Xièxie!", "en": "Thanks!", "vi": "Cảm ơn!" },
+        { "speaker": "A", "zh": "这个人是谁？", "p": "Zhè ge rén shì shéi?", "en": "Who is this person?", "vi": "Người này là ai?" },
+        { "speaker": "B", "zh": "这个人是我爸爸。他今年五十岁。", "p": "Zhè ge rén shì wǒ bàba. Tā jīnnián wǔshí suì.", "en": "This person is my dad. He is 50 years old this year.", "vi": "Người này là bố tôi. Năm nay bố tôi 50 tuổi." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise 1 (05:23) — 4 câu hỏi giao tiếp tổng hợp: 1. 她是谁 / 这个人是谁？ 2. 她叫什么名字？ 3. 她是哪国人？ 4. 她多大了？",
+    "Exercise 2 (05:55) — Nối hỏi đáp: 1. 他们是谁？→ c. 爸爸和妈妈。| 2. 你妹妹今年多大了？→ a. 十二岁。| 3. 她的同学漂亮吗？→ b. 很漂亮。"
+  ]
+}

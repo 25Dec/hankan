@@ -1,0 +1,191 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 2,
+  "moduleTitle": "汉语知识与技能·二 语法词汇篇（一）",
+  "itemId": "f8UVP",
+  "lessonTitle": "第10课 语法词汇（五）(Cặp liên từ phức câu HSK 5: 不但不…反而…, 宁可…也不/也要…, 与其…不如…, 假如…就…, 万一…就…, 幸亏…不然…, 除非…不然…, 哪怕…也/还…)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/f8UVP/zhi-shi-yu-ji-neng-di-10ke",
+  "durationSec": 742,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "反而", "p": "fǎn'ér", "mEn": "adv. on the contrary; instead", "mVi": "trái lại, ngược lại" },
+    { "w": "导致", "p": "dǎozhì", "mEn": "v. to lead to; to cause", "mVi": "dẫn đến, gây ra" },
+    { "w": "宁可", "p": "nìngkě", "mEn": "conj. would rather", "mVi": "thà rằng" },
+    { "w": "与其", "p": "yǔqí", "mEn": "conj. rather than", "mVi": "thay vì, thà… còn hơn" },
+    { "w": "假如", "p": "jiǎrú", "mEn": "conj. if; supposing", "mVi": "giả như, nếu như" },
+    { "w": "万一", "p": "wànyī", "mEn": "conj. just in case; if by any chance", "mVi": "nhỡ đâu, vạn nhất" },
+    { "w": "幸亏", "p": "xìngkuī", "mEn": "adv. fortunately; luckily", "mVi": "may mà, may nhờ" },
+    { "w": "不然", "p": "bùrán", "mEn": "conj. otherwise; or else", "mVi": "nếu không thì" },
+    { "w": "救护车", "p": "jiùhùchē", "mEn": "n. ambulance", "mVi": "xe cứu thương" },
+    { "w": "除非", "p": "chúfēi", "mEn": "conj. unless; only if", "mVi": "trừ phi" },
+    { "w": "哪怕", "p": "nǎpà", "mEn": "conj. even if; even though", "mVi": "cho dù, dù cho" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Quan hệ tăng tiến ngược: 不但不/没……，反而……",
+      "structure": "不但不/没 + A，反而 + B (chuyển hướng trái với dự đoán)",
+      "useVi": "Biểu thị không những không xảy ra kết quả A như lẽ thường mà ngược lại còn dẫn tới kết quả B đối lập hoặc nghiêm trọng hơn.",
+      "timeLabel": "01:24",
+      "examples": [
+        {
+          "zh": "这次考试结果不太好，他不但没放弃，反而更加努力了。",
+          "p": "Zhè cì kǎoshì jiéguǒ bú tài hǎo, tā búdàn méi fàngqì, fǎn'ér gèngjiā nǔlì le.",
+          "en": "The exam result wasn't good this time; instead of giving up, he worked even harder.",
+          "vi": "Kết quả kỳ thi lần này không tốt lắm, anh ấy không những không bỏ cuộc mà ngược lại còn cố gắng hơn nữa."
+        },
+        {
+          "zh": "你这样做不但不能解决已有的问题，反而还会导致新的问题。",
+          "p": "Nǐ zhèyàng zuò búdàn bù néng jiějué yǐyǒu de wèntí, fǎn'ér hái huì dǎozhì xīn de wèntí.",
+          "en": "Doing this not only fails to solve existing problems, but will instead cause new ones.",
+          "vi": "Bạn làm như vậy không những không giải quyết được vấn đề sẵn có mà trái lại còn gây ra vấn đề mới."
+        }
+      ]
+    },
+    {
+      "t": "Quan hệ lựa chọn kiên quyết: 宁可……，也不/也要……",
+      "structure": "宁可 + Điều bất lợi A，也要 + B / 也不 + C",
+      "useVi": "Sau 宁可 là điều bất lợi mà người nói chấp nhận chịu đựng để giữ vững mục tiêu ở vế sau (也要 + làm điều kiên định, hoặc 也不 + kiên quyết không làm điều sai).",
+      "timeLabel": "01:55",
+      "examples": [
+        {
+          "zh": "我宁可失败，也要坚持自己的理想。",
+          "p": "Wǒ nìngkě shībài, yě yào jiānchí zìjǐ de lǐxiǎng.",
+          "en": "I would rather fail than give up my ideal.",
+          "vi": "Tôi thà thất bại cũng phải kiên trì lý tưởng của mình."
+        },
+        {
+          "zh": "我宁可失败，也不会放弃自己的理想。",
+          "p": "Wǒ nìngkě shībài, yě bú huì fàngqì zìjǐ de lǐxiǎng.",
+          "en": "I would rather fail than abandon my ideal.",
+          "vi": "Tôi thà thất bại cũng không bao giờ từ bỏ lý tưởng của mình."
+        }
+      ]
+    },
+    {
+      "t": "Quan hệ lựa chọn so sánh: 与其……，不如……",
+      "structure": "与其 + Phương án bị loại A，不如 + Phương án được chọn B",
+      "useVi": "So sánh hai phương án và bỏ A để chọn B (thay vì làm A, chi bằng làm B).",
+      "timeLabel": "04:19",
+      "examples": [
+        {
+          "zh": "外边这么热，与其去饭馆，不如在家简单吃点儿。",
+          "p": "Wàibian zhème rè, yǔqí qù fànguǎn, bùrú zài jiā jiǎndān chī diǎnr.",
+          "en": "It's so hot outside; rather than going to a restaurant, we'd better eat something simple at home.",
+          "vi": "Ngoài trời nóng thế này, thay vì ra nhà hàng, chi bằng ở nhà ăn đơn giản một chút."
+        },
+        {
+          "zh": "晚上没什么事，与其这样呆着，不如出去散散步。",
+          "p": "Wǎnshang méi shénme shì, yǔqí zhèyàng dāizhe, bùrú chūqù sànsanbù.",
+          "en": "With nothing to do tonight, rather than sitting around like this, it's better to go out for a walk.",
+          "vi": "Buổi tối không có việc gì, thay vì ngồi không thế này, chi bằng ra ngoài đi dạo."
+        }
+      ]
+    },
+    {
+      "t": "Quan hệ giả thiết: 假如……，就……",
+      "structure": "假如 + Giả thiết，就 + Kết quả",
+      "useVi": "Tương đương 如果……就…… nhưng trang trọng hơn, dùng để đặt ra một tình huống giả định và suy ra kết quả tương ứng.",
+      "timeLabel": "04:52",
+      "examples": [
+        {
+          "zh": "假如我是你，就不会这么做。",
+          "p": "Jiǎrú wǒ shì nǐ, jiù bú huì zhème zuò.",
+          "en": "If I were you, I wouldn't do that.",
+          "vi": "Giả như tôi là bạn thì tôi sẽ không làm như vậy."
+        },
+        {
+          "zh": "假如出现质量问题，就会影响我们的生意。",
+          "p": "Jiǎrú chūxiàn zhìliàng wèntí, jiù huì yǐngxiǎng wǒmen de shēngyi.",
+          "en": "If quality problems arise, they will affect our business.",
+          "vi": "Giả như xuất hiện vấn đề chất lượng thì sẽ ảnh hưởng tới việc kinh doanh của chúng ta."
+        }
+      ]
+    },
+    {
+      "t": "Quan hệ giả thiết bất lợi: 万一……，（就）……",
+      "structure": "万一 + Tình huống xấu hiếm gặp，（就）+ Hậu quả / Câu hỏi ứng phó",
+      "useVi": "Giả thiết một tình huống ngoài ý muốn, không mong đợi và xác suất thấp để dự phòng cách xử lý (nhỡ đâu…). Phía sau có thể có 就 hoặc không.",
+      "timeLabel": "05:39",
+      "examples": [
+        {
+          "zh": "我没带雨伞，万一下雨就麻烦了。",
+          "p": "Wǒ méi dài yǔsǎn, wànyī xiàyǔ jiù máfan le.",
+          "en": "I didn't bring an umbrella; if by any chance it rains, it'll be troublesome.",
+          "vi": "Tôi không mang ô, nhỡ đâu trời mưa thì phiền toái lắm."
+        },
+        {
+          "zh": "万一没买到车票，你怎么办？",
+          "p": "Wànyī méi mǎidào chēpiào, nǐ zěnme bàn?",
+          "en": "What will you do if by any chance you can't buy a train ticket?",
+          "vi": "Nhỡ đâu không mua được vé tàu thì bạn tính sao?"
+        }
+      ]
+    },
+    {
+      "t": "Quan hệ giả thiết ngược: （幸亏）……，不然……",
+      "structure": "（幸亏）+ Việc may mắn đã xảy ra，不然 + Hậu quả xấu nếu không có việc đó",
+      "useVi": "不然 nghĩa là \"nếu không như vậy thì…\", thường kết hợp với 幸亏 (có thể lược 幸亏) để nêu hậu quả xấu đã may mắn tránh được.",
+      "timeLabel": "07:48",
+      "examples": [
+        {
+          "zh": "幸亏在路上遇到你，不然我就迟到了。",
+          "p": "Xìngkuī zài lùshang yùdào nǐ, bùrán wǒ jiù chídào le.",
+          "en": "Luckily I ran into you on the way, otherwise I would have been late.",
+          "vi": "May mà gặp bạn trên đường, không thì tôi đã đến muộn rồi."
+        },
+        {
+          "zh": "救护车及时赶到了，不然就危险了。",
+          "p": "Jiùhùchē jíshí gǎndào le, bùrán jiù wēixiǎn le.",
+          "en": "The ambulance arrived in time; otherwise it would have been dangerous.",
+          "vi": "Xe cứu thương đã tới kịp lúc, nếu không thì nguy hiểm rồi."
+        }
+      ]
+    },
+    {
+      "t": "Quan hệ điều kiện duy nhất: 除非……，不然……",
+      "structure": "除非 + Điều kiện duy nhất，不然 + Kết quả bắt buộc/phủ định",
+      "useVi": "Sau 除非 là điều kiện duy nhất để tránh hoặc đạt được kết quả ở vế sau (trừ phi có điều kiện này, còn không thì…). Rất hay đi cặp với 不然 hoặc 否则.",
+      "timeLabel": "08:20",
+      "examples": [
+        {
+          "zh": "除非你道歉，不然他不会原谅你的。",
+          "p": "Chúfēi nǐ dàoqiàn, bùrán tā bú huì yuánliàng nǐ de.",
+          "en": "Unless you apologize, he won't forgive you.",
+          "vi": "Trừ phi bạn xin lỗi, nếu không anh ấy sẽ không tha thứ cho bạn đâu."
+        },
+        {
+          "zh": "除非生病，不然必须来上课。",
+          "p": "Chúfēi shēngbìng, bùrán bìxū lái shàngkè.",
+          "en": "Unless you are sick, you must come to class.",
+          "vi": "Trừ phi bị ốm, nếu không bắt buộc phải đến lớp."
+        }
+      ]
+    },
+    {
+      "t": "Quan hệ nhượng bộ: 哪怕……，也/还……",
+      "structure": "哪怕 + Hoàn cảnh bất lợi giả định，也/还 + Hành động kiên định",
+      "useVi": "Nhượng bộ trong tình huống cực đoan/bất lợi để nhấn mạnh ý chí kiên định không thay đổi ở vế sau (tương đương 即使……也……, khẩu ngữ hơn).",
+      "timeLabel": "09:56",
+      "examples": [
+        {
+          "zh": "哪怕下雨，他也坚持跑步。",
+          "p": "Nǎpà xiàyǔ, tā yě jiānchí pǎobù.",
+          "en": "Even if it rains, he still insists on jogging.",
+          "vi": "Cho dù trời mưa, anh ấy vẫn kiên trì chạy bộ."
+        },
+        {
+          "zh": "哪怕所有人反对，你还要坚持自己的想法。",
+          "p": "Nǎpà suǒyǒurén fǎnduì, nǐ hái yào jiānchí zìjǐ de xiǎngfǎ.",
+          "en": "Even if everyone opposes it, you should still stick to your own idea.",
+          "vi": "Cho dù tất cả mọi người phản đối, bạn vẫn nên kiên trì ý kiến của mình."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Tổng kết Bài 10 (11:48): 8 cấu trúc liên từ phức câu cốt lõi HSK 5 — tăng tiến ngược (不但不…反而…), lựa chọn (宁可…也不/也要…, 与其…不如…), giả thiết (假如…就…, 万一…就…, 幸亏…不然…), điều kiện duy nhất (除非…不然…), nhượng bộ (哪怕…也/还…).",
+    "Phân biệt 宁可…也不/也要… (chấp nhận điều xấu A để giữ B) với 与其…不如… (so sánh hai phương án, bỏ A chọn B)."
+  ]
+}

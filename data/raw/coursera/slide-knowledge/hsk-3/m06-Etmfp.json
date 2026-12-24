@@ -1,0 +1,64 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 6,
+  "moduleTitle": "Week 6 Commonly used sentence structures learning",
+  "itemId": "Etmfp",
+  "lessonTitle": "第一课 桌子上有什么？(Lesson 1 What's on the table?)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/Etmfp/zhuo-zi-shang-you-shi-yao-zhuozi-shang-you-shenme",
+  "durationSec": 696,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "终于", "p": "zhōngyú", "mEn": "finally; at last", "mVi": "cuối cùng thì" },
+    { "w": "把", "p": "bǎ", "mEn": "preposition (disposal sentence structure)", "mVi": "đem, lấy (câu chữ 把 chỉ sự xử trí)" },
+    { "w": "打扫", "p": "dǎsǎo", "mEn": "to clean; to sweep", "mVi": "dọn dẹp, quét dọn" },
+    { "w": "干净", "p": "gānjìng", "mEn": "clean", "mVi": "sạch sẽ" },
+    { "w": "最后", "p": "zuìhòu", "mEn": "last; final", "mVi": "cuối cùng" },
+    { "w": "香蕉", "p": "xiāngjiāo", "mEn": "banana", "mVi": "quả chuối" },
+    { "w": "半", "p": "bàn", "mEn": "half", "mVi": "một nửa (半个面包, 半个小时)" },
+    { "w": "饱", "p": "bǎo", "mEn": "full (from eating)", "mVi": "no (ăn no)" },
+    { "w": "盘子", "p": "pánzi", "mEn": "plate; dish", "mVi": "cái đĩa" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu chữ「把」với bổ ngữ kết quả &「在 + nơi chốn」:「把 + O + V + R / 在 + Place」",
+      "structure": "Subj. + (没)把 (bǎ) + Obj. + V. + [Bổ ngữ kết quả / 在 + Địa điểm]",
+      "useVi": "Nhấn mạnh việc xử trí đối tượng xác định khiến nó thay đổi trạng thái (把房间打扫干净) hoặc thay đổi vị trí (把盘子放在桌子上). Từ phủ định「没」hoặc động từ năng nguyện đứng TRƯỚC「把」.",
+      "examples": [
+        { "zh": "我把门打开。", "p": "Wǒ bǎ mén dǎkāi.", "en": "I open the door.", "vi": "Tôi mở cửa ra." },
+        { "zh": "我们把房间打扫干净。", "p": "Wǒmen bǎ fángjiān dǎsǎo gānjìng.", "en": "We clean this room up.", "vi": "Chúng tôi dọn dẹp căn phòng sạch sẽ." },
+        { "zh": "我们把这些东西都放在盘子里。", "p": "Wǒmen bǎ zhèxiē dōngxi dōu fàng zài pánzi lǐ.", "en": "We put all this stuff on the plate.", "vi": "Chúng tôi đặt tất cả những thứ này vào trong đĩa." },
+        { "zh": "她没把盘子放在桌子上。", "p": "Tā méi bǎ pánzi fàng zài zhuōzi shang.", "en": "She did not put the plate on the table.", "vi": "Cô ấy không đặt cái đĩa lên trên bàn." }
+      ],
+      "timeLabel": "06:59"
+    },
+    {
+      "t": "Câu tồn hiện chỉ sự tồn tại「Location + 有 + Object」",
+      "structure": "[Địa điểm / Phương vị] + 有 + [Số lượng + Danh từ không xác định]",
+      "useVi": "Biểu thị ở một vị trí nào đó có tồn tại người hoặc vật gì (trật tự: Nơi chốn + 有 + Đối tượng).",
+      "examples": [
+        { "zh": "教室里有几个学生。", "p": "Jiàoshì lǐ yǒu jǐ ge xuésheng.", "en": "There are a few students in the classroom.", "vi": "Trong phòng học có mấy học sinh." },
+        { "zh": "包里有两本书。", "p": "Bāo lǐ yǒu liǎng běn shū.", "en": "There are two books in the bag.", "vi": "Trong túi có hai quyển sách." },
+        { "zh": "桌子上还有最后一个香蕉和半个面包。", "p": "Zhuōzi shang hái yǒu zuìhòu yí ge xiāngjiāo hé bàn ge miànbāo.", "en": "There is one last banana and half a loaf of bread left on the table.", "vi": "Trên bàn vẫn còn một quả chuối cuối cùng và nửa cái bánh mì." }
+      ],
+      "timeLabel": "08:36"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Dọn bàn sau bữa ăn",
+      "timeLabel": "05:07",
+      "lines": [
+        { "speaker": "A", "zh": "终于吃完了，我们一起把这儿打扫干净吧。", "p": "Zhōngyú chī wán le, wǒmen yìqǐ bǎ zhèr dǎsǎo gānjìng ba.", "en": "Finally finished eating! Let's clean this place up together.", "vi": "Cuối cùng cũng ăn xong rồi, chúng mình cùng dọn sạch chỗ này nhé." },
+        { "speaker": "B", "zh": "桌子上还有最后一个香蕉和半个面包，你吃吗？", "p": "Zhuōzi shang hái yǒu zuìhòu yí ge xiāngjiāo hé bàn ge miànbāo, nǐ chī ma?", "en": "There is still one last banana and half a piece of bread on the table; do you want them?", "vi": "Trên bàn còn quả chuối cuối cùng và nửa cái bánh mì, bạn có ăn không?" },
+        { "speaker": "A", "zh": "不想吃了，我已经吃饱了。", "p": "Bù xiǎng chī le, wǒ yǐjīng chī bǎo le.", "en": "I don't want to eat anymore; I'm already full.", "vi": "Không muốn ăn nữa đâu, mình ăn no rồi." },
+        { "speaker": "B", "zh": "我们可以把这些东西都放在盘子里。", "p": "Wǒmen kěyǐ bǎ zhèxiē dōngxi dōu fàng zài pánzi lǐ.", "en": "We can put all these things on the plate.", "vi": "Chúng ta có thể để hết mấy thứ này vào trong đĩa." },
+        { "speaker": "A", "zh": "好的，你把盘子放在桌子上。我一会儿带回家去。", "p": "Hǎo de, nǐ bǎ pánzi fàng zài zhuōzi shang. Wǒ yíhuìr dài huí jiā qù.", "en": "Okay, put the plate on the table. I'll take it home in a moment.", "vi": "Được rồi, bạn đặt cái đĩa lên trên bàn nhé. Lát nữa mình mang về nhà." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「终于」(cuối cùng thì): 看了三天，这本书我终于看完了; 「干净」(sạch): 这个房间很干净; 「半」(nửa): 半个面包, 半个小时.",
+    "Exercise (09:55): 1. 桌子上有什么？→ b. 一瓶水 | 2. 你还想吃香蕉吗？→ c. 谢谢，我吃饱了 | 3. 你把东西放在哪儿了？→ a. 盘子里。"
+  ]
+}

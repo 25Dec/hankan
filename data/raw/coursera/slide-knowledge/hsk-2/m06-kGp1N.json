@@ -1,0 +1,68 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 6,
+  "moduleTitle": "Week 6 Discussion personal experience and feelings",
+  "itemId": "kGp1N",
+  "lessonTitle": "Lesson 21 生日快乐！ Shēnɡrì Kuàilè!",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/kGp1N/di-21ke",
+  "durationSec": 588,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "快乐", "p": "kuàilè", "mEn": "happy; joyful", "mVi": "vui vẻ, hạnh phúc" },
+    { "w": "哥哥", "p": "gēge", "mEn": "elder brother", "mVi": "anh trai" },
+    { "w": "妹妹", "p": "mèimei", "mEn": "younger sister", "mVi": "em gái" },
+    { "w": "给", "p": "gěi", "mEn": "to give", "mVi": "đưa cho, tặng cho" },
+    { "w": "日", "p": "rì", "mEn": "date; day", "mVi": "ngày (văn viết / lịch)" },
+    { "w": "只", "p": "zhī", "mEn": "measure word for cat, dog, bird, etc.", "mVi": "con (lượng từ động vật nhỏ)" },
+    { "w": "毛", "p": "máo", "mEn": "hair; fur", "mVi": "lông (động vật), tóc" },
+    { "w": "白", "p": "bái", "mEn": "white", "mVi": "trắng, màu trắng" },
+    { "w": "非常", "p": "fēicháng", "mEn": "very; extremely", "mVi": "vô cùng, rất" },
+    { "w": "它", "p": "tā", "mEn": "it", "mVi": "nó (chỉ vật / động vật)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Lặp lại tính từ đơn âm tiết: AA的 (长长的 / 白白的 / 大大的)",
+      "structure": "Adj. A → AA的 (chángcháng de / báibái de / dàdà de)",
+      "useVi": "Lặp lại tính từ đơn âm tiết kèm「的」để miêu tả đặc điểm một cách sinh động, giàu hình ảnh và thường mang sắc thái yêu mến (không dùng thêm「很」trước dạng lặp).",
+      "examples": [
+        { "zh": "这个孩子的眼睛大大的，和他的妈妈一样。", "p": "Zhège háizi de yǎnjing dàdà de, hé tā de māma yíyàng.", "en": "This child's eyes are big and bright, just like his mom's.", "vi": "Đôi mắt đứa bé này to tròn, giống hệt mẹ nó." },
+        { "zh": "这只小猫毛长长的，白白的，非常漂亮。", "p": "Zhè zhī xiǎomāo máo chángcháng de, báibái de, fēicháng piàoliang.", "en": "This kitten has long white fur and is extremely pretty.", "vi": "Chú mèo con này lông dài dài, trắng muốt, vô cùng xinh đẹp." }
+      ],
+      "timeLabel": "06:12"
+    },
+    {
+      "t": "Phó từ chỉ mức độ cao「非常」(fēicháng — vô cùng, rất)",
+      "structure": "Subj. + 非常 (fēicháng) + Adj. / Mental Verb",
+      "useVi": "Biểu thị mức độ cao hơn「很」, dùng trước tính từ, động từ tâm lý (非常喜欢) hoặc trong bổ ngữ trình độ (跑得非常快).",
+      "examples": [
+        { "zh": "今天非常冷。", "p": "Jīntiān fēicháng lěng.", "en": "Today is extremely cold.", "vi": "Hôm nay vô cùng lạnh." },
+        { "zh": "这只狗跑得非常快。", "p": "Zhè zhī gǒu pǎo de fēicháng kuài.", "en": "This dog runs extremely fast.", "vi": "Con chó này chạy nhanh vô cùng." }
+      ],
+      "timeLabel": "06:27"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Bất ngờ sinh nhật",
+      "timeLabel": "01:39",
+      "lines": [
+        { "speaker": "A, B", "zh": "生日快乐！", "p": "Shēngrì kuàilè!", "en": "Happy birthday!", "vi": "Chúc mừng sinh nhật!" },
+        { "speaker": "C", "zh": "啊，你们怎么知道今天是我的生日？", "p": "À, nǐmen zěnme zhīdào jīntiān shì wǒ de shēngrì?", "en": "Oh, how did you know today is my birthday?", "vi": "Á, sao các cậu biết hôm nay là sinh nhật mình?" },
+        { "speaker": "A", "zh": "是你哥哥昨天说的：“明天是我妹妹的生日。”", "p": "Shì nǐ gēge zuótiān shuō de: \"Míngtiān shì wǒ mèimei de shēngrì.\"", "en": "Your older brother told us yesterday: 'Tomorrow is my younger sister's birthday.'", "vi": "Là anh trai cậu nói hôm qua đấy: 'Ngày mai là sinh nhật em gái tôi'." },
+        { "speaker": "B", "zh": "这是给你的，快看看吧。", "p": "Zhè shì gěi nǐ de, kuài kànkan ba.", "en": "This is for you; hurry and take a look.", "vi": "Đây là quà tặng cậu, mau xem thử đi." },
+        { "speaker": "C", "zh": "小猫！太好了！", "p": "Xiǎo māo! Tài hǎo le!", "en": "A kitten! That's wonderful!", "vi": "Mèo con! Tuyệt quá!" }
+      ]
+    },
+    {
+      "title": "Text (二) — Nhật ký ngày sinh nhật",
+      "timeLabel": "01:55",
+      "lines": [
+        { "speaker": "Narrator", "zh": "今天是九月二日，我的生日，朋友们都对我说：“生日快乐！”有个朋友还送我一只小猫，毛长长的，白白的，眼睛也很漂亮，我非常喜欢它。", "p": "Jīntiān shì jiǔ yuè èr rì, wǒ de shēngrì, péngyoumen dōu duì wǒ shuō: \"Shēngrì kuàilè!\" Yǒu gè péngyou hái sòng wǒ yì zhī xiǎo māo, máo chángcháng de, báibái de, yǎnjing yě hěn piàoliang, wǒ fēicháng xǐhuan tā.", "en": "Today is September 2nd, my birthday; my friends all wished me 'Happy Birthday!' One friend also gave me a kitten with long white fur and very pretty eyes—I love it so much.", "vi": "Hôm nay là ngày 2 tháng 9, sinh nhật của tôi, bạn bè đều chúc tôi 'Sinh nhật vui vẻ!' Một người bạn còn tặng tôi một chú mèo con, lông dài dài trắng trắng, mắt cũng rất đẹp, tôi vô cùng thích nó." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise 1 — Chọn từ đúng (07:16): 1. 生日(快乐)! | 2. 哥哥比妹妹(大)一岁 | 3. 这本书是爸爸(给)我的 | 4. 今天是九月二(日) | 5. 我有一(只)白色的小猫 | 6. 我有一只狗，我很喜欢(它)。"
+  ]
+}

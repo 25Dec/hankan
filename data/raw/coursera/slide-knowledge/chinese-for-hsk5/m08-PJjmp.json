@@ -1,0 +1,44 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 8,
+  "moduleTitle": "汉语知识与技能·八 写作篇（二）",
+  "itemId": "PJjmp",
+  "lessonTitle": "第38课 表达方法——议论（1）(Viết — Nghị luận I: 3 đặc điểm, 3 yếu tố & cách làm nổi bật Luận điểm)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/PJjmp/zhi-shi-yu-ji-neng-38ke",
+  "durationSec": 429,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "论点", "p": "lùndiǎn", "mEn": "n. thesis; central argument", "mVi": "luận điểm" },
+    { "w": "论据", "p": "lùnjù", "mEn": "n. evidence; grounds of argument", "mVi": "luận cứ" },
+    { "w": "论证", "p": "lùnzhèng", "mEn": "n./v. argumentation; to prove/demonstrate", "mVi": "luận chứng, lập luận" },
+    { "w": "说服力", "p": "shuōfúlì", "mEn": "n. persuasiveness; convincing power", "mVi": "sức thuyết phục" },
+    { "w": "概括", "p": "gàikuò", "mEn": "v./n. to summarize; generalization", "mVi": "khái quát, tổng quát" },
+    { "w": "告示牌", "p": "gàoshìpái", "mEn": "n. notice board; sign", "mVi": "biển báo, bảng thông báo" },
+    { "w": "平衡", "p": "pínghéng", "mEn": "n./adj. balance; equilibrium", "mVi": "cân bằng (生态平衡)" },
+    { "w": "鲜明", "p": "xiānmíng", "mEn": "adj. clear-cut; distinct; vivid", "mVi": "rõ ràng, sắc nét (luận điểm)" },
+    { "w": "模棱两可", "p": "móléng liǎngkě", "mEn": "idiom: ambiguous; equivocal", "mVi": "nước đôi, mập mờ không rõ lập trường" },
+    { "w": "新颖", "p": "xīnyǐng", "mEn": "adj. novel; original; fresh", "mVi": "mới mẻ, độc đáo" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "3 đặc điểm văn Nghị luận & 3 yêu cầu đặt Luận điểm (论点) trong Viết tranh Q100",
+      "structure": "3 yếu tố: 论点 + 论据 + 论证 | 3 cách làm nổi bật 论点: ① 开门见山 (nêu ngay đầu bài) · ② 排比/反问 (nhấn mạnh giữa bài) · ③ 结尾总结 | Khung nghị luận: 我认为……是很有必要的。在……；而在……，有利于……",
+      "useVi": "Bài nghị luận cần 3 đặc điểm (理论性强, 概括性强, 逻辑性强) và luận điểm phải đạt 3 yêu cầu: 突出集中 (tập trung), 鲜明有针对性 (rõ lập trường, tránh 模棱两可), và 新颖有创意 (góc nhìn mới mẻ). Khi viết Q100 theo tranh biển báo (như biển cấm câu cá), mô tả ngắn gọn nội dung ảnh rồi dùng 我认为……是很有必要的 để mở luận điểm.",
+      "timeLabel": "03:32",
+      "examples": [
+        {
+          "zh": "[Bài mẫu nghị luận Q100 — Biển cấm câu cá] 这是一个禁止钓鱼的告示牌。上面画着小鱼和鱼钩，中间有一道粗粗的斜杠。我认为在不适合钓鱼的区域设置这样的牌子是很有必要的。在有些风景区，水池中的鱼是供人们观赏的；而在一些野外的水域中，一定数量的鱼有利于保持生态平衡。",
+          "p": "Zhè shì yí ge jìnzhǐ diàoyú de gàoshìpái...",
+          "en": "Argumentative Q100 model for a 'No Fishing' sign: briefly describes the sign, states thesis ('necessary to set up such signs'), and gives two parallel reasons using 分号 (；) and 而.",
+          "vi": "Bài mẫu Q100 kiểu nghị luận: tả ngắn biển báo cấm câu cá → nêu luận điểm 'rất cần thiết' → dùng cấu trúc song song 在有些……；而在一些……有利于保持生态平衡 để thuyết phục."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Cặp từ cố định trong viết nghị luận: 摆事实、讲道理 (đưa sự thật, phân tích lý lẽ); 有条有理、句句言之有理; 耳目一新 (mới mẻ hấp dẫn).",
+    "Lưu ý cấu trúc bị động/mục đích học thuật trong bài mẫu: 供人们观赏的 (dùng để mọi người thưởng ngoạn); 有利于保持生态平衡 (có lợi cho việc giữ cân bằng sinh thái)."
+  ]
+}

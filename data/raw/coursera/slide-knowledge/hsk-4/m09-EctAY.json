@@ -1,0 +1,78 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 9,
+  "moduleTitle": "第9周 HSK4级听力-2 (WEEK 9 HSK 4-LEVEL LISTENING COMPREHENSION-2)",
+  "itemId": "EctAY",
+  "lessonTitle": "第3课 听力3  (Lesson 3 Listening comprehension part III)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/EctAY/ting-li-3",
+  "durationSec": 550,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "吵", "p": "chǎo", "mEn": "adj. noisy", "mVi": "ồn ào" },
+    { "w": "法律", "p": "fǎlǜ", "mEn": "n. law", "mVi": "pháp luật" },
+    { "w": "硕士", "p": "shuòshì", "mEn": "n. master (degree)", "mVi": "thạc sĩ" },
+    { "w": "留校", "p": "liúxiào", "mEn": "v. stay at the university to work", "mVi": "ở lại trường công tác" },
+    { "w": "之内", "p": "zhīnèi", "mEn": "n. within (a limit/period)", "mVi": "trong vòng" },
+    { "w": "面试", "p": "miànshì", "mEn": "v./n. interview", "mVi": "phỏng vấn" },
+    { "w": "数学", "p": "shùxué", "mEn": "n. mathematics", "mVi": "toán học" },
+    { "w": "稍微", "p": "shāowēi", "mEn": "adv. slightly", "mVi": "hơi, một chút" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cụm khẩu ngữ Nghe Phần 3: ……的话 (nếu…) & ……之内 (trong vòng…) & 睡不好觉",
+      "structure": "(如果) + Điều kiện + 的话，…… | Thời gian/Phạm vi + 之内 | V + 不好 + O (睡不好觉)",
+      "useVi": "Ba cấu trúc tần suất cao trong hội thoại dài HSK 4: 可以的话 ('nếu có thể'), 一个星期之内 ('trong vòng 1 tuần'), và bổ ngữ khả năng phủ định chèn giữa động từ ly hợp 睡不好觉 ('không ngủ ngon được').",
+      "timeLabel": "08:19",
+      "examples": [
+        {
+          "zh": "我担心晚上会睡不好觉。",
+          "p": "Wǒ dānxīn wǎnshang huì shuì bu hǎo jiào.",
+          "en": "I'm worried I won't be able to sleep well at night.",
+          "vi": "Tôi lo buổi tối sẽ không ngủ ngon giấc được."
+        },
+        {
+          "zh": "可以的话，我想留校当老师。",
+          "p": "Kěyǐ dehuà, wǒ xiǎng liúxiào dāng lǎoshī.",
+          "en": "If possible, I want to stay at the school to be a teacher.",
+          "vi": "Nếu có thể, tôi muốn ở lại trường làm giáo viên."
+        },
+        {
+          "zh": "他们说一个星期之内会发邮件通知的。",
+          "p": "Tāmen shuō yí ge xīngqī zhīnèi huì fā yóujiàn tōngzhī de.",
+          "en": "They said they will notify by email within a week.",
+          "vi": "Họ nói sẽ gửi email thông báo trong vòng một tuần."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Luyện đề Nghe Phần 3 (Đợt 2 — Hội thoại dài) — Câu 26–28",
+      "timeLabel": "02:59",
+      "lines": [
+        {
+          "speaker": "题26 (C 有点儿吵)",
+          "zh": "女：上次看的那个房子你租了吗？男：没有。女：怎么没租呢？哪儿不合适？男：我觉得那儿周围有点吵，我担心晚上会睡不好觉。问：男的觉得那个房子怎么样？",
+          "p": "Nǚ: Shàngcì kàn de nàge fángzi nǐ zūle ma? Nán: Méiyǒu. Nǚ: Zěnme méi zū ne? Nǎr bù héshì? Nán: Wǒ juéde nàr zhōuwéi yǒudiǎn chǎo, wǒ dānxīn wǎnshang huì shuì bu hǎo jiào.",
+          "vi": "Nữ: Căn nhà xem lần trước anh thuê chưa? Nam: Chưa, tôi thấy xung quanh hơi ồn, sợ tối không ngủ ngon được. → Đáp án: C 有点儿吵."
+        },
+        {
+          "speaker": "题27 (A 法律)",
+          "zh": "男：你硕士读的什么专业？女：法律，国际法。男：那你是打算将来当律师？女：不一定，我还是比较喜欢在学校工作，可以的话，我想留校当老师。问：女的学的是哪个专业？",
+          "p": "Nán: Nǐ shuòshì dú de shénme zhuānyè? Nǚ: Fǎlǜ, guójìfǎ. Nán: Nà nǐ shì dǎsuàn jiānglái dāng lǜshī? Nǚ: Bù yídìng, wǒ háishi bǐjiào xǐhuan zài xuéxiào gōngzuò, kěyǐ dehuà, wǒ xiǎng liúxiào dāng lǎoshī.",
+          "vi": "Nam: Thạc sĩ bạn học ngành gì? Nữ: Luật, luật quốc tế. Nếu có thể mình muốn ở lại trường làm giảng viên. → Đáp án: A 法律."
+        },
+        {
+          "speaker": "题28 (C 去面试了)",
+          "zh": "女：哥，今天面试怎么样？男：还行，刚开始稍微有点儿紧张，后来慢慢就好了。女：那什么时候可以知道结果？男：他们说一个星期之内会发邮件通知的。问：关于男的，下列哪个正确？",
+          "p": "Nǚ: Gē, jīntiān miànshì zěnmeyàng? Nán: Hái xíng, gāng kāishǐ shāowēi yǒudiǎnr jǐnzhāng, hòulái mànmàn jiù hǎo le. Nǚ: Nà shénme shíhou kěyǐ zhīdào jiéguǒ? Nán: Tāmen shuō yí ge xīngqī zhīnèi huì fā yóujiàn tōngzhī de.",
+          "vi": "Nữ: Anh ơi phỏng vấn hôm nay sao rồi? Nam: Cũng ổn, lúc đầu hơi run chút, trong vòng một tuần họ sẽ gửi email báo kết quả. → Đáp án: C 去面试了."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Ôn nhanh 5 câu khẩu ngữ trọng điểm trên slide Review (08:19): 睡不好觉 (không ngủ ngon), 硕士读的什么专业, 可以的话 (nếu có thể), 还行 (cũng ổn), 一个星期之内 (trong vòng 1 tuần)."
+  ]
+}

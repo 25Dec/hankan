@@ -1,0 +1,76 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 8,
+  "moduleTitle": "第8周  HSK4级阅读和写作-1 (WEEK 8 HSK 4-LEVEL READING AND WRITING-1)",
+  "itemId": "wOUEO",
+  "lessonTitle": "第2课 HSK4级阅读2 (Lesson2 Reading part II)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/wOUEO/yue-du-2",
+  "durationSec": 519,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "准时", "p": "zhǔnshí", "mEn": "adj. on time; punctual", "mVi": "đúng giờ" },
+    { "w": "号码", "p": "hàomǎ", "mEn": "n. number", "mVi": "mã số, số điện thoại" },
+    { "w": "却", "p": "què", "mEn": "adv. yet; however", "mVi": "nhưng lại" },
+    { "w": "留", "p": "liú", "mEn": "v. to leave (an impression)", "mVi": "để lại, lưu lại" },
+    { "w": "轻松", "p": "qīngsōng", "mEn": "adj. easy; relaxed", "mVi": "nhẹ nhàng, dễ dàng" },
+    { "w": "申请", "p": "shēnqǐng", "mEn": "v. to apply for", "mVi": "nộp đơn xin, đăng ký xin" },
+    { "w": "奖学金", "p": "jiǎngxuéjīn", "mEn": "n. scholarship", "mVi": "học bổng" },
+    { "w": "收", "p": "shōu", "mEn": "v. to receive", "mVi": "nhận được" },
+    { "w": "来得及", "p": "láidejí", "mEn": "v. still have enough time", "mVi": "còn kịp" },
+    { "w": "座位", "p": "zuòwèi", "mEn": "n. seat", "mVi": "chỗ ngồi" },
+    { "w": "困难", "p": "kùnnan", "mEn": "adj./n. difficult; difficulty", "mVi": "khó khăn" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Đọc Phần 1 theo quan hệ ngữ nghĩa (Đề H41222 Q46–55)",
+      "structure": "Tìm từ gợi ý ngữ nghĩa tương ứng: 8点/迟到 ↔ 准时 | 11个数字 ↔ 手机号码 | 从来没来过 vs 熟悉 ↔ 却 | 邮件发到邮箱 ↔ 收到",
+      "useVi": "Lưu ý: Video này trên Coursera thuộc phần luyện đề Reading Part I thứ hai (H41222 Q46–55). Nhấn mạnh kỹ thuật nối cặp ngữ nghĩa và mẫu câu cố định: Sth. 给 sb. 留下了很深的印象; 非常 + Adj/động từ tâm lý.",
+      "timeLabel": "08:19",
+      "examples": [
+        {
+          "zh": "那位女演员给我们（留）下了很深的印象。",
+          "p": "Nà wèi nǚ yǎnyuán gěi wǒmen (liú)xiàle hěn shēn de yìnxiàng.",
+          "en": "That actress left a very deep impression on us.",
+          "vi": "Nữ diễn viên đó đã để lại ấn tượng rất sâu sắc cho chúng tôi."
+        },
+        {
+          "zh": "昨天的乒乓球比赛他赢得非常（轻松）。",
+          "p": "Zuótiān de pīngpāngqiú bǐsài tā yíng de fēicháng (qīngsōng).",
+          "en": "He won yesterday's table tennis match very easily.",
+          "vi": "Trận bóng bàn hôm qua anh ấy thắng vô cùng nhẹ nhàng."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Giải đề Đọc Phần 1 — H41222 Câu 46–50",
+      "timeLabel": "03:15",
+      "lines": [
+        {
+          "speaker": "46–50",
+          "zh": "46. 明天早上8点(B 准时)出发，千万别迟到。 | 47. 在中国，手机(F 号码)一般由11个数字组成。 | 48. 真奇怪，我从来没有来过这儿，(A 却)对这里有种熟悉的感觉。 | 49. 那位女演员给我们(C 留)下了很深的印象。 | 50. 昨天的乒乓球比赛他赢得非常(E 轻松)。",
+          "p": "46-B zhǔnshí | 47-F hàomǎ | 48-A què | 49-C liú | 50-E qīngsōng",
+          "vi": "Đáp án H41222 Q46–50: 46-B (8点准时出发), 47-F (手机号码由11个数字组成), 48-A (从来没来过…却熟悉), 49-C (留下很深的印象), 50-E (赢得非常轻松)."
+        }
+      ]
+    },
+    {
+      "title": "Giải đề Đọc Phần 1 — H41222 Câu 51–55",
+      "timeLabel": "07:15",
+      "lines": [
+        {
+          "speaker": "51–55",
+          "zh": "51. 小云，你今年夏天就毕业了吧？找到工作了吗？— 没有，我已经(D 申请)了奖学金，打算出国读博士。 | 52. 我把那篇文章发到你邮箱里了，你(E 收)到了吗？— 我刚刚看了邮箱，没有新邮件。 | 53. 对不起，这个问题我还要再考虑一下，明天告诉你晚不晚？— 好的，没问题，(A 来得及)。 | 54. 我在网上买电影票呢，你要坐第几排？— 我想要中间的(F 座位)。 | 55. 小张，你有什么意见？— 按照现在的速度，想要在规定时间内完成计划，好像有点儿(B 困难)。",
+          "p": "51-D shēnqǐng | 52-E shōu | 53-A láidejí | 54-F zuòwèi | 55-B kùnnan",
+          "vi": "Đáp án H41222 Q51–55: 51-D (申请奖学金), 52-E (收到邮件), 53-A (明天晚不晚→来得及), 54-F (中间的座位), 55-B (有点儿困难)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Lưu ý cấu trúc từ loại trên slide (03:15 & 04:04): 非常 + tính từ hoặc động từ tâm lý (喜欢, 感谢, 害怕); cấu trúc cố định Sth. 给 sb. 留下了印象 (để lại ấn tượng cho ai).",
+    "Mẹo nối quan hệ giữa các từ (slide 08:19): 8点/别迟到 → 准时; 11个数字 → 手机号码; 发到邮箱/新邮件 → 收到."
+  ]
+}

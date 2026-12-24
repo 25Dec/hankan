@@ -1,0 +1,110 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 5,
+  "moduleTitle": "汉语知识与技能·五 听力理解篇（二）",
+  "itemId": "iODTM",
+  "lessonTitle": "第25课 经济 (Nghe hiểu — Kinh tế: lợi nhuận, cổ phiếu, 出口/进口 & 谈判)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/iODTM/zhi-shi-yu-ji-neng-di-25ke",
+  "durationSec": 654,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "利润", "p": "lìrùn", "mEn": "n. profit", "mVi": "lợi nhuận" },
+    { "w": "市场", "p": "shìchǎng", "mEn": "n. market", "mVi": "thị trường" },
+    { "w": "规模", "p": "guīmó", "mEn": "n. size; scale", "mVi": "quy mô" },
+    { "w": "扩大", "p": "kuòdà", "mEn": "v. to expand; to enlarge", "mVi": "mở rộng" },
+    { "w": "钢铁", "p": "gāngtiě", "mEn": "n. steel", "mVi": "gang thép" },
+    { "w": "原料", "p": "yuánliào", "mEn": "n. raw material", "mVi": "nguyên liệu" },
+    { "w": "下降", "p": "xiàjiàng", "mEn": "v. to drop; to fall", "mVi": "giảm xuống, sụt giảm" },
+    { "w": "相对", "p": "xiāngduì", "mEn": "adj./adv. relative; relatively", "mVi": "tương đối" },
+    { "w": "投资", "p": "tóuzī", "mEn": "v. to invest", "mVi": "đầu tư" },
+    { "w": "股市", "p": "gǔshì", "mEn": "n. stock market", "mVi": "thị trường chứng khoán" },
+    { "w": "股票", "p": "gǔpiào", "mEn": "n. stock; share", "mVi": "cổ phiếu" },
+    { "w": "支", "p": "zhī", "mEn": "m.w. (for stocks, pens, songs)", "mVi": "mã (lượng từ cổ phiếu: 一支股票)" },
+    { "w": "风险", "p": "fēngxiǎn", "mEn": "n. risk; venture", "mVi": "rủi ro" },
+    { "w": "出口", "p": "chūkǒu", "mEn": "v. to export (antonym: 进口)", "mVi": "xuất khẩu (trái nghĩa: 进口 nhập khẩu)" },
+    { "w": "谈判", "p": "tánpàn", "mEn": "v./n. to negotiate; negotiation", "mVi": "đàm phán, thương lượng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc kinh tế – thương mại: 再加上……, cặp 出口到 vs 从……进口 & 谈判 (v./n.)",
+      "structure": "Nguyên nhân 1，再加上 + Nguyên nhân 2，结果相对就…… | A国出口到B国 ↔ B国从A国进口 | 一支股票",
+      "useVi": "Từ nối 再加上 bổ sung thêm một nguyên nhân quan trọng (hơn nữa lại cộng thêm…). Trong thương mại quốc tế chú ý giới từ đi kèm: 出口到 + nước nhập, 从 + nước xuất + 进口. 谈判 vừa làm động từ (谈判了三天) vừa làm danh từ (第一次谈判).",
+      "timeLabel": "09:23",
+      "examples": [
+        {
+          "zh": "今年市场规模扩大了，再加上钢铁等原料的价格下降，利润相对就提高了。",
+          "p": "Jīnnián shìchǎng guīmó kuòdà le, zài jiāshàng gāngtiě děng yuánliào de jiàgé xiàjiàng, lìrùn xiāngduì jiù tígāo le.",
+          "en": "This year market scale expanded, plus raw material prices like steel fell, so profits rose relatively.",
+          "vi": "Năm nay quy mô thị trường mở rộng, cộng thêm giá nguyên liệu như gang thép giảm, lợi nhuận tương đối cũng tăng lên."
+        },
+        {
+          "zh": "A国的手机出口到B国，B国从A国进口手机。",
+          "p": "A guó de shǒujī chūkǒu dào B guó, B guó cóng A guó jìnkǒu shǒujī.",
+          "en": "Country A exports mobile phones to Country B; Country B imports mobile phones from Country A.",
+          "vi": "Điện thoại của nước A xuất khẩu sang nước B; nước B nhập khẩu điện thoại từ nước A."
+        },
+        {
+          "zh": "两个公司在谈判，谈判了三天，这是第一次谈判。",
+          "p": "Liǎng ge gōngsī zài tánpàn, tánpànle sān tiān, zhè shì dì-yī cì tánpàn.",
+          "en": "The two companies are negotiating; they have negotiated for three days, and this is the first negotiation.",
+          "vi": "Hai công ty đang đàm phán, đã đàm phán 3 ngày rồi, đây là cuộc đàm phán đầu tiên."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听对话 1 — 公司利润提高的原因 (Nguyên nhân lợi nhuận công ty tăng)",
+      "timeLabel": "03:32",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "听张总说今年公司的利润不错。",
+          "p": "Tīng Zhāng zǒng shuō jīnnián gōngsī de lìrùn búcuò.",
+          "vi": "Nghe Tổng giám đốc Trương nói năm nay lợi nhuận công ty khá tốt."
+        },
+        {
+          "speaker": "男",
+          "zh": "是啊，今年市场规模扩大了，再加上钢铁等原料的价格下降，利润相对就提高了。",
+          "p": "Shì a, jīnnián shìchǎng guīmó kuòdà le, zài jiāshàng gāngtiě děng yuánliào de jiàgé xiàjiàng, lìrùn xiāngduì jiù tígāo le.",
+          "vi": "Đúng vậy, năm nay quy mô thị trường mở rộng, cộng thêm giá nguyên liệu như thép giảm nên lợi nhuận tương đối tăng lên."
+        },
+        {
+          "speaker": "问",
+          "zh": "男的认为利润提高的原因有什么？（A 引进了人才 B 生产效率提高了 C 原料价格下降了 D 更新了管理制度 → Đáp án: C）",
+          "p": "Nánde rènwéi lìrùn tígāo de yuányīn yǒu shénme?",
+          "vi": "Người nam cho rằng nguyên nhân lợi nhuận tăng có điều gì? → C. Giá nguyên liệu giảm."
+        }
+      ]
+    },
+    {
+      "title": "听对话 2 — 投资股市的风险 (Rủi ro khi đầu tư chứng khoán)",
+      "timeLabel": "07:48",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "我想拿几万块钱投资股市，你知道哪支股票好吗？",
+          "p": "Wǒ xiǎng ná jǐ wàn kuài qián tóuzī gǔshì, nǐ zhīdào nǎ zhī gǔpiào hǎo ma?",
+          "vi": "Tôi định bỏ vài vạn tệ đầu tư chứng khoán, cô biết mã cổ phiếu nào tốt không?"
+        },
+        {
+          "speaker": "女",
+          "zh": "我不建议你买股票，股市风险很大。",
+          "p": "Wǒ bú jiànyì nǐ mǎi gǔpiào, gǔshì fēngxiǎn hěn dà.",
+          "vi": "Tôi không khuyên anh mua cổ phiếu đâu, thị trường chứng khoán rủi ro rất lớn."
+        },
+        {
+          "speaker": "问",
+          "zh": "女的是什么态度？（A 赞成 B 反对 C 无所谓 D 再考虑考虑 → Đáp án: B）",
+          "p": "Nǚde shì shénme tàidù?",
+          "vi": "Thái độ của người nữ là gì? → B. Phản đối (不建议 = 反对)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách gọi chức danh công sở Trung Quốc: Họ + 总 (张总 = Tổng giám đốc Trương).",
+    "4 từ vựng thái độ cốt lõi thường xuất hiện trong câu hỏi Nghe hiểu HSK 5: 赞成 (tán thành), 反对 (phản đối), 无所谓 (sao cũng được), 再考虑考虑 (cân nhắc thêm)."
+  ]
+}

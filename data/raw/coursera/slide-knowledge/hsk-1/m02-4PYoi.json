@@ -1,0 +1,79 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 2,
+  "moduleTitle": "Family and school/university",
+  "itemId": "4PYoi",
+  "lessonTitle": "Lesson 2 我有一只大狗 Wǒ yǒu yì zhī dà ɡǒu I have a big dog",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/4PYoi/lecture",
+  "durationSec": 460,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "狗", "p": "gǒu", "mEn": "dog", "mVi": "chó" },
+    { "w": "猫", "p": "māo", "mEn": "cat", "mVi": "mèo" },
+    { "w": "大", "p": "dà", "mEn": "big", "mVi": "to, lớn" },
+    { "w": "小", "p": "xiǎo", "mEn": "small", "mVi": "nhỏ, bé" },
+    { "w": "有", "p": "yǒu", "mEn": "to have", "mVi": "có" },
+    { "w": "没有", "p": "méiyǒu", "mEn": "not have", "mVi": "không có" },
+    { "w": "哥哥", "p": "gēge", "mEn": "elder brother", "mVi": "anh trai" },
+    { "w": "钱", "p": "qián", "mEn": "money", "mVi": "tiền" },
+    { "w": "只", "p": "zhī", "mEn": "measure word for animals", "mVi": "con (lượng từ cho động vật)" },
+    { "w": "吗", "p": "ma", "mEn": "yes/no question particle", "mVi": "không? (trợ từ nghi vấn cuối câu)" },
+    { "w": "兔子", "p": "tùzi", "mEn": "rabbit", "mVi": "thỏ" },
+    { "w": "老虎", "p": "lǎohǔ", "mEn": "tiger", "mVi": "hổ" },
+    { "w": "鸭子", "p": "yāzi", "mEn": "duck", "mVi": "vịt" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu sở hữu với「有 / 没有」: Subj. + 有 (yǒu) + Obj.",
+      "structure": "Subj. + 有 (yǒu) + Obj. | Phủ định: Subj. + 没有 (méiyǒu) + Obj.",
+      "useVi": "Động từ「有」diễn tả sở hữu; dạng phủ định bắt buộc dùng「没有」(KHÔNG dùng「不有」).",
+      "examples": [
+        { "zh": "我有狗。我没有猫。", "p": "Wǒ yǒu gǒu. Wǒ méiyǒu māo.", "en": "I have a dog. I don't have a cat.", "vi": "Tôi có chó. Tôi không có mèo." },
+        { "zh": "我没有哥哥。", "p": "Wǒ méiyǒu gēge.", "en": "I don't have an elder brother.", "vi": "Tôi không có anh trai." },
+        { "zh": "我没有钱。", "p": "Wǒ méiyǒu qián.", "en": "I don't have money.", "vi": "Tôi không có tiền." }
+      ],
+      "timeLabel": "01:39"
+    },
+    {
+      "t": "Câu hỏi Có/Không với trợ từ「吗」(ma)",
+      "structure": "Câu trần thuật + 吗 (ma)?",
+      "useVi": "Chỉ cần thêm「吗」vào cuối câu khẳng định hoặc phủ định để biến thành câu hỏi Yes/No mà không đảo trật tự từ.",
+      "examples": [
+        { "zh": "他有狗。→ 他有狗吗？", "p": "Tā yǒu gǒu. -> Tā yǒu gǒu ma?", "en": "He has a dog. -> Does he have a dog?", "vi": "Anh ấy có chó. → Anh ấy có chó không?" },
+        { "zh": "她没有猫。→ 她没有猫吗？", "p": "Tā méiyǒu māo. -> Tā méiyǒu māo ma?", "en": "She doesn't have a cat. -> Doesn't she have a cat?", "vi": "Cô ấy không có mèo. → Cô ấy không có mèo à?" }
+      ],
+      "timeLabel": "05:08"
+    },
+    {
+      "t": "Lượng từ động vật「只」(zhī)",
+      "structure": "Số từ + 只 (zhī) + (Định ngữ) + Danh từ động vật",
+      "useVi": "Dùng lượng từ「只」trước nhiều loài động vật nhỏ/vừa: 一只大狗, 一只三岁的小猫, 一只兔子, 一只老虎, 一只鸭子.",
+      "examples": [
+        { "zh": "我有一只大狗。", "p": "Wǒ yǒu yì zhī dà gǒu.", "en": "I have a big dog.", "vi": "Tôi có một con chó to." },
+        { "zh": "我有一只三岁的小猫。", "p": "Wǒ yǒu yì zhī sān suì de xiǎo māo.", "en": "I have a 3-year-old cat.", "vi": "Tôi có một con mèo nhỏ 3 tuổi." }
+      ],
+      "timeLabel": "05:56"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue",
+      "timeLabel": "04:20",
+      "lines": [
+        { "speaker": "A", "zh": "旭东，你有狗吗？", "p": "Xùdōng, nǐ yǒu gǒu ma?", "en": "Xudong, do you have a dog?", "vi": "Húc Đông, bạn có chó không?" },
+        { "speaker": "B", "zh": "有。我有一只大狗。", "p": "Yǒu. Wǒ yǒu yì zhī dà gǒu.", "en": "Yes. I have a big dog.", "vi": "Có. Tôi có một con chó to." },
+        { "speaker": "A", "zh": "你的狗多大了？", "p": "Nǐ de gǒu duō dà le?", "en": "How old is your dog?", "vi": "Chó của bạn mấy tuổi rồi?" },
+        { "speaker": "B", "zh": "七岁了。小蓓，你有狗吗？", "p": "Qī suì le. Xiǎobèi, nǐ yǒu gǒu ma?", "en": "Seven years old. Xiaobei, do you have a dog?", "vi": "7 tuổi rồi. Tiểu Bội, bạn có chó không?" },
+        { "speaker": "A", "zh": "我没有狗。我有一只三岁的小猫。", "p": "Wǒ méiyǒu gǒu. Wǒ yǒu yì zhī sān suì de xiǎo māo.", "en": "I don't have a dog. I have a 3-year-old small cat.", "vi": "Tôi không có chó. Tôi có một con mèo nhỏ 3 tuổi." },
+        { "speaker": "B", "zh": "我的大狗叫汪汪。", "p": "Wǒ de dà gǒu jiào Wāngwang.", "en": "My big dog is called Wangwang.", "vi": "Con chó to của tôi tên là Gâu Gâu." },
+        { "speaker": "A", "zh": "我的小猫叫喵喵。", "p": "Wǒ de xiǎo māo jiào Miāomiao.", "en": "My small cat is called Miaomiao.", "vi": "Con mèo nhỏ của tôi tên là Meo Meo." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Q&A tóm tắt (03:32): 旭东有一只大狗 (7岁, 叫汪汪) | 小蓓有一只小猫 (3岁, 叫喵喵).",
+    "Lượng từ 只 mở rộng (05:56): 一只兔子 (thỏ), 一只老虎 (hổ), 一只鸭子 (vịt).",
+    "Listening Exercise (06:28): 1. The man has a (cat/dog) | 2. The dog's name is (Lìli/Dōngdong) | 3. Who is 5 years old? (Lìli/Dōngdong)."
+  ]
+}

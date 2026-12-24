@@ -1,0 +1,50 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Introduction of HSK Level 3 and Test Strategies",
+  "itemId": "wKWAP",
+  "lessonTitle": "第二课 听力第二部分 Listening II",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/wKWAP/ting-li-ting-li-di-11-di-20ti",
+  "durationSec": 667,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "护照", "p": "hùzhào", "mEn": "passport", "mVi": "hộ chiếu" },
+    { "w": "办公室", "p": "bàngōngshì", "mEn": "office", "mVi": "văn phòng" },
+    { "w": "新鲜", "p": "xīnxiān", "mEn": "fresh; novel", "mVi": "tươi mới, mới mẻ" },
+    { "w": "习惯", "p": "xíguàn", "mEn": "to be used to; habit", "mVi": "quen với, thói quen" },
+    { "w": "邻居", "p": "línjū", "mEn": "neighbor", "mVi": "hàng xóm" },
+    { "w": "照顾", "p": "zhàogù", "mEn": "to look after; to take care of", "mVi": "chăm sóc" },
+    { "w": "刷牙", "p": "shuāyá", "mEn": "to brush teeth", "mVi": "đánh răng" },
+    { "w": "完成", "p": "wánchéng", "mEn": "to complete", "mVi": "hoàn thành" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Nghe Phần 2 (Câu 11–20 Đúng/Sai): 3 bước「读句子 → 抓关键信息 → 判断对错」",
+      "structure": "1. 读句子 (Đọc trước câu phán đoán ★) → 2. 抓关键信息 (Đối chiếu địa điểm / thời gian / phủ định / chủ thể) → 3. 判断对错 (✓ hay ×)",
+      "useVi": "HSK 3 Nghe Phần 2 gồm 10 đoạn văn ngắn, mỗi đoạn kèm 1 câu nhận định (★) để chọn Đúng (✓) hoặc Sai (×). Các bẫy phổ biến: đổi địa điểm (家里的桌子 ≠ 办公室), đổi đối tượng hành động (自己 ≠ 老师), hoặc đảo nghĩa cảm xúc (真漂亮 ≠ 不喜欢下雪).",
+      "examples": [
+        { "zh": "我现在在去机场的路上，但我忘记带护照了。应该在家里的桌子上。★ 他把护照放在办公室了。（×）", "p": "Wǒ xiànzài zài qù jīchǎng de lùshang, dàn wǒ wàngjì dài hùzhào le. Yīnggāi zài jiālǐ de zhuōzi shang. ★ Tā bǎ hùzhào fàng zài bàngōngshì le.", "en": "I'm on the way to the airport but forgot my passport; it should be on the table at home. ★ He left his passport in the office. (False)", "vi": "Tôi đang ra sân bay nhưng quên hộ chiếu rồi, chắc để trên bàn ở nhà. ★ Anh ấy để hộ chiếu ở văn phòng. (Sai)" },
+        { "zh": "刚来北京的时候，我觉得什么都很新鲜。六年过去了，我已经很习惯这儿了。★ 他来北京六年了。（✓）", "p": "Gāng lái Běijīng de shíhou, wǒ juéde shénme dōu hěn xīnxiān. Liù nián guòqù le, wǒ yǐjīng hěn xíguàn zhèr le. ★ Tā lái Běijīng liù nián le.", "en": "When I first came to Beijing everything felt new. Six years have passed and I'm used to it now. ★ He has been in Beijing for six years. (True)", "vi": "Lúc mới tới Bắc Kinh tôi thấy gì cũng mới mẻ. Sáu năm trôi qua, tôi đã rất quen ở đây. ★ Anh ấy đến Bắc Kinh 6 năm rồi. (Đúng)" }
+      ],
+      "timeLabel": "10:11"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Sample Paper Listening II (Câu 11–15) — Nghe đoạn ngắn chọn Đúng/Sai",
+      "timeLabel": "06:28",
+      "lines": [
+        { "speaker": "11", "zh": "我现在在去机场的路上，但我忘记带护照了。应该在家里的桌子上，你找一下，然后打个车给我送来，我在机场等你。★ 他把护照放在办公室了。（×）", "p": "Wǒ xiànzài zài qù jīchǎng de lùshang, dàn wǒ wàngjì dài hùzhào le. Yīnggāi zài jiālǐ de zhuōzi shang... ★ Tā bǎ hùzhào fàng zài bàngōngshì le.", "en": "Forgot passport on the table at home (not at the office). (False)", "vi": "Quên hộ chiếu trên bàn ở nhà (không phải ở văn phòng) → Sai (×)." },
+        { "speaker": "12", "zh": "刚来北京的时候，我觉得什么都很新鲜，也有些不习惯的地方。六年过去了，我已经很习惯这儿了。★ 他来北京六年了。（✓）", "p": "Gāng lái Běijīng de shíhou, wǒ juéde shénme dōu hěn xīnxiān... Liù nián guòqù le, wǒ yǐjīng hěn xíguàn zhèr le. ★ Tā lái Běijīng liù nián le.", "en": "Six years have passed since arriving in Beijing. (True)", "vi": "Đã 6 năm trôi qua kể từ khi tới Bắc Kinh → Đúng (✓)." },
+        { "speaker": "13", "zh": "下个月准备休息一星期，我打算去旅游，所以想请邻居帮我照顾我的小狗。★ 他打算带小狗去外地玩儿。（×）", "p": "Xià ge yuè zhǔnbèi xiūxi yì xīngqī, wǒ dǎsuàn qù lǚyóu, suǒyǐ xiǎng qǐng línjū bāng wǒ zhàogù wǒ de xiǎogǒu. ★ Tā dǎsuàn dài xiǎogǒu qù wàidì wánr.", "en": "Plans to ask neighbor to look after the dog while traveling (not bring the dog). (False)", "vi": "Định nhờ hàng xóm trông chó giúp khi đi du lịch (không phải mang chó đi) → Sai (×)." },
+        { "speaker": "14", "zh": "今天的雪下得真大，树上、地上都白了，真漂亮。你带相机了吗？★ 他不喜欢下雪。（×）", "p": "Jīntiān de xuě xià de zhēn dà, shùshang, dìshang dōu bái le, zhēn piàoliang. Nǐ dài xiàngjī le ma? ★ Tā bù xǐhuan xiàxuě.", "en": "Praises the heavy snow as very pretty and asks for a camera. (False)", "vi": "Khen tuyết rơi đẹp quá và hỏi mang máy ảnh không → Sai (×)." },
+        { "speaker": "15", "zh": "女儿上学以后变化非常大，过去她总是要我或者她妈妈为她穿衣服，现在，穿衣服、洗脸、刷牙，她都能自己完成了。★ 现在老师帮女儿穿衣服。（×）", "p": "Nǚ'ér shàngxué yǐhòu biànhuà fēicháng dà... xiànzài, chuān yīfu, xǐliǎn, shuāyá, tā dōu néng zìjǐ wánchéng le. ★ Xiànzài lǎoshī bāng nǚ'ér chuān yīfu.", "en": "Daughter now dresses, washes face, and brushes teeth all by herself. (False)", "vi": "Bây giờ con gái tự mặc quần áo, rửa mặt, đánh răng được hết (không phải cô giáo giúp) → Sai (×)." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Ví dụ mẫu trên slide (00:52): 「为了让自己更健康，他每天都花一个小时去锻炼身体。★ 他希望自己很健康。(✓)」; 「看了看手表，才5点。过了一会儿再看表，还是5点，我这才发现我的手表不走了。★ 那块儿手表不是他的。(×)」.",
+    "Tổng kết đáp án Câu 11–15: 11-×, 12-✓, 13-×, 14-×, 15-×."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 10,
+  "moduleTitle": "考试指导·二 阅读考试指导篇",
+  "itemId": "g03QX",
+  "lessonTitle": "考试指导第6课 阅读第一部分（一）：词语搭配 (Đọc P1 Q46–60: Kết hợp từ cố định)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/g03QX/kao-shi-zhi-dao-di-6ke",
+  "durationSec": 620,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "戴", "p": "dài", "mEn": "v. to wear (glasses, hat, watch)", "mVi": "đeo (kính, đồng hồ), đội (mũ)" },
+    { "w": "古铜色", "p": "gǔtóngsè", "mEn": "n./adj. bronze-colored; tanned", "mVi": "màu đồng cổ, rám nắng khỏe khoắn" },
+    { "w": "充满", "p": "chōngmǎn", "mEn": "v. to be full of; brimming with", "mVi": "tràn đầy (充满活力)" },
+    { "w": "活力", "p": "huólì", "mEn": "n. vitality; vigor; energy", "mVi": "sức sống, sinh lực" },
+    { "w": "享受", "p": "xiǎngshòu", "mEn": "v. to enjoy", "mVi": "tận hưởng (享受美食)" },
+    { "w": "姿势", "p": "zīshì", "mEn": "n. posture; pose (摆姿势)", "mVi": "tư thế, dáng điệu" },
+    { "w": "从事", "p": "cóngshì", "mEn": "v. to engage in; to work in", "mVi": "làm (công việc/ngành nghề)" },
+    { "w": "面临", "p": "miànlín", "mEn": "v. to face; to confront (challenges)", "mVi": "đối mặt với (thách thức)" },
+    { "w": "结实", "p": "jiēshi", "mEn": "adj. sturdy; strong; muscular", "mVi": "chắc khỏe, rắn chắc (肌肉结实)" },
+    { "w": "繁荣", "p": "fánróng", "mEn": "adj. prosperous; flourishing", "mVi": "phồn vinh, thịnh vượng (经济繁荣)" },
+    { "w": "苗条", "p": "miáotiao", "mEn": "adj. slender; slim", "mVi": "thon thả, mảnh mai (身材苗条)" },
+    { "w": "匹", "p": "pǐ", "mEn": "m.w. (for horses, bolts of cloth)", "mVi": "con (ngựa: 一匹马)" },
+    { "w": "车厢", "p": "chēxiāng", "mEn": "n. railway carriage; train car (一节车厢)", "mVi": "toa tàu" },
+    { "w": "辩论", "p": "biànlùn", "mEn": "n./v. debate; to debate (一场辩论)", "mVi": "tranh luận, cuộc tranh biện" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc hiểu Phần 1 (Q46–60): 4 nhóm Kết hợp từ cố định (词语搭配) hay thi HSK 5",
+      "structure": "① Động từ đơn + Danh từ: 摆姿势 / 犯错误 / 讲道理 / 戴眼镜 | ② Động từ song âm + Danh từ: 从事工作 / 面临挑战 / 发表文章 / 充满活力 / 享受美食 | ③ Danh từ + Tính từ: 肌肉结实 / 经济繁荣 / 身材苗条 | ④ Lượng từ + Danh từ: 一匹马 / 一节车厢 / 一场辩论",
+      "useVi": "Đọc Phần 1 (15 câu điền từ/câu vào 4 đoạn ~200 chữ) kiểm tra mạnh nhất về kết hợp cố định (collocation). Khi làm bài, khoanh ngay danh từ/động từ đứng ngay trước hoặc sau chỗ trống để tìm từ ghép ăn khớp cố định (太阳眼镜 → 戴; 古铜色 → 皮肤; 活力 → 充满; 美食 → 享受).",
+      "timeLabel": "09:24",
+      "examples": [
+        {
+          "zh": "阳光下，球场两边各有两名【戴】着太阳眼镜、晒得一身古铜色【皮肤】的运动员……动感而【充满】活力。",
+          "p": "Yángguāng xià... dàizhe tàiyáng yǎnjìng, gǔtóngsè pífū... chōngmǎn huólì.",
+          "en": "Wearing sunglasses (戴), bronze skin (皮肤), full of vitality (充满活力).",
+          "vi": "Đeo kính râm (46-D 戴), làn da rám nắng màu đồng (47-A 皮肤), tràn đầy sức sống (48-C 充满)."
+        },
+        {
+          "zh": "大老鼠带着一群小老鼠去找【东西】吃……当老鼠们准备【享受】美食的时候，传来了大花猫的叫声。",
+          "p": "Zhǎo dōngxi chī... zhǔnbèi xiǎngshòu měishí de shíhou...",
+          "en": "Look for food/things to eat (找东西吃)... prepare to enjoy delicious food (享受美食).",
+          "vi": "Đi tìm đồ ăn (53-B 东西), chuẩn bị tận hưởng mỹ thực (54-A 享受)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Đặc điểm Đọc Phần 1 (Q46–60, slide 01:08–01:39): mỗi đoạn ~200 chữ có 3–4 chỗ trống (điền từ hoặc điền câu), chủ đề gồm 寓言, 社会, 幽默, 典故, 科学, 教育, 心理.",
+    "Bảng kết hợp chuẩn trên slide (09:24): 摆姿势 · 犯错误 · 讲道理 | 从事工作 · 面临挑战 · 发表文章 | 肌肉结实 · 经济繁荣 · 身材苗条 | 一匹马 · 一节车厢 · 一场辩论."
+  ]
+}

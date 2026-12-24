@@ -1,0 +1,46 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 9,
+  "moduleTitle": "考试指导  一  听力考试指导篇",
+  "itemId": "y0TuW",
+  "lessonTitle": "第3课 听力二考点与难点3 (Nghe Phần 2 — Phỏng vấn 2: Tận dụng thông tin lặp 多余信息 & Giải từng câu theo lượt thoại)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/y0TuW/kao-shi-zhi-dao-san-ting-cai-fang-2",
+  "durationSec": 1215,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "多余", "p": "duōyú", "mEn": "adj. redundant; extra (充分利用多余信息)", "mVi": "dư thừa, lặp lại (thông tin phụ trợ)" },
+    { "w": "话轮", "p": "huàlún", "mEn": "n. conversational turn (Q&A exchange in an interview)", "mVi": "lượt thoại (1 cặp hỏi–đáp)" },
+    { "w": "雨后春笋", "p": "yǔhòu chūnsǔn", "mEn": "idiom. spring up like mushrooms after rain", "mVi": "mọc lên như nấm sau mưa" },
+    { "w": "高材生", "p": "gāocáishēng", "mEn": "n. top student; honor student (复旦大学毕业的高材生)", "mVi": "sinh viên ưu tú, học sinh xuất sắc" },
+    { "w": "定位", "p": "dìngwèi", "mEn": "v./n. to position; positioning (给自己的定位)", "mVi": "định vị" },
+    { "w": "灵感", "p": "línggǎn", "mEn": "n. inspiration (灵感来源于敦煌壁画)", "mVi": "cảm hứng" },
+    { "w": "典故", "p": "diǎngù", "mEn": "n. literary allusion; historical anecdote", "mVi": "điển cố, điển tích" },
+    { "w": "尴尬", "p": "gāngà", "mEn": "adj. awkward; embarrassed (把尴尬的事变成时尚)", "mVi": "ngượng ngùng, lúng túng" },
+    { "w": "连锁", "p": "liánsuǒ", "mEn": "n./adj. chain (store/brand) (连锁品牌)", "mVi": "chuỗi (thương hiệu / cửa hàng)" },
+    { "w": "遗传", "p": "yíchuán", "mEn": "v./n. heredity; genetic (遗传技术专家)", "mVi": "di truyền" },
+    { "w": "创始人", "p": "chuàngshǐrén", "mEn": "n. founder (创始人之一)", "mVi": "người sáng lập" },
+    { "w": "化整为零", "p": "huàzhěng wéilíng", "mEn": "idiom. break up the whole into manageable parts", "mVi": "chia nhỏ toàn thể thành từng phần" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Nghe Phần 2 — Xử lý bài phỏng vấn dài (听长段采访): Tận dụng 多余信息 & Chia nhỏ theo lượt thoại (话轮)",
+      "structure": "① 策略1: 充分利用多余信息 (khẩu ngữ phỏng vấn thường lặp cùng 1 ý bằng nhiều từ khác nhau — vd: '复旦大学高材生 / 名牌大学高材生', '现代企业管理者 / 和大企业管理者一样 / 经营足浴服务' → lỡ hụt từ trước vẫn bắt kịp qua câu diễn giải sau) · ② 策略2: 以选项为引导，一题一题解决 (thứ tự 5 câu hỏi khớp đúng thứ tự lượt thoại — Q16–18 ở lượt 1, Q19 ở lượt 3, câu tổng hợp Q20 ở lượt cuối → 化整为零, xử lý gọn từng câu thay vì cố nhớ cả bài)",
+      "useVi": "Bài phỏng vấn HSK 6 là đoạn dài nhất và nhiều câu hỏi nhất (5 câu/bài). Thay vì sợ quên chi tiết, hãy tận dụng đặc trưng lặp ý của văn nói (nghe sót 1 chỗ vẫn còn câu nhắc lại) và bám thứ tự 5 nhóm đáp án: mỗi lượt hỏi–đáp (话轮) giải quyết dứt điểm 1–2 câu theo đúng trình tự, còn câu tổng hợp ('下列说法哪项正确') để chốt cuối bài.",
+      "timeLabel": "10:33",
+      "examples": [
+        {
+          "zh": "【以选项为引导，按话轮逐题击破】千子莲采访：第1话轮解决16(大学生)、17(足疗)、18(企业管理者)；第3话轮问店名来源解决19(壁画)；第4话轮“都有足部按摩师证书”解决20(B)。",
+          "p": "Dì-1 huàlún jiějué 16–18; dì-3 huàlún jiějué 19; dì-4 huàlún jiějué 20.",
+          "en": "Turn 1 answers Q16–18; Turn 3 answers Q19 (mural); Turn 4 answers Q20 (certified staff).",
+          "vi": "Lượt thoại 1 chốt ngay câu 16–18; lượt 3 hỏi nguồn gốc tên quán chốt câu 19 (bích họa); lượt 4 chốt câu 20 (nhân viên có chứng chỉ)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Đáp án Ví dụ (Phỏng vấn chuỗi ngâm chân 千子莲): 16B (大学生 — chú ý hỏi 'trước khi mở tiệm'), 17B (足疗), 18D (是一个企业管理者), 19A (壁画), 20B (服务人员都有证书).",
+    "Đáp án Luyện tập (Phỏng vấn TS Lưu Gia Ân — 试管婴儿专家): 6D (提高了试管婴儿的成功率), 7C (不懂相关实验技术 — bẫy D: có đọc sách nhưng chưa thực hành), 8D (怀疑他的能力), 9D (每天干十几个小时), 10A (他很少陪她玩)."
+  ]
+}

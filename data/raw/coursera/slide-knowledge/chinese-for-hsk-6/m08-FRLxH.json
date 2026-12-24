@@ -1,0 +1,38 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 8,
+  "moduleTitle": "汉语知识与技能  八  写作篇（二）",
+  "itemId": "FRLxH",
+  "lessonTitle": "第40课 实例分析 (Chẩn đoán bài thí sinh số 2: Thiếu chữ · Không tiêu đề · 详略失当 & Cách khắc phục)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/FRLxH/zhi-shi-yu-ji-neng-di-40ke",
+  "durationSec": 478,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "详略失当", "p": "xiánglüè shīdàng", "mEn": "phr. improper proportion of detail and brevity", "mVi": "phân bổ đậm–nhạt mất cân đối (đầu dài cuối cụt)" },
+    { "w": "不符", "p": "bùfú", "mEn": "v. not conform to; be inconsistent with (与原文不符)", "mVi": "không khớp với (nguyên tác)" },
+    { "w": "针对性", "p": "zhēnduìxìng", "mEn": "n. targetedness; pertinence (有针对性的训练)", "mVi": "tính định hướng, đúng trọng tâm" },
+    { "w": "规范", "p": "guīfàn", "mEn": "adj./n. standard; standardized; norm (不够规范)", "mVi": "quy chuẩn, chuẩn mực" },
+    { "w": "替代", "p": "tìdài", "mEn": "v. to replace; to substitute (cấm dùng Pinyin thay chữ Hán)", "mVi": "thay thế" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chẩn đoán 5 lỗi nặng ở bài tóm tắt thí sinh số 2 (实例分析2): Thiếu độ dài · Bỏ tiêu đề · Đầu kỹ cuối cụt (详略失当)",
+      "structure": "① Thiếu chữ nặng (~300/400 chữ) · ② Quên viết tiêu đề (không chuẩn thể thức) · ③ 详略失当 (đọc chậm nửa đầu, hết 10 phút nên bỏ lửng đoạn cuối) · ④ Sai lệch chi tiết gốc + thay chữ Hán bằng Pinyin ('准备', '杀') + nhiều chữ sai (儿了/总经里/流给) · ⑤ Chỉ kể khô khan, thiếu hẳn 描写 và 抒情",
+      "useVi": "Bài thí sinh số 2 dù có chia đoạn nhưng tụt điểm nặng do hai căn nguyên cốt lõi: ① nền tảng chữ Hán & tốc độ đọc chưa đủ (khi gặp chữ không nhớ phải đổi sang từ đồng nghĩa quen tay chứ KHÔNG được viết Pinyin vào bài thi); ② thiếu luyện tập có mục tiêu cho dạng 10 phút đọc + ghi nhớ cụm câu gốc (记忆原文关键语句) nên nửa đầu kể dài dòng còn nửa sau tóm tắt sai lệch sự thật.",
+      "timeLabel": "04:29",
+      "examples": [
+        {
+          "zh": "【两大根源与对策】① 汉语基础不牢、阅读速度慢（禁止用拼音替代汉字，遇生字改用熟悉近义词）；② 缺少有针对性的训练（10分钟内均衡扫读全文，抓住首尾与转折关键句，避免前细后粗）。",
+          "p": "① Hànyǔ jīchǔ bù láo, yuèdú sùdù màn; ② Quēshǎo yǒu zhēnduìxìng de xùnliàn.",
+          "en": "Two root causes: weak character/reading fluency (never write Pinyin substitutes) and lack of timed 10-minute full-text memory drills.",
+          "vi": "2 nguyên nhân gốc: nền chữ Hán & tốc độ đọc chậm (tuyệt đối không điền Pinyin thay chữ Hán) và thiếu luyện đọc cân bằng đầu–cuối trong 10 phút."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "So sánh 2 bài thí sinh (L20 vs L40): Bài 1 đủ 400 chữ + có tiêu đề nhưng quên chia đoạn và thêm bình luận thừa; Bài 2 có chia đoạn nhưng thiếu 100 chữ, quên tiêu đề, ghi Pinyin thay chữ Hán và đọc hụt đoạn kết."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 8,
+  "moduleTitle": "汉语知识与技能  八  写作篇（二）",
+  "itemId": "rIdFB",
+  "lessonTitle": "第36课 叙述的方法（1）(6 yếu tố tự sự 6W · Ngôi kể 1/2/3 & 3 yêu cầu cốt lõi của bài tóm tắt Q101)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/rIdFB/zhi-shi-yu-ji-neng-di-36ke",
+  "durationSec": 516,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "记叙文", "p": "jìxùwén", "mEn": "n. narrative essay / writing", "mVi": "văn tự sự" },
+    { "w": "线索", "p": "xiànsuǒ", "mEn": "n. clue; narrative thread; storyline", "mVi": "mạch truyện, manh mối xuyên suốt" },
+    { "w": "要素", "p": "yàosù", "mEn": "n. essential factor; key element (记叙文六要素)", "mVi": "yếu tố cốt lõi" },
+    { "w": "脉络", "p": "màiluò", "mEn": "n. sequence of ideas; logical thread (脉络分明)", "mVi": "mạch lạc, hệ thống kết cấu" },
+    { "w": "人称", "p": "rénchēng", "mEn": "n. grammatical person / narrative point of view", "mVi": "ngôi kể (ngôi thứ nhất/hai/ba)" },
+    { "w": "口吻", "p": "kǒuwěn", "mEn": "n. tone of voice; narrative voice", "mVi": "giọng điệu, khẩu khí kể chuyện" },
+    { "w": "局限性", "p": "júxiànxìng", "mEn": "n. limitation; constraint", "mVi": "tính hạn chế, mặt giới hạn" },
+    { "w": "繁简得当", "p": "fánjiǎn dédàng", "mEn": "phr. appropriate balance of detail and brevity", "mVi": "chi tiết và lược giản cân đối hợp lý" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "6 yếu tố cốt lõi của văn tự sự (六要素 / 6W), 3 Ngôi kể & 3 Yêu cầu tường thuật trong HSK 6 Q101",
+      "structure": "6 yếu tố (lấy Nhân vật làm trung tâm): 时间 (When) · 地点 (Where) · 人物 (Who) · 事件 (What) · 原因 (Why) · 结果 (How) | 3 Ngôi kể: 第一人称 (我/我们: chân thực nhưng hẹp góc nhìn) · 第二人称 (你/你们: thân mật nhưng dễ loạn ngôi) · 第三人称 (他/他们: khách quan, không giới hạn không–thời gian — phổ biến nhất ở Q101) | 3 Yêu cầu: ① 交代明白 (đủ 6W) · ② 线索清楚 (đầu–giữa–cuối) · ③ 繁简得当 (có 详叙 & 略叙)",
+      "useVi": "Văn bản gốc ở HSK 6 Q101 gần như luôn là văn tự sự (记叙文). Trong 10 phút đọc đề, bắt ngay đủ 6W ('Ai, lúc nào, ở đâu, làm gì, vì sao, kết quả ra sao') và giữ nhất quán ngôi kể (đa số là ngôi thứ ba 他/他们 để kể khách quan toàn cảnh); tuyệt đối không nhảy ngôi kể lung tung giữa bài.",
+      "timeLabel": "03:17",
+      "examples": [
+        {
+          "zh": "【六要素骨架】什么人物 (Who)，在什么时间 (When)、地点 (Where)，干什么事 (What)，是什么原因 (Why)，有什么结果 (How)？",
+          "p": "Shénme rénwù, zài shénme shíjiān, dìdiǎn, gàn shénme shì, shì shénme yuányīn, yǒu shénme jiéguǒ?",
+          "en": "The 6W narrative checklist: Who, When, Where, What, Why, and How/Outcome.",
+          "vi": "Khung 6 yếu tố cần tóm gọn trong 10 phút đọc Q101 để không thiếu tình tiết nền."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "So sánh 3 ngôi kể (slide 04:54–07:18): ngôi 1 chân thực dễ bộc lộ cảm xúc nhưng bị bó trong góc nhìn 'tôi'; ngôi 3 tự do không–thời gian, dễ bao quát toàn bộ nhân vật nhưng ít trực tiếp bộc lộ cảm xúc hơn."
+  ]
+}

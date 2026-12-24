@@ -1,0 +1,50 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Practices and Test Strategies",
+  "itemId": "QJpKX",
+  "lessonTitle": "第三课 阅读第一和第二部分 Reading I and Reading II",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/QJpKX/yue-du-yue-du-di-41ti-di-60ti",
+  "durationSec": 502,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "其实", "p": "qíshí", "mEn": "actually; in fact", "mVi": "thật ra" },
+    { "w": "把", "p": "bǎ", "mEn": "preposition (disposal structure)", "mVi": "đem, lấy (câu chữ 把)" },
+    { "w": "附近", "p": "fùjìn", "mEn": "nearby", "mVi": "gần đây" },
+    { "w": "舒服", "p": "shūfu", "mEn": "comfortable", "mVi": "thoải mái" },
+    { "w": "一直", "p": "yìzhí", "mEn": "always; continuously", "mVi": "luôn luôn, suốt" },
+    { "w": "打扫", "p": "dǎsǎo", "mEn": "to clean; to sweep", "mVi": "dọn dẹp" },
+    { "w": "节日", "p": "jiérì", "mEn": "festival (教师节 = Teachers' Day)", "mVi": "ngày lễ (教师节 = Ngày Nhà giáo)" },
+    { "w": "被", "p": "bèi", "mEn": "passive marker", "mVi": "bị, được" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Đọc Phần 2 (H31001): Bắt đầu từ giới từ「把 / 被」& phó từ ngữ khí「其实 / 一直」",
+      "structure": "1. Start from prep words: 把 + O + V + R (把手机关了吧) & 被 + Agent + V (被猫喝了) → 2. Phó từ: 但(其实)更重要的是… / 最近怎么(一直)没看见他？",
+      "useVi": "Khi làm bài điền từ câu 51–60, luôn quét trước giới từ ngữ pháp đặc trưng「把」và「被」vì vị trí đứng của chúng rất dễ nhận biết; sau đó xác định phó từ đứng trước động/tính từ như「其实」(thật ra),「一直」(suốt).",
+      "examples": [
+        { "zh": "电影马上就要开始了，（把）手机关了吧。", "p": "Diànyǐng mǎshàng jiùyào kāishǐ le, (bǎ) shǒujī guān le ba.", "en": "The movie is about to start; turn off your cellphone.", "vi": "Phim sắp bắt đầu rồi, hãy tắt điện thoại đi nhé." },
+        { "zh": "对一个女人来说，漂亮、聪明都很重要，但（其实）更重要的是快乐。", "p": "Duì yí ge nǚrén lái shuō, piàoliang, cōngming dōu hěn zhòngyào, dàn (qíshí) gèng zhòngyào de shì kuàilè.", "en": "For a woman, beauty and intelligence matter, but actually happiness matters more.", "vi": "Đối với phụ nữ, xinh đẹp và thông minh đều quan trọng, nhưng thật ra quan trọng hơn là hạnh phúc." }
+      ],
+      "timeLabel": "07:47"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "H31001 Reading I (Câu 41–45) — Ghép câu đối đáp",
+      "timeLabel": "00:51",
+      "lines": [
+        { "speaker": "41", "zh": "这个小孩儿胖胖的，真可爱。 → B 那是我叔叔的儿子，一岁多了。", "p": "Zhège xiǎoháir pàngpàng de, zhēn kě'ài. → B Nà shì wǒ shūshu de érzi, yí suì duō le.", "en": "This chubby kid is so cute. -> B That's my uncle's son, over one year old.", "vi": "Đứa bé này mũm mĩm đáng yêu quá → B Đó là con trai chú mình, hơn một tuổi rồi." },
+        { "speaker": "42", "zh": "我哥是司机，我问问他，看他有没有时间。 → D 我的几个同事周末想去北京玩儿，但他们都不会开车。", "p": "Wǒ gē shì sījī, wǒ wènwen tā... → D Wǒ de jǐ ge tóngshì zhōumò xiǎng qù Běijīng wánr, dàn tāmen dōu bú huì kāichē.", "en": "My brother is a driver, I'll ask if he's free. -> D My colleagues want to visit Beijing this weekend but can't drive.", "vi": "Anh trai mình là tài xế, để mình hỏi xem → D Mấy đồng nghiệp cuối tuần muốn đi Bắc Kinh chơi nhưng không ai biết lái xe." },
+        { "speaker": "43", "zh": "你怎么又生病了？ → E 昨天的雨下得非常大，我没带伞。", "p": "Nǐ zěnme yòu shēngbìng le? → E Zuótiān de yǔ xià de fēicháng dà, wǒ méi dài sǎn.", "en": "Why are you sick again? -> E Yesterday's rain was huge and I didn't bring an umbrella.", "vi": "Sao bạn lại ốm nữa rồi? → E Hôm qua mưa to quá mà mình không mang ô." },
+        { "speaker": "44", "zh": "没关系，我明天去也可以。 → A 银行马上就要关门了。", "p": "Méi guānxi, wǒ míngtiān qù yě kěyǐ. → A Yínháng mǎshàng jiùyào guānmén le.", "en": "No worries, I can go tomorrow too. -> A The bank is about to close.", "vi": "Không sao, ngày mai mình đi cũng được → A Ngân hàng sắp đóng cửa rồi." },
+        { "speaker": "45", "zh": "好的，我也有些渴了。 → C 把菜单儿给我，我们喝杯绿茶吧？", "p": "Hǎo de, wǒ yě yǒuxiē kě le. → C Bǎ càidānr gěi wǒ, wǒmen hē bēi lǜchá ba?", "en": "Sure, I'm a bit thirsty too. -> C Pass me the menu, let's have a cup of green tea?", "vi": "Được, mình cũng hơi khát rồi → C Đưa thực đơn cho mình, uống ly trà xanh nhé?" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Đáp án H31001 Đọc Phần 2 (Câu 51–55): 51-F (把手机关了吧), 52-D (坐着很不舒服), 53-C (火车站附近的宾馆), 54-B (小心感冒), 55-A (但其实更重要的是快乐).",
+    "Đáp án H31001 Đọc Phần 2 (Câu 56–60): 56-A (表慢了一刻), 57-B (最近怎么一直没看见他), 58-E (一定是被猫喝了), 59-F (已经打扫了两个多小时了), 60-C (9月10日，教师节)."
+  ]
+}

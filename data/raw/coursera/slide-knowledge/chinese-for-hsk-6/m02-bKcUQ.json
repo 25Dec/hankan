@@ -1,0 +1,70 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 2,
+  "moduleTitle": "汉语知识与技能二  语法词汇篇（一）",
+  "itemId": "bKcUQ",
+  "lessonTitle": "第10课 语法词汇（五）副词1 (Phó từ mức độ 颇/愈/万分/异常/过于/将近 · Nơi chốn 就近/当场/当面/迎面 · Phủ định 甭)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/bKcUQ/zhi-shi-yu-ji-neng-di-10ke",
+  "durationSec": 632,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "颇", "p": "pō", "mEn": "adv. quite; rather; considerably (formal: 颇有了解/颇佳)", "mVi": "khá, rất (văn viết = 很/相当)" },
+    { "w": "愈", "p": "yù", "mEn": "adv. the more... the more... (formal = 越: 愈来愈美)", "mVi": "càng… càng… (văn viết = 越)" },
+    { "w": "万分", "p": "wànfēn", "mEn": "adv. very much; extremely (万分紧张 / 激动万分)", "mVi": "vô cùng, hết sức" },
+    { "w": "异常", "p": "yìcháng", "mEn": "adv./adj. unusually; extraordinarily (异常炎热/兴奋)", "mVi": "khác thường, cực kỳ" },
+    { "w": "过于", "p": "guòyú", "mEn": "adv. too; excessively (过于疲劳/紧张)", "mVi": "quá mức, thái quá" },
+    { "w": "将近", "p": "jiāngjìn", "mEn": "adv. almost; nearly; close to (将近四千年/中午)", "mVi": "gần tới, sắp đến (mốc thời gian/số lượng)" },
+    { "w": "就近", "p": "jiùjìn", "mEn": "adv. nearby; in the neighborhood (就近上学/买到)", "mVi": "gần ngay đó, tiện gần nhà" },
+    { "w": "当场", "p": "dāngchǎng", "mEn": "adv. on the spot; right then and there", "mVi": "tại chỗ, ngay tại hiện trường" },
+    { "w": "当面", "p": "dāngmiàn", "mEn": "adv. face to face; in person (当面说出来)", "mVi": "trước mặt, trực tiếp mặt đối mặt" },
+    { "w": "迎面", "p": "yíngmiàn", "mEn": "adv. head-on; directly toward one's face", "mVi": "đối diện tới, phả thẳng vào mặt" },
+    { "w": "甭", "p": "béng", "mEn": "adv. (dialect) need not; don't (= 不用/别)", "mVi": "đừng, không cần (phương ngôn = 不用)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "6 Phó từ mức độ HSK 6: 颇 · 愈…愈… · 万分 · 异常 · 过于 · 将近",
+      "structure": "颇 + 有/为/佳 | 愈A愈B · 愈来愈A | 万分 + 2 âm tiết (hoặc 2 âm tiết + 万分) | 异常 / 过于 + 2 âm tiết | 将近 + Số lượng/Thời điểm",
+      "useVi": "Điểm ngữ pháp bắt buộc nhớ: '万分' đứng được CẢ TRƯỚC lẫn SAU tính/động từ 2 âm tiết (万分紧张 = 紧张万分, 激动万分); còn '异常' và '过于' CHỈ đứng trước tính/động từ 2 âm tiết (异常炎热, 过于疲劳). '愈' là dạng văn viết của '越' (愈走愈陡, 愈来愈美). '将近' dùng trước số lượng/thời điểm chưa chạm mốc nhưng sát kề.",
+      "timeLabel": "05:29",
+      "examples": [
+        {
+          "zh": "他对中国文化颇有了解。| 你这么做，颇为愚蠢！| 山路愈走愈陡，而风景却愈来愈美。",
+          "p": "Tā duì Zhōngguó wénhuà pō yǒu liǎojiě. | Shānlù yù zǒu yù dǒu, ér fēngjǐng què yù lái yù měi.",
+          "en": "He has quite an understanding of Chinese culture. | The mountain path gets steeper, yet the scenery grows ever more beautiful.",
+          "vi": "Anh ấy khá am hiểu văn hóa Trung Quốc. | Đường núi càng đi càng dốc nhưng phong cảnh càng lúc càng đẹp."
+        },
+        {
+          "zh": "参加面试的应聘者都万分紧张。| 见到偶像，影迷们激动万分。| 今年夏天异常炎热。| 司机过于疲劳，以致出了车祸。| 中国有文字可考的历史将近四千年。",
+          "p": "Wànfēn jǐnzhāng / jīdòng wànfēn | yìcháng yánrè | guòyú píláo, yǐzhì chūle chēhuò | jiāngjìn sìqiān nián.",
+          "en": "Extremely nervous / thrilled; unusually hot; excessively fatigued causing a crash; nearly 4,000 years.",
+          "vi": "Vô cùng căng thẳng / xúc động vô cùng; hè năm nay nóng khác thường; tài xế quá mệt dẫn tới tai nạn; gần 4.000 năm."
+        }
+      ]
+    },
+    {
+      "t": "Phó từ chỉ nơi chốn (就近 · 当场 · 当面 · 迎面) & Phó từ phủ định khẩu ngữ (甭)",
+      "structure": "就近 (gần tiện) · 当场 (tại hiện trường ngay lúc đó) · 当面 (trước mặt) · 迎面 (hướng thẳng mặt tới) | 甭 (= 不用/别) + V",
+      "useVi": "Phân biệt 4 phó từ không gian: '就近' = ngay gần đó đỡ phải đi xa (就近上学); '当场' = ngay tại thời điểm & địa điểm xảy ra sự việc (当场抓获 / 当场昏了过去); '当面' = trực diện mặt đối mặt (当面说出来 / 当面夸奖); '迎面' = tiến ngược chiều thẳng vào mặt mình (迎面走过来 / 春风迎面吹来). '甭' (= 不用 hợp âm) mang sắc thái phương ngôn Bắc Kinh dùng để khuyên ngăn.",
+      "timeLabel": "09:06",
+      "examples": [
+        {
+          "zh": "孩子们可以就近上学了。| 犯罪嫌疑人被当场抓获。| 你对我有什么意见就当面说出来吧。| 春风迎面吹来，舒服极了。",
+          "p": "Jiùjìn shàngxué | bèi dāngchǎng zhuāhuò | dāngmiàn shuō chūlái | chūnfēng yíngmiàn chuīlái.",
+          "en": "Attend school nearby; caught on the spot; tell me face to face; spring breeze blowing in one's face.",
+          "vi": "Trẻ có thể đi học gần nhà; nghi phạm bị bắt tại trận; có ý kiến gì cứ nói thẳng trước mặt; gió xuân thổi phả vào mặt."
+        },
+        {
+          "zh": "他都知道了，你甭说了。| 这件事你甭管。",
+          "p": "Tā dōu zhīdào le, nǐ béng shuō le. | Zhè jiàn shì nǐ béng guǎn.",
+          "en": "He already knows—don't bother saying it. | Don't worry about this matter.",
+          "vi": "Anh ấy biết cả rồi, bạn khỏi nói nữa. | Chuyện này bạn đừng bận tâm."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Tổng kết quy tắc vị trí âm tiết: 万分 đứng trước hoặc sau từ 2 âm tiết (万分紧张 / 激动万分); 异常 và 过于 chỉ đứng TRƯỚC từ 2 âm tiết (异常兴奋 / 过于紧张)."
+  ]
+}

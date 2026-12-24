@@ -1,0 +1,52 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Arrangements and Plans",
+  "itemId": "gPr9E",
+  "lessonTitle": "第四课 不在东北边 (Lesson 4 Not the northeast side)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/gPr9E/bu-zai-dong-bei-bian-bu-zai-dongbeibian",
+  "durationSec": 534,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "校长", "p": "xiàozhǎng", "mEn": "principal; university president", "mVi": "hiệu trưởng" },
+    { "w": "办公室", "p": "bàngōngshì", "mEn": "office", "mVi": "văn phòng" },
+    { "w": "地图", "p": "dìtú", "mEn": "map", "mVi": "bản đồ" },
+    { "w": "发现", "p": "fāxiàn", "mEn": "to find; to discover", "mVi": "phát hiện" },
+    { "w": "地铁", "p": "dìtiě", "mEn": "subway; metro", "mVi": "tàu điện ngầm" },
+    { "w": "方便", "p": "fāngbiàn", "mEn": "convenient", "mVi": "thuận tiện, tiện lợi" },
+    { "w": "站", "p": "zhàn", "mEn": "to stand; station", "mVi": "đứng; trạm, bến" },
+    { "w": "东北边", "p": "dōngběibian", "mEn": "northeast side", "mVi": "phía đông bắc" },
+    { "w": "中间", "p": "zhōngjiān", "mEn": "in the middle of; between", "mVi": "ở giữa, khoảng giữa" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phó từ「突然 + VP」(tūrán — bỗng nhiên / đột nhiên) vs Tính từ「突然」",
+      "structure": "Subj. + 突然 + VP (adv.)  |  Subj. + 很/有点儿 + 突然 (adj.)",
+      "useVi": "Khi đứng trực tiếp TRƯỚC động từ/cụm động từ,「突然」làm trạng ngữ mang nghĩa \"bỗng nhiên, đột nhiên\"; so sánh với bài 3.3 khi làm tính từ vị ngữ (这次考试很突然).",
+      "examples": [
+        { "zh": "我们在公园的时候，突然下雨了。— 你带伞了吗？", "p": "Wǒmen zài gōngyuán de shíhou, tūrán xià yǔ le. — Nǐ dài sǎn le ma?", "en": "It suddenly started raining while we were at the park. — Did you bring an umbrella?", "vi": "Lúc chúng tôi ở công viên, trời đột nhiên đổ mưa. — Bạn có mang ô không?" },
+        { "zh": "这次考试很突然，我几乎没时间准备。", "p": "Zhè cì kǎoshì hěn tūrán, wǒ jīhū méi shíjiān zhǔnbèi.", "en": "This test came suddenly, and I barely had time to prepare.", "vi": "Kỳ thi lần này rất đột ngột, tôi hầu như không có thời gian chuẩn bị." }
+      ],
+      "timeLabel": "05:39"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Tìm văn phòng hiệu trưởng trên bản đồ",
+      "timeLabel": "03:47",
+      "lines": [
+        { "speaker": "A", "zh": "我想找校长办公室，地图上怎么没有呢？我记得在东北边。", "p": "Wǒ xiǎng zhǎo xiàozhǎng bàngōngshì, dìtú shang zěnme méiyǒu ne? Wǒ jìde zài dōngběibian.", "en": "I want to find the principal's office; why isn't it on the map? I remember it's on the northeast side.", "vi": "Mình muốn tìm văn phòng hiệu trưởng, sao trên bản đồ không có nhỉ? Mình nhớ ở phía đông bắc." },
+        { "speaker": "B", "zh": "我找找，我发现你们学校很大啊！这里还有地铁站。", "p": "Wǒ zhǎozhao, wǒ fāxiàn nǐmen xuéxiào hěn dà a! Zhèlǐ hái yǒu dìtiězhàn.", "en": "Let me look—I just realized your school is huge! There's even a subway station here.", "vi": "Để mình tìm thử, mình phát hiện trường các bạn lớn thật đấy! Ở đây còn có cả ga tàu điện ngầm." },
+        { "speaker": "A", "zh": "是，坐地铁很方便，就是有时候人多，要站着。", "p": "Shì, zuò dìtiě hěn fāngbiàn, jiùshì yǒushíhou rén duō, yào zhànzhe.", "en": "Yes, taking the subway is very convenient, except sometimes it's crowded and you have to stand.", "vi": "Đúng thế, đi tàu điện ngầm rất tiện, mỗi tội đôi khi đông người phải đứng." },
+        { "speaker": "A", "zh": "啊！在这儿！不在东北边，在图书馆和体育馆的中间。", "p": "Ā! Zài zhèr! Bú zài dōngběibian, zài túshūguǎn hé tǐyùguǎn de zhōngjiān.", "en": "Ah, here it is! Not on the northeast side—it's between the library and the gymnasium.", "vi": "À! Ở đây này! Không phải phía đông bắc, mà ở giữa thư viện và nhà thi đấu thể thao." },
+        { "speaker": "B", "zh": "你怎么突然想找校长了？", "p": "Nǐ zěnme tūrán xiǎng zhǎo xiàozhǎng le?", "en": "Why do you suddenly want to look for the principal?", "vi": "Sao tự nhiên bạn lại muốn tìm hiệu trưởng thế?" },
+        { "speaker": "A", "zh": "我们下个星期在那儿有个会。", "p": "Wǒmen xià ge xīngqī zài nàr yǒu ge huì.", "en": "We have a meeting there next week.", "vi": "Tuần sau chúng mình có một cuộc họp ở đó." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「方便」(tiện): 我发现北京的地铁很方便 / 时间太晚了，给他打电话不方便; 「站」(đứng): 别站着，快坐下来！/ 快站起来！; 「中间」(ở giữa — cả thời gian lẫn không gian): 会议从早上9点到12点，中间休息了20分钟 / 他站在爸爸和妈妈的中间。",
+    "Exercise (07:47): 1. 他怎么突然走了？→ 他突然(c. 不舒服) | 2. 这个好吃的饭馆是谁发现的？→ a. 我 | 3. 你喜欢坐在哪儿？→ b. 中间。"
+  ]
+}

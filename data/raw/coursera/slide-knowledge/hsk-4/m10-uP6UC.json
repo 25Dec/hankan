@@ -1,0 +1,92 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 10,
+  "moduleTitle": "第10周  HSK4级阅读和写作-2  (WEEK 10 HSK 4-LEVEL READING AND WRITING-2)",
+  "itemId": "uP6UC",
+  "lessonTitle": "第1课 阅读1 (Lesson1 Reading part I)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/uP6UC/yue-du-1",
+  "durationSec": 645,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "艺术", "p": "yìshù", "mEn": "n. art", "mVi": "nghệ thuật" },
+    { "w": "反对者", "p": "fǎnduìzhě", "mEn": "n. opponent", "mVi": "người phản đối" },
+    { "w": "推", "p": "tuī", "mEn": "v. to push", "mVi": "đẩy (cửa)" },
+    { "w": "穿反", "p": "chuānfǎn", "mEn": "vp. wear inside out / backwards", "mVi": "mặc trái, mặc ngược" },
+    { "w": "美人鱼", "p": "měirényú", "mEn": "n. mermaid", "mVi": "nàng tiên cá" },
+    { "w": "底部", "p": "dǐbù", "mEn": "n. bottom", "mVi": "đáy, phần đáy" },
+    { "w": "黑暗", "p": "hēi'àn", "mEn": "adj. dark", "mVi": "tối tăm, đen tối" },
+    { "w": "亮光", "p": "liàngguāng", "mEn": "n. bright light; luminescence", "mVi": "ánh sáng" },
+    { "w": "流动", "p": "liúdòng", "mEn": "v. to flow; move", "mVi": "di chuyển, lưu động" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Đọc HSK 4 Phần 3 theo phó từ & liên từ chuyển ý (Đề H41221 Q66–85)",
+      "structure": "Bắt 4 từ tín hiệu dẫn tới câu đáp án: 其实 (nhấn mạnh sự thật) | 原来 (phát hiện nguyên nhân thật) | 然而 (đảo chiều) | 另外 (bổ sung luận điểm cho câu hỏi 2)",
+      "useVi": "Lưu ý: Video này là bài chữa đề Reading Part III (20 câu, 20–25 phút: Q66–79 trả lời 1 câu, Q80–85 trả lời 2 câu). Các từ nối 其实, 原来, 然而, 另外 hầu như luôn đứng ngay trước câu chứa đáp án chính xác.",
+      "timeLabel": "10:28",
+      "examples": [
+        {
+          "zh": "要想过得快乐，就应该记住该记住的，忘记该忘记的。（要想……就 ≈ 如果……就）",
+          "p": "Yào xiǎng guò de kuàilè, jiù yīnggāi jìzhù gāi jìzhù de, wàngjì gāi wàngjì de.",
+          "en": "If you want to live happily, remember what should be remembered and forget what should be forgotten.",
+          "vi": "Muốn sống hạnh phúc thì nên nhớ điều cần nhớ, quên điều cần quên."
+        },
+        {
+          "zh": "人们常说，不管别人说什么，我只相信自己眼睛看见的东西。其实，眼睛也可能会骗人。",
+          "p": "Rénmen cháng shuō, bùguǎn biérén shuō shénme, wǒ zhǐ xiāngxìn zìjǐ yǎnjing kànjiàn de dōngxi. Qíshí, yǎnjing yě kěnéng huì piànrén.",
+          "en": "People often say they only believe their own eyes; actually, eyes can deceive people too.",
+          "vi": "Người ta thường nói chỉ tin điều mắt thấy, thực ra đôi mắt cũng có thể đánh lừa con người."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Giải đề Đọc Phần 3 — H41221 Câu 66–69 (Đoạn ngắn 1 câu hỏi)",
+      "timeLabel": "04:35",
+      "lines": [
+        {
+          "speaker": "题66 (B 生活态度)",
+          "zh": "要想过得快乐，就应该记住该记住的，忘记该忘记的；改变能改变的，接受不能改变的。★这段话主要谈什么？→ B 生活态度。",
+          "p": "Yào xiǎng guò de kuàilè, jiù yīnggāi jìzhù gāi jìzhù de, wàngjì gāi wàngjì de; gǎibiàn néng gǎibiàn de, jiēshòu bù néng gǎibiàn de.",
+          "vi": "Muốn sống vui vẻ thì nhớ điều cần nhớ, quên điều cần quên, thay đổi điều có thể và chấp nhận điều không thể. → Đáp án: B 生活态度."
+        },
+        {
+          "speaker": "题67 (C 眼睛会骗人)",
+          "zh": "人们常说，不管别人说什么，我只相信自己眼睛看见的东西。其实，眼睛也可能会骗人，有时候实际情况并不像我们看见的那样。★这段话告诉我们：→ C 眼睛会骗人。",
+          "p": "Qíshí, yǎnjing yě kěnéng huì piànrén, yǒushíhou shíjì qíngkuàng bìng bú xiàng wǒmen kànjiàn de nàyàng.",
+          "vi": "Chú ý từ khóa 其实 dẫn thẳng tới đáp án C (眼睛会骗人)."
+        },
+        {
+          "speaker": "题68 (C 感谢反对者)",
+          "zh": "感谢支持你的人，也要感谢反对你的人。因为支持的声音能让我们获得前进的信心，而反对的声音可以让我们更清楚地认识到自己的缺点，找到努力的方向。★这段话告诉我们要：→ C 感谢反对者。",
+          "p": "Gǎnxiè zhīchí nǐ de rén, yě yào gǎnxiè fǎnduì nǐ de rén.",
+          "vi": "Câu chủ đề nằm ngay đầu đoạn → Đáp án: C 感谢反对者."
+        },
+        {
+          "speaker": "题69 (C 出门很着急)",
+          "zh": "早上我推开办公室的门进去，同事们就大笑起来，小张走上前来告诉我：“你今天穿的衣服比较特别。”我低头看了一眼，才发现原来是我早上急着出门，竟然把衣服穿反了。★他今天：→ C 出门很着急。",
+          "p": "Wǒ dītóu kànle yì yǎn, cái fāxiàn yuánlái shì wǒ zǎoshang jízhe chūmén, jìngrán bǎ yīfu chuānfǎn le.",
+          "vi": "Chú ý từ khóa 原来 ('hóa ra là') ở câu cuối → Đáp án: C 出门很着急."
+        }
+      ]
+    },
+    {
+      "title": "Giải đề Đọc Phần 3 — H41221 Câu 80–81 (Đoạn dài 2 câu hỏi)",
+      "timeLabel": "07:16",
+      "lines": [
+        {
+          "speaker": "题80–81",
+          "zh": "我们小时候都听过美人鱼的故事。其实真正的海底世界比故事里写的还要有趣。科学研究发现，海洋底部看起来非常安静，然而却不是一点声音也没有，海底的动物们一直在“说话”，只不过人的耳朵是听不到的。另外，海底也不是黑暗的，许多鱼会发出各种颜色的亮光，像一个个流动的灯，美极了。",
+          "p": "Qíshí zhēnzhèng de hǎidǐ shìjiè bǐ gùshi li xiě de hái yào yǒuqù... Lìngwài, hǎidǐ yě búshì hēi'àn de, xǔduō yú huì fāchū gè zhǒng yánsè de liàngguāng, xiàng yí ge ge liúdòng de dēng, měi jíle.",
+          "vi": "★80 说话人认为海底世界怎么样？→ A 很有趣 (sau từ 其实); ★81 研究发现，许多生活在海底的鱼：→ 会发光 (sau từ 另外)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "4 từ nối đinh trong Đọc Phần 3 (slide 10:28): 其实 (nhấn mạnh sự thật), 原来 (hóa ra nguyên nhân là), 然而 (chuyển ngoặt), 另外 (mở ý bổ sung thứ 2 cho câu hỏi kép Q80–85).",
+    "Phân bổ thời gian chuẩn trên slide (00:20): Reading Part III gồm 20 câu (Q66–85), nên làm trong 20–25 phút."
+  ]
+}

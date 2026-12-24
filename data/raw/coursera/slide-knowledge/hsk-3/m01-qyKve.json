@@ -1,0 +1,64 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Hobbies and Interests",
+  "itemId": "qyKve",
+  "lessonTitle": "第四课 去哪儿旅游 (Lesson 4 Where to travel?)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/qyKve/qu-na-er-lu-you-qu-nar-luyou",
+  "durationSec": 516,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "一般", "p": "yìbān", "mEn": "usually; generally", "mVi": "thông thường, nói chung" },
+    { "w": "环境", "p": "huánjìng", "mEn": "environment; surroundings", "mVi": "môi trường, khung cảnh" },
+    { "w": "地方", "p": "dìfang", "mEn": "place; location", "mVi": "địa điểm, nơi chốn" },
+    { "w": "又……又……", "p": "yòu...yòu...", "mEn": "both... and...", "mVi": "vừa... vừa..." },
+    { "w": "越……越……", "p": "yuè...yuè...", "mEn": "the more... the more...", "mVi": "càng... càng..." },
+    { "w": "有名", "p": "yǒumíng", "mEn": "famous; well-known", "mVi": "nổi tiếng" },
+    { "w": "一定", "p": "yídìng", "mEn": "must; definitely", "mVi": "nhất định, chắc chắn" },
+    { "w": "认为", "p": "rènwéi", "mEn": "to think; to consider", "mVi": "cho rằng, nghĩ rằng" },
+    { "w": "季节", "p": "jìjié", "mEn": "season", "mVi": "mùa" },
+    { "w": "重要", "p": "zhòngyào", "mEn": "important", "mVi": "quan trọng" },
+    { "w": "冬天", "p": "dōngtiān", "mEn": "winter", "mVi": "mùa đông" },
+    { "w": "北方", "p": "běifāng", "mEn": "the north; northern part", "mVi": "miền Bắc, phương Bắc" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc song song hai đặc điểm/trạng thái「又 + Adj./V + 又 + Adj./V」",
+      "structure": "Subj. + 又 + Adj.1/V1 + 又 + Adj.2/V2",
+      "useVi": "Biểu thị hai tính chất, trạng thái hoặc hành động đồng thời tồn tại (\"vừa... vừa...\"). Lưu ý hai vế thường cùng sắc thái tích cực hoặc cùng tiêu cực.",
+      "examples": [
+        { "zh": "这家饭馆的菜又便宜又好吃。", "p": "Zhè jiā fànguǎn de cài yòu piányi yòu hǎochī.", "en": "The food at this restaurant is both cheap and delicious.", "vi": "Món ăn ở nhà hàng này vừa rẻ vừa ngon." },
+        { "zh": "那个商店东西又贵，环境又不好。", "p": "Nàge shāngdiàn dōngxi yòu guì, huánjìng yòu bù hǎo.", "en": "That store's goods are both expensive and the environment is bad.", "vi": "Cửa hàng đó đồ vừa đắt, không gian lại không tốt." },
+        { "zh": "我们又唱又跳，玩儿得很高兴。", "p": "Wǒmen yòu chàng yòu tiào, wánr de hěn gāoxìng.", "en": "We sang and danced, having a great time.", "vi": "Chúng tôi vừa hát vừa nhảy, chơi rất vui." }
+      ],
+      "timeLabel": "05:07"
+    },
+    {
+      "t": "Cấu trúc tăng tiến「越……越……」(càng... càng...)",
+      "structure": "Subj. + 越 + V1/Adj.1 + 越 + Adj.2/V2",
+      "useVi": "Biểu thị mức độ của vế sau tăng/giảm tỷ lệ thuận theo sự biến đổi của vế trước (\"càng... càng...\").",
+      "examples": [
+        { "zh": "中文越学越难，但是也越学越有意思。", "p": "Zhōngwén yuè xué yuè nán, dànshì yě yuè xué yuè yǒu yìsi.", "en": "Chinese gets harder the more you study, yet also more interesting.", "vi": "Tiếng Trung càng học càng khó, nhưng cũng càng học càng thú vị." },
+        { "zh": "我越听越不知道他想说什么。", "p": "Wǒ yuè tīng yuè bù zhīdào tā xiǎng shuō shénme.", "en": "The more I listen, the less I know what he wants to say.", "vi": "Tôi càng nghe càng không hiểu anh ấy muốn nói gì." }
+      ],
+      "timeLabel": "05:56"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Đi đâu du lịch?",
+      "timeLabel": "03:47",
+      "lines": [
+        { "speaker": "A", "zh": "你一般喜欢去哪儿旅游？", "p": "Nǐ yìbān xǐhuan qù nǎr lǚyóu?", "en": "Where do you usually like to travel?", "vi": "Bạn thường thích đi du lịch ở đâu?" },
+        { "speaker": "B", "zh": "我喜欢去人又少，环境又漂亮的地方。", "p": "Wǒ xǐhuan qù rén yòu shǎo, huánjìng yòu piàoliang de dìfang.", "en": "I like going to places with few people and beautiful surroundings.", "vi": "Mình thích đến những nơi vừa ít người, khung cảnh lại đẹp." },
+        { "speaker": "A", "zh": "越漂亮的地方人越多，越有名的地方人越多。", "p": "Yuè piàoliang de dìfang rén yuè duō, yuè yǒumíng de dìfang rén yuè duō.", "en": "The prettier a place is, the more people there are; the more famous it is, the more people.", "vi": "Nơi càng đẹp thì người càng đông, nơi càng nổi tiếng thì người càng đông." },
+        { "speaker": "B", "zh": "也不一定。我认为季节也很重要，冬天去北方旅游的人就不多。", "p": "Yě bù yídìng. Wǒ rènwéi jìjié yě hěn zhòngyào, dōngtiān qù běifāng lǚyóu de rén jiù bù duō.", "en": "Not necessarily. I think the season is also important; not many people travel north in winter.", "vi": "Cũng chưa chắc đâu. Mình cho rằng mùa cũng rất quan trọng, mùa đông người đi du lịch miền Bắc không nhiều đâu." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Phân biệt「一定」(nhất định: 我一定要学好中文) vs「不一定」(chưa chắc, không nhất định: 这个周末我不一定有时间).",
+    "Exercise (07:32): 1. 你认为什么季节最漂亮？→ a. 冬天 | 2. 你冬天一般去哪儿旅游？→ 北方 | 3. 越有名的饭馆越好吃 → c. 不一定。"
+  ]
+}

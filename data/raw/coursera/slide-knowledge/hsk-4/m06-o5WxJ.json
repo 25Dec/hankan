@@ -1,0 +1,162 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 6,
+  "moduleTitle": "第六周 教育与成功 (WEEK 6 EDUCATION AND SUCCESS)",
+  "itemId": "o5WxJ",
+  "lessonTitle": "第2课 教育的作用 (Lesson 2  The function of education)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/o5WxJ/jiao-yu-de-zuo-yong-jiaoyu-de-zuoyong",
+  "durationSec": 540,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "其中", "p": "qízhōng", "mEn": "n. among; in it", "mVi": "trong đó, trong số đó" },
+    { "w": "首先", "p": "shǒuxiān", "mEn": "pron./adv. firstly; first of all", "mVi": "trước tiên, đầu tiên" },
+    { "w": "懒", "p": "lǎn", "mEn": "adj. lazy", "mVi": "lười biếng" },
+    { "w": "笨", "p": "bèn", "mEn": "adj. foolish; clumsy", "mVi": "ngốc nghếch, vụng về" },
+    { "w": "于是", "p": "yúshì", "mEn": "conj. hence; thereupon; so", "mVi": "thế là, do đó, bèn" },
+    { "w": "正常", "p": "zhèngcháng", "mEn": "adj. normal; regular", "mVi": "bình thường" },
+    { "w": "其次", "p": "qícì", "mEn": "pron. secondly; next", "mVi": "thứ hai là, tiếp theo" },
+    { "w": "儿童", "p": "értóng", "mEn": "n. children", "mVi": "trẻ em, nhi đồng" },
+    { "w": "判断", "p": "pànduàn", "mEn": "v. to judge", "mVi": "phán đoán, đánh giá" },
+    { "w": "限制", "p": "xiànzhì", "mEn": "v. to limit; restrict", "mVi": "hạn chế, giới hạn" },
+    { "w": "空", "p": "kōng/kòng", "mEn": "adj./n. empty (kōng); free time (kòng)", "mVi": "trống rỗng (kōng); rảnh rỗi (kòng)" },
+    { "w": "暂时", "p": "zànshí", "mEn": "adv./n. temporary; for now", "mVi": "tạm thời" },
+    { "w": "放暑假", "p": "fàng shǔjià", "mEn": "phrase have a summer vacation", "mVi": "nghỉ hè" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "其中 (trong đó / trong số đó)",
+      "structure": "Phạm vi tổng thể，其中 + Bộ phận nổi bật",
+      "useVi": "Từ chỉ định đặt đầu vế sau để tách riêng một phần tử hoặc khía cạnh nổi bật trong nhóm vừa nêu.",
+      "timeLabel": "01:08",
+      "examples": [
+        {
+          "zh": "我喜欢吃中国菜，其中我最喜欢的是烤鸭。",
+          "p": "Wǒ xǐhuan chī Zhōngguócài, qízhōng wǒ zuì xǐhuan de shì kǎoyā.",
+          "en": "I like Chinese dishes, and among them my favorite is roast duck.",
+          "vi": "Tôi thích ăn món Trung Quốc, trong đó món tôi thích nhất là vịt quay."
+        },
+        {
+          "zh": "我的爱好很多，其中最喜欢的是学汉语。",
+          "p": "Wǒ de àihào hěn duō, qízhōng zuì xǐhuan de shì xué Hànyǔ.",
+          "en": "I have many hobbies, among which learning Chinese is my favorite.",
+          "vi": "Tôi có nhiều sở thích, trong đó thích nhất là học tiếng Hán."
+        }
+      ]
+    },
+    {
+      "t": "于是 (thế là / bèn — nối tiếp nguyên nhân & hành động)",
+      "structure": "Sự việc A，于是 + Sự việc/hành động B xảy ra ngay sau đó",
+      "useVi": "Liên từ biểu thị hành động/kết quả B nối tiếp tự nhiên do A dẫn tới ('thế là, bèn').",
+      "timeLabel": "02:28",
+      "examples": [
+        {
+          "zh": "他经常骗人，于是他的孩子也变得爱说假话。",
+          "p": "Tā jīngcháng piàn rén, yúshì tā de háizi yě biànde ài shuō jiǎhuà.",
+          "en": "He often cheats others, hence his children have also learned to tell lies.",
+          "vi": "Anh ta thường lừa dối người khác, thế là con anh ta cũng trở nên hay nói dối."
+        },
+        {
+          "zh": "他没听清楚我说的话，于是我又说了一遍。",
+          "p": "Tā méi tīng qīngchu wǒ shuō de huà, yúshì wǒ yòu shuōle yí biàn.",
+          "en": "He didn't catch what I said, so I repeated it once more.",
+          "vi": "Anh ấy nghe không rõ lời tôi nói, thế là tôi nói lại một lượt nữa."
+        }
+      ]
+    },
+    {
+      "t": "首先……其次……（再次……最后） / 总之 (trình tự lập luận & tổng kết)",
+      "structure": "首先……；其次……；总之，……",
+      "useVi": "Chuỗi từ nối mạch lập luận theo thứ tự ưu tiên (tương đương 第一……第二……第三……最后) và 总之 để chốt ý chính.",
+      "timeLabel": "05:24",
+      "examples": [
+        {
+          "zh": "首先我们不能用不好的词批评孩子；其次不能骗孩子。总之，教育孩子要使用正确的方法。",
+          "p": "Shǒuxiān wǒmen bù néng yòng bù hǎo de cí pīpíng háizi; qícì bù néng piàn háizi. Zǒngzhī, jiàoyù háizi yào shǐyòng zhèngquè de fāngfǎ.",
+          "en": "First of all, do not use negative words to criticize children; second, do not lie to them. In a word, we should use the right methods to educate children.",
+          "vi": "Trước tiên ta không được dùng lời lẽ tiêu cực phê bình trẻ; thứ hai là không được nói dối trẻ. Tóm lại, giáo dục trẻ phải dùng phương pháp đúng đắn."
+        }
+      ]
+    },
+    {
+      "t": "Từ đa âm 空: kòng (rảnh rỗi) vs kōng (trống rỗng)",
+      "structure": "有空（儿） (kòng — có thời gian rảnh) | 空房间 (kōng — phòng trống)",
+      "useVi": "Phân biệt cách đọc và nghĩa của chữ 空: đọc thanh 4 (kòng / kòngr) là 'rảnh rỗi, chỗ trống'; đọc thanh 1 (kōng) là 'trống rỗng, không có gì'.",
+      "timeLabel": "07:00",
+      "examples": [
+        {
+          "zh": "有空（儿）的时候欢迎你来我这儿玩儿。",
+          "p": "Yǒu kòng(r) de shíhou huānyíng nǐ lái wǒ zhèr wánr.",
+          "en": "Welcome to my place when you have free time.",
+          "vi": "Lúc nào rảnh hoan nghênh bạn tới chỗ tôi chơi."
+        },
+        {
+          "zh": "这是一个空房间，什么都没有。",
+          "p": "Zhè shì yí ge kōng fángjiān, shénme dōu méiyǒu.",
+          "en": "This is an empty room; there is nothing inside.",
+          "vi": "Đây là một căn phòng trống, chẳng có gì cả."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41004-78)",
+      "timeLabel": "01:39",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "经济、社会、科学、教育等各方面的变化，都会对一个国家的发展产生极大的影响，但是其中起关键作用的应该还是教育。",
+          "p": "Jīngjì, shèhuì, kēxué, jiàoyù děng gè fāngmiàn de biànhuà, dōu huì duì yí ge guójiā de fāzhǎn chǎnshēng jí dà de yǐngxiǎng, dànshì qízhōng qǐ guānjiàn zuòyòng de yīnggāi háishi jiàoyù.",
+          "vi": "Những biến đổi trên các phương diện kinh tế, xã hội, khoa học, giáo dục đều tạo ảnh hưởng to lớn tới sự phát triển của một quốc gia, nhưng trong đó yếu tố giữ vai trò then chốt có lẽ vẫn là giáo dục."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41003-80/81)",
+      "timeLabel": "02:59",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "教育孩子要使用正确的方法。首先，不要用“懒”、“笨”、“粗心”这种词批评孩子，这样很容易让他们相信自己就是那样的，于是限制了他们正常的发展。其次，即使是出于教育的目的，也千万不能骗孩子，因为儿童缺少判断能力，看到父母骗人，他们也会学着说假话。",
+          "p": "Jiàoyù háizi yào shǐyòng zhèngquè de fāngfǎ. Shǒuxiān, búyào yòng “lǎn”, “bèn”, “cūxīn” zhè zhǒng cí pīpíng háizi, zhèyàng hěn róngyì ràng tāmen xiāngxìn zìjǐ jiùshì nàyàng de, yúshì xiànzhìle tāmen zhèngcháng de fāzhǎn. Qícì, jíshǐ shì chūyú jiàoyù de mùdì, yě qiānwàn bù néng piàn háizi, yīnwèi értóng quēshǎo pànduàn nénglì, kàndào fùmǔ piànrén, tāmen yě huì xuézhe shuō jiǎhuà.",
+          "vi": "Giáo dục trẻ phải dùng phương pháp đúng. Trước tiên đừng dùng những từ như 'lười', 'ngốc', 'bất cẩn' để phê bình trẻ, điều đó dễ khiến trẻ tin mình thật sự như vậy và hạn chế sự phát triển bình thường. Thứ hai, dù xuất phát từ mục đích giáo dục cũng tuyệt đối không lừa trẻ, vì trẻ nhỏ thiếu năng lực phán đoán, thấy cha mẹ nói dối chúng sẽ học theo."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening)",
+      "timeLabel": "07:47",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "有空的时候欢迎你来我这儿玩儿。",
+          "p": "Yǒu kòng de shíhou huānyíng nǐ lái wǒ zhèr wánr.",
+          "vi": "Lúc nào rảnh hoan nghênh bạn tới chỗ tôi chơi."
+        },
+        {
+          "speaker": "女",
+          "zh": "好的，不过暂时可能去不了，最近事情多。",
+          "p": "Hǎo de, búguò zànshí kěnéng qùbuliǎo, zuìjìn shìqing duō.",
+          "vi": "Được, nhưng tạm thời chắc chưa đi được, dạo này nhiều việc quá."
+        },
+        {
+          "speaker": "男",
+          "zh": "没问题。你最近忙什么呢？",
+          "p": "Méi wèntí. Nǐ zuìjìn máng shénme ne?",
+          "vi": "Không sao đâu. Dạo này bạn bận việc gì thế?"
+        },
+        {
+          "speaker": "女",
+          "zh": "快放暑假了，学校要组织老师们去东南亚旅游。",
+          "p": "Kuài fàng shǔjià le, xuéxiào yào zǔzhī lǎoshīmen qù Dōngnányà lǚyóu.",
+          "vi": "Sắp nghỉ hè rồi, trường định tổ chức cho các thầy cô đi du lịch Đông Nam Á."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 2 (05:56): 这段话主要讲怎样正确：→ B. 教育孩子 (Giáo dục con trẻ).",
+    "Câu hỏi Nghe hiểu (06:27): 男的邀请女的做什么？→ D. 去他那儿玩儿 (Tới chỗ anh ấy chơi)."
+  ]
+}

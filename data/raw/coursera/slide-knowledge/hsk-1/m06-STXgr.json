@@ -1,0 +1,62 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 6,
+  "moduleTitle": "Traffic and directions",
+  "itemId": "STXgr",
+  "lessonTitle": "Lesson 4 我的小猫呢 Wǒ de xiǎomāo ne? Where is my small cat?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/STXgr/lecture",
+  "durationSec": 442,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "桌子", "p": "zhuōzi", "mEn": "table, desk", "mVi": "cái bàn" },
+    { "w": "椅子", "p": "yǐzi", "mEn": "chair", "mVi": "cái ghế" },
+    { "w": "书包", "p": "shūbāo", "mEn": "schoolbag", "mVi": "cặp sách, ba lô" },
+    { "w": "上面", "p": "shàngmiàn", "mEn": "above, over, on top of", "mVi": "phía trên, bên trên" },
+    { "w": "下面", "p": "xiàmiàn", "mEn": "below, following, underneath", "mVi": "phía dưới, bên dưới" },
+    { "w": "后面", "p": "hòumiàn", "mEn": "behind, at the back", "mVi": "phía sau, đằng sau" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Mô tả vị trí với phương vị từ: A + 在 + B + (的) + 上面 / 下面 / 里面 / 前面 / 后面",
+      "structure": "Subj. + 在 (zài) + Reference Noun + (的) + 上面 / 下面 / 里面 / 前面 / 后面",
+      "useVi": "Phương vị từ đặt SAU danh từ mốc (ngược với tiếng Việt/Anh); cũng có thể dùng làm chủ ngữ mở đầu câu tồn tại (桌子上面没有啊！).",
+      "examples": [
+        { "zh": "杯子在桌子上面。", "p": "Bēizi zài zhuōzi shàngmiàn.", "en": "The cup is on the table.", "vi": "Cái cốc ở trên mặt bàn." },
+        { "zh": "猫在椅子下面。", "p": "Māo zài yǐzi xiàmiàn.", "en": "The cat is under the chair.", "vi": "Con mèo ở dưới cái ghế." },
+        { "zh": "书在书包里面。", "p": "Shū zài shūbāo lǐmiàn.", "en": "The book is inside the schoolbag.", "vi": "Sách ở trong cặp sách." },
+        { "zh": "他们在饭店前面。", "p": "Tāmen zài fàndiàn qiánmiàn.", "en": "They are in front of the restaurant.", "vi": "Họ ở phía trước nhà hàng." },
+        { "zh": "在书的后面。", "p": "Zài shū de hòumiàn.", "en": "Behind the books.", "vi": "Ở phía sau quyển sách." }
+      ],
+      "timeLabel": "02:28"
+    },
+    {
+      "t": "Hỏi vị trí vật/người ngắn gọn: [Danh từ] + 呢 (ne)?",
+      "structure": "Noun + 呢 (ne)? (tương đương Noun 在哪儿？)",
+      "useVi": "Khi đang tìm người hoặc đồ vật, chỉ cần đặt「呢」sau danh từ đó để hỏi \"... đâu rồi?\".",
+      "examples": [
+        { "zh": "我的小猫呢？你看见了吗？", "p": "Wǒ de xiǎomāo ne? Nǐ kànjiàn le ma?", "en": "Where is my little cat? Did you see it?", "vi": "Con mèo nhỏ của mình đâu rồi? Bạn có thấy nó không?" }
+      ],
+      "timeLabel": "05:07"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue",
+      "timeLabel": "05:07",
+      "lines": [
+        { "speaker": "A", "zh": "我的小猫呢？你看见了吗？", "p": "Wǒ de xiǎomāo ne? Nǐ kànjiàn le ma?", "en": "Where is my little cat? Did you see it?", "vi": "Mèo con của mình đâu rồi? Bạn có thấy không?" },
+        { "speaker": "B", "zh": "看见了。在桌子上面。", "p": "Kànjiàn le. Zài zhuōzi shàngmiàn.", "en": "Yes. It's on the desk.", "vi": "Thấy rồi. Ở trên bàn ấy." },
+        { "speaker": "A", "zh": "桌子上面没有啊！", "p": "Zhuōzi shàngmiàn méiyǒu a!", "en": "It's not on the desk!", "vi": "Trên bàn không có mà!" },
+        { "speaker": "B", "zh": "在书的后面。", "p": "Zài shū de hòumiàn.", "en": "Behind the books.", "vi": "Ở đằng sau mấy quyển sách." },
+        { "speaker": "A", "zh": "没有啊！", "p": "Méiyǒu a!", "en": "Not there!", "vi": "Không có đâu!" },
+        { "speaker": "B", "zh": "哦，在椅子下面。", "p": "Ò, zài yǐzi xiàmiàn.", "en": "Oh, under the chair.", "vi": "Ồ, ở dưới ghế." },
+        { "speaker": "A", "zh": "没有啊！", "p": "Méiyǒu a!", "en": "Not there either!", "vi": "Cũng không có mà!" },
+        { "speaker": "B", "zh": "看！那是你的小猫，在书包里面！", "p": "Kàn! Nà shì nǐ de xiǎomāo, zài shūbāo lǐmiàn!", "en": "Look! That's your little cat, inside the schoolbag!", "vi": "Nhìn kìa! Kia là mèo con của bạn, ở trong cặp sách kìa!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise điền từ (05:55): 1. 我的(茶杯)在桌子上面 | 2. 医院的后面(没有)饭店 | 3. 你的书包里面有(什么)？ | 4. 他在出租车的(前面) | 5. 她是(开车)来的。"
+  ]
+}

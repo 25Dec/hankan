@@ -1,0 +1,93 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 9,
+  "moduleTitle": "第9周 HSK4级听力-2 (WEEK 9 HSK 4-LEVEL LISTENING COMPREHENSION-2)",
+  "itemId": "UooCE",
+  "lessonTitle": "第4课 听力4  (Lesson 4 Listening comprehension part III)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/UooCE/ting-li-4",
+  "durationSec": 890,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "好动", "p": "hàodòng", "mEn": "adj. active; restless (of children)", "mVi": "hiếu động" },
+    { "w": "坐不住", "p": "zuòbuzhù", "mEn": "vp. cannot sit still", "mVi": "không ngồi yên được" },
+    { "w": "引起", "p": "yǐnqǐ", "mEn": "v. to arouse; cause", "mVi": "gây ra, khơi gợi" },
+    { "w": "肯", "p": "kěn", "mEn": "v. be willing to", "mVi": "chịu, bằng lòng" },
+    { "w": "干燥", "p": "gānzào", "mEn": "adj. dry; arid", "mVi": "khô hanh" },
+    { "w": "孤单", "p": "gūdān", "mEn": "adj. lonely", "mVi": "cô đơn" },
+    { "w": "骄傲", "p": "jiāo'ào", "mEn": "adj. proud; arrogant", "mVi": "kiêu ngạo, tự hào" },
+    { "w": "月光族", "p": "yuèguāngzú", "mEn": "n. 'moonlight clan' (spends all earnings monthly)", "mVi": "hội 'nguyệt quang' (lĩnh lương tháng nào tiêu sạch tháng đó)" },
+    { "w": "花钱", "p": "huāqián", "mEn": "v. to spend money", "mVi": "tiêu tiền" },
+    { "w": "实际", "p": "shíjì", "mEn": "adj. actual; practical", "mVi": "thực tế" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "V + 不住 (bổ ngữ khả năng cố định: không giữ/ngồi yên nổi) & 该……的地方",
+      "structure": "坐不住 (không ngồi yên được) | 只有……，才…… | 把/使 + Tiền + 花在该花的地方上",
+      "useVi": "Bổ ngữ khả năng phủ định V+不住 diễn đạt không thể giữ ổn định trạng thái (坐不住, 记不住, 站不住); kết hợp cấu trúc điều kiện cần 只有……才 và 该+V+的地方 ('đúng chỗ cần thiết').",
+      "timeLabel": "13:40",
+      "examples": [
+        {
+          "zh": "六到八岁的儿童普遍好动，坐不住。",
+          "p": "Liù dào bā suì de értóng pǔbiàn hàodòng, zuòbuzhù.",
+          "en": "Children aged 6 to 8 are generally active and cannot sit still.",
+          "vi": "Trẻ từ 6 đến 8 tuổi nhìn chung hiếu động, không ngồi yên được."
+        },
+        {
+          "zh": "只有让他们觉得你教的内容有趣，他们才会愿意跟你学。",
+          "p": "Zhǐyǒu ràng tāmen juéde nǐ jiāo de nèiróng yǒuqù, tāmen cái huì yuànyì gēn nǐ xué.",
+          "en": "Only if they find what you teach interesting will they be willing to learn from you.",
+          "vi": "Chỉ khi khiến chúng thấy nội dung bạn dạy thú vị thì chúng mới sẵn lòng học theo bạn."
+        },
+        {
+          "zh": "使每一分钱都花在该花的地方上。",
+          "p": "Shǐ měi yì fēn qián dōu huā zài gāi huā de dìfang shang.",
+          "en": "Make sure every penny is spent where it ought to be spent.",
+          "vi": "Khiến từng xu đều được chi đúng chỗ cần chi."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Luyện đề Nghe Phần 3 (Đợt 2) — Đoạn 36–37 (Trẻ 6–8 tuổi)",
+      "timeLabel": "04:35",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "六到八岁的儿童普遍好动，坐不住，所以老师在教这个年龄段的孩子时，一定要想办法引起他们的兴趣。只有让他们觉得你教的内容有趣，他们才会愿意跟你学，才肯努力地学。",
+          "p": "Liù dào bā suì de értóng pǔbiàn hàodòng, zuòbuzhù, suǒyǐ lǎoshī zài jiāo zhège niánlíngduàn de háizi shí, yídìng yào xiǎng bànfǎ yǐnqǐ tāmen de xìngqù. Zhǐyǒu ràng tāmen juéde nǐ jiāo de nèiróng yǒuqù, tāmen cái huì yuànyì gēn nǐ xué, cái kěn nǔlì de xué.",
+          "vi": "Trẻ 6–8 tuổi thường hiếu động không ngồi yên, nên giáo viên phải tìm cách khơi gợi hứng thú. Chỉ khi thấy nội dung thú vị chúng mới chịu học chăm chỉ. → 36-A (好动), 37-D (让他们感兴趣)."
+        }
+      ]
+    },
+    {
+      "title": "Luyện đề Nghe Phần 3 (Đợt 2) — Đoạn 38–39 (Nghỉ ngơi bảo vệ mắt)",
+      "timeLabel": "07:32",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "我最近右眼总是跳，医生说是因为我长时间对着电脑，眼睛太累。他告诉我用电脑四十五分钟后，就应该休息一下，多向远处看看，尤其是多看看绿色的植物。",
+          "p": "Wǒ zuìjìn yòuyǎn zǒngshì tiào, yīshēng shuō shì yīnwèi wǒ chángshíjiān duìzhe diànnǎo, yǎnjing tài lèi. Tā gàosu wǒ yòng diànnǎo sìshíwǔ fēnzhōng hòu, jiù yīnggāi xiūxi yíxià, duō xiàng yuǎnchù kànkan, yóuqí shì duō kànkan lǜsè de zhíwù.",
+          "vi": "Gần đây mắt phải tôi cứ giật, bác sĩ bảo do nhìn máy tính lâu quá mỏi mắt, khuyên cứ 45 phút nên nghỉ một lát, nhìn ra xa và nhìn cây xanh. → 38-D (长时间用电脑), 39-C (注意休息)."
+        }
+      ]
+    },
+    {
+      "title": "Luyện đề Nghe Phần 3 (Đợt 2) — Đoạn 40–41 (Học cách chi tiêu)",
+      "timeLabel": "09:24",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "每个人都需要学习怎么花钱。收入再多，乱花钱也会成为月光族。会花钱的人，即使收入不多，也能让自己生活得舒服，甚至还能剩下不少钱。一定要根据实际收入情况来做计划，使每一分钱都花在该花的地方上。",
+          "p": "Měi ge rén dōu xūyào xuéxí zěnme huāqián. Shōurù zài duō, luàn huāqián yě huì chéngwéi yuèguāngzú. Huì huāqián de rén, jíshǐ shōurù bù duō, yě néng ràng zìjǐ shēnghuó de shūfu, shènzhì hái néng shèngxià bùshǎo qián. Yídìng yào gēnjù shíjì shōurù qíngkuàng lái zuò jìhuà, shǐ měi yì fēn qián dōu huā zài gāi huā de dìfang shang.",
+          "vi": "Ai cũng cần học cách tiêu tiền. Thu nhập nhiều đến mấy mà tiêu bừa cũng thành 'hội rỗng túi cuối tháng' (月光族). Người biết chi tiêu dù thu nhập không cao vẫn sống thoải mái và dư dả. → 40-D (生活得很舒服), 41-D (学会怎样花钱)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Từ vựng văn hóa xã hội trên slide (09:24): 月光族 (yuèguāngzú — người tiêu hết sạch lương mỗi tháng không tiết kiệm).",
+    "Đáp án nhanh câu 36–41: 36-A (好动), 37-D (让他们感兴趣), 38-D (长时间用电脑), 39-C (注意休息), 40-D (生活得很舒服), 41-D (学会怎样花钱)."
+  ]
+}

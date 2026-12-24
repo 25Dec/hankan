@@ -1,0 +1,42 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 12,
+  "moduleTitle": "考试指导  四  写作考试指导篇 ",
+  "itemId": "sK06C",
+  "lessonTitle": "第16课 题型与特点 (Viết Phần 3 — Câu 101 Tóm tắt 缩写: 5 đặc điểm đề tự luận · 得体性 & 流利性 · Bảng tiêu chí chấm điểm)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/sK06C/kao-shi-zhi-dao-di-16ke",
+  "durationSec": 672,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "缩写", "p": "suōxiě", "mEn": "v./n. to abridge/summarize (HSK6 Q101: 10 min read ~1,000 chars → 35 min write ~400 chars)", "mVi": "viết tóm tắt, rút gọn văn bản (Câu 101)" },
+    { "w": "主观性", "p": "zhǔguānxìng", "mEn": "n. subjectivity (主观性考试 vs 客观性考试)", "mVi": "tính chủ quan (đề tự luận vs trắc nghiệm)" },
+    { "w": "得体性", "p": "détǐxìng", "mEn": "n. appropriateness; accuracy + cultural fit", "mVi": "tính chuẩn mực & phù hợp văn hóa" },
+    { "w": "流利性", "p": "liúlìxìng", "mEn": "n. fluency; speed + smoothness (又快又好)", "mVi": "tính lưu loát (đọc nhanh 10p & viết 400 chữ mượt mà)" },
+    { "w": "契合", "p": "qìhé", "mEn": "v. to conform with; to fit nicely (文化的契合和恰当)", "mVi": "phù hợp, ăn khớp" },
+    { "w": "沉淀", "p": "chéndiàn", "mEn": "v./n. to precipitate; historical accumulation (历史的沉淀)", "mVi": "lắng đọng, tích tụ theo lịch sử" },
+    { "w": "错别字", "p": "cuòbiézì", "mEn": "n. wrongly written or mispronounced/substituted Chinese characters", "mVi": "chữ viết sai nét / sai chữ đồng âm" },
+    { "w": "相符", "p": "xiāngfú", "mEn": "v. to correspond with; to tally with (内容与提供材料相符)", "mVi": "khớp với, phù hợp với" },
+    { "w": "定量", "p": "dìngliàng", "mEn": "adj./n. quantitative (对速度的定量控制)", "mVi": "định lượng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc Câu 101 Viết HSK 6 (缩写 45 phút) — 2 chuẩn cao cấp (得体性 · 流利性) & 5 tiêu chí đạt điểm cao",
+      "structure": "① Thể thức 4 điểm: (1) Đọc kỹ bài ~1.000 chữ trong 10 phút, CẤM ghi chép; (2) Thu đề sau 10 phút, viết tóm tắt ~400 chữ trong 35 phút; (3) Tự đặt tiêu đề (标题自拟), CHỈ thuật lại nội dung gốc, KHÔNG thêm ý kiến cá nhân; (4) Viết thẳng lên phiếu trả lời · ② Khác biệt đề tự luận (主观性) vs trắc nghiệm: kiểm tra năng lực XUẤT (输出), không có 1 đáp án duy nhất mà chấm theo bậc điểm (分级标准) · ③ 2 tiêu chuẩn cốt lõi: 得体性 (đúng ngữ pháp/không sai chữ + hợp văn hóa Trung Hoa) & 流利性 (tốc độ đọc 10p + viết 35p mượt mà '又快又好') · ④ 5 chốt để vào mức điểm cao (高档分): (1) Đủ 400 chữ · (2) Khớp nội dung bài gốc · (3) Cấu trúc hợp lý, logic · (4) Diễn đạt mạch lạc, không lỗi ngữ pháp · (5) Không viết sai chữ (错别字)",
+      "useVi": "Câu 101 là bài tự luận duy nhất đánh giá tổng hợp 3 kỹ năng Đọc nhanh + Ghi nhớ + Viết liền mạch. Từ bảng chấm điểm của ban đề thi (0 điểm / 低档 / 中档 / 高档), chỉ cần thiếu dung lượng (<400 chữ) hoặc dính vài lỗi sai chữ / lỗi ngữ pháp là lập tức bị kéo xuống nhóm trung bình dù hiểu đúng nội dung gốc.",
+      "timeLabel": "10:09",
+      "examples": [
+        {
+          "zh": "【高档分核心标准】内容与提供材料相符，篇幅写够400字，结构合理、表达连贯，无语法错误、无错别字（且须自拟标题、不加个人观点）。",
+          "p": "Nèiróng yǔ cái liào xiāngfú, xiě gòu 400 zì, jiégòu hélǐ, biǎodá liánguàn, wú yǔfǎ cuòwù, wú cuòbiézì.",
+          "en": "High-band rubric: faithful to source, full ~400 chars, logical structure, coherent prose, zero grammar/character errors.",
+          "vi": "Chuẩn điểm cao: khớp tài liệu gốc, đủ ~400 chữ, bố cục logic, diễn đạt mượt mà, không lỗi ngữ pháp, không sai chữ Hán."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Bảng phân bậc điểm Câu 101 (09:21–09:46): 0 điểm (bỏ trắng); 低档 (lạc đề, rời rạc, nhiều lỗi ngữ pháp & 错别字); 中档 (cơ bản khớp nội dung nhưng có lỗi ngữ pháp / ít 错别字 / thiếu độ dài); 高档 (khớp nội dung, cấu trúc hợp lý, mạch lạc, không lỗi ngữ pháp và không sai chữ)."
+  ]
+}

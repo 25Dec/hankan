@@ -1,0 +1,121 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 1,
+  "moduleTitle": "汉语知识与技能·一 听力理解篇（一）",
+  "itemId": "vAAB4",
+  "lessonTitle": "第2课 饮食 (Nghe hiểu — Ẩm thực)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/vAAB4/zhi-shi-yu-ji-neng-di-2ke",
+  "durationSec": 516,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "印象", "p": "yìnxiàng", "mEn": "n. impression", "mVi": "ấn tượng" },
+    { "w": "美食", "p": "měishí", "mEn": "n. delicious food; delicacy", "mVi": "mỹ thực, món ngon" },
+    { "w": "小吃", "p": "xiǎochī", "mEn": "n. snack; local specialty", "mVi": "đồ ăn vặt, món ăn nhẹ đặc sản" },
+    { "w": "烤鸭", "p": "kǎoyā", "mEn": "n. roast duck", "mVi": "vịt quay" },
+    { "w": "味道", "p": "wèidào", "mEn": "n. taste; flavor", "mVi": "hương vị, mùi vị" },
+    { "w": "棒", "p": "bàng", "mEn": "adj. very good (colloquial)", "mVi": "tuyệt vời, rất giỏi/ngon" },
+    { "w": "口味", "p": "kǒuwèi", "mEn": "n. sb.'s taste; flavor preference", "mVi": "khẩu vị" },
+    { "w": "合", "p": "hé", "mEn": "v. to fit; to suit", "mVi": "hợp, vừa (khẩu vị)" },
+    { "w": "稍微", "p": "shāowēi", "mEn": "adv. slightly; a little", "mVi": "hơi, một chút" },
+    { "w": "淡", "p": "dàn", "mEn": "adj. light/mild in taste; not salty", "mVi": "nhạt, thanh đạm" },
+    { "w": "血压", "p": "xuèyā", "mEn": "n. blood pressure", "mVi": "huyết áp" },
+    { "w": "盐", "p": "yán", "mEn": "n. salt", "mVi": "muối" },
+    { "w": "嫩", "p": "nèn", "mEn": "adj. tender (meat, fish, chicken)", "mVi": "mềm, non (thịt/cá/rau)" },
+    { "w": "浓", "p": "nóng", "mEn": "adj. thick (soup); strong (flavor/scent)", "mVi": "đậm đặc, nồng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cặp tính từ miêu tả hương vị & kết cấu món ăn: 嫩 vs 老, 浓 vs 淡, 稍微 + Adj + 了点",
+      "structure": "鱼很嫩，不老 / 鸡有点儿老，不嫩 | 这个汤很浓，那个汤很淡 | 稍微 + Adj + (了)点儿",
+      "useVi": "Trong chủ đề ẩm thực HSK 5: 嫩 (mềm, không dai) đối lập 老 (già, dai); 浓 (đậm đặc/nồng mùi) đối lập 淡 (nhạt, ít muối/loãng). Khi nhận xét món ăn giảm nhẹ mức độ, dùng 稍微 + tính từ + 了点 (hơi nhạt một chút) và 合口味 (hợp khẩu vị).",
+      "timeLabel": "07:31",
+      "examples": [
+        {
+          "zh": "鱼很嫩，不老。鸡有点儿老，不嫩。",
+          "p": "Yú hěn nèn, bù lǎo. Jī yǒudiǎnr lǎo, bú nèn.",
+          "en": "The fish is tender, not tough. The chicken is a bit tough, not tender.",
+          "vi": "Cá rất mềm, không bị dai. Thịt gà hơi dai một chút, không mềm."
+        },
+        {
+          "zh": "这个汤很浓，那个汤很淡。",
+          "p": "Zhège tāng hěn nóng, nàge tāng hěn dàn.",
+          "en": "This soup is rich/thick, and that soup is light/thin.",
+          "vi": "Món canh này rất đậm đặc, món canh kia rất nhạt."
+        },
+        {
+          "zh": "味道还可以，就是稍微淡了点。",
+          "p": "Wèidào hái kěyǐ, jiùshì shāowēi dànle diǎn.",
+          "en": "The taste is okay, just a little bit bland.",
+          "vi": "Hương vị cũng được, chỉ là hơi nhạt một chút."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听对话 1 — 北京美食 (Ẩm thực Bắc Kinh)",
+      "timeLabel": "03:47",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "你对北京印象最深的是什么？",
+          "p": "Nǐ duì Běijīng yìnxiàng zuì shēn de shì shénme?",
+          "vi": "Ấn tượng sâu sắc nhất của anh về Bắc Kinh là gì?"
+        },
+        {
+          "speaker": "男",
+          "zh": "是美食，各种各样的小吃，还有最有名的烤鸭，味道都特别棒。",
+          "p": "Shì měishí, gèzhǒng gèyàng de xiǎochī, háiyǒu zuì yǒumíng de kǎoyā, wèidào dōu tèbié bàng.",
+          "vi": "Là ẩm thực, đủ loại đồ ăn vặt và món vịt quay nổi tiếng nhất, hương vị đều đặc biệt tuyệt vời."
+        },
+        {
+          "speaker": "问",
+          "zh": "男的对北京的什么印象深刻？（A 京剧 B 美食 C 风俗 D 风景 → Đáp án: B）",
+          "p": "Nánde duì Běijīng de shénme yìnxiàng shēnkè?",
+          "vi": "Người nam ấn tượng sâu sắc với điều gì ở Bắc Kinh? → B. Ẩm thực."
+        }
+      ]
+    },
+    {
+      "title": "听对话 2 — 菜稍微淡了点 (Ăn nhạt vì huyết áp cao)",
+      "timeLabel": "06:12",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "怎么啦？这菜不合口味？",
+          "p": "Zěnme la? Zhè cài bù hé kǒuwèi?",
+          "vi": "Sao thế? Món này không hợp khẩu vị à?"
+        },
+        {
+          "speaker": "男",
+          "zh": "味道还可以，就是稍微淡了点。",
+          "p": "Wèidào hái kěyǐ, jiùshì shāowēi dànle diǎn.",
+          "vi": "Vị cũng ổn, chỉ là hơi nhạt một chút."
+        },
+        {
+          "speaker": "女",
+          "zh": "大夫说你血压高，要少吃盐。",
+          "p": "Dàifu shuō nǐ xuèyā gāo, yào shǎo chī yán.",
+          "vi": "Bác sĩ bảo anh huyết áp cao, phải ăn ít muối."
+        },
+        {
+          "speaker": "男",
+          "zh": "行，听你的。",
+          "p": "Xíng, tīng nǐde.",
+          "vi": "Được thôi, nghe em."
+        },
+        {
+          "speaker": "问",
+          "zh": "男的觉得这个菜怎么样？（A 太辣 B 醋放多了 C 比较清淡 D 比饭店的好吃 → Đáp án: C）",
+          "p": "Nánde juéde zhège cài zěnmeyàng?",
+          "vi": "Người nam thấy món ăn này thế nào? → C. Khá thanh đạm/nhạt."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cụm hay đi cùng 印象: 印象很深 / 印象深刻 / 对……的印象.",
+    "浓 còn dùng cho mùi hương: 花味道很浓 (mùi hoa rất nồng)."
+  ]
+}

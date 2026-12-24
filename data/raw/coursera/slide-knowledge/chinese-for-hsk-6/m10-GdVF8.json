@@ -1,0 +1,49 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 10,
+  "moduleTitle": "考试指导 二 阅读考试指导篇（一）",
+  "itemId": "GdVF8",
+  "lessonTitle": "第6课 阅读一题型介绍、考点与难点（一） (Đọc Phần 1 — Tìm câu sai 病句 1: Thiếu / Thừa / Sai kết hợp thành phần câu cơ bản)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/GdVF8/kao-shi-zhi-dao-di-6ke",
+  "durationSec": 570,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "语病", "p": "yǔbìng", "mEn": "n. grammatical/linguistic error in a sentence (选出有语病的一句)", "mVi": "lỗi ngữ pháp / lỗi diễn đạt (bệnh câu)" },
+    { "w": "句法", "p": "jùfǎ", "mEn": "n. syntax (基本句法成分：主语、谓语、宾语、定语、状语、补语)", "mVi": "cú pháp (thành phần câu)" },
+    { "w": "残缺", "p": "cánquē", "mEn": "v./adj. incomplete; missing a required component (句子成分残缺)", "mVi": "thiếu hụt, khuyết thành phần" },
+    { "w": "冗余", "p": "rǒngyú", "mEn": "adj. redundant; superfluous (句子成分冗余、混乱)", "mVi": "dư thừa, trùng lặp" },
+    { "w": "搭配", "p": "dāpèi", "mEn": "v./n. collocation; match (搭配不当; 担任主持人 ≠ 承担主持人)", "mVi": "kết hợp từ (collocation)" },
+    { "w": "担任", "p": "dānrèn", "mEn": "v. to hold the post of; to serve as (担任主持人)", "mVi": "đảm nhiệm (chức vụ / vai trò)" },
+    { "w": "承担", "p": "chéngdān", "mEn": "v. to bear; to undertake (responsibility/cost/task — NOT job title)", "mVi": "gánh vác, chịu trách nhiệm (công việc / chi phí)" },
+    { "w": "开阔", "p": "kāikuò", "mEn": "v./adj. to broaden; wide (开阔眼界，增长见识)", "mVi": "mở mang, mở rộng (tầm mắt)" },
+    { "w": "颁布", "p": "bānbù", "mEn": "v. to promulgate; to issue officially (编订和颁布)", "mVi": "ban bố, ban hành" },
+    { "w": "磁体", "p": "cítǐ", "mEn": "n. magnet; magnetic body (天然的大磁体)", "mVi": "nam châm, vật thể từ tính" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc Phần 1 (Câu 51–60: Tìm câu có lỗi 病句) — Chẩn đoán 6 dạng lỗi thành phần câu cơ bản (主·谓·宾·补)",
+      "structure": "① 缺主语 (giới từ nuốt chủ ngữ): 通过这次活动，使我们开阔了眼界 → bỏ 通过 hoặc bỏ 使 · ② 缺谓语: 南京…兼具古今闻名的园林化城市 → thiếu động từ 是 (南京是兼具…的城市) · ③ 缺宾语: 《唐本草》是世界上首部由国家编订和颁布的(？) → thiếu danh từ trung tâm 药典 · ④ 缺补语: 放(入/进)一个很薄的文件袋里 · ⑤ 成分冗余混乱: 造成了很大的损失严重 → bỏ 严重 · ⑥ 搭配不当 (lệch chủ–vị): 人们居住在地球上，是一块大磁体 → 人们居住的地球，是一块大磁体",
+      "useVi": "Đọc Phần 1 (10 câu) chỉ yêu cầu chọn 1 câu sai trong 4 câu, không cần sửa. Chiến lược cốt lõi khi gặp câu dài nhiều vế là phân tích khung chủ–vị–tân từng vế (逐句分析) bằng 'phương pháp đặt câu hỏi (提问法)': hỏi Chủ ngữ (谁/什么?), Vị ngữ (怎么样/做什么?), Tân ngữ (是什么/谁?) — hễ vế nào mất chủ ngữ do cặp '通过…使…' hoặc chủ ngữ vế trước không khớp vị ngữ vế sau là phát hiện lỗi ngay.",
+      "timeLabel": "08:57",
+      "examples": [
+        {
+          "zh": "【病例1 缺主语】× 通过这次活动，使我们开阔了眼界。→ √ 这次活动使我们开阔了眼界。/ √ 通过这次活动，我们开阔了眼界。",
+          "p": "× Tōngguò zhè cì huódòng, shǐ wǒmen kāikuò le yǎnjiè. → √ Zhè cì huódòng shǐ wǒmen... / Tōngguò..., wǒmen...",
+          "en": "Drop either '通过' or '使' so the sentence retains a grammatical subject.",
+          "vi": "Lỗi kinh điển '通过…使…' làm mất chủ ngữ: bỏ '通过' (chủ ngữ là 这次活动) hoặc bỏ '使' (chủ ngữ là 我们)."
+        },
+        {
+          "zh": "【病例3 & 6 缺宾语 / 主谓搭配不当】× 《唐本草》是首部由国家颁布的。→ √ ……颁布的药典。｜× 人们居住在地球上，是一块大磁体。→ √ 人们居住的地球，是一块大磁体。",
+          "p": "Quē bīnyǔ bǔ 'yàodiǎn'; zhǔ-wèi dāpèi búdàng gǎi wéi 'rénmen jūzhù de dìqiú'.",
+          "en": "Add missing object 'pharmacopoeia'; fix subject mismatch from 'people live on Earth' to 'the Earth people live on'.",
+          "vi": "Thiếu tân ngữ bổ sung '药典'; lệch chủ ngữ sửa '人们居住在地球上' thành '人们居住的地球' để khớp với '是一块大磁体'."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Ví dụ mở đầu (搭配不当): Câu D sai vì viết '承担了广播站的主持人' — chức vụ/vai trò phải đi với '担任' (đảm nhiệm), không dùng '承担' (gánh vác trách nhiệm/chi phí)."
+  ]
+}

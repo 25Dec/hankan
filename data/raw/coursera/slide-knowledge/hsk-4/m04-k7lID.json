@@ -1,0 +1,171 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 4,
+  "moduleTitle": "第四周 健康与娱乐 (WEEK 4 HEALTH AND ENTERTAINMENT)",
+  "itemId": "k7lID",
+  "lessonTitle": "第一课 运动的好处 (Lesson 1 The benefits of exercise)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/k7lID/yun-dong-de-hao-chu-yundong-de-haochu",
+  "durationSec": 600,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "减肥", "p": "jiǎnféi", "mEn": "v. to lose weight", "mVi": "giảm cân" },
+    { "w": "坚持", "p": "jiānchí", "mEn": "v. to persevere in; persist", "mVi": "kiên trì" },
+    { "w": "否则", "p": "fǒuzé", "mEn": "conj. otherwise", "mVi": "nếu không thì" },
+    { "w": "效果", "p": "xiàoguǒ", "mEn": "n. effect; result", "mVi": "hiệu quả" },
+    { "w": "网球", "p": "wǎngqiú", "mEn": "n. tennis", "mVi": "quần vợt, tennis" },
+    { "w": "汗", "p": "hàn", "mEn": "n. sweat", "mVi": "mồ hôi" },
+    { "w": "尤其", "p": "yóuqí", "mEn": "adv. especially", "mVi": "đặc biệt là, nhất là" },
+    { "w": "紧张", "p": "jǐnzhāng", "mEn": "adj. nervous; intense", "mVi": "căng thẳng, hồi hộp" },
+    { "w": "过程", "p": "guòchéng", "mEn": "n. process", "mVi": "quá trình" },
+    { "w": "保护", "p": "bǎohù", "mEn": "v. to protect", "mVi": "bảo vệ" },
+    { "w": "干", "p": "gàn", "mEn": "v. to do; work", "mVi": "làm" },
+    { "w": "厉害", "p": "lìhai", "mEn": "adj. sharp; outstanding; awesome", "mVi": "lợi hại, giỏi, dữ dội" },
+    { "w": "敢", "p": "gǎn", "mEn": "v. dare to", "mVi": "dám" },
+    { "w": "究竟", "p": "jiūjìng", "mEn": "adv. on earth; actually", "mVi": "rốt cuộc" },
+    { "w": "赢", "p": "yíng", "mEn": "v. to win", "mVi": "thắng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "坚持 (kiên trì)",
+      "structure": "坚持 + V (坚持运动, 坚持学习)",
+      "useVi": "Động từ chỉ việc duy trì liên tục một hành động hoặc lập trường không bỏ cuộc.",
+      "timeLabel": "01:23",
+      "examples": [
+        {
+          "zh": "坚持运动、坚持学习",
+          "p": "jiānchí yùndòng, jiānchí xuéxí",
+          "en": "persist in exercising / persist in studying",
+          "vi": "kiên trì vận động / kiên trì học tập"
+        },
+        {
+          "zh": "想要减肥成功，一定要坚持运动。",
+          "p": "Xiǎng yào jiǎnféi chénggōng, yídìng yào jiānchí yùndòng.",
+          "en": "Keep physically active if you want to successfully lose weight.",
+          "vi": "Muốn giảm cân thành công thì nhất định phải kiên trì vận động."
+        }
+      ]
+    },
+    {
+      "t": "否则 (nếu không thì)",
+      "structure": "Yêu cầu / Điều kiện，否则 + Hậu quả xấu",
+      "useVi": "Liên từ nối hai phân câu: vế sau nêu ra kết quả hoặc hệ lụy nếu không làm theo vế trước ('nếu không thì…').",
+      "timeLabel": "01:56",
+      "examples": [
+        {
+          "zh": "一定要坚持运动，否则没有效果。",
+          "p": "Yídìng yào jiānchí yùndòng, fǒuzé méiyǒu xiàoguǒ.",
+          "en": "Keep physically active, otherwise it will have no effect.",
+          "vi": "Nhất định phải kiên trì vận động, nếu không sẽ không có hiệu quả."
+        },
+        {
+          "zh": "你不能骗人，否则就没人相信你了。",
+          "p": "Nǐ bù néng piàn rén, fǒuzé jiù méi rén xiāngxìn nǐ le.",
+          "en": "Don't lie, otherwise nobody will trust you.",
+          "vi": "Bạn không được lừa người khác, nếu không sẽ không ai tin bạn nữa."
+        }
+      ]
+    },
+    {
+      "t": "尤其 (đặc biệt là / nhất là)",
+      "structure": "Tổng thể，尤其(是) + Đối tượng nổi bật",
+      "useVi": "Phó từ nhấn mạnh một bộ phận hoặc trường hợp nổi trội hơn trong phạm vi vừa đề cập ('nhất là, đặc biệt là').",
+      "timeLabel": "04:04",
+      "examples": [
+        {
+          "zh": "这双网球袜很好，尤其适合那些容易出汗的人。",
+          "p": "Zhè shuāng wǎngqiúwà hěn hǎo, yóuqí shìhé nàxiē róngyì chūhàn de rén.",
+          "en": "These tennis socks are good, especially suitable for people who sweat easily.",
+          "vi": "Đôi tất tennis này rất tốt, đặc biệt phù hợp với những người dễ ra mồ hôi."
+        },
+        {
+          "zh": "我喜欢吃蛋糕，尤其是巧克力蛋糕。",
+          "p": "Wǒ xǐhuan chī dàngāo, yóuqí shì qiǎokèlì dàngāo.",
+          "en": "I like cakes, especially chocolate cakes.",
+          "vi": "Tôi thích ăn bánh ngọt, nhất là bánh sô-cô-la."
+        }
+      ]
+    },
+    {
+      "t": "厉害 (rất giỏi / lợi hại) & 究竟 (rốt cuộc — nhấn mạnh câu hỏi)",
+      "structure": "S + V + 很厉害 | S + 究竟 + Từ để hỏi / 是A还是B？",
+      "useVi": "厉害 dùng khen năng lực vượt trội ('rất giỏi'); 究竟 đặt trong câu hỏi giống 到底 để tăng cường ngữ khí truy vấn.",
+      "timeLabel": "08:35",
+      "examples": [
+        {
+          "zh": "她打网球很厉害。（= 她网球打得很好）",
+          "p": "Tā dǎ wǎngqiú hěn lìhai.",
+          "en": "She is awesome at playing tennis.",
+          "vi": "Cô ấy đánh tennis rất giỏi."
+        },
+        {
+          "zh": "你究竟是谁？",
+          "p": "Nǐ jiūjìng shì shéi?",
+          "en": "Who on earth are you?",
+          "vi": "Rốt cuộc bạn là ai?"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41005-82)",
+      "timeLabel": "02:27",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "如果你想减肥，那么必须做到两点：一是少吃东西，二是多运动。骑自行车、打篮球、跑步等都是很好的减肥运动。要想减肥成功，一定要坚持，不能怕累，否则很难有效果。",
+          "p": "Rúguǒ nǐ xiǎng jiǎnféi, nàme bìxū zuòdào liǎng diǎn: yī shì shǎo chī dōngxi, èr shì duō yùndòng. Qí zìxíngchē, dǎ lánqiú, pǎobù děng dōu shì hěn hǎo de jiǎnféi yùndòng. Yào xiǎng jiǎnféi chénggōng, yídìng yào jiānchí, bù néng pà lèi, fǒuzé hěn nán yǒu xiàoguǒ.",
+          "vi": "Nếu bạn muốn giảm cân thì nhất định phải làm được hai điểm: một là ăn ít lại, hai là vận động nhiều lên. Đạp xe, chơi bóng rổ, chạy bộ đều là môn vận động giảm cân rất tốt. Muốn giảm cân thành công nhất định phải kiên trì, không được sợ mệt, nếu không rất khó có hiệu quả."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41003-73)",
+      "timeLabel": "04:35",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "网球爱好者都知道，选择厚一点儿的网球袜确实更好。第一，它能很好地吸汗，尤其适合那些容易出汗的人。第二，在紧张的运动过程中，厚的网球袜能更好地保护你的脚。",
+          "p": "Wǎngqiú àihàozhě dōu zhīdào, xuǎnzé hòu yìdiǎnr de wǎngqiúwà quèshí gèng hǎo. Dì-yī, tā néng hěn hǎo de xīhàn, yóuqí shìhé nàxiē róngyì chūhàn de rén. Dì-èr, zài jǐnzhāng de yùndòng guòchéng zhōng, hòu de wǎngqiúwà néng gèng hǎo de bǎohù nǐ de jiǎo.",
+          "vi": "Người yêu thích quần vợt đều biết chọn tất tennis dày hơn một chút quả thực tốt hơn. Thứ nhất, nó thấm mồ hôi tốt, đặc biệt thích hợp cho người dễ đổ mồ hôi. Thứ hai, trong quá trình vận động căng thẳng, tất dày bảo vệ bàn chân tốt hơn."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening)",
+      "timeLabel": "07:16",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "你换球鞋干什么啊？又要出去啊？",
+          "p": "Nǐ huàn qiúxié gàn shénme a? Yòu yào chūqù a?",
+          "vi": "Em thay giày thể thao làm gì thế? Lại định ra ngoài à?"
+        },
+        {
+          "speaker": "女",
+          "zh": "去打网球。我约了小王，她打网球很厉害，你敢和她打吗？",
+          "p": "Qù dǎ wǎngqiú. Wǒ yuēle Xiǎo Wáng, tā dǎ wǎngqiú hěn lìhai, nǐ gǎn hé tā dǎ ma?",
+          "vi": "Đi đánh tennis. Em hẹn Tiểu Vương rồi, chị ấy đánh tennis giỏi lắm, anh có dám đánh với chị ấy không?"
+        },
+        {
+          "speaker": "男",
+          "zh": "当然敢。",
+          "p": "Dāngrán gǎn.",
+          "vi": "Đương nhiên dám."
+        },
+        {
+          "speaker": "女",
+          "zh": "那一起去！看看你究竟是赢还是输。走吧，人多了还热闹。",
+          "p": "Nà yìqǐ qù! Kànkan nǐ jiūjìng shì yíng háishi shū. Zǒu ba, rén duō le hái rènao.",
+          "vi": "Vậy đi cùng nhé! Xem rốt cuộc anh thắng hay thua. Đi thôi, đông người lại càng vui."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (03:31): ① 如果你想减肥，应该怎么做？→ 少吃东西、多运动; ② 如果想减肥成功，一定要：→ C. 坚持.",
+    "Câu hỏi Đọc hiểu 2 (05:39): 什么样的网球袜更好？→ 厚一点儿的网球袜 (vì thấm mồ hôi tốt và bảo vệ chân tốt hơn).",
+    "Câu hỏi Nghe hiểu (08:51): 小王的网球打得怎么样？→ A. 很不错 (Rất cừ)."
+  ]
+}

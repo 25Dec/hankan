@@ -1,0 +1,72 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Talk about your daily life 1",
+  "itemId": "KfEer",
+  "lessonTitle": "Lesson 3 我每天走着去上班 Wǒ Měi Tiān Zǒuzhe Qù Shànɡ Bān",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/KfEer/di-3ke",
+  "durationSec": 382,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "上班", "p": "shàng bān", "mEn": "to go to work", "mVi": "đi làm" },
+    { "w": "公共汽车", "p": "gōnggòngqìchē", "mEn": "bus", "mVi": "xe buýt" },
+    { "w": "走", "p": "zǒu", "mEn": "to walk", "mVi": "đi bộ, đi" },
+    { "w": "着", "p": "zhe", "mEn": "aspect particle (manner / accompanying state)", "mVi": "đang (trợ từ biểu thị cách thức/trạng thái đi kèm)" },
+    { "w": "公司", "p": "gōngsī", "mEn": "company", "mVi": "công ty" },
+    { "w": "旁边", "p": "pángbiān", "mEn": "nearby; beside", "mVi": "bên cạnh" },
+    { "w": "就", "p": "jiù", "mEn": "soon; right away (emphasizing short/early time)", "mVi": "đã, liền (nhấn mạnh thời gian ngắn/sớm)" },
+    { "w": "下班", "p": "xià bān", "mEn": "off duty; get off work", "mVi": "tan làm, hết giờ làm" },
+    { "w": "晚上", "p": "wǎnshang", "mEn": "evening", "mVi": "buổi tối" },
+    { "w": "晚", "p": "wǎn", "mEn": "late", "mVi": "muộn, trễ" },
+    { "w": "回家", "p": "huí jiā", "mEn": "to go home", "mVi": "về nhà" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc phương thức kèm theo: V1 + 着 (zhe) + V2",
+      "structure": "Subj. + V1 + 着 (zhe) + (Obj1) + V2 + (Obj2)",
+      "useVi": "Trợ từ「着」sau động từ 1 biểu thị tư thế hoặc cách thức diễn ra song song khi thực hiện động từ 2 (đi bộ đi làm, vừa xem ti vi vừa ăn cơm).",
+      "examples": [
+        { "zh": "我每天走着去上班。", "p": "Wǒ měitiān zǒuzhe qù shàng bān.", "en": "I walk to work every day.", "vi": "Mỗi ngày tôi đi bộ đi làm." },
+        { "zh": "他喜欢看着电视吃饭。", "p": "Tā xǐhuan kànzhe diànshì chīfàn.", "en": "He likes eating while watching TV.", "vi": "Anh ấy thích vừa xem ti vi vừa ăn cơm." }
+      ],
+      "timeLabel": "03:55"
+    },
+    {
+      "t": "Phó từ「就₁」(jiù): nhấn mạnh thời gian ngắn hoặc sớm",
+      "structure": "Subj. + [Thời gian ngắn] + 就 (jiù) + Verb + 了",
+      "useVi": "Dùng phó từ「就」trước động từ để nhấn mạnh sự việc diễn ra nhanh chóng, tốn ít thời gian hoặc sớm hơn dự kiến.",
+      "examples": [
+        { "zh": "我家在公司旁边，走五分钟就到了。", "p": "Wǒ jiā zài gōngsī pángbiān, zǒu wǔ fēnzhōng jiù dào le.", "en": "My home is next to the company; it only takes 5 minutes on foot.", "vi": "Nhà tôi ngay cạnh công ty, đi bộ 5 phút là tới rồi." },
+        { "zh": "我坐出租车回家，十分钟就到家了。", "p": "Wǒ zuò chūzūchē huí jiā, shí fēnzhōng jiù dào jiā le.", "en": "I take a taxi home and arrive in just 10 minutes.", "vi": "Tôi đi taxi về nhà, 10 phút là về tới nhà rồi." }
+      ],
+      "timeLabel": "04:20"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Đi bộ đi làm",
+      "timeLabel": "01:08",
+      "lines": [
+        { "speaker": "A", "zh": "你每天几点去上班？", "p": "Nǐ měitiān jǐ diǎn qù shàng bān?", "en": "What time do you go to work every day?", "vi": "Mỗi ngày mấy giờ bạn đi làm?" },
+        { "speaker": "B", "zh": "七点。", "p": "Qī diǎn.", "en": "Seven o'clock.", "vi": "7 giờ." },
+        { "speaker": "A", "zh": "是不是坐公共汽车去？", "p": "Shìbushì zuò gōnggòngqìchē qù?", "en": "Do you take the bus?", "vi": "Có phải bạn đi xe buýt không?" },
+        { "speaker": "B", "zh": "不是，我每天走着去上班。我家在公司旁边，走五分钟就到了。", "p": "Bú shì, wǒ měitiān zǒuzhe qù shàng bān. Wǒ jiā zài gōngsī pángbiān, zǒu wǔ fēnzhōng jiù dào le.", "en": "No, I walk to work every day. My home is next to the company, just a 5-minute walk.", "vi": "Không phải, mỗi ngày mình đi bộ đi làm. Nhà mình cạnh công ty, đi bộ 5 phút là tới." }
+      ]
+    },
+    {
+      "title": "Text (二) — Tan làm muộn & đi taxi về nhà",
+      "timeLabel": "01:24",
+      "lines": [
+        { "speaker": "A", "zh": "你每天几点下班？", "p": "Nǐ měitiān jǐ diǎn xià bān?", "en": "What time do you get off work every day?", "vi": "Mỗi ngày mấy giờ bạn tan làm?" },
+        { "speaker": "B", "zh": "晚上七点。", "p": "Wǎnshang qī diǎn.", "en": "7 PM.", "vi": "7 giờ tối." },
+        { "speaker": "A", "zh": "真晚！", "p": "Zhēn wǎn!", "en": "So late!", "vi": "Muộn thật!" },
+        { "speaker": "B", "zh": "是啊！我每天都坐公共汽车回家，今天我很累，我坐出租车回家，十分钟就到家了。", "p": "Shì a! Wǒ měitiān dōu zuò gōnggòngqìchē huí jiā, jīntiān wǒ hěn lèi, wǒ zuò chūzūchē huí jiā, shí fēnzhōng jiù dào jiā le.", "en": "Yes! I take the bus home every day; today I'm very tired so I took a taxi and got home in 10 minutes.", "vi": "Đúng vậy! Ngày nào mình cũng đi xe buýt về nhà, hôm nay mệt quá nên mình đi taxi về, 10 phút là tới nhà rồi." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Mở rộng với「回」&「旁边」(03:00): 回家 / 回国 / 回学校; 我家旁边有一个书店 / 水果店在书店旁边.",
+    "Exercise 1 — Điền từ (05:24): 1. 我每天很(晚)睡觉 | 2. 我在公司(上班) | 3. 我不喜欢坐(公共汽车)，人太多 | 4. 饭店在前面，走一分钟(就)到了 | 5. 我每天(晚上)八点下班，很晚。"
+  ]
+}

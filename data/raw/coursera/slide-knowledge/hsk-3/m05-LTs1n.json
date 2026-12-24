@@ -1,0 +1,63 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 5,
+  "moduleTitle": "Week 5 Appearance and Environment",
+  "itemId": "LTs1n",
+  "lessonTitle": "第一课 我长得像我奶奶 (Lesson 1 I look like my grandmother)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/LTs1n/wo-chang-de-xiang-wo-nai-nai-wo-zhang-de-xiang-wo-nainai",
+  "durationSec": 604,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "奶奶", "p": "nǎinai", "mEn": "grandmother (paternal)", "mVi": "bà nội" },
+    { "w": "多么", "p": "duōme", "mEn": "how; such (exclamation)", "mVi": "biết bao, làm sao (cảm thán)" },
+    { "w": "长", "p": "zhǎng", "mEn": "to grow; to look (长得)", "mVi": "lớn lên, mọc; trông (trạng mạo: 长得)" },
+    { "w": "别人", "p": "biérén", "mEn": "others; other people", "mVi": "người khác" },
+    { "w": "极", "p": "jí", "mEn": "extremely (Adj./V. + 极了)", "mVi": "cực kỳ, vô cùng" },
+    { "w": "脸", "p": "liǎn", "mEn": "face", "mVi": "khuôn mặt" },
+    { "w": "鼻子", "p": "bízi", "mEn": "nose", "mVi": "mũi" },
+    { "w": "嘴", "p": "zuǐ", "mEn": "mouth", "mVi": "miệng" },
+    { "w": "可爱", "p": "kě'ài", "mEn": "cute; lovely", "mVi": "đáng yêu" },
+    { "w": "同意", "p": "tóngyì", "mEn": "to agree", "mVi": "đồng ý" },
+    { "w": "老", "p": "lǎo", "mEn": "old", "mVi": "già, cũ" },
+    { "w": "还是", "p": "háishì", "mEn": "still (adverb)", "mVi": "vẫn, vẫn còn (phó từ)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu cảm thán mức độ cao「多(么) + Adj./V. + 啊！」",
+      "structure": "Subj. + 多(么) (duōme) + Adj./V. + 啊！",
+      "useVi": "Biểu thị cảm thán mạnh (\"... biết bao / ... thật đấy!\"); chữ「么」có thể lược bỏ trong khẩu ngữ.",
+      "examples": [
+        { "zh": "你跟你奶奶多(么)像啊！", "p": "Nǐ gēn nǐ nǎinai duō(me) xiàng a!", "en": "How much you resemble your grandmother!", "vi": "Bạn và bà nội bạn giống nhau biết bao!" },
+        { "zh": "这只小猫多(么)可爱啊！", "p": "Zhè zhī xiǎomāo duō(me) kě'ài a!", "en": "How cute this little cat is!", "vi": "Chú mèo con này đáng yêu quá đi!" }
+      ],
+      "timeLabel": "06:28"
+    },
+    {
+      "t": "Phó từ chỉ trạng thái không thay đổi「还是……」(háishì — vẫn / vẫn còn)",
+      "structure": "Subj. + 还是 (háishì) + Adj./VP",
+      "useVi": "Diễn tả tình trạng hoặc hành động VẪN giữ nguyên như trước, không hề thay đổi dù có yếu tố tác động (khác với nghĩa lựa chọn \"hay là\" ở HSK 2).",
+      "examples": [
+        { "zh": "你奶奶一点儿也没老，还是很漂亮！", "p": "Nǐ nǎinai yìdiǎnr yě méi lǎo, háishì hěn piàoliang!", "en": "Your grandmother hasn't aged at all, she is still very beautiful!", "vi": "Bà nội bạn chẳng già đi chút nào, vẫn còn rất đẹp!" },
+        { "zh": "虽然吃了药，我的牙还是很疼。", "p": "Suīrán chī le yào, wǒ de yá háishì hěn téng.", "en": "Although I took medicine, my tooth still hurts.", "vi": "Tuy đã uống thuốc rồi, răng tôi vẫn còn đau lắm." }
+      ],
+      "timeLabel": "07:00"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Trông giống hệt bà nội",
+      "timeLabel": "04:19",
+      "lines": [
+        { "speaker": "A", "zh": "这是你奶奶吗？你跟你奶奶多(么)像啊！", "p": "Zhè shì nǐ nǎinai ma? Nǐ gēn nǐ nǎinai duō(me) xiàng a!", "en": "Is this your grandmother? How much you look like your grandmother!", "vi": "Đây là bà nội bạn à? Bạn với bà nội giống nhau quá!" },
+        { "speaker": "B", "zh": "很多人都说我长得像她，每次我奶奶听到别人这么说都高兴极了。", "p": "Hěn duō rén dōu shuō wǒ zhǎng de xiàng tā, měi cì wǒ nǎinai tīngdào biérén zhème shuō dōu gāoxìng jí le.", "en": "Many people say I look like her; every time my grandmother hears others say that she's thrilled.", "vi": "Nhiều người đều bảo mình trông giống bà, mỗi lần bà nội nghe người khác nói vậy đều vui cực kỳ." },
+        { "speaker": "A", "zh": "你看，我发现你们的脸长得像极了，特别是鼻子和嘴，笑起来都很可爱！", "p": "Nǐ kàn, wǒ fāxiàn nǐmen de liǎn zhǎng de xiàng jí le, tèbié shì bízi hé zuǐ, xiào qǐlai dōu hěn kě'ài!", "en": "Look, I notice your faces look extremely alike, especially the nose and mouth—you both look adorable when smiling!", "vi": "Nhìn này, mình phát hiện mặt hai bà cháu giống nhau cực kỳ, nhất là mũi và miệng, cười lên đều rất đáng yêu!" },
+        { "speaker": "B", "zh": "我同意！我奶奶一点儿也没老，还是很漂亮！", "p": "Wǒ tóngyì! Wǒ nǎinai yìdiǎnr yě méi lǎo, háishì hěn piàoliang!", "en": "I agree! My grandmother hasn't aged at all—she's still very beautiful!", "vi": "Mình đồng ý! Bà nội mình chẳng già chút nào, vẫn rất đẹp!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Bổ ngữ mức độ cực đại「Adj./V. + 极了」(cực kỳ): 高兴极了 (vui cực kỳ), 像极了 (giống cực kỳ), 可爱极了 (đáng yêu cực kỳ); cách dùng「长 (zhǎng)」: 我长得像我奶奶 / 她长着一双大眼睛.",
+    "Exercise (08:52): 1. 你长得像谁？→ a. 奶奶 | 2. 她什么地方长得像你？→ c. 鼻子和嘴 | 3. 她笑起来好看吗？→ b. 可爱极了。"
+  ]
+}

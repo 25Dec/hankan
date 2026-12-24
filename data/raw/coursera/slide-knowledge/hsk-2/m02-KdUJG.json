@@ -1,0 +1,76 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Talk about your daily life 2",
+  "itemId": "KdUJG",
+  "lessonTitle": "Lesson 6 我喜欢喝咖啡 Wǒ Xǐhuɑn Hē Kāfēi",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/KdUJG/di-6ke",
+  "durationSec": 433,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "唱歌", "p": "chànggē", "mEn": "to sing", "mVi": "hát, ca hát" },
+    { "w": "再", "p": "zài", "mEn": "again; once more", "mVi": "lại, thêm lần nữa (hành động chưa xảy ra)" },
+    { "w": "报纸", "p": "bàozhǐ", "mEn": "newspaper", "mVi": "báo giấy, tờ báo" },
+    { "w": "车站", "p": "chēzhàn", "mEn": "station; bus stop", "mVi": "bến xe, nhà ga" },
+    { "w": "周末", "p": "zhōumò", "mEn": "weekend", "mVi": "cuối tuần" },
+    { "w": "咖啡", "p": "kāfēi", "mEn": "coffee", "mVi": "cà phê" },
+    { "w": "要", "p": "yào", "mEn": "to want to; to be going to", "mVi": "muốn, sẽ, cần phải" },
+    { "w": "两", "p": "liǎng", "mEn": "two (before measure words)", "mVi": "hai (dùng trước lượng từ)" },
+    { "w": "杯", "p": "bēi", "mEn": "cup; glass (measure word)", "mVi": "cốc, tách, ly" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phó từ「再₁」(zài — lại, thêm lần nữa)",
+      "structure": "Subj. + 再 (zài) + Verb + (Số lần / Lượng từ)",
+      "useVi": "Dùng「再」trước động từ để chỉ sự lặp lại hoặc tiếp tục của một hành động CHƯA xảy ra (trong tương lai hoặc câu cầu khiến).",
+      "examples": [
+        { "zh": "请再说一次。", "p": "Qǐng zài shuō yí cì.", "en": "Please say it one more time.", "vi": "Xin hãy nói lại một lần nữa." },
+        { "zh": "这个电影很好，我想再看一次。", "p": "Zhège diànyǐng hěn hǎo, wǒ xiǎng zài kàn yí cì.", "en": "This movie is very good; I want to watch it again.", "vi": "Bộ phim này rất hay, tôi muốn xem thêm một lần nữa." }
+      ],
+      "timeLabel": "04:36"
+    },
+    {
+      "t": "Động từ năng nguyện「要₁」(yào — muốn / định / cần phải)",
+      "structure": "Subj. + 要 (yào) + Verb + Obj.",
+      "useVi": "Dùng「要」trước động từ để biểu thị ý định, kế hoạch sắp làm hoặc thói quen cần thiết hằng ngày.",
+      "examples": [
+        { "zh": "他要去中国。", "p": "Tā yào qù Zhōngguó.", "en": "He is going to China.", "vi": "Anh ấy định/sẽ đi Trung Quốc." },
+        { "zh": "我每天都要喝咖啡。", "p": "Wǒ měitiān dōu yào hē kāfēi.", "en": "I have to drink coffee every day.", "vi": "Mỗi ngày tôi đều cần uống cà phê." }
+      ],
+      "timeLabel": "04:44"
+    },
+    {
+      "t": "Cấu trúc nhấn mạnh「都……了」(dōu ... le — đã ... rồi!)",
+      "structure": "都 (dōu) + [Thời gian / Số lượng] + 了 (le)",
+      "useVi": "Dùng「都……了」để nhấn mạnh thời gian đã muộn hoặc mức độ/số lượng đã nhiều (\"đã 12 giờ rồi\", \"đã học tận 2 năm rồi\").",
+      "examples": [
+        { "zh": "都十二点了，睡觉吧。", "p": "Dōu shí'èr diǎn le, shuìjiào ba.", "en": "It's already 12 o'clock, go to sleep.", "vi": "Đã 12 giờ rồi, đi ngủ đi." },
+        { "zh": "我都学了两年汉语了。", "p": "Wǒ dōu xuéle liǎng nián Hànyǔ le.", "en": "I have already studied Chinese for two years.", "vi": "Tôi đã học tiếng Hán được hẳn hai năm rồi." }
+      ],
+      "timeLabel": "04:52"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text A & B — Sở thích cuối tuần (Hát & Xem phim)",
+      "timeLabel": "01:07",
+      "lines": [
+        { "speaker": "A", "zh": "我喜欢唱歌，每个周末我都和朋友一起唱歌。", "p": "Wǒ xǐhuan chànggē, měi gè zhōumò wǒ dōu hé péngyou yìqǐ chànggē.", "en": "I like singing; every weekend I sing with my friends.", "vi": "Tôi thích hát, cuối tuần nào tôi cũng đi hát cùng bạn bè." },
+        { "speaker": "B", "zh": "我喜欢看电影，每个星期都看。今天的电影真好，我想再看一次。", "p": "Wǒ xǐhuan kàn diànyǐng, měi gè xīngqī dōu kàn. Jīntiān de diànyǐng zhēn hǎo, wǒ xiǎng zài kàn yí cì.", "en": "I like watching movies, every week. Today's movie was really good; I want to watch it again.", "vi": "Tôi thích xem phim, tuần nào cũng xem. Phim hôm nay hay thật, tôi muốn xem lại lần nữa." }
+      ]
+    },
+    {
+      "title": "Text C & D — Thói quen đọc báo & uống cà phê",
+      "timeLabel": "01:39",
+      "lines": [
+        { "speaker": "C", "zh": "我喜欢看报纸，每天下班我都在公共汽车站买报纸，我喜欢在汽车上看报纸。", "p": "Wǒ xǐhuan kàn bàozhǐ, měitiān xiàbān wǒ dōu zài gōnggòngqìchē zhàn mǎi bàozhǐ, wǒ xǐhuan zài qìchē shàng kàn bàozhǐ.", "en": "I like reading newspapers; every day after work I buy one at the bus stop and read it on the bus.", "vi": "Tôi thích đọc báo, mỗi ngày tan làm tôi đều mua báo ở bến xe buýt và thích đọc báo trên xe." },
+        { "speaker": "D", "zh": "我喜欢喝咖啡，每天都要喝两杯。今天我都喝了三杯了。我喜欢喝着咖啡看报纸，也喜欢喝着咖啡看电视。", "p": "Wǒ xǐhuan hē kāfēi, měitiān dōu yào hē liǎng bēi. Jīntiān wǒ dōu hēle sān bēi le. Wǒ xǐhuan hēzhe kāfēi kàn bàozhǐ, yě xǐhuan hēzhe kāfēi kàn diànshì.", "en": "I like drinking coffee, two cups every day. Today I've already had three cups! I like reading newspapers and watching TV while drinking coffee.", "vi": "Tôi thích uống cà phê, mỗi ngày đều uống 2 cốc. Hôm nay tôi uống tận 3 cốc rồi. Tôi thích vừa uống cà phê vừa đọc báo, cũng thích vừa uống cà phê vừa xem ti vi." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Phân biệt「两」vs「二」(03:16): Trước lượng từ bắt buộc dùng「两」(两个苹果, 两个孩子, 两杯咖啡), KHÔNG nói 二个苹果.",
+    "Exercise 2 — Điền từ (06:27): 1. 他明天(要)去中国 | 2. 我都吃了(两)个苹果了 | 3. (再)吃一个，好吗？ | 4. 这个电影，我(都)看过两次了。"
+  ]
+}

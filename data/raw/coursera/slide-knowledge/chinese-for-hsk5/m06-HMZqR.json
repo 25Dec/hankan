@@ -1,0 +1,69 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 6,
+  "moduleTitle": "汉语知识与技能·六 语法词汇篇（二）",
+  "itemId": "HMZqR",
+  "lessonTitle": "第29课 补语（二）(Bổ ngữ Xu hướng đơn/kép & vị trí Tân ngữ · Bổ ngữ Khả năng V得/不…)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/HMZqR/zhi-shi-yu-ji-neng-di-29ke",
+  "durationSec": 518,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "趋向补语", "p": "qūxiàng bǔyǔ", "mEn": "n. directional complement", "mVi": "bổ ngữ xu hướng" },
+    { "w": "可能补语", "p": "kěnéng bǔyǔ", "mEn": "n. potential complement", "mVi": "bổ ngữ khả năng" },
+    { "w": "起来", "p": "qǐlái", "mEn": "comp. (beginning of an action: 抽起烟来 / 唱起歌来)", "mVi": "bắt đầu làm gì (nghĩa mở rộng của bổ ngữ xu hướng)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Vị trí Tân ngữ trong Bổ ngữ Xu hướng đơn & kép (趋向补语与宾语的位置)",
+      "structure": "Đơn (进/出/上/下/回/过/起/开/来/去): ① V + Xu hướng đơn + O người/vật (拿出一本书) ② V + O nơi chốn + 来/去 (回家去 / 上楼来) ③ V + Xu hướng đơn (khác 来/去) + O nơi chốn (跑上楼 / 开回家) | Kép: ① V + Xu hướng 1 + O nơi chốn + 来/去 (跑上楼去 / 走回家来) ② V + 起 + O + 来 (抽起烟来 / 唱起歌来)",
+      "useVi": "Bảng chuẩn bổ ngữ xu hướng trên slide (00:36) và 5 quy tắc vị trí tân ngữ hay ra đề sắp xếp câu HSK 5: tân ngữ CHỐN (家, 楼) BẮT BUỘC đứng trước 来/去 (回家去, 跑上楼去 — không nói *回去家, *跑上去楼); khi dùng nghĩa mở rộng chỉ bắt đầu hành động của 起来, tân ngữ luôn chèn vào giữa 起 và 来 (抽起烟来, 唱起歌来).",
+      "timeLabel": "04:52",
+      "examples": [
+        {
+          "zh": "拿出一本书。/ 走进一个人。",
+          "p": "Náchū yì běn shū. / Zǒujìn yí ge rén.",
+          "en": "Take out a book. / A person walked in.",
+          "vi": "Lấy ra một quyển sách. / Một người đi vào. (O người/vật sau bổ ngữ đơn)"
+        },
+        {
+          "zh": "回家去 / 上楼来 vs 跑上楼 / 开回家",
+          "p": "Huí jiā qù / shàng lóu lái vs pǎo shàng lóu / kāi huí jiā",
+          "en": "Go back home / come upstairs vs run upstairs / drive back home",
+          "vi": "Về nhà đi / lên lầu đây (O nơi chốn trước 来/去) vs chạy lên lầu / lái xe về nhà (O nơi chốn sau 上/回)"
+        },
+        {
+          "zh": "跑上楼去 / 走回家来 | 他抽起烟来。/ 大家唱起歌来。",
+          "p": "Pǎo shàng lóu qù / zǒu huí jiā lái | Tā chōu qǐ yān lái. / Dàjiā chàng qǐ gē lái.",
+          "en": "Run upstairs / walk back home | He started smoking. / Everyone began to sing.",
+          "vi": "Chạy lên lầu / đi bộ về nhà | Anh ấy bắt đầu hút thuốc. / Mọi người bắt đầu cất tiếng hát."
+        }
+      ]
+    },
+    {
+      "t": "Bổ ngữ Khả năng (可能补语: V + 得/不 + Kết quả / Xu hướng)",
+      "structure": "Khẳng định: V + 得 + Kết quả/Xu hướng | Phủ định: V + 不 + Kết quả/Xu hướng | Nghi vấn: V得C + V不C？",
+      "useVi": "Chèn 得 (có thể đạt được) hoặc 不 (không thể đạt được) vào giữa động từ và bổ ngữ kết quả/xu hướng để biểu thị khả năng khách quan hoặc năng lực chủ quan.",
+      "timeLabel": "07:32",
+      "examples": [
+        {
+          "zh": "我听得懂你的话。/ 我听不懂你的话。/ 你听得懂听不懂我的话？",
+          "p": "Wǒ tīngde dǒng nǐ de huà. / Wǒ tīng bù dǒng nǐ de huà. / Nǐ tīngde dǒng tīng bù dǒng wǒ de huà?",
+          "en": "I can understand your words / I cannot understand / Can you understand my words?",
+          "vi": "Tôi nghe hiểu được lời bạn nói. / Tôi nghe không hiểu. / Bạn có nghe hiểu lời tôi không?"
+        },
+        {
+          "zh": "这条路汽车开得进来。/ 开不进来。/ 开得进来开不进来？",
+          "p": "Zhè tiáo lù qìchē kāide jìnlái / kāi bú jìnlái / kāide jìnlái kāi bú jìnlái?",
+          "en": "Cars can drive into this road / cannot drive in / can cars drive in?",
+          "vi": "Con đường này ô tô lái vào được / không lái vào được / có lái vào được không?"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Ma trận 13 bổ ngữ xu hướng kép trên slide (00:36): 进来/进去, 出来/出去, 上来/上去, 下来/下去, 回来/回去, 过来/过去, 起来 (không có *起去 và không ghép 开 với 来/去).",
+    "Lưu ý quy tắc vàng sắp xếp câu: tân ngữ địa điểm đứng TRƯỚC 来/去 (走回家来), không bao giờ đứng sau 来/去."
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 5,
+  "moduleTitle": "第五周 交往与生活 (WEEK 5 COMMUNICATION AND LIFE)",
+  "itemId": "RVPrq",
+  "lessonTitle": "第3课 面对失败(Lesson 3  To face failure)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/RVPrq/mian-dui-shi-bai-miandui-shibai",
+  "durationSec": 628,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "是否", "p": "shìfǒu", "mEn": "adv. whether or not", "mVi": "có… hay không, liệu có" },
+    { "w": "责任", "p": "zérèn", "mEn": "n. duty; responsibility", "mVi": "trách nhiệm" },
+    { "w": "及时", "p": "jíshí", "mEn": "adj./adv. timely; in time", "mVi": "kịp thời" },
+    { "w": "冷静", "p": "lěngjìng", "mEn": "adj. calm", "mVi": "bình tĩnh" },
+    { "w": "解释", "p": "jiěshì", "mEn": "v./n. to explain; explanation", "mVi": "giải thích" },
+    { "w": "偶尔", "p": "ǒu'ěr", "mEn": "adv. occasionally", "mVi": "thỉnh thoảng, đôi khi" },
+    { "w": "轻松", "p": "qīngsōng", "mEn": "adj. relaxed; light-hearted", "mVi": "thoải mái, nhẹ nhàng" },
+    { "w": "打扮", "p": "dǎban", "mEn": "v. to dress up", "mVi": "ăn diện, trang điểm" },
+    { "w": "严格", "p": "yángé", "mEn": "adj. strict", "mVi": "nghiêm khắc, chặt chẽ" },
+    { "w": "规定", "p": "guīdìng", "mEn": "n./v. stipulation; regulation", "mVi": "quy định" },
+    { "w": "后悔", "p": "hòuhuǐ", "mEn": "v. to regret", "mVi": "hối hận" },
+    { "w": "所有", "p": "suǒyǒu", "mEn": "adj. whole; all", "mVi": "tất cả, toàn bộ" },
+    { "w": "全部", "p": "quánbù", "mEn": "n. all; the entirety", "mVi": "toàn bộ, tất thảy" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "是否 (có… hay không — mệnh đề nghi vấn gián tiếp)",
+      "structure": "S + 是否 + V/Adj",
+      "useVi": "Phó từ văn viết tương đương 是不是 ('liệu có… hay không'), rất hay đứng trong chủ ngữ hoặc tân ngữ mệnh đề (看是否……, 是否重要).",
+      "timeLabel": "01:07",
+      "examples": [
+        {
+          "zh": "一个人是否成熟，主要看他是否有责任心。",
+          "p": "Yí ge rén shìfǒu chéngshú, zhǔyào kàn tā shìfǒu yǒu zérènxīn.",
+          "en": "To judge whether a person is mature or not, you mainly look at whether he has a sense of responsibility.",
+          "vi": "Một người có trưởng thành hay không chủ yếu xem họ có tinh thần trách nhiệm không."
+        },
+        {
+          "zh": "考虑一下，看是否能和我们一起去。",
+          "p": "Kǎolǜ yíxià, kàn shìfǒu néng hé wǒmen yìqǐ qù.",
+          "en": "Think it over and see whether you can go with us.",
+          "vi": "Cân nhắc một chút xem liệu có thể đi cùng chúng tôi không."
+        }
+      ]
+    },
+    {
+      "t": "及时 (kịp thời)",
+      "structure": "及时 + V (及时发现, 及时解决)",
+      "useVi": "Phó từ/tính từ chỉ việc hành động đúng thời điểm cần thiết, không chậm trễ.",
+      "timeLabel": "01:39",
+      "examples": [
+        {
+          "zh": "我们要及时发现问题，并找到解决问题的方法。",
+          "p": "Wǒmen yào jíshí fāxiàn wèntí, bìng zhǎodào jiějué wèntí de fāngfǎ.",
+          "en": "We should find out the problem in time and find a way to solve it.",
+          "vi": "Chúng ta cần kịp thời phát hiện vấn đề và tìm ra phương pháp giải quyết."
+        }
+      ]
+    },
+    {
+      "t": "在我看来 / 对我来说 (theo tôi thấy) & 只有……才…… (chỉ có… mới…)",
+      "structure": "在我看来 / 对我来说，…… | 只有 + Điều kiện cần + 才 + Kết quả",
+      "useVi": "在我看来 nêu quan điểm cá nhân (tương đương 对我来说); 只有……才…… nhấn mạnh điều kiện duy nhất bắt buộc để đạt kết quả.",
+      "timeLabel": "05:56",
+      "examples": [
+        {
+          "zh": "其实，对于什么是“流行”，并没有严格的规定。在我看来，是否流行不重要，只有真正适合自己的才是最好的。",
+          "p": "Qíshí, duìyú shénme shì “liúxíng”, bìng méiyǒu yángé de guīdìng. Zài wǒ kànlái, shìfǒu liúxíng bú zhòngyào, zhǐyǒu zhēnzhèng shìhé zìjǐ de cái shì zuì hǎo de.",
+          "en": "Actually, there is no strict rule for what is fashionable. In my opinion, what really matters is only what truly suits yourself.",
+          "vi": "Thực ra không có quy định chặt chẽ nào về thế nào là 'mốt'. Theo tôi, có mốt hay không không quan trọng, chỉ có thứ thực sự hợp với mình mới là tốt nhất."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41003-67)",
+      "timeLabel": "01:56",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "一个人是否成熟，不是看年龄的大小，而是要看他遇到问题时，是否有责任心，能不能及时发现，并且冷静地找到解决问题的方法。",
+          "p": "Yí ge rén shìfǒu chéngshú, búshì kàn niánlíng de dàxiǎo, érshì yào kàn tā yùdào wèntí shí, shìfǒu yǒu zérènxīn, néng bu néng jíshí fāxiàn, bìngqiě lěngjìng de zhǎodào jiějué wèntí de fāngfǎ.",
+          "vi": "Một người có trưởng thành hay không không phải nhìn vào tuổi tác, mà xem khi gặp vấn đề họ có trách nhiệm không, có kịp thời phát hiện và bình tĩnh tìm cách giải quyết không."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41002-79)",
+      "timeLabel": "03:32",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "对于失败，不同的人有不同的解释。实际上，偶尔一次失败可以让我们更清楚自己还有什么地方需要提高。用轻松的心情去接受失败，这可以帮助我们走向最后的成功。",
+          "p": "Duìyú shībài, bùtóng de rén yǒu bùtóng de jiěshì. Shíjìshang, ǒu'ěr yí cì shībài kěyǐ ràng wǒmen gèng qīngchu zìjǐ hái yǒu shénme dìfang xūyào tígāo. Yòng qīngsōng de xīnqíng qù jiēshòu shībài, zhè kěyǐ bāngzhù wǒmen zǒuxiàng zuìhòu de chénggōng.",
+          "vi": "Đối với thất bại, mỗi người có cách nhìn khác nhau. Thực ra thỉnh thoảng thất bại một lần giúp ta hiểu rõ hơn mình còn cần cải thiện chỗ nào. Đón nhận thất bại bằng tâm thế nhẹ nhàng sẽ giúp ta tiến tới thành công cuối cùng."
+        }
+      ]
+    },
+    {
+      "title": "阅读 3 (Reading 3 · H41003-71)",
+      "timeLabel": "04:52",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "有人喜欢按照流行的标准来穿衣服、打扮自己。其实，对于什么是“流行”，并没有严格的规定。在我看来，是否流行不重要，只有真正适合自己的才是最好的。",
+          "p": "Yǒu rén xǐhuan ànzhào liúxíng de biāozhǔn lái chuān yīfu, dǎban zìjǐ. Qíshí, duìyú shénme shì “liúxíng”, bìng méiyǒu yángé de guīdìng. Zài wǒ kànlái, shìfǒu liúxíng bú zhòngyào, zhǐyǒu zhēnzhèng shìhé zìjǐ de cái shì zuì hǎo de.",
+          "vi": "Có người thích mặc đồ, chưng diện theo chuẩn mực đang thịnh hành. Thực ra không có quy định chặt chẽ nào về 'thịnh hành'. Theo tôi, có thịnh hành hay không không quan trọng, chỉ có thứ thực sự hợp với mình mới là tốt nhất."
+        }
+      ]
+    },
+    {
+      "title": "听力短文 (Listening)",
+      "timeLabel": "08:04",
+      "lines": [
+        {
+          "speaker": "听力",
+          "zh": "许多人都有过后悔的经历，其实，只要我们按照自己的想法去做了，就没什么后悔的，因为我们不可能把所有的事情全部做对。另外，让我们走向成功的，往往是我们从过去做错的事情中得到的经验。",
+          "p": "Xǔduō rén dōu yǒuguo hòuhuǐ de jīnglì, qíshí, zhǐyào wǒmen ànzhào zìjǐ de xiǎngfǎ qù zuòle, jiù méi shénme hòuhuǐ de, yīnwèi wǒmen bù kěnéng bǎ suǒyǒu de shìqing quánbù zuòduì. Lìngwài, ràng wǒmen zǒuxiàng chénggōng de, wǎngwǎng shì wǒmen cóng guòqù zuòcuò de shìqing zhōng dédào de jīngyàn.",
+          "vi": "Rất nhiều người từng có trải nghiệm hối hận; thực ra chỉ cần ta làm theo suy nghĩ của mình thì chẳng có gì phải hối hận, vì ta không thể làm đúng hết toàn bộ mọi việc. Ngoài ra, điều đưa ta tới thành công thường chính là kinh nghiệm rút ra từ những sai lầm quá khứ."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cặp diễn đạt đồng nghĩa trên slide (05:56): 其实 ≈ 实际上 (thực ra); 在我看来 ≈ 对我来说 (theo tôi thấy).",
+    "Câu hỏi Đọc hiểu 1 (02:43): 成熟的人有什么特点？→ B. 会解决问题; Đọc hiểu 2 (04:19): 什么对我们成功有帮助？→ C. 失败; Đọc hiểu 3 (06:28): 年轻人应该穿什么样的衣服？→ C. 适合自己的.",
+    "Câu hỏi Nghe hiểu (09:23): ① 许多人都有过怎样的经历？→ A. 后悔; ② 什么能帮助我们走向成功？→ D. 失败的经验."
+  ]
+}

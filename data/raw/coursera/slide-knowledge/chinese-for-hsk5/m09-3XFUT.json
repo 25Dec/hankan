@@ -1,0 +1,75 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 9,
+  "moduleTitle": "考试指导·一 听力考试指导篇",
+  "itemId": "3XFUT",
+  "lessonTitle": "考试指导第1课 听力结构与含义语气 (Cấu trúc đề HSK 5 & Nghe P1: Hiểu hàm ý và ngữ khí)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/3XFUT/kao-shi-zhi-dao-di-1ke",
+  "durationSec": 664,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "笔试", "p": "bǐshì", "mEn": "n. written exam", "mVi": "thi viết (đề thi giấy/máy)" },
+    { "w": "收获", "p": "shōuhuò", "mEn": "n./v. gain; harvest; benefit", "mVi": "thu hoạch, điều gặt hái được" },
+    { "w": "独特", "p": "dútè", "mEn": "adj. unique; distinctive", "mVi": "độc đáo" },
+    { "w": "责备", "p": "zébèi", "mEn": "v. to blame; to reproach", "mVi": "trách móc, khiển trách" },
+    { "w": "安慰", "p": "ānwèi", "mEn": "v. to comfort; to console", "mVi": "an ủi" },
+    { "w": "询问", "p": "xúnwèn", "mEn": "v. to inquire; to ask about", "mVi": "hỏi thăm, dò hỏi" },
+    { "w": "夸奖", "p": "kuājiǎng", "mEn": "v. to praise; to commend", "mVi": "khen ngợi" },
+    { "w": "惭愧", "p": "cánkuì", "mEn": "adj. ashamed; guilty", "mVi": "hổ thẹn, áy náy" },
+    { "w": "打听", "p": "dǎting", "mEn": "v. to ask about; to inquire", "mVi": "nghe ngóng, dò hỏi" },
+    { "w": "好奇", "p": "hàoqí", "mEn": "adj. curious", "mVi": "tò mò" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc đề thi HSK 5 (100 câu / 120 phút) & 3 chiến lược nghe Hàm ý – Ngữ khí (Phần 1)",
+      "structure": "Đề HSK 5: 听力 45 câu (20+25, ~30p) · 阅读 45 câu (15+10+20, 40p) · 书写 10 câu (8+2, 40p) | 3 chiến lược: ① 抓相同意思的不同说法 ② 特别注意听第二个人说的话 ③ 体会说话人的语气和态度 (责备 / 安慰 / 惭愧)",
+      "useVi": "Ở Nghe Phần 1 (20 câu hỏi–đáp ngắn), đáp án đúng hiếm khi lặp lại nguyên văn mà dùng cách diễn đạt đồng nghĩa (学到了很多东西 ↔ 很有收获; 没坚持下来 ↔ 已经放弃了; 九点才上班呢 → 现在打电话太早). Phải tập trung đặc biệt vào lời người thứ hai trong ngữ cảnh người thứ nhất, và nhận biết khẩu khí không nói thẳng (别紧张 → 安慰; 怎么才来 → 责备; 实在对不起 → 惭愧).",
+      "timeLabel": "10:11",
+      "examples": [
+        {
+          "zh": "下雨了，出门时别忘了带伞。— 放心吧，忘不了。（→ 他会带伞的）",
+          "p": "Xiàyǔ le, chūmén shí bié wàngle dài sǎn. — Fàngxīn ba, wàng bù liǎo.",
+          "en": "It's raining, don't forget your umbrella. — Don't worry, I won't forget.",
+          "vi": "Trời mưa rồi, ra ngoài đừng quên mang ô. — Yên tâm, không quên nổi đâu. (bổ ngữ khả năng 忘不了 = nhất định sẽ mang)"
+        },
+        {
+          "zh": "我现在就给旅行社打电话…… — 他们九点才上班呢。（→ 现在打电话太早）",
+          "p": "Wǒ xiànzài jiù gěi lǚxíngshè dǎ diànhuà... — Tāmen jiǔ diǎn cái shàngbān ne.",
+          "en": "I'll call the travel agency right now... — They don't start work until 9.",
+          "vi": "Tôi gọi cho công ty du lịch ngay bây giờ... — Họ 9 giờ mới bắt đầu làm việc đấy. (hàm ý từ phó từ 才)"
+        },
+        {
+          "zh": "九点上班，你怎么才来？— 实在对不起经理，今天我睡过了头。（女：责备；男：惭愧）",
+          "p": "Jiǔ diǎn shàngbān, nǐ zěnme cái lái? — Shízài duìbuqǐ jīnglǐ, jīntiān wǒ shuìguòle tóu.",
+          "en": "Work starts at 9, why are you only arriving now? — So sorry manager, I overslept.",
+          "vi": "9 giờ làm việc, sao giờ cậu mới tới? — Thật sự xin lỗi giám đốc, hôm nay tôi ngủ quên. (ngữ khí trách móc vs áy náy)"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "真题例句与练习 — 含义与语气 (Đề mẫu 7, 2, 1, 8 & Luyện tập 1–2)",
+      "timeLabel": "06:12",
+      "lines": [
+        {
+          "speaker": "例 7 & 例 2",
+          "zh": "7. 学到了很多东西 → A 很有收获 | 2. 哪里，我没坚持下来，早就不去了 → B 已经放弃了",
+          "p": "Paraphrase recognition (抓相同意思的不同说法)",
+          "vi": "Nhận diện câu đồng nghĩa: học được nhiều → thu hoạch lớn; không kiên trì nổi → đã bỏ cuộc."
+        },
+        {
+          "speaker": "例 8 & 练 2",
+          "zh": "8. 大夫，这种手术大概需要多长时间？— 你别紧张，十分钟就好了。（B 安慰） | 练2. 九点上班，你怎么才来？— 实在对不起经理，今天我睡过了头。（女：A 责备 / 男：B 惭愧）",
+          "p": "Tone & attitude inference (体会语气和态度)",
+          "vi": "Phân biệt ngữ khí: 安慰 (an ủi), 责备 (trách móc), 惭愧 (áy náy hổ thẹn) — chú ý nghe kỹ hỏi thái độ của người nam hay người nữ."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Bảng tổng quan đề thi HSK 5 trên slide (00:51): Tổng 100 câu / ~120 phút (gồm 5 phút tô phiếu trả lời Nghe + 5 phút điền thông tin).",
+    "Cụm từ thái độ hay gặp trong đáp án Nghe HSK 5: 责备 (trách móc), 安慰 (an ủi), 询问 (hỏi thăm), 夸奖 (khen ngợi), 惭愧 (hổ thẹn), 好奇 (tò mò)."
+  ]
+}

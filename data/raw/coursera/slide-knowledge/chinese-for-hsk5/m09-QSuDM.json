@@ -1,0 +1,86 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 9,
+  "moduleTitle": "考试指导·一 听力考试指导篇",
+  "itemId": "QSuDM",
+  "lessonTitle": "考试指导第5课 听短文 (Nghe P2 Q31–45: 4 đặc điểm đoạn văn, chuyển đổi văn viết ↔ khẩu ngữ & số liệu)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/QSuDM/kao-shi-zhi-dao-di-5ke",
+  "durationSec": 1016,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "乘坐", "p": "chéngzuò", "mEn": "v. to ride; to board (formal 坐)", "mVi": "đi (chuyến bay/tàu — văn viết)" },
+    { "w": "堵塞", "p": "dǔsè", "mEn": "v. to block; to jam (交通堵塞 = 堵车)", "mVi": "tắc nghẽn (giao thông)" },
+    { "w": "起飞", "p": "qǐfēi", "mEn": "v. to take off (of an airplane)", "mVi": "cất cánh" },
+    { "w": "降落", "p": "jiàngluò", "mEn": "v. to land; to descend", "mVi": "hạ cánh" },
+    { "w": "通行", "p": "tōngxíng", "mEn": "v. to pass through (traffic/pedestrians)", "mVi": "lưu thông, đi qua" },
+    { "w": "加宽", "p": "jiākuān", "mEn": "v. to widen (a road)", "mVi": "mở rộng bề ngang (đường)" },
+    { "w": "采用", "p": "cǎiyòng", "mEn": "v. to adopt; to use (a suggestion/method)", "mVi": "áp dụng, tiếp nhận (kiến nghị)" },
+    { "w": "充电", "p": "chōngdiàn", "mEn": "v. to recharge (figurative: to update one's knowledge)", "mVi": "sạc pin; (nghĩa bóng) bồi dưỡng kiến thức" },
+    { "w": "培训班", "p": "péixùnbān", "mEn": "n. training class / course", "mVi": "lớp bồi dưỡng, khóa đào tạo" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "4 đặc điểm bài nghe Đoạn văn (Q31–45) & quy đổi Văn viết ↔ Khẩu ngữ",
+      "structure": "4 đặc điểm: ① 书面语多 ② 信息量大 ③ 句子长 ④ 有数字 | Quy đổi văn viết ↔ khẩu ngữ: 乘坐……航班 ↔ 坐……飞机 | 交通堵塞 ↔ 堵车 | 为您提供周到的服务 ↔ 好好为大家服务",
+      "useVi": "Nghe đoạn văn Q31–45 gồm 2 loại chính: (1) Thông báo/bài giới thiệu (广播、文章 — như loa phát thanh trên máy bay, bài báo cải tạo sân vận động); (2) Câu chuyện ngắn (小故事 — như doanh nhân Phương Minh đi học thêm sau giờ làm). Phải ghi nhanh mốc số liệu thay đổi (từ 8 vạn → 12 vạn chỗ ngồi; đường chỉ chịu được 10 vạn; mở đường tốn 40 triệu tệ) để tránh chọn nhầm số cũ.",
+      "timeLabel": "03:00",
+      "examples": [
+        {
+          "zh": "欢迎乘坐中国南方航空公司的航班……我们将为您提供最周到的服务。",
+          "p": "Huānyíng chéngzuò Zhōngguó Nánfāng Hángkōng gōngsī de hángbān... wǒmen jiāng wèi nín tígōng zuì zhōudào de fúwù.",
+          "en": "Welcome aboard China Southern Airlines... we will provide you with the most attentive service.",
+          "vi": "Chào mừng quý khách đi chuyến bay của Hãng hàng không Phương Nam... chúng tôi sẽ cung cấp dịch vụ chu đáo nhất."
+        },
+        {
+          "zh": "把球场内观众的座位从八万个增加到了十二万个……有重大比赛时，就有可能因为交通堵塞而发生事故。",
+          "p": "Bǎ qiúchǎng nèi guānzhòng de zuòwèi cóng bā wàn ge zēngjiā dàole shí'èr wàn ge...",
+          "en": "Increased stadium seats from 80,000 to 120,000... during major matches, traffic jams could cause accidents.",
+          "vi": "Tăng số ghế khán giả từ 8 vạn lên 12 vạn... khi có trận đấu lớn rất dễ xảy ra tai nạn vì tắc nghẽn giao thông."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "短文真题 Q43–45 — 体育场解决交通堵塞 (Sân vận động giải quyết kẹt xe bằng biểu diễn sau trận)",
+      "timeLabel": "07:32",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "有家体育场为满足球迷看球的需要，把球场内观众的座位从八万个增加到了十二万个。但是球场周围的路只能供十万人通行，有重大比赛时，就有可能因为交通堵塞而发生事故。把道路加宽至少需要四千万元，体育场一时拿不出这么多钱。最后采用了一位音乐家的建议：在比赛结束时增加一些吸引人的演出，这样观众在不同的时间离场，道路问题也就解决了。",
+          "p": "Yǒu jiā tǐyùchǎng wèi mǎnzú qiúmí kànqiú de xūyào...",
+          "vi": "Một sân vận động tăng chỗ từ 8 vạn lên 12 vạn nhưng đường quanh sân chỉ chịu được 10 vạn người, dễ kẹt xe gây tai nạn. Thay vì tốn 40 triệu tệ mở đường, sân tổ chức thêm tiết mục biểu diễn sau trận để khán giả ra về lệch giờ."
+        },
+        {
+          "speaker": "真题 43-45",
+          "zh": "43. 现在有多少个座位？(D 12万) | 44. 增加座位带来了什么问题？(D 可能导致交通事故) | 45. 最后是怎么解决的？(C 增加一些演出)",
+          "p": "43. D | 44. D | 45. C",
+          "vi": "Đáp án: 43-D (12 vạn — chú ý hỏi 'hiện tại' để không chọn nhầm 8 vạn/10 vạn); 44-D; 45-C."
+        }
+      ]
+    },
+    {
+      "title": "真题 Q37–38 (机上广播) & 练习 Q27–28 (方明不断充电)",
+      "timeLabel": "13:08",
+      "lines": [
+        {
+          "speaker": "Q37-38",
+          "zh": "从北京飞往上海……飞机很快就要起飞了 → 37. B 上海 | 38. C 飞机还没起飞",
+          "p": "In-flight announcement",
+          "vi": "Phát thanh trước cất cánh: 37-B bay tới Thượng Hải; 38-C sắp cất cánh = chưa cất cánh."
+        },
+        {
+          "speaker": "练 27-28",
+          "zh": "方明说，老板是做决定的人……靠原有的那点知识根本不够，必须不断充电……如果要求自己的职工学一个小时，我就要学三个小时。→ 27. C 老板 | 28. D 继续学习的意义",
+          "p": "Practice story: Fang Ming keeps learning",
+          "vi": "Luyện 27–28: Phương Minh là chủ doanh nghiệp (27-C 老板), bài nhấn mạnh ý nghĩa của việc học tập suốt đời (28-D 继续学习的意义)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Khép lại Module 9 (5/5 bài 听力考试指导篇, slide 16:19): nắm 4 đặc điểm đoạn văn nghe + 2 nhóm nội dung (广播/文章 vs 小故事).",
+    "Cụm văn viết hay gặp trong phát thanh/thông báo: 飞往 + Địa điểm (bay hướng tới…), 只能供……通行 (chỉ đủ cho… lưu thông)."
+  ]
+}

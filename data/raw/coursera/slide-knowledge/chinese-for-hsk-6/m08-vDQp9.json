@@ -1,0 +1,42 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 8,
+  "moduleTitle": "汉语知识与技能  八  写作篇（二）",
+  "itemId": "vDQp9",
+  "lessonTitle": "第38课 描写的方法 (Nghệ thuật miêu tả 描写: 4 loại tả nhân vật · Tả cảnh & 5 yêu cầu miêu tả)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/vDQp9/zhi-shi-yu-ji-neng-di-38ke",
+  "durationSec": 618,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "刻画", "p": "kèhuà", "mEn": "v. to depict; to portray vividly", "mVi": "khắc họa (nhân vật, tâm lý)" },
+    { "w": "栩栩如生", "p": "xǔxǔ rúshēng", "mEn": "idiom. lifelike; vivid; true to life", "mVi": "sống động như thật" },
+    { "w": "身临其境", "p": "shēnlín qíjìng", "mEn": "idiom. feel as if one were personally on the scene", "mVi": "như đang đặt chân ngay tại khung cảnh đó" },
+    { "w": "塑造", "p": "sùzào", "mEn": "v. to mold; to shape; to portray (a character/image)", "mVi": "xây dựng, tạo hình (nhân vật)" },
+    { "w": "雷同", "p": "léitóng", "mEn": "adj. identical; echoing the same cliché (避免雷同)", "mVi": "giống hệt nhau, sáo mòn trùng lặp" },
+    { "w": "绘声绘色", "p": "huìshēng huìsè", "mEn": "idiom. vivid and graphic (in description)", "mVi": "miêu tả sống động như nghe thấy nhìn thấy" },
+    { "w": "肖像", "p": "xiàoxiàng", "mEn": "n. portrait; appearance (肖像描写)", "mVi": "chân dung, diện mạo" },
+    { "w": "烘托", "p": "hōngtuō", "mEn": "v. to set off by contrast; to heighten atmosphere", "mVi": "tôn lên, làm nổi bật bầu không khí" },
+    { "w": "画龙点睛", "p": "huàlóng diǎnjīng", "mEn": "idiom. add the finishing touch that brings a work to life", "mVi": "vẽ rồng điểm mắt, nét chấm phá đắt giá" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Nghệ thuật Miêu tả (描写) trong văn tự sự HSK 6: 2 nhóm lớn (人物描写 4 dạng · 景物描写 3 tác dụng) & 5 yêu cầu",
+      "structure": "① 人物描写: 肖像描写 (ngoại hình/biểu cảm) · 心理描写 (tâm lý) · 语言描写 (lời nói) · 行动描写 (hành động) | ② 景物描写: 衬托性格情绪 · 渲染烘托气氛 · 传达感情 | ③ 5 yêu cầu: 观察体验 · 明确目的(phục vụ chủ đề) · 确定视点 · 捕捉特点(避免雷同) · 具体真切",
+      "useVi": "Nếu bài tóm tắt Q101 chỉ thuần kể sự việc khô khan (干巴巴) sẽ khó đạt điểm cao. Giữ lại 2–3 nét miêu tả đắt giá từ nguyên tác ('画龙点睛') như hành động ('破门而入，用力给了一个耳光'), tâm lý ('不知所措 / 下定决心自立自强'), và biểu cảm ('临终前拉着儿子的手，满脸微笑') sẽ làm bài 400 chữ có chiều sâu và sức truyền cảm ngay lập tức.",
+      "timeLabel": "08:05",
+      "examples": [
+        {
+          "zh": "【样卷中的人物描写】① 性格：遗传了父亲聪明的头脑和坚韧的性格 | ② 心理：他想，就算他死了，也会给我留下一大笔遗产 | ③ 行为：父亲破门而入，用力给了儿子一个耳光 | ④ 行为与表情：临终前，父亲拉着儿子的手，满脸微笑，很满足的样子。",
+          "p": "Xìnggé · xīnlǐ · xíngwéi · biǎoqíng miáoxiě.",
+          "en": "Four concise character-description touches from the 2010 model essay: personality, inner thought, action, and facial expression.",
+          "vi": "4 điểm chấm phá miêu tả nhân vật trong bài mẫu 2010: tính cách, tâm lý, hành động và nét mặt lúc lâm chung."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "3 hiệu quả của miêu tả tốt (slide 02:06): 人物栩栩如生 (如见其人、如闻其声) · 事件细节生动 (有如亲历) · 环境具体真实 (身临其境)."
+  ]
+}

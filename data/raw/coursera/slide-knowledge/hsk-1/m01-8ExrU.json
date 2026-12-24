@@ -1,0 +1,61 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 1,
+  "moduleTitle": "Greetings and numbers",
+  "itemId": "8ExrU",
+  "lessonTitle": "Lesson 1 你好  Nǐ hǎo! Hello!",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/8ExrU/lecture",
+  "durationSec": 416,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "你好", "p": "nǐ hǎo", "mEn": "hello", "mVi": "xin chào" },
+    { "w": "我", "p": "wǒ", "mEn": "I, me", "mVi": "tôi" },
+    { "w": "叫", "p": "jiào", "mEn": "to call", "mVi": "gọi là, tên là" },
+    { "w": "什么", "p": "shénme", "mEn": "what", "mVi": "cái gì" },
+    { "w": "名字", "p": "míngzi", "mEn": "name", "mVi": "tên" },
+    { "w": "很", "p": "hěn", "mEn": "very", "mVi": "rất" },
+    { "w": "高兴", "p": "gāoxìng", "mEn": "happy", "mVi": "vui mừng" },
+    { "w": "认识", "p": "rènshi", "mEn": "to know", "mVi": "quen biết" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Hỏi và giới thiệu tên: 你叫什么名字？ / 我叫……",
+      "structure": "A: 你叫什么名字？ / B: 我叫 + [Tên]。",
+      "useVi": "Mẫu câu cơ bản dùng động từ「叫」(gọi là) và đại từ nghi vấn「什么」(cái gì) để hỏi tên và tự giới thiệu tên.",
+      "examples": [
+        { "zh": "你叫什么名字？", "p": "Nǐ jiào shénme míngzi?", "en": "What is your name?", "vi": "Bạn tên là gì?" },
+        { "zh": "我叫婷娜。", "p": "Wǒ jiào Tíngnà.", "en": "My name is Tingna.", "vi": "Tôi tên là Đình Na." },
+        { "zh": "我叫旭东。", "p": "Wǒ jiào Xùdōng.", "en": "My name is Xudong.", "vi": "Tôi tên là Húc Đông." }
+      ],
+      "timeLabel": "03:49"
+    },
+    {
+      "t": "Chào xã giao khi mới quen: 很高兴认识你！",
+      "structure": "很 + 高兴 + 认识 + [Người]！",
+      "useVi": "Mẫu câu bày tỏ niềm vui khi lần đầu làm quen với ai đó.",
+      "examples": [
+        { "zh": "很高兴认识你！", "p": "Hěn gāoxìng rènshi nǐ!", "en": "Nice to meet you!", "vi": "Rất vui được quen biết bạn!" }
+      ],
+      "timeLabel": "04:34"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue",
+      "timeLabel": "05:19",
+      "lines": [
+        { "speaker": "A", "zh": "你好！", "p": "Nǐ hǎo!", "en": "Hello!", "vi": "Xin chào!" },
+        { "speaker": "B", "zh": "你好！", "p": "Nǐ hǎo!", "en": "Hello!", "vi": "Xin chào!" },
+        { "speaker": "A", "zh": "你叫什么名字？", "p": "Nǐ jiào shénme míngzi?", "en": "What is your name?", "vi": "Bạn tên là gì?" },
+        { "speaker": "B", "zh": "我叫婷娜。你叫什么名字？", "p": "Wǒ jiào Tíngnà. Nǐ jiào shénme míngzi?", "en": "My name is Tingna. What is your name?", "vi": "Tôi tên là Đình Na. Bạn tên là gì?" },
+        { "speaker": "A", "zh": "我叫旭东。很高兴认识你。", "p": "Wǒ jiào Xùdōng. Hěn gāoxìng rènshi nǐ.", "en": "My name is Xudong. Nice to meet you.", "vi": "Tôi tên là Húc Đông. Rất vui được quen bạn." },
+        { "speaker": "B", "zh": "很高兴认识你。", "p": "Hěn gāoxìng rènshi nǐ.", "en": "Nice to meet you.", "vi": "Rất vui được quen bạn." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise 1 (04:04): Nối từ với hình/nghĩa tiếng Anh — 你好 (nǐ hǎo), 名字 (míngzi), 叫 (jiào), 什么 (shénme).",
+    "Exercise 2 (05:50): Nghe hội thoại xác định tên người nam (旭东 Xùdōng) và người nữ (婷娜 Tíngnà)."
+  ]
+}

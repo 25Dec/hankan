@@ -1,0 +1,40 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 11,
+  "moduleTitle": "考试指导·三 阅读考试指导&写作考试指导篇",
+  "itemId": "wefnX",
+  "lessonTitle": "考试指导第14课 写作第一部分（一）：题型特点、评分标准与常见错误 (Viết P1 Q91–98: Sắp xếp câu)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/wefnX/kao-shi-zhi-dao-di-14ke",
+  "durationSec": 428,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "成分", "p": "chéngfèn", "mEn": "n. component; constituent (of a sentence)", "mVi": "thành phần (câu: 4到6个成分)" },
+    { "w": "只言片语", "p": "zhīyán piànyǔ", "mEn": "idiom. a few isolated words and phrases", "mVi": "vài từ rời rạc, mảnh câu" },
+    { "w": "错别字", "p": "cuòbiézì", "mEn": "n. wrongly written or mispronounced character; typo", "mVi": "chữ viết sai nét / sai chữ" },
+    { "w": "标点符号", "p": "biāodiǎn fúhào", "mEn": "n. punctuation mark", "mVi": "dấu câu (句号 。, 问号 ？)" },
+    { "w": "陈述句", "p": "chénshùjù", "mEn": "n. declarative sentence", "mVi": "câu trần thuật (dùng 。)" },
+    { "w": "抄写", "p": "chāoxiě", "mEn": "v. to copy; to transcribe", "mVi": "chép lại (đề đã cho sẵn chữ Hán)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Viết Phần 1 (Q91–98 完成句子): Cấu trúc đề, Thang điểm 40 điểm & 3 lỗi thường gặp",
+      "structure": "8 câu × 5 điểm = 40 điểm (mỗi câu 4–6 thành phần bị đảo lộn) | 高档分: đủ từ + đúng trật tự + 0 sai chữ | 中档分: đúng trật tự nhưng thêm từ ngoài đề hoặc sai 1–2 chữ | 低档分: thiếu từ / sai trật tự / sai ≥3 chữ",
+      "useVi": "Tránh tuyệt đối 3 lỗi hay mất điểm oan: ① Chưa nắm vững cấu trúc câu đơn và các mẫu câu cơ bản (主谓宾 / 把 / 被 / 兼语句 / 存现句); ② Quên dấu câu cuối câu (câu trần thuật phải có 。, câu hỏi phải có ？); ③ Chép sai chữ Hán dù đề đã in sẵn (VD: viết nhầm 受 thành 爱).",
+      "timeLabel": "04:17",
+      "examples": [
+        {
+          "zh": "【题干】大笑 / 忍不住 / 起来 / 他 → 【答案】他忍不住大笑起来。",
+          "p": "Tā rěnbuzhù dàxiào qǐlái.",
+          "en": "He couldn't help bursting out laughing.",
+          "vi": "Anh ấy không nhịn được bật cười lớn (ghép đủ 4 thành phần + dấu chấm câu 。)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Thang điểm Q91–98 (slide 03:06–04:17): 0分 (bỏ trống); 低档分 (~10–19đ: thiếu từ đề cho / sai trật tự / ≥3 错别字); 中档分 (~20–30đ: đúng trật tự nhưng thêm từ thừa hoặc 1–2 错别字); 高档分 (đủ 100% từ + đúng trật tự + 0 错别字).",
+    "3 lỗi phổ biến (slide 04:53–05:48): ① Thiếu kiến thức ngữ pháp câu đơn & câu đặc biệt; ② Thiếu dấu câu (。/？); ③ Chép nhầm chữ Hán (受 → 爱)."
+  ]
+}

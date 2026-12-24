@@ -1,0 +1,91 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 3,
+  "moduleTitle": "汉语知识与技能·三 阅读理解篇（一）",
+  "itemId": "Kps1x",
+  "lessonTitle": "第13课 有趣的故事 (Đọc hiểu — Chuyện thú vị & 6 yếu tố kể chuyện)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/Kps1x/yi-yu-zhi-shi-yu-ji-neng-di-13ke",
+  "durationSec": 834,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "兵", "p": "bīng", "mEn": "n. soldier", "mVi": "binh lính, quân lính" },
+    { "w": "激励", "p": "jīlì", "mEn": "v. to encourage; to motivate", "mVi": "khích lệ, cổ vũ" },
+    { "w": "梅", "p": "méi", "mEn": "n. plum", "mVi": "quả mơ, cây mai/mơ" },
+    { "w": "痛快", "p": "tòngkuai", "mEn": "adj. delighted; to one's heart's content", "mVi": "sảng khoái, thỏa thích" },
+    { "w": "嚷", "p": "rǎng", "mEn": "v. to shout; to clamor", "mVi": "la hét, kêu la" },
+    { "w": "财主", "p": "cáizhǔ", "mEn": "n. rich man; landlord", "mVi": "địa chủ, nhà giàu" },
+    { "w": "假装", "p": "jiǎzhuāng", "mEn": "v. to pretend", "mVi": "giả vờ" },
+    { "w": "不住地", "p": "búzhù de", "mEn": "adv. incessantly; continuously", "mVi": "liên tục, không ngừng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "6 yếu tố đọc hiểu truyện kể & cấu trúc bổ ngữ V个痛快 / 根本没有 / 便",
+      "structure": "故事六要素：时间 · 地点 · 人物 · 起因 · 经过 · 结果 | V + 个 + 痛快 (吃个痛快 / 玩个痛快) | 其实……根本没有……",
+      "useVi": "Khi đọc truyện ngắn/truyện cười HSK 5 (阅读二/三), tóm nhanh 6 yếu tố (thời gian, địa điểm, nhân vật, nguyên nhân, diễn biến, kết quả) và đặc biệt chú ý câu chuyển ngoặt ở cuối mở đầu bằng 其实……根本没有…… (sự thật đằng sau tình tiết). Cấu trúc V个痛快 biểu thị làm gì cho thật thỏa thích.",
+      "timeLabel": "02:43",
+      "examples": [
+        {
+          "zh": "梅子特别多，又酸又甜，到时我们吃个痛快。",
+          "p": "Méizi tèbié duō, yòu suān yòu tián, dàoshí wǒmen chī ge tòngkuai.",
+          "en": "There are lots of plums, sour and sweet; when we get there we'll eat to our heart's content.",
+          "vi": "Quả mơ nhiều lắm, vừa chua vừa ngọt, đến nơi chúng ta sẽ ăn một bữa thật thỏa thích."
+        },
+        {
+          "zh": "但其实前面根本没有梅林。",
+          "p": "Dàn qíshí qiánmiàn gēnběn méiyǒu méilín.",
+          "en": "But in fact there was no plum grove ahead at all.",
+          "vi": "Nhưng thực ra phía trước hoàn toàn không có rừng mơ nào cả."
+        },
+        {
+          "zh": "他怕客人知道自己不识字，便假装在看信。",
+          "p": "Tā pà kèrén zhīdào zìjǐ bù shízì, biàn jiǎzhuāng zài kàn xìn.",
+          "en": "Afraid the guest would find out he was illiterate, he pretended to read the letter.",
+          "vi": "Ông ta sợ khách biết mình không biết chữ nên liền giả vờ đang đọc thư."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "短文 1 — 望梅止渴 (Tào Tháo dẫn quân qua rừng mơ)",
+      "timeLabel": "03:31",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "曹操很聪明，有一次他带兵走到一个没有水的地方，士兵们口渴得厉害。为了激励士兵，曹操对士兵们说：“前面有一大片梅树林，梅子特别多，又酸又甜，到时我们吃个痛快。”士兵们听了，一个个都流出口水来，不再嚷渴了，走路的速度也加快了，按时到达了目的地。但其实前面根本没有梅林。",
+          "p": "Cáo Cāo hěn cōngming...",
+          "vi": "Tào Tháo rất thông minh, có lần dẫn quân đến nơi không có nước, binh sĩ khát dữ dội. Để khích lệ quân sĩ, ông nói phía trước có rừng mơ chua ngọt ăn thỏa thích. Quân sĩ nghe xong ứa nước miếng, hết kêu khát, đi nhanh hơn và tới đích đúng hẹn — nhưng thực tế phía trước chẳng có rừng mơ nào."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 士兵们讨厌战争 B 梅林离他们很近 C 士兵们没有吃到梅子 D 曹操被士兵们说服了 → Đáp án: C）",
+          "p": "C shìbīngmen méiyǒu chīdào méizi",
+          "vi": "Đáp án C: Binh sĩ không được ăn quả mơ (vì thực tế không hề có rừng mơ)."
+        }
+      ]
+    },
+    {
+      "title": "短文 2 — 财主借牛 (Truyện cười địa chủ không biết chữ)",
+      "timeLabel": "09:56",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "古时候，某人想向一个财主借牛，于是派人给财主送去一封借牛的信。财主正陪着客人聊天，他怕客人知道自己不识字，便假装在看信。他一边看，一边不住地点头，然后抬头对来人说：“知道了，过一会儿我自己去好了。”",
+          "p": "Gǔshíhou, mǒurén xiǎng xiàng yí ge cáizhǔ jiè niú...",
+          "vi": "Ngày xưa có người viết thư mượn trâu của địa chủ. Địa chủ đang tiếp khách, sợ lộ việc mù chữ nên giả vờ đọc thư, vừa xem vừa gật gù rồi bảo người đưa thư: “Biết rồi, lát nữa tôi tự đến.”"
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 财主家没牛 B 财主没看懂信 C 信写得很简单 D 财主亲自把牛给送去了 → Đáp án: B）",
+          "p": "B cáizhǔ méi kàndǒng xìn",
+          "vi": "Đáp án B: Địa chủ không đọc hiểu bức thư (người ta mượn trâu mà ông lại bảo tự mình đi)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "4 nhóm truyện phổ biến của chủ đề 有趣的故事 (01:08): 1. 笑话、幽默故事; 2. 生活趣事; 3. 历史上真实发生的故事; 4. 传说故事.",
+    "Điểm mấu chốt để chọn đúng đáp án truyện cười là nhận ra tình tiết bất ngờ ở câu cuối (财主不识字 nên trả lời lệch hẳn nội dung thư mượn trâu)."
+  ]
+}

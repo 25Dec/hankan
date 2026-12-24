@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Introduction of HSK Level 3 and Test Strategies",
+  "itemId": "3rj9i",
+  "lessonTitle": "第六课 书写 Writing",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/3rj9i/shu-xie-shu-xie-di-71ti-di-80ti",
+  "durationSec": 443,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "终于", "p": "zhōngyú", "mEn": "finally", "mVi": "cuối cùng thì" },
+    { "w": "同意", "p": "tóngyì", "mEn": "to agree", "mVi": "đồng ý" },
+    { "w": "复习", "p": "fùxí", "mEn": "to review", "mVi": "ôn tập" },
+    { "w": "太阳", "p": "tàiyáng", "mEn": "sun", "mVi": "mặt trời" },
+    { "w": "熊猫", "p": "xióngmāo", "mEn": "panda", "mVi": "gấu trúc" },
+    { "w": "米", "p": "mǐ", "mEn": "meter", "mVi": "mét" },
+    { "w": "回答", "p": "huídá", "mEn": "to answer", "mVi": "trả lời" },
+    { "w": "会议", "p": "huìyì", "mEn": "meeting; conference", "mVi": "cuộc họp, hội nghị" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Viết Phần 1 (Câu 71–75 Sắp xếp từ thành câu): Xác định Động từ chính → Chủ ngữ → Trạng ngữ & Mẫu câu cố định",
+      "structure": "Subj. + [Thời gian / Phó từ: 最, 终于, 在] + V. + Obj.  |  [是……的]  |  [Location + 有 + O]",
+      "useVi": "Viết Phần 1 (5 câu, 5 phút) kiểm tra trật tự câu chuẩn HSK 3: câu tồn hiện (河上有一条小船), trạng từ đứng trước động từ (他终于同意了 / 他们在复习哪一课？), cấu trúc nhấn mạnh「是……的」(这个菜单是用汉语写的), và trạng ngữ thời gian「在 + thời gian」đứng trước động từ (这次会议在2010年冬天举行).",
+      "examples": [
+        { "zh": "他终于同意了。/ 他们在复习哪一课？", "p": "Tā zhōngyú tóngyì le. / Tāmen zài fùxí nǎ yí kè?", "en": "He finally agreed. / Which lesson are they reviewing?", "vi": "Anh ấy cuối cùng đã đồng ý rồi. / Họ đang ôn tập bài nào thế?" },
+        { "zh": "这个菜单是用汉语写的。/ 这次会议在2010年冬天举行。", "p": "Zhège càidān shì yòng Hànyǔ xiě de. / Zhè cì huìyì zài èr líng yī líng nián dōngtiān jǔxíng.", "en": "This menu is written in Chinese. / This conference was held in winter 2010.", "vi": "Thực đơn này được viết bằng tiếng Hán. / Hội nghị lần này tổ chức vào mùa đông năm 2010." }
+      ],
+      "timeLabel": "04:51"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Sample Paper Writing I & II (Câu 71–80) — Đáp án hoàn chỉnh",
+      "timeLabel": "05:55",
+      "lines": [
+        { "speaker": "71", "zh": "最 / 吃 / 我 / 西瓜 / 爱 → 我最爱吃西瓜。", "p": "Wǒ zuì ài chī xīguā.", "en": "I love eating watermelon the most.", "vi": "Tôi thích ăn dưa hấu nhất." },
+        { "speaker": "72", "zh": "终于 / 同意 / 他 / 了 → 他终于同意了。", "p": "Tā zhōngyú tóngyì le.", "en": "He finally agreed.", "vi": "Anh ấy cuối cùng đã đồng ý rồi." },
+        { "speaker": "73", "zh": "哪 / 复习 / 一 / 课 / 在 / 他们 → 他们在复习哪一课？", "p": "Tāmen zài fùxí nǎ yí kè?", "en": "Which lesson are they reviewing?", "vi": "Họ đang ôn tập bài nào?" },
+        { "speaker": "74", "zh": "菜单 / 汉语 / 是 / 用 / 这个 / 写 / 的 → 这个菜单是用汉语写的。", "p": "Zhège càidān shì yòng Hànyǔ xiě de.", "en": "This menu is written in Chinese.", "vi": "Thực đơn này được viết bằng tiếng Trung." },
+        { "speaker": "75", "zh": "举行 / 会议 / 在 / 这 / 次 / 冬天 / 2010年 → 这次会议在2010年冬天举行。", "p": "Zhè cì huìyì zài èr líng yī líng nián dōngtiān jǔxíng.", "en": "This conference was held in the winter of 2010.", "vi": "Cuộc họp lần này được tổ chức vào mùa đông năm 2010." },
+        { "speaker": "76–80", "zh": "76. 看不见（太 tài）阳 | 77. 叫什么（名 míng）字 | 78. 一万五千（米 mǐ） | 79. （回 huí）答得很好 | 80. （牛 niú）奶、面包和鸡蛋", "p": "76. tài(太) | 77. míng(名) | 78. mǐ(米) | 79. huí(回) | 80. niú(牛)", "en": "76. 太 | 77. 名 | 78. 米 | 79. 回 | 80. 牛", "vi": "Điền chữ Hán theo Pinyin: 76-太, 77-名, 78-米, 79-回, 80-牛." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Lưu ý phòng thi Viết HSK 3 (07:00): (1) Bắt buộc điền dấu câu cuối câu sắp xếp (「。」cho câu trần thuật,「？」cho câu hỏi như Câu 73); (2) Viết chữ Hán rõ ràng, đúng nét ở Phần II (Câu 76–80).",
+    "Ví dụ mẫu trên slide: Câu 71–75 (小船上一河条有 → 河上有一条小船。); Câu 76–80 (没(关 guān)系，别难过，高兴点儿。)."
+  ]
+}

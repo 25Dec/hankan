@@ -1,0 +1,84 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 10,
+  "moduleTitle": "第10周  HSK4级阅读和写作-2  (WEEK 10 HSK 4-LEVEL READING AND WRITING-2)",
+  "itemId": "nkihi",
+  "lessonTitle": "第2课 阅读2 (Lesson2 Reading part II)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/nkihi/yue-du-2",
+  "durationSec": 491,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "回忆", "p": "huíyì", "mEn": "n./v. memory; recall", "mVi": "hồi ức, ký ức" },
+    { "w": "继续", "p": "jìxù", "mEn": "v. to continue", "mVi": "tiếp tục" },
+    { "w": "受欢迎", "p": "shòu huānyíng", "mEn": "vp. popular; well-received", "mVi": "được hoan nghênh, được yêu thích" },
+    { "w": "增进", "p": "zēngjìn", "mEn": "v. to enhance; promote", "mVi": "tăng cường, thúc đẩy" },
+    { "w": "出错", "p": "chūcuò", "mEn": "v. make a mistake", "mVi": "mắc lỗi, sai sót" },
+    { "w": "合适", "p": "héshì", "mEn": "adj. suitable; fitting", "mVi": "phù hợp, vừa vặn" },
+    { "w": "合脚", "p": "héjiǎo", "mEn": "adj. fit one's feet well", "mVi": "vừa chân (giày dép)" },
+    { "w": "一生", "p": "yìshēng", "mEn": "n. whole life", "mVi": "cả đời" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược bắt câu chủ đề Đọc Phần 3 — Câu đầu & Câu cuối (Đề H41222 Q66–85)",
+      "structure": "Hỏi '这段话主要想告诉我们什么？' → Đọc ngay CÂU ĐẦU (luận điểm mở) và CÂU CUỐI (kết luận sau 只有…才 / 其实 / 不管什么)",
+      "useVi": "Lưu ý: Video này là bài chữa đề Reading Part III đợt 2 (H41222). Với câu hỏi thái độ/ý chính, loại trừ nhanh đáp án mang sắc thái trái ngược (受欢迎 → loại 广告多/不够精彩) và chốt thông điệp ở câu mở đầu hoặc câu kết luận cuối đoạn.",
+      "timeLabel": "07:48",
+      "examples": [
+        {
+          "zh": "只有今天积极地学习和工作，明天才会更美好。→ B 今天最重要。",
+          "p": "Zhǐyǒu jīntiān jījí de xuéxí hé gōngzuò, míngtiān cái huì gèng měihǎo.",
+          "en": "Only by studying and working actively today will tomorrow be better.",
+          "vi": "Chỉ khi hôm nay học tập và làm việc tích cực thì ngày mai mới tốt đẹp hơn."
+        },
+        {
+          "zh": "其实，不管什么，适合自己的才是最好的。→ B 合适最重要。",
+          "p": "Qíshí, bùguǎn shénme, shìhé zìjǐ de cái shì zuì hǎo de.",
+          "en": "Actually, no matter what it is, what suits you is the best.",
+          "vi": "Thực ra bất kể thứ gì, phù hợp với bản thân mới là tốt nhất."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Giải đề Đọc Phần 3 — H41222 Câu 66–69 & 80–81",
+      "timeLabel": "05:39",
+      "lines": [
+        {
+          "speaker": "题66 (B 今天最重要)",
+          "zh": "人不能总是活在回忆里，因为过去的已经不可能改变了，但我们的生活仍然要继续。只有今天积极地学习和工作，明天才会更美好。★这段话主要想告诉我们：→ B 今天最重要。",
+          "p": "Rén bù néng zǒngshì huó zài huíyì li... Zhǐyǒu jīntiān jījí de xuéxí hé gōngzuò, míngtiān cái huì gèng měihǎo.",
+          "vi": "Câu chốt cuối dùng 只有……才 nhấn mạnh vai trò của hôm nay → B 今天最重要."
+        },
+        {
+          "speaker": "题67 (A 值得看)",
+          "zh": "《人与自然》这个节目一直很受欢迎。通过这个节目，观众不但学到很多自然科学知识，还可以看到许多美丽的风景。★《人与自然》这个节目：→ A 值得看。",
+          "p": "《Rén yǔ Zìrán》 zhège jiémù yìzhí hěn shòu huānyíng.",
+          "vi": "Câu đầu đánh giá tích cực (很受欢迎) → loại trừ các phương án tiêu cực → A 值得看."
+        },
+        {
+          "speaker": "题68 (D 提高管理水平)",
+          "zh": "管理是一门艺术，仅是批评不会有好的效果。因此，平时交流要多加注意，要了解每个人的脾气、性格、能力等，这样才能在他们出错时选择合适的方法解决问题。★了解人们的脾气可以：→ D 提高管理水平。",
+          "p": "Guǎnlǐ shì yì mén yìshù, jǐn shì pīpíng bú huì yǒu hǎo de xiàoguǒ.",
+          "vi": "Câu chủ đề ngay đầu đoạn (管理是一门艺术) → D 提高管理水平."
+        },
+        {
+          "speaker": "题69 (C 缺少衣服)",
+          "zh": "许多女孩子每到约会的时候，就会觉得自己没有衣服穿，对着镜子换了许多件都觉得不满意，即使平时看起来很漂亮的衣服这时也会觉得很一般。★很多女孩子约会前会觉得：→ C 缺少衣服。",
+          "p": "Xǔduō nǚháizi měi dào yuēhuì de shíhou, jiù huì juéde zìjǐ méiyǒu yīfu chuān.",
+          "vi": "Đồng nghĩa trực tiếp ở câu đầu: 没有衣服穿 = 缺少衣服 → C."
+        },
+        {
+          "speaker": "题80–81 (D / B)",
+          "zh": "有个人总是买最大号的鞋子穿，别人问他，他就会回答：“既然大鞋小鞋是一样的价格，为什么不买大的？”然而他忘记了一点，不合脚的鞋子会让他一生都不舒服。其实，不管什么，适合自己的才是最好的。",
+          "p": "Yǒu ge rén zǒngshì mǎi zuì dà hào de xiézi chuān... Qíshí, bùguǎn shénme, shìhé zìjǐ de cái shì zuì hǎo de.",
+          "vi": "★80 那个人：→ D 总穿大号的鞋 (câu đầu); ★81 这段话主要想告诉我们：→ B 合适最重要 (câu cuối sau 其实)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Mẹo vàng đọc hiểu đoạn văn HSK 4 (slide 07:48): Câu hỏi '这段话主要想告诉我们什么？' hầu hết nằm ở câu đầu tiên (chủ đề) hoặc câu cuối cùng (thông điệp tổng kết)."
+  ]
+}

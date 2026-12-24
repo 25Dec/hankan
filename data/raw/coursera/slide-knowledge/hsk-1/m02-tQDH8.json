@@ -1,0 +1,71 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 2,
+  "moduleTitle": "Family and school/university",
+  "itemId": "tQDH8",
+  "lessonTitle": "Lesson 3 我的汉语老师  Wǒ de hànyǔ lǎoshī My Chinese teacher",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/tQDH8/lecture",
+  "durationSec": 478,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "汉语", "p": "hànyǔ", "mEn": "Chinese language", "mVi": "tiếng Hán, tiếng Trung" },
+    { "w": "学习", "p": "xuéxí", "mEn": "to study, to learn", "mVi": "học tập" },
+    { "w": "学校", "p": "xuéxiào", "mEn": "school", "mVi": "trường học" },
+    { "w": "儿子", "p": "érzi", "mEn": "son", "mVi": "con trai" },
+    { "w": "女儿", "p": "nǚ'ér", "mEn": "daughter", "mVi": "con gái" },
+    { "w": "和", "p": "hé", "mEn": "and", "mVi": "và" },
+    { "w": "工作", "p": "gōngzuò", "mEn": "to work", "mVi": "làm việc" },
+    { "w": "旅行", "p": "lǚxíng", "mEn": "to travel", "mVi": "du lịch" },
+    { "w": "写字", "p": "xiě zì", "mEn": "to write characters", "mVi": "viết chữ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Làm gì ở đâu: Subj. + 在 (zài) + Place + Verb + Obj.",
+      "structure": "Subj. + 在 (zài) + Place + Verb + Obj.",
+      "useVi": "Trạng ngữ chỉ địa điểm「在 + Nơi chốn」bắt buộc đứng TRƯỚC động từ trong tiếng Trung (ngược trật tự với tiếng Anh/Việt).",
+      "examples": [
+        { "zh": "我在北京学习汉语呢！", "p": "Wǒ zài Běijīng xuéxí hànyǔ ne!", "en": "I am learning Chinese in Beijing.", "vi": "Tôi đang học tiếng Trung ở Bắc Kinh nè!" },
+        { "zh": "哥哥在中国工作。", "p": "Gēge zài Zhōngguó gōngzuò.", "en": "Elder brother works in China.", "vi": "Anh trai làm việc ở Trung Quốc." },
+        { "zh": "妹妹在美国旅行。", "p": "Mèimei zài Měiguó lǚxíng.", "en": "Younger sister travels in America.", "vi": "Em gái du lịch ở Mỹ." }
+      ],
+      "timeLabel": "02:12"
+    },
+    {
+      "t": "Trợ từ「呢」(ne) biểu thị hành động đang tiếp diễn",
+      "structure": "Subject + Verb + Object + 呢 (ne)",
+      "useVi": "Đặt「呢」ở cuối câu trần thuật diễn tả hành động đang diễn ra ở thời điểm nói (tương đương thì hiện tại tiếp diễn).",
+      "examples": [
+        { "zh": "妈妈写字呢！", "p": "Māma xiě zì ne!", "en": "Mum is writing characters.", "vi": "Mẹ đang viết chữ kìa!" },
+        { "zh": "爸爸打电话呢！", "p": "Bàba dǎ diànhuà ne!", "en": "Dad is making a phone call.", "vi": "Bố đang gọi điện thoại kìa!" }
+      ],
+      "timeLabel": "03:47"
+    },
+    {
+      "t": "Liên từ「和」(hé — và) nối danh từ",
+      "structure": "Noun A + 和 (hé) + Noun B",
+      "useVi": "Dùng「和」để nối các danh từ hoặc cụm danh từ (KHÔNG dùng nối hai mệnh đề/câu độc lập).",
+      "examples": [
+        { "zh": "爸爸和妈妈", "p": "bàba hé māma", "en": "dad and mom", "vi": "bố và mẹ" },
+        { "zh": "老师和同学", "p": "lǎoshī hé tóngxué", "en": "teacher and classmates", "vi": "thầy cô và bạn học" },
+        { "zh": "猫和狗", "p": "māo hé gǒu", "en": "cat and dog", "vi": "mèo và chó" },
+        { "zh": "王老师有一个儿子和一个女儿。", "p": "Wáng lǎoshī yǒu yí ge érzi hé yí ge nǚ'ér.", "en": "Teacher Wang has a son and a daughter.", "vi": "Cô Vương có một con trai và một con gái." }
+      ],
+      "timeLabel": "06:28"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Email / Text (Lucy gửi Jenny)",
+      "timeLabel": "04:19",
+      "lines": [
+        { "speaker": "Lucy", "zh": "Jenny：你好！我在北京学习汉语呢！", "p": "Jenny: Nǐ hǎo! Wǒ zài Běijīng xuéxí hànyǔ ne!", "en": "Hi Jenny! I am learning Chinese in Beijing!", "vi": "Jenny ơi: Chào cậu! Mình đang học tiếng Trung ở Bắc Kinh nè!" },
+        { "speaker": "Lucy", "zh": "我们的学校很大。我的老师叫王欢，她今年三十六岁。", "p": "Wǒmen de xuéxiào hěn dà. Wǒ de lǎoshī jiào Wáng Huān, tā jīnnián sānshíliù suì.", "en": "Our school is very big. My teacher is called Wang Huan, she is 36 years old this year.", "vi": "Trường bọn mình rất lớn. Cô giáo mình tên Vương Hoan, năm nay cô 36 tuổi." },
+        { "speaker": "Lucy", "zh": "王老师有一个儿子和一个女儿。她儿子五岁，女儿三岁。你怎么样？", "p": "Wáng lǎoshī yǒu yí ge érzi hé yí ge nǚ'ér. Tā érzi wǔ suì, nǚ'ér sān suì. Nǐ zěnmeyàng?", "en": "Teacher Wang has a son and a daughter. Her son is 5 and daughter is 3. How are you?", "vi": "Cô Vương có một con trai và một con gái. Con trai cô 5 tuổi, con gái 3 tuổi. Cậu dạo này thế nào?" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise (06:59) — Phân nhóm từ vựng theo chủ đề: 1. 北京, 学校 (place) | 2. 儿子, 女儿 (family) | 3. 学校, 学习 (education)."
+  ]
+}

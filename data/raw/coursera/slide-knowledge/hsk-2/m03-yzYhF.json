@@ -1,0 +1,81 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Help and ask for help",
+  "itemId": "yzYhF",
+  "lessonTitle": "Lesson 9 你准备好了吗？ Nǐ Zhǔnbèi Hǎole Mɑ ?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/yzYhF/di-9ke",
+  "durationSec": 527,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "考试", "p": "kǎoshì", "mEn": "exam; to examine", "mVi": "kỳ thi, thi cử" },
+    { "w": "准备", "p": "zhǔnbèi", "mEn": "to prepare", "mVi": "chuẩn bị" },
+    { "w": "还", "p": "hái", "mEn": "still; yet", "mVi": "vẫn, vẫn còn, vẫn chưa" },
+    { "w": "懂", "p": "dǒng", "mEn": "to understand", "mVi": "hiểu" },
+    { "w": "问题", "p": "wèntí", "mEn": "question", "mVi": "câu hỏi, thắc mắc" },
+    { "w": "姐姐", "p": "jiějie", "mEn": "elder sister", "mVi": "chị gái" },
+    { "w": "第一", "p": "dì-yī", "mEn": "number one; first", "mVi": "thứ nhất, hạng nhất" },
+    { "w": "告诉", "p": "gàosu", "mEn": "to tell", "mVi": "nói cho biết, báo cho" },
+    { "w": "大家", "p": "dàjiā", "mEn": "everyone; all", "mVi": "mọi người" },
+    { "w": "弟弟", "p": "dìdi", "mEn": "younger brother", "mVi": "em trai" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phó từ「还₁」(hái — vẫn còn / vẫn chưa)",
+      "structure": "Subj. + 还 (hái) + (不/没) + Verb / Adj.",
+      "useVi": "Biểu thị trạng thái hay hành động vẫn đang tiếp diễn hoặc chưa thay đổi tính đến hiện tại (dùng với「还不 / 还没」để nói \"vẫn chưa...\").",
+      "examples": [
+        { "zh": "我还不认识他。", "p": "Wǒ hái bú rènshi tā.", "en": "I still don't know him yet.", "vi": "Tôi vẫn chưa quen biết anh ấy." },
+        { "zh": "他还没去过北京。", "p": "Tā hái méi qùguo Běijīng.", "en": "He still hasn't been to Beijing.", "vi": "Anh ấy vẫn chưa từng đi Bắc Kinh." }
+      ],
+      "timeLabel": "04:35"
+    },
+    {
+      "t": "Bổ ngữ kết quả (Resultant Complement): V + 好 / 对 / 错 / 到 / 懂 / 开 / 完",
+      "structure": "Subj. + (没) + Verb + Resultant Complement (好/对/错/到/懂/开/完) + (了)",
+      "useVi": "Đặt tính từ hoặc động từ chỉ kết quả ngay sau động từ chính để diễn tả kết quả hoàn thành; phủ định dùng「没 + V + Bổ ngữ」(bỏ「了」).",
+      "examples": [
+        { "zh": "明天的考试你准备好了吗？", "p": "Míngtiān de kǎoshì nǐ zhǔnbèi hǎole ma?", "en": "Are you ready for tomorrow's exam?", "vi": "Kỳ thi ngày mai bạn chuẩn bị xong chưa?" },
+        { "zh": "他说对了。 ↔ 他没说对。（他说错了。）", "p": "Tā shuōduì le. ↔ Tā méi shuōduì. (Tā shuōcuò le.)", "en": "He said it right. ↔ He didn't say it right. (He said it wrong.)", "vi": "Anh ấy nói đúng rồi. ↔ Anh ấy nói chưa đúng. (Anh ấy nói sai rồi.)" },
+        { "zh": "我听懂了。 ↔ 我没听懂。", "p": "Wǒ tīngdǒng le. ↔ Wǒ méi tīngdǒng.", "en": "I understood (by listening). ↔ I didn't understand.", "vi": "Tôi nghe hiểu rồi. ↔ Tôi nghe không hiểu." },
+        { "zh": "我买到了那本书。 ↔ 我没买到那本书。", "p": "Wǒ mǎidào le nà běn shū. ↔ Wǒ méi mǎidào nà běn shū.", "en": "I managed to buy that book. ↔ I didn't manage to buy that book.", "vi": "Tôi mua được cuốn sách đó rồi. ↔ Tôi không mua được cuốn sách đó." }
+      ],
+      "timeLabel": "04:52"
+    },
+    {
+      "t": "Bổ ngữ khả năng (Potential Complement): V + 得/不 + 懂 / 见 / 完 / 下",
+      "structure": "Subj. + Verb + 得 (de) / 不 (bu) + Complement (懂/见/完/下...)",
+      "useVi": "Chèn「得」(có thể đạt kết quả) hoặc「不」(không thể đạt kết quả) giữa động từ và bổ ngữ kết quả để diễn tả khả năng khách quan.",
+      "examples": [
+        { "zh": "我看得懂中文。", "p": "Wǒ kàndedǒng Zhōngwén.", "en": "I can read and understand Chinese.", "vi": "Tôi đọc hiểu được tiếng Trung." },
+        { "zh": "字太小了，我看不见。", "p": "Zì tài xiǎo le, wǒ kànbujiàn.", "en": "The characters are too small; I can't see them.", "vi": "Chữ nhỏ quá, tôi không nhìn thấy được." },
+        { "zh": "有两个问题我还看不懂。", "p": "Yǒu liǎng gè wèntí wǒ hái kànbudǒng.", "en": "There are two questions I still can't understand.", "vi": "Có hai câu hỏi tôi vẫn chưa đọc hiểu được." }
+      ],
+      "timeLabel": "05:55"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Chuẩn bị cho kỳ thi",
+      "timeLabel": "01:08",
+      "lines": [
+        { "speaker": "A", "zh": "明天的考试，你准备好了吗？", "p": "Míngtiān de kǎoshì, nǐ zhǔnbèi hǎole ma?", "en": "Are you ready for tomorrow's exam?", "vi": "Kỳ thi ngày mai bạn chuẩn bị xong chưa?" },
+        { "speaker": "B", "zh": "还没有。有两个问题我还看不懂，可以问你吗？", "p": "Hái méiyǒu. Yǒu liǎng gè wèntí wǒ hái kànbudǒng, kěyǐ wèn nǐ ma?", "en": "Not yet. There are two questions I still don't understand; may I ask you?", "vi": "Vẫn chưa. Có hai câu hỏi mình vẫn chưa đọc hiểu, hỏi bạn được không?" },
+        { "speaker": "A", "zh": "可以啊。", "p": "Kěyǐ a.", "en": "Sure.", "vi": "Được chứ." },
+        { "speaker": "B", "zh": "太好了！", "p": "Tài hǎo le!", "en": "Great!", "vi": "Tuyệt quá!" }
+      ]
+    },
+    {
+      "title": "Text (二) — Đứng nhất kỳ thi",
+      "timeLabel": "01:40",
+      "lines": [
+        { "speaker": "A", "zh": "姐姐，你看，我考了第一！", "p": "Jiějie, nǐ kàn, wǒ kǎole dì-yī!", "en": "Big sister, look, I came first in the exam!", "vi": "Chị ơi, nhìn này, em thi đứng thứ nhất!" },
+        { "speaker": "B", "zh": "真的？！我去告诉大家！妈妈，弟弟考了第一！爸爸，弟弟考了第一！", "p": "Zhēn de?! Wǒ qù gàosu dàjiā! Māma, dìdi kǎole dì-yī! Bàba, dìdi kǎole dì-yī!", "en": "Really?! I'll go tell everyone! Mom, little brother got first place! Dad, little brother got first place!", "vi": "Thật sao?! Chị đi báo cho mọi người biết! Mẹ ơi, em trai thi đứng nhất! Bố ơi, em trai thi đứng nhất!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise 1 — Điền từ (07:00): 1. 今天有考试，你(准备)好了吗？ | 2. 今天的课我没听(懂) | 3. (大家)好！今天我们学习第一课 | 4. 弟弟(告诉)姐姐他考了第一 | 5. 明天有(考试)，我想早点儿起床。"
+  ]
+}

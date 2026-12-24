@@ -1,0 +1,48 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 11,
+  "moduleTitle": "考试指导  三  阅读考试指导篇（二）",
+  "itemId": "GscuW",
+  "lessonTitle": "第11课 阅读三题目分析 (Đọc Phần 3 — Điền câu 选句填空 1: 2 mô hình quan hệ ngữ cảnh câu & mạch văn)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/GscuW/kao-shi-zhi-dao-di-11ke",
+  "durationSec": 895,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "选句填空", "p": "xuǎnjù tiánkòng", "mEn": "n. sentence-insertion cloze (Reading Part 3: Q71–75 & Q76–80, 2 passages × 5 blanks)", "mVi": "chọn câu điền vào chỗ trống (Đọc Phần 3: 2 bài × 5 chỗ)" },
+    { "w": "上下文", "p": "shàngxiàwén", "mEn": "n. context (preceding and following text)", "mVi": "ngữ cảnh trên–dưới" },
+    { "w": "名词性", "p": "míngcíxìng", "mEn": "adj. nominal; noun-phrase (名词性结构 làm chủ ngữ)", "mVi": "tính danh từ (cụm danh từ)" },
+    { "w": "谓词性", "p": "wèicíxìng", "mEn": "adj. predicative; verbal/adjectival phrase (谓词性结构 làm vị ngữ)", "mVi": "tính vị từ (cụm động từ / tính từ)" },
+    { "w": "目瞪口呆", "p": "mùdèng kǒudāi", "mEn": "idiom. stunned; dumbfounded; speechless with shock", "mVi": "trợn mắt há mồm, kinh ngạc sững sờ" },
+    { "w": "惊慌", "p": "jīnghuāng", "mEn": "adj. alarmed; panic-stricken (因惊慌而乱跑的人们)", "mVi": "hoảng loạn, hốt hoảng" },
+    { "w": "丧生", "p": "sàngshēng", "mEn": "v. to lose one's life; to perish (在火中丧生)", "mVi": "mất mạng, thiệt mạng" },
+    { "w": "连连", "p": "liánlián", "mEn": "adv. repeatedly; again and again (曹操一听，连连叫好)", "mVi": "liên tiếp, luôn miệng" },
+    { "w": "顿悟", "p": "dùnwù", "mEn": "v. to suddenly realize/comprehend (顿悟到狼的智慧)", "mVi": "chợt ngộ ra, chợt hiểu thấu" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc Phần 3 (Câu 71–80: 选句填空) — 2 mô hình cấu trúc giữa chỗ trống và ngữ cảnh xung quanh",
+      "structure": "① Dạng bài mới riêng HSK 6: 2 bài × 400–500 chữ + 1 ảnh minh họa + 5 chỗ trống (5 câu A–E vừa khít) · ② Mô hình 1 (构成一个完整句子): chỗ trống là MỘT PHẦN của câu (khuyết Chủ ngữ cụm danh từ 名词性结构, hoặc khuyết Vị ngữ cụm vị từ 谓词性结构) → chỉ cần phân loại ngữ pháp 5 đáp án A–E trước là lọc ngay ứng viên · ③ Mô hình 2 (前后独立的不同句子): chỗ trống là câu độc lập (đủ chủ–vị hoặc lược chủ ngữ đã nêu), gắn với câu trước/sau bằng quan hệ logic / câu phức / trình tự sự kiện",
+      "useVi": "Trước khi đoán nghĩa từng câu, hãy phân loại cấu trúc ngữ pháp của 5 lựa chọn A–E: câu nào là cụm danh từ (名词性 — chỉ điền vào chỗ khuyết chủ ngữ như câu 80), câu nào là cụm vị từ (谓词性 — điền vào chỗ đã có chủ ngữ như câu 78), và câu nào là mệnh đề độc lập (nối bằng logic / trình tự thời gian như câu 72 'Tào Xung cân voi').",
+      "timeLabel": "05:40",
+      "examples": [
+        {
+          "zh": "【模式一：森林大火】78空前有主语“几乎所有的野兽和家畜家禽”，缺谓词性结构 → 选A(都是在大火追逐下顺风而逃)；80空后直接接“都在大火中变成了焦尸”，缺主语名词性结构 → 唯一名词性选项E(许多野兽家畜和因惊慌而乱跑的人们)。",
+          "p": "78 quē wèicíxìng jiégòu → A; 80 quē zhǔyǔ míngcíxìng jiégòu → wéiyī xuǎnxiàng E.",
+          "en": "Blank 78 needs a predicate phrase (A); Blank 80 lacks a subject before 都在大火中变成了焦尸 -> unique nominal option E.",
+          "vi": "Câu 78 đã có chủ ngữ, thiếu vị ngữ → chọn A; Câu 80 ngay sau là vị ngữ '都在大火中变成了焦尸', thiếu chủ ngữ → duy nhất cụm danh từ E khớp."
+        },
+        {
+          "zh": "【模式二：曹冲称象】前句“曹冲说：我有办法可以称大象！”后句“曹操一听，连连叫好”均为完整句 → 中间72空需独立过渡句D(然后他就把办法告诉了曹操)。",
+          "p": "Qiánhòu jūn wéi wánzhěng jù → 72 xuǎn dúlì guòdù jù D (ránhòu tā jiù bǎ bànfǎ gàosù le Cáocāo).",
+          "en": "Both surrounding sentences are complete -> blank 72 requires independent bridge sentence D.",
+          "vi": "Câu trước và sau đều hoàn chỉnh → chỗ 72 cần câu độc lập nối mạch hành động D ('sau đó cậu kể cách làm cho Tào Tháo')."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Mẹo phân loại nhanh 5 lựa chọn ở ví dụ Cháy rừng: A/C/D là 谓词性结构 (thiếu chủ ngữ), B là 完整句子结构 (đủ chủ–vị), E là 名词性结构 (chỉ làm chủ ngữ/tân ngữ)."
+  ]
+}

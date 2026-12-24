@@ -1,0 +1,163 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 2,
+  "moduleTitle": "汉语知识与技能·二 语法词汇篇（一）",
+  "itemId": "GprY8",
+  "lessonTitle": "第6课 语法词汇（一）(Danh từ, động từ, tính từ & phó từ: 以来, 多亏, 靠, 难免, 根本, 便)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/GprY8/zhi-shi-yu-ji-neng-di-6ke",
+  "durationSec": 609,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "以来", "p": "yǐlái", "mEn": "n. since (a point in time up to now)", "mVi": "từ … đến nay, trở lại đây" },
+    { "w": "有史以来", "p": "yǒushǐ yǐlái", "mEn": "since the beginning of history; ever", "mVi": "từ xưa tới nay, từ khi thành lập đến nay" },
+    { "w": "多亏", "p": "duōkuī", "mEn": "v./adv. thanks to; luckily", "mVi": "nhờ có, may nhờ" },
+    { "w": "提醒", "p": "tíxǐng", "mEn": "v. to remind", "mVi": "nhắc nhở" },
+    { "w": "靠", "p": "kào", "mEn": "v. to depend on; to rely on", "mVi": "dựa vào, nhờ vào" },
+    { "w": "难免", "p": "nánmiǎn", "mEn": "adj. hard to avoid; inevitable", "mVi": "khó tránh khỏi" },
+    { "w": "误会", "p": "wùhuì", "mEn": "n./v. misunderstanding; to misunderstand", "mVi": "hiểu lầm" },
+    { "w": "根本", "p": "gēnběn", "mEn": "adv. at all; simply (used with negation)", "mVi": "hoàn toàn không, căn bản không" },
+    { "w": "便", "p": "biàn", "mEn": "adv. then; right away; precisely (formal 就)", "mVi": "liền, bèn; chính là (văn viết của 就)" },
+    { "w": "宝贵", "p": "bǎoguì", "mEn": "adj. precious; valuable", "mVi": "quý giá, trân quý" },
+    { "w": "亲情", "p": "qīnqíng", "mEn": "n. family affection; kinship", "mVi": "tình thân, tình cảm gia đình" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Danh từ thời gian 以来 (từ một mốc thời gian đến hiện tại)",
+      "structure": "Thời gian / Sự kiện + 以来，…… (多年以来 / 有史以来)",
+      "useVi": "Đặt sau từ chỉ mốc thời gian hoặc khoảng thời gian đã qua để biểu thị suốt từ lúc đó cho đến hiện tại.",
+      "timeLabel": "01:40",
+      "examples": [
+        {
+          "zh": "多年以来，他一直没有放弃自己的理想。",
+          "p": "Duōnián yǐlái, tā yìzhí méiyǒu fàngqì zìjǐ de lǐxiǎng.",
+          "en": "For many years, he has never given up his ideal.",
+          "vi": "Nhiều năm trở lại đây, anh ấy vẫn luôn không từ bỏ lý tưởng của mình."
+        },
+        {
+          "zh": "她是公司有史以来的第一位女领导。",
+          "p": "Tā shì gōngsī yǒushǐ yǐlái de dì-yī wèi nǚ lǐngdǎo.",
+          "en": "She is the first female leader in the company's history.",
+          "vi": "Cô ấy là nữ lãnh đạo đầu tiên từ trước đến nay của công ty."
+        }
+      ]
+    },
+    {
+      "t": "Động từ 多亏 (nhờ có…, may mà…)",
+      "structure": "多亏 + Mệnh đề/Người (多亏了你)，…… (不然就……)",
+      "useVi": "Biểu thị nhờ có sự giúp đỡ hoặc điều kiện thuận lợi nào đó nên đã tránh được kết quả xấu, hàm ý cảm kích. Có thể đứng trước mệnh đề hoặc thêm 了 trước danh từ (多亏了你).",
+      "timeLabel": "03:00",
+      "examples": [
+        {
+          "zh": "多亏你提醒我，我差点儿忘了今天是妈妈的生日。",
+          "p": "Duōkuī nǐ tíxǐng wǒ, wǒ chàdiǎnr wàngle jīntiān shì māma de shēngrì.",
+          "en": "Thanks to your reminder, I almost forgot today is Mom's birthday.",
+          "vi": "May nhờ bạn nhắc tôi, suýt nữa tôi quên mất hôm nay là sinh nhật mẹ."
+        },
+        {
+          "zh": "今天真是多亏了你，不然我就迟到了。",
+          "p": "Jīntiān zhēn shì duōkuīle nǐ, bùrán wǒ jiù chídào le.",
+          "en": "Today was really thanks to you, otherwise I would have been late.",
+          "vi": "Hôm nay thật sự nhờ có bạn, không thì tôi đã đến muộn rồi."
+        }
+      ]
+    },
+    {
+      "t": "Động từ 靠 (dựa vào, nhờ vào)",
+      "structure": "S + 靠 + N/Cụm từ + V",
+      "useVi": "Biểu thị dựa vào sức lực, điều kiện hay sự hỗ trợ của ai/cái gì để đạt kết quả hoặc duy trì cuộc sống.",
+      "timeLabel": "03:48",
+      "examples": [
+        {
+          "zh": "他靠自己的努力得到了这份工作。",
+          "p": "Tā kào zìjǐ de nǔlì dédàole zhè fèn gōngzuò.",
+          "en": "He got this job through his own hard work.",
+          "vi": "Anh ấy nhờ nỗ lực của bản thân mà có được công việc này."
+        },
+        {
+          "zh": "你都工作了，怎么还靠父母生活呢？",
+          "p": "Nǐ dōu gōngzuò le, zěnme hái kào fùmǔ shēnghuó ne?",
+          "en": "You're already working; how can you still depend on your parents to live?",
+          "vi": "Bạn đã đi làm rồi, sao vẫn còn sống dựa vào bố mẹ thế?"
+        }
+      ]
+    },
+    {
+      "t": "Tính từ 难免 (khó tránh khỏi)",
+      "structure": "难免 + (会) V | ……是难免的",
+      "useVi": "Biểu thị một kết quả hay tình huống khó tránh khỏi trong hoàn cảnh nhất định. Hai vị trí quen thuộc: làm trạng ngữ (难免会产生误会) hoặc vị ngữ nhấn mạnh (产生误会是难免的).",
+      "timeLabel": "05:39",
+      "examples": [
+        {
+          "zh": "他俩互相还不太了解，难免会产生误会。",
+          "p": "Tā liǎ hùxiāng hái bú tài liǎojiě, nánmiǎn huì chǎnshēng wùhuì.",
+          "en": "The two of them don't know each other well yet, so misunderstandings are hard to avoid.",
+          "vi": "Hai người họ vẫn chưa hiểu rõ nhau lắm, khó tránh khỏi nảy sinh hiểu lầm."
+        },
+        {
+          "zh": "他俩互相还不太了解，产生误会是难免的。",
+          "p": "Tā liǎ hùxiāng hái bú tài liǎojiě, chǎnshēng wùhuì shì nánmiǎn de.",
+          "en": "The two of them don't know each other well yet; misunderstandings are inevitable.",
+          "vi": "Hai người họ vẫn chưa hiểu rõ nhau lắm, phát sinh hiểu lầm là điều khó tránh."
+        }
+      ]
+    },
+    {
+      "t": "Phó từ 根本 + phủ định 不/没 (hoàn toàn không)",
+      "structure": "S + 根本 + 不 / 没 + V",
+      "useVi": "Phó từ ngữ khí nhấn mạnh mức độ tuyệt đối (hoàn toàn, chút nào cũng không), phía sau thường đi kèm thành phần phủ định 不 hoặc 没.",
+      "timeLabel": "06:44",
+      "examples": [
+        {
+          "zh": "老师讲的内容太多了，我根本记不住。",
+          "p": "Lǎoshī jiǎng de nèiróng tài duō le, wǒ gēnběn jì bú zhù.",
+          "en": "The teacher covered too much content; I can't remember it at all.",
+          "vi": "Nội dung thầy giảng nhiều quá, tôi hoàn toàn không nhớ nổi."
+        },
+        {
+          "zh": "他根本没告诉过我这件事。",
+          "p": "Tā gēnběn méi gàosu guò wǒ zhè jiàn shì.",
+          "en": "He never told me about this at all.",
+          "vi": "Anh ấy hoàn toàn chưa từng nói với tôi chuyện này."
+        }
+      ]
+    },
+    {
+      "t": "Phó từ 便 — 2 cách dùng (văn viết của 就)",
+      "structure": "① Tình huống 1，S + 便 + V2 (liền, ngay sau đó) | ② S + 便是 + N (nhấn mạnh: chính là)",
+      "useVi": "Tương đương phó từ 就 nhưng trang trọng, mang sắc thái văn viết hơn: (1) hành động thứ hai xảy ra liền ngay sau tình huống thứ nhất; (2) nhấn mạnh ngữ khí khẳng định (便是 = 就是).",
+      "timeLabel": "08:51",
+      "examples": [
+        {
+          "zh": "看到有老人上车，他便站起来让座。",
+          "p": "Kàndào yǒu lǎorén shàngchē, tā biàn zhàn qǐlái ràngzuò.",
+          "en": "Seeing an elderly person get on the bus, he immediately stood up to give up his seat.",
+          "vi": "Thấy người già lên xe, anh ấy liền đứng dậy nhường chỗ."
+        },
+        {
+          "zh": "听到孩子的哭声，妈妈便赶快跑了过去。",
+          "p": "Tīngdào háizi de kūshēng, māma biàn gǎnkuài pǎole guòqù.",
+          "en": "Hearing the child cry, Mom quickly ran over.",
+          "vi": "Nghe tiếng con khóc, người mẹ liền vội vàng chạy tới."
+        },
+        {
+          "zh": "世界上最宝贵的便是亲情。",
+          "p": "Shìjiè shàng zuì bǎoguì de biàn shì qīnqíng.",
+          "en": "The most precious thing in the world is family affection.",
+          "vi": "Thứ quý giá nhất trên đời chính là tình thân."
+        },
+        {
+          "zh": "对很多人来说，这座城市便是他们第二个家。",
+          "p": "Duì hěn duō rén láishuō, zhè zuò chéngshì biàn shì tāmen dì-èr ge jiā.",
+          "en": "For many people, this city is their second home.",
+          "vi": "Đối với nhiều người, thành phố này chính là ngôi nhà thứ hai của họ."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Tổng kết Bài 6 (09:39): 6 từ trọng tâm đề cương ngữ pháp HSK 5 — danh từ 以来, động từ 多亏 & 靠, tính từ 难免, phó từ 根本 & 便.",
+    "Chú ý màu đánh dấu trên slide: 根本 đi cặp với thành phần phủ định 不/没."
+  ]
+}

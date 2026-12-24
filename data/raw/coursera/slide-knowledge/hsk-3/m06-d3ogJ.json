@@ -1,0 +1,58 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 6,
+  "moduleTitle": "Week 6 Commonly used sentence structures learning",
+  "itemId": "d3ogJ",
+  "lessonTitle": "第二课 我们叫外卖吧 (Lesson 2 Let's order take-out food)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/d3ogJ/wo-men-jiao-wai-mai-ba-women-jiao-wai-mai-ba",
+  "durationSec": 627,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "叫外卖", "p": "jiào wàimài", "mEn": "to order take-out food", "mVi": "đặt đồ ăn giao tận nơi (gọi đồ mang về)" },
+    { "w": "不但……而且……", "p": "búdàn...érqiě...", "mEn": "not only... but also...", "mVi": "không những... mà còn..." },
+    { "w": "饿", "p": "è", "mEn": "hungry", "mVi": "đói bụng" },
+    { "w": "碗", "p": "wǎn", "mEn": "bowl (noun & measure word)", "mVi": "bát, chén" },
+    { "w": "啤酒", "p": "píjiǔ", "mEn": "beer", "mVi": "bia" },
+    { "w": "筷子", "p": "kuàizi", "mEn": "chopsticks", "mVi": "đũa" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu phức tăng tiến「不但……，而且……」(không những... mà còn...)",
+      "structure": "Subj. + 不但 (búdàn) + A，而且 (érqiě) + B",
+      "useVi": "Biểu thị quan hệ tăng tiến giữa hai đặc điểm hoặc hai hành động (\"không những A mà còn B\"). Cùng chủ ngữ thì chủ ngữ đứng TRƯỚC「不但」.",
+      "examples": [
+        { "zh": "这家饭馆儿的菜不但干净，而且便宜。", "p": "Zhè jiā fànguǎnr de cài búdàn gānjìng, érqiě piányi.", "en": "The food at this restaurant is not only clean, but also cheap.", "vi": "Món ăn ở quán này không những sạch sẽ mà còn rẻ nữa." },
+        { "zh": "她不但聪明，而且漂亮！", "p": "Tā búdàn cōngming, érqiě piàoliang!", "en": "She is not only smart, but also beautiful!", "vi": "Cô ấy không những thông minh mà còn xinh đẹp!" }
+      ],
+      "timeLabel": "05:23"
+    },
+    {
+      "t": "Hạn chế khả năng/lựa chọn「只能」(zhǐ néng — chỉ có thể / đành phải)",
+      "structure": "Subj. + 只能 (zhǐ néng) + V./VP",
+      "useVi": "Kết hợp phó từ「只」và động từ năng nguyện「能」, biểu thị giới hạn khả năng hoặc không còn lựa chọn nào khác (\"chỉ có thể...\").",
+      "examples": [
+        { "zh": "我不饿，只能吃一碗面条。", "p": "Wǒ bú è, zhǐ néng chī yì wǎn miàntiáo.", "en": "I am not hungry, and I can only eat one bowl of noodles.", "vi": "Tôi không đói, chỉ ăn nổi một bát mì thôi." },
+        { "zh": "我上午没时间，只能下午给你打电话。", "p": "Wǒ shàngwǔ méi shíjiān, zhǐ néng xiàwǔ gěi nǐ dǎ diànhuà.", "en": "I don't have time in the morning, so I can only call you in the afternoon.", "vi": "Buổi sáng tôi không có thời gian, chỉ có thể gọi điện cho bạn vào buổi chiều." }
+      ],
+      "timeLabel": "06:12"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Gọi đồ ăn trưa",
+      "timeLabel": "03:31",
+      "lines": [
+        { "speaker": "A", "zh": "中午叫外卖吧，这家饭馆儿的菜不但干净，而且便宜。", "p": "Zhōngwǔ jiào wàimài ba, zhè jiā fànguǎnr de cài búdàn gānjìng, érqiě piányi.", "en": "Let's order takeout for lunch; this restaurant's food is not only clean, but also cheap.", "vi": "Trưa nay gọi đồ ăn ngoài nhé, đồ ăn quán này không những sạch mà còn rẻ." },
+        { "speaker": "B", "zh": "你把菜单给我，我看看菜单上有什么菜？", "p": "Nǐ bǎ càidān gěi wǒ, wǒ kànkan càidān shang yǒu shénme cài?", "en": "Pass me the menu; let me see what dishes are on it.", "vi": "Bạn đưa thực đơn cho mình, để mình xem trên thực đơn có món gì?" },
+        { "speaker": "A", "zh": "我一点儿也不饿，只能吃一碗面条。", "p": "Wǒ yìdiǎnr yě bú è, zhǐ néng chī yì wǎn miàntiáo.", "en": "I'm not hungry at all; I can only eat a bowl of noodles.", "vi": "Mình chẳng đói chút nào, chỉ ăn được một bát mì thôi." },
+        { "speaker": "B", "zh": "我跟你一样，我还要一瓶啤酒，你要吗？", "p": "Wǒ gēn nǐ yíyàng, wǒ hái yào yì píng píjiǔ, nǐ yào ma?", "en": "Same as you—I also want a bottle of beer, do you want one?", "vi": "Mình giống bạn, mình lấy thêm một chai bia nữa, bạn có lấy không?" },
+        { "speaker": "A", "zh": "我不喝酒。记得让他们把筷子一起带来。", "p": "Wǒ bù hējiǔ. Jìde ràng tāmen bǎ kuàizi yìqǐ dài lái.", "en": "I don't drink alcohol. Remember to ask them to bring chopsticks along.", "vi": "Mình không uống rượu bia. Nhớ bảo họ mang theo cả đũa nhé." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Ôn tập câu chữ「把」và câu tồn hiện (06:59): 你把菜单给我 / 记得让他们把筷子一起带来 / 菜单上有什么菜？",
+    "Exercise (08:51): 1. 这家饭馆儿的菜怎么样？→ b. 不但干净而且便宜 | 2. 菜单上有什么菜？→ a. 我看看 | 3. 我要一瓶啤酒，你呢？→ b. 我跟你一样。"
+  ]
+}

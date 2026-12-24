@@ -1,0 +1,43 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 8,
+  "moduleTitle": "汉语知识与技能  八  写作篇（二）",
+  "itemId": "DBh3B",
+  "lessonTitle": "第37课 叙述的方法（2）(7 thủ pháp tự sự: 顺叙/倒叙/插叙 · 详叙/略叙 · 总叙/分叙)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/DBh3B/zhi-shi-yu-ji-neng-di-37ke",
+  "durationSec": 691,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "顺叙", "p": "shùnxù", "mEn": "n. chronological narration (following time order)", "mVi": "thuận tự (kể xuôi theo dòng thời gian)" },
+    { "w": "倒叙", "p": "dàoxù", "mEn": "n. flashback / starting from climax or ending", "mVi": "đảo tự (đưa kết cục/cao trào lên đầu rồi kể lại)" },
+    { "w": "插叙", "p": "chāxù", "mEn": "n. interpolated narration; insertion of backstory", "mVi": "sáp tự (chèn đoạn giải thích bối cảnh giữa mạch truyện)" },
+    { "w": "详叙", "p": "xiángxù", "mEn": "n. detailed narration (close-up on key scenes)", "mVi": "tường tự (kể kỹ chi tiết trọng tâm)" },
+    { "w": "略叙", "p": "lüèxù", "mEn": "n. brief / summary narration (fast overview)", "mVi": "lược tự (kể khái quát lướt nhanh)" },
+    { "w": "总叙", "p": "zǒngxù", "mEn": "n. overall / general narration (whole picture)", "mVi": "tổng tự (kể bao quát toàn cục)" },
+    { "w": "分叙", "p": "fēnxù", "mEn": "n. itemized / separate narration of parts", "mVi": "phân tự (kể tách từng phần/nhân vật)" },
+    { "w": "流水账", "p": "liúshuǐzhàng", "mEn": "n. monotonous chronological list of trivia", "mVi": "kể lể dàn trải như sổ ghi chép hàng ngày" },
+    { "w": "悬念", "p": "xuánniàn", "mEn": "n. suspense (in storytelling)", "mVi": "tình tiết hồi hộp, kịch tính" },
+    { "w": "颓废", "p": "tuífèi", "mEn": "adj. decadent; dispirited; demoralized", "mVi": "suy sụp, chán nản, sa đọa" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "7 thủ pháp tự sự trong bài đọc & tóm tắt HSK 6: 顺叙·倒叙·插叙 | 详叙·略叙 | 总叙·分叙",
+      "structure": "① Trình tự: 顺叙 (1-2-3-4-5, tránh 流水账) · 倒叙 (5→1-2-3-4 hoặc 4→1-2-3-5, tạo 悬念) · 插叙 (chèn bối cảnh, phải rõ điểm bắt đầu–kết thúc) | ② Độ dày: 详叙 (cận cảnh, chậm, sâu) ↔ 略叙 (toàn cảnh, nhanh, gọn) | ③ Phạm vi: 总叙 ↔ 分叙 (总-分 / 分-总 / 总-分-总)",
+      "useVi": "Nhìn bài mẫu Q101 2010 để áp dụng ngay khi rút gọn 1.000 chữ → 400 chữ: đoạn mở đầu ghép 分叙 đối chiếu cha–con thành 总叙; bước ngoặt phá sản & tỉnh ngộ kể 详叙 (giữ kỹ); mấy năm phấn đấu lên tổng giám đốc nén bằng 略叙 (lướt nhanh vài câu); đoạn cuối cha mất & lá thư di chúc lại kể 详叙 (giữ nguyên cao trào xúc động). Nắm cặp '详叙 ↔ 略叙' chính là chìa khóa rút gọn bài không bị mất hồn.",
+      "timeLabel": "00:54",
+      "examples": [
+        {
+          "zh": "【样卷手法拆解】① 开头（父亲赚钱高手 vs 儿子花钱高手）：分叙+总叙 | ② 破产挨耳光→醒悟打工：详叙 | ③ 几年提升当总经理娶妻：略叙 | ④ 父亲病逝→律师送信揭示真相：详叙+抒情。",
+          "p": "Kāitóu (fēnxù + zǒngxù) → Pòchǎn xǐngwù (xiángxù) → Jǐ nián tíshēng (lüèxù) → Yízhǔ xìnjiàn (xiángxù + shūqíng).",
+          "en": "Model story blends chronological order with contrast-summary opening, detailed turning points, and brief transition years.",
+          "vi": "Truyện mẫu kết hợp thuận tự với mở đầu tổng–phân, kể kỹ hai bước ngoặt lớn và kể lướt giai đoạn chuyển tiếp."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Lưu ý khi gặp bài gốc dùng 倒叙 (đảo tự) hoặc 插叙 (chèn đoạn) trong Q101: nếu viết lại bằng 顺叙 (thuận tự) phải kiểm tra chặt chẽ mốc thời gian để không bị rối logic."
+  ]
+}

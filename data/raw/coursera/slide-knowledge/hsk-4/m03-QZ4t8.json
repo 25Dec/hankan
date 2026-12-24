@@ -1,0 +1,144 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 3,
+  "moduleTitle": "第3周 性格与情感 (WEEK 3 PERSONALITY AND EMOTION)",
+  "itemId": "QZ4t8",
+  "lessonTitle": "第1课 去热闹的地方 (Lesson 1 Go to noisy places )",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/QZ4t8/qu-re-nao-de-di-fang-qu-renao-de-difang",
+  "durationSec": 570,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "当", "p": "dāng", "mEn": "prep. just at (a time or place); when", "mVi": "khi, lúc" },
+    { "w": "相反", "p": "xiāngfǎn", "mEn": "adj./conj. contrary; opposite", "mVi": "trái lại, ngược lại" },
+    { "w": "热闹", "p": "rènao", "mEn": "adj. lively; bustling", "mVi": "náo nhiệt, đông vui" },
+    { "w": "躺", "p": "tǎng", "mEn": "v. to lie down", "mVi": "nằm" },
+    { "w": "响", "p": "xiǎng", "mEn": "v. to ring; make a sound", "mVi": "kêu, vang lên" },
+    { "w": "敲", "p": "qiāo", "mEn": "v. to knock", "mVi": "gõ (cửa)" },
+    { "w": "猜", "p": "cāi", "mEn": "v. to guess", "mVi": "đoán" },
+    { "w": "租", "p": "zū", "mEn": "v. to rent", "mVi": "thuê" },
+    { "w": "钥匙", "p": "yàoshi", "mEn": "n. key", "mVi": "chìa khóa" },
+    { "w": "马虎", "p": "mǎhu", "mEn": "adj. careless", "mVi": "cẩu thả, bất cẩn" },
+    { "w": "尽管", "p": "jǐnguǎn", "mEn": "conj. although; even though", "mVi": "mặc dù, tuy rằng" },
+    { "w": "打扰", "p": "dǎrǎo", "mEn": "v. to disturb; bother", "mVi": "làm phiền" },
+    { "w": "呀", "p": "ya", "mEn": "aux. sentence-final modal particle (ah)", "mVi": "à, nhỉ, nhé (trợ từ ngữ khí)" },
+    { "w": "长江", "p": "Chángjiāng", "mEn": "n. the Yangtze River", "mVi": "sông Trường Giang" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "当……的时候 (khi / lúc…)",
+      "structure": "当 + S + V/Adj + 的时候，……",
+      "useVi": "Giới từ 当 kết hợp với 的时候 tạo mệnh đề trạng ngữ chỉ thời điểm xảy ra sự việc ('khi, vào lúc').",
+      "timeLabel": "01:24",
+      "examples": [
+        {
+          "zh": "当我觉得累的时候，我就回家睡觉。",
+          "p": "Dāng wǒ juéde lèi de shíhou, wǒ jiù huíjiā shuìjiào.",
+          "en": "When I feel tired, I'll go back home and sleep.",
+          "vi": "Khi tôi cảm thấy mệt, tôi liền về nhà ngủ."
+        },
+        {
+          "zh": "当同事问他问题的时候，他总是耐心地回答。",
+          "p": "Dāng tóngshì wèn tā wèntí de shíhou, tā zǒngshì nàixīn de huídá.",
+          "en": "When colleagues ask him questions, he always answers them patiently.",
+          "vi": "Khi đồng nghiệp hỏi anh ấy câu hỏi, anh ấy luôn kiên nhẫn trả lời."
+        }
+      ]
+    },
+    {
+      "t": "尽管……，可是/但是…… (mặc dù… nhưng…)",
+      "structure": "尽管 + Mệnh đề nhượng bộ，可是/但是 + Mệnh đề chính",
+      "useVi": "Cặp liên từ nhượng bộ tương đương 虽然……但是…… ('mặc dù… nhưng mà…'), nhấn mạnh sự việc vế sau vẫn xảy ra bất chấp vế trước.",
+      "timeLabel": "03:15",
+      "examples": [
+        {
+          "zh": "尽管每次都红着脸向我说抱歉、打扰了，可是过不了几天，就又能听到他的敲门声了。",
+          "p": "Jǐnguǎn měi cì dōu hóngzhe liǎn xiàng wǒ shuō bàoqiàn, dǎrǎo le, kěshì guòbuliǎo jǐ tiān, jiù yòu néng tīngdào tā de qiāoménshēng le.",
+          "en": "Although he apologized blushingly every time saying he was sorry to bother me, it wouldn't be long before I heard his knock on the door again.",
+          "vi": "Mặc dù lần nào cũng đỏ mặt xin lỗi, nói làm phiền rồi, nhưng chưa qua mấy ngày lại nghe thấy tiếng gõ cửa của anh ta."
+        }
+      ]
+    },
+    {
+      "t": "Trợ từ ngữ khí 呀 & cụm khẩu ngữ 请客 / 搬新家",
+      "structure": "Câu hỏi/cảm thán + 呀",
+      "useVi": "Trợ từ 呀 (biến âm của 啊 sau nguyên âm) đặt cuối câu làm dịu giọng hỏi hoặc biểu đạt cảm xúc thân mật.",
+      "timeLabel": "06:59",
+      "examples": [
+        {
+          "zh": "今天是小王请客？他有什么高兴事儿呀？",
+          "p": "Jīntiān shì Xiǎo Wáng qǐngkè? Tā yǒu shénme gāoxìng shìr ya?",
+          "en": "Is it Xiao Wang's treat today? Does he have something to celebrate?",
+          "vi": "Hôm nay Tiểu Vương mời khách à? Anh ấy có chuyện vui gì thế?"
+        },
+        {
+          "zh": "他搬新家了，晚上请老同学们去家里吃饭，顺便看看他的新房子。",
+          "p": "Tā bān xīnjiā le, wǎnshang qǐng lǎo tóngxuémen qù jiāli chīfàn, shùnbiàn kànkan tā de xīn fángzi.",
+          "en": "He moved to a new house, so he invited his former classmates to dinner tonight and to look around by the way.",
+          "vi": "Anh ấy chuyển nhà mới rồi, tối mời các bạn học cũ tới nhà ăn cơm, tiện thể xem nhà mới."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41002-70)",
+      "timeLabel": "01:39",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "当我觉得累的时候，我就找一个安静的地方，一边喝茶一边听音乐。弟弟正好和我相反，这种时候，他喜欢去热闹的地方，和别人一起唱歌、跳舞。",
+          "p": "Dāng wǒ juéde lèi de shíhou, wǒ jiù zhǎo yí ge ānjìng de dìfang, yìbiān hēchá yìbiān tīng yīnyuè. Dìdi zhènghǎo hé wǒ xiāngfǎn, zhè zhǒng shíhou, tā xǐhuan qù rènao de dìfang, hé biérén yìqǐ chànggē, tiàowǔ.",
+          "vi": "Khi cảm thấy mệt, tôi sẽ tìm một nơi yên tĩnh, vừa uống trà vừa nghe nhạc. Em trai tôi thì ngược lại hoàn toàn, những lúc thế này nó thích tới chỗ náo nhiệt, cùng người khác ca hát, nhảy múa."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41002-73)",
+      "timeLabel": "04:04",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "晚上，我刚刚躺下，就响起了敲门声。一猜就知道是和我一起租房的那个人又没带钥匙。他好像特别马虎，尽管每次都红着脸向我说抱歉、打扰了，可是过不了几天，就又能听到他的敲门声了。",
+          "p": "Wǎnshang, wǒ gānggāng tǎngxià, jiù xiǎngqǐle qiāoménshēng. Yì cāi jiù zhīdào shì hé wǒ yìqǐ zūfáng de nàge rén yòu méi dài yàoshi. Tā hǎoxiàng tèbié mǎhu, jǐnguǎn měi cì dōu hóngzhe liǎn xiàng wǒ shuō bàoqiàn, dǎrǎo le, kěshì guòbuliǎo jǐ tiān, jiù yòu néng tīngdào tā de qiāoménshēng le.",
+          "vi": "Buổi tối, tôi vừa mới nằm xuống thì tiếng gõ cửa vang lên. Đoán một cái là biết ngay người thuê nhà chung với tôi lại quên mang chìa khóa. Anh ta có vẻ đặc biệt cẩu thả, mặc dù lần nào cũng đỏ mặt xin lỗi làm phiền nhưng chưa qua mấy ngày lại nghe thấy tiếng anh ta gõ cửa."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening · H41004-33)",
+      "timeLabel": "07:48",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "今天是小王请客？他有什么高兴事儿呀？",
+          "p": "Jīntiān shì Xiǎo Wáng qǐngkè? Tā yǒu shénme gāoxìng shìr ya?",
+          "vi": "Hôm nay Tiểu Vương mời khách à? Anh ấy có chuyện gì vui thế?"
+        },
+        {
+          "speaker": "女",
+          "zh": "他搬新家了，晚上请老同学们去家里吃饭，顺便看看他的新房子。",
+          "p": "Tā bān xīnjiā le, wǎnshang qǐng lǎo tóngxuémen qù jiāli chīfàn, shùnbiàn kànkan tā de xīn fángzi.",
+          "vi": "Anh ấy chuyển nhà mới rồi, tối mời các bạn học cũ tới nhà ăn cơm, tiện xem nhà mới luôn."
+        },
+        {
+          "speaker": "男",
+          "zh": "是吗？他在哪儿买的房子？",
+          "p": "Shì ma? Tā zài nǎr mǎi de fángzi?",
+          "vi": "Thế à? Anh ấy mua nhà ở đâu?"
+        },
+        {
+          "speaker": "女",
+          "zh": "他那儿的名字好像是“长江花园”，环境很好很安静。",
+          "p": "Tā nàr de míngzi hǎoxiàng shì “Chángjiāng Huāyuán”, huánjìng hěn hǎo hěn ānjìng.",
+          "vi": "Chỗ đó hình như tên là 'Hoa viên Trường Giang', môi trường rất đẹp và yên tĩnh."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (02:44): 弟弟累的时候会做什么？→ D. 会去唱歌跳舞.",
+    "Câu hỏi Đọc hiểu 2 (05:39): 敲门的那个人怎么了？→ D. 忘拿钥匙了 (Quên mang chìa khóa).",
+    "Câu hỏi Nghe hiểu (08:19): 小王怎么了？→ C. 买新房子了 (Mua nhà mới)."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 7,
+  "moduleTitle": "汉语知识与技能·七 阅读理解篇（二）",
+  "itemId": "nmKq9",
+  "lessonTitle": "第31课 科学知识 (Đọc hiểu — Kiến thức khoa học: vệt trắng sau máy bay phản lực & sao Hỏa)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/nmKq9/zhi-shi-yu-ji-neng-di-31ke",
+  "durationSec": 958,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "尾巴", "p": "wěiba", "mEn": "n. tail", "mVi": "đuôi" },
+    { "w": "拖", "p": "tuō", "mEn": "v. to trail; to drag", "mVi": "kéo lê, kéo theo phía sau" },
+    { "w": "喷", "p": "pēn", "mEn": "v. to emit; to spray; to jet", "mVi": "phun ra, tỏa ra" },
+    { "w": "气体", "p": "qìtǐ", "mEn": "n. gas", "mVi": "chất khí" },
+    { "w": "凝结", "p": "níngjié", "mEn": "v. to condense; to coagulate", "mVi": "ngưng tụ" },
+    { "w": "设想", "p": "shèxiǎng", "mEn": "n./v. imagination; assumption; to envision", "mVi": "giả tưởng, dự định" },
+    { "w": "坚信", "p": "jiānxìn", "mEn": "v. to firmly believe", "mVi": "tin tưởng vững chắc" },
+    { "w": "行星", "p": "xíngxīng", "mEn": "n. planet", "mVi": "hành tinh" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc đọc hiểu khoa học phổ thông: 早在……就……, 问题不是……而是……, 就目前的情况看",
+      "structure": "早在 + Thời gian + 就 + V | 问题不是 A，而是 B | 就目前的情况看，…… (xét theo tình hình hiện nay)",
+      "useVi": "Bài đọc khoa học phổ thông (科普类) giới thiệu khách quan hiện tượng tự nhiên và không đòi hỏi kiến thức chuyên sâu. Ba cấu trúc nhận diện trọng tâm: 早在……就…… (từ tận… đã…), 问题不是……而是…… (vấn đề không phải A mà là B — câu chốt thái độ tin tưởng), và 就……看 (xét từ góc độ hiện tại).",
+      "timeLabel": "12:20",
+      "examples": [
+        {
+          "zh": "早在一个多世纪以前的小说里，人类就开始在火星上散步了，然而直到今天，这还只是个设想。",
+          "p": "Zǎozài yí ge duō shìjì yǐqián de xiǎoshuō lǐ, rénlèi jiù kāishǐ zài Huǒxīng shàng sànbù le, rán'ér zhídào jīntiān, zhè hái zhǐshì ge shèxiǎng.",
+          "en": "As early as novels over a century ago, humans began walking on Mars, yet to this day it remains only an idea.",
+          "vi": "Từ tận các cuốn tiểu thuyết hơn một thế kỷ trước, con người đã bắt đầu dạo bước trên sao Hỏa, tuy nhiên đến tận hôm nay đó vẫn chỉ là giả tưởng."
+        },
+        {
+          "zh": "问题不是人类能不能登上火星，而是在什么时候、通过什么方式到达那里。",
+          "p": "Wèntí búshì rénlèi néng bù néng dēngshàng Huǒxīng, érshì zài shénme shíhou, tōngguò shénme fāngshì dàodá nàlǐ.",
+          "en": "The question is not whether humans can land on Mars, but when and by what means we will get there.",
+          "vi": "Vấn đề không phải con người có lên được sao Hỏa hay không, mà là lúc nào và bằng cách nào tới đó."
+        },
+        {
+          "zh": "就目前的情况看，火星是最有可能成为人类第二家园的地方。",
+          "p": "Jiù mùqián de qíngkuàng kàn, Huǒxīng shì zuì yǒu kěnéng chéngwéi rénlèi dì-èr jiāyuán de dìfang.",
+          "en": "Judging from the current situation, Mars is the place most likely to become humanity's second home.",
+          "vi": "Xét theo tình hình hiện nay, sao Hỏa là nơi có khả năng nhất trở thành ngôi nhà thứ hai của nhân loại."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "短文 1 — 飞机尾巴后面的“白带子” (Vệt trắng sau đuôi máy bay phản lực)",
+      "timeLabel": "05:39",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "晴朗的日子里，我们会发现有时飞机从空中飞过，尾巴后面会拖着一条白色的带子。这种飞机一般是喷气式飞机，它们在高空飞行时，机尾会喷出大量气体，这些气体会跟空气中的水汽凝结成小水珠，远远看上去就像一条白带子。",
+          "p": "Qínglǎng de rìzi lǐ, wǒmen huì fāxiàn yǒushí fēijī cóng kōngzhōng fēiguò...",
+          "vi": "Vào ngày quang đãng, máy bay phản lực bay trên cao phun ra nhiều khí từ đuôi, gặp hơi nước trong không khí ngưng tụ thành các giọt nước nhỏ trông xa như dải băng trắng."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 傍晚“白带子”最明显 B 喷气式飞机的机尾特别长 C “白带子”其实是小水珠 D 喷气式飞机对空气污染大 → Đáp án: C）",
+          "p": "C 'bái dàizi' qíshí shì xiǎo shuǐzhū",
+          "vi": "Đáp án C: “Dải băng trắng” thực chất là các giọt nước nhỏ."
+        }
+      ]
+    },
+    {
+      "title": "短文 2 — 火星与人类第二家园 (Sao Hỏa — ngôi nhà thứ hai tiềm năng của nhân loại)",
+      "timeLabel": "10:59",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "早在一个多世纪以前的小说里，人类就开始在火星上散步了，然而直到今天，这还只是个设想。但许多人坚信，问题不是人类能不能登上火星，而是在什么时候、通过什么方式到达那里。就目前的情况看，火星是最有可能成为人类第二家园的地方。因为在所有太阳系的行星中，火星的环境与地球最相像。",
+          "p": "Zǎozài yí ge duō shìjì yǐqián de xiǎoshuō lǐ...",
+          "vi": "Hơn một thế kỷ trước tiểu thuyết đã tưởng tượng đi dạo trên sao Hỏa. Nhiều người tin chắc vấn đề chỉ là thời gian và cách thức; hiện sao Hỏa có môi trường giống Trái đất nhất nên dễ trở thành ngôi nhà thứ hai."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 登上火星的办法很多 B 人类对火星的兴趣不大 C 人们对登上火星缺乏信心 D 人类未来有可能居住在火星上 → Đáp án: D）",
+          "p": "D rénlèi wèilái yǒu kěnéng jūzhù zài Huǒxīng shàng",
+          "vi": "Đáp án D: Trong tương lai con người có khả năng sinh sống trên sao Hỏa."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "5 chủ đề Đọc hiểu Phần II (Bài 31–35, slide 00:36): 科学知识, 健康医疗, 自然生物, 地理名胜, 文化历史.",
+    "4 đặc điểm bài đọc khoa học (04:20): ① 科普类文章，专业性不强; ② 范围较广; ③ 客观介绍，很少主观看法; ④ 短文章居多，阅读二为主."
+  ]
+}

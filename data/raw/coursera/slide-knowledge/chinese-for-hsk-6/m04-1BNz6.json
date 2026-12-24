@@ -1,0 +1,44 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 4,
+  "moduleTitle": "汉语知识与技能  四 写作篇（一）",
+  "itemId": "1BNz6",
+  "lessonTitle": "第17课 文章的主题（2）(5 yêu cầu của Chủ đề, Cấm chèn quan điểm cá nhân & Cách đặt tiêu đề Q101)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/1BNz6/zhi-shi-yu-ji-neng-di-17ke",
+  "durationSec": 676,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "串连", "p": "chuànlián", "mEn": "v. to link together; to string together", "mVi": "xâu chuỗi lại (用一个中心思想串连起来)" },
+    { "w": "鲜明", "p": "xiānmíng", "mEn": "adj. clear-cut; vivid; distinct", "mVi": "rõ nét, nổi bật (主题鲜明)" },
+    { "w": "洞察力", "p": "dòngchálì", "mEn": "n. insight; keen perception", "mVi": "khả năng nhìn thấu bản chất" },
+    { "w": "煞费苦心", "p": "shàfèi kǔxīn", "mEn": "idiom. take great pains; rack one's brains", "mVi": "dày công tâm huyết, lao tâm khổ tứ" },
+    { "w": "望子成龙", "p": "wàngzǐ chénglóng", "mEn": "idiom. hope one's child achieves great success", "mVi": "mong con thành rồng/thành tài" },
+    { "w": "复述", "p": "fùshù", "mEn": "v. to retell; to recount (只需复述文章内容)", "mVi": "kể lại, thuật lại nội dung gốc" },
+    { "w": "自拟", "p": "zìnǐ", "mEn": "v. to compose/choose on one's own (标题自拟)", "mVi": "tự đặt (tiêu đề tự đặt)" },
+    { "w": "背道而驰", "p": "bèidào érchí", "mEn": "idiom. run counter to; go in the opposite direction", "mVi": "đi ngược lại (chủ đề gốc)" },
+    { "w": "画蛇添足", "p": "huàshé tiānzú", "mEn": "idiom. draw legs on a snake; ruin by adding superfluous detail", "mVi": "vẽ rắn thêm chân (thêm ý kiến cá nhân thừa)" },
+    { "w": "事与愿违", "p": "shìyǔ yuànwéi", "mEn": "idiom. turn out contrary to one's wishes", "mVi": "trái với mong muốn" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Viết tóm tắt Q101: 5 tiêu chuẩn Chủ đề · Nguyên tắc 'Chỉ thuật lại, cấm bình luận' · Quy chuẩn đặt tiêu đề",
+      "structure": "5 tiêu chuẩn Chủ đề: ① 正确 (đúng bản chất gốc) · ② 集中 (tập trung 1 trục) · ③ 鲜明 (rõ ràng) · ④ 深刻 · ⑤ 新颖 | Quy tắc thép Q101: “只需复述文章内容，不需加入自己的观点” | Đặt tiêu đề (标题自拟): ① 准确 (sát chủ đề) · ② 精炼 (ngắn gọn) · ③ Căn giữa dòng 1 (luôn chừa sẵn dòng đầu)",
+      "useVi": "Lỗi mất điểm phổ biến nhất ở HSK 6 Q101 là thí sinh viết theo kiểu nghị luận phê bình ('cha không được tát con', 'không đồng ý giá trị quan của người cha'). Đề Q101 kiểm tra năng lực ngôn ngữ nên CHỈ ĐƯỢC thuật lại trung thực chủ đề gốc — chèn ý kiến cá nhân là '画蛇添足' (vẽ rắn thêm chân), làm lạc đề và mất điểm nặng. Tiêu đề có thể đặt trước hoặc sau khi viết nhưng nhớ chừa dòng 1 để ghi vào chính giữa.",
+      "timeLabel": "06:06",
+      "examples": [
+        {
+          "zh": "【样卷浓缩示范】一位富商父亲为了让只会花钱享受的儿子振作起来，成为一个对社会有用的人，煞费苦心地设计了自己假破产的情节，逼着儿子为了生存而努力工作。经过几年的锻炼，儿子终于成才了……终于明白了父亲望子成龙的一片苦心。",
+          "p": "Yī wèi fùshāng fùqīn wèile ràng... érzi zhènzuò qǐlái, shàfèi kǔxīn de shèjìle jiǎ pòchǎn de qíngjié... zhōngyú míngbaile fùqīn wàngzǐ chénglóng de yīpiàn kǔxīn.",
+          "en": "Concise retelling faithfully keeping the original theme without injecting personal critique.",
+          "vi": "Bản tóm tắt chuẩn giữ nguyên mạch cốt truyện và chủ đề gốc 'tình cha mong con thành tài', không chèn phán xét cá nhân."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Hiểu nền văn hóa Trung Quốc giúp nắm nhanh chủ đề Q101 (slide 09:18): quan niệm gia đình gắn kết & '望子成龙、望女成凤' ảnh hưởng Nho giáo — hiểu đúng bối cảnh văn hóa để không hiểu sai ý đồ tác giả.",
+    "Quy chuẩn trình bày tiêu đề (标题自拟, slide 07:42–08:29): ① chính xác không đi ngược chủ đề (不背道而驰); ② ngắn gọn hàm súc (精炼); ③ căn giữa dòng đầu tiên của giấy kẻ ô 稿纸."
+  ]
+}

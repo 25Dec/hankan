@@ -1,0 +1,61 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Hobbies and Interests",
+  "itemId": "AvgjT",
+  "lessonTitle": "第三课 没什么打算 (Lesson 3 Haven't any plans)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/AvgjT/mei-shi-yao-da-suan-mei-shenme-dasuan",
+  "durationSec": 410,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "打算", "p": "dǎsuàn", "mEn": "to plan; plan", "mVi": "dự định, kế hoạch" },
+    { "w": "爷爷", "p": "yéye", "mEn": "grandfather (paternal)", "mVi": "ông nội" },
+    { "w": "爬山", "p": "páshān", "mEn": "to climb mountains", "mVi": "leo núi" },
+    { "w": "必须", "p": "bìxū", "mEn": "must; have to", "mVi": "phải, bắt buộc phải" },
+    { "w": "参加", "p": "cānjiā", "mEn": "to participate; to attend", "mVi": "tham gia, tham dự" },
+    { "w": "会议", "p": "huìyì", "mEn": "meeting; conference", "mVi": "cuộc họp, hội nghị" },
+    { "w": "刮风", "p": "guāfēng", "mEn": "to be windy; to blow wind", "mVi": "thổi gió, có gió" },
+    { "w": "小心", "p": "xiǎoxīn", "mEn": "careful; be careful", "mVi": "cẩn thận" },
+    { "w": "如果", "p": "rúguǒ", "mEn": "if; in case", "mVi": "nếu như" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đại từ phiếm chỉ「什么」trong câu phủ định (không... gì cả)",
+      "structure": "Subj. + 没(有) / 不 + (V) + 什么 + (Noun)",
+      "useVi": "Trong câu phủ định,「什么」không dùng để hỏi mà mang nghĩa phiếm chỉ \"bất kỳ thứ gì / chẳng... gì cả\".",
+      "examples": [
+        { "zh": "你有什么爱好？— 我没什么爱好。", "p": "Nǐ yǒu shénme àihào? — Wǒ méi shénme àihào.", "en": "What hobbies do you have? — I don't have any particular hobbies.", "vi": "Bạn có sở thích gì không? — Tôi chẳng có sở thích gì cả." },
+        { "zh": "睡觉以前你为什么还吃面条儿？— 我饿了，午饭我没吃什么东西。", "p": "Shuìjiào yǐqián nǐ wèishénme hái chī miàntiáor? — Wǒ è le, wǔfàn wǒ méi chī shénme dōngxi.", "en": "Why are you still eating noodles before bed? — I'm hungry; I didn't eat anything much for lunch.", "vi": "Trước khi ngủ sao bạn vẫn còn ăn mì thế? — Mình đói rồi, bữa trưa mình chẳng ăn gì mấy." }
+      ],
+      "timeLabel": "03:47"
+    },
+    {
+      "t": "Câu điều kiện giả thiết「如果……，(就)……」",
+      "structure": "如果 + [Điều kiện]，(Subj.) + 就 + [Kết quả]",
+      "useVi": "Diễn đạt giả thiết \"nếu... thì...\"; phó từ「就」đặt trước động từ vế kết quả (sau chủ ngữ vế 2 nếu có).",
+      "examples": [
+        { "zh": "如果有很多时间，你就去哪儿旅游？", "p": "Rúguǒ yǒu hěn duō shíjiān, nǐ jiù qù nǎr lǚyóu?", "en": "If you have a lot of time, where will you travel?", "vi": "Nếu có nhiều thời gian thì bạn sẽ đi du lịch ở đâu?" },
+        { "zh": "如果你想参加这个会议，就告诉我。", "p": "Rúguǒ nǐ xiǎng cānjiā zhège huìyì, jiù gàosu wǒ.", "en": "If you want to attend this meeting, just let me know.", "vi": "Nếu bạn muốn tham gia cuộc họp này thì hãy nói cho tôi biết." }
+      ],
+      "timeLabel": "04:20"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Chưa có dự định gì",
+      "timeLabel": "02:28",
+      "lines": [
+        { "speaker": "A", "zh": "这个周末你打算去哪儿？", "p": "Zhège zhōumò nǐ dǎsuàn qù nǎr?", "en": "Where do you plan to go this weekend?", "vi": "Cuối tuần này bạn dự định đi đâu?" },
+        { "speaker": "B", "zh": "我还没什么打算，你呢？", "p": "Wǒ hái méi shénme dǎsuàn, nǐ ne?", "en": "I don't have any plans yet, how about you?", "vi": "Mình vẫn chưa có dự định gì, còn bạn?" },
+        { "speaker": "A", "zh": "我周六打算跟爷爷一起去爬山，周日必须参加一个会议。", "p": "Wǒ zhōuliù dǎsuàn gēn yéye yìqǐ qù páshān, zhōurì bìxū cānjiā yí gè huìyì.", "en": "On Saturday I plan to go mountain climbing with my grandpa, and on Sunday I have to attend a meeting.", "vi": "Thứ Bảy mình dự định đi leo núi cùng ông nội, Chủ Nhật phải tham gia một cuộc họp." },
+        { "speaker": "B", "zh": "周六会刮大风，你们要小心。", "p": "Zhōuliù huì guā dàfēng, nǐmen yào xiǎoxīn.", "en": "It will be very windy on Saturday; you guys should be careful.", "vi": "Thứ Bảy sẽ có gió lớn, mọi người phải cẩn thận đấy." },
+        { "speaker": "A", "zh": "如果周六刮大风，我们就不去了。", "p": "Rúguǒ zhōuliù guā dàfēng, wǒmen jiù bú qù le.", "en": "If it's very windy on Saturday, we won't go.", "vi": "Nếu thứ Bảy có gió lớn thì chúng mình sẽ không đi nữa." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「必须」(bắt buộc) — 这个会议我必须参加吗？是的，我们都必须参加。; 「小心」(cẩn thận) — 这个照相机很贵，照相的时候要小心。/ 小心！前面有车。",
+    "Exercise (05:39): 1. 我还没什么(c. 打算) | 2. 周六你打算和谁一起去爬山？→ b. 我爷爷 | 3. 你如果累了，就休息一下 → a. 我不累。"
+  ]
+}

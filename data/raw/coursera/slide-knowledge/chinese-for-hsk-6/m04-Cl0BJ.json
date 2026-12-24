@@ -1,0 +1,45 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 4,
+  "moduleTitle": "汉语知识与技能  四 写作篇（一）",
+  "itemId": "Cl0BJ",
+  "lessonTitle": "第19课 文章的结构 (5 kiểu kết cấu văn tự sự & 3 thành phần: Phân đoạn · Chuyển tiếp · Mở–Kết)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/Cl0BJ/zhi-shi-yu-ji-neng-di-19ke",
+  "durationSec": 878,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "骨架", "p": "gǔjià", "mEn": "n. skeleton; framework (结构是文章的骨架)", "mVi": "bộ khung, khung xương bài viết" },
+    { "w": "有条不紊", "p": "yǒutiáo bùwěn", "mEn": "idiom. methodical; orderly; systematic", "mVi": "ngăn nắp, đâu ra đấy" },
+    { "w": "纵横交错", "p": "zònghéng jiāocuò", "mEn": "idiom. crisscrossed; interwoven (of time and space)", "mVi": "đan xen ngang dọc" },
+    { "w": "段落", "p": "duànluò", "mEn": "n. paragraph (自然段: thụt đầu dòng 2 ô)", "mVi": "đoạn văn tự nhiên" },
+    { "w": "层次", "p": "céngcì", "mEn": "n. layer; structural division; level of meaning", "mVi": "tầng ý, phần bố cục lớn hơn đoạn" },
+    { "w": "过渡", "p": "guòdù", "mEn": "v./n. transition; to bridge between paragraphs", "mVi": "chuyển tiếp, bắc cầu giữa các đoạn" },
+    { "w": "照应", "p": "zhàoyìng", "mEn": "v. to correspond; to echo (首尾照应 / 文中照应)", "mVi": "hô ứng, tương ứng đầu-cuối hoặc giữa bài" },
+    { "w": "开门见山", "p": "kāimén jiànshān", "mEn": "idiom. come straight to the point", "mVi": "mở cửa thấy núi, vào thẳng vấn đề" },
+    { "w": "渲染", "p": "xuànrǎn", "mEn": "v. to set the mood/atmosphere; to play up", "mVi": "tô đậm, dựng bầu không khí" },
+    { "w": "委婉", "p": "wěiwǎn", "mEn": "adj. tactful; euphemistic; subtle", "mVi": "uyển chuyển, hàm súc, nhẹ nhàng" },
+    { "w": "发人深思", "p": "fārén shēnsī", "mEn": "idiom. thought-provoking; food for deep thought", "mVi": "khiến người đọc suy ngẫm sâu sắc" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "5 kiểu Kết cấu văn tự sự (记叙文结构) & 3 thành phần cấu trúc (段落层次 · 过渡照应 · 开头结尾)",
+      "structure": "5 kiểu kết cấu: ① 时间顺序 (trình tự thời gian — phổ biến nhất ở Q101) · ② 空间位置 (điểm nhìn cố định / tuyến di chuyển) · ③ 时空结合 · ④ 思想感情变化 (diễn biến tâm lý) · ⑤ 并列组合 | 3 thành phần: ① 段落与层次 (thụt 2 ô, nguyên tắc 单一性 & 完整性) · ② 过渡 (liên từ 但是/其实/不仅如此/总而言之, câu chuyển, đoạn ngắn) & 照应 (首尾照应) · ③ 开头 (6 cách) & 结尾 (5 cách)",
+      "useVi": "Ví bài văn như một cơ thể: Chủ đề = linh hồn (灵魂), Nội dung = máu thịt (血肉), Kết cấu = khung xương (骨架). Khi đọc 10 phút bài gốc ~1.000 chữ ở Q101, nhận diện ngay kết cấu gốc (đa số theo trình tự thời gian hoặc diễn biến tâm lý) để giữ nguyên xương sống khi tóm tắt 400 chữ, chia đoạn mạch lạc (mỗi đoạn thụt 2 ô, 1 ý chính) và dùng từ chuyển tiếp (但是/其实/不仅如此/总而言之).",
+      "timeLabel": "02:06",
+      "examples": [
+        {
+          "zh": "【过渡常用连接词】但是 · 其实 · 不仅如此 · 而且 · 总而言之 (đặt đầu đoạn để nối mạch tự nhiên)",
+          "p": "Dànshì · qíshí · bùjǐn rúcǐ · érqiě · zǒng'éryánzhī",
+          "en": "Transitional connectors placed at paragraph openings to keep the summary cohesive.",
+          "vi": "Các từ chuyển tiếp đầu đoạn giúp nối mạch giữa các phần trong bài tóm tắt 400 chữ."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "6 cách mở bài tự sự (slide 11:41–12:30): ① 开门见山直接点题 · ② 首段设问 · ③ 阐明写作动机 · ④ 渲染气氛 · ⑤ 引用名言警句 · ⑥ 制造悬念.",
+    "5 cách kết bài tự sự (slide 12:54–13:41): ① 顺势点明结局 · ② 总结全文揭示主题 (首尾照应) · ③ 委婉含蓄点题 · ④ 乐观幽默收尾 · ⑤ 哲理启迪发人深思."
+  ]
+}

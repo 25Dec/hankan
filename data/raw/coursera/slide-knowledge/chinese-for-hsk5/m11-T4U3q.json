@@ -1,0 +1,50 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 11,
+  "moduleTitle": "考试指导·三 阅读考试指导&写作考试指导篇",
+  "itemId": "T4U3q",
+  "lessonTitle": "考试指导第12课 阅读三·答题技巧 (Đọc P3 Q71–90: Quy trình đọc nhanh, đánh dấu & đoán từ khó)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/T4U3q/kao-shi-zhi-dao-di-12ke",
+  "durationSec": 669,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "发表", "p": "fābiǎo", "mEn": "v. to publish; to issue (works/articles)", "mVi": "đăng tải, công bố (诗没有发表)" },
+    { "w": "欣赏", "p": "xīnshǎng", "mEn": "v. to appreciate; to admire", "mVi": "thưởng thức, tán thưởng (无人欣赏)" },
+    { "w": "为此", "p": "wèicǐ", "mEn": "phr. for this reason; because of this", "mVi": "vì điều này (为此诗人很苦恼)" },
+    { "w": "智者", "p": "zhìzhě", "mEn": "n. wise person; sage", "mVi": "bậc hiền triết, người thông thái" },
+    { "w": "茂盛", "p": "màoshèng", "mEn": "adj. lush; luxuriant (of plants)", "mVi": "sum suê, tươi tốt (一株茂盛的植物)" },
+    { "w": "引人注目", "p": "yǐnrén zhùmù", "mEn": "idiom. eye-catching; conspicuous", "mVi": "thu hút sự chú ý" },
+    { "w": "赞赏", "p": "zànshǎng", "mEn": "v./n. to admire; to praise; appreciation", "mVi": "tán dương, khen ngợi" },
+    { "w": "依然", "p": "yīrán", "mEn": "adv. still; as before", "mVi": "vẫn cứ, vẫn như cũ (依然开放)" },
+    { "w": "仿佛", "p": "fǎngfú", "mEn": "adv./v. as if; seemingly", "mVi": "dường như, tựa như" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc hiểu Phần 3: Chiến thuật 3 bước cho Tìm chi tiết · Đoán từ khó · Tổng kết chủ đề",
+      "structure": "① 查找细节: Đọc câu hỏi trước (chưa cần đọc A/B/C/D), nhớ từ khóa (苦恼 / 夜来香) → Đọc lướt theo trình tự bài & gạch dấu đoạn khớp → Đối chiếu đáp án | ② 猜测难词: Hiểu ngữ cảnh trước-sau + thay thử A/B/C/D vào chỗ trống | ③ 总结主题: Quét đầu/cuối bài & câu sau từ đánh dấu '其实'",
+      "useVi": "Thứ tự 4 câu hỏi Đọc P3 thường trùng với trình tự xuất hiện trong bài (chi tiết ở trước, chủ đề ở cuối). Khi đoán từ vượt cấp ('取悦自己'), đọc câu giải thích ngay sau ('只是为了让自己快乐' → B 让自己开心). Khi tìm chủ đề truyện ngụ ngôn, đoạn cuối sau từ '其实' ('其实，人不是活给别人看的，而是应为自己而活') luôn chứa đạo lý cốt lõi.",
+      "timeLabel": "01:36",
+      "examples": [
+        {
+          "zh": "【查找细节 Q79 & Q80】他还有相当一部分诗没有发表，也无人欣赏。为此诗人很苦恼。(→ Q79 C 很多诗没人欣赏) | 这夜来香只在夜晚开放，夜晚开花，并无人注意…… (→ Q80 A 夜晚开花)",
+          "p": "Wèicǐ shīrén hěn kǔnǎo (Q79-C); Yèláixiāng zhǐ zài yèwǎn kāifàng, yèwǎn kāihuā (Q80-A).",
+          "en": "Mark '为此' (reason before it → Q79 C) and '夜晚开花' (direct match → Q80 A).",
+          "vi": "Gạch chân '为此' để tìm nguyên nhân phía trước (Q79-C) và đối chiếu trực tiếp đoạn '夜来香' (Q80-A)."
+        },
+        {
+          "zh": "【猜测难词 Q81 & 总结主题 Q82】它开花只是为了【取悦自己】……它只是为了让自己快乐。(→ Q81 B 让自己开心) | 其实，人不是活给别人看的，而是应为自己而活。(→ Q82 C 夜来香的快乐)",
+          "p": "Qǔyuè zìjǐ = ràng zìjǐ kuàilè (Q81-B); Qíshí, rén bùshì huó gěi biérén kàn de, érshì yīng wèi zìjǐ ér huó (Q82-C).",
+          "en": "Context paraphrases '取悦自己' as '让自己快乐' (Q81 B); '其实' signals the moral at the end (Q82 C).",
+          "vi": "Câu sau tự giải thích '取悦自己' = '让自己快乐' (Q81-B); câu cuối sau '其实' chốt chủ đề sống cho chính mình (Q82-C)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Thứ tự câu hỏi (slide 01:36–01:53): Phần lớn câu hỏi chi tiết đi theo đúng trình tự đoạn 1 → đoạn 2 → đoạn 3; chưa cần đọc A/B/C/D trước khi quét từ khóa nếu câu hỏi là dạng '为什么'.",
+    "Với câu hỏi '关于X，可以知道什么？' (Q80), phải đối chiếu từng phương án A/B/C/D với đoạn đã đánh dấu để loại chi tiết không được nhắc tới (香料 / 结果 / 野外).",
+    "Văn bản mẫu trọn bộ 323 chữ (slide 03:05–05:11): Truyện thi sĩ & bậc hiền triết bàn về hoa 夜来香 (dạ lý hương)."
+  ]
+}

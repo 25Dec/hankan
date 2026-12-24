@@ -1,0 +1,84 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 4,
+  "moduleTitle": "汉语知识与技能·四 写作篇（一）",
+  "itemId": "mQO2b",
+  "lessonTitle": "第20课 标点符号 (Viết — 12 dấu câu tiếng Hán & quy tắc trình bày trên giấy ô ly稿纸)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/mQO2b/zhi-shi-yu-ji-neng-di-20ke",
+  "durationSec": 592,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "标点符号", "p": "biāodiǎn fúhào", "mEn": "n. punctuation mark", "mVi": "dấu câu" },
+    { "w": "逗号", "p": "dòuhào", "mEn": "n. comma (，)", "mVi": "dấu phẩy" },
+    { "w": "句号", "p": "jùhào", "mEn": "n. period / full stop (。)", "mVi": "dấu chấm" },
+    { "w": "顿号", "p": "dùnhào", "mEn": "n. enumeration comma (、)", "mVi": "dấu phẩy liệt kê (dấu ngắt nhịp)" },
+    { "w": "分号", "p": "fēnhào", "mEn": "n. semicolon (；)", "mVi": "dấu chấm phẩy" },
+    { "w": "冒号", "p": "màohào", "mEn": "n. colon (：)", "mVi": "dấu hai chấm" },
+    { "w": "引号", "p": "yǐnhào", "mEn": "n. quotation marks (“ ”)", "mVi": "dấu ngoặc kép" },
+    { "w": "省略号", "p": "shěnglüèhào", "mEn": "n. ellipsis (……)", "mVi": "dấu ba chấm (6 chấm, chiếm 2 ô)" },
+    { "w": "书名号", "p": "shūmínghào", "mEn": "n. title marks (《 》)", "mVi": "dấu tên sách/tác phẩm" },
+    { "w": "破折号", "p": "pòzhéhào", "mEn": "n. dash (——)", "mVi": "dấu gạch ngang giải thích (chiếm 2 ô)" },
+    { "w": "括号", "p": "kuòhào", "mEn": "n. parentheses (（ ）)", "mVi": "dấu ngoặc đơn" },
+    { "w": "稿纸", "p": "gǎozhǐ", "mEn": "n. squared writing paper", "mVi": "giấy ô ly viết bài thi" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "12 dấu câu tiếng Hán & phân biệt 顿号 (、) vs 逗号 (，) vs 分号 (；) vs 破折号 (——)",
+      "structure": "① 逗号， ② 句号。 ③ 顿号、(nối từ đẳng lập) ④ 分号；(nối phân câu đẳng lập) ⑤ 问号？ ⑥ 感叹号！ ⑦ 冒号： ⑧ 引号“” ⑨ 省略号…… ⑩ 书名号《》 ⑪ 破折号—— ⑫ 括号（）",
+      "useVi": "Dấu câu thay đổi trực tiếp nghĩa và ngữ khí câu (苹果在哪儿？ vs “苹果”在哪儿？; 你快来。 vs 你快来！). Trong tiếng Hán phân biệt rất rõ: liệt kê từ ngữ ngang hàng dùng 顿号 (、), liệt kê hai vế câu song song dùng 分号 (；), tên sách/báo/phim/bài hát bắt buộc dùng 书名号 (《》), giải thích bổ sung ngay sau danh từ dùng 破折号 (——).",
+      "timeLabel": "03:47",
+      "examples": [
+        {
+          "zh": "每年的五一、十一、春节我都会回家看望爷爷、奶奶。",
+          "p": "Měinián de Wǔyī、Shíyī、Chūnjié wǒ dōu huì huíjiā kànwàng yéye、nǎinai.",
+          "en": "Every May Day, National Day, and Spring Festival I go home to visit my grandparents.",
+          "vi": "Hằng năm vào Quốc tế Lao động, Quốc khánh, Tết Nguyên đán tôi đều về thăm ông bà. (顿号 nối từ đẳng lập)"
+        },
+        {
+          "zh": "六月的天气阴晴不定，下雨的时候，潮湿凉快；等太阳一出来，又变得干燥炎热了。",
+          "p": "Liùyuè de tiānqì yīnqíng búdìng, xiàyǔ de shíhou, cháoshī liángkuai; děng tàiyáng yì chūlái, yòu biànde gānzào yánrè le.",
+          "en": "June weather is unpredictable: when it rains, it is damp and cool; once the sun comes out, it turns dry and scorching.",
+          "vi": "Thời tiết tháng Sáu nắng mưa thất thường, lúc mưa thì ẩm ướt mát mẻ; đợi mặt trời ló ra lại trở nên khô nóng. (分号 nối phân câu song song)"
+        },
+        {
+          "zh": "一个矮小而结实的日本中年人——内山老板走了过来。",
+          "p": "Yí ge ǎixiǎo ér jiēshi de Rìběn zhōngniánrén — Nèishān lǎobǎn zǒule guòlái.",
+          "en": "A short, sturdy middle-aged Japanese man—Boss Uchiyama—walked over.",
+          "vi": "Một người đàn ông Nhật Bản trung niên thấp đậm — ông chủ Uchiyama — bước tới. (破折号 giải thích)"
+        }
+      ]
+    },
+    {
+      "t": "3 quy tắc viết dấu câu trên giấy ô ly thi HSK 5 (稿纸)",
+      "structure": "① Dấu đơn (，。、？！：): mỗi dấu 1 ô, CẤM đặt ở ô đầu dòng (ghép sát ngoài ô cuối dòng trước) | ② Dấu cặp (“” （） 《》): nửa đầu mở được đặt ở ô đầu dòng nhưng CẤM ở ô cuối dòng; nửa đóng ngược lại | ③ 省略号 (……) & 破折号 (——): mỗi dấu chiếm trọn 2 ô",
+      "useVi": "Phiếu trả lời Q99–Q100 là giấy ô ly (稿纸). Viết chuẩn quy tắc ô ly giúp bài thi sạch đẹp và chuyên nghiệp (细节决定成败).",
+      "timeLabel": "08:04",
+      "examples": [
+        {
+          "zh": "老师说：“你们的作业都做完了吗？”",
+          "p": "Lǎoshī shuō: “Nǐmen de zuòyè dōu zuòwánle ma?”",
+          "en": "The teacher asked: 'Have you all finished your homework?'",
+          "vi": "Thầy nói: “Bài tập của các em đều làm xong chưa?” (冒号、引号、问号 mỗi dấu 1 ô)"
+        },
+        {
+          "zh": "你看到我那本《中国古代历史》课本了吗？",
+          "p": "Nǐ kàndào wǒ nà běn 《Zhōngguó Gǔdài Lìshǐ》 kèběn le ma?",
+          "en": "Have you seen my 'Ancient Chinese History' textbook?",
+          "vi": "Bạn có thấy quyển giáo trình 《Lịch sử cổ đại Trung Quốc》 của tôi không?"
+        },
+        {
+          "zh": "我的下一个目的地是——上海。",
+          "p": "Wǒ de xià yí ge mùdìdì shì —— Shànghǎi.",
+          "en": "My next destination is—Shanghai.",
+          "vi": "Điểm đến tiếp theo của tôi là — Thượng Hải. (破折号 chiếm 2 ô)"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Câu mở đầu bài (00:20) trích từ bài từ của Tô Thức (宋·苏轼): 明月几时有？把酒问青天。不知天上宫阙，今夕是何年。",
+    "So sánh nghĩa khi có/không dấu câu (01:07): 苹果在哪儿？ (quả táo) vs “苹果”在哪儿？ (sản phẩm/thương hiệu Apple)."
+  ]
+}

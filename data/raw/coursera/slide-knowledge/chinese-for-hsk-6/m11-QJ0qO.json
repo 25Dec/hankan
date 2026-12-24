@@ -1,0 +1,49 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 11,
+  "moduleTitle": "考试指导  三  阅读考试指导篇（二）",
+  "itemId": "QJ0qO",
+  "lessonTitle": "第12课 阅读三解题技巧 (Đọc Phần 3 — 5 kỹ thuật giải 选句填空: Quét đại ý · Trình tự thời gian · Quan hệ từ · Chỉ đại · Lặp thông tin)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/QJ0qO/kao-shi-zhi-dao-di-12ke",
+  "durationSec": 1000,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "浏览", "p": "liúlǎn", "mEn": "v. to skim; to browse (先大致浏览文章，搞清各段大意)", "mVi": "đọc lướt, lướt qua" },
+    { "w": "纠结", "p": "jiūjié", "mEn": "v./adj. to get tangled up in; to obsess over (不要纠结内容)", "mVi": "rối rắm, băn khoăn mãi" },
+    { "w": "关联词", "p": "guānliáncí", "mEn": "n. correlative conjunctions (不但…而且 / 既然…就 / 虽然…但是 / 只有…才)", "mVi": "từ nối / liên từ cặp" },
+    { "w": "指代", "p": "zhǐdài", "mEn": "v./n. to refer to; reference (注意代词的指代关系：这/那/其/他们)", "mVi": "chỉ đại, quy chiếu đại từ" },
+    { "w": "重现", "p": "chóngxiàn", "mEn": "v. to reappear; lexical recurrence (信息重现)", "mVi": "tái xuất hiện, lặp lại thông tin" },
+    { "w": "切割", "p": "qiēgē", "mEn": "v. to cut; to slice (水刀切割非金属材料)", "mVi": "cắt, xẻ" },
+    { "w": "水滴石穿", "p": "shuǐdī shíchuān", "mEn": "idiom. constant dripping wears away stone", "mVi": "nước chảy đá mòn" },
+    { "w": "迸发", "p": "bèngfā", "mEn": "v. to burst forth; to unleash (迸发出巨大的能量)", "mVi": "bùng phát, phun trào" },
+    { "w": "用武之地", "p": "yòngwǔ zhīdì", "mEn": "idiom. scope for exercising one's abilities (水刀也有用武之地)", "mVi": "đất dụng võ" },
+    { "w": "平齐", "p": "píngqí", "mEn": "adj. level with; flush with (船舷与水面齐平)", "mVi": "ngang bằng, ngang mặt" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "5 kỹ thuật chốt đáp án Đọc Phần 3 (选句填空): Lướt khung đoạn · Thời gian · Liên từ cặp · Đại từ chỉ đại · Lặp từ khóa",
+      "structure": "① 先浏览各段大意 (bỏ qua câu khuyết, nắm ý chính từng đoạn trước) · ② 注意时间次序 (truyện kể: nói có cách → kể cách 72D → dắt voi lên bờ → chất từng hòn đá lên thuyền 73A → thuyền chìm dần) · ③ 注意关联词和复句关系 (不但…而且 / 因为…所以 / 既然…就 / 虽然…但是 / 只要…就 / 越…越 / 如果…那么 / 只有…才 + 然后/只是/为了/不过/除非) · ④ 注意代词指代 (这/那/其/他们: '这是为什么呢？' trỏ hiện tượng kỳ lạ ngay trước; '这就是水刀的工作原理' chốt cuối đoạn giải thích nguyên lý) · ⑤ 信息重现 (lặp từ đồng/gần nghĩa: '制造一个巨大的秤' ↔ '制造出比大象还大的秤')",
+      "useVi": "Kết hợp 5 manh mối này giúp điền 5 chỗ trống chỉ trong 2–3 phút mà không cần dịch từng chữ: ưu tiên chốt trước các chỗ có cặp liên từ cố định (如果…那么, 虽然…但是…只有…才) và chỗ có đại từ '这' chốt đoạn hoặc nhắc lại hiện tượng, sau đó dùng trình tự thời gian và lặp từ khóa cho các chỗ còn lại.",
+      "timeLabel": "06:02",
+      "examples": [
+        {
+          "zh": "【水做成的刀：关联词 + 代词指代】73空后接“那么水刀就可以切割几乎所有材料”→ 选A(如果在水中加入细沙)；75空前“虽然众所周知”、后“它才能迸发能量”→ 选C(但是只有经过科技的武装)；72空后接“这是为什么呢？”→ 选E(用水刀切割纸张时不会弄湿纸)；71空收束原理段 → 选B(这就是水刀的工作原理)。",
+          "p": "73: rúguǒ... nàme (A); 75: suīrán... dànshì zhǐyǒu... cái (C); 72: zhè = bù huì nòngshī zhǐ (E); 71: zhè jiùshì gōngzuò yuánlǐ (B).",
+          "en": "Correlative pairs lock 73(A) and 75(C); demonstrative '这' locks 72(E) and summary 71(B).",
+          "vi": "Liên từ cặp chốt ngay 73(A) và 75(C); đại từ '这' chốt 72(E) và câu tóm nguyên lý 71(B)."
+        },
+        {
+          "zh": "【曹冲称象：时间次序 + 信息重现】71空后接“比大象还大的秤”→ 信息重现选B(制造一个巨大的秤来称)；72按时间序选D(然后他就把办法告诉了曹操)；73选A(一块儿一块儿地往船上装)。",
+          "p": "71B (jùdà de chèng ↔ bǐ dàxiàng hái dà de chèng); 72D; 73A (shíjiān cìxù).",
+          "en": "Lexical recurrence matches 'giant scale' (71B); chronological order locks 72D and 73A.",
+          "vi": "Lặp thông tin 'chiếc cân khổng lồ' chốt 71B; trình tự thời gian chốt 72D và 73A."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Lưu ý 2 nhóm liên từ trên slide (06:02): Nhóm cặp cố định (不但…而且, 因为…所以, 既然…也/就, 虽然…但是, 只要…就, 越…越) và nhóm từ đơn báo hiệu quan hệ câu (然后, 只是, 还是, 为了, 不过, 除非)."
+  ]
+}

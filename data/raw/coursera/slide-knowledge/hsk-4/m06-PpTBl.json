@@ -1,0 +1,156 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 6,
+  "moduleTitle": "第六周 教育与成功 (WEEK 6 EDUCATION AND SUCCESS)",
+  "itemId": "PpTBl",
+  "lessonTitle": "第5课 变化和计划 (Lesson 5 The chanɡe and plan)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/PpTBl/bian-hua-he-ji-hua-bianhua-he-jihua",
+  "durationSec": 438,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "普通话", "p": "pǔtōnghuà", "mEn": "n. Mandarin Chinese", "mVi": "tiếng phổ thông Trung Quốc" },
+    { "w": "拒绝", "p": "jùjué", "mEn": "v. to refuse; reject", "mVi": "từ chối" },
+    { "w": "优秀", "p": "yōuxiù", "mEn": "adj. excellent; outstanding", "mVi": "ưu tú, xuất sắc" },
+    { "w": "记者", "p": "jìzhě", "mEn": "n. journalist; reporter", "mVi": "nhà báo, phóng viên" },
+    { "w": "只好", "p": "zhǐhǎo", "mEn": "adv. have to; have no choice but to", "mVi": "đành phải, chỉ còn cách" },
+    { "w": "语法", "p": "yǔfǎ", "mEn": "n. grammar", "mVi": "ngữ pháp" },
+    { "w": "签证", "p": "qiānzhèng", "mEn": "n. visa", "mVi": "thị thực, visa" },
+    { "w": "误会", "p": "wùhuì", "mEn": "n./v. misunderstanding; misunderstand", "mVi": "hiểu nhầm, sự hiểu lầm" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "为……担心 (lo lắng cho ai/việc gì)",
+      "structure": "S + (很)为 + Đối tượng + 担心",
+      "useVi": "Giới từ 为 giới thiệu đối tượng khiến chủ ngữ bận tâm lo lắng ('lo lắng cho…').",
+      "timeLabel": "01:55",
+      "examples": [
+        {
+          "zh": "我当时很为他担心。",
+          "p": "Wǒ dāngshí hěn wèi tā dānxīn.",
+          "en": "At that time I was very worried about him.",
+          "vi": "Lúc đó tôi rất lo lắng cho cháu."
+        }
+      ]
+    },
+    {
+      "t": "一……就…… (hễ… là…) & 成了 (trở thành)",
+      "structure": "S + 一 + V1 + 就 + V2/Adj | S + 成了 + Danh từ",
+      "useVi": "一……就…… biểu thị hai hành động/trạng thái nối tiếp tức thì; 成了 chỉ sự biến đổi sang thân phận/kết quả mới.",
+      "timeLabel": "00:51",
+      "examples": [
+        {
+          "zh": "儿子小时候普通话说得不好，而且一说话就脸红，总是拒绝和别人交流。",
+          "p": "Érzi xiǎoshíhou pǔtōnghuà shuō de bù hǎo, érqiě yì shuōhuà jiù liǎnhóng, zǒngshì jùjué hé biérén jiāoliú.",
+          "en": "When my son was young, he didn't speak Mandarin well and blushed as soon as he spoke, always refusing to communicate with others.",
+          "vi": "Con trai hồi nhỏ nói tiếng phổ thông không tốt, hơn nữa hễ mở miệng là đỏ mặt, luôn từ chối giao tiếp với người khác."
+        },
+        {
+          "zh": "可没想到，大学毕业后他成了一名优秀的记者，真让人吃惊。",
+          "p": "Kě méi xiǎngdào, dàxué bìyè hòu tā chéngle yì míng yōuxiù de jìzhě, zhēn ràng rén chījīng.",
+          "en": "Unexpectedly, after graduating from university he became an excellent journalist, which was truly surprising.",
+          "vi": "Nhưng không ngờ sau khi tốt nghiệp đại học nó lại trở thành một phóng viên xuất sắc, thật đáng kinh ngạc."
+        }
+      ]
+    },
+    {
+      "t": "只好 (đành phải) & 误会 (hiểu nhầm)",
+      "structure": "S + 只好 + V | 你误会了",
+      "useVi": "Phó từ 只好 diễn đạt lựa chọn bất đắc dĩ khi không còn phương án tốt hơn ('đành vậy thôi / đành phải').",
+      "timeLabel": "03:48",
+      "examples": [
+        {
+          "zh": "只好这样了，这些语法知识太难了。",
+          "p": "Zhǐhǎo zhèyàng le, zhèxiē yǔfǎ zhīshi tài nán le.",
+          "en": "I guess I have to do so; this grammar knowledge is too difficult.",
+          "vi": "Đành vậy thôi, kiến thức ngữ pháp này khó quá."
+        },
+        {
+          "zh": "你误会了，我是去旅游。",
+          "p": "Nǐ wùhuì le, wǒ shì qù lǚyóu.",
+          "en": "You misunderstood; I'm going for a trip.",
+          "vi": "Cậu hiểu nhầm rồi, mình đi du lịch thôi."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 (Reading · H41001-73)",
+      "timeLabel": "00:51",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "儿子小时候普通话说得不好，而且一说话就脸红，总是拒绝和别人交流，我当时很为他担心。可没想到，大学毕业后他成了一名优秀的记者，真让人吃惊。",
+          "p": "Érzi xiǎoshíhou pǔtōnghuà shuō de bù hǎo, érqiě yì shuōhuà jiù liǎnhóng, zǒngshì jùjué hé biérén jiāoliú, wǒ dāngshí hěn wèi tā dānxīn. Kě méi xiǎngdào, dàxué bìyè hòu tā chéngle yì míng yōuxiù de jìzhě, zhēn ràng rén chījīng.",
+          "vi": "Hồi nhỏ con trai tôi nói tiếng phổ thông chưa tốt, lại hễ nói là đỏ mặt, luôn từ chối giao tiếp khiến tôi lúc đó rất lo. Không ngờ tốt nghiệp đại học xong nó lại trở thành một phóng viên xuất sắc, thật đáng kinh ngạc."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 1 (Listening 1)",
+      "timeLabel": "03:48",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "复习得怎么样了？",
+          "p": "Fùxí de zěnmeyàng le?",
+          "vi": "Ôn tập đến đâu rồi?"
+        },
+        {
+          "speaker": "女",
+          "zh": "材料这么厚，我估计看不完了。",
+          "p": "Cáiliào zhème hòu, wǒ gūjì kànbuwán le.",
+          "vi": "Tài liệu dày thế này mình ước chừng không xem hết nổi."
+        },
+        {
+          "speaker": "男",
+          "zh": "来得及，复习要注意方法，要复习重点内容。",
+          "p": "Láidejí, fùxí yào zhùyì fāngfǎ, yào fùxí zhòngdiǎn nèiróng.",
+          "vi": "Vẫn kịp mà, ôn thi phải chú ý phương pháp, cần ôn phần trọng điểm."
+        },
+        {
+          "speaker": "女",
+          "zh": "只好这样了，这些语法知识太难了。",
+          "p": "Zhǐhǎo zhèyàng le, zhèxiē yǔfǎ zhīshi tài nán le.",
+          "vi": "Đành vậy thôi, mấy kiến thức ngữ pháp này khó quá."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 2 (Listening 2)",
+      "timeLabel": "05:39",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "好久不见，最近在忙什么呢？",
+          "p": "Hǎojiǔ bújiàn, zuìjìn zài máng shénme ne?",
+          "vi": "Lâu rồi không gặp, dạo này bận gì thế?"
+        },
+        {
+          "speaker": "男",
+          "zh": "我在办签证，准备出国。",
+          "p": "Wǒ zài bàn qiānzhèng, zhǔnbèi chūguó.",
+          "vi": "Mình đang làm visa, chuẩn bị ra nước ngoài."
+        },
+        {
+          "speaker": "女",
+          "zh": "你的生意不是做得很顺利吗？怎么突然想出国留学了？",
+          "p": "Nǐ de shēngyi búshì zuò de hěn shùnlì ma? Zěnme tūrán xiǎng chūguó liúxué le?",
+          "vi": "Việc kinh doanh của cậu chẳng phải đang rất thuận lợi sao? Sao tự dưng lại định đi du học?"
+        },
+        {
+          "speaker": "男",
+          "zh": "你误会了，我是去旅游。",
+          "p": "Nǐ wùhuì le, wǒ shì qù lǚyóu.",
+          "vi": "Cậu hiểu nhầm rồi, mình đi du lịch thôi."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Nghe hiểu 1 (04:20): 男的认为应该怎么复习？→ B. 复习重点 (Ôn phần trọng điểm).",
+    "Câu hỏi Nghe hiểu 2 (06:11): 男的为什么要出国？→ B. 去旅游 (Đi du lịch).",
+    "Hoàn thành Phần I khóa Chinese for HSK 4 (Tuần 1–6, 30 bài giảng cốt lõi; slide 06:43: 祝贺! Congratulations!)."
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 2,
+  "moduleTitle": "第2周  工作与经济 (WEEK 2 JOB AND ECONOMICS)",
+  "itemId": "3yoGP",
+  "lessonTitle": "第2课 机会是相同的 (Lesson 2 The opportunities are the same )",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/3yoGP/ji-hui-shi-xiang-tong-de-jihui-shi-xiangtong-de",
+  "durationSec": 557,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "竞争", "p": "jìngzhēng", "mEn": "n./v. compete; competition", "mVi": "cạnh tranh" },
+    { "w": "压力", "p": "yālì", "mEn": "n. pressure", "mVi": "áp lực" },
+    { "w": "相同", "p": "xiāngtóng", "mEn": "adj. same; equal", "mVi": "giống nhau, tương đồng" },
+    { "w": "顾客", "p": "gùkè", "mEn": "n. customer", "mVi": "khách hàng" },
+    { "w": "符合", "p": "fúhé", "mEn": "v. accord with; meet (requirements)", "mVi": "phù hợp với, đáp ứng" },
+    { "w": "计划", "p": "jìhuà", "mEn": "n./v. plan", "mVi": "kế hoạch; lên kế hoạch" },
+    { "w": "专门", "p": "zhuānmén", "mEn": "adv. specialized; specially", "mVi": "chuyên, chuyên môn" },
+    { "w": "材料", "p": "cáiliào", "mEn": "n. material", "mVi": "chất liệu, vật liệu" },
+    { "w": "不仅", "p": "bùjǐn", "mEn": "conj. not only", "mVi": "không những, không chỉ" },
+    { "w": "陪", "p": "péi", "mEn": "v. to accompany", "mVi": "đi cùng, bầu bạn" },
+    { "w": "袜子", "p": "wàzi", "mEn": "n. socks", "mVi": "tất, vớ" },
+    { "w": "吃惊", "p": "chījīng", "mEn": "adj. be shocked; surprised", "mVi": "kinh ngạc, sửng sốt" },
+    { "w": "竟然", "p": "jìngrán", "mEn": "adv. unexpectedly; to one's surprise", "mVi": "vậy mà lại, không ngờ lại" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "符合 (phù hợp với / đáp ứng tiêu chuẩn)",
+      "structure": "S + 符合 + 要求 / 条件 / 需要 / 标准",
+      "useVi": "Động từ biểu thị sự trùng khớp hoặc đáp ứng đúng một yêu cầu, điều kiện, quy định hay nhu cầu nào đó.",
+      "timeLabel": "01:24",
+      "examples": [
+        {
+          "zh": "我想我的背景符合这份工作的要求。",
+          "p": "Wǒ xiǎng wǒ de bèijǐng fúhé zhè fèn gōngzuò de yāoqiú.",
+          "en": "I think my background meets the requirement of this position.",
+          "vi": "Tôi nghĩ nền tảng của tôi đáp ứng yêu cầu của công việc này."
+        },
+        {
+          "zh": "做一个符合市场发展需要的计划非常重要。",
+          "p": "Zuò yí ge fúhé shìchǎng fāzhǎn xūyào de jìhuà fēicháng zhòngyào.",
+          "en": "It is very important to make a plan meeting the needs of market development.",
+          "vi": "Lập một kế hoạch phù hợp với nhu cầu phát triển của thị trường là vô cùng quan trọng."
+        }
+      ]
+    },
+    {
+      "t": "不仅 A，而且/还 B (không những A mà còn B)",
+      "structure": "S + 不仅 + A，而且 / 还 + B",
+      "useVi": "Cặp liên từ biểu thị quan hệ tăng tiến: vế sau bổ sung thêm một ý ở mức cao hơn hoặc rộng hơn vế trước.",
+      "timeLabel": "03:32",
+      "examples": [
+        {
+          "zh": "他们不仅是我们的老师，而且还是我们的朋友。",
+          "p": "Tāmen bùjǐn shì wǒmen de lǎoshī, érqiě hái shì wǒmen de péngyou.",
+          "en": "They are not only our teachers but also our friends.",
+          "vi": "Họ không những là thầy cô của chúng tôi mà còn là bạn của chúng tôi."
+        },
+        {
+          "zh": "买来不仅可以自己用，还可以当礼物送给别人。",
+          "p": "Mǎi lái bùjǐn kěyǐ zìjǐ yòng, hái kěyǐ dāng lǐwù sòng gěi biérén.",
+          "en": "You can buy them for self-use and also as gifts for others.",
+          "vi": "Mua về không chỉ có thể tự dùng mà còn có thể làm quà tặng người khác."
+        }
+      ]
+    },
+    {
+      "t": "竟然 (vậy mà lại / không ngờ lại)",
+      "structure": "S + 竟然 + V/Adj",
+      "useVi": "Phó từ đặt trước vị ngữ biểu thị kết quả xảy ra hoàn toàn ngoài dự đoán, gây bất ngờ hoặc ngạc nhiên.",
+      "timeLabel": "07:00",
+      "examples": [
+        {
+          "zh": "回家以后，我吃惊地发现，竟然没有买袜子。",
+          "p": "Huíjiā yǐhòu, wǒ chījīng de fāxiàn, jìngrán méiyǒu mǎi wàzi.",
+          "en": "After returning home, I was surprised to find that she didn't even buy socks.",
+          "vi": "Sau khi về nhà, tôi kinh ngạc phát hiện ra vậy mà lại không mua tất."
+        },
+        {
+          "zh": "我不敢相信！他竟然把他的密码告诉了别人。",
+          "p": "Wǒ bù gǎn xiāngxìn! Tā jìngrán bǎ tā de mìmǎ gàosule biérén.",
+          "en": "I can't believe it! He unexpectedly told others his password!",
+          "vi": "Tôi không dám tin! Anh ấy vậy mà lại nói mật khẩu của mình cho người khác!"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41001-74)",
+      "timeLabel": "01:55",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "做生意时会遇到竞争带来的压力，但是大家的机会也是相同的。清楚地了解市场和顾客的需要，做一个符合市场发展需要的计划非常重要。",
+          "p": "Zuò shēngyi shí huì yùdào jìngzhēng dàilái de yālì, dànshì dàjiā de jīhuì yě shì xiāngtóng de. Qīngchu de liǎojiě shìchǎng hé gùkè de xūyào, zuò yí ge fúhé shìchǎng fāzhǎn xūyào de jìhuà fēicháng zhòngyào.",
+          "vi": "Khi kinh doanh sẽ gặp phải áp lực do cạnh tranh mang lại, nhưng cơ hội của mọi người cũng như nhau. Hiểu rõ nhu cầu của thị trường và khách hàng, lập một kế hoạch phù hợp với nhu cầu phát triển của thị trường là rất quan trọng."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41003-68)",
+      "timeLabel": "04:04",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "这个公司专门制造各种各样的筷子。他们的筷子用不同的材料做成，颜色也都不一样，质量很好。买来不仅可以自己用，还可以当礼物送给别人，顾客们都很喜欢。",
+          "p": "Zhège gōngsī zhuānmén zhìzào gè zhǒng gè yàng de kuàizi. Tāmen de kuàizi yòng bùtóng de cáiliào zuòchéng, yánsè yě dōu bù yíyàng, zhìliàng hěn hǎo. Mǎi lái bùjǐn kěyǐ zìjǐ yòng, hái kěyǐ dāng lǐwù sòng gěi biérén, gùkèmen dōu hěn xǐhuan.",
+          "vi": "Công ty này chuyên sản xuất đủ loại đũa. Đũa của họ làm từ các chất liệu khác nhau, màu sắc cũng đa dạng, chất lượng rất tốt. Mua về không chỉ tự dùng được mà còn có thể làm quà tặng, khách hàng đều rất thích."
+        }
+      ]
+    },
+    {
+      "title": "听力短文 (Listening · H41001-42)",
+      "timeLabel": "07:16",
+      "lines": [
+        {
+          "speaker": "听力",
+          "zh": "昨天，妻子让我陪她去买一双袜子。进了商店，她先去看帽子，觉得有个帽子很可爱，就买了一个。然后她又买了一条裤子、一件衬衫，把她身上带的钱全花完后我们就回家了。回家以后，我吃惊地发现，竟然没有买袜子。",
+          "p": "Zuótiān, qīzi ràng wǒ péi tā qù mǎi yì shuāng wàzi. Jìnle shāngdiàn, tā xiān qù kàn màozi, juéde yǒu ge màozi hěn kě'ài, jiù mǎile yí ge. Ránhòu tā yòu mǎile yì tiáo kùzi, yí jiàn chènshān, bǎ tā shēnshang dài de qián quán huāwán hòu wǒmen jiù huíjiā le. Huíjiā yǐhòu, wǒ chījīng de fāxiàn, jìngrán méiyǒu mǎi wàzi.",
+          "vi": "Hôm qua vợ bảo tôi đi cùng cô ấy mua một đôi tất. Vào cửa hàng, cô ấy xem mũ trước, thấy có chiếc mũ rất dễ thương liền mua một cái. Sau đó cô ấy lại mua một chiếc quần, một chiếc áo sơ mi, tiêu hết sạch tiền mang theo người rồi hai vợ chồng về nhà. Về đến nhà tôi kinh ngạc phát hiện ra vậy mà lại chưa mua tất."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (02:59): 做生意需要重视什么？→ D. 了解市场需求 (Hiểu rõ nhu cầu thị trường).",
+    "Câu hỏi Đọc hiểu 2 (05:23): 这个公司制造的筷子：→ C. 质量不错 (Chất lượng khá tốt).",
+    "Câu hỏi Nghe hiểu (08:03): 他们计划买什么？→ A. 袜子 (Tất/vớ)."
+  ]
+}

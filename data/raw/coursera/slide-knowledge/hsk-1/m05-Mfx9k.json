@@ -1,0 +1,63 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 5,
+  "moduleTitle": "Shopping and food",
+  "itemId": "Mfx9k",
+  "lessonTitle": "Lesson 1 去商店 Qù shānɡdiàn Going to a shop",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/Mfx9k/lecture",
+  "durationSec": 401,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "商店", "p": "shāngdiàn", "mEn": "shop, store", "mVi": "cửa hàng, cửa tiệm" },
+    { "w": "买", "p": "mǎi", "mEn": "to buy", "mVi": "mua" },
+    { "w": "东西", "p": "dōngxi", "mEn": "thing, stuff", "mVi": "đồ đạc, thứ" },
+    { "w": "一些", "p": "yìxiē", "mEn": "some", "mVi": "một ít, một vài" },
+    { "w": "水果", "p": "shuǐguǒ", "mEn": "fruit", "mVi": "hoa quả, trái cây" },
+    { "w": "见", "p": "jiàn", "mEn": "see, meet", "mVi": "gặp, gặp mặt" },
+    { "w": "睡觉", "p": "shuìjiào", "mEn": "to sleep", "mVi": "ngủ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Ôn tập hệ thống động từ năng nguyện「想」: Subj. + 想 (xiǎng) + Verb + Obj.",
+      "structure": "Subj. + 想 (xiǎng) + Verb + Obj.",
+      "useVi": "Diễn tả ý muốn hoặc dự định làm việc gì; có thể kết hợp với trạng ngữ thời gian và địa điểm (想在医院工作吗 / 想买一些水果).",
+      "examples": [
+        { "zh": "你们今天想看电影吗？", "p": "Nǐmen jīntiān xiǎng kàn diànyǐng ma?", "en": "Would you like to watch a movie today?", "vi": "Hôm nay các bạn muốn xem phim không?" },
+        { "zh": "我也想去。", "p": "Wǒ yě xiǎng qù.", "en": "I want to go too.", "vi": "Tôi cũng muốn đi." },
+        { "zh": "你想在医院工作吗？", "p": "Nǐ xiǎng zài yīyuàn gōngzuò ma?", "en": "Do you want to work in a hospital?", "vi": "Bạn muốn làm ở bệnh viện không?" },
+        { "zh": "你想做什么？", "p": "Nǐ xiǎng zuò shénme?", "en": "What do you want to do?", "vi": "Bạn muốn làm gì?" },
+        { "zh": "我想吃中国菜。", "p": "Wǒ xiǎng chī Zhōngguó cài.", "en": "I want to eat Chinese food.", "vi": "Tôi muốn ăn món Trung Quốc." }
+      ],
+      "timeLabel": "05:23"
+    },
+    {
+      "t": "Câu liên động đi đâu làm gì: 去 + Địa điểm + Động từ + Tân ngữ",
+      "structure": "Subj. + 去 + Place + Verb + Obj.",
+      "useVi": "Dùng trực tiếp hai cụm động từ liên tiếp mà không cần giới từ \"để\" (我去商店买东西).",
+      "examples": [
+        { "zh": "我去商店买东西。", "p": "Wǒ qù shāngdiàn mǎi dōngxi.", "en": "I am going to the shop to buy things.", "vi": "Tôi đi cửa hàng mua đồ." },
+        { "zh": "我现在去见一个同学，我下午去买东西。", "p": "Wǒ xiànzài qù jiàn yí ge tóngxué, wǒ xiàwǔ qù mǎi dōngxi.", "en": "I am going to meet a classmate now, and go shopping this afternoon.", "vi": "Bây giờ tôi đi gặp một bạn học, chiều nay tôi đi mua đồ." }
+      ],
+      "timeLabel": "02:28"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue",
+      "timeLabel": "02:28",
+      "lines": [
+        { "speaker": "A", "zh": "小蓓，你去哪儿？", "p": "Xiǎobèi, nǐ qù nǎr?", "en": "Xiaobei, where are you going?", "vi": "Tiểu Bội, bạn đi đâu đấy?" },
+        { "speaker": "B", "zh": "我去商店买东西。", "p": "Wǒ qù shāngdiàn mǎi dōngxi.", "en": "I am going to the shop to buy things.", "vi": "Mình đi cửa hàng mua đồ." },
+        { "speaker": "A", "zh": "你想买什么东西？", "p": "Nǐ xiǎng mǎi shénme dōngxi?", "en": "What do you want to buy?", "vi": "Bạn muốn mua đồ gì?" },
+        { "speaker": "B", "zh": "我想买一些水果。你去哪儿？", "p": "Wǒ xiǎng mǎi yìxiē shuǐguǒ. Nǐ qù nǎr?", "en": "I want to buy some fruit. Where are you going?", "vi": "Mình muốn mua ít hoa quả. Còn bạn đi đâu?" },
+        { "speaker": "A", "zh": "我现在去见一个同学，我下午去买东西。", "p": "Wǒ xiànzài qù jiàn yí ge tóngxué, wǒ xiàwǔ qù mǎi dōngxi.", "en": "I'm going to meet a classmate now, and go shopping this afternoon.", "vi": "Giờ mình đi gặp một bạn học, chiều nay mới đi mua đồ." },
+        { "speaker": "B", "zh": "好的。再见！", "p": "Hǎo de. Zàijiàn!", "en": "Okay. Bye!", "vi": "Được. Tạm biệt!" },
+        { "speaker": "A", "zh": "再见！", "p": "Zàijiàn!", "en": "Bye!", "vi": "Tạm biệt!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise nối cụm động từ với hình (05:39): 买东西 (mǎi dōngxi), 吃水果 (chī shuǐguǒ), 见朋友 (jiàn péngyou), 写汉字 (xiě hànzì), 睡觉 (shuìjiào)."
+  ]
+}

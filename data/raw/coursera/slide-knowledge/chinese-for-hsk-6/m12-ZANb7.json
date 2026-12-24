@@ -1,0 +1,43 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 12,
+  "moduleTitle": "考试指导  四  写作考试指导篇 ",
+  "itemId": "ZANb7",
+  "lessonTitle": "第20课 记忆重点信息 (Bài kết khóa HSK 6 — 8 chiến lược ghi nhớ ngắn hạn 10 phút: Lượt 1 lướt 2–3p + Lượt 2 nhớ kỹ 7–8p)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/ZANb7/kao-shi-zhi-dao-di-20ke",
+  "durationSec": 840,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "编造", "p": "biānzào", "mEn": "v. to fabricate; to make up (记不清楚只好编造内容 → 与原文有出入)", "mVi": "bịa đặt, tự bịa thêm" },
+    { "w": "用进废退", "p": "yòngjìn fèituì", "mEn": "idiom. use it or lose it (biological law applied to memory training)", "mVi": "dùng thì phát triển, bỏ thì thoái hóa" },
+    { "w": "短时记忆", "p": "duǎnshí jìyì", "mEn": "n. short-term memory (10-minute recall for Q101)", "mVi": "trí nhớ ngắn hạn" },
+    { "w": "专心致志", "p": "zhuānxīn zhìzhì", "mEn": "idiom. wholeheartedly absorbed; single-minded focus", "mVi": "chuyên tâm nhất trí" },
+    { "w": "聚精会神", "p": "jùjīng huìshén", "mEn": "idiom. concentrate one's full attention", "mVi": "tập trung tinh thần cao độ" },
+    { "w": "心平气和", "p": "xīnpíng qìhé", "mEn": "idiom. calm and even-tempered (reduces stress hormones, boosts recall)", "mVi": "bình tâm tĩnh khí" },
+    { "w": "一盘散沙", "p": "yīpán sǎnshā", "mEn": "idiom. a sheet of loose sand (rote memory without understanding)", "mVi": "như một nắm cát rời (rời rạc không gắn kết)" },
+    { "w": "浪子回头", "p": "làngzǐ huítóu", "mEn": "idiom. prodigal son returns / mends his ways", "mVi": "kẻ ăn chơi quay đầu tỉnh ngộ" },
+    { "w": "后来居上", "p": "hòulái jūshàng", "mEn": "idiom. latecomer surpasses the veterans", "mVi": "đi sau mà vượt lên trước" },
+    { "w": "脉络", "p": "màiluò", "mEn": "n. thread of thought; sequence/arteries of a text (文章的脉络)", "mVi": "mạch lạc, đường dây cốt truyện" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "8 chiến lược Ghi nhớ trọng điểm trong 10 phút (记忆重点信息八大策略) — Khép lại khóa HSK 6",
+      "structure": "① Luyện tập cường độ thực chiến ('用进废退'): ép bản thân đọc 1.000 chữ + thuật lại trong 10 phút để rèn trí nhớ ngắn hạn (短时记忆) · ② Tập trung cao độ (专心致志 · 聚精会神), không bị xung quanh phân tâm · ③ Giữ tâm thế tự tin + nghỉ ngơi đủ giấc trước ngày thi (thức khuya gây 恶性循环 đầu óc mụ mị) · ④ Giữ bình tĩnh (心平气和) tránh căng thẳng cực độ làm đầu óc trống rỗng · ⑤ Ghi nhớ có mục đích quanh Chủ đề bằng chiến thuật ĐỌC 2 LƯỢT trong 10 phút: [Lượt 1: 2–3 phút] đọc lướt nắm đại ý & xác định chủ đề → [Lượt 2: 7–8 phút] đọc kỹ & ghim sâu nhân vật, tình tiết chính, kết cục · ⑥ Ghi nhớ trên nền HIỂU SÂU (không học vẹt rời rạc như 一盘散沙) · ⑦ Ghi nhớ theo ĐẶC TRƯNG đối tượng (Cha: 爱子心切/望子成龙; Con: 浪子回头/后来居上; Sự kiện: giả phá sản; Kết: bức thư/di chúc) · ⑧ Khóa TỪ KHÓA (关键词) trong câu dài khó & ưu tiên nhớ cụm từ gốc để giảm lỗi ngữ pháp khi viết lại",
+      "useVi": "Phân bổ vàng '2–3 phút lướt xác định chủ đề + 7–8 phút đọc sâu ghim tình tiết' chính là giải pháp thực chiến tốt nhất cho 10 phút đọc đề Câu 101. Ngoài việc nhớ khung cốt truyện, cố gắng giữ lại các cụm từ/thành ngữ gốc của bài sẽ giúp bài tóm tắt 400 chữ vừa đúng ý vừa giảm tối đa nguy cơ sai ngữ pháp khi tự diễn đạt lại.",
+      "timeLabel": "09:46",
+      "examples": [
+        {
+          "zh": "【10分钟两遍阅读记忆法】第1遍（2–3分钟）：快速浏览，确定文章主题；第2遍（7–8分钟）：围绕主题细读，按人物特征（父亲爱子心切 / 儿子浪子回头 / 假破产 / 遗嘱结尾）记住关键情节与原文关键词。",
+          "p": "Dì-1 biàn (2–3 fēnzhōng) quèdìng zhǔtí; dì-2 biàn (7–8 fēnzhōng) xìdú jìzhù rénwù tèzhēng, guānjiàn qíngjié yǔ yuánwén guānjiàncí.",
+          "en": "Two-pass 10-minute plan: 2–3 min skim for theme + 7–8 min focused read anchoring character traits, plot beats, and original keywords.",
+          "vi": "Chiến thuật 2 lượt trong 10 phút: 2–3 phút đầu lướt chốt chủ đề + 7–8 phút sau đọc kỹ khóa đặc trưng nhân vật, tình tiết chính và từ khóa gốc."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "4 lỗi ghi nhớ hay gặp (02:10–02:34): căng thẳng quá mức quên sạch; không nắm trọng điểm nên nhớ thiếu/lệch; quên chi tiết nên tự bịa (编造) làm sai nguyên tác; không nhớ từ gốc nên tự viết lại dính nhiều lỗi ngữ pháp."
+  ]
+}

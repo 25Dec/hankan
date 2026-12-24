@@ -1,0 +1,85 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 7,
+  "moduleTitle": "汉语知识与技能·七 阅读理解篇（二）",
+  "itemId": "f9Rn3",
+  "lessonTitle": "第34课 地理名胜 (Đọc hiểu — Địa lý & Danh thắng: 5 cấp hành chính Trung Quốc, Vụ Nguyên & Thiếu Lâm Tự)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/f9Rn3/zhi-shi-yu-ji-neng-di-34ke",
+  "durationSec": 1355,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "位于", "p": "wèiyú", "mEn": "v. to be located in/at", "mVi": "tọa lạc tại, nằm ở" },
+    { "w": "称", "p": "chēng", "mEn": "v. to be called; to name (被称为)", "mVi": "gọi là, mệnh danh là" },
+    { "w": "湿润", "p": "shīrùn", "mEn": "adj. moist; humid (climate)", "mVi": "ẩm ướt, ôn hòa mát ẩm" },
+    { "w": "分明", "p": "fēnmíng", "mEn": "adj. clear; distinct (四季分明)", "mVi": "rõ rệt, phân minh (bốn mùa rõ rệt)" },
+    { "w": "搭配", "p": "dāpèi", "mEn": "v. to match; to arrange together", "mVi": "kết hợp, phối hợp" },
+    { "w": "坐落", "p": "zuòluò", "mEn": "v. to be situated/located (of buildings)", "mVi": "tọa lạc (kiến trúc/đền chùa)" },
+    { "w": "发源地", "p": "fāyuándì", "mEn": "n. birthplace; place of origin", "mVi": "nơi khởi nguồn, cái nôi" },
+    { "w": "文物", "p": "wénwù", "mEn": "n. cultural relic; historical artifact", "mVi": "văn vật, di vật lịch sử" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Khung thuyết minh địa lý danh thắng: 位于 / 坐落在, 被称为, 以……并称于世 & 5 cấp hành chính Trung Quốc",
+      "structure": "Cấp hành chính: 省/直辖市/自治区 → 市 → 县/区 → 乡/镇/街道 → 村/社区 | A 位于/坐落在 B，被称为“……” | 早在……就已享有盛名，以……并称于世",
+      "useVi": "Bài đọc 地理名胜 thuộc văn thuyết minh, thường có nhiều địa danh lạ (như 婺源 Wùyuán, 登封市, 嵩山, 少室山). Cách đọc chuẩn: dựa vào hậu tố hành chính (省/市/县/山/寺) để nhận biết địa danh mà không cần thuộc tên riêng; phân biệt mốc '建于唐朝' (xây dựng vào đời Đường) với '在唐朝时就已享有盛名' (đời Đường đã nổi tiếng sẵn → xây trước đời Đường).",
+      "timeLabel": "19:16",
+      "examples": [
+        {
+          "zh": "婺源位于江西省东北部，被称为“中国最美的乡村”。这里温暖湿润，四季分明。",
+          "p": "Wùyuán wèiyú Jiāngxī shěng dōngběibù, bèi chēngwéi 'Zhōngguó zuì měi de xiāngcūn'. Zhèlǐ wēnnuǎn shīrùn, sìjì fēnmíng.",
+          "en": "Wuyuan is located in northeastern Jiangxi Province and is called 'China's most beautiful countryside'. It is warm and moist with four distinct seasons.",
+          "vi": "Vụ Nguyên nằm ở đông bắc tỉnh Giang Tây, được mệnh danh là “ngôi làng đẹp nhất Trung Quốc”. Nơi đây ấm áp ẩm ướt, bốn mùa rõ rệt."
+        },
+        {
+          "zh": "少林寺位于河南省登封市，是少林武术的发源地，由于其坐落在嵩山腹地少室山下的茂密丛林中，所以取名“少林寺”。",
+          "p": "Shàolínsì wèiyú Hénán shěng Dēngfēng shì, shì Shàolín wǔshù de fāyuándì...",
+          "en": "Shaolin Temple is located in Dengfeng, Henan Province, the birthplace of Shaolin martial arts, named for sitting in the dense forest at the foot of Shaoshi Mountain.",
+          "vi": "Chùa Thiếu Lâm tọa lạc tại thành phố Đăng Phong, tỉnh Hà Nam, là cái nôi võ thuật Thiếu Lâm, nằm giữa rừng rậm dưới chân núi Thiếu Thất nên đặt tên là “Thiếu Lâm Tự”."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "文章一 — 中国最美的乡村：婺源 (Vụ Nguyên, tỉnh Giang Tây)",
+      "timeLabel": "05:39",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "婺源位于江西省东北部，被称为“中国最美的乡村”。这里温暖湿润，四季分明，雾天较多，一年四季都可以去玩。但春天是去婺源旅游最好的季节，尤其是四月，满山的鲜花，满坡的绿茶，加上白色的墙，搭配在一起，胜过世上一切美丽的图画。",
+          "p": "Wùyuán wèiyú Jiāngxī shěng dōngběibù...",
+          "vi": "Vụ Nguyên ở đông bắc Giang Tây, khí hậu ấm ẩm bốn mùa rõ rệt, đẹp nhất vào mùa xuân tháng Tư với hoa nở khắp núi, đồi chè xanh và tường trắng đẹp hơn mọi bức tranh."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 婺源出产茶叶 B 婺源人擅长画画 C 婺源一年四季如春 D 夏天不适合去婺源旅游 → Đáp án: A）",
+          "p": "A Wùyuán chūchǎn cháyè",
+          "vi": "Đáp án A: Vụ Nguyên sản xuất chè (từ chi tiết 满坡的绿茶; C sai vì 四季分明, D sai vì 一年四季都可以去玩)."
+        }
+      ]
+    },
+    {
+      "title": "文章二 — 河南少林寺 (Chùa Thiếu Lâm tỉnh Hà Nam)",
+      "timeLabel": "17:23",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "少林寺位于河南省登封市，是少林武术的发源地，由于其坐落在嵩山腹地少室山下的茂密丛林中，所以取名“少林寺”。少林寺在唐朝时就已享有盛名，以禅宗和武术并称于世。寺内还保存了不少珍贵的文物，很多人去河南旅游都要到少林寺看一看。",
+          "p": "Shàolínsì wèiyú Hénán shěng Dēngfēng shì...",
+          "vi": "Thiếu Lâm Tự ở Đăng Phong (Hà Nam), nằm dưới chân núi Thiếu Thất, nổi danh từ đời Đường với Thiền tông và võ thuật, lưu giữ nhiều văn vật quý."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 少林寺建于唐朝 B 少林寺因武术而出名 C 少林寺位于少室山顶 D 少林寺是河北省的寺庙 → Đáp án: B）",
+          "p": "B Shàolínsì yīn wǔshù ér chūmíng",
+          "vi": "Đáp án B: Thiếu Lâm Tự nổi tiếng nhờ võ thuật (A bẫy 唐朝就已享有盛名 ≠ 建于唐朝; C bẫy 山下 ≠ 山顶; D bẫy 河南 ≠ 河北)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "2 nhóm danh thắng chính (slide 16:51): 自然风景 (黄山、桂林、草原…) và 人文风景 (长城、故宫、兵马俑…).",
+    "Mẹo tránh bẫy đề Địa lý HSK 5: chú ý chi tiết nhỏ về vị trí & tên tỉnh (少室山下 vs 山顶; 河南 vs 河北; 享有盛名 vs 建于)."
+  ]
+}

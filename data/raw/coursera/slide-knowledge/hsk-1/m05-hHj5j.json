@@ -1,0 +1,81 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 5,
+  "moduleTitle": "Shopping and food",
+  "itemId": "hHj5j",
+  "lessonTitle": "Lesson 5 你喝点儿什么 Nǐ hē diǎnr shénme? What would you like to drink?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/hHj5j/lecture",
+  "durationSec": 394,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "喝", "p": "hē", "mEn": "to drink", "mVi": "uống" },
+    { "w": "杯", "p": "bēi", "mEn": "cup (measure word)", "mVi": "cốc, ly (lượng từ đồ uống)" },
+    { "w": "咖啡", "p": "kāfēi", "mEn": "coffee", "mVi": "cà phê" },
+    { "w": "要", "p": "yào", "mEn": "want, order", "mVi": "muốn, lấy, gọi món" },
+    { "w": "小姐", "p": "xiǎojiě", "mEn": "Miss", "mVi": "cô, tiểu thư" },
+    { "w": "茶杯", "p": "chábēi", "mEn": "tea cup", "mVi": "tách trà, cốc trà" },
+    { "w": "里面", "p": "lǐmiàn", "mEn": "inside", "mVi": "bên trong" },
+    { "w": "热水", "p": "rèshuǐ", "mEn": "hot water", "mVi": "nước nóng" },
+    { "w": "好喝", "p": "hǎohē", "mEn": "tasty (for drinks)", "mVi": "ngon (đồ uống)" },
+    { "w": "每天", "p": "měitiān", "mEn": "everyday", "mVi": "mỗi ngày, hằng ngày" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Gọi đồ uống với「点儿」,「想 / 要」và lượng từ「杯」(bēi)",
+      "structure": "Subj. + 喝点儿什么？ | Subj. + 要/想喝 + [Số] + 杯 + [Đồ uống]",
+      "useVi": "「喝点儿什么」(uống chút gì?) nghe nhẹ nhàng lịch sự hơn「喝什么」;「要」dùng trực tiếp khi gọi món tại quán (我要一杯茶).",
+      "examples": [
+        { "zh": "你喝点儿什么？", "p": "Nǐ hē diǎnr shénme?", "en": "What would you like to drink?", "vi": "Bạn uống chút gì?" },
+        { "zh": "我想喝一杯咖啡。", "p": "Wǒ xiǎng hē yì bēi kāfēi.", "en": "I'd like to drink a cup of coffee.", "vi": "Tôi muốn uống một ly cà phê." },
+        { "zh": "我要一杯茶。", "p": "Wǒ yào yì bēi chá.", "en": "I want a cup of tea.", "vi": "Tôi lấy một cốc trà." }
+      ],
+      "timeLabel": "01:40"
+    },
+    {
+      "t": "Phương vị từ「里面」(lǐmiàn — bên trong) & phân biệt「好吃 vs 好喝」",
+      "structure": "[Danh từ] + 里面 + 是 + ... | 好 + 吃 (đồ ăn ngon) vs 好 + 喝 (đồ uống ngon)",
+      "useVi": "Phương vị từ「里面」đặt SAU danh từ (茶杯里面 — bên trong tách trà);「好 + động từ cảm giác」tạo tính từ (好吃 / 好喝).",
+      "examples": [
+        { "zh": "那个茶杯里面是什么东西？— 是热水。", "p": "Nà ge chábēi lǐmiàn shì shénme dōngxi? — Shì rèshuǐ.", "en": "What is inside that tea cup? — Hot water.", "vi": "Trong cái tách trà kia là gì thế? — Là nước nóng." },
+        { "zh": "咖啡好喝吗？— 好喝！", "p": "Kāfēi hǎohē ma? — Hǎohē!", "en": "Is the coffee good? — Yes!", "vi": "Cà phê có ngon không? — Ngon lắm!" }
+      ],
+      "timeLabel": "04:04"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue 1",
+      "timeLabel": "01:40",
+      "lines": [
+        { "speaker": "A", "zh": "你喝点儿什么？", "p": "Nǐ hē diǎnr shénme?", "en": "What would you like to drink?", "vi": "Bạn uống chút gì?" },
+        { "speaker": "B", "zh": "我想喝一杯咖啡。你呢？", "p": "Wǒ xiǎng hē yì bēi kāfēi. Nǐ ne?", "en": "I'd like a cup of coffee. And you?", "vi": "Mình muốn uống một ly cà phê. Còn bạn?" },
+        { "speaker": "A", "zh": "我喜欢喝茶。我要一杯茶。", "p": "Wǒ xǐhuan hē chá. Wǒ yào yì bēi chá.", "en": "I like drinking tea. I want a cup of tea.", "vi": "Mình thích uống trà. Mình lấy một cốc trà." }
+      ]
+    },
+    {
+      "title": "Dialogue 2",
+      "timeLabel": "04:04",
+      "lines": [
+        { "speaker": "A", "zh": "小姐，一杯咖啡多少钱？", "p": "Xiǎojiě, yì bēi kāfēi duōshao qián?", "en": "Miss, how much is a cup of coffee?", "vi": "Cô ơi, một ly cà phê bao nhiêu tiền?" },
+        { "speaker": "B", "zh": "十八块。", "p": "Shíbā kuài.", "en": "18 yuan.", "vi": "18 tệ." },
+        { "speaker": "A", "zh": "一杯茶呢？", "p": "Yì bēi chá ne?", "en": "And a cup of tea?", "vi": "Còn một cốc trà?" },
+        { "speaker": "B", "zh": "十二块。", "p": "Shí'èr kuài.", "en": "12 yuan.", "vi": "12 tệ." },
+        { "speaker": "A", "zh": "那个茶杯里面是什么东西？", "p": "Nà ge chábēi lǐmiàn shì shénme dōngxi?", "en": "What is inside that tea cup?", "vi": "Trong cái tách trà kia là gì vậy?" },
+        { "speaker": "B", "zh": "那个？是热水。", "p": "Nà ge? Shì rèshuǐ.", "en": "That one? It's hot water.", "vi": "Cái đó à? Là nước nóng." }
+      ]
+    },
+    {
+      "title": "Dialogue 3",
+      "timeLabel": "05:07",
+      "lines": [
+        { "speaker": "A", "zh": "咖啡好喝吗？", "p": "Kāfēi hǎohē ma?", "en": "Is the coffee tasty?", "vi": "Cà phê có ngon không?" },
+        { "speaker": "B", "zh": "好喝！茶好喝吗？", "p": "Hǎohē! Chá hǎohē ma?", "en": "Delicious! Is the tea good?", "vi": "Ngon lắm! Trà có ngon không?" },
+        { "speaker": "A", "zh": "很好喝！我每天上午一杯茶，下午一杯茶。", "p": "Hěn hǎohē! Wǒ měitiān shàngwǔ yì bēi chá, xiàwǔ yì bēi chá.", "en": "Very good! Every day I have a cup of tea in the morning and a cup in the afternoon.", "vi": "Rất ngon! Mỗi ngày sáng mình một cốc trà, chiều một cốc trà." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Q&A kiểm tra nghe (03:47): Giá 1 ly cà phê là 18 tệ (十八块), 1 cốc trà là 12 tệ (十二块), bên trong tách trà kia là nước nóng (热水)."
+  ]
+}

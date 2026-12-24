@@ -1,0 +1,167 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 5,
+  "moduleTitle": "第五周 交往与生活 (WEEK 5 COMMUNICATION AND LIFE)",
+  "itemId": "EdQrG",
+  "lessonTitle": "第1课 参加面试 (Lesson 1 To ɡo\u00a0for\u00a0an interview)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/EdQrG/can-jia-mian-shi-canjia-mianshi",
+  "durationSec": 570,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "应聘", "p": "yìngpìn", "mEn": "v. to apply for a job", "mVi": "ứng tuyển" },
+    { "w": "矿泉水", "p": "kuàngquánshuǐ", "mEn": "n. mineral water", "mVi": "nước khoáng" },
+    { "w": "垃圾桶", "p": "lājītǒng", "mEn": "n. trash bin; ash can", "mVi": "thùng rác" },
+    { "w": "只要", "p": "zhǐyào", "mEn": "conj. so long as; provided", "mVi": "chỉ cần" },
+    { "w": "放弃", "p": "fàngqì", "mEn": "v. to give up", "mVi": "từ bỏ" },
+    { "w": "勇敢", "p": "yǒnggǎn", "mEn": "adj. brave; courageous", "mVi": "dũng cảm" },
+    { "w": "自信", "p": "zìxìn", "mEn": "adj. confident", "mVi": "tự tin" },
+    { "w": "精彩", "p": "jīngcǎi", "mEn": "adj. wonderful; brilliant", "mVi": "đặc sắc, tuyệt vời" },
+    { "w": "顺利", "p": "shùnlì", "mEn": "adj. smooth; smoothly", "mVi": "thuận lợi, suôn sẻ" },
+    { "w": "结果", "p": "jiéguǒ", "mEn": "n. result", "mVi": "kết quả" },
+    { "w": "通知", "p": "tōngzhī", "mEn": "v./n. to inform; notification", "mVi": "thông báo" },
+    { "w": "盒子", "p": "hézi", "mEn": "n. box; case", "mVi": "cái hộp" },
+    { "w": "整理", "p": "zhěnglǐ", "mEn": "v. to put in order; tidy up", "mVi": "sắp xếp, dọn dẹp" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "只要……，就…… (chỉ cần… thì… — điều kiện đủ)",
+      "structure": "只要 + Điều kiện đủ，(S +) 就 + Kết quả",
+      "useVi": "Cặp liên từ điều kiện đủ: chỉ cần thỏa mãn điều kiện ở vế đầu là đủ dẫn đến kết quả ở vế sau (khác với 只有……才…… là điều kiện cần).",
+      "timeLabel": "03:31",
+      "examples": [
+        {
+          "zh": "只要你不放弃希望，勇敢自信不怕辛苦，能够一直坚持努力学习，提高自己的水平和能力，就一定能赢得精彩的生活。",
+          "p": "Zhǐyào nǐ bú fàngqì xīwàng, yǒnggǎn zìxìn bú pà xīnkǔ, nénggòu yìzhí jiānchí nǔlì xuéxí, tígāo zìjǐ de shuǐpíng hé nénglì, jiù yídìng néng yíngdé jīngcǎi de shēnghuó.",
+          "en": "As long as you don't give up hope, stay brave, confident and hardworking, you will definitely win a wonderful life.",
+          "vi": "Chỉ cần bạn không từ bỏ hy vọng, dũng cảm tự tin không ngại vất vả, luôn kiên trì học tập nâng cao trình độ và năng lực thì nhất định sẽ có cuộc sống rực rỡ."
+        }
+      ]
+    },
+    {
+      "t": "把 + O + V + 进 + Địa điểm & 被 + Chủ thể + V (chủ động/bị động kết hợp)",
+      "structure": "S + 顺手把 + O + 扔进 + N | 正好被 + Người + 看见了",
+      "useVi": "Kết hợp câu chữ 把 diễn đạt hành động tác động làm thay đổi vị trí vật và câu chữ 被 diễn đạt sự việc tình cờ được chứng kiến.",
+      "timeLabel": "01:39",
+      "examples": [
+        {
+          "zh": "有一个人去公司应聘时，顺手把地上的矿泉水瓶扔进了垃圾桶，正好被路过的经理看见了，因此他得到了工作。",
+          "p": "Yǒu yí ge rén qù gōngsī yìngpìn shí, shùnshǒu bǎ dìshang de kuàngquánshuǐ píng rēngjìnle lājītǒng, zhènghǎo bèi lùguò de jīnglǐ kànjiàn le, yīncǐ tā dédàole gōngzuò.",
+          "en": "When someone went for a job interview, he picked up a mineral water bottle on the ground and threw it into the trash bin, which happened to be seen by the manager passing by, so he got the job.",
+          "vi": "Có một người khi đi ứng tuyển tiện tay nhặt chai nước khoáng trên sàn bỏ vào thùng rác, vừa hay bị giám đốc đi ngang nhìn thấy nên anh ấy đã nhận được việc."
+        }
+      ]
+    },
+    {
+      "t": "把 + O + 整理一下 (dọn dẹp / sắp xếp lại một chút)",
+      "structure": "把 + O + 整理一下 | 别到处乱扔",
+      "useVi": "Dùng 整理一下 với câu chữ 把 diễn đạt hành động dọn dẹp nhẹ nhàng, ngắn gọn.",
+      "timeLabel": "08:03",
+      "examples": [
+        {
+          "zh": "没用的东西就放垃圾桶里，别到处乱扔。",
+          "p": "Méiyòng de dōngxi jiù fàng lājītǒng li, bié dàochù luàn rēng.",
+          "en": "Put useless things in the trash bin; don't litter everywhere.",
+          "vi": "Đồ không dùng nữa thì bỏ vào thùng rác đi, đừng vứt lung tung khắp nơi."
+        },
+        {
+          "zh": "好吧，那我现在把房间整理一下。",
+          "p": "Hǎo ba, nà wǒ xiànzài bǎ fángjiān zhěnglǐ yíxià.",
+          "en": "Okay, then I'll tidy up the room right now.",
+          "vi": "Được thôi, vậy bây giờ tôi dọn lại phòng một chút."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41003-76)",
+      "timeLabel": "01:39",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "有一个人去公司应聘时，顺手把地上的矿泉水瓶扔进了垃圾桶，正好被路过的经理看见了，因此他得到了工作。",
+          "p": "Yǒu yí ge rén qù gōngsī yìngpìn shí, shùnshǒu bǎ dìshang de kuàngquánshuǐ píng rēngjìnle lājītǒng, zhènghǎo bèi lùguò de jīnglǐ kànjiàn le, yīncǐ tā dédàole gōngzuò.",
+          "vi": "Có một người đi ứng tuyển tiện tay bỏ chai nước khoáng dưới đất vào thùng rác, vừa hay giám đốc đi qua nhìn thấy nên anh ấy đã nhận được công việc."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41004-71)",
+      "timeLabel": "03:31",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "成功是不会受到年龄限制的。只要你不放弃希望，勇敢自信不怕辛苦，能够一直坚持努力学习，提高自己的水平和能力，就一定能赢得精彩的生活。",
+          "p": "Chénggōng shì bú huì shòudào niánlíng xiànzhì de. Zhǐyào nǐ bú fàngqì xīwàng, yǒnggǎn zìxìn bú pà xīnkǔ, nénggòu yìzhí jiānchí nǔlì xuéxí, tígāo zìjǐ de shuǐpíng hé nénglì, jiù yídìng néng yíngdé jīngcǎi de shēnghuó.",
+          "vi": "Thành công sẽ không bị giới hạn bởi tuổi tác. Chỉ cần bạn không từ bỏ hy vọng, dũng cảm tự tin không ngại vất vả, luôn kiên trì học tập nâng cao trình độ và năng lực thì nhất định sẽ giành được cuộc sống rực rỡ."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 1 (Listening 1)",
+      "timeLabel": "06:11",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "下午的面试怎么样？顺利吗？",
+          "p": "Xiàwǔ de miànshì zěnmeyàng? Shùnlì ma?",
+          "vi": "Buổi phỏng vấn chiều nay thế nào? Suôn sẻ chứ?"
+        },
+        {
+          "speaker": "女",
+          "zh": "还行，他们问的问题都挺容易的。就是当时有点儿紧张。",
+          "p": "Hái xíng, tāmen wèn de wèntí dōu tǐng róngyì de. Jiùshì dāngshí yǒudiǎnr jǐnzhāng.",
+          "vi": "Cũng ổn, câu hỏi họ đặt ra đều khá dễ. Chỉ là lúc đó hơi hồi hộp chút."
+        },
+        {
+          "speaker": "男",
+          "zh": "什么时候可以知道结果？",
+          "p": "Shénme shíhou kěyǐ zhīdào jiéguǒ?",
+          "vi": "Khi nào có thể biết kết quả?"
+        },
+        {
+          "speaker": "女",
+          "zh": "明天或者后天吧，他们会打电话通知。",
+          "p": "Míngtiān huòzhě hòutiān ba, tāmen huì dǎ diànhuà tōngzhī.",
+          "vi": "Chắc ngày mai hoặc ngày kia, họ sẽ gọi điện thông báo."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 2 (Listening 2)",
+      "timeLabel": "08:03",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "这些塑料盒子还有用吗？",
+          "p": "Zhèxiē sùliào hézi hái yǒuyòng ma?",
+          "vi": "Những chiếc hộp nhựa này còn dùng được nữa không?"
+        },
+        {
+          "speaker": "女",
+          "zh": "没用了。",
+          "p": "Méiyòng le.",
+          "vi": "Không dùng nữa."
+        },
+        {
+          "speaker": "男",
+          "zh": "没用的东西就放垃圾桶里，别到处乱扔。",
+          "p": "Méiyòng de dōngxi jiù fàng lājītǒng li, bié dàochù luàn rēng.",
+          "vi": "Đồ không dùng nữa thì bỏ vào thùng rác đi, đừng vứt lung tung khắp nơi."
+        },
+        {
+          "speaker": "女",
+          "zh": "好吧，那我现在把房间整理一下。",
+          "p": "Hǎo ba, nà wǒ xiànzài bǎ fángjiān zhěnglǐ yíxià.",
+          "vi": "Được thôi, vậy giờ tôi dọn lại phòng một chút."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (02:27): 经理觉得那个人怎么样？→ D. 有好的习惯 (Có thói quen tốt).",
+    "Câu hỏi Đọc hiểu 2 (04:51): 什么样的人能获得成功？→ C. 不停努力的 (Người không ngừng nỗ lực).",
+    "Câu hỏi Nghe hiểu 1 (06:44): 女的觉得面试怎么样？→ A. 不难 (Không khó)."
+  ]
+}

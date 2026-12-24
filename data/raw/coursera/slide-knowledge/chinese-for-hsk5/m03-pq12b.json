@@ -1,0 +1,91 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 3,
+  "moduleTitle": "汉语知识与技能·三 阅读理解篇（一）",
+  "itemId": "pq12b",
+  "lessonTitle": "第11课 成功之路 (Đọc hiểu — Con đường thành công: tận dụng thời gian rảnh & kiên trì)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/pq12b/zhi-shi-yu-ji-neng-di-11ke",
+  "durationSec": 918,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "差别", "p": "chābié", "mEn": "n. difference", "mVi": "sự khác biệt" },
+    { "w": "业余", "p": "yèyú", "mEn": "adj. amateur; spare-time", "mVi": "nghiệp dư, ngoài giờ (业余时间)" },
+    { "w": "命运", "p": "mìngyùn", "mEn": "n. destiny; fate", "mVi": "vận mệnh, số phận" },
+    { "w": "抽", "p": "chōu", "mEn": "v. to find/spare (time)", "mVi": "tranh thủ, rút ra (thời gian)" },
+    { "w": "意义", "p": "yìyì", "mEn": "n. significance; meaning", "mVi": "ý nghĩa" },
+    { "w": "半途而废", "p": "bàntú ér fèi", "mEn": "idiom: to give up halfway", "mVi": "bỏ dở giữa chừng" },
+    { "w": "毅力", "p": "yìlì", "mEn": "n. perseverance; willpower", "mVi": "nghị lực, ý chí bền bỉ" },
+    { "w": "而已", "p": "éryǐ", "mEn": "part. that's all; nothing more than", "mVi": "mà thôi, chỉ vậy thôi" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc đọc hiểu chủ đề Thành công: 在于 / 决定于, 之所以……是因为……, 不过……而已",
+      "structure": "A 在于 B / A 决定于 B | 之所以 + Kết quả，主要是因为 + Nguyên nhân | 不过是 + N + 而已 (chỉ là… mà thôi)",
+      "useVi": "Chủ đề 成功之路 luôn có một luận điểm tích cực, rõ ràng ngay ở câu chốt. Ba cấu trúc học thuật then chốt xuất hiện liên tục trong Reading Part 2: 在于 / 决定于 (nằm ở / quyết định ở…), 之所以……是因为…… (sở dĩ… là vì…), và 不过……而已 (chẳng qua chỉ là… mà thôi, giảm nhẹ khó khăn hiện tại).",
+      "timeLabel": "11:00",
+      "examples": [
+        {
+          "zh": "人的差别在于业余时间，而一个人的命运决定于晚上8点到10点之间。",
+          "p": "Rén de chābié zàiyú yèyú shíjiān, ér yí ge rén de mìngyùn juédìngyú wǎnshang bā diǎn dào shí diǎn zhījiān.",
+          "en": "The difference between people lies in spare time, and one's destiny is decided between 8 PM and 10 PM.",
+          "vi": "Sự khác biệt giữa người với người nằm ở thời gian rảnh, còn vận mệnh một người được quyết định từ 8 đến 10 giờ tối."
+        },
+        {
+          "zh": "人们之所以容易放弃，主要是因为缺乏毅力。",
+          "p": "Rénmen zhīsuǒyǐ róngyì fàngqì, zhǔyào shì yīnwèi quēfá yìlì.",
+          "en": "The reason people give up easily is mainly due to a lack of perseverance.",
+          "vi": "Sở dĩ con người dễ bỏ cuộc chủ yếu là vì thiếu nghị lực."
+        },
+        {
+          "zh": "此刻不过是人生的冬季而已。冬天来了，春天还会远吗？",
+          "p": "Cǐkè búguò shì rénshēng de dōngjì éryǐ. Dōngtiān lái le, chūntiān hái huì yuǎn ma?",
+          "en": "This moment is merely the winter of life. If winter comes, can spring be far behind?",
+          "vi": "Khoảnh khắc này chẳng qua chỉ là mùa đông của đời người mà thôi. Mùa đông đã đến rồi, mùa xuân còn xa sao?"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "文章一 — 充分利用业余时间 (Tận dụng thời gian rảnh 8–10 giờ tối)",
+      "timeLabel": "06:28",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "有一个著名的理论：人的差别在于业余时间，而一个人的命运决定于晚上8点到10点之间。每晚抽出两个小时的时间用来阅读、思考或参加有意义的演讲、讨论，你会发现，你的人生正在发生改变，坚持数年之后，成功便会向你招手。",
+          "p": "Yǒu yí ge zhùmíng de lǐlùn...",
+          "vi": "Có một lý thuyết nổi tiếng: khác biệt con người nằm ở thời gian rảnh, vận mệnh quyết định từ 8–10h tối. Mỗi tối dành 2 giờ đọc sách, suy ngẫm hoặc dự diễn thuyết/thảo luận ý nghĩa, kiên trì vài năm thành công sẽ vẫy gọi."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 人要学会珍惜 B 好习惯要从小培养 C 要充分利用业余时间 D 喜欢读书的人更聪明 → Đáp án: C）",
+          "p": "C yào chōngfèn lìyòng yèyú shíjiān",
+          "vi": "Đáp án C: Phải tận dụng triệt để thời gian rảnh rỗi."
+        }
+      ]
+    },
+    {
+      "title": "文章二 — 坚持就是胜利 (Không bỏ cuộc giữa chừng)",
+      "timeLabel": "11:00",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "许多人做事常常半途而废，其实，只要再多花一点点力气，再坚持一点点时间，就会胜利。人们之所以容易放弃，主要是因为缺乏毅力。在你遇到困难想放弃时，别忘了提醒自己：人生就像四季的变迁，此刻不过是人生的冬季而已。冬天来了，春天还会远吗？",
+          "p": "Xǔduō rén zuòshì chángcháng bàntú ér fèi...",
+          "vi": "Nhiều người hay bỏ dở giữa chừng, thực ra chỉ cần gắng thêm chút sức và thời gian là sẽ thắng lợi. Sở dĩ dễ bỏ cuộc là vì thiếu nghị lực; lúc khó khăn hãy nhắc mình đó chỉ là mùa đông của cuộc đời."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 坚持就是胜利 B 要从小事做起 C 要尽力帮助别人 D 做事情不能太固执 → Đáp án: A）",
+          "p": "A jiānchí jiùshì shènglì",
+          "vi": "Đáp án A: Kiên trì chính là thắng lợi."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Nội dung chủ đề 成功之路 (02:11): ① 获得成功; ② 面对失败、困难; ③ 抓住机会、处理人际关系、安排时间.",
+    "Thành ngữ & câu phản vấn hay gặp: 半途而废 (bỏ dở giữa chừng), 冬天来了，春天还会远吗？ (mùa đông đến rồi, mùa xuân còn xa sao = mùa xuân sắp đến rồi)."
+  ]
+}

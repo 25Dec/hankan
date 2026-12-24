@@ -1,0 +1,82 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 3,
+  "moduleTitle": "Time and weather",
+  "itemId": "BcapC",
+  "lessonTitle": "Lesson 5 我去西安了 Wǒ qù Xī’ān le I went to Xi'an",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/BcapC/lecture",
+  "durationSec": 353,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "上个月", "p": "shàng ge yuè", "mEn": "last month", "mVi": "tháng trước" },
+    { "w": "前", "p": "qián", "mEn": "before, ago", "mVi": "trước, trước đây" },
+    { "w": "哪儿", "p": "nǎr", "mEn": "where", "mVi": "đâu, ở đâu" },
+    { "w": "喜欢", "p": "xǐhuan", "mEn": "like", "mVi": "thích" },
+    { "w": "好吃", "p": "hǎochī", "mEn": "yummy, delicious", "mVi": "ngon (đồ ăn)" },
+    { "w": "都", "p": "dōu", "mEn": "all, both", "mVi": "đều" },
+    { "w": "兵马俑", "p": "bīngmǎyǒng", "mEn": "Terra Cotta Warriors", "mVi": "đội quân đất nung (Binh Mã Dũng)" },
+    { "w": "西安", "p": "Xī'ān", "mEn": "Xi'an", "mVi": "Tây An" },
+    { "w": "香港", "p": "Xiānggǎng", "mEn": "Hong Kong", "mVi": "Hồng Kông" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Biểu thị \"trước khi / ... trước\": Verb / Thời gian + 前 (qián)",
+      "structure": "Verb/Clause + 前 (qián) | [Thời lượng] + 前 (qián)",
+      "useVi": "「前」đặt SAU động từ hoặc mốc thời lượng (ngược với \"before / ago\" trong tiếng Anh).",
+      "examples": [
+        { "zh": "去西安前", "p": "qù Xī'ān qián", "en": "before going to Xi'an", "vi": "trước khi đi Tây An" },
+        { "zh": "吃饭前", "p": "chīfàn qián", "en": "before having dinner", "vi": "trước khi ăn cơm" },
+        { "zh": "一个月前", "p": "yí gè yuè qián", "en": "a month ago", "vi": "một tháng trước" }
+      ],
+      "timeLabel": "01:55"
+    },
+    {
+      "t": "Hỏi địa điểm: Subj. + Verb + 哪里 (nǎlǐ) / 哪儿 (nǎr)?",
+      "structure": "Subj. + Verb + 哪里 (nǎlǐ) / 哪儿 (nǎr)?",
+      "useVi": "Đại từ nghi vấn「哪儿」(miền Bắc) /「哪里」(phổ thông) đứng sau động từ để hỏi \"đi đâu / ở đâu\".",
+      "examples": [
+        { "zh": "你去哪儿？", "p": "Nǐ qù nǎr?", "en": "Where are you going?", "vi": "Bạn đi đâu vậy?" },
+        { "zh": "我去香港。", "p": "Wǒ qù Xiānggǎng.", "en": "I am going to Hong Kong.", "vi": "Tôi đi Hồng Kông." }
+      ],
+      "timeLabel": "02:11"
+    },
+    {
+      "t": "Trợ từ「了」biểu thị hành động đã xảy ra & phó từ「都」(đều)",
+      "structure": "Subj. + Verb + Obj. + 了 | A 和 B + 都 (dōu) + Predicate",
+      "useVi": "「了」cuối câu biểu thị hành động đã hoàn thành trong quá khứ (我去西安了); phó từ「都」đứng trước vị ngữ bao quát toàn bộ chủ ngữ phía trước.",
+      "examples": [
+        { "zh": "上个月我去西安了。", "p": "Shàng ge yuè wǒ qù Xī'ān le.", "en": "Last month I went to Xi'an.", "vi": "Tháng trước tôi đã đi Tây An." },
+        { "zh": "西安和香港都很热。", "p": "Xī'ān hé Xiānggǎng dōu hěn rè.", "en": "Both Xi'an and Hong Kong are very hot.", "vi": "Cả Tây An và Hồng Kông đều rất nóng." }
+      ],
+      "timeLabel": "05:24"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue Part 1",
+      "timeLabel": "04:36",
+      "lines": [
+        { "speaker": "A", "zh": "小蓓，这是哪儿？", "p": "Xiǎobèi, zhè shì nǎr?", "en": "Xiaobei, where is this?", "vi": "Tiểu Bội, đây là đâu vậy?" },
+        { "speaker": "B", "zh": "西安。上个月我去西安了。", "p": "Xī'ān. Shàng ge yuè wǒ qù Xī'ān le.", "en": "Xi'an. Last month I went to Xi'an.", "vi": "Tây An. Tháng trước mình đã đi Tây An." },
+        { "speaker": "A", "zh": "去西安前你去哪儿了？", "p": "Qù Xī'ān qián nǐ qù nǎr le?", "en": "Where did you go before Xi'an?", "vi": "Trước khi đi Tây An cậu đi đâu?" },
+        { "speaker": "B", "zh": "去西安前？我去香港了。", "p": "Qù Xī'ān qián? Wǒ qù Xiānggǎng le.", "en": "Before Xi'an? I went to Hong Kong.", "vi": "Trước khi đi Tây An à? Mình đi Hồng Kông." },
+        { "speaker": "A", "zh": "西安怎么样？", "p": "Xī'ān zěnmeyàng?", "en": "How is Xi'an?", "vi": "Tây An thế nào?" },
+        { "speaker": "B", "zh": "很好。我喜欢看兵马俑。", "p": "Hěn hǎo. Wǒ xǐhuan kàn bīngmǎyǒng.", "en": "Very good. I like seeing the Terra Cotta Warriors.", "vi": "Rất tuyệt. Mình thích xem Binh Mã Dũng." }
+      ]
+    },
+    {
+      "title": "Dialogue Part 2",
+      "timeLabel": "05:24",
+      "lines": [
+        { "speaker": "A", "zh": "香港呢？", "p": "Xiānggǎng ne?", "en": "And Hong Kong?", "vi": "Còn Hồng Kông thì sao?" },
+        { "speaker": "B", "zh": "香港的饭很好吃！", "p": "Xiānggǎng de fàn hěn hǎochī!", "en": "Food in Hong Kong is delicious!", "vi": "Đồ ăn ở Hồng Kông ngon lắm!" },
+        { "speaker": "A", "zh": "是吗？我也想去！西安和香港的天气怎么样？", "p": "Shì ma? Wǒ yě xiǎng qù! Xī'ān hé Xiānggǎng de tiānqì zěnmeyàng?", "en": "Really? I want to go too! How is the weather in Xi'an and Hong Kong?", "vi": "Thật sao? Mình cũng muốn đi! Thời tiết Tây An và Hồng Kông thế nào?" },
+        { "speaker": "B", "zh": "西安和香港都很热。", "p": "Xī'ān hé Xiānggǎng dōu hěn rè.", "en": "Both Xi'an and Hong Kong are very hot.", "vi": "Cả Tây An và Hồng Kông đều rất nóng." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Comprehension Questions (03:31): 1. Who went to Xi'an last month? (小蓓) | 2. Before Xi'an, where did she go? (香港) | 3. What does she like in Xi'an? (看兵马俑) | 4. What about Hong Kong? (饭很好吃) | 5. Weather in both places? (都很热)."
+  ]
+}

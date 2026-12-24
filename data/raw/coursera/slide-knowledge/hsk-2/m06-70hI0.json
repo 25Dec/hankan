@@ -1,0 +1,67 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 6,
+  "moduleTitle": "Week 6 Discussion personal experience and feelings",
+  "itemId": "70hI0",
+  "lessonTitle": "Lesson 22 我喜欢旅行 Wǒ Xǐhuɑn Lǚxínɡ",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/70hI0/di-22ke",
+  "durationSec": 615,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "旅行", "p": "lǚxíng", "mEn": "to travel; travel", "mVi": "du lịch, đi du lịch" },
+    { "w": "地方", "p": "dìfang", "mEn": "place", "mVi": "nơi, địa phương, chỗ" },
+    { "w": "因为", "p": "yīnwèi", "mEn": "because", "mVi": "bởi vì" },
+    { "w": "所以", "p": "suǒyǐ", "mEn": "so; therefore", "mVi": "cho nên, vì vậy" },
+    { "w": "虽然", "p": "suīrán", "mEn": "although", "mVi": "tuy rằng, mặc dù" },
+    { "w": "但是", "p": "dànshì", "mEn": "but; however", "mVi": "nhưng, nhưng mà" },
+    { "w": "开心", "p": "kāixīn", "mEn": "happy; joyful", "mVi": "vui vẻ, phấn khởi" },
+    { "w": "打球", "p": "dǎ qiú", "mEn": "to play ball (tennis, basketball, badminton, etc.)", "mVi": "chơi bóng, đánh bóng" },
+    { "w": "散步", "p": "sànbù", "mEn": "to go for a walk", "mVi": "đi dạo, tản bộ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu phức nhân quả:「因为……，所以……」(yīnwèi ... suǒyǐ ...)",
+      "structure": "因为 A，所以 B。 | (因为) A，所以 B。 | B，因为 A。",
+      "useVi": "Nối vế nguyên nhân (因为) và kết quả (所以); có thể dùng cả cặp, lược bỏ「因为」, hoặc đảo vế kết quả lên trước rồi giải thích lý do bằng「因为」.",
+      "examples": [
+        { "zh": "因为下雨，所以我们没有出去。", "p": "Yīnwèi xiàyǔ, suǒyǐ wǒmen méiyǒu chūqu.", "en": "Because it rained, we didn't go out.", "vi": "Vì trời mưa nên chúng tôi không ra ngoài." },
+        { "zh": "因为我穿得太少，所以生病了。", "p": "Yīnwèi wǒ chuān de tài shǎo, suǒyǐ shēngbìng le.", "en": "Because I wore too little, I got sick.", "vi": "Vì tôi mặc ít quần áo quá nên bị ốm rồi." },
+        { "zh": "因为她生病了，所以没去上课。（→ 她生病了，所以没去上课。/ 她没去上课，因为生病了。）", "p": "Yīnwèi tā shēngbìng le, suǒyǐ méi qù shàngkè.", "en": "Because she was sick, she didn't go to class.", "vi": "Vì cô ấy bị ốm nên không đi học." }
+      ],
+      "timeLabel": "05:39"
+    },
+    {
+      "t": "Câu phức chuyển ngoặt:「虽然……，但是……」(suīrán ... dànshì ...)",
+      "structure": "虽然 A，但是 B。 | (虽然) A，但是 B。 | B，虽然 A。",
+      "useVi": "Biểu thị quan hệ tương phản/nhượng bộ (\"tuy... nhưng...\"); tiếng Trung thường dùng cả hai vế, hoặc lược「虽然」, hoặc đảo「虽然」ra sau để bổ sung thông tin.",
+      "examples": [
+        { "zh": "虽然今天是晴天，但是外面很冷。（→ 今天是晴天，但是外面很冷。/ 今天外面很冷，虽然是晴天。）", "p": "Suīrán jīntiān shì qíngtiān, dànshì wàimian hěn lěng.", "en": "Although it is sunny today, it is very cold outside.", "vi": "Tuy hôm nay trời nắng nhưng bên ngoài rất lạnh." },
+        { "zh": "虽然她喜欢他，但是没有告诉他。", "p": "Suīrán tā xǐhuan tā, dànshì méiyǒu gàosu tā.", "en": "Although she likes him, she didn't tell him.", "vi": "Tuy cô ấy thích anh ấy nhưng lại không nói cho anh ấy biết." },
+        { "zh": "虽然我不喜欢运动，但是我知道运动对身体好。", "p": "Suīrán wǒ bù xǐhuan yùndòng, dànshì wǒ zhīdào yùndòng duì shēntǐ hǎo.", "en": "Although I don't like exercising, I know exercise is good for health.", "vi": "Tuy tôi không thích vận động nhưng tôi biết vận động tốt cho sức khỏe." }
+      ],
+      "timeLabel": "06:43"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Người thích đi du lịch",
+      "timeLabel": "01:23",
+      "lines": [
+        { "speaker": "Speaker 1", "zh": "我喜欢旅行，因为它可以让人快乐，所以每年我都要出去旅行。我去过很多地方，虽然在外面旅行比在家里休息累多了，也要很多时间，但是每次旅行都让我很开心。", "p": "Wǒ xǐhuan lǚxíng, yīnwèi tā kěyǐ ràng rén kuàilè, suǒyǐ měi nián wǒ dōu yào chūqu lǚxíng. Wǒ qùguo hěn duō dìfang, suīrán zài wàimian lǚxíng bǐ zài jiālǐ xiūxi lèi duō le, yě yào hěn duō shíjiān, dànshì měi cì lǚxíng dōu ràng wǒ hěn kāixīn.", "en": "I love traveling because it makes people happy, so I travel every year. I've been to many places; although traveling is much more tiring than resting at home and takes a lot of time, every trip makes me very happy.", "vi": "Tôi thích du lịch vì nó giúp con người vui vẻ, cho nên năm nào tôi cũng đi du lịch. Tôi đã đi nhiều nơi, tuy đi du lịch bên ngoài mệt hơn nghỉ ở nhà nhiều và tốn nhiều thời gian, nhưng mỗi chuyến đi đều khiến tôi rất vui." }
+      ]
+    },
+    {
+      "title": "Text (二) — Người thích ở nhà thư giãn",
+      "timeLabel": "01:55",
+      "lines": [
+        { "speaker": "Speaker 2", "zh": "我不喜欢旅行，我喜欢在家里看书、看电视、喝茶、喝咖啡，还喜欢和我的狗一起散步。想运动的时候就去打打球、跑跑步。不去旅行，也很快乐。", "p": "Wǒ bù xǐhuan lǚxíng, wǒ xǐhuan zài jiālǐ kànshū, kàn diànshì, hē chá, hē kāfēi, hái xǐhuan hé wǒ de gǒu yìqǐ sànbù. Xiǎng yùndòng de shíhou jiù qù dǎda qiú, pǎopao bù. Bú qù lǚxíng, yě hěn kuàilè.", "en": "I don't like traveling; I like reading, watching TV, drinking tea and coffee at home, and walking my dog. When I want to exercise I play some ball or go for a jog. Even without traveling, I'm very happy.", "vi": "Tôi không thích du lịch, tôi thích ở nhà đọc sách, xem ti vi, uống trà, uống cà phê và dắt chó đi dạo. Lúc muốn vận động thì đi đánh bóng, chạy bộ một chút. Không đi du lịch cũng rất vui." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Lặp động từ ly hợp kiểu AAB xuất hiện trong bài (01:55): 打球 → 打打球, 跑步 → 跑跑步.",
+    "Exercise 1 — Điền từ (08:04): 1. 我喜欢每天吃过晚饭去(散步) | 2. 我喜欢(打球)，最喜欢打篮球 | 3. 看了弟弟写的汉字，哥哥很(开心) | 4. 我去过很多国家(旅行) | 5. 我没来过这个(地方)。",
+    "Exercise 2 — Nối vế câu (09:08): 1. 因为我喜欢中国 → c. 所以我来到北京 | 2. 因为昨天下雨 → a. 所以我们没去打球 | 3. 虽然她不认识我 → d. 但是我认识她 | 4. 因为他每天跑步 → b. 所以身体很好 | 5. 我去医院看姐姐 → e. 因为她住院了。"
+  ]
+}

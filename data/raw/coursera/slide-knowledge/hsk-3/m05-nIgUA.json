@@ -1,0 +1,63 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 5,
+  "moduleTitle": "Week 5 Appearance and Environment",
+  "itemId": "nIgUA",
+  "lessonTitle": "第三课 我喜欢的房间 (Lesson 3 The room that I like)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/nIgUA/wo-xi-huan-de-fang-jian-wo-xihuan-de-fangjian",
+  "durationSec": 693,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "比较", "p": "bǐjiào", "mEn": "fairly; quite; relatively", "mVi": "khá, tương đối" },
+    { "w": "还是", "p": "háishì", "mEn": "or (in alternative questions)", "mVi": "hay là (trong câu hỏi lựa chọn)" },
+    { "w": "关心", "p": "guānxīn", "mEn": "to care; to be concerned about", "mVi": "quan tâm" },
+    { "w": "空调", "p": "kōngtiáo", "mEn": "air-conditioning; AC", "mVi": "máy điều hòa" },
+    { "w": "冰箱", "p": "bīngxiāng", "mEn": "refrigerator", "mVi": "tủ lạnh" },
+    { "w": "其他", "p": "qítā", "mEn": "other; else", "mVi": "khác, những cái khác" },
+    { "w": "要求", "p": "yāoqiú", "mEn": "to request; requirement", "mVi": "yêu cầu (v. & n.)" },
+    { "w": "需要", "p": "xūyào", "mEn": "to need", "mVi": "cần, cần thiết" },
+    { "w": "客人", "p": "kèrén", "mEn": "guest; customer", "mVi": "khách, khách mời" },
+    { "w": "邻居", "p": "línjū", "mEn": "neighbor", "mVi": "hàng xóm" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu hỏi lựa chọn「(是) A 还是 B」(là A hay là B?) vs Phó từ「还是」(vẫn)",
+      "structure": "(是) + A + 还是 (háishì) + B？  (chữ「是」đầu câu có thể lược bỏ)",
+      "useVi": "Dùng trong câu hỏi lựa chọn giữa A và B; đối chiếu với phó từ「还是」(vẫn) đã học ở bài 5.1 (虽然吃了药，我还是发烧).",
+      "examples": [
+        { "zh": "谁去参加明天的会议？(是)你还是我？", "p": "Shuí qù cānjiā míngtiān de huìyì? (Shì) nǐ háishì wǒ?", "en": "Who is going to attend tomorrow's conference? Is it you or me?", "vi": "Ai đi tham dự cuộc họp ngày mai? Là bạn hay là tôi?" },
+        { "zh": "你喜欢住什么样的房间？(是)比较大的还是比较小的？", "p": "Nǐ xǐhuan zhù shénmeyàng de fángjiān? (Shì) bǐjiào dà de háishì bǐjiào xiǎo de?", "en": "What kind of room do you like to live in? A relatively big one or a relatively small one?", "vi": "Bạn thích ở căn phòng như thế nào? Phòng tương đối to hay tương đối nhỏ?" }
+      ],
+      "timeLabel": "07:15"
+    },
+    {
+      "t": "Nêu quan điểm cá nhân「对 + someone + 来说」(đối với... mà nói)",
+      "structure": "对 (duì) + [我 / 你 / 大家 / N.] + 来说 (lái shuō)，[Nhận định / Ý kiến]",
+      "useVi": "Dẫn ra góc nhìn hoặc đánh giá chủ quan từ lập trường của một người/nhóm người cụ thể (\"đối với tôi/bạn/mọi người mà nói...\").",
+      "examples": [
+        { "zh": "对我来说，房间大小一点儿也不重要。", "p": "Duì wǒ lái shuō, fángjiān dàxiǎo yìdiǎnr yě bú zhòngyào.", "en": "For me, the size of a room does not matter at all.", "vi": "Đối với tôi mà nói, kích thước phòng không quan trọng chút nào." },
+        { "zh": "对你来说，你觉得什么比较重要？", "p": "Duì nǐ lái shuō, nǐ juéde shénme bǐjiào zhòngyào?", "en": "For you, what do you think is more important?", "vi": "Đối với bạn mà nói, bạn thấy điều gì tương đối quan trọng?" }
+      ],
+      "timeLabel": "08:19"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Căn phòng mình thích",
+      "timeLabel": "04:52",
+      "lines": [
+        { "speaker": "A", "zh": "你喜欢住什么样的房间？比较大的还是比较小的？", "p": "Nǐ xǐhuan zhù shénmeyàng de fángjiān? Bǐjiào dà de háishì bǐjiào xiǎo de?", "en": "What kind of room do you like living in? A relatively big one or a relatively small one?", "vi": "Bạn thích ở phòng như thế nào? Phòng khá to hay khá nhỏ?" },
+        { "speaker": "B", "zh": "对我来说，房间大小一点儿也不重要。", "p": "Duì wǒ lái shuō, fángjiān dàxiǎo yìdiǎnr yě bú zhòngyào.", "en": "To me, the room size doesn't matter at all.", "vi": "Với mình mà nói, phòng to hay nhỏ chẳng quan trọng chút nào." },
+        { "speaker": "A", "zh": "那对你来说，什么比较重要？", "p": "Nà duì nǐ lái shuō, shénme bǐjiào zhòngyào?", "en": "Then to you, what is relatively important?", "vi": "Vậy đối với bạn thì điều gì tương đối quan trọng?" },
+        { "speaker": "B", "zh": "我更关心的是有没有空调和冰箱。", "p": "Wǒ gèng guānxīn de shì yǒu méiyǒu kōngtiáo hé bīngxiāng.", "en": "What I care about more is whether there is air-conditioning and a refrigerator.", "vi": "Điều mình quan tâm hơn là có điều hòa và tủ lạnh hay không." },
+        { "speaker": "A", "zh": "你还有什么其他的要求？", "p": "Nǐ hái yǒu shénme qítā de yāoqiú?", "en": "Do you have any other requirements?", "vi": "Bạn còn có yêu cầu nào khác không?" },
+        { "speaker": "B", "zh": "附近需要有个大超市，买东西方便，我的客人和邻居会经常来吃饭。", "p": "Fùjìn xūyào yǒu ge dà chāoshì, mǎi dōngxi fāngbiàn, wǒ de kèrén hé línjū huì jīngcháng lái chīfàn.", "en": "There needs to be a big supermarket nearby for convenient shopping; my guests and neighbors will often come over to eat.", "vi": "Gần đó cần có một siêu thị lớn để mua đồ cho tiện, khách và hàng xóm của mình sẽ thường xuyên đến ăn cơm." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「比较」(khá, tương đối): 他的个子比较高 / 我喜欢住比较大的房间; 「关心」(quan tâm): 妈妈非常关心我 / 我更关心的是房间里有没有空调; 「要求」(v. & n.): 老师要求我们明天不要迟到 / 你还有什么其他的要求？",
+    "Exercise (10:11): 1. 你喜欢住什么样的房间？→ b. 比较大的 | 2. 你对房间的要求是什么？→ c. 有空调 | 3. 你觉得房间的大小重要吗？→ a. 不重要。"
+  ]
+}

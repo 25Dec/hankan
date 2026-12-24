@@ -1,0 +1,72 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 6,
+  "moduleTitle": "Week 6 Commonly used sentence structures learning",
+  "itemId": "fEeeU",
+  "lessonTitle": "第四课 钱快被我花完了 (Lesson 4 I almost spent all of my money)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/fEeeU/qian-kuai-bei-wo-hua-wan-liao-qian-kuai-bei-wo-hua-wan-le",
+  "durationSec": 733,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "生气", "p": "shēngqì", "mEn": "angry; to get angry", "mVi": "tức giận, giận dữ" },
+    { "w": "笔记本", "p": "bǐjìběn", "mEn": "notebook (笔记本电脑 = laptop)", "mVi": "sổ ghi chép (笔记本电脑 = máy tính xách tay)" },
+    { "w": "还是", "p": "háishì", "mEn": "had better (suggestion)", "mVi": "hay là... đi, vẫn nên... (đề nghị)" },
+    { "w": "信用卡", "p": "xìnyòngkǎ", "mEn": "credit card", "mVi": "thẻ tín dụng" },
+    { "w": "被", "p": "bèi", "mEn": "passive voice marker (by)", "mVi": "bị, được (giới từ câu bị động)" },
+    { "w": "花", "p": "huā", "mEn": "to spend (money, time)", "mVi": "tiêu (tiền), tốn (thời gian)" },
+    { "w": "着急", "p": "zháojí", "mEn": "anxious; worried", "mVi": "lo lắng, sốt ruột" },
+    { "w": "办法", "p": "bànfǎ", "mEn": "method; way; solution", "mVi": "biện pháp, cách giải quyết" },
+    { "w": "一共", "p": "yígòng", "mEn": "in total; altogether", "mVi": "tổng cộng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc lựa chọn một trong hai「不是……，就是……」(không phải... thì cũng là...)",
+      "structure": "Subj. + 不是 (bú shì) + A，就是 (jiù shì) + B",
+      "useVi": "Biểu thị chỉ có hai khả năng xảy ra, không rơi vào trường hợp A thì chắc chắn rơi vào trường hợp B.",
+      "examples": [
+        { "zh": "他不是在图书馆看书，就是在体育馆打球。", "p": "Tā bú shì zài túshūguǎn kànshū, jiù shì zài tǐyùguǎn dǎqiú.", "en": "He is either reading books in the library or playing ball in the gym.", "vi": "Anh ấy không đọc sách ở thư viện thì cũng đang chơi bóng ở nhà thi đấu." },
+        { "zh": "我发现你不是手机有问题，就是电脑有问题。", "p": "Wǒ fāxiàn nǐ bú shì shǒujī yǒu wèntí, jiù shì diànnǎo yǒu wèntí.", "en": "I notice that either your phone has a problem or your computer has a problem.", "vi": "Mình thấy bạn không hỏng điện thoại thì cũng hỏng máy tính." }
+      ],
+      "timeLabel": "06:43"
+    },
+    {
+      "t": "Phó từ khuyên nhủ/lựa chọn tốt hơn「还是……(吧)」(vẫn nên / hay là... đi)",
+      "structure": "Subj. + 还是 (háishì) + V./VP + (吧)",
+      "useVi": "Đưa ra quyết định hoặc lời khuyên sau khi cân nhắc (\"tốt hơn là nên / hay là... đi\"). Tổng hợp đủ 3 nghĩa của「还是」trong HSK 3: câu hỏi lựa chọn (5.3), \"vẫn\" (5.1), và \"vẫn nên\" (6.4).",
+      "examples": [
+        { "zh": "我还是骑车去吧，打车太贵了。", "p": "Wǒ háishì qíchē qù ba, dǎchē tài guì le.", "en": "I'd better go by bike instead, taking a taxi is too expensive.", "vi": "Tôi vẫn nên đạp xe đi thì hơn, đi taxi đắt quá." },
+        { "zh": "你还是买个新电脑吧。", "p": "Nǐ háishì mǎi ge xīn diànnǎo ba.", "en": "You'd better buy a new computer.", "vi": "Bạn vẫn nên mua một chiếc máy tính mới đi." }
+      ],
+      "timeLabel": "07:48"
+    },
+    {
+      "t": "Câu bị động chữ「被」(Subj. + 被 + [Agent] + V. + thành phần khác)",
+      "structure": "Subj. (đối tượng chịu tác động) + 被 (bèi) + (Tác nhân) + V. + [Bổ ngữ / 了 / ...]",
+      "useVi": "Biểu thị chủ ngữ chịu tác động từ người/vật khác (\"bị / được...\"). Tác nhân sau「被」có thể lược bỏ nếu không cần nêu rõ; động từ thường phải có bổ ngữ hoặc「了」đi kèm.",
+      "examples": [
+        { "zh": "你的自行车呢？— 被我借给我姐姐了。", "p": "Nǐ de zìxíngchē ne? — Bèi wǒ jiè gěi wǒ jiějie le.", "en": "Where is your bike? — It was lent to my older sister by me.", "vi": "Xe đạp của bạn đâu? — Bị mình cho chị gái mượn rồi." },
+        { "zh": "我信用卡里的钱已经快被我花完了。", "p": "Wǒ xìnyòngkǎ lǐ de qián yǐjīng kuài bèi wǒ huā wán le.", "en": "The money on my credit card has almost all been spent by me.", "vi": "Tiền trong thẻ tín dụng của tôi gần như đã bị tôi tiêu sạch rồi." }
+      ],
+      "timeLabel": "08:52"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Máy tính lại hỏng, tiền sắp tiêu hết",
+      "timeLabel": "04:20",
+      "lines": [
+        { "speaker": "A", "zh": "真让人生气，我的笔记本电脑又有问题了！", "p": "Zhēn ràng rén shēngqì, wǒ de bǐjìběn diànnǎo yòu yǒu wèntí le!", "en": "So infuriating—my laptop has a problem again!", "vi": "Thật bực mình quá, laptop của mình lại có vấn đề nữa rồi!" },
+        { "speaker": "B", "zh": "我发现你不是手机有问题，就是电脑有问题，你还是买个新的吧。", "p": "Wǒ fāxiàn nǐ bú shì shǒujī yǒu wèntí, jiù shì diànnǎo yǒu wèntí, nǐ háishì mǎi ge xīn de ba.", "en": "I notice it's either your phone or your computer having issues; you'd better buy a new one.", "vi": "Mình thấy bạn không hỏng điện thoại thì hỏng máy tính, bạn vẫn nên mua cái mới đi." },
+        { "speaker": "A", "zh": "我信用卡里的钱已经快被我花完了。", "p": "Wǒ xìnyòngkǎ lǐ de qián yǐjīng kuài bèi wǒ huā wán le.", "en": "The money on my credit card has almost all been spent by me.", "vi": "Tiền trong thẻ tín dụng của mình gần như sắp tiêu hết sạch rồi." },
+        { "speaker": "B", "zh": "别着急，我有一个好办法。我家一共有四个电脑，可以借你一个。", "p": "Bié zháojí, wǒ yǒu yí ge hǎo bànfǎ. Wǒ jiā yígòng yǒu sì ge diànnǎo, kěyǐ jiè nǐ yí ge.", "en": "Don't worry, I have a good idea. My family has four computers in total; I can lend you one.", "vi": "Đừng lo, mình có một cách hay. Nhà mình tổng cộng có bốn cái máy tính, có thể cho bạn mượn một cái." },
+        { "speaker": "A", "zh": "我一买了新的就还给你。", "p": "Wǒ yì mǎi le xīn de jiù huán gěi nǐ.", "en": "I'll return it to you as soon as I buy a new one.", "vi": "Mình mua cái mới xong là trả lại bạn ngay." },
+        { "speaker": "B", "zh": "你拿着用吧，什么时候还都可以。", "p": "Nǐ názhe yòng ba, shénme shíhou huán dōu kěyǐ.", "en": "Just take it and use it; you can return it anytime.", "vi": "Bạn cứ cầm lấy dùng đi, lúc nào trả cũng được." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「着急」(sốt ruột, lo lắng): 别着急，我有一个好办法 / 时间还早，别着急！; Lưu ý câu chữ「被」thường mang sắc thái sự việc không mong muốn hoặc kết quả ngoài ý muốn (钱快被我花完了).",
+    "Exercise (10:44): 1. 我的笔记本电脑又有问题了 → b. 别着急 | 2. 你一共有几个手机？→ a. 四个 | 3. 买电脑你一共花了多少钱？→ c. 一千块。"
+  ]
+}

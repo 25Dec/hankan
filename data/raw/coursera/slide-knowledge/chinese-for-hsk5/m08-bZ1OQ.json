@@ -1,0 +1,42 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 8,
+  "moduleTitle": "汉语知识与技能·八 写作篇（二）",
+  "itemId": "bZ1OQ",
+  "lessonTitle": "第36课 表达方法——叙述（1）(Viết — Tự sự I: 5 phương thức biểu đạt, 6 yếu tố & 3 ngôi kể)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/bZ1OQ/zhi-shi-yu-ji-neng-di-36ke",
+  "durationSec": 457,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "叙述", "p": "xùshù", "mEn": "v./n. to narrate; narration", "mVi": "tự sự, kể lại" },
+    { "w": "描写", "p": "miáoxiě", "mEn": "v. to describe; to depict", "mVi": "miêu tả" },
+    { "w": "议论", "p": "yìlùn", "mEn": "v./n. to argue; argumentation", "mVi": "nghị luận, bình luận" },
+    { "w": "抒情", "p": "shūqíng", "mEn": "v. to express emotion (lyrical)", "mVi": "biểu cảm, trữ tình" },
+    { "w": "来龙去脉", "p": "láilóng qùmài", "mEn": "idiom: origin and development of an event", "mVi": "đầu đuôi ngọn ngành" },
+    { "w": "人称", "p": "rénchēng", "mEn": "n. grammatical person (1st/2nd/3rd)", "mVi": "ngôi kể (ngôi thứ nhất/hai/ba)" },
+    { "w": "亲身", "p": "qīnshēn", "mEn": "adv./adj. personal; firsthand", "mVi": "đích thân, tự mình trải qua" },
+    { "w": "善良", "p": "shànliáng", "mEn": "adj. kind-hearted; good", "mVi": "hiền lành, lương thiện" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "6 yếu tố Tự sự & chọn Ngôi kể (第一 · 第二 · 第三人称) khi viết đoạn 80 chữ Q99",
+      "structure": "5 phương thức biểu đạt: 叙述 · 描写 · 说明 · 议论 · 抒情 | 6 yếu tố: 时间 · 地点 · 人物 · 事件 · 原因 · 结果 | Ngôi kể: 我/我们 (chân thực) · 你/你们 (gần gũi) · 他/她 (khách quan, tự do không gian/thời gian)",
+      "useVi": "Tự sự phải đảm bảo mạch phát triển sự việc (来龙去脉) và gửi gắm tình cảm/đạo lý (寓情、寓理). Khi viết bài Q99 cho 5 từ khóa, kết hợp đủ 6 yếu tố và giữ nhất quán 1 ngôi kể (dùng ngôi thứ nhất 我 cho cảm giác chân thực như trải nghiệm cá nhân; ngôi thứ ba 他 linh hoạt vượt không gian/thời gian).",
+      "timeLabel": "04:36",
+      "examples": [
+        {
+          "zh": "[Đề mẫu Q99: 元旦、放松、礼物、表演、善良] 元旦时学校放假，可以放松一下了。有两件事让我很高兴，一是收到了男朋友的一份礼物，二是跟男朋友一起去欣赏了杂技表演。在去看表演的路上，见到了几只流浪猫，男朋友去商店买来香肠给它们吃，我觉得他真是个善良的人。",
+          "p": "Yuándàn shí xuéxiào fàngjià, kěyǐ fàngsōng yíxià le...",
+          "en": "On New Year's Day school was on holiday so we could relax. Two things made me happy: receiving a gift from my boyfriend, and watching an acrobatic show with him; on the way he bought sausages for stray cats—he's truly kind-hearted.",
+          "vi": "Bài mẫu 80 chữ Q99 ghép mượt 5 từ (元旦, 放松, 礼物, 表演, 善良) bằng ngôi thứ nhất 我, kết cấu 一是……二是…… rõ ràng và kết lại bằng cảm xúc (寓情)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "2 đặc tính cốt lõi của tự sự trên slide (01:24–01:56): ① 记叙变化和发展过程，呈现线索; ② 寓情、寓理 (lồng ghép tình cảm hoặc bài học thì bài kể mới có ý nghĩa).",
+    "Ưu điểm 3 ngôi kể (04:51–06:44): 第一人称 (亲身经历, chân thực); 第二人称 (拉近距离, 亲切); 第三人称 (不受身份和时空限制, 自由灵活)."
+  ]
+}

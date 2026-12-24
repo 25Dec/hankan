@@ -1,0 +1,80 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 6,
+  "moduleTitle": "Traffic and directions",
+  "itemId": "VNWuo",
+  "lessonTitle": "Lesson 1 你怎么去 Nǐ zěnme qù? How do you go there?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/VNWuo/lecture",
+  "durationSec": 460,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "出租车", "p": "chūzū chē", "mEn": "taxi", "mVi": "xe taxi" },
+    { "w": "和……一起", "p": "hé......yìqǐ", "mEn": "together with", "mVi": "cùng với..." },
+    { "w": "回来", "p": "huílái", "mEn": "come back", "mVi": "quay về, trở lại" },
+    { "w": "后天", "p": "hòutiān", "mEn": "the day after tomorrow", "mVi": "ngày kia" },
+    { "w": "男朋友", "p": "nán péngyou", "mEn": "boyfriend", "mVi": "bạn trai" },
+    { "w": "坐", "p": "zuò", "mEn": "to sit, to take (transport)", "mVi": "ngồi, đi (bằng phương tiện)" },
+    { "w": "聊天儿", "p": "liáotiānr", "mEn": "to chat", "mVi": "trò chuyện, tán gẫu" },
+    { "w": "午饭", "p": "wǔfàn", "mEn": "lunch", "mVi": "bữa trưa" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Giới từ「和」(với): Subj. + 和 (hé) + Person + Verb + Obj.",
+      "structure": "Subj. + 和 (hé) + Person + Verb + Obj.",
+      "useVi": "Ngoài nối danh từ,「和」còn làm giới từ đặt trước đối tượng cùng thực hiện hành động, đứng TRƯỚC động từ.",
+      "examples": [
+        { "zh": "昨天我和妹妹去电影院看电影。", "p": "Zuótiān wǒ hé mèimei qù diànyǐngyuàn kàn diànyǐng.", "en": "Yesterday I went to the cinema with my younger sister.", "vi": "Hôm qua tôi đi xem phim cùng em gái." },
+        { "zh": "我喜欢和爸爸妈妈聊天儿。", "p": "Wǒ xǐhuan hé bàba māma liáotiānr.", "en": "I like chatting with my parents.", "vi": "Tôi thích trò chuyện với bố mẹ." }
+      ],
+      "timeLabel": "05:08"
+    },
+    {
+      "t": "Cấu trúc cùng nhau: Subj. + 和 (hé) + Person + 一起 (yìqǐ) + Verb + Obj.",
+      "structure": "Subj. + 和 (hé) + Person + 一起 (yìqǐ) + Verb + Obj.",
+      "useVi": "Thêm「一起」ngay sau「和 + Người」để nhấn mạnh hai bên cùng làm việc gì đó chung với nhau.",
+      "examples": [
+        { "zh": "我和姐姐一起坐出租车回家。", "p": "Wǒ hé jiějie yìqǐ zuò chūzū chē huíjiā.", "en": "I take a taxi home together with my elder sister.", "vi": "Tôi đi taxi về nhà cùng chị gái." },
+        { "zh": "我和妈妈一起吃午饭。", "p": "Wǒ hé māma yìqǐ chī wǔfàn.", "en": "I have lunch together with mom.", "vi": "Tôi ăn trưa cùng mẹ." }
+      ],
+      "timeLabel": "05:40"
+    },
+    {
+      "t": "Hỏi và nói phương tiện di chuyển: 怎么去？ / 坐 + Phương tiện + 去",
+      "structure": "Subj. + 怎么去？ | Subj. + 坐 + [Phương tiện] + 去",
+      "useVi": "Đặt phương tiện đi lại (坐出租车) TRƯỚC động từ di chuyển「去 / 回家」.",
+      "examples": [
+        { "zh": "你怎么去？— 坐出租车去。", "p": "Nǐ zěnme qù? — Zuò chūzū chē qù.", "en": "How will you go? — By taxi.", "vi": "Bạn đi bằng gì? — Đi bằng taxi." }
+      ],
+      "timeLabel": "03:48"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue Part 1",
+      "timeLabel": "03:48",
+      "lines": [
+        { "speaker": "A", "zh": "明天你去哪儿？", "p": "Míngtiān nǐ qù nǎr?", "en": "Where are you going tomorrow?", "vi": "Ngày mai bạn đi đâu?" },
+        { "speaker": "B", "zh": "我去看一个朋友。", "p": "Wǒ qù kàn yí gè péngyou.", "en": "I'm going to see a friend.", "vi": "Mình đi thăm một người bạn." },
+        { "speaker": "A", "zh": "你怎么去？", "p": "Nǐ zěnme qù?", "en": "How will you go?", "vi": "Bạn đi bằng cách nào?" },
+        { "speaker": "B", "zh": "坐出租车去。", "p": "Zuò chūzū chē qù.", "en": "By taxi.", "vi": "Đi taxi." },
+        { "speaker": "A", "zh": "你一个人去吗？", "p": "Nǐ yí gè rén qù ma?", "en": "Are you going alone?", "vi": "Bạn đi một mình à?" },
+        { "speaker": "B", "zh": "不是，我和我男朋友一起去。", "p": "Bú shì, wǒ hé wǒ nán péngyou yìqǐ qù.", "en": "No, I'm going with my boyfriend.", "vi": "Không, mình đi cùng bạn trai." }
+      ]
+    },
+    {
+      "title": "Dialogue Part 2",
+      "timeLabel": "06:28",
+      "lines": [
+        { "speaker": "A", "zh": "你明天下午能回来吗？", "p": "Nǐ míngtiān xiàwǔ néng huílái ma?", "en": "Can you come back tomorrow afternoon?", "vi": "Chiều mai bạn về được không?" },
+        { "speaker": "B", "zh": "不能。我后天上午回。", "p": "Bù néng. Wǒ hòutiān shàngwǔ huí.", "en": "No. I'll come back the morning of the day after tomorrow.", "vi": "Không được. Sáng ngày kia mình mới về." },
+        { "speaker": "A", "zh": "我们什么时候去买衣服？", "p": "Wǒmen shénme shíhou qù mǎi yīfu?", "en": "When will we go buy clothes?", "vi": "Khi nào bọn mình đi mua quần áo?" },
+        { "speaker": "B", "zh": "后天下午可以吗？", "p": "Hòutiān xiàwǔ kěyǐ ma?", "en": "Is the afternoon of the day after tomorrow okay?", "vi": "Chiều ngày kia được không?" },
+        { "speaker": "A", "zh": "可以。我们去哪个商店？", "p": "Kěyǐ. Wǒmen qù nǎ gè shāngdiàn?", "en": "Okay. Which shop should we go to?", "vi": "Được. Bọn mình đi cửa hàng nào?" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Luyện nói cuối bài (06:59): 明天你去哪儿？ / 你怎么去？ / 你和你男朋友/女朋友一起去吗？ / 你什么时候回来？"
+  ]
+}

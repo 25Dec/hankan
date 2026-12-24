@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Practices and Test Strategies",
+  "itemId": "eDuBU",
+  "lessonTitle": "第一课 听力第一和第二部分 Listening I and Listening II",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/eDuBU/ting-li-ting-li-di-1-di-20ti",
+  "durationSec": 883,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "着急", "p": "zháojí", "mEn": "anxious; worried", "mVi": "sốt ruột, lo lắng" },
+    { "w": "必须", "p": "bìxū", "mEn": "must; have to", "mVi": "phải, bắt buộc" },
+    { "w": "瘦", "p": "shòu", "mEn": "thin; slim", "mVi": "gầy, ốm" },
+    { "w": "解决", "p": "jiějué", "mEn": "to solve", "mVi": "giải quyết" },
+    { "w": "还", "p": "huán", "mEn": "to return", "mVi": "trả lại" },
+    { "w": "旧", "p": "jiù", "mEn": "old; used", "mVi": "cũ" },
+    { "w": "胖", "p": "pàng", "mEn": "fat; to gain weight", "mVi": "béo, tăng cân" },
+    { "w": "万", "p": "wàn", "mEn": "ten thousand", "mVi": "vạn (10.000)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Thực hành Nghe Phần 1 & 2 (Week 2 — Câu 1–5 & 11–15): Nhận diện bẫy thời gian, phủ định & suy luận",
+      "structure": "Bẫy 1:「以前以为…，才发现不是」(tưởng là… hóa ra không phải) | Bẫy 2:「很快就到」(sắp tới ≠ 已经到了) | Suy luận:「两年前买的 → 这是辆旧车 (✓)」",
+      "useVi": "Áp dụng quy trình 3 bước `读→抓→选/判断` vào đề luyện số 2. Đặc biệt lưu ý động từ nhận thức sai「以为」(tưởng rằng) luôn đi kèm sự thật ngược lại ở vế sau, và mốc「很快就到」(sắp đến nơi) trái nghĩa với「已经到了」(đã đến rồi).",
+      "examples": [
+        { "zh": "我以前以为北京话就是普通话，到北京两年后，我才发现不是这样的。★ 北京话和普通话是相同的。（×）", "p": "Wǒ yǐqián yǐwéi Běijīnghuà jiùshì Pǔtōnghuà... wǒ cái fāxiàn bú shì zhèyàng de. ★ Běijīnghuà hé Pǔtōnghuà shì xiāngtóng de.", "en": "I used to think Beijing dialect was Mandarin, until 2 years later I found out it's not. ★ They are the same. (False)", "vi": "Trước đây tôi tưởng tiếng Bắc Kinh là tiếng Phổ thông, đến Bắc Kinh 2 năm mới phát hiện không phải vậy → Sai (×)." },
+        { "zh": "我已经从图书馆出来了，那几本书都还了，你们等我一会儿，我很快就到。★ 他已经到了。（×）", "p": "Wǒ yǐjīng cóng túshūguǎn chūlái le... nǐmen děng wǒ yíhuìr, wǒ hěn kuài jiù dào. ★ Tā yǐjīng dào le.", "en": "I just left the library and will arrive very soon (not arrived yet). ★ He has already arrived. (False)", "vi": "Tôi vừa ra khỏi thư viện, mọi người đợi chút, tôi sắp tới rồi (chưa đến) → Sai (×)." }
+      ],
+      "timeLabel": "11:00"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Practice Paper 2 Listening I & II (Câu 1–5 & 11–15)",
+      "timeLabel": "03:47",
+      "lines": [
+        { "speaker": "1 (F/M)", "zh": "女：你一直看手表，有什么着急的事情吗？ / 男：我九点前必须回到办公室，经理有事情找我，再见。（B）", "p": "Nǚ: Nǐ yìzhí kàn shǒubiǎo... / Nán: Wǒ jiǔ diǎn qián bìxū huídào bàngōngshì... (B)", "en": "Checking watch urgently to return to office before 9 -> B.", "vi": "Cứ nhìn đồng hồ vì phải về văn phòng trước 9 giờ → Đáp án B." },
+        { "speaker": "2 (M/F)", "zh": "男：你想什么呢？要出去吗？ / 女：明天同学结婚，我在想穿哪双鞋好呢。（C）", "p": "Nǚ: Míngtiān tóngxué jiéhūn, wǒ zài xiǎng chuān nǎ shuāng xié hǎo ne. (C)", "en": "Thinking about which pair of shoes to wear to a classmate's wedding -> C.", "vi": "Ngày mai bạn học kết hôn, đang nghĩ đi đôi giày nào → Đáp án C." },
+        { "speaker": "3 (F/M)", "zh": "女：你每天都骑自行车上下班？ / 男：是，我骑了四个月了，一共瘦了六斤。（E）", "p": "Nán: Shì, wǒ qí le sì ge yuè le, yígòng shòu le liù jīn. (E)", "en": "Cycled to work for 4 months, lost 6 jin -> E.", "vi": "Đạp xe đi làm 4 tháng, gầy đi tổng cộng 6 cân (3kg) → Đáp án E." },
+        { "speaker": "4 (M/F)", "zh": "男：真的不需要吃药吗？ / 女：不需要，回去多喝水，休息两天就好了。（F）", "p": "Nǚ: Bù xūyào, huíqù duō hē shuǐ, xiūxi liǎng tiān jiù hǎo le. (F)", "en": "No medicine needed, drink more water and rest two days -> F.", "vi": "Không cần uống thuốc, về uống nhiều nước nghỉ hai ngày là khỏi → Đáp án F." },
+        { "speaker": "5 (F/M)", "zh": "女：你看，上次出现的问题，我已经解决了。 / 男：好极了！只是你要注意身体，我记得你有一个多星期没去跑步了。（A）", "p": "Nǚ: Shàng cì chūxiàn de wèntí, wǒ yǐjīng jiějué le. (A)", "en": "Solved the previous issue on laptop/work -> A.", "vi": "Vấn đề lần trước đã giải quyết xong rồi → Đáp án A." },
+        { "speaker": "11–15", "zh": "11. 北京话≠普通话 (×) | 12. 上八楼，八零三会议室 → 会议室在8层 (✓) | 13. 很快就到 ≠ 已经到了 (×) | 14. 两年前买的二十多万 → 这是辆旧车 (✓) | 15. 小孩子认为蛋糕越甜越好吃 → 小孩子爱吃蛋糕 (✓)", "p": "11-×, 12-✓, 13-×, 14-✓, 15-✓", "en": "True/False answers for Q11–15: 11-F, 12-T, 13-F, 14-T, 15-T.", "vi": "Đáp án Đúng/Sai Câu 11–15: 11-×, 12-✓, 13-×, 14-✓, 15-✓." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Đáp án Nghe Phần 1 (Câu 1–5): 1-B, 2-C, 3-E, 4-F, 5-A.",
+    "Đáp án Nghe Phần 2 (Câu 11–15): 11-×, 12-✓ (8楼 = 8层), 13-×, 14-✓ (suy luận xe mua từ 2 năm trước = 旧车), 15-✓ (越甜越好吃)."
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 1,
+  "moduleTitle": "Greetings and numbers",
+  "itemId": "Kx8EM",
+  "lessonTitle": "Lesson 3 你多大了Nǐ duō dà le？ How old are you?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/Kx8EM/lecture",
+  "durationSec": 646,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "英国", "p": "Yīngguó", "mEn": "Britain", "mVi": "nước Anh" },
+    { "w": "韩国", "p": "Hánguó", "mEn": "South Korea", "mVi": "Hàn Quốc" },
+    { "w": "埃及", "p": "Āijí", "mEn": "Egypt", "mVi": "Ai Cập" },
+    { "w": "澳大利亚", "p": "Àodàlìyà", "mEn": "Australia", "mVi": "Úc, Australia" },
+    { "w": "零", "p": "líng", "mEn": "0", "mVi": "số không (0)" },
+    { "w": "一", "p": "yī", "mEn": "1", "mVi": "một (1)" },
+    { "w": "二", "p": "èr", "mEn": "2", "mVi": "hai (2)" },
+    { "w": "三", "p": "sān", "mEn": "3", "mVi": "ba (3)" },
+    { "w": "四", "p": "sì", "mEn": "4", "mVi": "bốn (4)" },
+    { "w": "五", "p": "wǔ", "mEn": "5", "mVi": "năm (5)" },
+    { "w": "六", "p": "liù", "mEn": "6", "mVi": "sáu (6)" },
+    { "w": "七", "p": "qī", "mEn": "7", "mVi": "bảy (7)" },
+    { "w": "八", "p": "bā", "mEn": "8", "mVi": "tám (8)" },
+    { "w": "九", "p": "jiǔ", "mEn": "9", "mVi": "chín (9)" },
+    { "w": "十", "p": "shí", "mEn": "10", "mVi": "mười (10)" },
+    { "w": "大熊猫", "p": "dàxióngmāo", "mEn": "giant panda", "mVi": "gấu trúc lớn" },
+    { "w": "多大", "p": "duō dà", "mEn": "how old", "mVi": "bao nhiêu tuổi" },
+    { "w": "岁", "p": "suì", "mEn": "years old", "mVi": "tuổi" },
+    { "w": "呢", "p": "ne", "mEn": "question particle (and...?)", "mVi": "nhỉ, thì sao?" },
+    { "w": "她", "p": "tā", "mEn": "she", "mVi": "cô ấy" },
+    { "w": "他", "p": "tā", "mEn": "he", "mVi": "anh ấy" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Quy tắc đọc số đếm 0–99 trong tiếng Trung",
+      "structure": "11–19: 十 + đơn vị | 20–99: chục + 十 + (đơn vị)",
+      "useVi": "Ghép trực tiếp theo quy tắc thập phân: 11 = 十一 (shí yī), 12 = 十二 (shí èr), 20 = 二十 (èr shí), 23 = 二十三 (èr shí sān), 34 = 三十四, 47 = 四十七, 56 = 五十六, 69 = 六十九, 78 = 七十八, 85 = 八十五, 99 = 九十九.",
+      "examples": [
+        { "zh": "二十四", "p": "èr shí sì", "en": "24", "vi": "24" },
+        { "zh": "二十一", "p": "èr shí yī", "en": "21", "vi": "21" },
+        { "zh": "十八", "p": "shí bā", "en": "18", "vi": "18" }
+      ],
+      "timeLabel": "03:03"
+    },
+    {
+      "t": "Hỏi và trả lời tuổi: Subj. + 多大了？ / Subj. + Số + 岁。",
+      "structure": "A: Subj. + 多大了？ / B: Subj. + [Số] + 岁。",
+      "useVi": "Hỏi tuổi bằng「多大了」(thường dùng cho người lớn/chung) và trả lời trực tiếp bằng「Số + 岁」mà không cần động từ「是」.",
+      "examples": [
+        { "zh": "你多大了？", "p": "Nǐ duō dà le?", "en": "How old are you?", "vi": "Bạn bao nhiêu tuổi rồi?" },
+        { "zh": "我二十四岁。", "p": "Wǒ èr shí sì suì.", "en": "I am 24 years old.", "vi": "Tôi 24 tuổi." },
+        { "zh": "他十八岁。", "p": "Tā shí bā suì.", "en": "He is 18 years old.", "vi": "Cậu ấy 18 tuổi." }
+      ],
+      "timeLabel": "05:04"
+    },
+    {
+      "t": "Câu hỏi tỉnh lược: Topic + 呢 (ne)",
+      "structure": "Topic + 呢 (ne)",
+      "useVi": "Đặt trợ từ「呢」sau đại từ/danh từ để hỏi ngược lại cùng nội dung vừa nhắc ở câu trước (\"Còn ... thì sao?\").",
+      "examples": [
+        { "zh": "我十六岁。你呢？", "p": "Wǒ shí liù suì. Nǐ ne?", "en": "I am 16. And you?", "vi": "Tôi 16 tuổi. Còn bạn thì sao?" },
+        { "zh": "我是中国人。你呢？", "p": "Wǒ shì Zhōngguó rén. Nǐ ne?", "en": "I am Chinese. And you?", "vi": "Tôi là người Trung Quốc. Còn bạn thì sao?" }
+      ],
+      "timeLabel": "07:06"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue 1",
+      "timeLabel": "05:04",
+      "lines": [
+        { "speaker": "A", "zh": "你多大了？", "p": "Nǐ duō dà le?", "en": "How old are you?", "vi": "Bạn bao nhiêu tuổi rồi?" },
+        { "speaker": "B", "zh": "我二十四岁。你呢？", "p": "Wǒ èr shí sì suì. Nǐ ne?", "en": "I am 24 years old. And you?", "vi": "Tôi 24 tuổi. Còn bạn thì sao?" },
+        { "speaker": "A", "zh": "我二十一岁。", "p": "Wǒ èr shí yī suì.", "en": "I am 21 years old.", "vi": "Tôi 21 tuổi." },
+        { "speaker": "B", "zh": "他多大了？", "p": "Tā duō dà le?", "en": "How old is he?", "vi": "Anh ấy bao nhiêu tuổi rồi?" },
+        { "speaker": "A", "zh": "他十八岁。", "p": "Tā shí bā suì.", "en": "He is 18 years old.", "vi": "Anh ấy 18 tuổi." }
+      ]
+    },
+    {
+      "title": "Dialogue 2 (Topic + ne)",
+      "timeLabel": "07:06",
+      "lines": [
+        { "speaker": "A", "zh": "你多大了？", "p": "Nǐ duō dà le?", "en": "How old are you?", "vi": "Bạn bao nhiêu tuổi rồi?" },
+        { "speaker": "B", "zh": "我十六岁。你呢？", "p": "Wǒ shí liù suì. Nǐ ne?", "en": "I am 16 years old. And you?", "vi": "Tôi 16 tuổi. Còn bạn thì sao?" },
+        { "speaker": "A", "zh": "我二十七岁。你是哪国人？", "p": "Wǒ èr shí qī suì. Nǐ shì nǎ guó rén?", "en": "I am 27 years old. Where are you from?", "vi": "Tôi 27 tuổi. Bạn là người nước nào?" },
+        { "speaker": "B", "zh": "我是中国人。你呢？", "p": "Wǒ shì Zhōngguó rén. Nǐ ne?", "en": "I am Chinese. And you?", "vi": "Tôi là người Trung Quốc. Còn bạn thì sao?" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Ôn tập quốc gia mở rộng (00:30): 英国 (Britain), 韩国 (South Korea), 埃及 (Egypt), 澳大利亚 (Australia).",
+    "Phân biệt mặt chữ (07:36): 她 (tā — she, bộ Nữ) vs 他 (tā — he, bộ Nhân đứng), phát âm giống hệt nhau.",
+    "Exercise (08:22): Nghe 3 câu đoán tuổi của 1. Àobāmǎ, 2. Zhāng Zǐyí, 3. Lín Shūháo (èr shí bā suì / wǔ shí sì suì / sān shí qī suì)."
+  ]
+}

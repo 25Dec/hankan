@@ -1,0 +1,69 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 1,
+  "moduleTitle": "Greetings and numbers",
+  "itemId": "RoZdy",
+  "lessonTitle": "Lesson 2 你是哪国人 Nǐ shì nǎ guó rén? Where are you from?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/RoZdy/lecture",
+  "durationSec": 383,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "是", "p": "shì", "mEn": "to be", "mVi": "là" },
+    { "w": "哪", "p": "nǎ", "mEn": "which", "mVi": "nào" },
+    { "w": "国", "p": "guó", "mEn": "country", "mVi": "nước, quốc gia" },
+    { "w": "人", "p": "rén", "mEn": "person", "mVi": "người" },
+    { "w": "中国", "p": "Zhōngguó", "mEn": "China", "mVi": "Trung Quốc" },
+    { "w": "美国", "p": "Měiguó", "mEn": "America", "mVi": "Mỹ, Hoa Kỳ" },
+    { "w": "意大利", "p": "Yìdàlì", "mEn": "Italy", "mVi": "Ý, Italia" },
+    { "w": "她", "p": "tā", "mEn": "she", "mVi": "cô ấy" },
+    { "w": "也", "p": "yě", "mEn": "also, too", "mVi": "cũng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu hỏi có đại từ nghi vấn: Subject + verb + question word + noun",
+      "structure": "Subject + verb + question word + noun (你是哪国人？)",
+      "useVi": "Trong tiếng Trung, đại từ nghi vấn (như「哪」) đứng nguyên tại vị trí của từ cần hỏi trong câu trần thuật, không đảo lên đầu câu như tiếng Anh.",
+      "examples": [
+        { "zh": "你是哪国人？", "p": "Nǐ shì nǎ guó rén?", "en": "Where are you from?", "vi": "Bạn là người nước nào?" },
+        { "zh": "她是哪国人？", "p": "Tā shì nǎ guó rén?", "en": "Where is she from?", "vi": "Cô ấy là người nước nào?" }
+      ],
+      "timeLabel": "00:49"
+    },
+    {
+      "t": "Câu chữ「是」nêu quốc tịch: Subj. + 是 + [Tên nước] + 人",
+      "structure": "Subject + 是 (shì) + Country + 人 (rén)",
+      "useVi": "Thêm「人」sau tên quốc gia để chỉ người nước đó, nối với chủ ngữ bằng động từ「是」.",
+      "examples": [
+        { "zh": "我是中国人。", "p": "Wǒ shì Zhōngguó rén.", "en": "I am Chinese.", "vi": "Tôi là người Trung Quốc." },
+        { "zh": "你是美国人。", "p": "Nǐ shì Měiguó rén.", "en": "You are American.", "vi": "Bạn là người Mỹ." },
+        { "zh": "她是意大利人。", "p": "Tā shì Yìdàlì rén.", "en": "She is Italian.", "vi": "Cô ấy là người Ý." }
+      ],
+      "timeLabel": "03:20"
+    },
+    {
+      "t": "Phó từ「也」(yě — cũng)",
+      "structure": "Subject + 也 (yě) + Verb/Adj",
+      "useVi": "Phó từ「也」luôn đứng trước động từ (như「是」) để diễn tả điểm tương đồng (cũng).",
+      "examples": [
+        { "zh": "她也是中国人。", "p": "Tā yě shì Zhōngguó rén.", "en": "She is also Chinese.", "vi": "Cô ấy cũng là người Trung Quốc." }
+      ],
+      "timeLabel": "04:50"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue",
+      "timeLabel": "05:49",
+      "lines": [
+        { "speaker": "A", "zh": "你是哪国人？", "p": "Nǐ shì nǎ guó rén?", "en": "Where are you from?", "vi": "Bạn là người nước nào?" },
+        { "speaker": "B", "zh": "我是中国人。你是哪国人？", "p": "Wǒ shì Zhōngguó rén. Nǐ shì nǎ guó rén?", "en": "I am Chinese. Where are you from?", "vi": "Tôi là người Trung Quốc. Còn bạn là người nước nào?" },
+        { "speaker": "A", "zh": "我是美国人。她是哪国人？", "p": "Wǒ shì Měiguó rén. Tā shì nǎ guó rén?", "en": "I am American. Where is she from?", "vi": "Tôi là người Mỹ. Cô ấy là người nước nào?" },
+        { "speaker": "B", "zh": "她也是中国人。", "p": "Tā yě shì Zhōngguó rén.", "en": "She is also Chinese.", "vi": "Cô ấy cũng là người Trung Quốc." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise (04:05): Nghe video và nối nhân vật (1. Xùdōng, 2. Kǎilì, 3. A girl reading a book) với quốc tịch (Yìdàlì rén / Měiguó rén / Zhōngguó rén)."
+  ]
+}

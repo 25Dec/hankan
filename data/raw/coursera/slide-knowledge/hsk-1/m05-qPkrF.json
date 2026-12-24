@@ -1,0 +1,72 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 5,
+  "moduleTitle": "Shopping and food",
+  "itemId": "qPkrF",
+  "lessonTitle": "Lesson 4 我会做中国菜 Wǒ huì zuò Zhōnɡɡuó cài I can cook Chinese food",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/qPkrF/lecture",
+  "durationSec": 552,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "喂", "p": "wèi", "mEn": "hello (on the phone)", "mVi": "a lô (khi nghe điện thoại)" },
+    { "w": "这几天", "p": "zhè jǐ tiān", "mEn": "these days", "mVi": "mấy hôm nay" },
+    { "w": "做饭", "p": "zuò fàn", "mEn": "to cook", "mVi": "nấu cơm, nấu ăn" },
+    { "w": "学会", "p": "xué huì", "mEn": "have learnt", "mVi": "học được, đã biết làm" },
+    { "w": "请", "p": "qǐng", "mEn": "to invite", "mVi": "mời" },
+    { "w": "啊", "p": "a", "mEn": "sentence-final interjection", "mVi": "à, nhé, nha (trợ từ ngữ khí)" },
+    { "w": "能", "p": "néng", "mEn": "can; be able to", "mVi": "có thể (điều kiện/khả năng cho phép)" },
+    { "w": "住", "p": "zhù", "mEn": "to live", "mVi": "sống, ở tại" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Động từ năng nguyện「能」(néng): Subj. + 能 (néng) + Verb + Obj.",
+      "structure": "Subj. + 能 (néng) + Verb + Obj.",
+      "useVi": "Biểu thị khả năng hoặc điều kiện khách quan có cho phép làm việc gì hay không (rảnh rỗi đến được không, cho phép làm không).",
+      "examples": [
+        { "zh": "你能在这儿写你的中文名字吗？", "p": "Nǐ néng zài zhèr xiě nǐ de zhōngwén míngzi ma?", "en": "Can you write your Chinese name here?", "vi": "Bạn có thể viết tên tiếng Trung của bạn ở đây không?" },
+        { "zh": "今天下午你能来吗？", "p": "Jīntiān xiàwǔ nǐ néng lái ma?", "en": "Can you come this afternoon?", "vi": "Chiều nay bạn có đến được không?" },
+        { "zh": "星期四下午你们能来吗？— 能！", "p": "Xīngqī sì xiàwǔ nǐmen néng lái ma? — Néng!", "en": "Can you come on Thursday afternoon? — Yes!", "vi": "Chiều thứ Năm các bạn đến được không? — Được!" }
+      ],
+      "timeLabel": "03:47"
+    },
+    {
+      "t": "Câu kiêm ngữ mời ai làm gì: 请 + Người + 来/去 + Verb & Bổ ngữ kết quả「学会」",
+      "structure": "Subj. + 请 + Person + Verb | Verb + 住 + 在 + Place",
+      "useVi": "「请 + Người + 来我家吃饭」biểu thị lời mời;「住在 + Địa điểm」(你住在哪儿？) đặt「在」ngay sau động từ「住」.",
+      "examples": [
+        { "zh": "我想请你和小月来我家吃饭。", "p": "Wǒ xiǎng qǐng nǐ hé Xiǎoyuè lái wǒ jiā chīfàn.", "en": "I want to invite you and Xiaoyue to my home for dinner.", "vi": "Mình muốn mời bạn và Tiểu Nguyệt đến nhà mình ăn cơm." },
+        { "zh": "你学会了吗？— 学会了。", "p": "Nǐ xué huì le ma? — Xué huì le.", "en": "Have you learned it? — Yes, I have.", "vi": "Bạn học được chưa? — Học được rồi." },
+        { "zh": "你住在哪儿？", "p": "Nǐ zhù zài nǎr?", "en": "Where do you live?", "vi": "Bạn sống ở đâu?" }
+      ],
+      "timeLabel": "06:11"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue Part 1",
+      "timeLabel": "06:11",
+      "lines": [
+        { "speaker": "A", "zh": "喂！你好！我是小蓓。是小裴吗？", "p": "Wèi! Nǐ hǎo! Wǒ shì Xiǎobèi. Shì Xiǎopéi ma?", "en": "Hello! This is Xiaobei. Is that Xiaopei?", "vi": "A lô! Chào bạn! Mình là Tiểu Bội. Có phải Tiểu Bùi không?" },
+        { "speaker": "B", "zh": "对，我是小裴。小蓓，你怎么样？", "p": "Duì, wǒ shì Xiǎopéi. Xiǎobèi, nǐ zěnmeyàng?", "en": "Yes, this is Xiaopei. Xiaobei, how are you?", "vi": "Đúng, mình là Tiểu Bùi. Tiểu Bội, bạn dạo này thế nào?" },
+        { "speaker": "A", "zh": "我很好。我这几天学做饭呢！", "p": "Wǒ hěn hǎo. Wǒ zhè jǐ tiān xué zuòfàn ne!", "en": "I'm fine. I've been learning to cook these days!", "vi": "Mình khỏe. Mấy hôm nay mình đang học nấu ăn!" },
+        { "speaker": "B", "zh": "是吗？你学会了吗？", "p": "Shì ma? Nǐ xué huì le ma?", "en": "Really? Have you learned how?", "vi": "Thật sao? Bạn học được chưa?" },
+        { "speaker": "A", "zh": "学会了。我想请你和小月来我家吃饭。", "p": "Xué huì le. Wǒ xiǎng qǐng nǐ hé Xiǎoyuè lái wǒ jiā chīfàn.", "en": "Yes. I'd like to invite you and Xiaoyue to my home for dinner.", "vi": "Học được rồi. Mình muốn mời bạn và Tiểu Nguyệt đến nhà mình ăn cơm." }
+      ]
+    },
+    {
+      "title": "Dialogue Part 2",
+      "timeLabel": "07:00",
+      "lines": [
+        { "speaker": "B", "zh": "好啊！谢谢！什么时候？", "p": "Hǎo a! Xièxie! Shénme shíhou?", "en": "Great! Thanks! When?", "vi": "Hay quá! Cảm ơn! Khi nào vậy?" },
+        { "speaker": "A", "zh": "星期四下午你们能来吗？", "p": "Xīngqī sì xiàwǔ nǐmen néng lái ma?", "en": "Can you come on Thursday afternoon?", "vi": "Chiều thứ Năm các bạn có đến được không?" },
+        { "speaker": "B", "zh": "能！几点呀？", "p": "Néng! Jǐ diǎn ya?", "en": "Yes! What time?", "vi": "Được! Mấy giờ thế?" },
+        { "speaker": "A", "zh": "五点可以吗？", "p": "Wǔ diǎn kěyǐ ma?", "en": "Is 5 o'clock okay?", "vi": "5 giờ được không?" },
+        { "speaker": "B", "zh": "可以。星期四见！……你住在哪儿？", "p": "Kěyǐ. Xīngqī sì jiàn! ...... Nǐ zhù zài nǎr?", "en": "Yes. See you Thursday! ...Where do you live?", "vi": "Được. Thứ Năm gặp nhé! ...À, bạn sống ở đâu?" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise nối hỏi-đáp (07:15): 1. 你学什么呢？→ B (学做中国饭呢) | 2. 你什么时候来我家？→ D (明天下午三点) | 3. 你住在哪儿？→ E (北京) | 4. 你买了什么？→ A (咖啡) | 5. 这件衣服多少钱？→ C (八十七块)."
+  ]
+}

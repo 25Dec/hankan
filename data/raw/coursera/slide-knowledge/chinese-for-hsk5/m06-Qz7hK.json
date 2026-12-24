@@ -1,0 +1,79 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 6,
+  "moduleTitle": "汉语知识与技能·六 语法词汇篇（二）",
+  "itemId": "Qz7hK",
+  "lessonTitle": "第26课 定语及状语 (Cú pháp — Định ngữ đa tầng & Vị trí Trạng ngữ trước/sau chủ ngữ)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/Qz7hK/zhi-shi-yu-ji-neng-di-26ke",
+  "durationSec": 609,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "定语", "p": "dìngyǔ", "mEn": "n. attributive modifier", "mVi": "định ngữ" },
+    { "w": "状语", "p": "zhuàngyǔ", "mEn": "n. adverbial modifier", "mVi": "trạng ngữ" },
+    { "w": "满足", "p": "mǎnzú", "mEn": "v. to satisfy; to meet (needs/wishes)", "mVi": "đáp ứng, thỏa mãn" },
+    { "w": "愿望", "p": "yuànwàng", "mEn": "n. wish; desire", "mVi": "nguyện vọng, mong ước" },
+    { "w": "建筑", "p": "jiànzhù", "mEn": "n. building; architecture", "mVi": "kiến trúc, công trình xây dựng" },
+    { "w": "随着", "p": "suízhe", "mEn": "prep. along with; as (something changes)", "mVi": "cùng với, theo sự thay đổi của" },
+    { "w": "购买", "p": "gòumǎi", "mEn": "v. to purchase; to buy", "mVi": "mua sắm" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Trật tự nhiều Định ngữ trước danh từ (多个定语的顺序)",
+      "structure": "① 指示代词/数词 + 量词 + 其它定语 (这件漂亮的衣服 / 一座现代建筑) | ② 带“的”字的定语 + 不带“的”字的定语 (紧张的工作时间 / 优秀的公司员工)",
+      "useVi": "Khung định ngữ chuẩn 「定语 + (的) + 名词性成分」. Khi có nhiều định ngữ bổ nghĩa cùng một danh từ (cực hay thi sắp xếp câu HSK 5): (1) đại từ chỉ thị/số từ + lượng từ đứng TRƯỚC định ngữ miêu tả (không nói 漂亮的这件衣服); (2) định ngữ có chữ 的 đứng TRƯỚC định ngữ không có chữ 的 (định ngữ bản chất gắn sát trung tâm ngữ: 紧张的工作时间, 优秀的公司员工).",
+      "timeLabel": "04:51",
+      "examples": [
+        {
+          "zh": "妈妈总是会尽力满足孩子的愿望。/ 那个正在吃饭的人就是小王。",
+          "p": "Māma zǒngshì huì jìnlì mǎnzú háizi de yuànwàng. / Nàge zhèngzài chīfàn de rén jiùshì Xiǎo Wáng.",
+          "en": "Mom always tries her best to fulfill the child's wishes. / The person eating over there is Xiao Wang.",
+          "vi": "Mẹ luôn cố hết sức đáp ứng nguyện vọng của con. / Người đang ăn cơm kia chính là Tiểu Vương."
+        },
+        {
+          "zh": "这件漂亮的衣服 / 一座现代建筑",
+          "p": "Zhè jiàn piàoliang de yīfu / yí zuò xiàndài jiànzhù",
+          "en": "This pretty piece of clothing / a modern building",
+          "vi": "Chiếc áo đẹp này / một công trình kiến trúc hiện đại (chỉ thị/số lượng đứng trước)"
+        },
+        {
+          "zh": "紧张的工作时间 / 优秀的公司员工",
+          "p": "Jǐnzhāng de gōngzuò shíjiān / yōuxiù de gōngsī yuángōng",
+          "en": "Intense working hours / outstanding company employees",
+          "vi": "Thời gian làm việc căng thẳng / nhân viên công ty xuất sắc (định ngữ có 的 đứng trước không 的)"
+        }
+      ]
+    },
+    {
+      "t": "Vị trí Trạng ngữ so với Chủ ngữ (状语与主语的位置关系)",
+      "structure": "状语 + (地) + 谓词性成分 | ① Trạng ngữ ngắn (phó từ): 主语 + 状语 + 谓语 | ② Trạng ngữ dài (随着… / 关于…): 状语，主语 + 谓语",
+      "useVi": "Trạng ngữ đứng trước vị từ để chỉ phương hướng (往右边拐), trạng thái (静静地坐着), đối tượng (为人民服务), thời gian/phạm vi/phủ định/nơi chốn (每天都不在家吃饭). Phó từ ngắn đứng sau chủ ngữ (你常常去图书馆; 我们刚刚知道这件事); đoản ngữ giới từ dài như 随着…… hoặc 关于…… thường đặt TRƯỚC chủ ngữ và ngăn cách bằng dấu phẩy.",
+      "timeLabel": "08:36",
+      "examples": [
+        {
+          "zh": "你常常去图书馆。/ 我们刚刚知道这件事。",
+          "p": "Nǐ chángcháng qù túshūguǎn. / Wǒmen gānggāng zhīdào zhè jiàn shì.",
+          "en": "You often go to the library. / We just found out about this.",
+          "vi": "Bạn thường xuyên đi thư viện. / Chúng tôi vừa mới biết chuyện này. (trạng ngữ sau chủ ngữ)"
+        },
+        {
+          "zh": "随着天气越来越热，购买空调的人也多起来了。",
+          "p": "Suízhe tiānqì yuèláiyuè rè, gòumǎi kōngtiáo de rén yě duō qǐlái le.",
+          "en": "As the weather gets hotter and hotter, more people are buying air conditioners.",
+          "vi": "Cùng với việc trời ngày càng nóng, người mua điều hòa cũng nhiều lên. (trạng ngữ dài trước chủ ngữ)"
+        },
+        {
+          "zh": "关于这件事，你最好去问他。",
+          "p": "Guānyú zhè jiàn shì, nǐ zuìhǎo qù wèn tā.",
+          "en": "Regarding this matter, you'd better go ask him.",
+          "vi": "Về chuyện này, tốt nhất bạn nên đi hỏi anh ấy."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "5 công thức tổng kết Bài 26 (09:07–09:39): 定语+(的)+名词性成分; 指示代词/数词+量词+其它定语; 带“的”字的定语+不带“的”字的定语; 状语+(地)+谓词性成分; 主语+状语+谓词性成分 (trạng ngữ dài đặt đầu câu trước chủ ngữ).",
+    "Ví dụ chuỗi 4 trạng ngữ liên tiếp trên slide (06:27): 他每天(thời gian)都(phạm vi)不(phủ định)在家(nơi chốn)吃饭。"
+  ]
+}

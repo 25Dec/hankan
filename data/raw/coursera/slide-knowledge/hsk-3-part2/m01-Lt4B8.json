@@ -1,0 +1,50 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Introduction of HSK Level 3 and Test Strategies",
+  "itemId": "Lt4B8",
+  "lessonTitle": "第一课 听力第一部分 Listening I",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/Lt4B8/ting-li-ting-li-di-1-di-10ti",
+  "durationSec": 572,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "地图", "p": "dìtú", "mEn": "map", "mVi": "bản đồ" },
+    { "w": "筷子", "p": "kuàizi", "mEn": "chopsticks", "mVi": "đũa" },
+    { "w": "电梯", "p": "diàntī", "mEn": "elevator", "mVi": "thang máy" },
+    { "w": "自行车", "p": "zìxíngchē", "mEn": "bicycle", "mVi": "xe đạp" },
+    { "w": "锻炼", "p": "duànliàn", "mEn": "to exercise", "mVi": "tập thể dục, rèn luyện" },
+    { "w": "感冒", "p": "gǎnmào", "mEn": "to catch a cold", "mVi": "bị cảm cúm" },
+    { "w": "发烧", "p": "fāshāo", "mEn": "to have a fever", "mVi": "bị sốt" },
+    { "w": "空调", "p": "kōngtiáo", "mEn": "air-conditioning", "mVi": "máy điều hòa" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Nghe Phần 1 (Câu 1–10 Chọn tranh): 3 bước「读图 → 抓关键信息 → 选图」",
+      "structure": "1. 读图 (Đọc nhanh tranh tìm từ khóa) → 2. 抓关键信息 (Bắt danh từ/động từ chủ chốt khi nghe) → 3. 选图 (Chốt đáp án)",
+      "useVi": "HSK 3 Nghe Phần 1 gồm 10 đoạn hội thoại ngắn (mỗi đoạn nghe 2 lần) ghép với tranh. Cần quét tranh trước để đoán từ khóa (địa điểm, hành động, đồ vật) rồi tập trung bắt đúng từ khóa trọng tâm như「地图、筷子、电梯、骑自行车、发烧」.",
+      "examples": [
+        { "zh": "我记得那个医院在附近，怎么找不到了呢？— 别着急，我们再看看地图。", "p": "Wǒ jìde nàge yīyuàn zài fùjìn, zěnme zhǎo bu dào le ne? — Bié zháojí, wǒmen zài kànkan dìtú.", "en": "I remember that hospital is nearby, why can't we find it? — Don't worry, let's check the map again.", "vi": "Tôi nhớ bệnh viện đó ở gần đây, sao không tìm thấy nhỉ? — Đừng lo, chúng ta xem lại bản đồ xem." },
+        { "zh": "你的筷子用得真好，是谁教你的？— 没人教我，我自己学的。", "p": "Nǐ de kuàizi yòng de zhēn hǎo, shì shéi jiāo nǐ de? — Méi rén jiāo wǒ, wǒ zìjǐ xué de.", "en": "You use chopsticks so well, who taught you? — Nobody taught me, I learned by myself.", "vi": "Bạn dùng đũa khéo quá, ai dạy bạn thế? — Không ai dạy cả, mình tự học đấy." }
+      ],
+      "timeLabel": "08:36"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Sample Paper Listening I (Câu 1–5) — Hội thoại chọn tranh",
+      "timeLabel": "05:39",
+      "lines": [
+        { "speaker": "1 (F/M)", "zh": "女：我记得那个医院在附近，怎么找不到了呢？ / 男：别着急，我们再看看地图。（F）", "p": "Nǚ: Wǒ jìde nàge yīyuàn zài fùjìn, zěnme zhǎo bu dào le ne? / Nán: Bié zháojí, wǒmen zài kànkan dìtú.", "en": "F: I remember the hospital is nearby, why can't we find it? / M: Don't worry, let's look at the map again. (F)", "vi": "Nữ: Mình nhớ bệnh viện đó ở gần đây, sao tìm không ra nhỉ? / Nam: Đừng lo, xem lại bản đồ đã. (Đáp án F)" },
+        { "speaker": "2 (M/F)", "zh": "男：你的筷子用得真好，是谁教你的？ / 女：没人教我，我自己学的。（E）", "p": "Nán: Nǐ de kuàizi yòng de zhēn hǎo, shì shéi jiāo nǐ de? / Nǚ: Méi rén jiāo wǒ, wǒ zìjǐ xué de.", "en": "M: You use chopsticks really well, who taught you? / F: Nobody, I taught myself. (E)", "vi": "Nam: Bạn dùng đũa giỏi thật, ai dạy vậy? / Nữ: Không ai dạy, mình tự học. (Đáp án E)" },
+        { "speaker": "3 (F/M)", "zh": "女：我的天！七层，你一直爬上来？为什么不坐电梯？ / 男：你真可爱，当然是因为电梯坏了。（A）", "p": "Nǚ: Wǒ de tiān! Qī céng, nǐ yìzhí pá shànglai? Wèishénme bú zuò diàntī? / Nán: Nǐ zhēn kě'ài, dāngrán shì yīnwèi diàntī huài le.", "en": "F: Oh my! 7th floor, you climbed all the way up? Why not take the elevator? / M: You're funny, of course because the elevator is broken. (A)", "vi": "Nữ: Trời ơi! Tầng 7 mà anh leo bộ lên hết à? Sao không đi thang máy? / Nam: Em thật dễ thương, đương nhiên vì thang máy hỏng rồi. (Đáp án A)" },
+        { "speaker": "4 (M/F)", "zh": "男：你每天都骑自行车上下班？ / 女：是啊，很方便，还可以锻炼身体。（B）", "p": "Nán: Nǐ měitiān dōu qí zìxíngchē shàng xià bān? / Nǚ: Shì a, hěn fāngbiàn, hái kěyǐ duànliàn shēntǐ.", "en": "M: You ride a bicycle to and from work every day? / F: Yes, it's convenient and also good exercise. (B)", "vi": "Nam: Ngày nào bạn cũng đạp xe đi làm à? / Nữ: Đúng vậy, rất tiện, lại rèn luyện sức khỏe nữa. (Đáp án B)" },
+        { "speaker": "5 (M/F)", "zh": "男：怎么突然感冒了？我看看，发烧没？ / 女：昨天晚上睡觉时忘了关空调了，我要吃药吗？（C）", "p": "Nán: Zěnme tūrán gǎnmào le? Wǒ kànkan, fāshāo méi? / Nǚ: Zuótiān wǎnshang shuìjiào shí wàng le guān kōngtiáo le, wǒ yào chīyào ma?", "en": "M: Why did you suddenly catch a cold? Let me see, any fever? / F: I forgot to turn off the AC while sleeping last night; do I need medicine? (C)", "vi": "Nam: Sao tự nhiên bị cảm thế? Để xem có sốt không? / Nữ: Tối qua ngủ quên tắt điều hòa, em có cần uống thuốc không? (Đáp án C)" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cấu trúc đề thi HSK 3 chuẩn (00:20–01:07): Tổng 80 câu / ~85 phút — Nghe 40 câu (4 phần × 10 câu, ~35 phút + 5 phút tô phiếu); Đọc 30 câu (3 phần × 10 câu, 30 phút); Viết 10 câu (Phần I 5 câu sắp xếp + Phần II 5 câu điền chữ Hán, 15 phút).",
+    "Đáp án Mẫu Phần 1 (Câu 1–5): 1-F, 2-E, 3-A, 4-B, 5-C."
+  ]
+}

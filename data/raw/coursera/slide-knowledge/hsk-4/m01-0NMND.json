@@ -1,0 +1,173 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 1,
+  "moduleTitle": "第1周 交通出行  (Week1 transportation)",
+  "itemId": "0NMND",
+  "lessonTitle": "第3课 这房子家具全 (Lesson 3 This apartment provides a whole set of furniture)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/0NMND/zhe-fang-zi-jia-ju-quan-zhe-fangzi-jiaju-quan",
+  "durationSec": 570,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "各", "p": "gè", "mEn": "pron. each; various", "mVi": "mỗi, các" },
+    { "w": "导游", "p": "dǎoyóu", "mEn": "n. guide; tour guide", "mVi": "hướng dẫn viên du lịch" },
+    { "w": "集合", "p": "jíhé", "mEn": "v. to gather; assemble", "mVi": "tập hợp" },
+    { "w": "京剧", "p": "jīngjù", "mEn": "n. Beijing opera", "mVi": "Kinh kịch" },
+    { "w": "座位", "p": "zuòwèi", "mEn": "n. seat", "mVi": "chỗ ngồi" },
+    { "w": "联系", "p": "liánxì", "mEn": "v. to contact", "mVi": "liên hệ" },
+    { "w": "报名", "p": "bàomíng", "mEn": "v. to sign up; register", "mVi": "đăng ký, ghi danh" },
+    { "w": "家具", "p": "jiājù", "mEn": "n. furniture", "mVi": "đồ nội thất" },
+    { "w": "并且", "p": "bìngqiě", "mEn": "conj. and; also; moreover", "mVi": "và, hơn nữa, đồng thời" },
+    { "w": "价格", "p": "jiàgé", "mEn": "n. price", "mVi": "giá cả" },
+    { "w": "值得", "p": "zhíde", "mEn": "v. be worth", "mVi": "đáng, xứng đáng" },
+    { "w": "考虑", "p": "kǎolǜ", "mEn": "v. to consider", "mVi": "cân nhắc, xem xét" },
+    { "w": "难道", "p": "nándào", "mEn": "adv. used to reiterate a rhetorical question", "mVi": "lẽ nào, chẳng lẽ" },
+    { "w": "严重", "p": "yánzhòng", "mEn": "adj. serious; severe", "mVi": "nghiêm trọng" },
+    { "w": "擦", "p": "cā", "mEn": "v. to scratch; rub; wipe", "mVi": "cọ xước, lau chùi" },
+    { "w": "恐怕", "p": "kǒngpà", "mEn": "adv. be afraid of; I'm afraid that", "mVi": "e rằng, sợ rằng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "各 (mỗi / các)",
+      "structure": "各 + Lượng từ/Danh từ (各位, 各地, 各国, 各家)",
+      "useVi": "Đại từ chỉ từng cá thể hoặc từng phần trong một tập hợp ('mỗi, từng, các').",
+      "timeLabel": "01:24",
+      "examples": [
+        {
+          "zh": "我姓李，是各位的导游。",
+          "p": "Wǒ xìng Lǐ, shì gè wèi de dǎoyóu.",
+          "en": "My surname is Li and I'm your tour guide.",
+          "vi": "Tôi họ Lý, là hướng dẫn viên của quý vị."
+        },
+        {
+          "zh": "各国有各国的习惯。",
+          "p": "Gè guó yǒu gè guó de xíguàn.",
+          "en": "Every country has its own customs.",
+          "vi": "Mỗi nước có tập quán riêng của nước đó."
+        }
+      ]
+    },
+    {
+      "t": "并且 (và / hơn nữa / đồng thời)",
+      "structure": "Mệnh đề/Vị ngữ 1，并且 + Mệnh đề/Vị ngữ 2",
+      "useVi": "Liên từ nối hai động từ, tính từ hoặc mệnh đề cùng tồn tại hoặc bổ sung ý tăng tiến ('và, hơn nữa').",
+      "timeLabel": "03:32",
+      "examples": [
+        {
+          "zh": "这房子家具全，电视、空调、冰箱都有，并且都很新。",
+          "p": "Zhè fángzi jiājù quán, diànshì, kōngtiáo, bīngxiāng dōu yǒu, bìngqiě dōu hěn xīn.",
+          "en": "This apartment provides a whole set of furniture and the TV, air conditioning and refrigerator are all very new.",
+          "vi": "Căn nhà này nội thất đầy đủ, TV, điều hòa, tủ lạnh đều có, hơn nữa đều rất mới."
+        },
+        {
+          "zh": "公园里有一种树，它开的花比一般的花大很多，并且花期特别长。",
+          "p": "Gōngyuán li yǒu yì zhǒng shù, tā kāi de huā bǐ yìbān de huā dà hěn duō, bìngqiě huāqī tèbié cháng.",
+          "en": "There is a tree in the park, whose flowers are much larger than ordinary ones and the flower season is particularly long.",
+          "vi": "Trong công viên có một loại cây, hoa nó nở lớn hơn nhiều so với hoa thường, đồng thời mùa hoa đặc biệt dài."
+        }
+      ]
+    },
+    {
+      "t": "难道 (lẽ nào / chẳng lẽ — câu hỏi tu từ)",
+      "structure": "难道 + S + (不/没) + V …… 吗/？",
+      "useVi": "Phó từ nhấn mạnh ngữ khí phản vấn ('chẳng lẽ, lẽ nào').",
+      "timeLabel": "07:15",
+      "examples": [
+        {
+          "zh": "你不是两点就出发了？难道路上花了两个多小时？",
+          "p": "Nǐ búshì liǎng diǎn jiù chūfā le? Nándào lùshang huāle liǎng gè duō xiǎoshí?",
+          "en": "Didn't you leave at 2 o'clock? It took you more than 2 hours on the road?",
+          "vi": "Không phải cậu xuất phát từ 2 giờ rồi sao? Chẳng lẽ đi đường mất hơn 2 tiếng đồng hồ?"
+        },
+        {
+          "zh": "难道导游没提醒你出发时间改了？他肯定提醒过大家。",
+          "p": "Nándào dǎoyóu méi tíxǐng nǐ chūfā shíjiān gǎile? Tā kěndìng tíxǐngguo dàjiā.",
+          "en": "Has the tour guide not reminded you the departure time was changed? He surely has reminded everyone.",
+          "vi": "Chẳng lẽ hướng dẫn viên chưa nhắc bạn giờ xuất phát đã đổi sao? Anh ấy chắc chắn đã nhắc mọi người rồi."
+        }
+      ]
+    },
+    {
+      "t": "恐怕 (e rằng / sợ rằng)",
+      "structure": "恐怕 + S + V / S + 恐怕 + V",
+      "useVi": "Phó từ biểu thị sự lo lắng hoặc suy đoán một kết quả không mong muốn ('e rằng, sợ rằng').",
+      "timeLabel": "07:15",
+      "examples": [
+        {
+          "zh": "恐怕一星期都不能开车了。",
+          "p": "Kǒngpà yì xīngqī dōu bù néng kāichē le.",
+          "en": "I'm afraid I won't drive for the whole week.",
+          "vi": "E rằng cả tuần đều không thể lái xe được nữa."
+        },
+        {
+          "zh": "你现在才报名，恐怕太晚了。",
+          "p": "Nǐ xiànzài cái bàomíng, kǒngpà tài wǎn le.",
+          "en": "I'm afraid it's too late for you to sign up now.",
+          "vi": "Bây giờ bạn mới đăng ký, e rằng quá muộn rồi."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41002-77)",
+      "timeLabel": "01:39",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "我姓李，是各位的导游。这是大家的护照和房卡，放下行李后请到这里集合，我们一会儿去吃饭。晚上有京剧，座位要提前联系，想看的现在报名。",
+          "p": "Wǒ xìng Lǐ, shì gèwèi de dǎoyóu. Zhè shì dàjiā de hùzhào hé fángkǎ, fàngxià xíngli hòu qǐng dào zhèlǐ jíhé, wǒmen yíhuìr qù chīfàn. Wǎnshang yǒu jīngjù, zuòwèi yào tíqián liánxì, xiǎng kàn de xiànzài bàomíng.",
+          "vi": "Tôi họ Lý, là hướng dẫn viên của quý vị. Đây là hộ chiếu và thẻ phòng của mọi người, sau khi cất hành lý xin mời tập hợp ở đây, lát nữa chúng ta đi ăn cơm. Buổi tối có Kinh kịch, chỗ ngồi cần liên hệ trước, ai muốn xem thì đăng ký ngay bây giờ."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41001)",
+      "timeLabel": "04:19",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "这房子家具全，电视、空调、冰箱都有，并且都很新；离火车站也很近，交通方便，离您公司也不远，您可以坐公共汽车甚至可以骑自行车上班，把身体也锻炼了；价格也比较便宜，真的很值得考虑。",
+          "p": "Zhè fángzi jiājù quán, diànshì, kōngtiáo, bīngxiāng dōu yǒu, bìngqiě dōu hěn xīn; lí huǒchēzhàn yě hěn jìn, jiāotōng fāngbiàn, lí nín gōngsī yě bù yuǎn, nín kěyǐ zuò gōnggòng qìchē shènzhì kěyǐ qí zìxíngchē shàngbān, bǎ shēntǐ yě duànliàn le; jiàgé yě bǐjiào piányi, zhēnde hěn zhíde kǎolǜ.",
+          "vi": "Căn nhà này nội thất đầy đủ, TV, điều hòa, tủ lạnh đều có, hơn nữa đều rất mới; cách ga tàu cũng rất gần, giao thông thuận tiện, cách công ty anh cũng không xa, anh có thể đi xe buýt thậm chí đạp xe đi làm, tiện rèn luyện sức khỏe luôn; giá cả cũng khá rẻ, thực sự rất đáng cân nhắc."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening · H41004-31)",
+      "timeLabel": "07:48",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "你不是两点就出发了？难道路上花了两个多小时？",
+          "p": "Nǐ búshì liǎng diǎn jiù chūfā le? Nándào lùshang huāle liǎng gè duō xiǎoshí?",
+          "vi": "Không phải em xuất phát từ 2 giờ rồi sao? Chẳng lẽ đi đường mất hơn hai tiếng đồng hồ?"
+        },
+        {
+          "speaker": "女",
+          "zh": "我半路上跟另一辆车撞了，刚才把车送去修了。",
+          "p": "Wǒ bànlù shang gēn lìng yí liàng chē zhuàngle, gāngcái bǎ chē sòngqù xiūle.",
+          "vi": "Giữa đường em đâm phải một chiếc xe khác, vừa mới đem xe đi sửa."
+        },
+        {
+          "speaker": "男",
+          "zh": "撞得严重吗？你怎么那么不小心！",
+          "p": "Zhuàng de yánzhòng ma? Nǐ zěnme nàme bù xiǎoxīn!",
+          "vi": "Đâm có nghiêm trọng không? Sao em bất cẩn thế!"
+        },
+        {
+          "speaker": "女",
+          "zh": "没事，不严重，就是把车门擦坏了。但恐怕一星期都不能开车了。",
+          "p": "Méishì, bù yánzhòng, jiùshì bǎ chēmén cāhuài le. Dàn kǒngpà yì xīngqī dōu bù néng kāichē le.",
+          "vi": "Không sao, không nghiêm trọng, chỉ là làm xước hỏng cửa xe thôi. Nhưng e rằng cả tuần không thể lái xe được nữa."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Các tổ hợp phổ biến với 各 (01:24): 各位 (quý vị/mọi người), 各地 (khắp nơi), 各国 (các nước), 各家 (mỗi nhà).",
+    "Câu hỏi Đọc hiểu 1 (02:59): 放下行李后大家应该做什么？→ 请到这里集合 (Đến đây tập hợp).",
+    "Câu hỏi Đọc hiểu 2 (05:55): 为什么这房子值得考虑？→ 家具很全，并且很新 (cùng với giao thông tiện lợi và giá rẻ).",
+    "Câu hỏi Nghe hiểu (08:35): 关于女的，可以知道什么？→ A. 撞车了 (zhuàngchē le — bị đâm xe)."
+  ]
+}

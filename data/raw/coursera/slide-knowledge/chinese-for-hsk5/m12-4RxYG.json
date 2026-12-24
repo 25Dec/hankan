@@ -1,0 +1,49 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 12,
+  "moduleTitle": "考试指导·四 写作考试指导篇",
+  "itemId": "4RxYG",
+  "lessonTitle": "考试指导第19课 准确、完整地理解图片的意思 (Viết P2 Q100: Quan sát chi tiết tranh & Chẩn đoán bài thí sinh)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/4RxYG/kao-shi-zhi-dao-di-19ke",
+  "durationSec": 586,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "琢磨", "p": "zuómo", "mEn": "v. to ponder; to mull over", "mVi": "suy ngẫm, nghiền ngẫm (琢磨图的意思)" },
+    { "w": "引申", "p": "yǐnshēn", "mEn": "v. to extend (the meaning of); to extrapolate", "mVi": "mở rộng, suy diễn thêm (引申和发挥)" },
+    { "w": "警示牌", "p": "jǐngshìpái", "mEn": "n. warning sign", "mVi": "biển cảnh báo" },
+    { "w": "斜杠", "p": "xiégàng", "mEn": "n. slash; diagonal stroke (/)", "mVi": "nét gạch chéo (biểu thị cấm)" },
+    { "w": "割裂", "p": "gēliè", "mEn": "v. to sever; to split apart; disjointed", "mVi": "chia cắt, rời rạc (两段内容是割裂的)" },
+    { "w": "荒凉", "p": "huāngliáng", "mEn": "adj. desolate; bleak", "mVi": "hoang vu, tiêu điều" },
+    { "w": "遗漏", "p": "yílòu", "mEn": "v. to omit; to leave out", "mVi": "bỏ sót (不要遗漏任何信息)" },
+    { "w": "扣题", "p": "kòutí", "mEn": "v. to stick to the topic/prompt", "mVi": "bám sát đề bài" },
+    { "w": "失策", "p": "shīcè", "mEn": "n./adj. unwise move; tactical mistake", "mVi": "thất sách, sai lầm (空着更加失策)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Viết Q100: Đọc hiểu tranh chính xác & 5 nguyên tắc tránh lạc đề (准确理解图片)",
+      "structure": "① Phân bổ chuẩn 40 phút (Q91–98 ≤10p, Q99 ≤15p, Q100 ≥15p) · ② Soi kỹ mọi chi tiết & ẩn ý biển báo/bối cảnh (禁止钓鱼 ≠ 禁止打鱼; đường núi xanh ≠ 沙漠/荒凉) · ③ Nếu hết giờ → mô tả trực tiếp nội dung tranh để lấy điểm, tuyệt đối không bỏ trắng (0đ) · ④ Chống tách đoạn lạc đề (割裂) · ⑤ Giữ chữ chuẩn & đúng ngữ pháp",
+      "useVi": "Tranh Q100 được thiết kế đơn giản, rõ nghĩa để thí sinh không tốn thời gian đoán mà tập trung thể hiện năng lực viết. Hai lỗi chết người của thí sinh thật: ① hiểu sai biển báo/bối cảnh (nhìn nhầm biển 'cấm câu cá' rồi chèn thêm đoạn 'sân bóng + vườn hoa' hoàn toàn lạc đề; nhìn đường núi cây xanh lại viết thành 'sa mạc hoang vu'); ② sai chữ cơ bản (违法 → 未法, 荒凉/沙漠/或者 viết sai nét).",
+      "timeLabel": "07:26",
+      "examples": [
+        {
+          "zh": "【例一：禁止钓鱼警示牌】圆圈中间一道斜杠（否定/禁止）+ 小鱼 + 鱼钩 → 准确理解：这里禁止钓鱼（非钓鱼区）。切忌强行拼接与图片无关的段落（割裂）。",
+          "p": "Yuánquān zhōngjiān yī dào xiégàng + xiǎoyú + yúgōu → zhèlǐ jìnzhǐ diàoyú.",
+          "en": "Red circle with diagonal slash + fish + hook = No Fishing; never pad with unrelated paragraphs.",
+          "vi": "Biển tròn gạch chéo + cá + lưỡi câu = Cấm câu cá; tuyệt đối không chắp vá đoạn mô tả sân bóng/vườn hoa không liên quan."
+        },
+        {
+          "zh": "【例二：绿油油青山山路 + 弯道交通标志牌】切忌未仔细观察而误写成\"沙漠、荒凉\"；实在没时间时直接客观描述画面内容，绝不留白。",
+          "p": "Lǜyóuyóu de qīngshān hé xiū de hěn hǎo de shānlù (không phải 沙漠/荒凉).",
+          "en": "Green mountain road with curve sign—observe details carefully instead of misreading it as a 'desolate desert'.",
+          "vi": "Đường núi nhựa đẹp giữa núi xanh và biển báo khúc cua — quan sát kỹ để không viết nhầm thành 'sa mạc hoang vu'."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "2 lợi ích của tranh đơn giản trong Q100 (slide 02:06): ① Không mất nhiều thời gian đoán ý tranh; ② Dễ mở rộng, liên tưởng (引申和发挥).",
+    "Mẹo cứu nguy khi sắp hết giờ (slide 08:25): dùng cách mô tả trực tiếp tranh (直接描述图片内容: tranh vẽ gì, biểu đạt ý gì) — dù bình dị nhưng vẫn đạt đủ chữ và có điểm, tránh tuyệt đối để trống 0 điểm."
+  ]
+}

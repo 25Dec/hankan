@@ -1,0 +1,69 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 4,
+  "moduleTitle": "汉语知识与技能·四 写作篇（一）",
+  "itemId": "GEcK4",
+  "lessonTitle": "第19课 表达的逻辑性 (Viết — Tính logic: Quy luật tư duy, quy luật khách quan, câu phức & 4 nguyên tắc viết đoạn 80 chữ)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/GEcK4/zhi-shi-yu-ji-neng-di-19ke",
+  "durationSec": 481,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "逻辑", "p": "luóji", "mEn": "n. logic", "mVi": "logic, tính hợp lý" },
+    { "w": "规律", "p": "guīlǜ", "mEn": "n. law; regular pattern", "mVi": "quy luật" },
+    { "w": "略知一二", "p": "lüèzhī yī-èr", "mEn": "idiom: to know a little about sth.", "mVi": "chỉ biết sơ qua một chút" },
+    { "w": "违背", "p": "wéibèi", "mEn": "v. to violate; to go against", "mVi": "làm trái, vi phạm (quy luật)" },
+    { "w": "日渐", "p": "rìjiàn", "mEn": "adv. day by day; gradually", "mVi": "ngày một, dần dần" },
+    { "w": "复句", "p": "fùjù", "mEn": "n. compound / complex sentence", "mVi": "câu phức" },
+    { "w": "像模像样", "p": "xiàngmú xiàngyàng", "mEn": "idiom: decent; presentable; proper", "mVi": "ra dáng, bài bản, chỉnh chu" },
+    { "w": "杂乱无章", "p": "záluàn wúzhāng", "mEn": "idiom: disorderly and unsystematic", "mVi": "lộn xộn không có trình tự" },
+    { "w": "前后呼应", "p": "qiánhòu hūyìng", "mEn": "coherence between beginning and ending", "mVi": "đầu cuối hô ứng, mạch lạc trước sau" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "3 tầng logic trong viết tiếng Hán & lỗi logic câu phức hay gặp",
+      "structure": "① 思维规律 (không tự mâu thuẫn) | ② 客观规律 (đúng trình tự thời gian/sự thật) | ③ 正确使用复句 (đúng quan hệ nhân-quả/giả thiết)",
+      "useVi": "Tiêu chuẩn số 1 của bài viết HSK 5 là \"清楚\" (rõ ràng), dựa trên 3 tầng logic: không tự mâu thuẫn nghĩa từ (略知一二 mâu thuẫn với 随便问都能回答), không trái quy luật thời gian (坚持到高考前一天 không thể đi với 日渐提高 sau mốc đó), và không nối nhân-quả gượng ép (ở nước ngoài 5 năm không tự nhiên kéo theo nấu ăn giỏi nếu thiếu mắt xích 每天都自己做饭).",
+      "timeLabel": "04:36",
+      "examples": [
+        {
+          "zh": "[Lỗi tư duy] 我对中国的历史略知一二，你随便问我，我都能回答。",
+          "p": "Wǒ duì Zhōngguó de lìshǐ lüèzhī yī-èr... (mâu thuẫn giữa 略知一二 và 都能回答)",
+          "en": "Illogical: claiming to 'know only a little' yet 'can answer any question'.",
+          "vi": "Lỗi logic tư duy: mới biết sơ qua (略知一二) nhưng lại khẳng định hỏi gì cũng trả lời được."
+        },
+        {
+          "zh": "[Lỗi quy luật thời gian] 如果你坚持到高考前一天，那么你的成绩会日渐提高。",
+          "p": "Rúguǒ nǐ jiānchí dào gāokǎo qián yì tiān, nàme nǐ de chéngjì huì rìjiàn tígāo.",
+          "en": "Illogical timeline: 'gradually improve day by day' cannot happen after 'the day before the exam'.",
+          "vi": "Lỗi trình tự thời gian: 'ngày một tiến bộ' (日渐提高) không hợp lý sau mốc 'trước ngày thi một ngày'."
+        },
+        {
+          "zh": "[Sửa logic câu phức] 我哥哥在外国已经住了5年了，每天都自己做饭，所以现在做的饭菜已经像模像样的了。",
+          "p": "Wǒ gēge zài wàiguó yǐjīng zhùle wǔ nián le, měitiān dōu zìjǐ zuòfàn, suǒyǐ xiànzài zuòde fàncài yǐjīng xiàngmú xiàngyàng de le.",
+          "en": "My brother has lived abroad for 5 years and cooks for himself every day, so his cooking is now quite decent.",
+          "vi": "Anh trai tôi sống ở nước ngoài 5 năm rồi, ngày nào cũng tự nấu ăn nên bây giờ nấu rất ra dáng. (bổ sung mắt xích nhân-quả)"
+        }
+      ]
+    },
+    {
+      "t": "4 nguyên tắc giữ logic cho bài viết ngắn 80 chữ (HSK 5 Q99–Q100)",
+      "structure": "① 统一的话题 (1 chủ đề trung tâm) · ② 合理的顺序 (trình tự hợp lý) · ③ 前后呼应 (đầu cuối gắn kết & nhất quán) · ④ 正确使用语法与关联词语",
+      "useVi": "Bài ngắn ~80 chữ càng cần chặt chẽ: chỉ xoay quanh một sự kiện/luận điểm cốt lõi, sắp xếp câu theo trình tự rõ ràng (không 乱七八糟、杂乱无章), mở bài và kết bài phải hô ứng với nhau, đồng thời dùng chuẩn các cặp liên từ câu phức.",
+      "timeLabel": "06:43",
+      "examples": [
+        {
+          "zh": "一是指短文的开头和结尾建立一种联系；二是指短文的内容和意思也要前后一致。",
+          "p": "Yī shì zhǐ duǎnwén de kāitóu hé jiéwěi jiànlì yì zhǒng liánxì; èr shì zhǐ duǎnwén de nèiróng hé yìsi yě yào qiánhòu yízhì.",
+          "en": "First, link the opening and ending into a complete whole; second, keep the content and meaning consistent throughout.",
+          "vi": "Một là tạo liên kết giữa mở bài và kết bài; hai là nội dung và ý nghĩa xuyên suốt phải nhất quán trước sau."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Khung đánh giá bài viết trên slide (00:20–01:24): 标准 = 清楚 ← 逻辑 (Logic: 思维规律 + 客观规律).",
+    "Khi dùng 于是/所以 trong viết HSK 5, luôn kiểm tra xem vế trước có thật sự là nguyên nhân trực tiếp của vế sau hay không."
+  ]
+}

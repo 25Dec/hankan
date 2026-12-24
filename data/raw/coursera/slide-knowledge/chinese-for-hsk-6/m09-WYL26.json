@@ -1,0 +1,53 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 9,
+  "moduleTitle": "考试指导  一  听力考试指导篇",
+  "itemId": "WYL26",
+  "lessonTitle": "第2课 听力二考点与难点2 (Nghe Phần 2 — Phỏng vấn 1: Bám lời dẫn & câu hỏi phóng viên + Nắm mạch ý người trả lời)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/WYL26/kao-shi-zhi-dao-er-ting-cai-fang-1",
+  "durationSec": 1282,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "采访", "p": "cǎifǎng", "mEn": "v./n. to interview; interview (听力第二部分：3段采访 × 5题 = 15题)", "mVi": "phỏng vấn (Phần 2: 3 bài × 5 câu = 15 câu)" },
+    { "w": "思路", "p": "sīlù", "mEn": "n. train of thought; line of reasoning (采访结构和谈话思路)", "mVi": "mạch suy nghĩ, mạch trình bày" },
+    { "w": "未成年人", "p": "wèichéngniánrén", "mEn": "n. minor; juvenile (未成年人教育)", "mVi": "người vị thành niên" },
+    { "w": "心得", "p": "xīndé", "mEn": "n. insights gained from experience (心得体会)", "mVi": "tâm đắc, kinh nghiệm rút ra" },
+    { "w": "成就感", "p": "chéngjiùgǎn", "mEn": "n. sense of achievement", "mVi": "cảm giác thành tựu" },
+    { "w": "激励", "p": "jīlì", "mEn": "v. to encourage; to motivate (爱的激励)", "mVi": "khích lệ, cổ vũ" },
+    { "w": "苦恼", "p": "kǔnǎo", "mEn": "adj. distressed; vexed (让家长们比较苦恼)", "mVi": "phiền muộn, đau đầu" },
+    { "w": "期望值", "p": "qīwàngzhí", "mEn": "n. expectation level (对孩子期望值太高)", "mVi": "mức kỳ vọng" },
+    { "w": "恶性循环", "p": "èxìng xúnhuán", "mEn": "phr. vicious cycle (进入一种恶性循环)", "mVi": "vòng luẩn quẩn tiêu cực" },
+    { "w": "通俗", "p": "tōngsú", "mEn": "adj. popular; easy to understand (通俗易懂)", "mVi": "bình dân, dễ hiểu" },
+    { "w": "戏剧性", "p": "xìjùxìng", "mEn": "n. dramatic quality (偏重于戏剧性)", "mVi": "tính kịch tính" },
+    { "w": "缺陷", "p": "quēxiàn", "mEn": "n. flaw; defect (人格上的缺陷)", "mVi": "khiếm khuyết, thiếu sót" },
+    { "w": "脸谱化", "p": "liǎnpǔhuà", "mEn": "v. to stereotype; to oversimplify characters", "mVi": "rập khuôn hóa, đơn giản hóa nhân vật" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Nghe Phần 2 — Phỏng vấn (15 câu = 3 bài × 5 câu): Cấu trúc phỏng vấn & 2 chiến lược nắm mạch nói",
+      "structure": "① 考点与难点: 采访结构和谈话思路 (phóng viên hỏi theo kịch bản rất rõ, khách mời nói ứng biến nên hay lặp/bổ sung/giải thích) · ② 策略1: 从记者的介绍和问题入手 (lời mở đầu của phóng viên cho ngay danh tính + chủ đề, thường trả lời trực tiếp 1 câu hỏi; và 3/5 câu đề thi thường trùng ý với câu hỏi phóng viên) · ③ 策略2: 抓住被采访人的思路 (không hoảng khi gặp từ khó như 恶性循环 — đề thi hỏi quan điểm chính chứ không kiểm tra từ hiếm)",
+      "useVi": "Bài phỏng vấn dài nhưng rất dễ bám nếu coi phóng viên là 'người dẫn đường': lời mở đầu giới thiệu rõ khách mời làm ở đâu, nói về gì; từng câu hỏi của phóng viên định vị ngay đoạn chứa đáp án. Khi khách mời nói, chỉ cần bắt luận điểm chính (ví dụ '对孩子期望值很高'), bỏ qua từ vựng khó không ảnh hưởng câu hỏi.",
+      "timeLabel": "07:31",
+      "examples": [
+        {
+          "zh": "【记者开场白与提问定位】开场“请到了《少年报》的‘知心姐姐’卢勤”直接答第30题(C 在《少年报》工作)；记者问“您觉得读懂孩子需要什么？”与第27题题干完全一致 → 选C(对孩子有爱心)。",
+          "p": "Jìzhě kāichǎngbái zhíjiē dá dì-30 tí; jìzhě tíwèn yǔ dì-26/27/29 tí gāodù duìyìng.",
+          "en": "The host's intro directly answers Q30, and the reporter's questions map directly onto Q26, Q27, and Q29.",
+          "vi": "Lời giới thiệu mở đầu trả lời ngay câu 30 (làm ở Báo Thiếu Niên); 3 câu hỏi của phóng viên khớp thẳng với câu 26, 27, 29."
+        },
+        {
+          "zh": "【抓思路、略难词】被采访人谈家长当众批评孩子时提到“恶性循环”一词，听不懂也没关系——抓住核心原因“对自己的孩子期望值很高”即可选29题D。",
+          "p": "Zhuāzhù héxīn sīlù 'duì háizi qīwàngzhí hěn gāo', jíshǐ tīng bu dǒng 'èxìng xúnhuán' yě néng xuǎn D.",
+          "en": "Even if you miss 'vicious cycle', catching the core idea ('expectations are too high') gives Q29 answer D.",
+          "vi": "Dù không biết từ '恶性循环', chỉ cần nắm ý cốt lõi 'kỳ vọng quá cao vào con' là chọn đúng câu 29D."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Đáp án Ví dụ (Phỏng vấn Lư Cần — 知心姐姐): 26D (曾从中得到过鼓励), 27C (对孩子有爱心), 28B (帮孩子建立自信), 29D (对孩子期望值太高), 30C (在《少年报》工作).",
+    "Đáp án Luyện tập (Phỏng vấn GS Dịch Trung Thiên — 易中天讲汉代历史): 1D (会通俗地讲历史), 2C (他戏剧性不太强), 3A (是走向成熟的时代), 4B (有人格上的缺陷), 5B (把历史人物简单化)."
+  ]
+}

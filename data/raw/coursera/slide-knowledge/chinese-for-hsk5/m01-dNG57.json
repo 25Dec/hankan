@@ -1,0 +1,117 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 1,
+  "moduleTitle": "汉语知识与技能·一 听力理解篇（一）",
+  "itemId": "dNG57",
+  "lessonTitle": "第5课 教育 (Nghe hiểu — Giáo dục & Học tập)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/dNG57/zhi-shi-yu-ji-neng-di-5ke",
+  "durationSec": 710,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "华裔", "p": "huáyì", "mEn": "n. overseas Chinese (of Chinese descent)", "mVi": "người gốc Hoa" },
+    { "w": "流利", "p": "liúlì", "mEn": "adj. fluent", "mVi": "trôi chảy, lưu loát" },
+    { "w": "移民", "p": "yímín", "mEn": "v. to emigrate; n. immigrant", "mVi": "di cư; người nhập cư" },
+    { "w": "教", "p": "jiāo", "mEn": "v. to teach", "mVi": "dạy học" },
+    { "w": "专门", "p": "zhuānmén", "mEn": "adv./adj. specially; specialized", "mVi": "chuyên môn, riêng biệt" },
+    { "w": "辅导", "p": "fǔdǎo", "mEn": "v. to tutor; n. tutor", "mVi": "phụ đạo, kèm cặp" },
+    { "w": "实验室", "p": "shíyànshì", "mEn": "n. laboratory", "mVi": "phòng thí nghiệm" },
+    { "w": "白发苍苍", "p": "báifà cāngcāng", "mEn": "idiom: white-haired; grey-haired", "mVi": "tóc bạc phơ" },
+    { "w": "幼儿园", "p": "yòuéryuán", "mEn": "n. kindergarten", "mVi": "trường mẫu giáo" },
+    { "w": "整齐", "p": "zhěngqí", "mEn": "adj. neat; in order", "mVi": "ngăn nắp, chỉnh tề" },
+    { "w": "歉意", "p": "qiànyì", "mEn": "n. apology; regret", "mVi": "lời xin lỗi, sự áy náy" },
+    { "w": "观察", "p": "guānchá", "mEn": "v. to observe", "mVi": "quan sát" },
+    { "w": "周围", "p": "zhōuwéi", "mEn": "n./adj. surrounding; around", "mVi": "xung quanh" },
+    { "w": "大自然", "p": "dàzìrán", "mEn": "n. nature", "mVi": "thiên nhiên" },
+    { "w": "根本", "p": "gēnběn", "mEn": "adj./adv. fundamental; at all", "mVi": "căn bản, cơ bản" },
+    { "w": "记忆", "p": "jìyì", "mEn": "n. memory", "mVi": "trí nhớ, ký ức" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cụm kết luận 从根本上说 & cụm biểu thị thành ngữ suy luận (白发苍苍 → 年纪很大了)",
+      "structure": "从根本上说，…… | 表示歉意 | 记忆力强，能记住很多生词",
+      "useVi": "Trong bài nghe độc thoại HSK 5 (听讲话), cụm 从根本上说 (xét về căn bản mà nói) mở đầu kết luận tổng quát của đoạn văn. Chú ý kỹ năng suy luận đồng nghĩa: 白发苍苍 (tóc bạc phơ) tương ứng với đáp án 年纪很大了; kết hợp cố định 表示歉意 (bày tỏ lời xin lỗi), 记忆力强 (trí nhớ tốt).",
+      "timeLabel": "09:55",
+      "examples": [
+        {
+          "zh": "从根本上说，这些就是我学到的全部。",
+          "p": "Cóng gēnběn shàng shuō, zhèxiē jiùshì wǒ xuédào de quánbù.",
+          "en": "Fundamentally speaking, these are everything I have learned.",
+          "vi": "Xét về căn bản, đây chính là tất cả những gì tôi đã học được."
+        },
+        {
+          "zh": "做错事情要表示歉意。",
+          "p": "Zuòcuò shìqing yào biǎoshì qiànyì.",
+          "en": "You should apologize when you do something wrong.",
+          "vi": "Làm sai việc gì thì phải bày tỏ lời xin lỗi."
+        },
+        {
+          "zh": "他记忆力强，能记住很多生词。",
+          "p": "Tā jìyìlì qiáng, néng jìzhù hěn duō shēngcí.",
+          "en": "He has a strong memory and can remember many new words.",
+          "vi": "Anh ấy có trí nhớ rất tốt, có thể nhớ được rất nhiều từ mới."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听对话 — 华裔学汉语 (Người gốc Hoa học tiếng Hán)",
+      "timeLabel": "04:36",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "你是华裔吗？汉语说得这么流利。",
+          "p": "Nǐ shì huáyì ma? Hànyǔ shuōde zhème liúlì.",
+          "vi": "Anh là người gốc Hoa à? Tiếng Hán nói trôi chảy thế."
+        },
+        {
+          "speaker": "男",
+          "zh": "对，我父母都是中国人，但他们很早就移民了。",
+          "p": "Duì, wǒ fùmǔ dōu shì Zhōngguórén, dàn tāmen hěn zǎo jiù yímín le.",
+          "vi": "Đúng vậy, bố mẹ tôi đều là người Trung Quốc, nhưng họ đã di cư từ rất sớm."
+        },
+        {
+          "speaker": "女",
+          "zh": "那你的汉语都是父母教的？",
+          "p": "Nà nǐ de Hànyǔ dōu shì fùmǔ jiāo de?",
+          "vi": "Vậy tiếng Hán của anh đều do bố mẹ dạy à?"
+        },
+        {
+          "speaker": "男",
+          "zh": "小时候是他们教我，后来专门请了位辅导老师。",
+          "p": "Xiǎoshíhou shì tāmen jiāo wǒ, hòulái zhuānmén qǐngle wèi fǔdǎo lǎoshī.",
+          "vi": "Hồi nhỏ là bố mẹ dạy, sau này có mời riêng một giáo viên kèm cặp."
+        },
+        {
+          "speaker": "问",
+          "zh": "根据对话，下列哪项正确？（A 女的退休了 B 男的很谦虚 C 男的中文不错 D 女的想做兼职 → Đáp án: C）",
+          "p": "Gēnjù duìhuà, xiàliè nǎ xiàng zhèngquè?",
+          "vi": "Theo hội thoại, câu nào đúng? → C. Tiếng Trung của người nam rất tốt."
+        }
+      ]
+    },
+    {
+      "title": "听讲话 — 在幼儿园学到的最重要东西 (Điều quan trọng nhất học ở mẫu giáo)",
+      "timeLabel": "09:55",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "有人问一位著名学者：“您在哪所大学或者哪个实验室学到了您认为最重要的东西？”这位白发苍苍的学者回答说：“是在幼儿园。”“在幼儿园学到了什么？”学者答道：“把自己的东西分一半儿给小朋友们；不是自己的东西不要拿；东西要放整齐；吃饭前要洗手，午饭后要休息；做错事情要表示歉意；要仔细观察周围的大自然。从根本上说，这些就是我学到的全部。”",
+          "p": "Yǒurén wèn yí wèi zhùmíng xuézhě...",
+          "vi": "Có người hỏi một học giả nổi tiếng: “Ngài học được điều quan trọng nhất ở đại học hay phòng thí nghiệm nào?” Vị học giả tóc bạc phơ đáp: “Ở trường mẫu giáo: chia nửa đồ cho bạn nhỏ, không lấy đồ không phải của mình, xếp đồ ngăn nắp, rửa tay trước khi ăn, nghỉ sau bữa trưa, làm sai phải xin lỗi, quan sát kỹ thiên nhiên xung quanh. Về căn bản, đó là tất cả những gì tôi học được.”"
+        },
+        {
+          "speaker": "问题",
+          "zh": "1. 那位学者在哪里学到了最重要的东西？（D 幼儿园） | 2. 关于那位学者，可以知道什么？（B 年纪很大了）",
+          "p": "1. D yòuéryuán | 2. B niánjì hěn dà le",
+          "vi": "Đáp án 1: D. Trường mẫu giáo; Đáp án 2: B. Tuổi tác đã rất cao (từ chi tiết 白发苍苍)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Phát âm chữ 教: khi là động từ dạy (教我 / 父母教的) đọc thanh 1 jiāo; khi trong danh từ (教育 / 教授) đọc thanh 4 jiào.",
+    "Cấu trúc nhấn mạnh 是……的 xuất hiện tự nhiên trong hội thoại: 你的汉语都是父母教的？"
+  ]
+}

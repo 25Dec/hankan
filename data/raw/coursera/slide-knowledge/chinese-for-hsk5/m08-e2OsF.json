@@ -1,0 +1,48 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 8,
+  "moduleTitle": "汉语知识与技能·八 写作篇（二）",
+  "itemId": "e2OsF",
+  "lessonTitle": "第37课 表达方法——叙述（2）(Viết — Tự sự II: 4 thủ pháp 顺叙 · 倒叙 · 详叙 · 略叙 & viết theo tranh Q100)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/e2OsF/zhi-shi-yu-ji-neng-di-37ke",
+  "durationSec": 389,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "顺叙", "p": "shùnxù", "mEn": "n. chronological narration", "mVi": "thuận tự (kể xuôi theo thời gian)" },
+    { "w": "倒叙", "p": "dàoxù", "mEn": "n. flashback narration (5-1-2-3-4 / 4-1-2-3-5)", "mVi": "đảo tự (đưa kết quả/cao trào lên đầu)" },
+    { "w": "详叙", "p": "xiángxù", "mEn": "n. detailed narration", "mVi": "kể chi tiết (trọng tâm)" },
+    { "w": "略叙", "p": "lüèxù", "mEn": "n. brief/summary narration", "mVi": "kể lược, tóm gọn (nền phụ)" },
+    { "w": "悬念", "p": "xuánniàn", "mEn": "n. suspense", "mVi": "tình tiết hồi hộp, kịch tính" },
+    { "w": "召集", "p": "zhàojí", "mEn": "v. to convene; to summon together", "mVi": "triệu tập, tập hợp" },
+    { "w": "畅谈", "p": "chàngtán", "mEn": "v. to talk freely / enthusiastically", "mVi": "trò chuyện sôi nổi, chia sẻ thoải mái" },
+    { "w": "点评", "p": "diǎnpíng", "mEn": "v./n. to comment on; critique", "mVi": "nhận xét, bình luận đánh giá" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "4 thủ pháp Tự sự (顺叙 · 倒叙 · 详叙 · 略叙) & mẫu viết tranh Q100 (读书报告会)",
+      "structure": "顺叙 (1→2→3→4→5, tránh 流水账) | 倒叙 (5→1→2→3→4 hoặc 4→1→2→3→5, tạo 悬念) | 详略结合 (bối cảnh dùng 略叙, quá trình chính dùng 详叙)",
+      "useVi": "Hai lưu ý sắc bén trên slide cho đề viết theo tranh Q100: (1) Đảo tự (倒叙) KHÔNG phải kể ngược 5-4-3-2-1 mà là đưa kết quả (5) hoặc cao trào (4) lên câu mở đầu rồi kể xuôi 1-2-3-4; (2) Luôn kết hợp 详叙 + 略叙 để bài 80 chữ có nhịp điệu và điểm nhấn thay vì kể dàn trải như sổ ghi chép (流水账).",
+      "timeLabel": "05:40",
+      "examples": [
+        {
+          "zh": "[顺叙] 这是我们学校的图书馆。我们的老师大卫先生今天召集我们在这里开一个读书报告会。同学们都按时来了，我当然也不能落后。大家先交流了一下本周所阅读的书籍，接着畅谈了读书的感想和体会，大卫老师也给每位同学的发言作出了点评。",
+          "p": "Zhè shì wǒmen xuéxiào de túshūguǎn...",
+          "en": "Chronological Q100 model: introduces library briefly (略叙), then details the book report discussion and teacher feedback (详叙).",
+          "vi": "Bài mẫu 顺叙: lược tả địa điểm thư viện (略叙), rồi tập trung kể chi tiết quá trình trao đổi sách và thầy nhận xét (详叙)."
+        },
+        {
+          "zh": "[倒叙] 我今天在读书报告会上发了言，受到老师和同学的好评。报告会在学校的图书馆进行，同学们都按时来了，我当然也不能落后。大家首先交流了一下本周所阅读的书籍，然后畅谈了读书的感想和体会，老师也给每位同学的发言作出了点评。",
+          "p": "Wǒ jīntiān zài dúshū bàogàohuì shàng fāle yán, shòudào lǎoshī hé tóngxué de hǎopíng...",
+          "en": "Flashback Q100 model: leads with the positive outcome ('praised by teacher and classmates'), then narrates the event.",
+          "vi": "Bài mẫu 倒叙: đưa kết quả 'phát biểu được thầy và bạn khen ngợi' lên ngay câu đầu tiên để tạo điểm nhấn rồi mới kể diễn biến."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "3 ưu điểm của thủ pháp 倒叙 trên slide (02:44): ① 突出强调有特殊意义的结局; ② 引人入胜; ③ 造成悬念，引起读者寻根究底的兴趣.",
+    "Bộ từ nối trình tự thời gian tự nhiên trong bài mẫu Q100: 首先……然后…… (hoặc 先……接着……)."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Introduction of HSK Level 3 and Test Strategies",
+  "itemId": "VHb2d",
+  "lessonTitle": "第五课 阅读第三部分 Reading III",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/VHb2d/yue-du-yue-du-di-61ti-di-70ti",
+  "durationSec": 526,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "饱", "p": "bǎo", "mEn": "full (from eating)", "mVi": "no (午饭要吃饱)" },
+    { "w": "同事", "p": "tóngshì", "mEn": "colleague", "mVi": "đồng nghiệp" },
+    { "w": "季节", "p": "jìjié", "mEn": "season", "mVi": "mùa" },
+    { "w": "刮风", "p": "guāfēng", "mEn": "to be windy", "mVi": "thổi gió, có gió" },
+    { "w": "洗手间", "p": "xǐshǒujiān", "mEn": "washroom; restroom", "mVi": "nhà vệ sinh" },
+    { "w": "客人", "p": "kèrén", "mEn": "guest; customer", "mVi": "khách" },
+    { "w": "关", "p": "guān", "mEn": "to turn off; to close", "mVi": "tắt (đèn), đóng (cửa)" },
+    { "w": "舒服", "p": "shūfu", "mEn": "comfortable", "mVi": "thoải mái, dễ chịu" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Đọc Phần 3 (Câu 61–70 Đọc hiểu đoạn văn ngắn): Chú ý liên từ chuyển ý & bổ sung",
+      "structure": "1. Đọc câu hỏi ★ trước → 2. Quét từ nối trọng tâm「虽然……但是…… / 还有 / 只是 / 才」→ 3. Đối chiếu đồng nghĩa (不冷也不热 = 很舒服; 午饭要吃饱 = 午饭要多吃)",
+      "useVi": "Đọc Phần 3 gồm 10 đoạn văn ngắn (10 phút). Đáp án thường diễn đạt lại bằng từ đồng nghĩa hoặc nằm ngay sau các từ nối「还有」(ngoài ra),「但是」(nhưng),「只是」(chỉ là). Chú ý phân biệt mùa/đối tượng khi đoạn văn nhắc 2 mốc (mùa thu ≠ mùa xuân).",
+      "examples": [
+        { "zh": "北京的秋天比较短，但这是北京最好的季节。秋天的北京不冷也不热，下雨的时候不多。★ 北京的秋天：A 很舒服", "p": "Běijīng de qiūtiān bǐjiào duǎn, dàn zhè shì Běijīng zuì hǎo de jìjié. Qiūtiān de Běijīng bù lěng yě bú rè... → A hěn shūfu", "en": "Autumn in Beijing is short but the best season—neither cold nor hot. -> A Very comfortable", "vi": "Mùa thu Bắc Kinh tuy ngắn nhưng là mùa đẹp nhất, không lạnh không nóng → A Rất dễ chịu." },
+        { "zh": "小李，洗手间在一楼东边，如果有客人要去，你带他们去。还有，注意洗手间的灯不要关。★ 根据这段话，可以知道：C 别关洗手间的灯", "p": "Xiǎo Lǐ, xǐshǒujiān zài yī lóu dōngbian... Háiyǒu, zhùyì xǐshǒujiān de dēng búyào guān. → C Bié guān xǐshǒujiān de dēng", "en": "Xiao Li, take guests to the east restroom on 1F. Also, don't turn off the restroom light. -> C Don't turn off the restroom light", "vi": "Tiểu Lý, nhà vệ sinh ở phía đông tầng 1... Ngoài ra chú ý đừng tắt đèn nhà vệ sinh → C Đừng tắt đèn nhà vệ sinh." }
+      ],
+      "timeLabel": "08:20"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Sample Paper Reading III (Câu 61–64 + Ví dụ) — Đọc hiểu đoạn văn",
+      "timeLabel": "02:11",
+      "lines": [
+        { "speaker": "Ví dụ", "zh": "您是来参加今天会议的吗？您来早了一点儿，现在才八点半。您先进来坐吧。★ 会议最可能几点开始？→ C 9点", "p": "Nín lái zǎo le yìdiǎnr, xiànzài cái bā diǎn bàn... ★ Huìyì zuì kěnéng jǐ diǎn kāishǐ? → C jiǔ diǎn", "en": "You arrived a bit early, it's only 8:30 -> Meeting likely starts at C 9:00.", "vi": "Ông đến hơi sớm, bây giờ mới 8 rưỡi → Cuộc họp nhiều khả năng bắt đầu lúc C 9 giờ." },
+        { "speaker": "Đoạn 1", "zh": "中国人经常说：早饭要吃好，午饭要吃饱，晚饭要吃少。★ 根据这句话，可以知道：→ B 午饭要多吃", "p": "Zǎofàn yào chī hǎo, wǔfàn yào chī bǎo, wǎnfàn yào chī shǎo. → B wǔfàn yào duō chī", "en": "Eat well for breakfast, full for lunch, light for dinner -> B Eat plenty for lunch.", "vi": "Sáng ăn ngon, trưa ăn no, tối ăn ít → B Bữa trưa nên ăn nhiều." },
+        { "speaker": "Đoạn 2", "zh": "公司来了一位新同事，长得跟我有点儿像，而且我们都姓王，很多人总是笑着问我：“新来的同事是不是你哥哥？” ★ 新来的同事：→ B 长得像我", "p": "Gōngsī lái le yí wèi xīn tóngshì, zhǎng de gēn wǒ yǒudiǎnr xiàng... → B zhǎng de xiàng wǒ", "en": "New colleague looks somewhat like me and shares surname Wang -> B Looks like me.", "vi": "Đồng nghiệp mới trông hơi giống mình và cùng họ Vương → B Trông giống tôi." },
+        { "speaker": "Đoạn 3", "zh": "北京的秋天比较短，但这是北京最好的季节。秋天的北京不冷也不热，下雨的时候不多，这时候去北京旅游最好。北京的春天也很漂亮，只是有时候会刮大风。★ 北京的秋天：→ A 很舒服", "p": "Qiūtiān de Běijīng bù lěng yě bú rè... chūntiān yǒushíhou huì guā dàfēng. → A hěn shūfu", "en": "Beijing autumn is neither cold nor hot (windy is spring) -> A Very comfortable.", "vi": "Mùa thu Bắc Kinh không lạnh không nóng (gió lớn là mùa xuân) → A Rất thoải mái." },
+        { "speaker": "Đoạn 4", "zh": "小李，洗手间在一楼东边，如果有客人要去，你带他们去。还有，注意洗手间的灯不要关。★ 根据这段话，可以知道：→ C 别关洗手间的灯", "p": "Háiyǒu, zhùyì xǐshǒujiān de dēng búyào guān. → C Bié guān xǐshǒujiān de dēng", "en": "Also, make sure not to turn off the washroom light -> C Don't turn off the washroom light.", "vi": "Ngoài ra chú ý đừng tắt đèn nhà vệ sinh → C Đừng tắt đèn nhà vệ sinh." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Lưu ý từ nối quan trọng trên slide (08:20): 「还有」(ngoài ra còn — hay chứa đáp án ở cuối đoạn), 「虽然……但是……」(tuy… nhưng… — ý chính nằm ở vế sau「但是」).",
+    "Tổng kết đáp án Đọc Phần 3: Ví dụ-C, Đoạn 1-B, Đoạn 2-B, Đoạn 3-A, Đoạn 4-C."
+  ]
+}

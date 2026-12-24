@@ -1,0 +1,161 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 1,
+  "moduleTitle": "第1周 交通出行  (Week1 transportation)",
+  "itemId": "DPAdI",
+  "lessonTitle": "第5课 地球变成了一个小村子 (Lesson 5 The earth has become a small village)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/DPAdI/di-qiu-bian-cheng-liao-ge-xiao-cun-zi-diqiu-biancheng-le-yi-ge-xiao-cunzi",
+  "durationSec": 583,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "随着", "p": "suízhe", "mEn": "prep. along with; as", "mVi": "cùng với, theo sự..." },
+    { "w": "科学", "p": "kēxué", "mEn": "n. science", "mVi": "khoa học" },
+    { "w": "技术", "p": "jìshù", "mEn": "n. technology", "mVi": "kỹ thuật, công nghệ" },
+    { "w": "发展", "p": "fāzhǎn", "mEn": "v. to develop", "mVi": "phát triển" },
+    { "w": "原来", "p": "yuánlái", "mEn": "adv./adj. original; former", "mVi": "ban đầu, vốn dĩ, trước đây" },
+    { "w": "寄", "p": "jì", "mEn": "v. to send; mail", "mVi": "gửi (thư, đồ)" },
+    { "w": "网站", "p": "wǎngzhàn", "mEn": "n. website", "mVi": "trang web" },
+    { "w": "任何", "p": "rènhé", "mEn": "pron. any", "mVi": "bất kỳ" },
+    { "w": "消息", "p": "xiāoxi", "mEn": "n. news; message", "mVi": "tin tức, thông tin" },
+    { "w": "直接", "p": "zhíjiē", "mEn": "adj. direct", "mVi": "trực tiếp" },
+    { "w": "交流", "p": "jiāoliú", "mEn": "v. to communicate; exchange", "mVi": "giao lưu, trao đổi" },
+    { "w": "地球", "p": "dìqiú", "mEn": "n. the earth", "mVi": "Trái Đất" },
+    { "w": "海洋", "p": "hǎiyáng", "mEn": "n. ocean", "mVi": "đại dương" },
+    { "w": "到底", "p": "dàodǐ", "mEn": "adv. on earth; after all", "mVi": "rốt cuộc, cuối cùng" },
+    { "w": "方向", "p": "fāngxiàng", "mEn": "n. direction", "mVi": "phương hướng" },
+    { "w": "估计", "p": "gūjì", "mEn": "v. estimate", "mVi": "ước tính, phỏng đoán" },
+    { "w": "表演", "p": "biǎoyǎn", "mEn": "n./v. perform; performance", "mVi": "biểu diễn, màn trình diễn" },
+    { "w": "场", "p": "chǎng", "mEn": "m. measure word for entertainment and sports activities", "mVi": "buổi, trận, suất (phim, thi đấu, biểu diễn)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "随着 (cùng với / theo sự biến đổi của...)",
+      "structure": "随着 + Cụm danh từ/biến hóa，S + 越来越 / 正在……",
+      "useVi": "Giới từ biểu thị một sự việc thay đổi kéo theo sự biến đổi tương ứng ở vế sau ('cùng với, theo sự…').",
+      "timeLabel": "01:39",
+      "examples": [
+        {
+          "zh": "随着科学技术的发展，我们的世界正在越变越小。",
+          "p": "Suízhe kēxué jìshù de fāzhǎn, wǒmen de shìjiè zhèngzài yuè biàn yuè xiǎo.",
+          "en": "With the development of science and technology, our world is getting smaller and smaller.",
+          "vi": "Cùng với sự phát triển của khoa học kỹ thuật, thế giới của chúng ta đang ngày càng nhỏ lại."
+        },
+        {
+          "zh": "随着年龄的增长，他越来越成熟了。",
+          "p": "Suízhe niánlíng de zēngzhǎng, tā yuèláiyuè chéngshú le.",
+          "en": "As he grew older, he gradually became more mature.",
+          "vi": "Theo sự tăng lên của tuổi tác, anh ấy ngày càng trưởng thành hơn."
+        }
+      ]
+    },
+    {
+      "t": "原来 (trước đây / ban đầu / vốn dĩ)",
+      "structure": "原来 + tình huống trước đây | 原来 + 的 + N",
+      "useVi": "Làm phó từ chỉ tình trạng trước đây (đối lập với hiện tại); làm tính từ làm định ngữ nghĩa là 'ban đầu, cũ'.",
+      "timeLabel": "02:11",
+      "examples": [
+        {
+          "zh": "原来寄信需要好几天，现在发电子邮件用不了一分钟就到了。",
+          "p": "Yuánlái jì xìn xūyào hǎo jǐ tiān, xiànzài fā diànzǐ yóujiàn yòngbuliǎo yì fēnzhōng jiù dào le.",
+          "en": "It used to take a few days to deliver a letter, and now it takes less than one minute to send an email.",
+          "vi": "Trước đây gửi thư cần mấy ngày liền, nay gửi email chưa tới một phút đã tới."
+        },
+        {
+          "zh": "让我们回到原来的问题。",
+          "p": "Ràng wǒmen huídào yuánlái de wèntí.",
+          "en": "Let's go back to the original question.",
+          "vi": "Hãy để chúng ta quay lại vấn đề ban đầu."
+        }
+      ]
+    },
+    {
+      "t": "到底 (rốt cuộc — nhấn mạnh câu hỏi)",
+      "structure": "S + 到底 + câu hỏi (是不是 / 什么 / 怎么……)？",
+      "useVi": "Phó từ đặt trong câu hỏi để nhấn mạnh sự sốt ruột, truy vấn đến cùng ('rốt cuộc thì…').",
+      "timeLabel": "07:00",
+      "examples": [
+        {
+          "zh": "海洋公园到底是不是在东边啊？",
+          "p": "Hǎiyáng gōngyuán dàodǐ shìbushì zài dōngbiān a?",
+          "en": "Isn't the Ocean Park in the east?",
+          "vi": "Công viên Đại dương rốt cuộc có phải ở phía đông không vậy?"
+        },
+        {
+          "zh": "我们都不明白，他们到底想干什么？",
+          "p": "Wǒmen dōu bù míngbai, tāmen dàodǐ xiǎng gàn shénme?",
+          "en": "We didn't understand. What on earth did they want to do?",
+          "vi": "Chúng tôi đều không hiểu, rốt cuộc họ muốn làm gì?"
+        }
+      ]
+    },
+    {
+      "t": "Lượng từ 场 (buổi / trận / suất)",
+      "structure": "Số từ + 场 + 电影 / 表演 / 游戏 / 球赛",
+      "useVi": "Lượng từ chuyên dùng cho các hoạt động giải trí, văn nghệ, thể thao hoặc hiện tượng kéo dài một đợt.",
+      "timeLabel": "07:00",
+      "examples": [
+        {
+          "zh": "下午还有一场（表演）呢。",
+          "p": "Xiàwǔ hái yǒu yì chǎng (biǎoyǎn) ne.",
+          "en": "The show will be on again in the afternoon.",
+          "vi": "Buổi chiều vẫn còn một suất (biểu diễn) nữa mà."
+        },
+        {
+          "zh": "一场电影 / 一场游戏 / 两场球赛",
+          "p": "yì chǎng diànyǐng / yì chǎng yóuxì / liǎng chǎng qiúsài",
+          "en": "a film / a game / two ball games",
+          "vi": "một bộ phim / một ván game / hai trận đấu bóng"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 (Reading · H41004-80-81)",
+      "timeLabel": "02:28",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "随着科学技术的发展，我们的世界正在越变越小。相距几千公里的国家，以前坐船需要几个月，现在乘坐飞机不过十几个小时。原来寄信需要好几天，现在发电子邮件用不了一分钟就到了。以前外地的新闻要几天后才能知道，现在有了网站，任何消息都可以在第一时间和全世界的人们直接交流。所以人们都说，地球变成了一个小村子。",
+          "p": "Suízhe kēxué jìshù de fāzhǎn, wǒmen de shìjiè zhèngzài yuè biàn yuè xiǎo. Xiāngjù jǐ qiān gōnglǐ de guójiā, yǐqián zuòchuán xūyào jǐ ge yuè, xiànzài chéngzuò fēijī búguò shíjǐ ge xiǎoshí. Yuánlái jì xìn xūyào hǎo jǐ tiān, xiànzài fā diànzǐ yóujiàn yòngbuliǎo yì fēnzhōng jiù dào le. Yǐqián wàidì de xīnwén yào jǐ tiān hòu cái néng zhīdào, xiànzài yǒule wǎngzhàn, rènhé xiāoxi dōu kěyǐ zài dì-yī shíjiān hé quán shìjiè de rénmen zhíjiē jiāoliú. Suǒyǐ rénmen dōu shuō, dìqiú biànchéng le yí ge xiǎo cūnzi.",
+          "vi": "Cùng với sự phát triển của khoa học kỹ thuật, thế giới của chúng ta đang ngày càng nhỏ lại. Những quốc gia cách nhau mấy nghìn km, trước kia đi tàu thủy cần vài tháng, nay đi máy bay chỉ hơn mười tiếng. Trước đây gửi thư cần mấy ngày liền, nay gửi email chưa đầy một phút đã tới. Trước kia tin tức nơi khác phải vài ngày sau mới biết, nay có trang web, bất kỳ tin tức nào cũng có thể trao đổi trực tiếp ngay lập tức với mọi người trên toàn thế giới. Vì vậy người ta đều nói, Trái Đất đã trở thành một ngôi làng nhỏ."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening · H41004-32)",
+      "timeLabel": "07:32",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "海洋公园到底是不是在东边啊？怎么还没到？",
+          "p": "Hǎiyáng gōngyuán dàodǐ shìbushì zài dōngbiān a? Zěnme hái méi dào?",
+          "vi": "Công viên Đại dương rốt cuộc có phải ở phía đông không vậy? Sao vẫn chưa tới?"
+        },
+        {
+          "speaker": "男",
+          "zh": "方向肯定没错，估计再有几分钟就到了吧。",
+          "p": "Fāngxiàng kěndìng méi cuò, gūjì zài yǒu jǐ fēnzhōng jiù dào le ba.",
+          "vi": "Phương hướng chắc chắn không sai, ước chừng thêm vài phút nữa là tới thôi."
+        },
+        {
+          "speaker": "女",
+          "zh": "再晚了我们就来不及看表演了。",
+          "p": "Zài wǎn le wǒmen jiù láibují kàn biǎoyǎn le.",
+          "vi": "Muộn nữa thì chúng ta sẽ không kịp xem biểu diễn mất."
+        },
+        {
+          "speaker": "男",
+          "zh": "别担心，下午还有一场呢。",
+          "p": "Bié dānxīn, xiàwǔ hái yǒu yì chǎng ne.",
+          "vi": "Đừng lo, buổi chiều vẫn còn một suất nữa mà."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Nghe hiểu (08:04): 女的现在心情怎么样？→ D. 着急 (zháojí — lo lắng, sốt ruột).",
+    "Câu hỏi luyện nói cuối bài (09:24): 从你家去火车站应该往哪个方向走？"
+  ]
+}

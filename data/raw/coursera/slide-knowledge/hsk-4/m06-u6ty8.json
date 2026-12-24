@@ -1,0 +1,164 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 6,
+  "moduleTitle": "第六周 教育与成功 (WEEK 6 EDUCATION AND SUCCESS)",
+  "itemId": "u6ty8",
+  "lessonTitle": "第4课 成功的经验 (Lesson 4 Some successful experiences)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/u6ty8/cheng-gong-de-jing-yan-chenggong-de-jingyan",
+  "durationSec": 422,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "养成", "p": "yǎngchéng", "mEn": "v. to develop; form (a habit)", "mVi": "hình thành, rèn luyện (thói quen)" },
+    { "w": "管理", "p": "guǎnlǐ", "mEn": "v. to manage", "mVi": "quản lý" },
+    { "w": "指", "p": "zhǐ", "mEn": "v. refer to; point to", "mVi": "chỉ, ám chỉ" },
+    { "w": "故意", "p": "gùyì", "mEn": "adv. deliberately; on purpose", "mVi": "cố ý, cố tình" },
+    { "w": "倍", "p": "bèi", "mEn": "m. times; -fold", "mVi": "lần (gấp bội)" },
+    { "w": "诚实", "p": "chéngshí", "mEn": "adj. honest", "mVi": "thành thật, trung thực" },
+    { "w": "文章", "p": "wénzhāng", "mEn": "n. article; paper", "mVi": "bài văn, bài báo" },
+    { "w": "安排", "p": "ānpái", "mEn": "v. to arrange", "mVi": "sắp xếp, bố trí" },
+    { "w": "寒假", "p": "hánjià", "mEn": "n. winter vacation", "mVi": "kỳ nghỉ đông" },
+    { "w": "事半功倍", "p": "shìbàn gōngbèi", "mEn": "phrase get twice the result with half the effort", "mVi": "bỏ nửa công sức đạt gấp đôi hiệu quả" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "养成……的习惯 (rèn luyện / hình thành thói quen…)",
+      "structure": "S + 养成(了) + V/Cụm từ + 的好习惯",
+      "useVi": "Tổ hợp động–tân cố định chỉ quá trình hình thành dần một thói quen tốt hoặc xấu.",
+      "timeLabel": "00:52",
+      "examples": [
+        {
+          "zh": "孩子从小要养成管理自己的好习惯。",
+          "p": "Háizi cóngxiǎo yào yǎngchéng guǎnlǐ zìjǐ de hǎo xíguàn.",
+          "en": "Children should develop the good habit of self-management from childhood.",
+          "vi": "Trẻ nhỏ từ bé cần rèn thói quen tốt biết tự quản lý bản thân."
+        },
+        {
+          "zh": "他养成了自学的好习惯。",
+          "p": "Tā yǎngchéngle zìxué de hǎo xíguàn.",
+          "en": "He has developed a good habit of self-study.",
+          "vi": "Anh ấy đã hình thành thói quen tự học rất tốt."
+        }
+      ]
+    },
+    {
+      "t": "指 / 指的是 (chỉ / có nghĩa là — dùng để định nghĩa)",
+      "structure": "A + 指(的是) + Giải thích / Định nghĩa",
+      "useVi": "Động từ giải thích nội hàm hoặc đối tượng mà một khái niệm, từ ngữ hướng tới.",
+      "timeLabel": "01:24",
+      "examples": [
+        {
+          "zh": "管理自己指自己的事情自己做。",
+          "p": "Guǎnlǐ zìjǐ zhǐ zìjǐ de shìqing zìjǐ zuò.",
+          "en": "Self-management refers to doing one's own things oneself.",
+          "vi": "Tự quản lý bản thân nghĩa là việc của mình thì tự mình làm."
+        },
+        {
+          "zh": "“诚实”这个词指的是从来不骗人。",
+          "p": "“Chéngshí” zhège cí zhǐ de shì cónglái bú piànrén.",
+          "en": "The word 'honesty' refers to never deceiving others.",
+          "vi": "Từ 'thành thật' chỉ việc chưa bao giờ lừa dối người khác."
+        }
+      ]
+    },
+    {
+      "t": "向……学习 (học hỏi từ ai) & 优点 vs 缺点",
+      "structure": "向 + Đối tượng + 学习",
+      "useVi": "Giới từ 向 chỉ hướng tiếp nhận khi học hỏi kinh nghiệm, ưu điểm từ người khác.",
+      "timeLabel": "04:03",
+      "examples": [
+        {
+          "zh": "我最大的优点是诚实。",
+          "p": "Wǒ zuì dà de yōudiǎn shì chéngshí.",
+          "en": "My greatest strength is my honesty.",
+          "vi": "Ưu điểm lớn nhất của tôi là sự trung thực."
+        },
+        {
+          "zh": "重视平时的积累，要多向周围的人学习。",
+          "p": "Zhòngshì píngshí de jīlěi, yào duō xiàng zhōuwéi de rén xuéxí.",
+          "en": "Pay attention to daily accumulation and learn more from people around you.",
+          "vi": "Coi trọng sự tích lũy hằng ngày và học hỏi nhiều hơn từ những người xung quanh."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 (Reading · H41002-68)",
+      "timeLabel": "01:39",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "孩子从小就要养成管理自己的好习惯。管理自己不但指自己的事情自己做，更重要的是时间管理，让孩子会计划自己的时间，今天应该完成的事情就不能故意留到明天，这样才能事半功倍。",
+          "p": "Háizi cóngxiǎo jiù yào yǎngchéng guǎnlǐ zìjǐ de hǎo xíguàn. Guǎnlǐ zìjǐ búdàn zhǐ zìjǐ de shìqing zìjǐ zuò, gèng zhòngyào de shì shíjiān guǎnlǐ, ràng háizi huì jìhuà zìjǐ de shíjiān, jīntiān yīnggāi wánchéng de shìqing jiù bù néng gùyì liúdào míngtiān, zhèyàng cái néng shìbàn gōngbèi.",
+          "vi": "Trẻ nhỏ từ bé phải rèn thói quen tự quản lý bản thân. Tự quản lý không chỉ là việc mình tự làm mà quan trọng hơn là quản lý thời gian, giúp trẻ biết lập kế hoạch, việc hôm nay phải xong không cố tình để sang ngày mai, như vậy mới làm ít được nhiều."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 1 (Listening 1)",
+      "timeLabel": "04:20",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "您能给我们介绍一些您的成功经验吗？",
+          "p": "Nín néng gěi wǒmen jièshào yìxiē nín de chénggōng jīngyàn ma?",
+          "vi": "Bà có thể chia sẻ cho chúng tôi một số kinh nghiệm thành công của bà không?"
+        },
+        {
+          "speaker": "女",
+          "zh": "我觉得要重视平时的积累，要多向周围的人学习。",
+          "p": "Wǒ juéde yào zhòngshì píngshí de jīlěi, yào duō xiàng zhōuwéi de rén xuéxí.",
+          "vi": "Tôi thấy cần coi trọng sự tích lũy thường ngày và học hỏi nhiều từ người xung quanh."
+        },
+        {
+          "speaker": "男",
+          "zh": "那您觉得您最大的优点是什么呢？",
+          "p": "Nà nín juéde nín zuì dà de yōudiǎn shì shénme ne?",
+          "vi": "Vậy bà thấy ưu điểm lớn nhất của mình là gì?"
+        },
+        {
+          "speaker": "女",
+          "zh": "是诚实。",
+          "p": "Shì chéngshí.",
+          "vi": "Là sự trung thực."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 2 (Listening 2)",
+      "timeLabel": "05:40",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "李教授，这几篇文章您什么时候要？",
+          "p": "Lǐ jiàoshòu, zhè jǐ piān wénzhāng nín shénme shíhou yào?",
+          "vi": "Thưa Giáo sư Lý, mấy bài viết này bao giờ thầy/cô cần ạ?"
+        },
+        {
+          "speaker": "女",
+          "zh": "不急，你自己安排，只要在寒假前交给我就行。",
+          "p": "Bù jí, nǐ zìjǐ ānpái, zhǐyào zài hánjià qián jiāogěi wǒ jiù xíng.",
+          "vi": "Không gấp đâu, em tự sắp xếp, chỉ cần nộp cho cô trước kỳ nghỉ đông là được."
+        },
+        {
+          "speaker": "男",
+          "zh": "没问题，我肯定会提前完成的。",
+          "p": "Méi wèntí, wǒ kěndìng huì tíqián wánchéng de.",
+          "vi": "Không vấn đề gì, em chắc chắn sẽ hoàn thành sớm hơn."
+        },
+        {
+          "speaker": "女",
+          "zh": "那样更好。",
+          "p": "Nàyàng gèng hǎo.",
+          "vi": "Thế thì càng tốt."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu (02:59): 孩子管理好自己主要指的是：→ 时间管理 (Quản lý thời gian).",
+    "Câu hỏi Nghe hiểu 1 (04:52): 女的觉得自己怎么样？→ B. 很诚实 (Rất thành thật).",
+    "Câu hỏi Nghe hiểu 2 (06:12): 李教授什么时候要那几篇文章？→ D. 寒假前 (Trước kỳ nghỉ đông)."
+  ]
+}

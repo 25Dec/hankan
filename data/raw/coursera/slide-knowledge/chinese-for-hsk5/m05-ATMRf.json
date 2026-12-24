@@ -1,0 +1,120 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 5,
+  "moduleTitle": "汉语知识与技能·五 听力理解篇（二）",
+  "itemId": "ATMRf",
+  "lessonTitle": "第21课 在办公室 (Nghe hiểu — Nơi công sở: nhắc lịch họp & thiết kế phong cách mới)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/ATMRf/zhi-shi-yu-ji-neng-di-21ke",
+  "durationSec": 573,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "差点儿", "p": "chàdiǎnr", "mEn": "adv. almost; nearly", "mVi": "suýt nữa, thiếu chút nữa" },
+    { "w": "忘", "p": "wàng", "mEn": "v. to forget", "mVi": "quên" },
+    { "w": "要不", "p": "yàobù", "mEn": "conj. otherwise; or else", "mVi": "nếu không thì" },
+    { "w": "设计", "p": "shèjì", "mEn": "v. to design", "mVi": "thiết kế" },
+    { "w": "作品", "p": "zuòpǐn", "mEn": "n. works (of art/design)", "mVi": "tác phẩm" },
+    { "w": "大胆", "p": "dàdǎn", "mEn": "adj. bold; daring", "mVi": "táo bạo, mạnh dạn" },
+    { "w": "色彩", "p": "sècǎi", "mEn": "n. color; tint", "mVi": "màu sắc" },
+    { "w": "搭配", "p": "dāpèi", "mEn": "v./n. to match; matching", "mVi": "phối hợp, phối đồ/màu" },
+    { "w": "挑战", "p": "tiǎozhàn", "mEn": "v. to challenge", "mVi": "thách thức, thử thách" },
+    { "w": "尝试", "p": "chángshì", "mEn": "v. to try; to attempt", "mVi": "thử nghiệm, thử sức" },
+    { "w": "风格", "p": "fēnggé", "mEn": "n. style", "mVi": "phong cách" },
+    { "w": "打交道", "p": "dǎ jiāodào", "mEn": "v. (separable) to deal with; to have contact with", "mVi": "giao thiệp, tiếp xúc làm việc với" },
+    { "w": "签", "p": "qiān", "mEn": "v. to sign", "mVi": "ký (tên, văn kiện, hợp đồng)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc công sở: 多亏……要不……, động từ ly hợp 打交道 & kết hợp của 签",
+      "structure": "差点儿 + V (suýt nữa) | 多亏 + A，要不 + B | 和 + Ai + 打交道 (打过交道) | 签字 / 签名 / 签文件 / 签合同",
+      "useVi": "Trong hội thoại công sở HSK 5: 要不 (= 不然) nối hậu quả nếu không có sự nhắc nhở trước đó (多亏你提醒，要不我也忘了). Lưu ý 打交道 là động từ ly hợp, trợ từ động thái chèn vào giữa (打过交道); 签 đi với loạt danh từ văn phòng cố định (签字, 签名, 签文件, 签合同).",
+      "timeLabel": "08:03",
+      "examples": [
+        {
+          "zh": "多亏你提醒，要不我也忘了。",
+          "p": "Duōkuī nǐ tíxǐng, yàobù wǒ yě wàng le.",
+          "en": "Thanks to your reminder, otherwise I would have forgotten too.",
+          "vi": "May nhờ anh nhắc, không thì tôi cũng quên mất."
+        },
+        {
+          "zh": "我常和他打交道。/ 我们打过交道。",
+          "p": "Wǒ cháng hé tā dǎ jiāodào. / Wǒmen dǎguo jiāodào.",
+          "en": "I often deal with him. / We have dealt with each other before.",
+          "vi": "Tôi thường xuyên làm việc/giao thiệp với anh ấy. / Chúng tôi từng tiếp xúc với nhau rồi."
+        },
+        {
+          "zh": "我这次选择了更为大胆的色彩搭配。",
+          "p": "Wǒ zhè cì xuǎnzéle gèng wéi dàdǎn de sècǎi dāpèi.",
+          "en": "This time I chose a bolder color combination.",
+          "vi": "Lần này tôi đã chọn cách phối màu táo bạo hơn."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听对话 1 — 差点忘了下午开会 (Suýt quên họp chiều thứ Tư)",
+      "timeLabel": "03:00",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "今天是星期三吧？差点儿忘了，今天下午还要开会。",
+          "p": "Jīntiān shì xīngqīsān ba? Chàdiǎnr wàngle, jīntiān xiàwǔ hái yào kāihuì.",
+          "vi": "Hôm nay thứ Tư phải không? Suýt nữa quên mất, chiều nay còn phải họp."
+        },
+        {
+          "speaker": "女",
+          "zh": "多亏你提醒，要不我也忘了。",
+          "p": "Duōkuī nǐ tíxǐng, yàobù wǒ yě wàng le.",
+          "vi": "May nhờ anh nhắc, không thì tôi cũng quên luôn."
+        },
+        {
+          "speaker": "问",
+          "zh": "从对话中可以知道什么？（A 下午要开会 B 今天不是星期三 C 女的在提醒男的 D 男的不知道要开会 → Đáp án: A）",
+          "p": "Cóng duìhuà zhōng kěyǐ zhīdào shénme?",
+          "vi": "Từ hội thoại biết được điều gì? → A. Chiều nay có cuộc họp."
+        }
+      ]
+    },
+    {
+      "title": "听对话 2 — 挑战新的设计风格 (Thử thách phong cách thiết kế thời trang mới)",
+      "timeLabel": "07:47",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "您这次设计的服装作品跟之前很不一样。",
+          "p": "Nín zhè cì shèjì de fúzhuāng zuòpǐn gēn zhīqián hěn bù yíyàng.",
+          "vi": "Tác phẩm thời trang cô thiết kế lần này rất khác trước đây."
+        },
+        {
+          "speaker": "女",
+          "zh": "是的，我这次选择了更为大胆的色彩搭配。",
+          "p": "Shìde, wǒ zhè cì xuǎnzéle gèng wéi dàdǎn de sècǎi dāpèi.",
+          "vi": "Đúng vậy, lần này tôi chọn cách phối màu táo bạo hơn."
+        },
+        {
+          "speaker": "男",
+          "zh": "您为什么要做出这样的改变呢？",
+          "p": "Nín wèishénme yào zuòchū zhèyàng de gǎibiàn ne?",
+          "vi": "Tại sao cô lại tạo ra sự thay đổi như vậy ạ?"
+        },
+        {
+          "speaker": "女",
+          "zh": "我想挑战自己，尝试新的风格。",
+          "p": "Wǒ xiǎng tiǎozhàn zìjǐ, chángshì xīn de fēnggé.",
+          "vi": "Tôi muốn thử thách bản thân, trải nghiệm phong cách mới."
+        },
+        {
+          "speaker": "问",
+          "zh": "女的为什么要改变作品风格？（A 想挑战自己 B 是顾客要求的 C 市场推广需要 D 不愿追随时尚 → Đáp án: A）",
+          "p": "Nǚde wèishénme yào gǎibiàn zuòpǐn fēnggé?",
+          "vi": "Tại sao người nữ muốn đổi phong cách tác phẩm? → A. Muốn thử thách bản thân."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Khẩu ngữ công sở: 差点儿忘了 (suýt quên → thực tế là nhớ ra rồi, không quên); 快走，要不就晚了 (mau đi, không thì muộn mất).",
+    "Phó từ trang trọng hơn 更加: 更为 + tính từ (更为大胆 = càng táo bạo hơn)."
+  ]
+}

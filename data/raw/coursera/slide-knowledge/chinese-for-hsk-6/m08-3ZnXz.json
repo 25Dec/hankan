@@ -1,0 +1,42 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 8,
+  "moduleTitle": "汉语知识与技能  八  写作篇（二）",
+  "itemId": "3ZnXz",
+  "lessonTitle": "第39课 抒情的方法 (Nghệ thuật biểu cảm 抒情: Trực tiếp vs Gián tiếp 3 cách trong văn tự sự)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/3ZnXz/zhi-shi-yu-ji-neng-di-39ke",
+  "durationSec": 507,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "抒情", "p": "shūqíng", "mEn": "v. to express emotion; lyricism", "mVi": "trữ tình, bộc lộ cảm xúc" },
+    { "w": "挚爱", "p": "zhì'ài", "mEn": "n. deep, selfless love (无私挚爱)", "mVi": "tình yêu sâu nặng, chí tình" },
+    { "w": "殷切", "p": "yīnqiè", "mEn": "adj. ardent; earnest; eager (殷切期望)", "mVi": "tha thiết, thiết tha" },
+    { "w": "无足轻重", "p": "wúzú qīngzhòng", "mEn": "idiom. of little consequence; insignificant", "mVi": "không đáng kể, không quan trọng" },
+    { "w": "可有可无", "p": "kěyǒu kěwú", "mEn": "idiom. dispensable; optional; not essential", "mVi": "có cũng được không có cũng chẳng sao" },
+    { "w": "直抒胸臆", "p": "zhíshū xiōngyì", "mEn": "idiom. express one's feelings straightforwardly", "mVi": "bộc lộ thẳng thắn nỗi lòng" },
+    { "w": "空泛", "p": "kōngfàn", "mEn": "adj. vague and general; hollow (空洞/空泛)", "mVi": "sáo rỗng, chung chung" },
+    { "w": "依附", "p": "yīfù", "mEn": "v. to depend on; to be attached to", "mVi": "gắn liền với, nương tựa vào" },
+    { "w": "感染力", "p": "gǎnrǎnlì", "mEn": "n. emotional appeal; moving power", "mVi": "sức truyền cảm, sức lay động lòng người" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Nghệ thuật Biểu cảm (抒情) trong văn tự sự HSK 6: Trực tiếp (直接抒情) vs 3 cách Gián tiếp (间接抒情)",
+      "structure": "① 直接抒情 (bộc lộ trực diện không qua trung gian — dùng vừa phải kẻo 空泛/做作) | ② 间接抒情 (tự nhiên, hàm súc — dùng phổ biến nhất): (a) 在叙述中抒情 (vừa kể vừa gửi tình) · (b) 在描写中抒情 (寄情于人 / 寓情于物 / 寓情于景: 明月几时有，把酒问青天) · (c) 在议论中抒情 | 3 tác dụng: 点题画龙点睛 · 阐述感悟 · 增强感染力",
+      "useVi": "Biểu cảm trong văn tự sự luôn phải gắn chặt với nhân vật và sự kiện (rời khỏi sự việc sẽ thành sáo rỗng). Trong bài mẫu Q101 2010, bức thư cuối đời của người cha ('现在我用我有价的财产换来了一个无价的能干的儿子，这怎么能不让我高兴！') là mẫu mực của 直接抒情 giúp đẩy cao trào và chấm phá chủ đề (点题).",
+      "timeLabel": "04:53",
+      "examples": [
+        {
+          "zh": "【直接抒情范例（父亲的信）】现在我用我有价的财产换来了一个无价的能干的儿子，这怎么能不让我高兴！好好干！儿子，我相信你一定能超过我，创造更多的财富和价值。",
+          "p": "Xiànzài wǒ yòng wǒ yǒujià de cáichǎn huànlái le yī gè wújià de nénggàn de érzi, zhè zěnme néng bù ràng wǒ gāoxìng!",
+          "en": "Direct lyrical climax in the father's letter expresses selfless love and high hopes.",
+          "vi": "Đoạn biểu cảm trực tiếp trong lá thư người cha thể hiện tình yêu vô tư và kỳ vọng tha thiết, lay động người đọc."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Nguyên tắc vàng khi dùng 抒情 trong Q101 (slide 07:41): mọi câu biểu cảm phải xoay quanh chủ đề gốc của bài, không tự thêm cảm xúc hay bình luận tách rời khỏi cốt truyện."
+  ]
+}

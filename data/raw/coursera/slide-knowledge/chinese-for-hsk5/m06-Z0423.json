@@ -1,0 +1,56 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 6,
+  "moduleTitle": "汉语知识与技能·六 语法词汇篇（二）",
+  "itemId": "Z0423",
+  "lessonTitle": "第27课 介词结构 (4 vị trí cú pháp của Kết cấu giới từ: 朝, 凭, 趁, 至于, 自从, 于, 来自, 关于)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/Z0423/zhi-shi-yu-ji-neng-di-27ke",
+  "durationSec": 350,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "凭", "p": "píng", "mEn": "prep. relying on; based on (凭什么 = on what basis)", "mVi": "dựa vào, căn cứ vào (凭什么 = dựa vào đâu mà)" },
+    { "w": "自从", "p": "zìcóng", "mEn": "prep. since (a point in the past)", "mVi": "kể từ khi" },
+    { "w": "往年", "p": "wǎngnián", "mEn": "n. previous years", "mVi": "những năm trước" },
+    { "w": "来自", "p": "láizì", "mEn": "v./prep. to come from; originating from", "mVi": "đến từ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "4 vị trí của Kết cấu giới từ trong câu tiếng Hán (介词 + 名词性成分)",
+      "structure": "① 主语 + 介词结构 + 谓语 (朝、趁、于、凭) | ② 介词结构，主语 + 谓语 (至于、自从、趁) | ③ 主语 + 谓语 + 介词结构 (于: 出生于 / 好于) | ④ 介词结构 + 的 + 名词性词语 (来自…的 / 关于…的)",
+      "useVi": "Kết cấu giới từ (介词 + thành phần danh từ) đứng ở 4 vị trí rõ rệt trong câu HSK 5: (1) sau chủ ngữ làm trạng ngữ (朝我笑了笑, 凭什么批评我); (2) đầu câu trước chủ ngữ (趁天还没黑, 至于什么时候去, 自从孩子出生后); (3) sau động/tính từ làm bổ ngữ với 于 (出生于上海, 好于往年); (4) kèm 的 làm định ngữ bổ nghĩa danh từ (来自日本的留学生, 关于中国历史的书).",
+      "timeLabel": "05:24",
+      "examples": [
+        {
+          "zh": "孩子朝我笑了笑。/ 你凭什么批评我？",
+          "p": "Háizi cháo wǒ xiàole xiào. / Nǐ píng shénme pīpíng wǒ?",
+          "en": "The child smiled at me. / On what grounds are you criticizing me?",
+          "vi": "Đứa bé mỉm cười với tôi. / Anh dựa vào đâu mà phê bình tôi? (vị trí ① sau chủ ngữ)"
+        },
+        {
+          "zh": "趁天还没黑，我们快回家吧。/ 自从孩子出生后，就没离开过父母。",
+          "p": "Chèn tiān hái méi hēi, wǒmen kuài huíjiā ba. / Zìcóng háizi chūshēng hòu, jiù méi líkāi guo fùmǔ.",
+          "en": "While it's not dark yet, let's hurry home. / Since the child was born, he has never left his parents.",
+          "vi": "Tranh thủ trời chưa tối, chúng ta mau về nhà đi. / Từ khi đứa bé ra đời đến nay chưa từng rời xa bố mẹ. (vị trí ② đầu câu)"
+        },
+        {
+          "zh": "他出生于上海。/ 今年的情况好于往年。",
+          "p": "Tā chūshēng yú Shànghǎi. / Jīnnián de qíngkuàng hǎo yú wǎngnián.",
+          "en": "He was born in Shanghai. / This year's situation is better than previous years.",
+          "vi": "Anh ấy sinh ra ở Thượng Hải. / Tình hình năm nay tốt hơn những năm trước. (vị trí ③ sau vị ngữ với 于)"
+        },
+        {
+          "zh": "他们都是来自日本的留学生。/ 我喜欢看关于中国历史的书。",
+          "p": "Tāmen dōu shì láizì Rìběn de liúxuéshēng. / Wǒ xǐhuan kàn guānyú Zhōngguó lìshǐ de shū.",
+          "en": "They are all international students from Japan. / I like reading books about Chinese history.",
+          "vi": "Họ đều là du học sinh đến từ Nhật Bản. / Tôi thích đọc sách về lịch sử Trung Quốc. (vị trí ④ làm định ngữ với 的)"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Bảng tổng kết vị trí giới từ trên slide (05:24): ① 主语+介词结构+谓语 (朝、趁、于、凭); ② 介词结构，主语+谓语 (至于、自从、趁); ③ 主语+谓语+介词结构 (于); ④ 介词结构+的+名词 (来自、关于).",
+    "Lưu ý 趁 linh hoạt đứng được cả trước chủ ngữ (趁天还没黑，我们…) và sau chủ ngữ (我打算趁暑假…)."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 8,
+  "moduleTitle": "汉语知识与技能·八 写作篇（二）",
+  "itemId": "yWAa3",
+  "lessonTitle": "第39课 表达方法——议论（2）(Viết — Nghị luận II: 2 loại Luận cứ & 4 phương pháp Luận chứng)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/yWAa3/zhi-shi-yu-ji-neng-39ke",
+  "durationSec": 359,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "事实", "p": "shìshí", "mEn": "n. fact (事实论据 = factual evidence)", "mVi": "sự thật, thực tế" },
+    { "w": "事理", "p": "shìlǐ", "mEn": "n. reason; principle (事理论据 = theoretical evidence)", "mVi": "đạo lý, nguyên lý" },
+    { "w": "典型", "p": "diǎnxíng", "mEn": "adj. typical; representative", "mVi": "điển hình" },
+    { "w": "比喻", "p": "bǐyù", "mEn": "n./v. metaphor; analogy; to compare to", "mVi": "ví von, ẩn dụ (把……比喻为……)" },
+    { "w": "对比", "p": "duìbǐ", "mEn": "v./n. to contrast; comparison", "mVi": "đối chiếu, tương phản" },
+    { "w": "引用", "p": "yǐnyòng", "mEn": "v. to quote; to cite", "mVi": "trích dẫn" },
+    { "w": "权威", "p": "quánwēi", "mEn": "n./adj. authority; authoritative", "mVi": "có thẩm quyền, uy tín" },
+    { "w": "婚姻", "p": "hūnyīn", "mEn": "n. marriage", "mVi": "hôn nhân" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "2 loại Luận cứ (事实 · 事理) & 4 phương pháp Luận chứng (举例 · 比喻 · 对比 · 引用)",
+      "structure": "论据: ① 事实论据 (sự thật chân thực) · ② 事理论据 (nguyên lý, danh ngôn) | 4 cách 论证: 举例论证 · 比喻论证 (把A比喻为B) · 对比论证 · 引用论证 | Khung chốt luận điểm: 只有……才是最好的",
+      "useVi": "Để đoạn nghị luận 80 chữ thuyết phục mà không dài dòng, kết hợp 1 chi tiết quan sát thực tế từ tranh (事实论据) + 1 câu ví von/tục ngữ quen thuộc (引用/比喻论证: 把婚姻比喻为鞋跟脚的关系) rồi chốt luận điểm bằng 只有……才是…….",
+      "timeLabel": "04:51",
+      "examples": [
+        {
+          "zh": "[Bài mẫu Q100 — Tranh đôi giày quá rộng] 这张图片上的脚跟鞋子太不合适了，可以想见穿鞋的人走路时一定很不舒服吧。（事实论据）人们常常把婚姻比喻为鞋跟脚的关系（引用论证、比喻论证），我认为是很有道理的。一双好看的、漂亮的鞋，不一定适合所有的脚。（事实论据）只有最适合自己的才是最好的。（事理论据，论点）",
+          "p": "Zhè zhāng túpiàn shàng de jiǎo gēn xiézi tài bù héshì le...",
+          "en": "Q100 argumentative essay combining factual observation, marriage-and-shoes metaphor, and closing thesis 'only what suits you best is the best'.",
+          "vi": "Bài mẫu Q100 phối hợp hoàn chỉnh 事实论据 + 引用/比喻论证 (ví hôn nhân như giày với chân) + câu chốt luận điểm 只有最适合自己的才是最好的."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Tác dụng của 引用论证 (04:19): ① 加强论证的力量; ② 丰富文章内容，增强文学性和通俗性.",
+    "Cấu trúc văn viết nâng điểm trong bài mẫu: 可以想见…… (có thể hình dung thấy…); 把A比喻为B (ví A như B)."
+  ]
+}

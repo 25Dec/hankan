@@ -1,0 +1,62 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Asking for sick leave & Sending one's blessing or comforting others",
+  "itemId": "hv4Af",
+  "lessonTitle": "第五课 我试试 (Lesson 5 I will try it)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/hv4Af/wo-shi-shi-wo-shishi",
+  "durationSec": 527,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "哭", "p": "kū", "mEn": "to cry", "mVi": "khóc" },
+    { "w": "遇到", "p": "yùdào", "mEn": "to encounter; to run into", "mVi": "gặp phải, bắt gặp" },
+    { "w": "短", "p": "duǎn", "mEn": "short", "mVi": "ngắn" },
+    { "w": "完成", "p": "wánchéng", "mEn": "to complete; to accomplish", "mVi": "hoàn thành" },
+    { "w": "难过", "p": "nánguò", "mEn": "sad; upset", "mVi": "buồn bã, khó chịu" },
+    { "w": "努力", "p": "nǔlì", "mEn": "hard-working; to work hard", "mVi": "nỗ lực, chăm chỉ" },
+    { "w": "提高", "p": "tígāo", "mEn": "to improve; to raise", "mVi": "nâng cao, cải thiện" },
+    { "w": "成绩", "p": "chéngjì", "mEn": "score; grade; achievement", "mVi": "thành tích, điểm số" },
+    { "w": "试", "p": "shì", "mEn": "to try", "mVi": "thử" },
+    { "w": "只有……才……", "p": "zhǐyǒu...cái...", "mEn": "only if... will...", "mVi": "chỉ có... mới..." }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chuyển ngoặt nhẹ「……，就是……」(tốt đấy, chỉ là / mỗi tội...)",
+      "structure": "[Vế khẳng định / khen], 就是 (jiùshì) + [Điểm hạn chế / chưa ổn]",
+      "useVi": "Dùng để chuyển ý nhẹ nhàng trong khẩu ngữ: vế trước thừa nhận ưu điểm hoặc mong muốn, vế sau nêu một khuyết điểm hay trở ngại duy nhất (\"chỉ có điều / mỗi tội...\").",
+      "examples": [
+        { "zh": "这件衣服非常漂亮，就是太贵了。", "p": "Zhè jiàn yīfu fēicháng piàoliang, jiùshì tài guì le.", "en": "This dress is very pretty, but too expensive.", "vi": "Bộ quần áo này rất đẹp, mỗi tội đắt quá." },
+        { "zh": "我对学习中文感兴趣，就是没时间。", "p": "Wǒ duì xuéxí zhōngwén gǎnxìngqù, jiùshì méi shíjiān.", "en": "I am interested in learning Chinese, but I do not have time.", "vi": "Tôi có hứng thú học tiếng Trung, chỉ là không có thời gian." }
+      ],
+      "timeLabel": "05:23"
+    },
+    {
+      "t": "Điều kiện duy nhất「只有……才……」(chỉ có... mới...)",
+      "structure": "只有 (zhǐyǒu) + [Điều kiện bắt buộc], (Subj.) + 才 (cái) + [Kết quả]",
+      "useVi": "Nhấn mạnh điều kiện duy nhất cần đáp ứng để đạt được kết quả ở vế sau (\"chỉ có... thì mới...\"). Phó từ「才」đứng sau chủ ngữ vế 2, trước động từ.",
+      "examples": [
+        { "zh": "只有吃药，你的病才会好起来。", "p": "Zhǐyǒu chīyào, nǐ de bìng cái huì hǎo qǐlai.", "en": "Only if you take some medicine, you will get better soon.", "vi": "Chỉ có uống thuốc thì bệnh của bạn mới khỏi được." },
+        { "zh": "只有经常复习，才能记得这些生词。", "p": "Zhǐyǒu jīngcháng fùxí, cái néng jìde zhèxiē shēngcí.", "en": "Only if you review them frequently, you will remember these new words.", "vi": "Chỉ có thường xuyên ôn tập thì mới nhớ được những từ mới này." }
+      ],
+      "timeLabel": "05:55"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Để mình thử xem",
+      "timeLabel": "03:48",
+      "lines": [
+        { "speaker": "A", "zh": "你怎么哭了？遇到什么不高兴的事了？", "p": "Nǐ zěnme kū le? Yùdào shénme bù gāoxìng de shì le?", "en": "Why are you crying? Did you run into something upsetting?", "vi": "Sao bạn lại khóc thế? Gặp chuyện gì không vui à?" },
+        { "speaker": "B", "zh": "没什么，就是考试时间太短，没完成。", "p": "Méi shénme, jiùshì kǎoshì shíjiān tài duǎn, méi wánchéng.", "en": "Nothing much, it's just that the exam time was too short and I didn't finish.", "vi": "Không có gì đâu, chỉ là thời gian thi ngắn quá nên mình không làm kịp." },
+        { "speaker": "A", "zh": "别难过，从现在开始努力，只有努力才能提高成绩。", "p": "Bié nánguò, cóng xiànzài kāishǐ nǔlì, zhǐyǒu nǔlì cái néng tígāo chéngjì.", "en": "Don't be sad, start working hard from now on; only by working hard can you improve your grades.", "vi": "Đừng buồn, bắt đầu nỗ lực từ bây giờ đi, chỉ có nỗ lực mới nâng cao thành tích được." },
+        { "speaker": "B", "zh": "谢谢！我试试。", "p": "Xièxie! Wǒ shìshi.", "en": "Thanks! I'll try.", "vi": "Cảm ơn! Mình sẽ thử xem." },
+        { "speaker": "A", "zh": "别担心，会好起来的！", "p": "Bié dānxīn, huì hǎo qǐlai de!", "en": "Don't worry, things will get better!", "vi": "Đừng lo lắng, rồi sẽ tốt lên thôi!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「遇到」(gặp phải): 我在我家附近经常遇到他。/ 我们旅游的时候，遇到了刮大风的天气。; 「难过」(buồn): 难过的时候，我就去跑步。/ 这个电影让人难过。",
+    "Exercise (07:31): 1. 你为什么哭了？→ c. 我很难过 | 2. 你可以一个人完成这个工作吗？→ a. 我试试 | 3. 你昨天遇到谁了？→ a. 小王。"
+  ]
+}

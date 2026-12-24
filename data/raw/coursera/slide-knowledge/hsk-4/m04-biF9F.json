@@ -1,0 +1,134 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 4,
+  "moduleTitle": "第四周 健康与娱乐 (WEEK 4 HEALTH AND ENTERTAINMENT)",
+  "itemId": "biF9F",
+  "lessonTitle": "第5课 科技发展与生活烦恼 (Lesson 5 The development of technology and  life troubles )",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/biF9F/ke-ji-fa-zhan-yu-sheng-huo-fan-nao-keji-fazhan-yu-shenghuo-fannao",
+  "durationSec": 715,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "民族", "p": "mínzú", "mEn": "n. nation; ethnic group", "mVi": "dân tộc" },
+    { "w": "语言", "p": "yǔyán", "mEn": "n. language", "mVi": "ngôn ngữ" },
+    { "w": "增加", "p": "zēngjiā", "mEn": "v. to increase", "mVi": "tăng thêm" },
+    { "w": "烦恼", "p": "fánnǎo", "mEn": "adj./n. annoyed; worry; trouble", "mVi": "phiền muộn, rắc rối" },
+    { "w": "普遍", "p": "pǔbiàn", "mEn": "adj. general; universal", "mVi": "phổ biến" },
+    { "w": "密码", "p": "mìmǎ", "mEn": "n. password", "mVi": "mật khẩu" },
+    { "w": "连", "p": "lián", "mEn": "prep. even", "mVi": "ngay cả, đến cả" },
+    { "w": "森林", "p": "sēnlín", "mEn": "n. forest", "mVi": "rừng rậm" },
+    { "w": "植物", "p": "zhíwù", "mEn": "n. plant", "mVi": "thực vật, cây cối" },
+    { "w": "留", "p": "liú", "mEn": "v. to leave; to remain", "mVi": "giữ lại, lưu lại" },
+    { "w": "空气", "p": "kōngqì", "mEn": "n. air", "mVi": "không khí" },
+    { "w": "年龄", "p": "niánlíng", "mEn": "n. age", "mVi": "tuổi tác" },
+    { "w": "印象", "p": "yìnxiàng", "mEn": "n. impression", "mVi": "ấn tượng" },
+    { "w": "举办", "p": "jǔbàn", "mEn": "v. to hold; organize", "mVi": "tổ chức" },
+    { "w": "免费", "p": "miǎnfèi", "mEn": "v. free of charge", "mVi": "miễn phí" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "跟 / 和 / 同……相比 (so với…)",
+      "structure": "跟 / 和 / 同 + Đối tượng so sánh + 相比，……",
+      "useVi": "Cụm giới từ đặt đầu câu để đối chiếu hai đối tượng và nêu ra sự khác biệt ('so với… thì…').",
+      "timeLabel": "02:28",
+      "examples": [
+        {
+          "zh": "中国有56个民族，同汉族相比，其他民族的人数比较少。",
+          "p": "Zhōngguó yǒu 56 ge mínzú, tóng Hànzú xiāngbǐ, qítā mínzú de rénshù bǐjiào shǎo.",
+          "en": "China has 56 ethnic groups; compared with the Han, the population of other ethnic groups is relatively smaller.",
+          "vi": "Trung Quốc có 56 dân tộc, so với dân tộc Hán thì dân số các dân tộc khác tương đối ít."
+        }
+      ]
+    },
+    {
+      "t": "(甚至) 连……都 / 也…… (thậm chí ngay cả… cũng…)",
+      "structure": "(甚至) + 连 + Ví dụ cực điểm + 都 / 也 + V",
+      "useVi": "Cấu trúc nhấn mạnh mức độ cao nhất hoặc cực đoan nhất ('ngay cả… cũng…'), thường kết hợp thêm 甚至 phía trước.",
+      "timeLabel": "05:39",
+      "examples": [
+        {
+          "zh": "现在每个人都要记住很多密码，有时候甚至连开门都需要密码。",
+          "p": "Xiànzài měi ge rén dōu yào jìzhù hěn duō mìmǎ, yǒushíhou shènzhì lián kāimén dōu xūyào mìmǎ.",
+          "en": "Nowadays everyone has to remember many passwords; sometimes even opening a door requires a password.",
+          "vi": "Bây giờ ai cũng phải nhớ rất nhiều mật khẩu, đôi khi thậm chí ngay cả mở cửa cũng cần mật khẩu."
+        },
+        {
+          "zh": "他很努力，甚至连周末也去图书馆看书。",
+          "p": "Tā hěn nǔlì, shènzhì lián zhōumò yě qù túshūguǎn kànshū.",
+          "en": "He is diligent, and even goes to the library on weekends.",
+          "vi": "Anh ấy rất chăm chỉ, thậm chí ngay cả cuối tuần cũng lên thư viện đọc sách."
+        }
+      ]
+    },
+    {
+      "t": "举办 (tổ chức sự kiện / hoạt động)",
+      "structure": "举办 + 活动 / 比赛 / 展览 / 晚会",
+      "useVi": "Động từ chỉ việc đứng ra tổ chức các hoạt động, cuộc thi, triển lãm hoặc sự kiện công cộng.",
+      "timeLabel": "08:52",
+      "examples": [
+        {
+          "zh": "我们现在正举办免费试用活动。",
+          "p": "Wǒmen xiànzài zhèng jǔbàn miǎnfèi shìyòng huódòng.",
+          "en": "We are currently holding a free trial event.",
+          "vi": "Hiện chúng tôi đang tổ chức hoạt động dùng thử miễn phí."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41004-68)",
+      "timeLabel": "01:08",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "中国有56个民族，同汉族相比，其他民族的人数比较少，习惯上被叫做“少数民族”，每个民族都有不同的习惯和文化，许多民族都有自己的语言和文字。",
+          "p": "Zhōngguó yǒu wǔshíliù ge mínzú, tóng Hànzú xiāngbǐ, qítā mínzú de rénshù bǐjiào shǎo, xíguàn shang bèi jiàozuò “shǎoshù mínzú”, měi ge mínzú dōu yǒu bùtóng de xíguàn hé wénhuà, xǔduō mínzú dōu yǒu zìjǐ de yǔyán hé wénzì.",
+          "vi": "Trung Quốc có 56 dân tộc, so với dân tộc Hán các dân tộc khác có dân số ít hơn nên theo thói quen gọi là 'dân tộc thiểu số'; mỗi dân tộc đều có phong tục văn hóa khác nhau và nhiều dân tộc có ngôn ngữ, chữ viết riêng."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41001-84/85)",
+      "timeLabel": "03:16",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "科学技术的发展确实给生活带来了许多方便，但也给我们增加了不少烦恼。最普遍的是，每个现代人头脑中都要记住很多密码：信用卡需要密码，电脑需要密码，电子信箱需要密码，有时候甚至连开门都需要密码。如果谁不小心忘记了这些密码，那麻烦可就大了。",
+          "p": "Kēxué jìshù de fāzhǎn quèshí gěi shēnghuó dàiláile xǔduō fāngbiàn, dàn yě gěi wǒmen zēngjiāle bùshǎo fánnǎo. Zuì pǔbiàn de shì, měi ge xiàndàirén tóunǎo zhōng dōu yào jìzhù hěn duō mìmǎ: xìnyòngkǎ xūyào mìmǎ, diànnǎo xūyào mìmǎ, diànzǐ xìnxiāng xūyào mìmǎ, yǒushíhou shènzhì lián kāimén dōu xūyào mìmǎ. Rúguǒ shéi bù xiǎoxīn wàngjìle zhèxiē mìmǎ, nà máfan kě jiù dà le.",
+          "vi": "Sự phát triển khoa học kỹ thuật quả thực mang lại nhiều tiện lợi cho cuộc sống nhưng cũng làm tăng không ít phiền toái. Phổ biến nhất là ai cũng phải nhớ rất nhiều mật khẩu: thẻ tín dụng, máy tính, email, đôi khi ngay cả mở cửa cũng cần mật khẩu. Nếu ai lỡ quên thì rắc rối lớn."
+        }
+      ]
+    },
+    {
+      "title": "阅读 3 (Reading 3 · H41003-72)",
+      "timeLabel": "06:12",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "森林对环境有很好的保护作用。因为森林里的植物可以留住更多的水，使空气变得湿润，还可以影响地球的温度。",
+          "p": "Sēnlín duì huánjìng yǒu hěn hǎo de bǎohù zuòyòng. Yīnwèi sēnlín li de zhíwù kěyǐ liúzhù gèng duō de shuǐ, shǐ kōngqì biànde shīrùn, hái kěyǐ yǐngxiǎng dìqiú de wēndù.",
+          "vi": "Rừng có tác dụng bảo vệ môi trường rất tốt, vì thực vật trong rừng giữ được nhiều nước hơn, làm không khí ẩm mát và còn ảnh hưởng tới nhiệt độ Trái Đất."
+        }
+      ]
+    },
+    {
+      "title": "听力短文 (Listening)",
+      "timeLabel": "09:40",
+      "lines": [
+        {
+          "speaker": "听力",
+          "zh": "进入冬季，气候干燥，怎样才能保护皮肤，让别人看不出自己的年龄？我们“水之印象”可以让您的皮肤在干燥的冬季喝饱水。我们现在正举办免费试用活动，很多人用过之后，都说效果非常好，您还在等什么？",
+          "p": "Jìnrù dōngjì, qìhòu gānzào, zěnyàng cái néng bǎohù pífū, ràng biérén kànbuchū zìjǐ de niánlíng? Wǒmen “Shuǐ zhī Yìnxiàng” kěyǐ ràng nín de pífū zài gānzào de dōngjì hēbǎo shuǐ. Wǒmen xiànzài zhèng jǔbàn miǎnfèi shìyòng huódòng, hěn duō rén yòngguo zhīhòu, dōu shuō xiàoguǒ fēicháng hǎo, nín hái zài děng shénme?",
+          "vi": "Bước vào mùa đông khí hậu hanh khô, làm sao bảo vệ da để người khác không nhận ra tuổi của mình? Sản phẩm 'Ấn Tượng Của Nước' giúp làn da ngậm đủ nước trong mùa đông khô hanh. Chúng tôi đang tổ chức dùng thử miễn phí, nhiều người dùng xong đều khen hiệu quả rất tốt, bạn còn chờ gì nữa?"
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (02:43): 根据这段话，可以知道中国的少数民族：→ D. 有不同的文化.",
+    "Câu hỏi Đọc hiểu 2 (05:56): 人们需要记住什么？→ C. 密码 (Mật khẩu).",
+    "Câu hỏi Đọc hiểu 3 (07:00): ① 森林对环境起保护作用; ② 植物能使森林的空气变得湿润.",
+    "Câu hỏi Nghe hiểu (10:44): ① “水之印象”有什么作用？→ B. 让皮肤湿润; ② 他们正在举办什么活动？→ A. 免费试用."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 1,
+  "moduleTitle": "汉语知识与技能一  听力理解篇（一）",
+  "itemId": "lR76w",
+  "lessonTitle": "第3课 谈职业 (Nghe hiểu: Ấn tượng 3 phút phỏng vấn & Hiện tượng '晒工资' công sở)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/lR76w/tan-zhi-ye",
+  "durationSec": 565,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "定", "p": "dìng", "mEn": "v. to decide; to set; to settle", "mVi": "định, quyết định (前三分钟定终身)" },
+    { "w": "终身", "p": "zhōngshēn", "mEn": "n. all one's life; lifelong", "mVi": "suốt đời, trọn đời (终身学习)" },
+    { "w": "印象", "p": "yìnxiàng", "mEn": "n. impression", "mVi": "ấn tượng (第一印象)" },
+    { "w": "言谈举止", "p": "yántán jǔzhǐ", "mEn": "idiom. speech and deportment; manners", "mVi": "lời ăn tiếng nói và cử chỉ" },
+    { "w": "穿着打扮", "p": "chuānzhuó dǎbàn", "mEn": "phr. dress up and make up; attire", "mVi": "cách ăn mặc, chải chuốt" },
+    { "w": "录取", "p": "lùqǔ", "mEn": "v. to admit; to recruit; to hire", "mVi": "tuyển dụng, nhận vào học/làm (被录取)" },
+    { "w": "彬彬有礼", "p": "bīnbīn yǒulǐ", "mEn": "idiom. refined and courteous; polite", "mVi": "lịch thiệp, nho nhã, lễ phép" },
+    { "w": "殷勤", "p": "yīnqín", "mEn": "adj. eagerly attentive; overly solicitous", "mVi": "ân cần, quá săn đón (过分殷勤)" },
+    { "w": "大方", "p": "dàfang", "mEn": "adj. generous; poised; natural and decent", "mVi": "đàng hoàng, tự nhiên, phóng khoáng" },
+    { "w": "得体", "p": "détǐ", "mEn": "adj. appropriate; proper; fitting", "mVi": "đúng mực, phải phép (大方得体)" },
+    { "w": "拘谨", "p": "jūjǐn", "mEn": "adj. overcautious; stiff; constrained", "mVi": "gò bó, rụt rè, mất tự nhiên" },
+    { "w": "过分", "p": "guòfèn", "mEn": "adj./adv. excessive; going too far", "mVi": "quá đáng, thái quá" },
+    { "w": "职场", "p": "zhíchǎng", "mEn": "n. workplace; job market", "mVi": "chốn công sở, môi trường làm việc" },
+    { "w": "热衷于", "p": "rèzhōng yú", "mEn": "v. to be keen on; obsessed with", "mVi": "say mê, nhiệt tình với việc gì" },
+    { "w": "收入", "p": "shōurù", "mEn": "n. income; earnings", "mVi": "thu nhập" },
+    { "w": "开支", "p": "kāizhī", "mEn": "n./v. expense; expenditure; to spend", "mVi": "chi tiêu, khoản chi" },
+    { "w": "展示", "p": "zhǎnshì", "mEn": "v. to show; to display; to reveal", "mVi": "trưng bày, phô bày, thể hiện" },
+    { "w": "网民", "p": "wǎngmín", "mEn": "n. netizen; internet user", "mVi": "cư dân mạng" },
+    { "w": "生动", "p": "shēngdòng", "mEn": "adj. vivid; lively", "mVi": "sinh động" },
+    { "w": "晒", "p": "shài", "mEn": "v. to share/show off online; to sun-dry", "mVi": "khoe/chia sẻ lên mạng (晒工资, 晒照片)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc văn viết công sở HSK 6: 被……视为…… (được coi là) · 热衷于…… (say mê) · 要A，但不要B",
+      "structure": "A + 被 + (人们) + 视为 + B | S + 热衷于 + V/NP | 要 + [tính từ tích cực]，但不要 + [thái quá]",
+      "useVi": "Hai đoạn nghe ngắn HSK 6 Phần 1 mẫu mực: ① lời khuyên phỏng vấn đối lập cặp sắc thái '彬彬有礼 ↔ 过分殷勤' và '大方得体 ↔ 拘谨/过分谦虚' (chọn D 面试时第一印象很重要); ② cấu trúc bị động văn viết '被……视为……' (= 被看作) kết hợp '热衷于……' (chọn D 有人在网上公布自己的收入).",
+      "timeLabel": "04:53",
+      "examples": [
+        {
+          "zh": "要彬彬有礼，但不要显得过分殷勤；要大方得体，但不要拘谨或过分谦虚。",
+          "p": "Yào bīnbīn yǒulǐ, dàn bù yào xiǎnde guòfèn yīnqín; yào dàfang détǐ, dàn bù yào jūjǐn huò guòfèn qiānxū.",
+          "en": "Be courteous without seeming overly obsequious; be poised and proper without being stiff or overly modest.",
+          "vi": "Phải lịch thiệp nhưng đừng tỏ ra quá săn đón; phải đàng hoàng đúng mực nhưng đừng rụt rè hay khiêm tốn thái quá."
+        },
+        {
+          "zh": "“男人的钱包、女人的年龄”被人们视为现代职场中的两大秘密，不过在网络上，很多人正热衷于把自己的详细收入甚至日常开支都展示出来。",
+          "p": "\"Nánrén de qiánbāo, nǚrén de niánlíng\" bèi rénmen shìwéi xiàndài zhíchǎng zhōng de liǎng dà mìmì, bùguò zài wǎngluò shàng, hěn duō rén zhèng rèzhōng yú bǎ zìjǐ de xiángxì shōurù shènzhì rìcháng kāizhī dōu zhǎnshì chūlái.",
+          "en": "Men's wallets and women's ages are regarded as two big workplace secrets, yet online many people eagerly share their exact income and expenses.",
+          "vi": "'Ví tiền đàn ông, tuổi tác phụ nữ' được coi là hai bí mật lớn chốn công sở, nhưng trên mạng nhiều người lại say mê khoe thu nhập chi tiết lẫn chi tiêu hằng ngày ('晒工资')."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听短文1 & 2：面试第一印象 & 晒工资",
+      "lines": [
+        { "speaker": "短文1", "zh": "“前三分钟定终身”，找工作时你给面试考官的第一印象，从言谈举止到穿着打扮都将直接影响你被录取的机会有多大。要彬彬有礼，但不要显得过分殷勤；要大方得体，但不要拘谨或过分谦虚。→ D 面试时第一印象很重要", "p": "Qián sān fēnzhōng dìng zhōngshēn... cóng yántán jǔzhǐ dào chuānzhuó dǎbàn dōu jiāng zhíjiē yǐngxiǎng nǐ bèi lùqǔ de jīhuì yǒu duō dà.", "vi": "3 phút đầu quyết định kết quả: lời nói cử chỉ đến trang phục ảnh hưởng trực tiếp cơ hội trúng tuyển (Đáp án D)." },
+        { "speaker": "短文2", "zh": "“男人的钱包、女人的年龄”被人们视为现代职场中的两大秘密，不过在网络上，很多人正热衷于把自己的详细收入甚至日常开支都展示出来，网民们给它起了个生动的名字叫“晒工资”。→ D 有人在网上公布自己的收入", "p": "Bèi rénmen shìwéi xiàndài zhíchǎng zhōng de liǎng dà mìmì... wǎngmínmen gěi tā qǐle gè shēngdòng de míngzi jiào \"shài gōngzī\".", "vi": "Cư dân mạng đặt tên sinh động cho trào lưu công khai thu nhập là '晒工资' (Đáp án D)." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Chủ đề mở rộng Nghề nghiệp HSK 6 (slide 08:48): ① 创业者最重要的是什么能力？ ② 哪些做法会影响人际关系？ ③ 怎样灵活处理工作中的意想不到的事件？ ④ 哪些办法可以提高工作效率？ ⑤ 怎么才能看出一个员工的价值？",
+    "Động từ mạng '晒' (shài, từ 'share'): 晒工资 (khoe lương), 晒照片 (đăng ảnh), 晒菜 (khoe món ăn tự nấu)."
+  ]
+}

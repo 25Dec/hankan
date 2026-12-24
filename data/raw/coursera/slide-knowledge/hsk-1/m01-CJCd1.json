@@ -1,0 +1,69 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 1,
+  "moduleTitle": "Greetings and numbers",
+  "itemId": "CJCd1",
+  "lessonTitle": "Lesson 4 我的电话号码是 Wǒ de diànhuà hàomǎ shì ……My phone number is...",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/CJCd1/lecture",
+  "durationSec": 504,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "你的", "p": "nǐ de", "mEn": "your/yours", "mVi": "của bạn" },
+    { "w": "我的", "p": "wǒ de", "mEn": "my/mine", "mVi": "của tôi" },
+    { "w": "电话", "p": "diànhuà", "mEn": "telephone", "mVi": "điện thoại" },
+    { "w": "号码", "p": "hàomǎ", "mEn": "number", "mVi": "số, mã số" },
+    { "w": "多少", "p": "duōshao", "mEn": "how much/how many", "mVi": "bao nhiêu" },
+    { "w": "明天", "p": "míngtiān", "mEn": "tomorrow", "mVi": "ngày mai" },
+    { "w": "给", "p": "gěi", "mEn": "to, give", "mVi": "cho, gửi cho" },
+    { "w": "打电话", "p": "dǎ diànhuà", "mEn": "to call/to phone", "mVi": "gọi điện thoại" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Trợ từ kết cấu sở hữu: noun / pronoun + 的 (de) + noun",
+      "structure": "noun / pronoun + 的 (de) + noun",
+      "useVi": "Trợ từ「的」biểu thị quan hệ sở hữu (\"của\"): 我的 (của tôi), 你的 (của bạn), 他的 (của anh ấy), 她的 (của cô ấy).",
+      "examples": [
+        { "zh": "我的电话", "p": "wǒ de diànhuà", "en": "my phone", "vi": "điện thoại của tôi" },
+        { "zh": "他的妈妈", "p": "tā de māma", "en": "his mother", "vi": "mẹ của anh ấy" },
+        { "zh": "妈妈的名字", "p": "māma de míngzi", "en": "mother's name", "vi": "tên của mẹ" }
+      ],
+      "timeLabel": "02:18"
+    },
+    {
+      "t": "Đại từ nghi vấn「多少」(duōshao — bao nhiêu)",
+      "structure": "Subj. + 是 + 多少？ / ... + 多少钱？",
+      "useVi": "Dùng「多少」để hỏi số lượng lớn (thường trên 10), giá tiền hoặc số điện thoại.",
+      "examples": [
+        { "zh": "这个多少钱？", "p": "Zhè ge duōshao qián?", "en": "How much is this?", "vi": "Cái này bao nhiêu tiền?" },
+        { "zh": "你的电话号码是多少？", "p": "Nǐ de diànhuà hàomǎ shì duōshao?", "en": "What is your phone number?", "vi": "Số điện thoại của bạn là bao nhiêu?" }
+      ],
+      "timeLabel": "03:49"
+    },
+    {
+      "t": "Cấu trúc gọi điện cho ai: Subj. + (Time) + 给 + Person + 打电话",
+      "structure": "Subj. + (Time) + 给 (gěi) + Person + 打电话",
+      "useVi": "Giới từ「给」đứng trước đối tượng nhận cuộc gọi, đặt ngay trước cụm động từ「打电话」.",
+      "examples": [
+        { "zh": "我明天给你打电话。", "p": "Wǒ míngtiān gěi nǐ dǎ diànhuà.", "en": "I will give you a ring tomorrow.", "vi": "Ngày mai tôi sẽ gọi điện cho bạn." }
+      ],
+      "timeLabel": "06:37"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue",
+      "timeLabel": "07:22",
+      "lines": [
+        { "speaker": "A", "zh": "婷娜，你的电话号码是多少？", "p": "Tíngnà, nǐ de diànhuà hàomǎ shì duōshao?", "en": "Tingna, what is your phone number?", "vi": "Đình Na, số điện thoại của bạn là bao nhiêu?" },
+        { "speaker": "B", "zh": "我的电话号码是 62754122。你的呢？", "p": "Wǒ de diànhuà hàomǎ shì liù èr qī wǔ sì yāo èr èr. Nǐ de ne?", "en": "My phone number is 62754122. What about yours?", "vi": "Số điện thoại của tôi là 62754122. Còn số của bạn?" },
+        { "speaker": "A", "zh": "我的是 62767175。", "p": "Wǒ de shì liù èr qī liù qī yāo qī wǔ.", "en": "Mine is 62767175.", "vi": "Số của tôi là 62767175." },
+        { "speaker": "B", "zh": "好。我明天给你打电话。", "p": "Hǎo. Wǒ míngtiān gěi nǐ dǎ diànhuà.", "en": "Okay. I will call you tomorrow.", "vi": "Được. Ngày mai tôi sẽ gọi điện cho bạn." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Quy tắc đọc số điện thoại (05:05 & 07:22): Đọc từng chữ số lẻ, đặc biệt số 1 đọc là yāo (ví dụ: 6275 4122 = liù èr qī wǔ sì yāo èr èr).",
+    "Mã vùng & số khẩn cấp (01:17 & 06:21): Mã vùng Trung Quốc 86, Bắc Kinh 10; Số khẩn cấp ở Trung Quốc 110 (yāo yāo líng), ở Mỹ 911."
+  ]
+}

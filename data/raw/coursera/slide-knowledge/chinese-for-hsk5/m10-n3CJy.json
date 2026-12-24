@@ -1,0 +1,85 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 10,
+  "moduleTitle": "考试指导·二 阅读考试指导篇",
+  "itemId": "n3CJy",
+  "lessonTitle": "考试指导第8课 阅读第一部分（三）：上下文关系词语与固定表达 (Đọc P1: Từ nối ngữ cảnh & Biểu đạt cố định)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/n3CJy/kao-shi-zhi-dao-di-8ke",
+  "durationSec": 380,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "从而", "p": "cóng'ér", "mEn": "conj. thus; thereby", "mVi": "từ đó, nhờ vậy mà" },
+    { "w": "除非", "p": "chúfēi", "mEn": "conj. only if; unless", "mVi": "trừ phi, chỉ khi" },
+    { "w": "不然", "p": "bùrán", "mEn": "conj. otherwise; or else", "mVi": "nếu không thì" },
+    { "w": "与其", "p": "yǔqí", "mEn": "conj. rather than", "mVi": "thà rằng (与其…不如…)" },
+    { "w": "毕竟", "p": "bìjìng", "mEn": "adv. after all; in the final analysis", "mVi": "rốt cuộc thì, suy cho cùng" },
+    { "w": "何必", "p": "hébì", "mEn": "adv. why bother; there is no need", "mVi": "hà tất phải, cần gì phải" },
+    { "w": "居然", "p": "jūrán", "mEn": "adv. unexpectedly; to one's surprise", "mVi": "thế mà lại, vậy mà" },
+    { "w": "反而", "p": "fǎn'ér", "mEn": "adv. on the contrary; instead", "mVi": "trái lại, ngược lại" },
+    { "w": "反正", "p": "fǎnzhèng", "mEn": "adv. anyway; in any case", "mVi": "đằng nào cũng, dù sao cũng" },
+    { "w": "一旦", "p": "yīdàn", "mEn": "adv. once; in case", "mVi": "một khi" },
+    { "w": "总算", "p": "zǒngsuàn", "mEn": "adv. at long last; finally", "mVi": "cuối cùng cũng, rốt cuộc cũng" },
+    { "w": "未必", "p": "wèibì", "mEn": "adv. not necessarily; may not", "mVi": "chưa chắc, chưa hẳn" },
+    { "w": "至今", "p": "zhìjīn", "mEn": "adv. up to now; so far", "mVi": "cho đến nay" },
+    { "w": "此外", "p": "cǐwài", "mEn": "conj. besides; in addition; moreover", "mVi": "ngoài ra" },
+    { "w": "何况", "p": "hékuàng", "mEn": "conj. let alone; much less; besides", "mVi": "huống chi, huống hồ" },
+    { "w": "可见", "p": "kějiàn", "mEn": "conj. it can thus be seen that; clearly", "mVi": "có thể thấy là" },
+    { "w": "哪怕", "p": "nǎpà", "mEn": "conj. even if; even though", "mVi": "cho dù, dù cho" },
+    { "w": "万一", "p": "wànyī", "mEn": "conj./n. just in case; what if", "mVi": "nhỡ đâu, vạn nhất" },
+    { "w": "因而", "p": "yīn'ér", "mEn": "conj. therefore; as a result", "mVi": "vì vậy mà, do đó" },
+    { "w": "不如", "p": "bùrú", "mEn": "v. not equal to; better to", "mVi": "không bằng; chi bằng" },
+    { "w": "促进", "p": "cùjìn", "mEn": "v. to promote; to advance", "mVi": "thúc đẩy" },
+    { "w": "促使", "p": "cùshǐ", "mEn": "v. to impel; to urge; to spur", "mVi": "thôi thúc, khiến cho" },
+    { "w": "导致", "p": "dǎozhì", "mEn": "v. to lead to; to result in (usually negative)", "mVi": "dẫn đến (hậu quả)" },
+    { "w": "多亏", "p": "duōkuī", "mEn": "v./adv. thanks to; luckily", "mVi": "nhờ có, may mà có" },
+    { "w": "在于", "p": "zàiyú", "mEn": "v. to lie in; to depend on", "mVi": "nằm ở chỗ, cốt ở" },
+    { "w": "造成", "p": "zàochéng", "mEn": "v. to cause; to bring about", "mVi": "gây ra, tạo thành" },
+    { "w": "不得了", "p": "bùdéliǎo", "mEn": "phr. extremely; terrible; desperate", "mVi": "ghê gớm, cực kỳ; nguy to" },
+    { "w": "不见得", "p": "bùjiànde", "mEn": "phr. not necessarily; not likely", "mVi": "chưa chắc đã, không hẳn" },
+    { "w": "不耐烦", "p": "bùnàifán", "mEn": "adj. impatient; fed up", "mVi": "mất kiên nhẫn, sốt ruột" },
+    { "w": "胆小鬼", "p": "dǎnxiǎoguǐ", "mEn": "n. coward", "mVi": "đồ nhát gan" },
+    { "w": "了不起", "p": "liǎobuqǐ", "mEn": "adj. amazing; extraordinary", "mVi": "phi thường, cừ khôi" },
+    { "w": "怪不得", "p": "guàibude", "mEn": "conj./adv. no wonder; so that's why", "mVi": "hèn chi, thảo nào" },
+    { "w": "舍不得", "p": "shěbude", "mEn": "v. hate to part with or use; begrudge", "mVi": "không nỡ, tiếc không muốn rời" },
+    { "w": "忍不住", "p": "rěnbuzhù", "mEn": "v. cannot help (doing); unable to hold back", "mVi": "không nhịn được, không kìm lòng được" },
+    { "w": "说不定", "p": "shuōbudìng", "mEn": "adv. maybe; perhaps; cannot say for sure", "mVi": "biết đâu, chưa biết chừng" },
+    { "w": "无所谓", "p": "wúsuǒwèi", "mEn": "v./adj. not matter; be indifferent", "mVi": "sao cũng được, không quan trọng" },
+    { "w": "看不起", "p": "kànbuqǐ", "mEn": "v. to look down upon; to despise", "mVi": "coi thường, khinh thường" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc hiểu Phần 1 (考点三): Từ nối biểu thị quan hệ ngữ cảnh (副词 · 连词 · 动词)",
+      "structure": "Phó từ (毕竟/何必/居然/反而/反正/一旦/总算/总共/未必/至今) | Liên từ (不然/除非/此外/何况/可见/从而/哪怕/万一/因而/要不) | Động từ quan hệ (不如/促进/促使/导致/多亏/在于/造成)",
+      "useVi": "Khi 4 phương án A/B/C/D đều là từ nối/hư từ/động từ quan hệ, phải phân tích quan hệ logic giữa vế trước và vế sau chỗ trống (kiến nghị ↔ hậu quả → 不然/要不; điều kiện duy nhất → 除非; chuyển ngoặt bất ngờ → 居然/反而; nhân quả → 从而/因而/导致/造成).",
+      "timeLabel": "02:44",
+      "examples": [
+        {
+          "zh": "快把墙修好吧，【不然】会有人来家里偷东西的。",
+          "p": "Kuài bǎ qiáng xiūhǎo ba, bùrán huì yǒu rén lái jiālǐ tōu dōngxi de.",
+          "en": "Hurry and fix the wall, otherwise someone will come steal from the house.",
+          "vi": "Mau sửa tường đi, nếu không sẽ có người vào nhà trộm đồ đấy (đề xuất + hậu quả nếu không làm → chọn C 不然; loại A 从而 / B 除非 / D 与其)."
+        }
+      ]
+    },
+    {
+      "t": "Đọc hiểu Phần 1 (考点四): Biểu đạt cố định (固定表达) trong bài điền từ",
+      "structure": "不得了 · 不见得 · 不耐烦 · 不要紧 · 胆小鬼 · 了不起 · 怪不得 · 舍不得 · 忍不住 · 说不定 · 无所谓 · 看不起",
+      "useVi": "Các cụm 3 chữ mang nghĩa cố định rất hay ra thành 4 phương án gây nhiễu cùng cấu trúc (忍不住 / 怪不得 / 舍不得 / 说不定). Cần nhớ rõ sắc thái tình cảm và vị trí ngữ pháp của từng cụm để chọn nhanh theo tình huống đoạn văn.",
+      "timeLabel": "04:04",
+      "examples": [
+        {
+          "zh": "孩子喊：\"为什么不告诉我？\"大山也喊：\"为什么不告诉我？\"孩子【忍不住】生气了，喊道：\"我恨你！\"",
+          "p": "Háizi hǎn: \"Wèishénme bù gàosu wǒ?\" Dàshān yě hǎn... Háizi rěnbuzhù shēngqì le, hǎndào: \"Wǒ hèn nǐ!\"",
+          "en": "The child shouted... the mountain echoed back... The child couldn't help getting angry and shouted: \"I hate you!\"",
+          "vi": "Đứa bé gọi rồi tiếng vang đáp lại y hệt nên không nhịn được nổi giận, hét lên \"Con ghét ngươi!\" (chọn A 忍不住; loại B 怪不得 / C 舍不得 / D 说不定)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Chiến lược Đọc P1 (slide 05:23): ① 选项包含表示上下文关系的词语时，特别注意选项前的语义关系; ② 平时注意积累固定表达，知道它们怎么说、什么时候说.",
+    "Tổng hợp 4 nhóm trọng tâm Đọc Phần 1 (Q46–60, L6–L8): ① 词语搭配 (kết hợp từ cố định), ② 上下文语义关系 (đồng nghĩa thuận chiều / trái nghĩa đảo chiều), ③ 表示上下文关系的词语 (phó từ/liên từ/động từ quan hệ), ④ 固定表达 (biểu đạt cố định 3 chữ)."
+  ]
+}

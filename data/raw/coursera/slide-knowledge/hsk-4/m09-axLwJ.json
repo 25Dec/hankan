@@ -1,0 +1,86 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 9,
+  "moduleTitle": "第9周 HSK4级听力-2 (WEEK 9 HSK 4-LEVEL LISTENING COMPREHENSION-2)",
+  "itemId": "axLwJ",
+  "lessonTitle": "第2课 听力2 (Lesson 2 Listening comprehension part II)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/axLwJ/ting-li-2",
+  "durationSec": 709,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "收拾", "p": "shōushi", "mEn": "v. to tidy up; clean up", "mVi": "dọn dẹp, thu dọn" },
+    { "w": "厨房", "p": "chúfáng", "mEn": "n. kitchen", "mVi": "nhà bếp" },
+    { "w": "趟", "p": "tàng", "mEn": "m. measure word for a round trip", "mVi": "chuyến, lượt đi" },
+    { "w": "经过", "p": "jīngguò", "mEn": "v. to pass by", "mVi": "đi ngang qua" },
+    { "w": "抬", "p": "tái", "mEn": "v. to lift; carry together", "mVi": "khiêng, nhấc lên" },
+    { "w": "洗手间", "p": "xǐshǒujiān", "mEn": "n. restroom; bathroom", "mVi": "nhà vệ sinh" },
+    { "w": "参观", "p": "cānguān", "mEn": "v. to visit (a place)", "mVi": "tham quan" },
+    { "w": "口渴", "p": "kǒukě", "mEn": "adj. thirsty", "mVi": "khát nước" },
+    { "w": "断", "p": "duàn", "mEn": "v. to break; snap", "mVi": "gãy, đứt" },
+    { "w": "打扫", "p": "dǎsǎo", "mEn": "v. to sweep; clean", "mVi": "quét dọn" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "还是……吧 (hay là cứ… đi — đề xuất tối ưu) & 别 + V + 了 (đừng làm nữa)",
+      "structure": "S + 还是 + V + 吧 | 你别 + V + 了",
+      "useVi": "还是……吧 dùng đưa ra đề nghị hợp lý hơn sau khi cân nhắc (had better); 别 + V + 了 khuyên dừng hành động đang diễn ra (stop doing sth.) — rất hay dùng suy luận câu hỏi '男的正在干什么？'.",
+      "timeLabel": "10:28",
+      "examples": [
+        {
+          "zh": "这会儿肯定堵车，我们还是坐地铁吧。",
+          "p": "Zhèhuìr kěndìng dǔchē, wǒmen háishi zuò dìtiě ba.",
+          "en": "There must be traffic jams right now; we had better take the subway.",
+          "vi": "Giờ này chắc chắn tắc đường, chúng ta vẫn nên đi tàu điện ngầm đi."
+        },
+        {
+          "zh": "你别看电视了，过来帮我抬一下。",
+          "p": "Nǐ bié kàn diànshì le, guòlái bāng wǒ tái yíxià.",
+          "en": "Stop watching TV and come help me lift it.",
+          "vi": "Anh đừng xem TV nữa, lại đây khiêng giúp em một tay."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Luyện đề Nghe Phần 2 (Đợt 2) — Câu 11–15",
+      "timeLabel": "03:48",
+      "lines": [
+        {
+          "speaker": "题11 (C 打网球)",
+          "zh": "男：今天阳光这么好，我们一起去打网球吧。女：行，我收拾完厨房就去。问：他们一会儿去做什么？",
+          "p": "Nán: Jīntiān yángguāng zhème hǎo, wǒmen yìqǐ qù dǎ wǎngqiú ba. Nǚ: Xíng, wǒ shōushiwán chúfáng jiù qù.",
+          "vi": "Nam: Hôm nay nắng đẹp thế này, ta cùng đi đánh tennis nhé. Nữ: Được, em dọn xong bếp sẽ đi ngay. → Đáp án: C 打网球."
+        },
+        {
+          "speaker": "题12 (A 来送相机)",
+          "zh": "女：真的太谢谢你了，还专门跑一趟把相机送过来。男：不客气，我回家正好经过这里，就顺便拿来了。问：关于男的，下列哪个正确？",
+          "p": "Nǚ: Zhēnde tài xièxie nǐ le, hái zhuānmén pǎo yí tàng bǎ xiàngjī sòng guòlái. Nán: Bú kèqi, wǒ huíjiā zhènghǎo jīngguò zhèlǐ, jiù shùnbiàn nálái le.",
+          "vi": "Nữ: Thật cảm ơn anh quá, còn cất công chạy một chuyến đem máy ảnh tới. Nam: Không có gì, tiện đường về nhà ngang qua đây thôi. → Đáp án: A 来送相机."
+        },
+        {
+          "speaker": "题13 (B 坐地铁去)",
+          "zh": "男：从这儿到国家图书馆远吗？咱们怎么走？女：坐公交大概得一个多小时，这会儿肯定堵车，我们还是坐地铁吧。问：女的是什么意思？",
+          "p": "Nán: Cóng zhèr dào Guójiā Túshūguǎn yuǎn ma? Zánmen zěnme zǒu? Nǚ: Zuò gōngjiāo dàgài děi yí ge duō xiǎoshí, zhèhuìr kěndìng dǔchē, wǒmen háishi zuò dìtiě ba.",
+          "vi": "Nam: Từ đây tới Thư viện Quốc gia có xa không? Đi bằng gì? Nữ: Xe buýt hơn một tiếng lại tắc đường, ta đi tàu điện ngầm đi. → Đáp án: B 坐地铁去."
+        },
+        {
+          "speaker": "题14 (B 看电视)",
+          "zh": "女：我想把洗衣机放到洗手间，你别看电视了，过来帮我抬一下。男：好的，我马上就来。问：男的正在干什么？",
+          "p": "Nǚ: Wǒ xiǎng bǎ xǐyījī fàngdào xǐshǒujiān, nǐ bié kàn diànshì le, guòlái bāng wǒ tái yíxià. Nán: Hǎo de, wǒ mǎshàng jiù lái.",
+          "vi": "Nữ: Em muốn đặt máy giặt vào nhà vệ sinh, anh đừng xem TV nữa, lại khiêng giúp em. → Đáp án: B 看电视."
+        },
+        {
+          "speaker": "题15 (B 要打印材料)",
+          "zh": "男：你这么着急去哪儿啊？我刚才叫你两次你都没听到。女：我去打印几份材料，上课讨论的时候要用。问：女的为什么很着急？",
+          "p": "Nán: Nǐ zhème zháojí qù nǎr a? Wǒ gāngcái jiào nǐ liǎng cì nǐ dōu méi tīngdào. Nǚ: Wǒ qù dǎyìn jǐ fèn cáiliào, shàngkè tǎolùn de shíhou yào yòng.",
+          "vi": "Nam: Bạn vội đi đâu thế? Gọi hai lần chẳng nghe thấy. Nữ: Mình đi in mấy bản tài liệu để dùng lúc thảo luận trên lớp. → Đáp án: B 要打印材料."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "10 dạng câu hỏi kinh điển của Nghe Phần 2 (slide 09:23): ① 几点开始？ ② 最可能在哪儿？ ③ 最可能是什么关系？ ④ 最可能是做什么的？ ⑤ 学的是哪个专业？ ⑥ ……怎么样？ ⑦ 为什么……？ ⑧ 根据对话，可以知道……？ ⑨ 关于男/女的，下面哪个正确？ ⑩ 男/女的是什么意思？"
+  ]
+}

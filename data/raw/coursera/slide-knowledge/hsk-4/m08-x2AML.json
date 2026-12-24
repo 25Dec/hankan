@@ -1,0 +1,85 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 8,
+  "moduleTitle": "第8周  HSK4级阅读和写作-1 (WEEK 8 HSK 4-LEVEL READING AND WRITING-1)",
+  "itemId": "x2AML",
+  "lessonTitle": "第4课 HSK4级写作 (Lesson 4 Writing part I and part II )",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/x2AML/xie-zuo",
+  "durationSec": 396,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "出生", "p": "chūshēng", "mEn": "v. to be born", "mVi": "sinh ra, chào đời" },
+    { "w": "街道", "p": "jiēdào", "mEn": "n. street", "mVi": "đường phố, con phố" },
+    { "w": "研究生", "p": "yánjiūshēng", "mEn": "n. graduate student", "mVi": "nghiên cứu sinh, học viên cao học" },
+    { "w": "入学", "p": "rùxué", "mEn": "v. to enter a school", "mVi": "nhập học" },
+    { "w": "提前", "p": "tíqián", "mEn": "v. to move up / advance (time)", "mVi": "đẩy sớm lên" },
+    { "w": "通知", "p": "tōngzhī", "mEn": "n./v. notice; to notify", "mVi": "thông báo" },
+    { "w": "仍然", "p": "réngrán", "mEn": "adv. still", "mVi": "vẫn còn" },
+    { "w": "半路", "p": "bànlù", "mEn": "n. halfway", "mVi": "giữa đường" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Đọc Phần 2 theo trình tự thời gian & chuỗi chủ đề (Đề H41222 Q56–60)",
+      "structure": "Trình tự thời gian (天气好→下雨→越下越大; 出生→9岁那年→就搬到这儿) & Chuỗi nối chủ đề (宽街是街道 → 街道两边小商店 → 那些店里)",
+      "useVi": "Lưu ý: Video này trên Coursera thuộc phần luyện đề Reading Part II thứ hai (H41222 Q56–60). Tập trung nhận diện tiến trình thời gian/mức độ, phó từ 就 ('ngay sau đó'), liên từ 并且, 还是 ('vẫn như cũ') và mắt xích lặp danh từ giữa 2 câu liền kề.",
+      "timeLabel": "06:12",
+      "examples": [
+        {
+          "zh": "我出生在北方的一个小城市，9岁那年，我父亲换了新的工作，我们全家就搬到了这儿。(CBA)",
+          "p": "Wǒ chūshēng zài běifāng de yí ge xiǎo chéngshì, 9 suì nà nián, wǒ fùqīn huànle xīn de gōngzuò, wǒmen quánjiā jiù bāndàole zhèr.",
+          "en": "I was born in a small northern city; when I was 9, my father changed jobs, and our whole family moved here.",
+          "vi": "Tôi sinh ra ở một thành phố nhỏ miền Bắc; năm 9 tuổi bố tôi đổi việc mới, cả nhà tôi liền chuyển tới đây."
+        },
+        {
+          "zh": "宽街是北京一条很有名的街道，街道两边都是一些小商店，那些店里卖的东西都还不错，有空儿你可以去逛逛。(BCA)",
+          "p": "Kuānjiē shì Běijīng yì tiáo hěn yǒumíng de jiēdào, jiēdào liǎngbiān dōu shì yìxiē xiǎo shāngdiàn, nàxiē diàn li mài de dōngxi dōu hái búcuò, yǒu kòngr nǐ kěyǐ qù guàngguang.",
+          "en": "Kuanjie is a famous street in Beijing lined with small shops; the goods sold in those shops are pretty good, you can stroll around when free.",
+          "vi": "Phố Khoan Nhai là một con phố nổi tiếng ở Bắc Kinh, hai bên phố toàn là cửa hàng nhỏ, đồ bán trong các cửa hàng đó đều khá ổn, lúc rảnh bạn có thể đi dạo xem."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Giải đề Đọc Phần 2 — H41222 Câu 56–60 (Sắp xếp theo thời gian & liên kết)",
+      "timeLabel": "04:04",
+      "lines": [
+        {
+          "speaker": "题56 (CBA)",
+          "zh": "我们出门的时候，天气还很好，没想到半路上突然就下雨了，并且越下越大，一点儿要停的意思都没有。",
+          "p": "Wǒmen chūmén de shíhou, tiānqì hái hěn hǎo, méi xiǎngdào bànlù shang tūrán jiù xiàyǔ le, bìngqiě yuè xià yuè dà, yìdiǎnr yào tíng de yìsi dōu méiyǒu.",
+          "vi": "Trình tự thời tiết: 天气好 (C) → 突然下雨 (B) → 并且越下越大 (A) → CBA."
+        },
+        {
+          "speaker": "题57 (CBA)",
+          "zh": "我出生在北方的一个小城市，9岁那年，我父亲换了新的工作，我们全家就搬到了这儿。",
+          "p": "Wǒ chūshēng zài běifāng de yí ge xiǎo chéngshì, 9 suì nà nián, wǒ fùqīn huànle xīn de gōngzuò, wǒmen quánjiā jiù bāndàole zhèr.",
+          "vi": "Trình tự thời gian: 出生 (C) → 9岁那年换工作 (B) → 就搬家 (A) → CBA."
+        },
+        {
+          "speaker": "题58 (BAC)",
+          "zh": "大家注意一下，刚才接到通知，集合的时间提前到7点，地点不变，还是在体育馆门前。",
+          "p": "Dàjiā zhùyì yíxià, gāngcái jiēdào tōngzhī, jíhé de shíjiān tíqián dào 7 diǎn, dìdiǎn bú biàn, háishi zài tǐyùguǎn ménqián.",
+          "vi": "Gọi chú ý mở thông báo 大家注意一下 (B) → nội dung đổi giờ & 地点不变 (A) → giải thích 还是 ở trước nhà thi đấu (C) → BAC."
+        },
+        {
+          "speaker": "题59 (CAB)",
+          "zh": "弟弟顺利地通过了研究生入学考试，听到这个消息，大家都为他感到高兴。",
+          "p": "Dìdi shùnlì de tōngguòle yánjiūshēng rùxué kǎoshì, tīngdào zhège xiāoxi, dàjiā dōu wèi tā gǎndào gāoxìng.",
+          "vi": "Sự việc gốc 弟弟考上 (C) đứng trước 这个消息 (A) và đại từ 他 (B) → CAB."
+        },
+        {
+          "speaker": "题60 (BCA)",
+          "zh": "宽街是北京一条很有名的街道，街道两边都是一些小商店，那些店里卖的东西都还不错，有空儿你可以去逛逛。",
+          "p": "Kuānjiē shì Běijīng yì tiáo hěn yǒumíng de jiēdào, jiēdào liǎngbiān dōu shì yìxiē xiǎo shāngdiàn, nàxiē diàn li mài de dōngxi dōu hái búcuò, yǒu kòngr nǐ kěyǐ qù guàngguang.",
+          "vi": "Mắt xích móc nối: 街道 (B→C) và 小商店 → 那些店 (C→A) → BCA."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Tổng kết mẹo Đọc Phần 2 (slide 06:12): Chú ý trục thời gian (天气好 → 下雨 → 下大雨; 出生 → 9岁那年), phó từ 就 ('ngay sau khi'), liên từ 并且, từ giữ nguyên 还是 (= 地点不变) và liên kết danh từ (街道 → 小商店 → 那些店).",
+    "Lưu ý tên mục trên Coursera: Dù tiêu đề ghi 'HSK4级写作', nội dung thực tế của video x2AML là bài chữa đề Đọc hiểu Phần 2 (H41222 Q56–60); phần Viết thật nằm ở Tuần 10."
+  ]
+}

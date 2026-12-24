@@ -1,0 +1,60 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Asking for sick leave & Sending one's blessing or comforting others",
+  "itemId": "DM5YH",
+  "lessonTitle": "第二课 当然是春节 (Lesson 2 Of course it's the Spring Festival!)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/DM5YH/dang-ran-shi-chun-jie-dangran-shi-chunjie",
+  "durationSec": 407,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "节日", "p": "jiérì", "mEn": "festival; holiday", "mVi": "ngày lễ, lễ hội" },
+    { "w": "春节", "p": "chūnjié", "mEn": "Spring Festival; Chinese New Year", "mVi": "Tết Nguyên Đán" },
+    { "w": "选择", "p": "xuǎnzé", "mEn": "to choose; choice", "mVi": "lựa chọn" },
+    { "w": "难", "p": "nán", "mEn": "hard; difficult", "mVi": "khó" },
+    { "w": "了解", "p": "liáojiě", "mEn": "to understand; to know well", "mVi": "tìm hiểu, hiểu rõ" },
+    { "w": "容易", "p": "róngyì", "mEn": "easy", "mVi": "dễ dàng" },
+    { "w": "根据", "p": "gēnjù", "mEn": "on the basis of; basis", "mVi": "căn cứ vào, dựa theo; căn cứ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Giới từ & danh từ「根据」(gēnjù — căn cứ vào / cơ sở)",
+      "structure": "Subj. + 根据 + [Căn cứ] + (来) + V.  |  没有根据 (n.)",
+      "useVi": "Làm giới từ đứng trước danh từ/cụm danh từ chỉ cơ sở để hành động (\"dựa vào / căn cứ theo...\"); làm danh từ mang nghĩa \"căn cứ, cơ sở\".",
+      "examples": [
+        { "zh": "他说的话没有根据。", "p": "Tā shuō de huà méiyǒu gēnjù.", "en": "His words have no basis to support them.", "vi": "Lời anh ấy nói không có căn cứ." },
+        { "zh": "爸爸总是根据季节选择旅游的地方。", "p": "Bàba zǒngshì gēnjù jìjié xuǎnzé lǚyóu de dìfang.", "en": "My father always picks places for a trip based on seasons.", "vi": "Bố luôn căn cứ vào mùa để chọn địa điểm du lịch." }
+      ],
+      "timeLabel": "04:36"
+    },
+    {
+      "t": "Đánh giá cảm quan/trải nghiệm「V. + 起来 (qǐlai) + Adj.」",
+      "structure": "Subj. + V. + 起来 + [Nhận xét / Tính từ]",
+      "useVi": "Đứng sau động từ (看, 吃, 听, 说, 做, 开, 住...) để nêu cảm nhận, đánh giá từ một góc độ nhất định (\"trông có vẻ..., lái thấy..., ở thấy..., nói thì dễ làm thì khó...\").",
+      "examples": [
+        { "zh": "这个菜看起来很漂亮。", "p": "Zhège cài kàn qǐlai hěn piàoliang.", "en": "This dish looks very pretty.", "vi": "Món ăn này trông rất đẹp mắt." },
+        { "zh": "他的车开起来有点儿慢。", "p": "Tā de chē kāi qǐlai yǒudiǎnr màn.", "en": "It's a bit slow to drive his car.", "vi": "Xe của anh ấy lái thấy hơi chậm." },
+        { "zh": "这个房子住起来不舒服。", "p": "Zhège fángzi zhù qǐlai bù shūfu.", "en": "This house is not comfortable to live in.", "vi": "Ngôi nhà này ở thấy không thoải mái." }
+      ],
+      "timeLabel": "04:51"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Đương nhiên là Tết Nguyên Đán!",
+      "timeLabel": "02:59",
+      "lines": [
+        { "speaker": "A", "zh": "你最喜欢的节日是什么？", "p": "Nǐ zuì xǐhuan de jiérì shì shénme?", "en": "What is your favorite festival?", "vi": "Ngày lễ bạn thích nhất là gì?" },
+        { "speaker": "B", "zh": "当然是春节！我喜欢为家人准备礼物。", "p": "Dāngrán shì chūnjié! Wǒ xǐhuan wèi jiārén zhǔnbèi lǐwù.", "en": "Of course it's the Spring Festival! I love preparing gifts for my family.", "vi": "Đương nhiên là Tết Nguyên Đán rồi! Mình thích chuẩn bị quà cho người nhà." },
+        { "speaker": "A", "zh": "我也喜欢春节，但是选择礼物太难了。", "p": "Wǒ yě xǐhuan chūnjié, dànshì xuǎnzé lǐwù tài nán le.", "en": "I like the Spring Festival too, but choosing gifts is too hard.", "vi": "Mình cũng thích Tết, nhưng chọn quà khó quá." },
+        { "speaker": "B", "zh": "了解他们的爱好很重要，你可以根据他们的爱好来选择。", "p": "Liáojiě tāmen de àihào hěn zhòngyào, nǐ kěyǐ gēnjù tāmen de àihào lái xuǎnzé.", "en": "Understanding their hobbies is very important; you can choose based on their hobbies.", "vi": "Hiểu sở thích của họ rất quan trọng, bạn có thể dựa vào sở thích của họ để chọn." },
+        { "speaker": "A", "zh": "说起来容易做起来难！", "p": "Shuō qǐlai róngyì zuò qǐlai nán!", "en": "Easier said than done!", "vi": "Nói thì dễ nhưng làm thì khó!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「了解」(tìm hiểu, hiểu rõ): 我想了解中国和中国人。你应该去中国旅行。; 「容易」(dễ): 给我容易的问题，好不好？/ 中文考试不容易，我必须准备准备。",
+    "Exercise (05:55): 1. 你认为中国最重要的节日是什么？→ b. 春节 | 2. 这家饭馆的菜吃起来怎么样？→ a. 不错 | 3. 王老师想了解一下你的情况。→ b. 没问题。"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 12,
+  "moduleTitle": "考试指导·四 写作考试指导篇",
+  "itemId": "K6Jqy",
+  "lessonTitle": "考试指导第17课 把词语连贯地组合成段 (Viết P2 Q99: Kỹ thuật liên kết mạch lạc & Lập dàn ý nhẩm)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/K6Jqy/kao-shi-zhi-dao-di-17ke",
+  "durationSec": 594,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "呼应", "p": "hūyìng", "mEn": "v. to echo; to correspond with (前后呼应)", "mVi": "hô ứng, ăn khớp đầu-cuối" },
+    { "w": "东拉西扯", "p": "dōnglā xīchě", "mEn": "idiom. to ramble; to jump from topic to topic", "mVi": "nói lan man, kéo đông kéo tây" },
+    { "w": "支离破碎", "p": "zhīlí pòsuì", "mEn": "idiom. fragmented; disjointed", "mVi": "rời rạc, vụn vỡ" },
+    { "w": "杂乱无章", "p": "záluàn wúzhāng", "mEn": "idiom. disorderly; jumbled; chaotic", "mVi": "lộn xộn không có trình tự" },
+    { "w": "褒义", "p": "bāoyì", "mEn": "n. commendatory/positive connotation", "mVi": "nghĩa khen / sắc thái tích cực" },
+    { "w": "贬义", "p": "biǎnyì", "mEn": "n. derogatory/negative connotation", "mVi": "nghĩa chê / sắc thái tiêu cực" },
+    { "w": "充实", "p": "chōngshí", "mEn": "adj. rich; full; substantial (日子过得很充实)", "mVi": "đầy đặn, phong phú, trọn vẹn" },
+    { "w": "面容", "p": "miànróng", "mEn": "n. facial appearance; looks; countenance", "mVi": "gương mặt, nét mặt (熟悉的面容)" },
+    { "w": "亲切", "p": "qīnqiè", "mEn": "adj. cordial; warm; intimate", "mVi": "thân thiết, ấm áp" },
+    { "w": "腹稿", "p": "fùgǎo", "mEn": "n. mental draft / outline (打腹稿)", "mVi": "bản thảo trong đầu, dàn ý nhẩm" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Viết Q99: 3 trụ cột mạch lạc (内容连贯) & 5 bước triển khai trong 15 phút",
+      "structure": "3 trụ cột: ① 统一的话题 (1 sự kiện/luận điểm cốt lõi) · ② 合理的顺序 (trình tự logic) · ③ 前后的呼应 (mở-kết liên kết) | 5 bước làm bài: ① Xác định chủ đề theo nghĩa & sắc thái khen/chê (元旦/放松/礼物/表演/善良) → ② Nếu ít liên quan, bám danh/động từ chính (爱好) → ③ Tìm điểm nối (thời gian/tâm trạng/hoạt động/tính cách) → ④ Liên tưởng chi tiết nhỏ → ⑤ Đọc nhẩm + lập dàn ý trong đầu (打腹稿 2–3 phút, tối đa ≤5 phút)",
+      "useVi": "Khi nhận 5 từ Q99, dành 2–3 phút (tuyệt đối không quá 5 phút) đọc nhẩm và dựng dàn ý trong đầu (打腹稿: nói gì trước → nói gì tiếp → kết thế nào). Xác định sắc thái cảm xúc (褒义/贬义) để định giọng điệu bài văn; nếu 5 từ có vẻ rời rạc (爱好/影响/烦恼/鼓励/还是), lấy danh từ/động từ hạt nhân làm trục chính (爱好) rồi dùng từ tiêu cực (烦恼) và tích cực (鼓励) tạo diễn biến câu chuyện.",
+      "timeLabel": "07:45",
+      "examples": [
+        {
+          "zh": "【样卷范文：家乡 · 如今 · 偶尔 · 熟悉 · 想念】我来中国留学一年了，日子过得很充实。【偶尔】闲下来时，会非常【想念】自己的【家乡】和家人、朋友，不知道他们【如今】过得怎么样。每当这时候，我就通过网络跟他们联系一下，看到他们【熟悉】的面容，我觉得非常亲切和开心。",
+          "p": "Wǒ lái Zhōngguó liúxué yī nián le, rìzi guò de hěn chōngshí. Ǒu'ěr xián xiàlái shí, huì fēicháng xiǎngniàn zìjǐ de jiāxiāng hé jiārén, péngyou, bù zhīdào tāmen rújīn guò de zěnmeyàng. Měidāng zhè shíhou, wǒ jiù tōngguò wǎngluò gēn tāmen liánxì yīxià, kàndào tāmen shúxī de miànróng, wǒ juéde fēicháng qīnqiè hé kāixīn.",
+          "en": "Model 80-char essay smoothly linking all 5 prompt words (偶尔, 想念, 家乡, 如今, 熟悉) around studying abroad.",
+          "vi": "Bài văn mẫu ~80 chữ lồng ghép tự nhiên cả 5 từ (偶尔, 想念, 家乡, 如今, 熟悉) theo mạch: du học bận rộn → lúc rảnh nhớ nhà → gọi mạng thấy gương mặt thân quen → ấm áp, vui vẻ."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Cách tìm điểm nối giữa 5 từ (slide 06:05): 元旦 (thời gian) → 放松 (tâm trạng) → 礼物 (vật phẩm ngày lễ) → 表演 (hoạt động ngày lễ) → 善良 (tính cách nhân vật).",
+    "Giới hạn thời gian 打腹稿 (slide 08:46): 2–3 phút là hợp lý, tối đa không quá 5 phút kẻo không kịp viết đủ 80 chữ."
+  ]
+}

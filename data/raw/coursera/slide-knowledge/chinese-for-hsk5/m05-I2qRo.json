@@ -1,0 +1,119 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 5,
+  "moduleTitle": "汉语知识与技能·五 听力理解篇（二）",
+  "itemId": "I2qRo",
+  "lessonTitle": "第24课 天气 (Nghe hiểu — Thời tiết: 春雨贵如油, 干脆, lượng từ 阵 vs 场 & 潮湿 vs 湿)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/I2qRo/zhi-shi-yu-ji-neng-di-24ke",
+  "durationSec": 632,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "干燥", "p": "gānzào", "mEn": "adj. dry (weather/air)", "mVi": "khô hanh" },
+    { "w": "场", "p": "chǎng", "mEn": "m.w. (for rain, snow, match)", "mVi": "trận, cơn (mưa/tuyết/trận đấu)" },
+    { "w": "春雨", "p": "chūnyǔ", "mEn": "n. spring rain", "mVi": "mưa xuân" },
+    { "w": "如", "p": "rú", "mEn": "v. to be like; as if (formal)", "mVi": "như, giống như (văn viết)" },
+    { "w": "全身", "p": "quánshēn", "mEn": "n. whole body; from head to foot", "mVi": "toàn thân" },
+    { "w": "湿透", "p": "shītòu", "mEn": "wet through; drenched", "mVi": "ướt sũng, ướt nhẹp" },
+    { "w": "赶紧", "p": "gǎnjǐn", "mEn": "adv. quickly; hurriedly", "mVi": "mau chóng, vội vàng" },
+    { "w": "干脆", "p": "gāncuì", "mEn": "adv. simply; just; might as well", "mVi": "dứt khoát, thôi thì cứ" },
+    { "w": "着凉", "p": "zháoliáng", "mEn": "v. to catch a cold / chill", "mVi": "bị nhiễm lạnh, cảm lạnh" },
+    { "w": "本来", "p": "běnlái", "mEn": "adv. originally; at first", "mVi": "vốn dĩ, ban đầu" },
+    { "w": "阵", "p": "zhèn", "mEn": "m.w. a burst/spell of (wind, rain, snow)", "mVi": "cơn, trận ngắn (一阵风/雨/雪)" },
+    { "w": "潮湿", "p": "cháoshī", "mEn": "adj. humid; damp (weather/climate)", "mVi": "ẩm ướt (thời tiết, khí hậu)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phân biệt lượng từ thời tiết 阵 vs 场, tính từ 潮湿 vs 湿 & phó từ 干脆 / 赶紧",
+      "structure": "一阵雨 / 一阵雪 / 一阵风 vs 一场雨 / 一场大风 (× 一场风) | 潮湿的天气/气候 (× 湿的天气) | 干脆 + V + 吧",
+      "useVi": "Hai lỗi dùng từ kinh điển chủ đề Thời tiết HSK 5 trên slide (09:08): (1) 阵 dùng cho cơn ngắn (一阵风/雨/雪), còn 场 dùng cho đợt kéo dài (一场雨/雪) và KHÔNG nói 一场风 (phải có tính từ đi kèm như 一场大风); (2) miêu tả thời tiết/khí hậu ẩm ướt bắt buộc dùng 潮湿, không dùng 湿 đơn lẻ. Phó từ 干脆 diễn tả quyết định dứt khoát (thôi thì cứ… luôn đi).",
+      "timeLabel": "09:08",
+      "examples": [
+        {
+          "zh": "一阵雨，一阵雪，一阵风；一场雨，一场大风（不说“一场风”）。",
+          "p": "Yí zhèn yǔ, yí zhèn xuě, yí zhèn fēng; yì chǎng yǔ, yì chǎng dàfēng.",
+          "en": "A shower of rain/snow/gust of wind; a spell of rain, a strong gale (not 一场风).",
+          "vi": "Một cơn mưa/tuyết/gió; một trận mưa, một trận gió lớn (không nói 一场风)."
+        },
+        {
+          "zh": "潮湿的天气，潮湿的气候（不说“湿的天气/气候”）。",
+          "p": "Cháoshī de tiānqì, cháoshī de qìhòu.",
+          "en": "Humid weather, humid climate (do not use 湿 alone for weather/climate).",
+          "vi": "Thời tiết ẩm ướt, khí hậu ẩm ướt (không dùng 湿 thay cho 潮湿)."
+        },
+        {
+          "zh": "今天的风太大了，我干脆先洗个澡吧。",
+          "p": "Jīntiān de fēng tài dà le, wǒ gāncuì xiān xǐ ge zǎo ba.",
+          "en": "The wind is so strong today; I might as well take a shower first.",
+          "vi": "Hôm nay gió to quá, thôi tôi cứ đi tắm trước luôn đi."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听对话 1 — 春雨贵如油 (Mùa xuân Bắc Kinh khô hanh, ít mưa)",
+      "timeLabel": "02:59",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "北京的春天太干燥了，这么久一场雨也没有下。",
+          "p": "Běijīng de chūntiān tài gānzào le, zhème jiǔ yì chǎng yǔ yě méiyǒu xià.",
+          "vi": "Mùa xuân Bắc Kinh khô hanh quá, lâu thế rồi chẳng có lấy một cơn mưa nào."
+        },
+        {
+          "speaker": "女",
+          "zh": "是啊，所以说春雨贵如油。",
+          "p": "Shì a, suǒyǐ shuō chūnyǔ guì rú yóu.",
+          "vi": "Đúng thế, nên người ta mới nói mưa xuân quý như dầu."
+        },
+        {
+          "speaker": "问",
+          "zh": "男的觉得北京的春雨怎么样？（A 很及时 B 雨量很少 C 持续时间长 D 降雨范围广 → Đáp án: B）",
+          "p": "Nánde juéde Běijīng de chūnyǔ zěnmeyàng?",
+          "vi": "Người nam thấy mưa xuân Bắc Kinh thế nào? → B. Lượng mưa rất ít."
+        }
+      ]
+    },
+    {
+      "title": "听对话 2 — 全身都湿透了 (Ướt sũng vì mưa to gió lớn)",
+      "timeLabel": "07:48",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "外面雨下得真大，我全身都湿透了。",
+          "p": "Wàimiàn yǔ xiàde zhēn dà, wǒ quánshēn dōu shītòu le.",
+          "vi": "Ngoài trời mưa to thật đấy, toàn thân anh ướt sũng rồi."
+        },
+        {
+          "speaker": "女",
+          "zh": "带着伞怎么还湿成这样？赶紧把衣服换了。",
+          "p": "Dàizhe sǎn zěnme hái shīchéng zhèyàng? Gǎnjǐn bǎ yīfu huànle.",
+          "vi": "Mang ô mà sao vẫn ướt đến thế này? Mau thay quần áo đi."
+        },
+        {
+          "speaker": "男",
+          "zh": "好。今天的风太大了，我干脆先洗个澡吧。",
+          "p": "Hǎo. Jīntiān de fēng tài dà le, wǒ gāncuì xiān xǐ ge zǎo ba.",
+          "vi": "Ừ. Hôm nay gió to quá, thôi anh cứ đi tắm trước luôn."
+        },
+        {
+          "speaker": "女",
+          "zh": "也行，别再着凉了。我本来想让你吃了饭再洗。",
+          "p": "Yě xíng, bié zài zháoliáng le. Wǒ běnlái xiǎng ràng nǐ chīle fàn zài xǐ.",
+          "vi": "Cũng được, đừng để cảm lạnh nữa đấy. Em vốn định bảo anh ăn cơm xong rồi tắm."
+        },
+        {
+          "speaker": "问",
+          "zh": "男的怎么了？（A 感冒了 B 打喷嚏了 C 没带雨伞 D 全身湿透了 → Đáp án: D）",
+          "p": "Nánde zěnme le?",
+          "vi": "Người nam bị làm sao? → D. Ướt sũng toàn thân."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Tục ngữ thời tiết hay thi: 春雨贵如油 (mưa xuân quý như dầu — ám chỉ mùa xuân ít mưa nên vô cùng quý giá).",
+    "Các hiện tượng thời tiết thầy ôn đầu bài (00:36): 晴, 多云, 雷阵雨, 雨夹雪 (mưa tuyết lẫn lộn)."
+  ]
+}

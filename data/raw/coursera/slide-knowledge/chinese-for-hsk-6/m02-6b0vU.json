@@ -1,0 +1,77 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 2,
+  "moduleTitle": "汉语知识与技能二  语法词汇篇（一）",
+  "itemId": "6b0vU",
+  "lessonTitle": "第7课 语法词汇（二）介词、代词 (Giới từ 鉴于/依据 & Đại từ 诸位/人家/若干/咋/啥)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/6b0vU/zhi-shi-yu-ji-neng-di-7ke",
+  "durationSec": 350,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "鉴于", "p": "jiànyú", "mEn": "prep. in view of; seeing that; considering", "mVi": "xét thấy, căn cứ vào tình hình" },
+    { "w": "依据", "p": "yījù", "mEn": "prep./n. according to; on the basis of; basis", "mVi": "dựa theo, căn cứ vào" },
+    { "w": "加薪", "p": "jiāxīn", "mEn": "v. to get a raise; to increase salary", "mVi": "tăng lương (给你加薪)" },
+    { "w": "慎重", "p": "shènzhòng", "mEn": "adj. cautious; prudent; careful", "mVi": "thận trọng, cẩn trọng" },
+    { "w": "鉴定", "p": "jiàndìng", "mEn": "v./n. to appraise; to authenticate; appraisal", "mVi": "giám định (专家的鉴定)" },
+    { "w": "文物", "p": "wénwù", "mEn": "n. cultural relic; historical artifact", "mVi": "cổ vật, di vật văn hóa" },
+    { "w": "诸位", "p": "zhūwèi", "mEn": "pron. ladies and gentlemen; everyone (respectful)", "mVi": "chư vị, quý vị (= 各位, trang trọng)" },
+    { "w": "人家", "p": "rénjia", "mEn": "pron. others; he/she/they; I (affectionate/playful)", "mVi": "người ta; anh/chị ấy; em/mình (nũng nịu)" },
+    { "w": "若干", "p": "ruògān", "mEn": "pron. how much/many; a certain number; several", "mVi": "bao nhiêu; một số, vài (若干措施)" },
+    { "w": "咋", "p": "zǎ", "mEn": "pron. (dialect) how; why (= 怎么)", "mVi": "sao, thế nào (phương ngôn = 怎么)" },
+    { "w": "啥", "p": "shá", "mEn": "pron. (dialect) what (= 什么)", "mVi": "cái gì (phương ngôn = 什么)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Giới từ văn viết HSK 6: 鉴于 (xét thấy) vs 依据 (căn cứ theo)",
+      "structure": "鉴于 + tình hình/kinh nghiệm，[Quyết định/thái độ] | S + 依据 + tiêu chuẩn/căn cứ + V (hoặc 依据 + chứng cứ，[Kết luận])",
+      "useVi": "Phân biệt rõ: '鉴于' lấy một tình huống/bài học làm tiền đề cân nhắc rồi mới đưa ra quyết định (thường đứng đầu câu, không dùng làm danh từ); '依据' lấy một tiêu chuẩn/chứng cứ khách quan làm cơ sở phán đoán hoặc hành động (dùng được cả giữa câu: 学校必须依据成绩录取学生).",
+      "timeLabel": "01:18",
+      "examples": [
+        {
+          "zh": "鉴于你的良好表现，公司决定给你加薪。| 鉴于过去的经验教训，我们这次要更加慎重。",
+          "p": "Jiànyú nǐ de liánghǎo biǎoxiàn, gōngsī juédìng gěi nǐ jiāxīn. | Jiànyú guòqù de jīngyàn jiàoxùn, wǒmen zhè cì yào gèngjiā shènzhòng.",
+          "en": "In view of your good performance, the company decided to give you a raise. | Considering past lessons, we must be more cautious this time.",
+          "vi": "Xét thấy biểu hiện tốt của bạn, công ty quyết định tăng lương. | Rút kinh nghiệm từ bài học trước, lần này chúng ta phải thận trọng hơn."
+        },
+        {
+          "zh": "学校必须依据成绩录取学生。| 依据专家的鉴定，这是明代的文物。",
+          "p": "Xuéxiào bìxū yījù chéngjì lùqǔ xuésheng. | Yījù zhuānjiā de jiàndìng, zhè shì Míngdài de wénwù.",
+          "en": "Schools must admit students based on grades. | According to experts' appraisal, this is a Ming Dynasty relic.",
+          "vi": "Trường học phải dựa vào thành tích để tuyển sinh. | Căn cứ giám định của chuyên gia, đây là cổ vật thời Minh."
+        }
+      ]
+    },
+    {
+      "t": "5 Đại từ trọng tâm HSK 6: 诸位 · 人家 (3 nghĩa) · 若干 · 咋 · 啥",
+      "structure": "诸位 (= 各位, kính trọng) | 人家 = ① 别人 / ② 他·他们 (người cụ thể đã nhắc) / ③ 我 (thân mật, thường nữ giới) | 若干 = 多少 (hỏi) / 一些 (bất định) | 咋 (= 怎么) · 啥 (= 什么)",
+      "useVi": "Điểm dễ nhầm nhất là '人家' có 3 cách chỉ định hoàn toàn khác nhau theo ngữ cảnh (người khác / anh ấy-chị ấy / bản thân mình nói nũng nịu). '若干' dùng trong văn viết vừa hỏi số lượng ('价值若干？') vừa chỉ số lượng không xác định ('若干措施'). '咋' và '啥' mang màu sắc khẩu ngữ/phương ngôn Bắc Bộ.",
+      "timeLabel": "03:24",
+      "examples": [
+        {
+          "zh": "诸位有什么意见？| 欢迎诸位亲朋好友的到来！",
+          "p": "Zhūwèi yǒu shénme yìjiàn? | Huānyíng zhūwèi qīnpéng hǎoyǒu de dàolái!",
+          "en": "What are everyone's opinions? | Welcome, dear relatives and friends!",
+          "vi": "Chư vị có ý kiến gì không? | Hoan nghênh sự hiện diện của toàn thể quý thân hữu!"
+        },
+        {
+          "zh": "① 人家都不相信，就你相信。(别人) | ② 这手机是小王的，你快给人家送去吧。(小王) | ③ 人家都快累死了，休息一会儿吧！(我)",
+          "p": "Rénjia dōu bù xiāngxìn, jiù nǐ xiāngxìn. | Nǐ kuài gěi rénjia sòngqù ba. | Rénjia dōu kuài lèisǐ le, xiūxi yīhuìr ba!",
+          "en": "1) Nobody else believes it. 2) Return the phone to Xiao Wang. 3) I'm exhausted—let's rest a bit!",
+          "vi": "1) Người ta chẳng ai tin. 2) Mang trả cho Tiểu Vương đi. 3) Em mệt sắp chết rồi, nghỉ chút đi!"
+        },
+        {
+          "zh": "这件宝贝价值若干？| 工厂采取了若干措施。| 今天的天气咋样？这件事咋办？| 今天晚饭吃啥？有啥说啥。",
+          "p": "Zhè jiàn bǎobèi jiàzhí ruògān? | Gōngchǎng cǎiqǔle ruògān cuòshī. | Jīntiān de tiānqì zǎyàng? | Jīntiān wǎnfàn chī shá?",
+          "en": "How much is this treasure worth? | Adopted several measures. | How's the weather? What to do? | What's for dinner?",
+          "vi": "Món bảo vật này đáng giá bao nhiêu? | Nhà máy áp dụng một số biện pháp. | Hôm nay thời tiết sao? Ăn gì?"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Phân biệt 3 sắc thái khẩu ngữ ↔ văn viết: 诸位 / 鉴于 / 依据 / 若干 (trang trọng, văn viết) ↔ 人家 / 咋 / 啥 (khẩu ngữ, phương ngôn).",
+    "Thành ngữ hay gặp đi kèm '啥': 心直口快，有啥说啥 (thẳng tính, có gì nói nấy)."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Practices and Test Strategies",
+  "itemId": "8zJoQ",
+  "lessonTitle": "第四课 阅读第三部分 Reading III",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/8zJoQ/yue-du-yue-du-di-61ti-di-70ti",
+  "durationSec": 440,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "面包", "p": "miànbāo", "mEn": "bread", "mVi": "bánh mì" },
+    { "w": "新闻", "p": "xīnwén", "mEn": "news", "mVi": "tin tức, thời sự" },
+    { "w": "爬山", "p": "páshān", "mEn": "to climb a mountain", "mVi": "leo núi" },
+    { "w": "了解", "p": "liáojiě", "mEn": "to know well; to understand", "mVi": "hiểu rõ" },
+    { "w": "护照", "p": "hùzhào", "mEn": "passport", "mVi": "hộ chiếu" },
+    { "w": "伞", "p": "sǎn", "mEn": "umbrella", "mVi": "ô, dù" },
+    { "w": "腿", "p": "tuǐ", "mEn": "leg", "mVi": "chân" },
+    { "w": "锻炼", "p": "duànliàn", "mEn": "to exercise", "mVi": "tập thể dục" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Đọc Phần 3 (H31003): Đọc câu hỏi trước với đoạn dài & chú ý「除了……，还……」",
+      "structure": "1. Đoạn văn dài → Đọc câu hỏi & 3 đáp án A/B/C trước rồi mới quét ngược đoạn văn → 2. Chú ý từ nối「除了……，还……」(ngoài… còn…) và thành ngữ khẩu ngữ「说变就变」",
+      "useVi": "Với đoạn văn dài (3–5 câu), đọc trước câu hỏi và 3 lựa chọn giúp bỏ qua thông tin nhiễu và tìm thẳng câu chứng minh (ví dụ: 「我去年秋天爬过这个山」→ C 他来过这儿; 「护照不见了」= C 找不到护照了).",
+      "examples": [
+        { "zh": "除了看新闻，人们还可以在网上听歌、看电影、买卖东西。★ 上网后，人们可以：C 买东西", "p": "Chúle kàn xīnwén, rénmen hái kěyǐ zài wǎngshang tīnggē, kàn diànyǐng, mǎimài dōngxi. → C mǎi dōngxi", "en": "Besides reading news, people can listen to music, watch movies, and shop online. -> C Buy things", "vi": "Ngoài đọc tin tức, mọi người còn có thể nghe nhạc, xem phim, mua bán trên mạng → C Mua đồ." },
+        { "zh": "六月的天，孩子的脸，说变就变。刚才还是大晴天，现在就要用伞了。★ 六月的天气怎么样？B 变化快", "p": "Liùyuè de tiān, háizi de liǎn, shuō biàn jiù biàn... → B biànhuà kuài", "en": "June weather changes as fast as a child's face -> B Changes fast.", "vi": "Thời tiết tháng 6 như khuôn mặt trẻ con, nói đổi là đổi → B Thay đổi nhanh." }
+      ],
+      "timeLabel": "06:43"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "H31003 Reading III (6 đoạn văn luyện tập) — Phân tích đáp án",
+      "timeLabel": "01:40",
+      "lines": [
+        { "speaker": "Đoạn 1", "zh": "人们经常说：“面包会有的，牛奶也会有的。” 是的，如果努力，什么都会有的。★ 这句话主要想告诉我们：→ C 努力才有希望", "p": "Rúguǒ nǔlì, shénme dōu huì yǒu de. → C nǔlì cái yǒu xīwàng", "en": "If you work hard you'll have everything -> C Effort brings hope.", "vi": "Nếu nỗ lực thì cái gì cũng sẽ có → C Nỗ lực mới có hy vọng." },
+        { "speaker": "Đoạn 2", "zh": "过去人们喜欢看报纸，现在越来越多的人喜欢在电脑上看新闻。除了看新闻，人们还可以在网上听歌、看电影、买卖东西。★ 上网后，人们可以：→ C 买东西", "p": "Chúle kàn xīnwén, rénmen hái kěyǐ... mǎimài dōngxi. → C mǎi dōngxi", "en": "Can also buy and sell things online -> C Shop.", "vi": "Ngoài xem tin tức còn có thể mua bán → C Mua đồ." },
+        { "speaker": "Đoạn 3", "zh": "越高的地方越冷，山路也越难走。但是不用担心，有我呢，我去年秋天爬过这个山，这儿我还是比较了解的…… ★ 根据这段话，可以知道什么？→ C 他来过这儿", "p": "Wǒ qùnián qiūtiān pá guo zhège shān... → C tā lái guo zhèr", "en": "Climbed this mountain last autumn -> C He has been here before.", "vi": "Mùa thu năm ngoái đã leo ngọn núi này rồi → C Anh ấy từng đến đây." },
+        { "speaker": "Đoạn 4", "zh": "到了机场，他发现护照不见了，在行李箱里找了半天，也没找到，很着急。★ 他为什么着急？→ C 找不到护照了", "p": "Tā fāxiàn hùzhào bújiàn le... yě méi zhǎodào, hěn zháojí. → C zhǎo bu dào hùzhào le", "en": "Passport missing and couldn't find it -> C Can't find passport.", "vi": "Hộ chiếu biến mất tìm mãi không ra → C Không tìm thấy hộ chiếu." },
+        { "speaker": "Đoạn 5", "zh": "六月的天，孩子的脸，说变就变。刚才还是大晴天，现在就要用伞了，雨越下越大…… ★ 六月的天气怎么样？→ B 变化快", "p": "Shuō biàn jiù biàn... → B biànhuà kuài", "en": "Weather shifts suddenly -> B Changes quickly.", "vi": "Vừa nắng to đã mưa lớn → B Thay đổi nhanh." },
+        { "speaker": "Đoạn 6", "zh": "上个星期和朋友们去游泳，把我累坏了，到现在我的腿还在疼。看来我是应该多锻炼锻炼了。★ 他打算：→ B 锻炼身体", "p": "Kànlái wǒ shì yīnggāi duō duànliàn duànliàn le. → B duànliàn shēntǐ", "en": "Feels he should exercise more -> B Work out.", "vi": "Thấy mình nên rèn luyện nhiều hơn → B Tập thể dục." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "2 lưu ý vàng Đọc Phần 3 trên slide (06:43): (1) Gặp đoạn dài, đọc câu hỏi + 3 phương án trước; (2) Chú ý từ nối「除了……，还……」(mở rộng thêm thông tin đáp án).",
+    "Tổng kết đáp án H31003 Đọc Phần 3: 1-C, 2-C, 3-C, 4-C, 5-B, 6-B."
+  ]
+}

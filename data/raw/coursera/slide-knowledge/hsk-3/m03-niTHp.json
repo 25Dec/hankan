@@ -1,0 +1,72 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Arrangements and Plans",
+  "itemId": "niTHp",
+  "lessonTitle": "第一课 你想看什么节目? (Lesson 1 What programs do you want to watch?)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/niTHp/ni-xiang-kan-shi-yao-jie-mu-ni-xiang-kan-shenme-jiemu",
+  "durationSec": 601,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "节目", "p": "jiémù", "mEn": "program; show", "mVi": "chương trình, tiết mục" },
+    { "w": "新闻", "p": "xīnwén", "mEn": "news", "mVi": "tin tức, thời sự" },
+    { "w": "愿意", "p": "yuànyì", "mEn": "to be willing to", "mVi": "bằng lòng, sẵn lòng" },
+    { "w": "其实", "p": "qíshí", "mEn": "actually; in fact", "mVi": "thật ra, thực tế là" },
+    { "w": "世界杯", "p": "shìjièbēi", "mEn": "World Cup", "mVi": "World Cup (Cúp Thế giới)" },
+    { "w": "结束", "p": "jiéshù", "mEn": "to end; to finish", "mVi": "kết thúc" },
+    { "w": "或者", "p": "huòzhě", "mEn": "or (used in statements)", "mVi": "hoặc là (dùng trong câu trần thuật)" },
+    { "w": "才", "p": "cái", "mEn": "not until; only then (later than expected)", "mVi": "mới (muộn hơn hoặc khó hơn dự kiến)" },
+    { "w": "先", "p": "xiān", "mEn": "first", "mVi": "trước, trước tiên" },
+    { "w": "然后", "p": "ránhòu", "mEn": "then; afterwards", "mVi": "sau đó, rồi thì" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Liên từ lựa chọn trong câu trần thuật「A 或者 B」(huòzhě — A hoặc B)",
+      "structure": "A + 或者 (huòzhě) + B",
+      "useVi": "Dùng trong câu trần thuật để nêu các phương án lựa chọn (\"A hoặc B\"); phân biệt với「还是」(háishi) dùng trong câu hỏi lựa chọn.",
+      "examples": [
+        { "zh": "我应该什么时候去看你？— 周六或者周日都行。", "p": "Wǒ yīnggāi shénme shíhou qù kàn nǐ? — Zhōuliù huòzhě zhōurì dōu xíng.", "en": "When shall I come to visit you? — Saturday or Sunday is fine.", "vi": "Khi nào tôi nên đến thăm bạn? — Thứ Bảy hoặc Chủ Nhật đều được." },
+        { "zh": "新闻节目或者体育节目都可以。", "p": "Xīnwén jiémù huòzhě tǐyù jiémù dōu kěyǐ.", "en": "News programs or sports programs are both fine.", "vi": "Chương trình thời sự hay chương trình thể thao đều được." }
+      ],
+      "timeLabel": "05:24"
+    },
+    {
+      "t": "Phó từ chỉ sự muộn màng「Time word + 才 + V./VP」(mãi đến... mới...)",
+      "structure": "Subj. + [Thời gian / Tuổi tác] + 才 (cái) + V./VP (không dùng 了 cuối câu)",
+      "useVi": "Biểu thị người nói cảm thấy sự việc xảy ra MUỘN HƠN bình thường hoặc dự kiến (đối lập với「就」chỉ sớm/nhanh).",
+      "examples": [
+        { "zh": "我今天早上11点才起床。", "p": "Wǒ jīntiān zǎoshang shíyī diǎn cái qǐchuáng.", "en": "I did not get up this morning until 11am.", "vi": "Sáng nay mãi 11 giờ tôi mới thức dậy." },
+        { "zh": "小王25岁才上大学，40岁才结婚。", "p": "Xiǎo Wáng èrshíwǔ suì cái shàng dàxué, sìshí suì cái jiéhūn.", "en": "Xiao Wang did not go to university until 25, and he did not get married until 40.", "vi": "Tiểu Vương 25 tuổi mới vào đại học, 40 tuổi mới kết hôn." }
+      ],
+      "timeLabel": "06:12"
+    },
+    {
+      "t": "Trình tự hai hành động「先……，然后……」(trước tiên..., sau đó...)",
+      "structure": "Subj. + 先 (xiān) + V1，然后 (ránhòu) + V2",
+      "useVi": "Diễn đạt thứ tự xảy ra lần lượt giữa hai hành động (\"làm việc 1 trước, rồi sau đó làm việc 2\").",
+      "examples": [
+        { "zh": "你打算去哪儿旅游？— 我打算先去北京，然后去上海。", "p": "Nǐ dǎsuàn qù nǎr lǚyóu? — Wǒ dǎsuàn xiān qù Běijīng, ránhòu qù Shànghǎi.", "en": "Where do you plan to travel? — I am planning to go to Beijing first, and then Shanghai.", "vi": "Bạn dự định đi du lịch ở đâu? — Tôi định đi Bắc Kinh trước, sau đó đi Thượng Hải." }
+      ],
+      "timeLabel": "07:00"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Xem chương trình gì đây?",
+      "timeLabel": "03:32",
+      "lines": [
+        { "speaker": "A", "zh": "你想看什么节目？", "p": "Nǐ xiǎng kàn shénme jiémù?", "en": "What program do you want to watch?", "vi": "Bạn muốn xem chương trình gì?" },
+        { "speaker": "B", "zh": "新闻节目或者体育节目都可以，你愿意看什么？", "p": "Xīnwén jiémù huòzhě tǐyù jiémù dōu kěyǐ, nǐ yuànyì kàn shénme?", "en": "News or sports programs are both fine; what would you like to watch?", "vi": "Chương trình thời sự hoặc thể thao đều được, bạn muốn xem gì?" },
+        { "speaker": "A", "zh": "其实我想打电脑游戏。", "p": "Qíshí wǒ xiǎng dǎ diànnǎo yóuxì.", "en": "Actually, I want to play computer games.", "vi": "Thật ra mình muốn chơi game máy tính." },
+        { "speaker": "B", "zh": "我想看世界杯的比赛，还有两天就结束了。", "p": "Wǒ xiǎng kàn shìjièbēi de bǐsài, háiyǒu liǎng tiān jiù jiéshù le.", "en": "I want to watch the World Cup match; it ends in just two days.", "vi": "Mình muốn xem trận World Cup, còn hai ngày nữa là kết thúc rồi." },
+        { "speaker": "A", "zh": "我记得比赛10点才开始，现在是8点！还很早！", "p": "Wǒ jìde bǐsài shí diǎn cái kāishǐ, xiànzài shì bā diǎn! Hái hěn zǎo!", "en": "I remember the match doesn't start until 10, and it's 8 right now! Still very early!", "vi": "Mình nhớ mãi 10 giờ trận đấu mới bắt đầu, bây giờ mới 8 giờ thôi! Vẫn còn sớm lắm!" },
+        { "speaker": "B", "zh": "那我们先打游戏，然后看比赛！", "p": "Nà wǒmen xiān dǎ yóuxì, ránhòu kàn bǐsài!", "en": "Then let's play games first, and watch the match afterwards!", "vi": "Vậy chúng ta chơi game trước, sau đó xem bóng đá nhé!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「愿意」(sẵn lòng): 你愿意和她一起看电影吗？说真的，我不愿意。; 「其实」(thật ra): 他说他没结婚，其实他结婚了。/ 大家都觉得他工作不努力，其实他很努力。",
+    "Exercise (08:52): 1. 你喜欢看什么节目？→ a. 体育 | 2. 你愿意每天都工作很长时间吗？→ b. 不愿意 | 3. 会议几号结束？→ a. 4号。"
+  ]
+}

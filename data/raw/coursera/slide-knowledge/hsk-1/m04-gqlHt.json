@@ -1,0 +1,68 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 4,
+  "moduleTitle": "Work and hobbies",
+  "itemId": "gqlHt",
+  "lessonTitle": "Lesson 5 你认识他吗 Nǐ rènshi tā mɑ？ Do you know him?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/gqlHt/lecture",
+  "durationSec": 528,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "请坐", "p": "qǐng zuò", "mEn": "please sit down", "mVi": "mời ngồi" },
+    { "w": "手机", "p": "shǒujī", "mEn": "mobile phone", "mVi": "điện thoại di động" },
+    { "w": "听", "p": "tīng", "mEn": "listen, hear", "mVi": "nghe" },
+    { "w": "音乐", "p": "yīnyuè", "mEn": "music", "mVi": "âm nhạc" },
+    { "w": "书店", "p": "shūdiàn", "mEn": "book shop", "mVi": "hiệu sách" },
+    { "w": "小学", "p": "xiǎoxué", "mEn": "primary school", "mVi": "trường tiểu học" },
+    { "w": "吧", "p": "ba", "mEn": "modal particle (right?/isn't it?)", "mVi": "nhỉ, chứ, đúng không (trợ từ xác nhận)" },
+    { "w": "大学", "p": "dàxué", "mEn": "university", "mVi": "đại học" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Trợ từ ngữ khí「吧」(ba) dùng để phỏng đoán / xác nhận (..., đúng không?)",
+      "structure": "Statement + 吧 (ba)? | ..., 对吧 (duì ba)?",
+      "useVi": "Đặt「吧」cuối câu để xin sự đồng tình hoặc xác nhận phỏng đoán của người nói (漂亮吧？/ 对吧？).",
+      "examples": [
+        { "zh": "对，是我的。漂亮吧？", "p": "Duì, shì wǒ de. Piàoliang ba?", "en": "Yes, it is. It's beautiful, isn't it?", "vi": "Đúng, của mình đấy. Đẹp nhỉ?" },
+        { "zh": "他在书店工作，对吧？", "p": "Tā zài shūdiàn gōngzuò, duì ba?", "en": "He is working in a bookshop, right?", "vi": "Anh ấy làm việc ở hiệu sách, đúng không?" }
+      ],
+      "timeLabel": "04:36"
+    },
+    {
+      "t": "Câu cầu khiến lịch sự với「请」(qǐng) & hệ thống trường học (小学/中学/大学)",
+      "structure": "请 + Verb (请坐) | 小学 (tiểu học) → 中学 (trung học) → 大学 (đại học)",
+      "useVi": "「请」đứng trước động từ tạo lời mời lịch sự; kết hợp tên cấp học +「同学」chỉ bạn học cùng cấp.",
+      "examples": [
+        { "zh": "请坐！", "p": "Qǐng zuò!", "en": "Sit down please!", "vi": "Mời ngồi!" },
+        { "zh": "他和哥哥是大学同学吗？— 不是，他们是小学同学。", "p": "Tā hé nǐ gēge shì dàxué tóngxué ma? — Bú shì, tāmen shì xiǎoxué tóngxué.", "en": "Were he and your elder brother classmates in university? — No, in primary school.", "vi": "Anh ấy và anh trai bạn là bạn đại học à? — Không, họ là bạn tiểu học." }
+      ],
+      "timeLabel": "05:39"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue Part 1",
+      "timeLabel": "04:36",
+      "lines": [
+        { "speaker": "A", "zh": "请坐！", "p": "Qǐng zuò!", "en": "Sit down please!", "vi": "Mời ngồi!" },
+        { "speaker": "B", "zh": "谢谢！这是你的手机吗？", "p": "Xièxie! Zhè shì nǐ de shǒujī ma?", "en": "Thank you! Is this your mobile?", "vi": "Cảm ơn! Đây là điện thoại của bạn à?" },
+        { "speaker": "A", "zh": "对，是我的。漂亮吧？", "p": "Duì, shì wǒ de. Piàoliang ba?", "en": "Yes, it is. It's beautiful, isn't it?", "vi": "Đúng, của mình đấy. Đẹp không?" },
+        { "speaker": "B", "zh": "嗯，很漂亮！", "p": "Ǹg, hěn piàoliang!", "en": "Yes, it's very beautiful.", "vi": "Ừ, rất đẹp!" },
+        { "speaker": "A", "zh": "这是我的朋友，他喜欢听音乐。你认识他吗？", "p": "Zhè shì wǒ de péngyou, tā xǐhuan tīng yīnyuè. Nǐ rènshi tā ma?", "en": "This is my friend. He likes listening to music. Do you know him?", "vi": "Đây là bạn mình, anh ấy thích nghe nhạc. Bạn có quen anh ấy không?" }
+      ]
+    },
+    {
+      "title": "Dialogue Part 2",
+      "timeLabel": "05:39",
+      "lines": [
+        { "speaker": "B", "zh": "认识。他叫谢亮，他是我哥哥的同学。他在书店工作，对吧？", "p": "Rènshi. Tā jiào Xiè Liàng, tā shì wǒ gēge de tóngxué. Tā zài shūdiàn gōngzuò, duì ba?", "en": "Yes, I do. His name is Xie Liang. He was my elder brother's classmate. He is working in a bookshop. Right?", "vi": "Quen chứ. Anh ấy tên Tạ Lượng, là bạn học của anh trai mình. Anh ấy làm ở hiệu sách đúng không?" },
+        { "speaker": "A", "zh": "对。他和你的哥哥是大学同学吗？", "p": "Duì. Tā hé nǐ gēge shì dàxué tóngxué ma?", "en": "Yes. Were he and your elder brother classmates in university?", "vi": "Đúng. Anh ấy và anh trai bạn là bạn đại học à?" },
+        { "speaker": "B", "zh": "不是，他们是小学同学。", "p": "Bú shì, tāmen shì xiǎoxué tóngxué.", "en": "No, they were classmates in primary school.", "vi": "Không, họ là bạn học tiểu học." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise nối câu với ảnh (06:28): 1. 你喜欢这个手机吗？ | 2. 我晚上八点看电视。| 3. 弟弟喜欢打球。| 4. 他在书店工作。| 5. 我爱听音乐。"
+  ]
+}

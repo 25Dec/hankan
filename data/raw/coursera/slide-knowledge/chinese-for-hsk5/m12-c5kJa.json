@@ -1,0 +1,40 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 12,
+  "moduleTitle": "考试指导·四 写作考试指导篇",
+  "itemId": "c5kJa",
+  "lessonTitle": "考试指导第18课 HSK五级第100题的特点和评分标准 (Viết P2 Q100: Đoạn văn 80 chữ theo tranh)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/c5kJa/kao-shi-zhi-dao-di-18ke",
+  "durationSec": 483,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "相关性", "p": "xiāngguānxìng", "mEn": "n. relevance; correlation", "mVi": "tính liên quan (与图片相关性)" },
+    { "w": "连续", "p": "liánxù", "mEn": "adv./v. continuously; consecutively; in a row", "mVi": "liên tiếp, liên tục (连续迟到了几次)" },
+    { "w": "委屈", "p": "wěiqu", "mEn": "adj./v. feel wronged; aggrieved", "mVi": "tủi thân, ấm ức (觉得很委屈)" },
+    { "w": "抹", "p": "mǒ", "mEn": "v. to wipe; to brush away (抹眼泪)", "mVi": "lau, quệt (抹起了眼泪)" },
+    { "w": "温柔", "p": "wēnróu", "mEn": "adj. gentle and soft; tender", "mVi": "dịu dàng, nhẹ nhàng (温柔地安慰她)" },
+    { "w": "友情", "p": "yǒuqíng", "mEn": "n. friendship; friendly sentiments", "mVi": "tình bạn (友情的温暖)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Viết Q100 (看图写短文): So sánh Q99 vs Q100 & 5 tiêu chí đạt điểm cao",
+      "structure": "Q99 (5 từ → gò từ, hợp 叙述 kể chuyện) vs Q100 (1 tranh → tự do từ vựng & văn thể: 叙述 kể chuyện / 说明 thuyết minh / 议论 nghị luận, ~15 phút, ~80 chữ) | 5 tiêu chí Q100: ① Bám sát nội dung tranh (相关性) · ② Đúng ngữ pháp · ③ Không sai chữ · ④ Mạch lạc hợp logic · ⑤ Viết đủ 80 chữ",
+      "useVi": "Khác với Q99 bị ràng buộc 5 từ, Q100 cho phép chọn hoàn toàn từ vựng mình chắc tay nhất và chọn văn thể sở trường (kể chuyện, mô tả hay bình luận). Tuy nhiên tiêu chí số 1 quyết định sống còn là NỘI DUNG PHẢI LIÊN QUAN CHẶT VỚI TRANH — lạc đề (相关性不大) sẽ bị chấm điểm thấp dù câu chữ hay.",
+      "timeLabel": "06:06",
+      "examples": [
+        {
+          "zh": "【样卷Q100范文（两女孩：一哭一安慰）】玛丽最近上班连续迟到了几次，今天老板批评了她。玛丽觉得很委屈，下班后坐在休息室的沙发上抹起了眼泪；好朋友艾丽莎看到后赶紧走过来温柔地安慰她，让玛丽感受到了友情的温暖。",
+          "p": "Mǎlì zuìjìn shàngbān liánxù chídào le jǐ cì, jīntiān lǎobǎn pīpíng le tā. Mǎlì juéde hěn wěiqu, xiàbān hòu zuò zài xiūxishì de shāfā shàng mǒqǐ le yǎnlèi; hǎo péngyou Àilìshā kàndào hòu gǎnjǐn zǒu guòlái wēnróu de ānwèi tā, ràng Mǎlì gǎnshòudào le yǒuqíng de wēnnuǎn.",
+          "en": "Sample Q100 narrative essay (~80 chars) describing the picture of one friend comforting another in tears.",
+          "vi": "Bài mẫu Q100 theo lối tự sự: Mary đi làm muộn liên tiếp bị sếp phê bình, tủi thân ngồi lau nước mắt ở phòng nghỉ; bạn thân Elisa tới dịu dàng an ủi giúp Mary cảm nhận sự ấm áp của tình bạn."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "3 điểm khác biệt cốt lõi Q99 vs Q100 (slide 01:25–03:46): ① Mục đích (Q99 kiểm tra vốn & cách dùng từ HSK 5; Q100 kiểm tra liên tưởng, chiều sâu tư duy & năng lực viết tổng hợp); ② Tư liệu đầu vào (5 từ vs 1 tranh); ③ Văn thể (Q99 thiên về 叙述; Q100 dùng được cả 叙述/说明/议论).",
+    "Thang điểm Q100 (30 điểm, slide 04:46–05:46): 0分 (trống); 低档分 (≤10đ: ít liên quan tranh / rời rạc / nhiều lỗi); 中档分 (11–20đ: đúng tranh & logic nhưng có lỗi ngữ pháp / ít chữ sai / thiếu độ dài); 高档分 (21–30đ: bám tranh + 0 lỗi chữ/ngữ pháp + phong phú, mạch lạc, logic)."
+  ]
+}

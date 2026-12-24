@@ -1,0 +1,43 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 12,
+  "moduleTitle": "考试指导  四  写作考试指导篇 ",
+  "itemId": "ESfkA",
+  "lessonTitle": "第17课 缩写的概念和要求 (Viết Phần 3 — 6 yêu cầu cốt lõi của bài Tóm tắt · 5 lỗi thí sinh hay mắc & Cách tự thu âm sửa lỗi)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/ESfkA/kao-shi-zhi-dao-di-17ke",
+  "durationSec": 814,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "梗概", "p": "gěnggài", "mEn": "n. synopsis; broad outline (内容梗概)", "mVi": "đại cương, tóm lược nội dung" },
+    { "w": "删繁就简", "p": "shānfán jiùjiǎn", "mEn": "idiom. cut out the superfluous and retain the essential", "mVi": "lược rườm rà giữ tinh giản" },
+    { "w": "连缀", "p": "liánzhuì", "mEn": "v. to link together seamlessly (连缀成篇，短而不乱)", "mVi": "kết nối liền mạch thành bài" },
+    { "w": "偏离", "p": "piānlí", "mEn": "v. to deviate from (主题偏离原文主题)", "mVi": "lệch hướng, đi chệch khỏi" },
+    { "w": "出入", "p": "chūrù", "mEn": "n. discrepancy; divergence (人物、情节与原文有出入)", "mVi": "sai khác, chênh lệch" },
+    { "w": "画蛇添足", "p": "huàshé tiānzú", "mEn": "idiom. ruin the effect by adding superfluous things (tự thêm bình luận)", "mVi": "vẽ rắn thêm chân (thêm thừa)" },
+    { "w": "花天酒地", "p": "huātiān jiǔdì", "mEn": "idiom. indulge in a life of debauchery/luxury", "mVi": "ăn chơi trác táng" },
+    { "w": "世态炎凉", "p": "shìtài yánliáng", "mEn": "idiom. fickleness of human relationships (cold when poor, warm when rich)", "mVi": "thói đời ấm lạnh, nhân tình thế thái" },
+    { "w": "望子成龙", "p": "wàngzǐ chénglóng", "mEn": "idiom. hope one's son will become a dragon (succeed greatly)", "mVi": "mong con thành tài" },
+    { "w": "语感", "p": "yǔgǎn", "mEn": "n. linguistic intuition; feel for the language (提高语感)", "mVi": "cảm thức ngôn ngữ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "6 yêu cầu vàng của bài Tóm tắt (缩写六要求) & 5 lỗi mất điểm phổ biến cần tránh",
+      "structure": "① 6 yêu cầu: (1) Tận dụng tối đa 10 phút nắm rõ mạch & trọng điểm; (2) Giữ nguyên chủ đề, thể loại, khung truyện, phong cách, thậm chí cả NGÔI KỂ (人称) & thứ tự sự kiện; (3) Hiểu chính xác chủ đề toàn bài + ý từng đoạn làm thước đo chọn/lược chi tiết; (4) 删繁就简 đúng ~400 chữ (bỏ miêu tả phụ & sự kiện phụ); (5) Ngôn ngữ trôi chảy, chuyển đoạn tự nhiên ('短而不乱'); (6) Tuyệt đối KHÔNG thêm bình luận / cảm nghĩ cá nhân · ② 5 lỗi hay mắc: (1) Quá căng thẳng nên đọc sơ sài / bỏ sót chi tiết quan trọng; (2) Hiểu lệch chủ đề gốc; (3) Thiếu mắt xích cốt truyện (vd: bỏ mất chi tiết người cha 'giả phá sản' + di chúc); (4) Cắt ghép câu cơ học rời rạc; (5) '画蛇添足' viết thêm câu bình luận ở cuối bài",
+      "useVi": "Tóm tắt KHÔNG phải 'cắt bớt vài dòng một cách máy móc' và càng KHÔNG phải 'viết cảm nghĩ sau khi đọc'. Cách tự kiểm tra độ mượt cực hay thầy Kim khuyên khi luyện tập: viết xong tự đọc to bài của mình rồi ghi âm lại, sau đó nghe lại bản ghi âm mà KHÔNG nhìn chữ — chỗ nào chính mình nghe cũng thấy khựng hoặc khó hiểu thì chắc chắn câu đó có lỗi diễn đạt.",
+      "timeLabel": "09:45",
+      "examples": [
+        {
+          "zh": "【样卷核心情节链（不可漏改）】儿子花天酒地 → 父亲假“破产” → 儿子想自杀被劝醒决心自立 → 去林先生公司刻苦成功 → 父亲病逝，律师出示遗嘱 → 得知是父亲望子成龙苦心设计的“骗局”。",
+          "p": "Érzi huātiān jiǔdì → fùqīn jiǎ pòchǎn → juéxīn zìlì chénggōng → fùqīn bìngshì, yízhǔ jiēxiǎo shēnchén fù'ài.",
+          "en": "Essential plot chain: spoiled son -> staged bankruptcy -> hard work & success -> father's will reveals deep paternal love.",
+          "vi": "Chuỗi tình tiết bắt buộc giữ trọn: con ăn chơi → cha giả phá sản → con tỉnh ngộ tự lập thành công → cha mất, di chúc tiết lộ màn kịch đầy tình cha."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Mẹo tự luyện sửa văn phong (10:33): Tự đọc bài tóm tắt và thu âm, rồi nghe lại không nhìn văn bản — cách nhanh nhất để phát hiện câu cụt, thiếu liên kết hoặc chuyển đoạn gượng ép."
+  ]
+}

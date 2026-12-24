@@ -1,0 +1,73 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Help and ask for help",
+  "itemId": "mJNdT",
+  "lessonTitle": "Lesson 12 希望你早点儿好 Xīwànɡ Nǐ Zǎodiǎnr Hǎo",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/mJNdT/di-12ke",
+  "durationSec": 488,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "觉得", "p": "juéde", "mEn": "to think; to feel", "mVi": "cảm thấy, cho rằng" },
+    { "w": "牛奶", "p": "niúnǎi", "mEn": "milk", "mVi": "sữa bò" },
+    { "w": "说话", "p": "shuōhuà", "mEn": "to talk; to speak", "mVi": "nói chuyện" },
+    { "w": "休息", "p": "xiūxi", "mEn": "to rest", "mVi": "nghỉ ngơi" },
+    { "w": "病人", "p": "bìngrén", "mEn": "patient", "mVi": "bệnh nhân, người bệnh" },
+    { "w": "希望", "p": "xīwàng", "mEn": "to hope; wish", "mVi": "hy vọng, mong muốn" },
+    { "w": "回去", "p": "huíqu", "mEn": "to go back", "mVi": "quay về, đi về" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Động từ năng nguyện「要₂」(yào): khuyên nhủ / yêu cầu nên làm gì",
+      "structure": "Subj. + 要 (yào) + Verb + Obj.",
+      "useVi": "Dùng「要」để khuyên nhủ, dặn dò hoặc mong người khác nên làm điều gì đó tốt cho họ (cần phải nghỉ sớm, phải ăn sáng hằng ngày).",
+      "examples": [
+        { "zh": "你今天太累了，要早点儿休息。", "p": "Nǐ jīntiān tài lèi le, yào zǎodiǎnr xiūxi.", "en": "You are too tired today; you should rest early.", "vi": "Hôm nay bạn mệt quá rồi, phải nghỉ ngơi sớm chút nhé." },
+        { "zh": "要每天吃早饭，不能不吃。", "p": "Yào měitiān chī zǎofàn, bùnéng bù chī.", "en": "You should eat breakfast every day; don't skip it.", "vi": "Phải ăn sáng mỗi ngày, không được bỏ bữa." }
+      ],
+      "timeLabel": "03:47"
+    },
+    {
+      "t": "Phó từ「多₂」(duō) &「少」(shǎo) trước động từ: làm nhiều / ít đi",
+      "structure": "多 (duō) / 少 (shǎo) + Verb + (点儿)",
+      "useVi": "Đặt「多」(nhiều) hoặc「少」(ít) TRƯỚC động từ để khuyên làm tăng/giảm tần suất hoặc số lượng (nói ít, nghỉ nhiều, nghe nhiều nói nhiều, mua nhiều hơn chút).",
+      "examples": [
+        { "zh": "医生说病人要少说话，多休息。", "p": "Yīshēng shuō bìngrén yào shǎo shuōhuà, duō xiūxi.", "en": "The doctor said the patient should talk less and rest more.", "vi": "Bác sĩ bảo người bệnh cần nói ít đi, nghỉ ngơi nhiều hơn." },
+        { "zh": "学汉语要多听多说。", "p": "Xué Hànyǔ yào duō tīng duō shuō.", "en": "To learn Chinese, you should listen more and speak more.", "vi": "Học tiếng Hán cần nghe nhiều nói nhiều." },
+        { "zh": "这儿的苹果最好，可以多买点儿。", "p": "Zhèr de píngguǒ zuì hǎo, kěyǐ duō mǎi diǎnr.", "en": "The apples here are the best; we can buy a bit more.", "vi": "Táo ở đây ngon nhất, có thể mua thêm nhiều chút." }
+      ],
+      "timeLabel": "04:03"
+    },
+    {
+      "t": "Bổ ngữ xu hướng đơn (Basic Directional Complement): 上 / 下 / 回 + 来 / 去",
+      "structure": "Verb (上/下/回...) + 来 (hướng về người nói) / 去 (rời xa người nói)",
+      "useVi": "Ghép「来」(tiến lại gần người nói) hoặc「去」(đi xa khỏi người nói) sau động từ di chuyển để chỉ rõ hướng hành động.",
+      "examples": [
+        { "zh": "A: 你上来！— B: 不，你下来！", "p": "A: Nǐ shànglai! — B: Bù, nǐ xiàlai!", "en": "A: Come up here! — B: No, you come down!", "vi": "A: Cậu lên đây đi! — B: Không, cậu xuống đây đi!" },
+        { "zh": "我回来了！", "p": "Wǒ huílai le!", "en": "I'm back!", "vi": "Tôi về rồi đây!" },
+        { "zh": "时间不早了，你们回去吧。", "p": "Shíjiān bù zǎo le, nǐmen huíqu ba.", "en": "It's getting late; you guys go on back.", "vi": "Không còn sớm nữa, các bạn về đi nhé." }
+      ],
+      "timeLabel": "04:20"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text — Thăm bạn bị ốm",
+      "timeLabel": "01:08",
+      "lines": [
+        { "speaker": "A", "zh": "你现在觉得怎么样？", "p": "Nǐ xiànzài juéde zěnmeyàng?", "en": "How do you feel now?", "vi": "Bây giờ bạn cảm thấy thế nào rồi?" },
+        { "speaker": "B", "zh": "已经好点儿了。", "p": "Yǐjīng hǎo diǎnr le.", "en": "Already a bit better.", "vi": "Đã đỡ hơn chút rồi." },
+        { "speaker": "A", "zh": "这是牛奶，这是苹果。", "p": "Zhè shì niúnǎi, zhè shì píngguǒ.", "en": "Here is milk, and here are apples.", "vi": "Đây là sữa, đây là táo." },
+        { "speaker": "C", "zh": "这是你要的书。", "p": "Zhè shì nǐ yào de shū.", "en": "Here is the book you wanted.", "vi": "Đây là cuốn sách bạn cần." },
+        { "speaker": "B", "zh": "谢谢你们。", "p": "Xièxie nǐmen.", "en": "Thank you guys.", "vi": "Cảm ơn các bạn." },
+        { "speaker": "A", "zh": "时间不早了，我们走吧。医生说病人要少说话，多休息。", "p": "Shíjiān bù zǎo le, wǒmen zǒu ba. Yīshēng shuō bìngrén yào shǎo shuōhuà, duō xiūxi.", "en": "It's getting late, let's go. The doctor said the patient should talk less and rest more.", "vi": "Cũng muộn rồi, chúng mình về đây. Bác sĩ dặn người bệnh nên nói ít, nghỉ ngơi nhiều." },
+        { "speaker": "B", "zh": "好的，你们忙，早点儿回去吧。", "p": "Hǎo de, nǐmen máng, zǎodiǎnr huíqu ba.", "en": "Okay, you guys are busy; head back early.", "vi": "Ừ, các bạn bận rộn, về sớm đi nhé." },
+        { "speaker": "A", "zh": "希望你早点儿好。", "p": "Xīwàng nǐ zǎodiǎnr hǎo.", "en": "Hope you get well soon.", "vi": "Mong bạn sớm khỏi bệnh." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise 2 — Nghe hiểu đoán địa điểm (06:12): 1. 病人要多休息 → b. 医院 | 2. 希望你再来中国 → a. 中国 (người nói đang ở Trung Quốc)."
+  ]
+}

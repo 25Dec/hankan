@@ -1,0 +1,73 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 6,
+  "moduleTitle": "汉语知识与技能  六 语法词汇篇（二）",
+  "itemId": "30Nev",
+  "lessonTitle": "第28课 语法词汇（八）副词4 (Phó từ phương thức 大肆/公然/成心/毅然/不禁·不由得 & Ngữ khí 纯粹/务必/势必/恰巧/宁愿·宁肯/明明·分明)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/30Nev/zhi-shi-yu-ji-neng-di-28ke",
+  "durationSec": 624,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "大肆", "p": "dàsì", "mEn": "adv. wantonly; without restraint (derogatory: 大肆挥霍/宣传)", "mVi": "ngang nhiên, mặc sức làm điều xấu" },
+    { "w": "公然", "p": "gōngrán", "mEn": "adv. openly; brazenly; blatantly (derogatory: 公然作弊)", "mVi": "công khai trắng trợn (hành vi xấu)" },
+    { "w": "成心", "p": "chéngxīn", "mEn": "adv. intentionally; on purpose (bad intent: 成心捣乱)", "mVi": "cố tình, cố ý gây chuyện" },
+    { "w": "毅然", "p": "yìrán", "mEn": "adv. resolutely; firmly; decisively", "mVi": "kiên quyết, dứt khoát không do dự" },
+    { "w": "不禁", "p": "bùjīn", "mEn": "adv. cannot help (doing); unable to refrain from", "mVi": "không kìm được, bất giác (不禁鼓起掌来)" },
+    { "w": "不由得", "p": "bùyóude", "mEn": "adv. cannot help; involuntarily (= 不禁)", "mVi": "không ngăn được, bất giác (不由得拍案叫绝)" },
+    { "w": "纯粹", "p": "chúncuì", "mEn": "adv./adj. purely; sheer; downright (纯粹是…)", "mVi": "thuần túy, đích thị chỉ là" },
+    { "w": "务必", "p": "wùbì", "mEn": "adv. must; be sure to (formal requests/notices)", "mVi": "nhất định phải, nhớ kỹ phải (văn bản/thông báo)" },
+    { "w": "势必", "p": "shìbì", "mEn": "adv. certainly will; inevitably (势必会/要…)", "mVi": "tất yếu sẽ, chắc chắn sẽ" },
+    { "w": "恰巧", "p": "qiàqiǎo", "mEn": "adv. by chance; happen to; coincidentally", "mVi": "vừa khéo, tình cờ đúng lúc" },
+    { "w": "宁愿", "p": "nìngyuàn", "mEn": "adv. would rather; prefer to (宁愿…也不…)", "mVi": "thà rằng… chứ không…" },
+    { "w": "宁肯", "p": "nìngkěn", "mEn": "adv. would rather (= 宁愿: 与其…宁肯…)", "mVi": "thà rằng (tương đương 宁愿)" },
+    { "w": "明明", "p": "míngmíng", "mEn": "adv. obviously; plainly; undoubtedly (followed by contrast)", "mVi": "rành rành là, rõ ràng là (vế sau chuyển ngoặt)" },
+    { "w": "分明", "p": "fēnmíng", "mEn": "adv./adj. clearly; plainly (= 明明)", "mVi": "rõ rành rành" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phó từ phương thức mang sắc thái cảm xúc mạnh: 大肆 · 公然 · 成心 (tiêu cực) vs 毅然 (tích cực) · 不禁/不由得",
+      "structure": "大肆/公然/成心 + hành vi xấu (挥霍公款/作弊/撕毁协议/捣乱) | 毅然 + quyết định dứt khoát (决定/回绝) | 不禁/不由得 + phản ứng cảm xúc không kìm được",
+      "useVi": "HSK 6 phân định rất nghiêm sắc thái khen/chê (褒贬色彩): '大肆', '公然', '成心' gần như CHỈ kết hợp với hành vi xấu hoặc bất lợi; ngược lại '毅然' mang sắc thái kiên định, dứt khoát; '不禁 / 不由得' diễn tả cảm xúc/hành động tự nhiên bật ra không kiềm chế được (tương đương 忍不住 nhưng văn viết hơn).",
+      "timeLabel": "04:18",
+      "examples": [
+        {
+          "zh": "有人揭发张经理大肆挥霍公款。| 他居然在老师面前公然作弊！| 你这么做，是成心跟我过不去。",
+          "p": "Dàsì huīhuò gōngkuǎn | gōngrán zuòbì | chéngxīn gēn wǒ guòbuqù.",
+          "en": "Squandered public funds wantonly; brazenly cheated in front of the teacher; purposely making trouble for me.",
+          "vi": "Ngông cuồng phung phí công quỹ | Trắng trợn gian lận trước mặt thầy | Cố tình gây khó dễ cho tôi."
+        },
+        {
+          "zh": "大学毕业后，他毅然决定出国留学。| 艺术家们的精彩表演让观众们不禁鼓起掌来。| 看到精彩之处，我不由得拍案叫绝。",
+          "p": "Yìrán juédìng chūguó liúxué | bùjīn gǔqǐ zhǎng lái | bùyóude pāi'àn jiàojué.",
+          "en": "Resolutely decided to study abroad; couldn't help applauding; involuntarily slapped the table in admiration.",
+          "vi": "Kiên quyết du học | Bất giác vỗ tay khen ngợi | Không kìm được vỗ bàn tán thưởng."
+        }
+      ]
+    },
+    {
+      "t": "6 Phó từ ngữ khí HSK 6: 纯粹(是) · 务必 · 势必(会/要) · 恰巧 · 宁愿/宁肯 · 明明/分明",
+      "structure": "纯粹 + 是… | 务必 + V (yêu cầu trang trọng) | 势必 + 会/要… (suy đoán tất yếu) | 恰巧 (tình cờ trùng khớp) | 宁愿/宁肯…，也不… / 与其…，宁愿/宁肯… | 明明/分明…，可/为什么… (chuyển ngoặt)",
+      "useVi": "Nhớ ngay khung kết hợp cố định trên slide: '纯粹' thường đi kèm '是' (纯粹是在骗你 / 纯粹是胡说八道); '务必' dùng trong thông báo/lời dặn bắt buộc; '势必' thường đi với '会/要' để dự báo hệ quả tất yếu; '宁愿/宁肯' biểu thị chọn phương án ít thiệt hại hơn và hô ứng với '也不' hoặc '与其'; '明明/分明' khẳng định sự thật rõ rành rành để làm bật sự phi lý/chuyển ngoặt ở vế sau.",
+      "timeLabel": "08:47",
+      "examples": [
+        {
+          "zh": "请诸位务必出席明天的大会。| 你这么做，势必会影响两家公司的合作。| 我正想去找你，恰巧你来了。",
+          "p": "Qǐng zhūwèi wùbì chūxí míngtiān de dàhuì. | Shìbì huì yǐngxiǎng hézuò. | Qiàqiǎo nǐ lái le.",
+          "en": "Be sure to attend tomorrow's meeting; bound to affect cooperation; coincidentally you arrived.",
+          "vi": "Xin chư vị nhất định có mặt họp ngày mai | Tất yếu sẽ ảnh hưởng hợp tác | Vừa khéo bạn lại tới."
+        },
+        {
+          "zh": "我宁愿一辈子不结婚，也不会嫁给他。| 与其去吃快餐，我宁肯在家自己做饭吃。| 他明明知道自己错了，可就是不愿意承认。",
+          "p": "Wǒ nìngyuàn yībèizi bù jiéhūn, yě bù huì jiàgěi tā. | Yǔqí qù chī kuàicān, wǒ nìngkěn zàijiā zìjǐ zuòfàn chī. | Tā míngmíng zhīdào zìjǐ cuòle, kě jiùshì bù yuànyì chéngrèn.",
+          "en": "Would rather never marry than marry him; rather cook at home than eat fast food; clearly knew he was wrong yet refused to admit it.",
+          "vi": "Thà cả đời không kết hôn chứ không lấy anh ta | Thà tự nấu ăn ở nhà hơn ăn đồ ăn nhanh | Rành rành biết mình sai mà vẫn không chịu nhận."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Cặp từ kết hợp bắt buộc nhớ (slide 08:47): 纯粹 + 是 · 势必 + 会/要 · 宁愿/宁肯…也不… · 与其…宁愿/宁肯… · 明明/分明…可/为什么…."
+  ]
+}

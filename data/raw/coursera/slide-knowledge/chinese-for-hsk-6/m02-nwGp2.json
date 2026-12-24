@@ -1,0 +1,67 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 2,
+  "moduleTitle": "汉语知识与技能二  语法词汇篇（一）",
+  "itemId": "nwGp2",
+  "lessonTitle": "第6课 语法词汇（一）量词 (12 danh lượng từ HSK 6 & lượng từ kiêm động lượng từ 番)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/nwGp2/zhi-shi-yu-ji-neng-di-6ke",
+  "durationSec": 364,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "串", "p": "chuàn", "mEn": "m.w. string; bunch; skewer (一串糖葫芦/葡萄/珍珠项链)", "mVi": "xâu, chuỗi, chùm" },
+    { "w": "束", "p": "shù", "mEn": "m.w. bunch; bouquet; bundle (一束鲜花)", "mVi": "bó (hoa, ánh sáng)" },
+    { "w": "卷", "p": "juǎn", "mEn": "m.w. roll; spool (一卷报纸)", "mVi": "cuộn (báo, phim, giấy)" },
+    { "w": "栋", "p": "dòng", "mEn": "m.w. (for buildings/houses: 一栋别墅)", "mVi": "tòa, căn (nhà, biệt thự)" },
+    { "w": "幢", "p": "zhuàng", "mEn": "m.w. (for buildings/houses: 一幢别墅)", "mVi": "tòa, căn (nhà, tương đương 栋)" },
+    { "w": "粒", "p": "lì", "mEn": "m.w. grain; pellet (一粒米/种子)", "mVi": "hạt, viên nhỏ tròn" },
+    { "w": "丛", "p": "cóng", "mEn": "m.w. clump; tuft; cluster (of grass/shrubs: 一丛草)", "mVi": "bụi, khóm (cỏ, cây bụi)" },
+    { "w": "枚", "p": "méi", "mEn": "m.w. (for small flat/round objects: 一枚硬币/奖章)", "mVi": "đồng (xu), chiếc (huy chương, tem)" },
+    { "w": "枝", "p": "zhī", "mEn": "m.w. stem; branch (for flowers with stems: 一枝玫瑰)", "mVi": "cành, bông (hoa có cuống)" },
+    { "w": "副", "p": "fù", "mEn": "m.w. pair; set (一副对联/眼镜/手套; 一副表情)", "mVi": "bộ, đôi, cặp; vẻ (mặt/biểu cảm)" },
+    { "w": "艘", "p": "sōu", "mEn": "m.w. (for large ships/vessels: 一艘轮船/舰艇)", "mVi": "chiếc, con (tàu thủy lớn, tàu chiến)" },
+    { "w": "株", "p": "zhū", "mEn": "m.w. (for plants/trees, formal = 棵: 一株桃树)", "mVi": "cây, gốc (thực vật, văn viết)" },
+    { "w": "番", "p": "fān", "mEn": "m.w. kind/sort (名量词); turn/time/fold (动量词: 思考一番, 翻了一番)", "mVi": "một phen/trận/bầu (trời); gấp đôi (翻一番)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "12 Danh lượng từ chuyên biệt HSK 6: 串·束·卷 | 丛·株·枝 | 栋·幢·艘 | 粒·枚·副",
+      "structure": "Kết nhóm: 串(xâu)/束(bó)/卷(cuộn) · 丛(bụi)/株(cây)/枝(cành hoa) · 栋/幢(nhà) · 艘(tàu lớn) · 粒(hạt tròn)/枚(vật nhỏ dẹt) · 副(bộ đôi & nét mặt)",
+      "useVi": "HSK 6 phân biệt lượng từ rất chi tiết theo hình dáng và chất liệu: vật nối xâu/bó/cuộn (一串葡萄, 一束鲜花, 一卷报纸); thực vật (一丛草 bụi cỏ, 一枝玫瑰 cành hoa, 一株桃树 cây đào); công trình/tàu thuyền (一栋/幢别墅, 一艘轮船/舰艇); vật nhỏ (一粒米 hạt tròn vs 一枚硬币/奖章 vật nhỏ dẹt); bộ đôi/biểu cảm (一副对联/碗筷/眼镜/手套, 一副忧郁的样子).",
+      "timeLabel": "01:00",
+      "examples": [
+        {
+          "zh": "一串糖葫芦 · 一束鲜花 · 一卷报纸 · 一栋/幢别墅 · 一粒米 · 一艘轮船 · 一丛草 · 一枝玫瑰 · 一株桃树 · 一枚硬币",
+          "p": "Yī chuàn tánghúlu · yī shù xiānhuā · yī juǎn bàozhǐ · yī dòng/zhuàng biéshù · yī lì mǐ · yī sōu lúnchuán · yī cóng cǎo · yī zhī méiguī · yī zhū táoshù · yī méi yìngbì.",
+          "en": "A skewer of candied haws, bouquet of flowers, roll of newspapers, villa, grain of rice, ship, clump of grass, rose, peach tree, coin.",
+          "vi": "Một xâu kẹo hồ lô, bó hoa tươi, cuộn báo, căn biệt thự, hạt gạo, chiếc tàu thủy, bụi cỏ, cành hồng, cây đào, đồng xu."
+        },
+        {
+          "zh": "一副对联 / 一副碗筷 / 一副眼镜 / 一副手套 / 一副忧郁的样子",
+          "p": "Yī fù duìlián / wǎnkuài / yǎnjìng / shǒutào / yōuyù de yàngzi.",
+          "en": "A pair of couplets / set of tableware / pair of glasses / gloves / a melancholic look.",
+          "vi": "Một bộ câu đối / bát đũa / kính mắt / đôi găng tay / một vẻ mặt u sầu."
+        }
+      ]
+    },
+    {
+      "t": "Lượng từ kiêm Danh & Động lượng từ: 番 (fān)",
+      "structure": "Danh lượng từ (= 种/样): 别有一番天地 · 大有一番作为 | Động lượng từ (= 回/次/遍/gấp đôi): 思考一番 · 产值翻了一番",
+      "useVi": "Điểm hay thi của '番': ① làm danh lượng từ cho sự vật/trải nghiệm trừu tượng mang sắc thái trang trọng (别有一番天地 một bầu trời khác hẳn, 大有一番作为 làm nên sự nghiệp lớn); ② làm động lượng từ chỉ quá trình tốn công sức (思考一番 suy nghĩ kỹ một hồi) hoặc tăng gấp đôi (翻了一番 tăng gấp đôi = ×2).",
+      "timeLabel": "05:11",
+      "examples": [
+        {
+          "zh": "别有一番天地 · 大有一番作为 | 思考一番 · 产值翻了一番",
+          "p": "Bié yǒu yī fān tiāndì · dà yǒu yī fān zuòwéi | sīkǎo yī fān · chǎnzhí fānle yī fān.",
+          "en": "A whole different world; achieve great things | ponder thoroughly; output value doubled.",
+          "vi": "Có một bầu trời hoàn toàn khác · làm nên sự nghiệp lớn | suy ngẫm một hồi · giá trị sản lượng tăng gấp đôi."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Mẹo phân biệt nhanh: 粒 dùng cho hạt nhỏ tròn (米/豆/种子/坚果), 枚 dùng cho vật nhỏ phẳng/mỏng (硬币/奖章/邮票); 株 ≈ 棵 nhưng văn viết hơn.",
+    "Chú ý '翻了一番' = tăng gấp 2 lần (×2), '翻了两番' = gấp 4 lần (×4)."
+  ]
+}

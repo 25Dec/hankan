@@ -1,0 +1,63 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 10,
+  "moduleTitle": "考试指导·二 阅读考试指导篇",
+  "itemId": "R2Sux",
+  "lessonTitle": "考试指导第10课 阅读二·答题技巧 (Đọc P2 Q61–70: Kỹ thuật làm bài cho 3 dạng câu hỏi)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/R2Sux/kao-shi-zhi-dao-di-10ke",
+  "durationSec": 843,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "财富", "p": "cáifù", "mEn": "n. wealth; riches", "mVi": "của cải, tài sản" },
+    { "w": "迷失", "p": "míshī", "mEn": "v. to lose (one's way/direction)", "mVi": "đánh mất, lạc mất (迷失生活的方向)" },
+    { "w": "必然", "p": "bìrán", "mEn": "adj./adv. inevitable; necessary", "mVi": "tất yếu, tất nhiên (没有必然的关系)" },
+    { "w": "比比皆是", "p": "bǐbǐ jiēshì", "mEn": "idiom. can be found everywhere", "mVi": "đầy rẫy, đâu đâu cũng thấy" },
+    { "w": "衡量", "p": "héngliáng", "mEn": "v. to measure; to weigh; to judge", "mVi": "đo lường, đánh giá (以金钱来衡量)" },
+    { "w": "产量", "p": "chǎnliàng", "mEn": "n. output; yield; production volume", "mVi": "sản lượng" },
+    { "w": "消化", "p": "xiāohuà", "mEn": "v. to digest", "mVi": "tiêu hóa (有助于消化)" },
+    { "w": "麻", "p": "má", "mEn": "n./adj. hemp; sesame; numb (广 + 林)", "mVi": "cây gai, vừng; tê (chữ 麻 trong truyện cười 床/麻)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc hiểu Phần 2: Kỹ thuật Tìm chủ đề (寻找主题) — Câu chủ chốt & Ghép từ khóa",
+      "structure": "① 寻找文章中的核心句子 (câu đầu/cuối hoặc sau từ chuyển ngoặt '事实上') | ② 用关键词来理解主要意思 (bỏ qua từ khó như 鼓起勇气/犹豫不决, nối các từ khóa cốt lõi)",
+      "useVi": "Với dạng Tìm chủ đề: ưu tiên quét câu đầu, câu cuối và câu ngay sau '事实上' (sự thật là) vì câu chủ đề thường nằm ở đó. Nếu đoạn không có câu tổng kết rõ ràng hoặc chứa thành ngữ khó, bỏ qua từ lạ và ghép khung từ khóa chính (机会…之前…无法…成功还是失败…如果不去行动，那么…成功的门外 → 要敢于行动).",
+      "timeLabel": "04:04",
+      "examples": [
+        {
+          "zh": "事实上，快乐跟财富没有必然的关系，生活中不幸的富翁比比皆是。幸福是不能只以金钱来衡量的。→ C 钱多不一定就幸福",
+          "p": "Shìshí shàng, kuàilè gēn cáifù méiyǒu bìrán de guānxì... Xìngfú shì bù néng zhǐ yǐ jīnqián lái héngliáng de. → C",
+          "en": "Core sentences after '事实上' and at the end directly give C: More money doesn't necessarily mean happiness.",
+          "vi": "Hai câu cốt lõi sau '事实上' và câu kết đều khẳng định tiền bạc không đồng nghĩa hạnh phúc → chọn ngay C 钱多不一定就幸福."
+        },
+        {
+          "zh": "【关键词跳过生词】机会……之前，无法……成功还是失败……如果不去行动，那么……成功的门外。→ A 要敢于行动",
+          "p": "Jīhuì... zhīqián, wúfǎ... chénggōng háishì shībài... rúguǒ bù qù xíngdòng, nàme... chénggōng de ménwài. → A",
+          "en": "Skip hard idioms (鼓起勇气/犹豫不决) and link core keywords → A: Dare to act.",
+          "vi": "Bỏ qua từ khó, nối các từ khóa cốt lõi vẫn hiểu ngay ý chính → chọn A 要敢于行动."
+        }
+      ]
+    },
+    {
+      "t": "Đọc hiểu Phần 2: Kỹ thuật Phân biệt chi tiết (细节辨析) & Suy luận truyện (理解推测)",
+      "structure": "① 细节辨析: Đọc A/B/C/D trước → Tìm điểm chung (chủ đề) & điểm khác (câu hỏi cần dò) → Dò ngược vào bài | ② 理解推测: Nắm quan hệ nhân vật/thời gian + đặt mình vào câu chuyện ('为什么要说这个故事')",
+      "useVi": "Với dạng Phân biệt chi tiết, ĐỌC 4 PHƯƠNG ÁN TRƯỚC để biết cần dò thông tin gì (VD: AB hỏi về 樱桃 bảo quản/sản lượng; CD hỏi về 酸樱桃 tác dụng/giá cả), sau đó quét đúng câu tương ứng (难于保存 = 不易保存; bẫy đánh tráo chủ ngữ: 价格高 nói về 新鲜樱桃, không phải 酸樱桃). Với truyện ngắn/truyện cười, chú ý động cơ kể chuyện và suy luận ngầm (床 vs 麻 → cháu nhỏ biết ít chữ).",
+      "timeLabel": "07:15",
+      "examples": [
+        {
+          "zh": "A 樱桃不易保存（对：新鲜的樱桃难于保存）| B 樱桃的产量很大（未提及）| C 酸樱桃有助于消化（错：用于食品加工）| D 酸樱桃的价格比甜樱桃高（错：偷换概念，原文指新鲜樱桃价格高）",
+          "p": "A duì (nányú bǎocún = bù yì bǎocún); B wèi tíjí; C/D yǔ yuánwén bùfú.",
+          "en": "Compare each option against exact text wording to spot paraphrases (难于=不易) and traps.",
+          "vi": "Đối chiếu từng phương án: A đồng nghĩa (难于保存 = 不易保存), B không nhắc tới, C sai chi tiết, D đánh tráo đối tượng."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Mẹo phát hiện câu cốt lõi (slide 04:04): chú ý từ đánh dấu chân lý như '事实上' (trên thực tế) và câu mở đầu/kết đoạn.",
+    "Quy trình 2 bước cho 细节辨析 (slide 07:15): ① 分析选项ABCD的共同点，找到主题; ② 分析选项ABCD的不同，带着问题去文章中找.",
+    "Quy trình 理解推测 (slide 11:16): ① 注意人物、时间关系; ② 想想为什么要说这个故事."
+  ]
+}

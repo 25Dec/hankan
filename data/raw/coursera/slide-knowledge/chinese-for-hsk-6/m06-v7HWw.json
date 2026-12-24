@@ -1,0 +1,62 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 6,
+  "moduleTitle": "汉语知识与技能  六 语法词汇篇（二）",
+  "itemId": "v7HWw",
+  "lessonTitle": "第27课 语法词汇（七）副词3 (Phó từ phương thức: 专程/特意 · 私自/擅自 · 任意/胡乱 · 照样 · 接连 · 默默)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/v7HWw/zhi-shi-yu-ji-neng-di-27ke",
+  "durationSec": 472,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "专程", "p": "zhuānchéng", "mEn": "adv. making a special trip for a specific purpose", "mVi": "chuyên chuyến, đích thân đi riêng một chuyến (专程来拜访)" },
+    { "w": "特意", "p": "tèyì", "mEn": "adv. specially; intentionally; for a special purpose", "mVi": "cố ý, đặc biệt dành riêng (特意安排)" },
+    { "w": "任意", "p": "rènyì", "mEn": "adv. arbitrarily; at will; without restraint", "mVi": "tùy ý, không hạn chế (任意行动/作画)" },
+    { "w": "照样", "p": "zhàoyàng", "mEn": "adv. as usual; in the same way as before", "mVi": "vẫn như cũ, y như thường lệ" },
+    { "w": "私自", "p": "sīzì", "mEn": "adv. privately; secretly without authorization", "mVi": "tự ý lén làm (sau lưng tổ chức/người liên quan)" },
+    { "w": "擅自", "p": "shànzì", "mEn": "adv. without authority; taking it upon oneself", "mVi": "tự tiện vượt quyền, tự ý quyết định" },
+    { "w": "接连", "p": "jiēlián", "mEn": "adv. in succession; one after another (接连不断)", "mVi": "liên tiếp, nối tiếp nhau không dứt" },
+    { "w": "默默", "p": "mòmò", "mEn": "adv. silently; quietly; without a word", "mVi": "lặng lẽ, âm thầm (默默地流泪/支持)" },
+    { "w": "胡乱", "p": "húluàn", "mEn": "adv. carelessly; casually; at random; recklessly", "mVi": "qua loa đại khái; bừa bãi không căn cứ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "3 cặp Phó từ phương thức dễ nhầm nhất HSK 6: 专程 vs 特意 · 私自 vs 擅自 · 任意 vs 胡乱",
+      "structure": "① 专程 (đi 1 chuyến riêng tới địa điểm: 专程来/前往) vs 特意 (chủ ý làm việc gì, không bắt buộc đi lại) | ② 私自 (lén sau lưng lấy/liên hệ sai quy định) vs 擅自 (vượt thẩm quyền tự ý rời đi/quyết định) | ③ 任意 (trung tính: tùy ý tự do) vs 胡乱 (tiêu cực: qua loa/bừa bãi không căn cứ)",
+      "useVi": "HSK 6 rất hay đặt từng cặp gần nghĩa này vào 4 phương án A/B/C/D: ① chỉ có '专程' gắn liền với động từ di chuyển (专程来拜访 / 专程前往医院); ② '私自' nhấn mạnh giấu giếm tư lợi (私自拿走公共财产), còn '擅自' nhấn mạnh vượt quyền hạn (擅自离开会场 / 擅自决定); ③ '任意' dùng được cho nghĩa tích cực (孩子们在纸上任意作画), còn '胡乱' luôn mang nghĩa tiêu cực (胡乱吃了几口 / 胡乱批评人).",
+      "timeLabel": "04:54",
+      "examples": [
+        {
+          "zh": "今天我是专程来拜访您的。| 这次活动是为了孩子们特意安排的。| 孩子们在纸上任意作画，开心极了。| 你还没问清楚发生了什么，怎么就胡乱批评人呢？",
+          "p": "Zhuānchéng lái bàifǎng | tèyì ānpái | rènyì zuòhuà | húluàn pīpíng rén.",
+          "en": "Special trip to visit; specially arranged; draw freely at will; criticize recklessly.",
+          "vi": "Đi riêng chuyến tới thăm | Đặc biệt sắp xếp | Vẽ tự do thoải mái | Phê bình bừa bãi."
+        },
+        {
+          "zh": "这是公共财产，你不能私自拿走。| 任何人都不能擅自离开会场。| 这种事可不能擅自决定，应该征求父母的意见。",
+          "p": "Sīzì názǒu gōnggòng cáichǎn | shànzì líkāi huìchǎng | shànzì juédìng.",
+          "en": "Cannot privately take public property; cannot leave the venue or decide without authority.",
+          "vi": "Không được lén lấy tài sản công | Không ai được tự tiện rời hội trường / tự ý quyết định vượt quyền."
+        }
+      ]
+    },
+    {
+      "t": "Phó từ trạng thái tiếp diễn & không lời: 照样 · 接连 · 默默",
+      "structure": "虽然/尽管…，但/可 + 照样 + V/Adj | 接连 + 不断/失败 | 默默地 + 流泪/支持",
+      "useVi": "'照样' thường đi ở vế chuyển ngoặt sau 虽然/尽管 để nhấn mạnh trạng thái giữ nguyên bất chấp trở ngại; '接连' nhấn mạnh chuỗi sự việc nối đuôi nhau (接连不断 / 接连失败); '默默' vừa mang nghĩa đen (lặng lẽ không phát tiếng) vừa mang nghĩa bóng (âm thầm cống hiến không đòi đền đáp).",
+      "timeLabel": "06:24",
+      "examples": [
+        {
+          "zh": "尽管天气很冷，可他照样去操场跑步。| 好消息接连不断地传来，真是鼓舞人心。| 这么多年来，妻子一直默默地支持着丈夫。",
+          "p": "Jǐnguǎn tiānqì hěn lěng, kě tā zhàoyàng qù cāochǎng pǎobù. | Hǎo xiāoxi jiēlián bùduàn de chuánlái. | Qīzi yīzhí mòmò de zhīchízhe zhàngfu.",
+          "en": "Despite the cold, he jogs as usual; good news arrives nonstop; his wife quietly supports him.",
+          "vi": "Dù trời rất lạnh anh ấy vẫn chạy bộ như thường | Tin tốt liên tiếp bay về | Vợ vẫn luôn âm thầm ủng hộ chồng."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Khẩu quyết nhớ nhanh 3 cặp bài 27: 专程 đi với di chuyển (来/去/前往); 私自 = giấu sau lưng, 擅自 = vượt thẩm quyền; 任意 = tự do trung tính, 胡乱 = bừa bãi tiêu cực."
+  ]
+}

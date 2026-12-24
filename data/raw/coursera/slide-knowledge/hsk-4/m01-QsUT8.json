@@ -1,0 +1,186 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 1,
+  "moduleTitle": "第1周 交通出行  (Week1 transportation)",
+  "itemId": "QsUT8",
+  "lessonTitle": "第1课  外面很凉快 (Lesson 1 It’s very cool outside )",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/QsUT8/wai-mian-hen-liang-kuai-waimian-hen-liangkuai",
+  "durationSec": 697,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "首都", "p": "shǒudū", "mEn": "n. capital", "mVi": "thủ đô" },
+    { "w": "活动", "p": "huódòng", "mEn": "v./n. activity; to exercise/move about", "mVi": "hoạt động; vận động" },
+    { "w": "肯定", "p": "kěndìng", "mEn": "adj./adv. sure; definitely", "mVi": "chắc chắn, khẳng định" },
+    { "w": "提前", "p": "tíqián", "mEn": "v. in advance; ahead of schedule", "mVi": "sớm hơn dự định, làm trước" },
+    { "w": "出发", "p": "chūfā", "mEn": "v. leave; start off", "mVi": "xuất phát, khởi hành" },
+    { "w": "堵车", "p": "dǔchē", "mEn": "v. traffic jam", "mVi": "tắc đường, kẹt xe" },
+    { "w": "乘坐", "p": "chéngzuò", "mEn": "v. to take (car, subway, airplane)", "mVi": "đi (phương tiện giao thông)" },
+    { "w": "等", "p": "děng", "mEn": "aux. and so on; etc. (等/等等)", "mVi": "vân vân, các loại" },
+    { "w": "交通工具", "p": "jiāotōng gōngjù", "mEn": "n. vehicle; means of transport", "mVi": "phương tiện giao thông" },
+    { "w": "广播", "p": "guǎngbō", "mEn": "n. broadcast", "mVi": "phát thanh, thông báo loa" },
+    { "w": "按照", "p": "ànzhào", "mEn": "prep. according to", "mVi": "theo, căn cứ theo" },
+    { "w": "提醒", "p": "tíxǐng", "mEn": "v. to remind", "mVi": "nhắc nhở" },
+    { "w": "确实", "p": "quèshí", "mEn": "adv. indeed; really", "mVi": "quả thực, đúng là" },
+    { "w": "难受", "p": "nánshòu", "mEn": "adj. uncomfortable; unwell", "mVi": "khó chịu, không thoải mái" },
+    { "w": "凉快", "p": "liángkuai", "mEn": "adj. cool (weather)", "mVi": "mát mẻ" },
+    { "w": "行", "p": "xíng", "mEn": "v./adj. ok; capable; alright", "mVi": "được, ổn" },
+    { "w": "顺便", "p": "shùnbiàn", "mEn": "adv. in passing; on one's way", "mVi": "tiện thể, nhân tiện" },
+    { "w": "杂志", "p": "zázhì", "mEn": "n. magazine", "mVi": "tạp chí" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "肯定 (chắc chắn / nhất định)",
+      "structure": "S + 肯定 + V/Adj",
+      "useVi": "Phó từ biểu thị sự suy đoán hoặc khẳng định chắc chắn (tương đương 'definitely / surely').",
+      "timeLabel": "02:43",
+      "examples": [
+        {
+          "zh": "等活动结束的时候人肯定很多。",
+          "p": "Děng huódòng jiéshù de shíhou rén kěndìng hěn duō.",
+          "en": "When the activity ends, there will definitely be a lot of people.",
+          "vi": "Đợi lúc hoạt động kết thúc thì người chắc chắn rất đông."
+        },
+        {
+          "zh": "上下班的时间路上肯定堵车。",
+          "p": "Shàngxiàbān de shíjiān lùshang kěndìng dǔchē.",
+          "en": "During rush hours, there will surely be traffic jams on the road.",
+          "vi": "Giờ đi làm và tan tầm trên đường chắc chắn sẽ tắc xe."
+        }
+      ]
+    },
+    {
+      "t": "提前 (sớm hơn dự định / làm trước)",
+      "structure": "提前 (+ khoảng thời gian) + V",
+      "useVi": "Động từ chỉ việc đưa thời gian lên sớm hơn dự kiến hoặc thực hiện hành động trước.",
+      "timeLabel": "03:15",
+      "examples": [
+        {
+          "zh": "你和女儿还是提前一点儿出发吧。",
+          "p": "Nǐ hé nǚ'ér háishi tíqián yìdiǎnr chūfā ba.",
+          "en": "You and our daughter had better leave a little earlier.",
+          "vi": "Anh và con gái vẫn nên xuất phát sớm hơn một chút đi."
+        },
+        {
+          "zh": "如果有变化，请提前告诉我。",
+          "p": "Rúguǒ yǒu biànhuà, qǐng tíqián gàosu wǒ.",
+          "en": "If there are any changes, please tell me in advance.",
+          "vi": "Nếu có thay đổi, xin hãy báo trước cho tôi."
+        }
+      ]
+    },
+    {
+      "t": "按照 (dựa theo / căn cứ vào)",
+      "structure": "按照 + Tiêu chuẩn/Yêu cầu/Quy định + V",
+      "useVi": "Giới từ biểu thị hành động tuân theo một quy định, yêu cầu, kế hoạch hoặc chỉ dẫn nào đó.",
+      "timeLabel": "05:39",
+      "examples": [
+        {
+          "zh": "按照广播的提醒到车门旁边等着下车。",
+          "p": "Ànzhào guǎngbō de tíxǐng dào chēmén pángbiān děngzhe xiàchē.",
+          "en": "Wait beside the door to get off according to the broadcast reminder.",
+          "vi": "Làm theo lời nhắc trên loa ra cạnh cửa xe đợi xuống xe."
+        },
+        {
+          "zh": "你为什么没按照经理的要求做？",
+          "p": "Nǐ wèishénme méi ànzhào jīnglǐ de yāoqiú zuò?",
+          "en": "Why didn't you do it according to the manager's requirements?",
+          "vi": "Tại sao bạn không làm theo yêu cầu của giám đốc?"
+        }
+      ]
+    },
+    {
+      "t": "确实 (quả thực) & 顺便 (tiện thể)",
+      "structure": "S + 确实 + Adj/V | S + 顺便 + V",
+      "useVi": "确实 xác nhận sự thật đúng như vậy ('quả thực, đúng là'); 顺便 chỉ việc làm thêm một việc khác nhân tiện khi đang làm việc chính ('tiện thể').",
+      "timeLabel": "09:23",
+      "examples": [
+        {
+          "zh": "坐久了确实有些难受。",
+          "p": "Zuò jiǔ le quèshí yǒuxiē nánshòu.",
+          "en": "Sitting for a long time is indeed somewhat uncomfortable.",
+          "vi": "Ngồi lâu quả thực hơi khó chịu."
+        },
+        {
+          "zh": "这本杂志确实没意思。",
+          "p": "Zhè běn zázhì quèshí méiyìsi.",
+          "en": "This magazine is indeed boring.",
+          "vi": "Cuốn tạp chí này quả thực không thú vị."
+        },
+        {
+          "zh": "去走走的时候，我顺便买本杂志。",
+          "p": "Qù zǒuzou de shíhou, wǒ shùnbiàn mǎi běn zázhì.",
+          "en": "When we go for a walk, I'll buy a magazine on the way.",
+          "vi": "Lúc đi dạo, tôi tiện thể mua một cuốn tạp chí."
+        },
+        {
+          "zh": "顺便问一下，这个活动几点结束？",
+          "p": "Shùnbiàn wèn yíxià, zhège huódòng jǐ diǎn jiéshù?",
+          "en": "By the way, may I ask what time this event ends?",
+          "vi": "Tiện thể hỏi một chút, hoạt động này mấy giờ kết thúc?"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41005-66)",
+      "timeLabel": "03:48",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "首都体育馆今天晚上有活动，等活动结束的时候人肯定很多，你和女儿还是提前一点儿出发吧，我怕会堵车。",
+          "p": "Shǒudū tǐyùguǎn jīntiān wǎnshang yǒu huódòng, děng huódòng jiéshù de shíhou rén kěndìng hěn duō, nǐ hé nǚ'ér háishi tíqián yìdiǎnr chūfā ba, wǒ pà huì dǔchē.",
+          "vi": "Nhà thi đấu Thủ Đô tối nay có hoạt động, đợi lúc hoạt động kết thúc người chắc chắn rất đông, anh và con gái vẫn nên xuất phát sớm hơn một chút đi, em sợ sẽ tắc đường."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41003-42,43)",
+      "timeLabel": "06:28",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "在乘坐地铁和公共汽车等交通工具时，经常可以听到这样的广播：“下一站就要到了，请下车的乘客提前做好准备。”按照广播的提醒到车门旁边等着下车，既方便了自己，也方便了他人。",
+          "p": "Zài chéngzuò dìtiě hé gōnggòng qìchē děng jiāotōng gōngjù shí, jīngcháng kěyǐ tīngdào zhèyàng de guǎngbō: “Xià yí zhàn jiùyào dàole, qǐng xiàchē de chéngkè tíqián zuòhǎo zhǔnbèi.” Ànzhào guǎngbō de tíxǐng dào chēmén pángbiān děngzhe xiàchē, jì fāngbiànle zìjǐ, yě fāngbiànle tārén.",
+          "vi": "Khi đi các phương tiện giao thông như tàu điện ngầm và xe buýt, thường nghe thấy thông báo loa như sau: 'Sắp tới trạm kế tiếp, xin mời hành khách xuống xe chuẩn bị trước.' Làm theo lời nhắc của loa ra cạnh cửa xe đợi xuống, vừa tiện cho bản thân vừa tiện cho người khác."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening · H41005-32)",
+      "timeLabel": "09:55",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "工作半天了，起来活动活动。",
+          "p": "Gōngzuò bàntiān le, qǐlái huódòng huódòng.",
+          "vi": "Làm việc cả buổi rồi, đứng dậy vận động chút đi."
+        },
+        {
+          "speaker": "男",
+          "zh": "好，坐久了确实有些难受。",
+          "p": "Hǎo, zuò jiǔ le quèshí yǒuxiē nánshòu.",
+          "vi": "Được, ngồi lâu quả thực hơi khó chịu."
+        },
+        {
+          "speaker": "女",
+          "zh": "今天天气不错，外面很凉快，我们去楼下走走？",
+          "p": "Jīntiān tiānqì búcuò, wàimiàn hěn liángkuai, wǒmen qù lóuxià zǒuzou?",
+          "vi": "Hôm nay thời tiết khá đẹp, bên ngoài rất mát mẻ, chúng ta xuống dưới lầu đi dạo nhé?"
+        },
+        {
+          "speaker": "男",
+          "zh": "行，我顺便买本杂志。",
+          "p": "Xíng, wǒ shùnbiàn mǎi běn zázhì.",
+          "vi": "Được, tôi tiện thể mua một cuốn tạp chí."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Tổng quan khóa HSK 4 (slide 00:19): Phần I gồm 6 tuần (600 từ vựng mới & điểm ngữ pháp mới); Phần II gồm 4 tuần chiến lược làm bài thi HSK 4.",
+    "Câu hỏi Đọc hiểu 2 (08:04): 广播提醒乘客什么？→ 提前做好准备 (Chuẩn bị trước khi xuống xe).",
+    "Câu hỏi Nghe hiểu (09:55): 今天天气怎么样？→ B. 很凉快 (Rất mát mẻ)."
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 2,
+  "moduleTitle": "汉语知识与技能·二 语法词汇篇（一）",
+  "itemId": "a0Fh3",
+  "lessonTitle": "第8课 语法词汇（三）(Giới từ HSK 5: 朝, 趁, 于, 至于)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/a0Fh3/zhi-shi-yu-ji-neng-di-8ke",
+  "durationSec": 626,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "朝", "p": "cháo", "mEn": "prep. towards; facing", "mVi": "hướng về, về phía; đối với" },
+    { "w": "打招呼", "p": "dǎ zhāohu", "mEn": "v. to greet; to say hello", "mVi": "chào hỏi" },
+    { "w": "趁", "p": "chèn", "mEn": "prep. while; taking advantage of (time/opportunity)", "mVi": "nhân lúc, tranh thủ lúc" },
+    { "w": "于", "p": "yú", "mEn": "prep. at; in; on; to (formal)", "mVi": "vào lúc, tại, đối với (giới từ văn viết)" },
+    { "w": "成立", "p": "chénglì", "mEn": "v. to establish; to found", "mVi": "thành lập" },
+    { "w": "讲座", "p": "jiǎngzuò", "mEn": "n. lecture; seminar", "mVi": "buổi diễn thuyết, tọa đàm" },
+    { "w": "位于", "p": "wèiyú", "mEn": "v. to be located in/at", "mVi": "nằm ở, tọa lạc tại" },
+    { "w": "接近", "p": "jiējìn", "mEn": "v./adj. to be close to; near", "mVi": "gần đạt tới, tiếp cận" },
+    { "w": "理论", "p": "lǐlùn", "mEn": "n. theory", "mVi": "lý luận, lý thuyết" },
+    { "w": "实践", "p": "shíjiàn", "mEn": "n./v. practice; to put into practice", "mVi": "thực tiễn, thực hành" },
+    { "w": "至于", "p": "zhìyú", "mEn": "prep. as for; as to", "mVi": "còn về, về phần" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Giới từ 朝 — 2 cách dùng (Phương hướng & Đối tượng hành động)",
+      "structure": "① 朝 + Phương hướng + V (朝北走 / 朝海边走去) | ② 朝 + Đối tượng người + V (朝妈妈笑了笑 / 朝老师打招呼)",
+      "useVi": "朝 có hai chức năng chính: (1) dẫn ra phương hướng di chuyển của động tác (hướng về phía bắc/bờ biển); (2) dẫn ra đối tượng tiếp nhận hành động (cười với mẹ, chào thầy giáo).",
+      "timeLabel": "02:11",
+      "examples": [
+        {
+          "zh": "一直朝北走500米，图书馆就在你的右手边。",
+          "p": "Yìzhí cháo běi zǒu wǔbǎi mǐ, túshūguǎn jiù zài nǐ de yòushǒubiān.",
+          "en": "Walk straight north for 500 meters, and the library will be on your right.",
+          "vi": "Đi thẳng về hướng bắc 500 mét, thư viện nằm ngay bên tay phải bạn."
+        },
+        {
+          "zh": "我朝海边走去。",
+          "p": "Wǒ cháo hǎibiān zǒu qù.",
+          "en": "I walked toward the seaside.",
+          "vi": "Tôi đi về phía bờ biển."
+        },
+        {
+          "zh": "孩子朝妈妈笑了笑。",
+          "p": "Háizi cháo māma xiàole xiào.",
+          "en": "The child smiled at Mom.",
+          "vi": "Đứa trẻ mỉm cười với mẹ."
+        },
+        {
+          "zh": "学生远远地朝老师打招呼。",
+          "p": "Xuéshēng yuǎnyuǎn de cháo lǎoshī dǎ zhāohu.",
+          "en": "The students greeted the teacher from afar.",
+          "vi": "Học sinh chào thầy giáo từ đằng xa."
+        }
+      ]
+    },
+    {
+      "t": "Giới từ 趁 (nhân lúc, tranh thủ thời điểm/cơ hội tốt)",
+      "structure": "趁 + Cơ hội / Thời điểm / Trạng thái + Động từ",
+      "useVi": "Slide nhấn mạnh khung 「趁 + 机会 + 动词」: tận dụng một thời điểm hoặc điều kiện thuận lợi để làm việc gì đó trước khi cơ hội qua đi.",
+      "timeLabel": "04:04",
+      "examples": [
+        {
+          "zh": "饺子最好趁热吃。",
+          "p": "Jiǎozi zuìhǎo chèn rè chī.",
+          "en": "Dumplings are best eaten while hot.",
+          "vi": "Sủi cảo tốt nhất nên ăn lúc còn nóng."
+        },
+        {
+          "zh": "我打算趁暑假去南方旅行。",
+          "p": "Wǒ dǎsuàn chèn shǔjià qù nánfāng lǚxíng.",
+          "en": "I plan to take advantage of summer vacation to travel to the south.",
+          "vi": "Tôi định tranh thủ kỳ nghỉ hè đi du lịch phương Nam."
+        }
+      ]
+    },
+    {
+      "t": "Giới từ văn viết 于 — 3 cách dùng (Thời gian, Địa điểm, Đối tượng/Phương diện)",
+      "structure": "① V于 + Thời gian (成立于1898年) / 于 + Thời gian + V | ② V于 + Địa điểm (位于 / 出生于) | ③ V于 + Đối tượng/Phương diện (接近于 / 用于)",
+      "useVi": "Giới từ văn viết trang trọng, tương đương 在/到 trong khẩu ngữ: (1) dẫn thời gian (成立于…, 于今晚7点开始); (2) dẫn địa điểm (位于…, 出生于…); (3) dẫn đối tượng hoặc phương diện (接近于HSK5级, 把理论用于实践).",
+      "timeLabel": "06:28",
+      "examples": [
+        {
+          "zh": "北京大学成立于1898年。",
+          "p": "Běijīng Dàxué chénglì yú 1898 nián.",
+          "en": "Peking University was founded in 1898.",
+          "vi": "Đại học Bắc Kinh thành lập vào năm 1898."
+        },
+        {
+          "zh": "讲座于今晚7点准时开始。",
+          "p": "Jiǎngzuò yú jīnwǎn qī diǎn zhǔnshí kāishǐ.",
+          "en": "The lecture will start on time at 7 PM tonight.",
+          "vi": "Buổi tọa đàm sẽ bắt đầu đúng 7 giờ tối nay."
+        },
+        {
+          "zh": "北京位于中国的东部。",
+          "p": "Běijīng wèiyú Zhōngguó de dōngbù.",
+          "en": "Beijing is located in the eastern part of China.",
+          "vi": "Bắc Kinh nằm ở phía đông Trung Quốc."
+        },
+        {
+          "zh": "他出生于上海。",
+          "p": "Tā chūshēng yú Shànghǎi.",
+          "en": "He was born in Shanghai.",
+          "vi": "Anh ấy sinh ra tại Thượng Hải."
+        },
+        {
+          "zh": "他的汉语水平接近于HSK5级。",
+          "p": "Tā de Hànyǔ shuǐpíng jiējìn yú HSK wǔ jí.",
+          "en": "His Chinese proficiency is close to HSK Level 5.",
+          "vi": "Trình độ tiếng Hán của anh ấy gần đạt tới HSK 5."
+        },
+        {
+          "zh": "要学会把理论用于实践。",
+          "p": "Yào xuéhuì bǎ lǐlùn yòngyú shíjiàn.",
+          "en": "You must learn to apply theory to practice.",
+          "vi": "Phải học cách áp dụng lý thuyết vào thực tiễn."
+        }
+      ]
+    },
+    {
+      "t": "Giới từ 至于 (còn về… — chuyển sang một khía cạnh liên quan nhưng khác biệt/chưa rõ)",
+      "structure": "Vế 1 (thông tin đã xác định)，至于 + Khía cạnh liên quan + Vế 2 (khác biệt / chưa biết)",
+      "useVi": "Dùng ở đầu vế câu thứ hai để dẫn ra một khía cạnh cụ thể có liên quan đến chủ đề vế trước, nhưng tình trạng lại khác hoặc chưa xác định (thường đi với 还没决定, 不清楚).",
+      "timeLabel": "08:20",
+      "examples": [
+        {
+          "zh": "我们要去南方旅行，至于什么时候去还没决定。",
+          "p": "Wǒmen yào qù nánfāng lǚxíng, zhìyú shénme shíhou qù hái méi juédìng.",
+          "en": "We are going to travel to the south; as for when to go, we haven't decided yet.",
+          "vi": "Chúng tôi sẽ đi du lịch phương Nam, còn về việc khi nào đi thì vẫn chưa quyết định."
+        },
+        {
+          "zh": "听说他搬家了，至于搬到哪儿了我就不清楚了。",
+          "p": "Tīngshuō tā bānjiā le, zhìyú bāndào nǎr le wǒ jiù bù qīngchu le.",
+          "en": "I heard he moved; as for where he moved to, I have no idea.",
+          "vi": "Nghe nói anh ấy chuyển nhà rồi, còn chuyển đi đâu thì tôi không rõ."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Tổng kết Bài 8 (09:23): 4 giới từ trọng điểm HSK 5 — 朝 (2 nghĩa), 趁 (趁+机会+动词), 于 (3 nghĩa: thời gian/địa điểm/đối tượng), 至于.",
+    "Cặp chuyển đổi văn viết ↔ khẩu ngữ: 位于中国东部 ≈ 在中国东部; 出生于上海 ≈ 在上海出生."
+  ]
+}

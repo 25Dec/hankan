@@ -1,0 +1,52 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 7,
+  "moduleTitle": "汉语知识与技能  七  阅读理解篇（二）",
+  "itemId": "HSwfT",
+  "lessonTitle": "第35课 商务活动 (Đọc hiểu P4: Dịch vụ 'khám sức khỏe tài chính' 理财体检 & Bẫy thời điểm 前 vs 后)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/HSwfT/zhi-shi-yu-ji-neng-di-35ke",
+  "durationSec": 728,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "精英", "p": "jīngyīng", "mEn": "n. elite; cream of the crop (白领精英)", "mVi": "tinh anh, giới ưu tú" },
+    { "w": "财务", "p": "cáiwù", "mEn": "n. financial affairs; finance (家庭/公司财务)", "mVi": "tài chính, tài vụ" },
+    { "w": "隐患", "p": "yǐnhuàn", "mEn": "n. hidden trouble; latent danger (财务隐患)", "mVi": "mối họa tiềm ẩn" },
+    { "w": "理财", "p": "lǐcái", "mEn": "v./n. financial management; manage money", "mVi": "quản lý tài chính cá nhân" },
+    { "w": "体检", "p": "tǐjiǎn", "mEn": "n./v. physical check-up / diagnostic health check", "mVi": "kiểm tra sức khỏe (ẩn dụ: 理财体检)" },
+    { "w": "客户", "p": "kèhù", "mEn": "n. client; customer", "mVi": "khách hàng" },
+    { "w": "需求", "p": "xūqiú", "mEn": "n. demand; requirement (满足客户需求)", "mVi": "nhu cầu" },
+    { "w": "套餐", "p": "tàocān", "mEn": "n. set meal; package; service bundle", "mVi": "gói dịch vụ / suất ăn combo" },
+    { "w": "贵宾", "p": "guìbīn", "mEn": "n. distinguished guest; VIP", "mVi": "khách VIP, quý khách" },
+    { "w": "指标", "p": "zhǐbiāo", "mEn": "n. indicator; metric; standard (理财指标)", "mVi": "chỉ số, chỉ tiêu" },
+    { "w": "细致", "p": "xìzhì", "mEn": "adj./adv. careful; meticulous; detailed", "mVi": "tỉ mỉ, chi tiết" },
+    { "w": "额", "p": "é", "mEn": "n. specified amount / sum (大额支出 / 金额 / 营业额)", "mVi": "hạn mức, khoản tiền (chi tiêu/thu nhập lớn)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Bài đọc Kinh doanh – Tài chính HSK 6: Phân hạng gói dịch vụ (标准/精英/贵宾) & Bẫy thời điểm '出现变化时' vs '大额支出前'",
+      "structure": "针对不同的客户需求推出三种…套餐，分别为A、B、C | 专家建议：① 定期诊断 (一般3至6个月一次 → Q2-C) · ② 另外，当出现重大变化时（买房买车等大额支出/奖金大额收入）重新体检",
+      "useVi": "Bài đọc thương mại HSK 6 ít từ chuyên ngành lạ nhưng đòi hỏi đọc kỹ chi tiết điều kiện và thời điểm: ① nhận diện ngay phân tầng dịch vụ thương mại (标准 tiêu chuẩn → 精英 cao cấp → 贵宾 VIP → Q1 chọn D 包含多种体检套餐); ② tránh bẫy thời gian ở Q2: bài ghi khi phát sinh biến động/chi lớn thì kiểm tra lại (sau khi biến động), nên loại D ('在大额支出前咨询专家') và chọn C ('定期进行财务诊断' = 3至6个月一次).",
+      "timeLabel": "09:18",
+      "examples": [
+        {
+          "zh": "目前网上的“理财体检服务”针对不同的客户需求推出三种理财体检套餐，分别为标准理财体检套餐、精英理财体检套餐、贵宾理财体检套餐。→ Q1: D 包含多种体检套餐",
+          "p": "Zhēnduì bùtóng de kèhù xūqiú tuīchū sān zhǒng lǐcái tǐjiǎn tàocān... → Q1: D.",
+          "en": "Offers three tiered financial-checkup packages (Standard, Elite, VIP) tailored to client needs → Q1-D.",
+          "vi": "Ra mắt 3 gói kiểm tra tài chính theo nhu cầu khách hàng (Tiêu chuẩn, Tinh anh, VIP) → Q1 chọn D."
+        },
+        {
+          "zh": "专家建议一般3至6个月需要对自己的家庭财务进行一次诊断。另外，当家庭财务出现重大变化时，比如买房、买车等大额支出或奖金收入……这时也需要重新进行一次理财体检。→ Q2: C 定期进行财务诊断",
+          "p": "Zhuānjiā jiànyì yībān sān zhì liù gè yuè xūyào... jìnxíng yī cì zhěnduàn. → Q2: C.",
+          "en": "Experts recommend a checkup every 3–6 months (Q2-C); eliminates trap D ('before' large spending).",
+          "vi": "Chuyên gia khuyên chẩn đoán định kỳ 3–6 tháng/lần (Q2 chọn C; loại bẫy D 'trước khi chi lớn')."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "6 mảng chủ đề Thương mại HSK 6 (slide 01:29): ① 投资理财 · ② 公司管理 · ③ 工作人事 · ④ 商务安排 · ⑤ 经营营销 · ⑥ 商务礼仪.",
+    "Chủ đề mở rộng hay thi (slide 10:54): 怎样学会投资理财 · 优秀员工和优秀团队的关系 · 超市商品摆放方法 · 经营中的危机是灾难也是机会."
+  ]
+}

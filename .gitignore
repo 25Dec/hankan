@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+data/raw/*
+!data/raw/coursera/
+data/raw/coursera/*
+!data/raw/coursera/slide-knowledge/
+public/data/hanzii-premium
+*.har
+.DS_Store

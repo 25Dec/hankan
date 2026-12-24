@@ -1,0 +1,42 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 4,
+  "moduleTitle": "汉语知识与技能  四 写作篇（一）",
+  "itemId": "SP6zx",
+  "lessonTitle": "第18课 文章的连贯性和逻辑性 (Tính mạch lạc 连贯性 & 3 tầng Logic 逻辑性 trong bài tóm tắt 400 chữ)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/SP6zx/zhi-shi-yu-ji-neng-di-18ke",
+  "durationSec": 617,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "连贯性", "p": "liánguànxìng", "mEn": "n. coherence; continuity", "mVi": "tính mạch lạc, liền mạch" },
+    { "w": "逻辑性", "p": "luójixìng", "mEn": "n. logicality; logical coherence", "mVi": "tính logic" },
+    { "w": "有机", "p": "yǒujī", "mEn": "adj. organic; integrally linked (有机整体)", "mVi": "hữu cơ, gắn kết chặt chẽ không tách rời" },
+    { "w": "衔接", "p": "xiánjiē", "mEn": "v. to connect; to link up smoothly", "mVi": "nối tiếp, liên kết mượt mà" },
+    { "w": "优劣", "p": "yōuliè", "mEn": "n. merits and demerits; quality (good or bad)", "mVi": "hay dở, ưu khuyết điểm" },
+    { "w": "含糊其辞", "p": "hánhu qící", "mEn": "idiom. speak evasively / vaguely", "mVi": "nói năng mập mờ, lấp lửng" },
+    { "w": "复句", "p": "fùjù", "mEn": "n. compound / complex sentence (2+ clauses)", "mVi": "câu phức (dùng liên từ quan hệ)" },
+    { "w": "侧重", "p": "cèzhòng", "mEn": "v. to lay emphasis on; to focus on", "mVi": "thiên về, chú trọng vào" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "2 tiêu chuẩn chấm điểm cốt lõi Q101: Tính mạch lạc (连贯性) & 3 tầng Logic (逻辑性)",
+      "structure": "连贯性 (3 điều kiện): ① 统一的话题 · ② 合理的顺序 · ③ 前后的呼应 (tạo 有机整体) | 逻辑性 (3 tầng nghĩa): ① 思维规律 (nhất quán khái niệm, không tự mâu thuẫn) · ② 客观规律 (thời gian/phương hướng/tuổi tác/nhân quả tự nhiên) · ③ 正确使用复句 (因为…所以 / 不仅…而且 / 虽然…但是 / 与其…不如)",
+      "useVi": "Văn tự sự (记叙文) cũng đòi hỏi logic chặt chẽ không kém nghị luận. Phân biệt trọng tâm: '连贯性' nghiêng về bố cục cấu trúc và dòng chảy ngôn ngữ (thông suốt, đầu cuối hô ứng); '逻辑性' nghiêng về hàm ý nội tại và quan hệ nhân quả giữa các câu/đoạn (không mâu thuẫn tình tiết, thời gian, tuổi tác, và dùng chuẩn liên từ câu phức).",
+      "timeLabel": "06:30",
+      "examples": [
+        {
+          "zh": "【自查记叙文逻辑三问】① 主题和内容是不是前后统一？② 情节和人物等各有没有互相矛盾？③ 有没有违反大自然和人类社会中客观存在的规律（时间、方位、年龄等）？",
+          "p": "① Zhǔtí hé nèiróng shìbushì qiánhòu tǒngyī? ② Qíngjié hé rénwù yǒu méiyǒu hùxiāng máodùn? ③ Yǒu méiyǒu wéifǎn kèguān guīlǜ?",
+          "en": "3-point logic self-check: consistent theme, no character/plot contradictions, respects objective laws (time/place/age).",
+          "vi": "3 câu tự kiểm tra logic văn tự sự: ① Chủ đề – nội dung có thống nhất trước sau? ② Tình tiết – nhân vật có tự mâu thuẫn? ③ Có trái quy luật khách quan (thời gian, vị trí, tuổi tác)?"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Mối quan hệ hai chiều (slide 08:29–08:53): 连贯性侧重文章的结构安排和语言表达; 逻辑性侧重文章内在含义、各段及语句间关系 — hai yếu tố bổ trợ lẫn nhau (互相促进).",
+    "Liên từ câu phức hay dùng để tăng logic trong Q101: 因为…所以 (nhân quả), 不仅…而且 (tăng tiến), 虽然…但是 (chuyển ngoặt), 与其…不如 (lựa chọn)."
+  ]
+}

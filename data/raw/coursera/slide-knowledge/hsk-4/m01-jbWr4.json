@@ -1,0 +1,172 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 1,
+  "moduleTitle": "第1周 交通出行  (Week1 transportation)",
+  "itemId": "jbWr4",
+  "lessonTitle": "第4课 去丽江旅游 (Lesson 4 Travel to Lijiang)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/jbWr4/qu-li-jiang-lu-you-qu-lijiang-luyou",
+  "durationSec": 628,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "允许", "p": "yǔnxǔ", "mEn": "v. to allow; permit", "mVi": "cho phép" },
+    { "w": "无论", "p": "wúlùn", "mEn": "conj. whether; no matter what", "mVi": "bất luận, dù cho" },
+    { "w": "危险", "p": "wēixiǎn", "mEn": "adj. dangerous", "mVi": "nguy hiểm" },
+    { "w": "情况", "p": "qíngkuàng", "mEn": "n. situation; condition", "mVi": "tình hình, hoàn cảnh" },
+    { "w": "稍微", "p": "shāowēi", "mEn": "adv. slightly; a little", "mVi": "hơi, một chút" },
+    { "w": "方面", "p": "fāngmiàn", "mEn": "n. aspect; side", "mVi": "phương diện, mặt" },
+    { "w": "左右", "p": "zuǒyòu", "mEn": "n. about; or so", "mVi": "khoảng, tầm" },
+    { "w": "云", "p": "yún", "mEn": "n. cloud", "mVi": "mây" },
+    { "w": "照", "p": "zhào", "mEn": "v. to photograph; take a photo", "mVi": "chụp (ảnh)" },
+    { "w": "质量", "p": "zhìliàng", "mEn": "n. quality", "mVi": "chất lượng" },
+    { "w": "剩", "p": "shèng", "mEn": "v. be left over; remain", "mVi": "còn lại, thừa lại" },
+    { "w": "加油站", "p": "jiāyóuzhàn", "mEn": "n. gas station", "mVi": "trạm xăng" },
+    { "w": "大概", "p": "dàgài", "mEn": "adv. probably; roughly", "mVi": "đại khái, khoảng" },
+    { "w": "来不及", "p": "láibují", "mEn": "v. there's not enough time", "mVi": "không kịp" },
+    { "w": "航班", "p": "hángbān", "mEn": "n. flight", "mVi": "chuyến bay" },
+    { "w": "来得及", "p": "láidejí", "mEn": "v. there is still time", "mVi": "còn kịp" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "无论 (A还是B)，都…… (bất luận… đều…)",
+      "structure": "无论 + (A还是B / đại từ nghi vấn)，S + 都/也 + V/Adj",
+      "useVi": "Cấu trúc điều kiện vô điều kiện: dù trong hoàn cảnh hay lựa chọn nào thì kết quả phía sau cũng không đổi.",
+      "timeLabel": "01:24",
+      "examples": [
+        {
+          "zh": "无论对自己还是对其他人，这样做都是极其危险的。",
+          "p": "Wúlùn duì zìjǐ háishì duì qítā rén, zhèyàng zuò dōu shì jíqí wēixiǎn de.",
+          "en": "It is extremely dangerous doing like this for both the drivers and others.",
+          "vi": "Bất luận đối với bản thân hay người khác, làm như vậy đều vô cùng nguy hiểm."
+        },
+        {
+          "zh": "无论他同意还是不同意，我都要去。",
+          "p": "Wúlùn tā tóngyì háishì bù tóngyì, wǒ dōu yào qù.",
+          "en": "Whether he agrees or not, I'll go.",
+          "vi": "Dù anh ấy đồng ý hay không đồng ý, tôi đều sẽ đi."
+        }
+      ]
+    },
+    {
+      "t": "方面 (về mặt / phương diện)",
+      "structure": "(在 +) Danh từ + 方面，……",
+      "useVi": "Danh từ chỉ một khía cạnh cụ thể của sự vật/vấn đề để chuyển chủ đề hoặc phân tích từng mặt.",
+      "timeLabel": "03:15",
+      "examples": [
+        {
+          "zh": "天气方面，这个时候比较冷。",
+          "p": "Tiānqì fāngmiàn, zhège shíhou bǐjiào lěng.",
+          "en": "As to the weather, this time is relatively colder.",
+          "vi": "Về mặt thời tiết, lúc này khá lạnh."
+        },
+        {
+          "zh": "买房子以前，价格、交通、环境等方面都要好好考虑。",
+          "p": "Mǎi fángzi yǐqián, jiàgé, jiāotōng, huánjìng děng fāngmiàn dōu yào hǎohao kǎolǜ.",
+          "en": "Before buying a house, price, transportation, environment and other aspects should be considered well.",
+          "vi": "Trước khi mua nhà, các phương diện như giá cả, giao thông, môi trường đều cần cân nhắc kỹ."
+        }
+      ]
+    },
+    {
+      "t": "Số từ + 左右 (khoảng / tầm)",
+      "structure": "Số lượng/Thời gian/Tuổi tác + 左右",
+      "useVi": "Đặt sau cụm số lượng hoặc mốc thời gian để biểu thị số ước lượng ('khoảng, tầm').",
+      "timeLabel": "03:47",
+      "examples": [
+        {
+          "zh": "我姐姐打算30岁左右结婚。",
+          "p": "Wǒ jiějie dǎsuàn 30 suì zuǒyòu jiéhūn.",
+          "en": "My elder sister plans to get married at about 30 years old.",
+          "vi": "Chị gái tôi dự định kết hôn vào khoảng năm 30 tuổi."
+        },
+        {
+          "zh": "……气温在-5℃到18℃左右。",
+          "p": "...Qìwēn zài língxià 5 dù dào 18 dù zuǒyòu.",
+          "en": "...with temperature from -5°C to around 18°C.",
+          "vi": "...nhiệt độ trong khoảng từ -5°C đến 18°C."
+        }
+      ]
+    },
+    {
+      "t": "来不及 (không kịp) & 来得及 (còn kịp)",
+      "structure": "(S +) 来得及 / 来不及 (+ V)",
+      "useVi": "Cặp động từ biểu thị thời gian còn đủ (来得及) hay không còn đủ (来不及) để làm việc gì.",
+      "timeLabel": "08:19",
+      "examples": [
+        {
+          "zh": "刚才我还有点儿担心来不及呢。",
+          "p": "Gāngcái wǒ hái yǒudiǎnr dānxīn láibují ne.",
+          "en": "Just now I was a little worried that it was too late.",
+          "vi": "Vừa nãy tôi còn hơi lo sẽ không kịp đấy."
+        },
+        {
+          "zh": "航班是十点的，来得及。",
+          "p": "Hángbān shì shí diǎn de, láidejí.",
+          "en": "The flight will take off at ten. We can make it.",
+          "vi": "Chuyến bay lúc 10 giờ, vẫn còn kịp."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41002-66)",
+      "timeLabel": "01:56",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "司机喝酒后不允许开车。因为无论对自己还是对其他人，这样做都是极其危险的。",
+          "p": "Sījī hējiǔ hòu bù yǔnxǔ kāichē. Yīnwèi wúlùn duì zìjǐ háishì duì qítā rén, zhèyàng zuò dōu shì jíqí wēixiǎn de.",
+          "vi": "Tài xế sau khi uống rượu không được phép lái xe. Bởi vì bất luận đối với bản thân hay người khác, làm như vậy đều vô cùng nguy hiểm."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41005-84-85)",
+      "timeLabel": "04:04",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "很多人问哪个季节去丽江旅游比较好，总的来说，丽江一年四季人都不少，情况稍微好一点儿的时候是每年12月到第二年3月。这段时间来丽江的话，无论交通还是吃、住都是最便宜的。天气方面，这个时候比较冷，气温在-5℃到18℃左右，早晚温差比较大。风景的话，主要是雪景，白天都是蓝天白云，照出的照片质量会非常高。",
+          "p": "Hěn duō rén wèn nǎge jìjié qù Lìjiāng lǚyóu bǐjiào hǎo, zǒngde láishuō, Lìjiāng yìnián sìjì rén dōu bù shǎo, qíngkuàng shāowēi hǎo yìdiǎnr de shíhou shì měinián 12 yuè dào dì-èr nián 3 yuè. Zhè duàn shíjiān lái Lìjiāng dehuà, wúlùn jiāotōng háishì chī, zhù dōu shì zuì piányi de. Tiānqì fāngmiàn, zhège shíhou bǐjiào lěng, qìwēn zài língxià 5 dù dào 18 dù zuǒyòu, zǎowǎn wēnchā bǐjiào dà. Fēngjǐng dehuà, zhǔyào shì xuějǐng, báitiān dōu shì lántiān báiyún, zhàochū de zhàopiàn zhìliàng huì fēicháng gāo.",
+          "vi": "Nhiều người hỏi đi du lịch Lệ Giang vào mùa nào tốt hơn; nói chung cả bốn mùa ở Lệ Giang đều không ít người, thời điểm tình hình đỡ đông hơn một chút là từ tháng 12 hằng năm đến tháng 3 năm sau. Đến Lệ Giang vào khoảng thời gian này thì bất luận đi lại hay ăn, ở đều rẻ nhất. Về mặt thời tiết, lúc này khá lạnh, nhiệt độ khoảng -5°C đến 18°C, chênh lệch nhiệt độ sáng tối khá lớn. Về phong cảnh chủ yếu là cảnh tuyết, ban ngày trời xanh mây trắng, chất lượng ảnh chụp ra sẽ rất cao."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening · H41002-35)",
+      "timeLabel": "08:36",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "油箱里剩的油不多了，看看哪儿有加油站。",
+          "p": "Yóuxiāng li shèng de yóu bù duō le, kànkan nǎr yǒu jiāyóuzhàn.",
+          "vi": "Xăng còn lại trong bình không nhiều nữa, xem đâu có trạm xăng đi."
+        },
+        {
+          "speaker": "女",
+          "zh": "前面就有一个，大概有四五公里远。",
+          "p": "Qiánmiàn jiù yǒu yí gè, dàgài yǒu sìwǔ gōnglǐ yuǎn.",
+          "vi": "Phía trước có ngay một cái, cách khoảng 4–5 km."
+        },
+        {
+          "speaker": "男",
+          "zh": "好，那我就放心了，刚才我还有点儿担心来不及呢。",
+          "p": "Hǎo, nà wǒ jiù fàngxīn le, gāngcái wǒ hái yǒudiǎnr dānxīn láibují ne.",
+          "vi": "Tốt rồi, vậy anh yên tâm rồi, vừa nãy anh còn hơi lo không kịp nữa."
+        },
+        {
+          "speaker": "女",
+          "zh": "航班是十点的，来得及。",
+          "p": "Hángbān shì shí diǎn de, láidejí.",
+          "vi": "Chuyến bay lúc 10 giờ, vẫn còn kịp mà."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (02:43): 根据这段话，司机：→ D. 酒后不能开车 (Không được lái xe sau khi uống rượu).",
+    "Câu hỏi Đọc hiểu 2 (06:43): 为什么每年12月到第二年3月去丽江旅游比较好？→ 交通和吃住最便宜，且白天蓝天白云雪景美、拍照质量高.",
+    "Câu hỏi Nghe hiểu (09:23): 男的刚才担心什么？→ A. 迟到 (chídào — bị trễ giờ)."
+  ]
+}

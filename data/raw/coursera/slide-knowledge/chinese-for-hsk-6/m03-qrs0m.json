@@ -1,0 +1,47 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 3,
+  "moduleTitle": "汉语知识与技能三 阅读理解篇（一）",
+  "itemId": "qrs0m",
+  "lessonTitle": "第11课 历史故事 (Đọc hiểu P4: Truyện lịch sử '千里送鹅毛' & Kỹ thuật bỏ qua danh từ riêng)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/qrs0m/zhi-shi-yu-ji-neng-di-11ke",
+  "durationSec": 1050,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "使者", "p": "shǐzhě", "mEn": "n. envoy; emissary; messenger", "mVi": "sứ giả" },
+    { "w": "奇珍异宝", "p": "qízhēn yìbǎo", "mEn": "idiom. rare treasures and curios", "mVi": "kỳ trân dị bảo, báu vật quý hiếm" },
+    { "w": "贡物", "p": "gòngwù", "mEn": "n. tribute; offering to the emperor", "mVi": "cống vật" },
+    { "w": "罕见", "p": "hǎnjiàn", "mEn": "adj. rare; seldom seen", "mVi": "hiếm thấy, hiếm gặp" },
+    { "w": "三长两短", "p": "sāncháng liǎngduǎn", "mEn": "idiom. unexpected misfortune (esp. death)", "mVi": "bất trắc, mệnh hệ nào (万一有个三长两短)" },
+    { "w": "交待", "p": "jiāodài", "mEn": "v. to account for; to explain; to hand over", "mVi": "ăn nói/bàn giao lại (向国王交待)" },
+    { "w": "怠慢", "p": "dàimàn", "mEn": "v. to neglect; to slight; to treat coldly", "mVi": "lơ là, chậm trễ, tiếp đãi sơ sài" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Kỹ thuật đọc bài Truyện lịch sử HSK 6 (Đọc P3–4): Bỏ qua danh từ riêng & Trục triều đại",
+      "structure": "去除专名 (bỏ qua 朝代名/年号/国名/人名/帝王号: 唐朝贞观年间/西域回纥国/缅伯高/唐太宗) → Bắt khung sự kiện cốt lõi | Tốc độ đọc chuẩn HSK 6: ~160 chữ/phút | Cấu trúc: 故事开始 → 故事过程 → 结果与影响",
+      "useVi": "Bài đọc truyện lịch sử HSK 6 chỉ kiểm tra tiếng Hán chứ không thi kiến thức lịch sử. Khi gặp hàng loạt danh từ riêng cổ đại, khoanh/lướt bỏ chúng đi để đọc ngay mạch chính ('一个国家派使者带宝贝去拜见另一个国家，最珍贵的是白天鹅'). Chú ý cụm cố định '万一有个三长两短，可怎么向…交待呢？' biểu thị nỗi lo xảy ra bất trắc (→ đáp án B 担心天鹅出事).",
+      "timeLabel": "13:25",
+      "examples": [
+        {
+          "zh": "唐朝贞观年间，西域回纥国为了表示对大唐的友好，派使者缅伯高带了一批奇珍异宝去拜见唐太宗。在这批贡物中，最珍贵的要数一只罕见的鸟——白天鹅。",
+          "p": "Tángcháo Zhēnguān niánjiān... pài shǐzhě Miǎn Bógāo dàile yī pī qízhēn yìbǎo qù bàijiàn Táng Tàizōng...",
+          "en": "Even skipping every proper noun, the core meaning is clear: an envoy brings rare gifts—most preciously a white swan.",
+          "vi": "Dù bỏ qua toàn bộ danh từ riêng (唐朝贞观/西域回纥/缅伯高/唐太宗), ý cốt lõi vẫn rõ: một sứ giả mang cống vật quý nhất là con thiên nga trắng."
+        },
+        {
+          "zh": "缅伯高最担心的就是这只白天鹅，万一它有个三长两短，可怎么向国王交待呢？所以，一路上，他亲自给白天鹅喂水喂食，一刻也不敢怠慢。→ B 担心天鹅出事",
+          "p": "Wànyī tā yǒu gè sāncháng liǎngduǎn, kě zěnme xiàng guówáng jiāodài ne? → B Dānxīn tiān'é chūshì.",
+          "en": "Fearing any mishap ('三长两短') he couldn't answer for, he fed the swan himself → B.",
+          "vi": "Sợ thiên nga có mệnh hệ nào khó ăn nói với nhà vua nên dọc đường tự tay chăm sóc không dám lơ là → chọn B."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Trục triều đại Trung Quốc hay gặp trong bài đọc HSK 6: 夏·商·周 → 春秋·战国 (nhiều điển cố) → 秦·汉·三国 (nhiều truyện quân sự) → 魏晋南北朝 → 唐 (rất hay thi) → 宋·元·明·清.",
+    "Chủ đề mở rộng đề thi thật HSK 6 (slide 15:46): 曹冲称象 · 三国空城计 · 秦朝指鹿为马 · 宋朝大臣破除谣言."
+  ]
+}

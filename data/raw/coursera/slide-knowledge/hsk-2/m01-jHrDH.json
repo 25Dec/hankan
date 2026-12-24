@@ -1,0 +1,80 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Talk about your daily life 1",
+  "itemId": "jHrDH",
+  "lessonTitle": "Lesson 1 我姓王 Wǒ Xìnɡ Wánɡ",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/jHrDH/di-1ke",
+  "durationSec": 384,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "您", "p": "nín", "mEn": "you (polite singular)", "mVi": "ngài, ông, bà (kính ngữ của 你)" },
+    { "w": "对", "p": "duì", "mEn": "right; correct", "mVi": "đúng, phải" },
+    { "w": "姓", "p": "xìng", "mEn": "surname; to be surnamed", "mVi": "họ (danh từ / động từ)" },
+    { "w": "也", "p": "yě", "mEn": "as well; too", "mVi": "cũng" },
+    { "w": "丈夫", "p": "zhàngfu", "mEn": "husband", "mVi": "chồng" },
+    { "w": "妻子", "p": "qīzi", "mEn": "wife", "mVi": "vợ" },
+    { "w": "孩子", "p": "háizi", "mEn": "child", "mVi": "con cái, đứa trẻ" },
+    { "w": "王远", "p": "Wáng Yuǎn", "mEn": "Wang Yuan (proper noun)", "mVi": "Vương Viễn (tên riêng)" },
+    { "w": "李雪", "p": "Lǐ Xuě", "mEn": "Li Xue (proper noun)", "mVi": "Lý Tuyết (tên riêng)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu hỏi chính phản xác nhận:「是不是……？」(shìbushì)",
+      "structure": "Subj. + 是不是 (shìbushì) + Predicate?",
+      "useVi": "Dùng「是不是」để hỏi xác nhận điều người nói đã dự đoán (\"có phải là... không?\"), có thể đứng trước danh từ hoặc động từ.",
+      "examples": [
+        { "zh": "您是不是王老师？", "p": "Nín shìbushì Wáng lǎoshī?", "en": "Are you Teacher Wang?", "vi": "Ngài có phải là thầy/cô Vương không?" },
+        { "zh": "你是不是认识他？", "p": "Nǐ shìbushì rènshi tā?", "en": "Do you know him?", "vi": "Bạn có phải là quen anh ấy không?" },
+        { "zh": "你是不是喜欢喝茶？", "p": "Nǐ shìbushì xǐhuan hē chá?", "en": "Do you like drinking tea?", "vi": "Bạn có phải là thích uống trà không?" }
+      ],
+      "timeLabel": "04:03"
+    },
+    {
+      "t": "Phó từ「也」(yě — cũng)",
+      "structure": "Subj. + 也 (yě) + (不) + Verb / Adj.",
+      "useVi": "Phó từ「也」luôn đặt TRƯỚC động từ/tính từ (và trước phó từ phủ định「不」), tuyệt đối không đặt cuối câu.",
+      "examples": [
+        { "zh": "我是老师，他也是老师。", "p": "Wǒ shì lǎoshī, tā yě shì lǎoshī.", "en": "I am a teacher, and he is also a teacher.", "vi": "Tôi là giáo viên, anh ấy cũng là giáo viên." },
+        { "zh": "他姓王，我也姓王。", "p": "Tā xìng Wáng, wǒ yě xìng Wáng.", "en": "His surname is Wang, and my surname is also Wang.", "vi": "Anh ấy họ Vương, tôi cũng họ Vương." },
+        { "zh": "我不喜欢吃苹果，他也不喜欢。", "p": "Wǒ bù xǐhuan chī píngguǒ, tā yě bù xǐhuan.", "en": "I don't like eating apples, and he doesn't like them either.", "vi": "Tôi không thích ăn táo, anh ấy cũng không thích." }
+      ],
+      "timeLabel": "04:20"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Gặp gỡ lịch sự",
+      "timeLabel": "01:30",
+      "lines": [
+        { "speaker": "A", "zh": "您好！", "p": "Nín hǎo!", "en": "Hello! (polite)", "vi": "Xin chào ngài!" },
+        { "speaker": "B", "zh": "你好！", "p": "Nǐ hǎo!", "en": "Hello!", "vi": "Xin chào!" },
+        { "speaker": "A", "zh": "您是不是王老师？", "p": "Nín shìbushì Wáng lǎoshī?", "en": "Are you Teacher Wang?", "vi": "Ngài có phải là cô Vương không?" },
+        { "speaker": "B", "zh": "对，我是。", "p": "Duì, wǒ shì.", "en": "Yes, I am.", "vi": "Đúng, tôi là cô Vương." }
+      ]
+    },
+    {
+      "title": "Text (二) — Giới thiệu họ tên",
+      "timeLabel": "01:40",
+      "lines": [
+        { "speaker": "A", "zh": "你好！我姓王，我叫王远。", "p": "Nǐ hǎo! Wǒ xìng Wáng, wǒ jiào Wáng Yuǎn.", "en": "Hello! My surname is Wang, my name is Wang Yuan.", "vi": "Xin chào! Tôi họ Vương, tên là Vương Viễn." },
+        { "speaker": "B", "zh": "你好！我姓李，我叫李雪。", "p": "Nǐ hǎo! Wǒ xìng Lǐ, wǒ jiào Lǐ Xuě.", "en": "Hello! My surname is Li, my name is Li Xue.", "vi": "Xin chào! Tôi họ Lý, tên là Lý Tuyết." },
+        { "speaker": "A", "zh": "很高兴认识你。", "p": "Hěn gāoxìng rènshi nǐ.", "en": "Nice to meet you.", "vi": "Rất vui được làm quen với bạn." },
+        { "speaker": "B", "zh": "我也很高兴。", "p": "Wǒ yě hěn gāoxìng.", "en": "Nice to meet you too.", "vi": "Tôi cũng rất vui." }
+      ]
+    },
+    {
+      "title": "Text (三) — Giới thiệu gia đình",
+      "timeLabel": "01:56",
+      "lines": [
+        { "speaker": "Narrator", "zh": "这是我的妻子，这是我的女儿，这是她的丈夫。这是他们的孩子，我很爱他们。", "p": "Zhè shì wǒ de qīzi, zhè shì wǒ de nǚ'ér, zhè shì tā de zhàngfu. Zhè shì tāmen de háizi, wǒ hěn ài tāmen.", "en": "This is my wife, this is my daughter, this is her husband. These are their children, I love them very much.", "vi": "Đây là vợ tôi, đây là con gái tôi, đây là chồng con bé. Đây là các con của chúng, tôi rất yêu chúng." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Top 5 họ phổ biến nhất Trung Quốc trên slide (03:00): 李 (Lǐ), 王 (Wáng), 张 (Zhāng), 刘 (Liú), 陈 (Chén).",
+    "Exercise 1 (05:23): 1. 你是老师吗？→ a. 对 | 2. 你好，我姓王，你呢？→ c. 我也姓王 | 3. 很高兴认识你 → b. 我也很高兴.",
+    "Exercise 2 — Đặt câu hỏi với「是不是」(05:39): 1. 你是不是北京人？ | 2. 你是不是学生？ | 3. 你是不是姓王？"
+  ]
+}

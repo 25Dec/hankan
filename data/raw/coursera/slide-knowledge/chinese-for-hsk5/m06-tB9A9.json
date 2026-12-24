@@ -1,0 +1,107 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 6,
+  "moduleTitle": "汉语知识与技能·六 语法词汇篇（二）",
+  "itemId": "tB9A9",
+  "lessonTitle": "第30课 汉语的主要句式 (7 mẫu câu cốt lõi: 能愿 · 连谓 · 兼语 · 把字 · 被动 · 存现 · 比较句)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/tB9A9/zhi-shi-yu-ji-neng-di-30ke",
+  "durationSec": 492,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "诚恳", "p": "chéngkěn", "mEn": "adj. sincere; earnest", "mVi": "chân thành, thành khẩn" },
+    { "w": "过分", "p": "guòfèn", "mEn": "adj./adv. excessive; overly", "mVi": "quá đáng, thái quá" },
+    { "w": "删除", "p": "shānchú", "mEn": "v. to delete; to remove", "mVi": "xóa bỏ" },
+    { "w": "修改", "p": "xiūgǎi", "mEn": "v. to revise; to modify", "mVi": "chỉnh sửa" },
+    { "w": "取消", "p": "qǔxiāo", "mEn": "v. to cancel", "mVi": "hủy bỏ" },
+    { "w": "悬挂", "p": "xuánguà", "mEn": "v. to hang; to suspend", "mVi": "treo (cờ, biển)" },
+    { "w": "孝顺", "p": "xiàoshùn", "mEn": "adj./v. filial; obedient to parents", "mVi": "hiếu thảo" },
+    { "w": "坦率", "p": "tǎnshuài", "mEn": "adj. frank; candid", "mVi": "thẳng thắn, bộc trực" },
+    { "w": "热烈", "p": "rèliè", "mEn": "adj. enthusiastic; warm; ardent", "mVi": "nhiệt liệt, sôi nổi" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu Động từ năng nguyện (能愿动词句), Câu Liên vị (连谓句) & Câu Kiêm ngữ (兼语句)",
+      "structure": "能愿: S + 可以/得(děi) + V/Adj | 连谓: S + V1 + V2 (cùng chủ ngữ) | 兼语: S + V1(推荐/有/是/让) + O1/S2 + V2",
+      "useVi": "3 mẫu câu vị ngữ động từ trọng tâm: (1) Động từ năng nguyện đứng trước cụm vị ngữ (可以随时联系; 态度得诚恳 — chú ý 得 đọc děi nghĩa là phải); (2) Câu liên vị gồm 2 cụm động từ liên tiếp của cùng một chủ ngữ (去超市购买节日用品); (3) Câu kiêm ngữ có thành phần giữa vừa là tân ngữ của V1 vừa là chủ ngữ của V2 (推荐小王去参加; 有人敲门; 是谁帮了你的忙; 让人误会).",
+      "timeLabel": "03:00",
+      "examples": [
+        {
+          "zh": "你可以随时跟我联系。/ 向别人道歉的时候，态度得诚恳。",
+          "p": "Nǐ kěyǐ suíshí gēn wǒ liánxì. / Xiàng biérén dàoqiàn de shíhou, tàidu děi chéngkěn.",
+          "en": "You can contact me anytime. / When apologizing to others, your attitude must be sincere.",
+          "vi": "Bạn có thể liên hệ với tôi bất cứ lúc nào. / Khi xin lỗi người khác, thái độ phải chân thành."
+        },
+        {
+          "zh": "我完全有理由相信他。/ 大家去超市购买节日用品。",
+          "p": "Wǒ wánquán yǒu lǐyóu xiāngxìn tā. / Dàjiā qù chāoshì gòumǎi jiérì yòngpǐn.",
+          "en": "I have every reason to believe him. / Everyone goes to the supermarket to buy holiday supplies.",
+          "vi": "Tôi hoàn toàn có lý do để tin anh ấy. / Mọi người đi siêu thị mua đồ dùng ngày lễ. (连谓句)"
+        },
+        {
+          "zh": "公司推荐小王去参加比赛。/ 有人敲门。/ 有时，过分谦虚会让人误会。",
+          "p": "Gōngsī tuījiàn Xiǎo Wáng qù cānjiā bǐsài. / Yǒurén qiāomén. / Yǒushí, guòfèn qiānxū huì ràng rén wùhuì.",
+          "en": "The company recommended Xiao Wang to enter the contest. / Someone is knocking. / Sometimes excessive modesty causes misunderstandings.",
+          "vi": "Công ty đề cử Tiểu Vương đi thi đấu. / Có người gõ cửa. / Đôi khi khiêm tốn quá mức sẽ khiến người khác hiểu lầm. (兼语句)"
+        }
+      ]
+    },
+    {
+      "t": "Câu chữ 把 (“把”字句) & 4 dạng Câu Bị động (被 / 给 / 让 / 叫)",
+      "structure": "把字句: (不要/可以) + 把 + Tân ngữ xác định + V + Thành phần khác | 被动句: S + 被/给 + (Tác nhân) + V了 vs S + 让/叫 + Tác nhân (BẮT BUỘC) + V了",
+      "useVi": "Điểm cực kỳ dễ mất điểm ở HSK 5: trong câu bị động, 被 và 给 có thể lược bỏ tác nhân gây ra hành động (会议已经被/给取消了), nhưng 让 và 叫 BẮT BUỘC phải giữ danh từ tác nhân phía sau (会议已经让/叫公司取消了, không nói *会议已经让取消了).",
+      "timeLabel": "04:52",
+      "examples": [
+        {
+          "zh": "不要把这封邮件删除。/ 你可以把这篇文章修改一下吗？",
+          "p": "Búyào bǎ zhè fēng yóujiàn shānchú. / Nǐ kěyǐ bǎ zhè piān wénzhāng xiūgǎi yíxià ma?",
+          "en": "Don't delete this email. / Could you revise this article a bit?",
+          "vi": "Đừng xóa bức thư điện tử này. / Bạn có thể chỉnh sửa bài viết này một chút không?"
+        },
+        {
+          "zh": "会议已经被（公司）取消了。/ 会议已经给（公司）取消了。",
+          "p": "Huìyì yǐjīng bèi/gěi (gōngsī) qǔxiāo le.",
+          "en": "The meeting has been canceled (by the company).",
+          "vi": "Cuộc họp đã bị (công ty) hủy bỏ rồi. (被/给 có thể lược tác nhân)"
+        },
+        {
+          "zh": "会议已经让公司取消了。/ 会议已经叫公司取消了。",
+          "p": "Huìyì yǐjīng ràng/jiào gōngsī qǔxiāo le.",
+          "en": "The meeting has been canceled by the company.",
+          "vi": "Cuộc họp đã bị công ty hủy bỏ rồi. (让/叫 bắt buộc có tác nhân)"
+        }
+      ]
+    },
+    {
+      "t": "Câu Tồn hiện (存现句) & 3 dạng Câu So sánh HSK 5 (没有 / 不如 / 比任何时候都)",
+      "structure": "存现句: Nơi chốn + 有 / V着 / V过来 + Người/Vật bất định | 比较句: A 没有 B + Adj | A 不如 B + Adj | A 比任何时候都 + Adj",
+      "useVi": "Câu tồn hiện mở đầu bằng danh từ nơi chốn/phương vị để nêu sự tồn tại tĩnh (海边有…; 门口悬挂着…) hoặc xuất hiện động (对面跑过来几个学生). Ở HSK 5, câu so sánh nhấn mạnh hai dạng phủ định (没有 / 不如) và dạng so sánh bậc nhất mở rộng 比任何时候都 + Adj.",
+      "timeLabel": "06:43",
+      "examples": [
+        {
+          "zh": "海边有几条小船。/ 门口悬挂着中国国旗。/ 对面跑过来几个学生。",
+          "p": "Hǎibiān yǒu jǐ tiáo xiǎochuán. / Ménkǒu xuánguàzhe Zhōngguó guóqí. / Duìmiàn pǎo guòlái jǐ ge xuésheng.",
+          "en": "There are several small boats by the sea. / A Chinese national flag hangs at the gate. / Several students ran over from across the way.",
+          "vi": "Bên bờ biển có mấy chiếc thuyền nhỏ. / Trước cổng treo quốc kỳ Trung Quốc. / Phía đối diện chạy tới mấy học sinh. (存现句)"
+        },
+        {
+          "zh": "儿子没有女儿孝顺吗？/ 你不如我坦率。",
+          "p": "Érzi méiyǒu nǚ'ér xiàoshùn ma? / Nǐ bùrú wǒ tǎnshuài.",
+          "en": "Are sons less filial than daughters? / You are not as frank as I am.",
+          "vi": "Con trai không hiếu thảo bằng con gái sao? / Bạn không thẳng thắn bằng tôi."
+        },
+        {
+          "zh": "大家的反应比任何时候都热烈。",
+          "p": "Dàjiā de fǎnyìng bǐ rènhé shíhou dōu rèliè.",
+          "en": "Everyone's reaction is warmer than ever before.",
+          "vi": "Phản ứng của mọi người nhiệt liệt hơn bất cứ lúc nào."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Tổng kết Bài 30 & khép lại phần Ngữ pháp – Từ vựng (07:32): 7 mẫu câu chủ lực HSK 5 — 能愿动词句, 连谓句, 兼语句, 把字句, 被动句, 存现句, 比较句.",
+    "Chú ý sự khác biệt giữa 被/给 (lược được tác nhân) vs 让/叫 (bắt buộc giữ tác nhân) khi làm đề sắp xếp câu."
+  ]
+}

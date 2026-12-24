@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Practices and Test Strategies",
+  "itemId": "fu66g",
+  "lessonTitle": "第二课 听力第三部分和第四部分 Listening III and Listening IV",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/fu66g/ting-li-ting-li-di-21-di-40ti",
+  "durationSec": 688,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "包", "p": "bāo", "mEn": "bag", "mVi": "túi xách" },
+    { "w": "空调", "p": "kōngtiáo", "mEn": "air-conditioning", "mVi": "máy điều hòa" },
+    { "w": "作业", "p": "zuòyè", "mEn": "homework", "mVi": "bài tập về nhà" },
+    { "w": "游戏", "p": "yóuxì", "mEn": "game", "mVi": "trò chơi, game" },
+    { "w": "超市", "p": "chāoshì", "mEn": "supermarket", "mVi": "siêu thị" },
+    { "w": "文化", "p": "wénhuà", "mEn": "culture", "mVi": "văn hóa" },
+    { "w": "刻", "p": "kè", "mEn": "a quarter (15 minutes: 差一刻十点 = 9:45)", "mVi": "khắc (15 phút: 差一刻十点 = 9:45)" },
+    { "w": "简单", "p": "jiǎndān", "mEn": "simple", "mVi": "đơn giản" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Thực hành Nghe Phần 3 & 4 (Week 3): Hỏi giờ kém bằng「差一刻 + giờ」& nhận diện 6 mẫu câu hỏi nhanh",
+      "structure": "差一刻十点 = 9:45 (10 giờ kém 15)  |  Mẫu câu hỏi nhanh: 哪一年 · 几号 · 几点 · 什么样的 · 是什么关系 · 怎么了",
+      "useVi": "Luyện bắt nhanh 6 dạng câu hỏi thường gặp nhất ở Listening III & IV (10:27). Chú ý bẫy thời gian kém 1 khắc「差一刻十点 = 9:45」(khác với「十点一刻 = 10:15」) và phân biệt quan hệ「客人和服务员」(khi gọi số phòng「我住六零七，房间里的空调坏了」).",
+      "examples": [
+        { "zh": "男：好，现在差一刻十点，我们现在去？问：现在几点了？→ B 9:45", "p": "Nán: Hǎo, xiànzài chà yí kè shí diǎn, wǒmen xiànzài qù? → B 9:45", "en": "It's a quarter to ten now -> B 9:45.", "vi": "Bây giờ là 10 giờ kém 15 → B 9:45." },
+        { "zh": "男：你好，我住六零七，房间里的空调坏了，你能来看看吗？女：好的，先生，对不起，我们马上找人来。问：他们最可能是什么关系？→ C 客人和服务员", "p": "Nán: Wǒ zhù liù líng qī, fángjiān lǐ de kōngtiáo huài le... → C kèrén hé fúwùyuán", "en": "Guest reporting broken AC in room 607 to attendant -> C Guest and attendant.", "vi": "Khách ở phòng 607 báo hỏng điều hòa với nhân viên → C Khách và nhân viên phục vụ." }
+      ],
+      "timeLabel": "10:27"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Practice Paper 3 Listening III & IV (Câu 21–23 & 31–33)",
+      "timeLabel": "02:44",
+      "lines": [
+        { "speaker": "21", "zh": "女：谢谢你送我的生日礼物！这个包我非常喜欢。 / 男：不客气，祝你生日快乐！问：男的送什么礼物了？→ A 包", "p": "Nǚ: Zhège bāo wǒ fēicháng xǐhuan. → A bāo", "en": "Thank you for the birthday gift—I really like this bag -> A Bag.", "vi": "Cảm ơn món quà sinh nhật, mình rất thích chiếc túi này → A Túi." },
+        { "speaker": "22", "zh": "男：你好，我住六零七，房间里的空调坏了，你能来看看吗？ / 女：好的，先生，对不起，我们马上找人来。问：他们最可能是什么关系？→ C 客人和服务员", "p": "Wǒ zhù liù líng qī, fángjiān lǐ de kōngtiáo huài le. → C kèrén hé fúwùyuán", "en": "Room 607 AC broken -> C Guest and attendant.", "vi": "Báo điều hòa phòng 607 hỏng → C Khách và nhân viên phục vụ." },
+        { "speaker": "23", "zh": "女：你回来就一直玩儿游戏，作业写完了吗？ / 男：我在学校就写完了。问：男的正在做什么？→ C 玩儿游戏", "p": "Nǚ: Nǐ huílái jiù yìzhí wánr yóuxì... → C wánr yóuxì", "en": "Playing games ever since coming home -> C Playing games.", "vi": "Về đến nhà là cứ chơi game suốt → C Chơi game." },
+        { "speaker": "31", "zh": "男：喂，请问小李在家吗？女：他出去了，请问您是哪位？男：我姓王，是他的同学。他什么时候回来？女：他去超市买点儿东西，可能十分钟就回来了。问：小李现在最可能在哪儿？→ A 超市", "p": "Tā qù chāoshì mǎi diǎnr dōngxi... → A chāoshì", "en": "Xiao Li went to the supermarket to buy something -> A Supermarket.", "vi": "Tiểu Lý đi siêu thị mua chút đồ → A Siêu thị." },
+        { "speaker": "32", "zh": "女：我们这儿有个西瓜文化节，您有兴趣去看看吗？男：当然有兴趣了。女：我们可以一边吃西瓜一边看表演。男：好，现在差一刻十点，我们现在去？问：现在几点了？→ B 9:45", "p": "Xiànzài chà yí kè shí diǎn → B 9:45", "en": "A quarter to ten -> B 9:45.", "vi": "10 giờ kém 15 phút → B 9:45." },
+        { "speaker": "33", "zh": "男：你把我的那本书放哪儿了？女：在桌子上吧。男：我要去还书，今天是最后一天，今天必须还。女：还了吧，那本书我也没看懂。问：女的觉得那本书怎么样？→ A 看不懂", "p": "Nǚ: Huán le ba, nà běn shū wǒ yě méi kàndǒng. → A kàn bu dǒng", "en": "Woman didn't understand that book either -> A Can't understand it.", "vi": "Nữ cũng đọc không hiểu quyển sách đó → A Đọc không hiểu." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Ôn tập câu hỏi Listening III & IV (10:27): 哪一年 (năm nào), 几号 (ngày mấy), 几点 (mấy giờ), 什么样的 (như thế nào), 是什么关系 (quan hệ gì), 怎么了 (sao thế).",
+    "Tổng kết đáp án Practice 3: 21-A, 22-C, 23-C | 31-A, 32-B, 33-A."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 12,
+  "moduleTitle": "考试指导  四  写作考试指导篇 ",
+  "itemId": "Czu6r",
+  "lessonTitle": "第18课 缩写的步骤和方法 (Viết Phần 3 — 4 bước 读·记·选·缩 & 4 kỹ thuật nén văn bản từ 1.000 chữ xuống 400 chữ)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/Czu6r/kao-shi-zhi-dao-di-18ke",
+  "durationSec": 773,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "步骤", "p": "bùzhòu", "mEn": "n. steps; procedure (缩写的四个步骤：读、记、选、缩)", "mVi": "các bước thực hiện" },
+    { "w": "有血有肉", "p": "yǒuxuè yǒuròu", "mEn": "idiom. vivid and lifelike; full of substance", "mVi": "sống động có da có thịt" },
+    { "w": "有声有色", "p": "yǒushēng yǒusè", "mEn": "idiom. vivid and dramatic; thriving and impressive", "mVi": "sôi nổi rực rỡ, rất xuất sắc" },
+    { "w": "遗嘱", "p": "yízhǔ", "mEn": "n. last will and testament (律师给他看了父亲的遗嘱)", "mVi": "di chúc" },
+    { "w": "慈善", "p": "císhàn", "mEn": "n./adj. charity; charitable (捐给慈善机构)", "mVi": "từ thiện" },
+    { "w": "不知所措", "p": "bùzhī suǒcuò", "mEn": "idiom. at a loss what to do; bewildered", "mVi": "luống cuống không biết làm sao" },
+    { "w": "如日中天", "p": "rúrì zhōngtiān", "mEn": "idiom. at the zenith/peak of prosperity (事业如日中天)", "mVi": "đang lúc thịnh vượng tột đỉnh (như mặt trời giữa trưa)" },
+    { "w": "本末倒置", "p": "běnmò dàozhì", "mEn": "idiom. put the cart before the horse; invert primary and secondary", "mVi": "đảo ngược gốc ngọn (bỏ chính giữ phụ)" },
+    { "w": "呼应", "p": "hūyìng", "mEn": "v. to echo each other; to correspond (前后呼应)", "mVi": "hô ứng, khớp nhau đầu–cuối" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Quy trình 4 bước (读·记·选·缩) & 4 kỹ thuật nén câu văn bản tóm tắt HSK 6",
+      "structure": "① 4 bước làm bài (ghép 2 cặp đồng thời): [10 phút đầu: 边读边记] 读 (đọc hiểu chủ đề + ý từng đoạn) + 记 (ghi nhớ ngay bằng não nhân vật/tình tiết/câu khóa — không đọc xong mới nhớ) → [35 phút sau: 边选边缩] 选 (chọn cốt lõi, bỏ phụ — tránh 本末倒置) + 缩 (viết nén về ~400 chữ) · ② 4 kỹ thuật nén: (1) Rút câu dài thành câu ngắn (缩长句为短句); (2) Đổi hội thoại trực tiếp sang lời kể gián tiếp (对话改叙述: 140+ chữ → 57 chữ!); (3) Xóa nhân vật phụ / cảnh phụ / miêu tả ngoại hình–phong cảnh (删次要); (4) Khái quát cụm đoạn dài thành 2–3 câu gọn (适当概括: 140+ chữ → 70 chữ) · ③ Chốt bài: Đọc thầm lại từ đầu đến cuối (默读检查) soát nhất quán, mạch nối và lỗi chính tả",
+      "useVi": "Điểm khác biệt giữa người làm kịp và người hụt giờ nằm ở việc Đọc song song với Ghi nhớ (边读边记) trong 10 phút đầu và Chọn song song với Nén (边选边缩) trong 35 phút viết. Đặc biệt, kỹ thuật chuyển đối thoại thành lời tường thuật (对话改叙述) giúp cắt ngay 50–60% số chữ mà không mất bất kỳ tình tiết nào.",
+      "timeLabel": "06:33",
+      "examples": [
+        {
+          "zh": "【方法2 对话改叙述（140+字 → 57字）】原对话（父亲破门耳光骂没出息、儿子问怎么办、父亲怕吃不了苦…）→ 缩写：“父亲给了想自杀的儿子一记耳光，儿子被打醒了。父亲答应给儿子找个工作，但一定要能吃苦才行。儿子下决心一定要自立自强。”",
+          "p": "Bǎ duìhuà gǎiwéi xùshù, cóng 140 duō zì suōjiǎn dào 57 zì.",
+          "en": "Converting dialogue into indirect narration compresses 140+ characters down to 57 while keeping every beat.",
+          "vi": "Chuyển đoạn đối thoại hơn 140 chữ thành 3 câu tường thuật 57 chữ mà vẫn giữ trọn ý chính."
+        },
+        {
+          "zh": "【方法1 & 4 缩句与概括】① 长句缩写：“儿子很聪明，再加上努力，在公司干得非常出色。” ② 140字两段概括为70字：“没过几年，他就当上了总经理，还建立了幸福的家庭，生活过得很充实。然而就在这个时候，父亲病倒了。临终前，父亲拉着儿子的手，脸上露出了满足的笑容。”",
+          "p": "Suō duǎnjù + gàikuò xùshù, jiāng 140 zì yāsuō zhì 70 zì.",
+          "en": "Sentence compression and summary halve a 140-character passage to 70 characters seamlessly.",
+          "vi": "Rút câu dài + khái quát 2 đoạn 140 chữ xuống còn 70 chữ mượt mà."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "4 lỗi hay mắc ở quy trình (10:09–10:58): chưa chuẩn bị tâm thế đọc–nhớ ngay từ phút đầu; tách rời Đọc với Nhớ (đọc xong mới nhớ lại); giữ chi tiết phụ bỏ cốt lõi (本末倒置); quên đọc thầm rà lỗi trước khi nộp bài."
+  ]
+}

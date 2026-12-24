@@ -1,0 +1,40 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 12,
+  "moduleTitle": "考试指导·四 写作考试指导篇",
+  "itemId": "nLCJx",
+  "lessonTitle": "考试指导第16课 HSK五级第99题的特点和评分标准 (Viết P2 Q99: Đoạn văn 80 chữ từ 5 từ cho sẵn)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/nLCJx/kao-shi-zhi-dao-di-16ke",
+  "durationSec": 592,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "稿纸", "p": "gǎozhǐ", "mEn": "n. manuscript paper (squared grid paper for writing)", "mVi": "giấy kẻ ô vuông viết văn" },
+    { "w": "实词", "p": "shící", "mEn": "n. content word (noun, verb, adjective, adverb)", "mVi": "thực từ (danh, động, tính, phó từ)" },
+    { "w": "虚词", "p": "xūcí", "mEn": "n. function word (conjunction, preposition, particle)", "mVi": "hư từ (liên từ, giới từ, trợ từ)" },
+    { "w": "构思", "p": "gòusī", "mEn": "v./n. to conceive; to outline (a composition)", "mVi": "lên ý tưởng, bố cục bài viết" },
+    { "w": "连贯", "p": "liánguàn", "mEn": "adj. coherent; cohesive; consistent", "mVi": "mạch lạc, liên kết chặt chẽ" },
+    { "w": "篇幅", "p": "piānfú", "mEn": "n. length (of a piece of writing); space", "mVi": "độ dài bài viết (篇幅不够)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Viết Phần 2 (Q99 写短文): Phân bổ 40 phút, 6 đặc điểm & 4 tiêu chí đạt điểm cao (21–30đ)",
+      "structure": "Tổng thời gian Viết: 40 phút → Q91–98: ≤10 phút | Q99 (5 từ → ~80 chữ): 15 phút | Q100 (1 tranh → ~80 chữ): 15 phút | 4 yêu cầu bắt buộc Q99: ① Dùng ĐỦ 5 từ (không hạn chế thứ tự) + đủ ~80 chữ; ② Đúng ngữ pháp; ③ Không sai chữ; ④ Nội dung mạch lạc, hợp logic",
+      "useVi": "5 từ cho sẵn ở Q99 đều thuộc bảng 2.500 từ HSK 5 (không dễ hơn HSK 5, không vượt HSK 5), chủ yếu là thực từ (danh/động/tính/phó từ) nhưng vẫn có thể có hư từ. Nếu bỏ sót dù chỉ 1 trong 5 từ sẽ rơi thẳng xuống mức điểm thấp (低档分 ≤10đ); viết thiếu độ dài (篇幅不够) hoặc có lỗi ngữ pháp/chữ sẽ bị giữ ở mức trung bình (11–20đ).",
+      "timeLabel": "08:47",
+      "examples": [
+        {
+          "zh": "《大纲》样卷第99题：请结合下列词语（要全部使用，顺序不分先后），写一篇80字左右的短文：家乡 · 如今 · 偶尔 · 熟悉 · 想念",
+          "p": "Jiāxiāng · rújīn · ǒu'ěr · shúxī · xiǎngniàn",
+          "en": "Sample Q99 prompt: write an ~80-character essay using all 5 words in any order (hometown, nowadays, occasionally, familiar, miss).",
+          "vi": "Đề mẫu Q99: dùng đủ 5 từ (家乡, 如今, 偶尔, 熟悉, 想念 — không bắt buộc thứ tự) viết đoạn ~80 chữ trên giấy kẻ ô 稿纸."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Phân bổ thời gian vàng phần 书写 (40 phút, slide 02:29): Q91–98 trong 10 phút; Q99 trong 15 phút; Q100 trong 15 phút.",
+    "Thang điểm Q99 (30 điểm, slide 06:59–08:12): 0分 (trống); 低档分 (≤10đ: thiếu 1+ trong 5 từ, rời rạc, lỗi ngữ pháp, nhiều chữ sai); 中档分 (11–20đ: mạch lạc hợp logic nhưng có lỗi ngữ pháp / ít chữ sai / thiếu chữ); 高档分 (21–30đ: đủ 5 từ + 0 chữ sai + 0 lỗi ngữ pháp + phong phú, mạch lạc, hợp logic)."
+  ]
+}

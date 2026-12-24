@@ -1,0 +1,45 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 7,
+  "moduleTitle": "汉语知识与技能  七  阅读理解篇（二）",
+  "itemId": "2jwW7",
+  "lessonTitle": "第33课 先进科技 (Đọc hiểu P4: Giấy điện tử '电子纸' & Cấu trúc 之所以…是因为… / 不仅…还可…)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/2jwW7/zhi-shi-yu-ji-neng-di-33ke",
+  "durationSec": 763,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "载体", "p": "zàitǐ", "mEn": "n. carrier; medium (阅读载体)", "mVi": "vật mang, phương tiện lưu trữ" },
+    { "w": "兴起", "p": "xīngqǐ", "mEn": "v. to rise; to spring up; to emerge", "mVi": "trỗi dậy, nở rộ (电子技术的兴起)" },
+    { "w": "限度", "p": "xiàndù", "mEn": "n. limit; limitation (最大限度)", "mVi": "giới hạn, mức độ (ở mức tối đa)" },
+    { "w": "分辨率", "p": "fēnbiànlǜ", "mEn": "n. display resolution", "mVi": "độ phân giải (màn hình)" },
+    { "w": "视角", "p": "shìjiǎo", "mEn": "n. angle of view; perspective (视角广)", "mVi": "góc nhìn" },
+    { "w": "随意", "p": "suíyì", "mEn": "adv./adj. at will; as one pleases; freely", "mVi": "tùy ý, tự do (随意存取)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Bài đọc Công nghệ tiên tiến HSK 6: 之所以被称为…是因为… · 初具…特性 · 此外还具有…优点",
+      "structure": "Mô hình 4 đoạn công nghệ: ① 传统缺点 (纸质媒体信息量有限 → Q1-D) → ② 新技术介绍 (之所以被称为“纸”，是因为最大限度模拟传统纸张功能 → Q2-C) → ③ 尚不完善之处 → ④ 优势与前景 | 之所以A，是因为B (chốt nguyên nhân câu hỏi '为什么')",
+      "useVi": "Bài đọc công nghệ HSK 6 tập trung vào tính năng, ứng dụng và ưu–nhược điểm hơn là công thức kỹ thuật sâu. Gặp câu hỏi '为什么被称为X？', dò ngay cặp '之所以…是因为…' trong đoạn giải thích ('最大限度地模拟传统纸张的功能…初具传统纸张的一些特性' → chọn C 具备传统纸张的一些特点). Từ vượt cấp như '承载' đoán qua hai chữ 承+载 kết hợp '信息量有限' (→ Q1-D).",
+      "timeLabel": "10:05",
+      "examples": [
+        {
+          "zh": "纸一直是人类最主要的阅读载体，但随着电子技术的兴起，特别是网络的发展，纸质媒体逐渐暴露出信息量有限等缺点。→ Q1: D 承载的信息有限",
+          "p": "Zhǐzhì méitǐ zhújiàn bàolù chū xìnxīliàng yǒuxiàn děng quēdiǎn. → Q1: D.",
+          "en": "Paper media gradually revealed the drawback of limited information capacity → Q1-D.",
+          "vi": "Báo giấy dần bộc lộ nhược điểm dung lượng thông tin hạn chế → Q1 chọn D."
+        },
+        {
+          "zh": "电子纸……之所以也被称为“纸”，是因为它可以最大限度地模拟传统纸张的功能……并且初具传统纸张的一些特性，如亮度和分辨率较高，可在自然光下阅读，视角广……→ Q2: C 具备传统纸张的一些特点",
+          "p": "Zhīsuǒyǐ yě bèi chēngwéi \"zhǐ\", shì yīnwèi tā kěyǐ zuìdà xiàndù de mónǐ chuántǒng zhǐzhāng de gōngnéng...",
+          "en": "It is called 'e-paper' because it maximizes simulation of traditional paper traits (natural light, wide angle) → Q2-C.",
+          "vi": "Sở dĩ gọi là 'giấy điện tử' vì mô phỏng tối đa công năng và mang nhiều đặc tính của giấy truyền thống → Q2 chọn C."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Chủ đề mở rộng Công nghệ tiên tiến hay thi (slide 11:17): 航天器与航天服 · 太空培育种子技术 · 人脸识别技术应用 · 动作捕捉技术."
+  ]
+}

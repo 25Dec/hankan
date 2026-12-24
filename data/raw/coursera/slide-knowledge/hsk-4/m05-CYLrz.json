@@ -1,0 +1,142 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 5,
+  "moduleTitle": "第五周 交往与生活 (WEEK 5 COMMUNICATION AND LIFE)",
+  "itemId": "CYLrz",
+  "lessonTitle": "第5课 约会经历 (Lesson 5 My datinɡ experience )",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/CYLrz/yue-hui-jing-li-yuehui-jingli",
+  "durationSec": 616,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "座", "p": "zuò", "mEn": "m. measure word for bridge, hill, building", "mVi": "tòa, cây (lượng từ cho cầu, núi, tòa nhà)" },
+    { "w": "桥", "p": "qiáo", "mEn": "n. bridge", "mVi": "cây cầu" },
+    { "w": "约会", "p": "yuēhuì", "mEn": "v./n. to date; appointment", "mVi": "hẹn hò" },
+    { "w": "礼拜天", "p": "lǐbàitiān", "mEn": "n. Sunday", "mVi": "Chủ nhật" },
+    { "w": "开心", "p": "kāixīn", "mEn": "adj. joyful; happy", "mVi": "vui vẻ, phấn khởi" },
+    { "w": "俩", "p": "liǎ", "mEn": "num. two persons (colloquial)", "mVi": "hai người (khẩu ngữ của 两个)" },
+    { "w": "超过", "p": "chāoguò", "mEn": "v. to exceed; surpass", "mVi": "vượt quá, hơn" },
+    { "w": "由于", "p": "yóuyú", "mEn": "conj./prep. owing to; due to", "mVi": "do, bởi vì" },
+    { "w": "不得不", "p": "bùdébù", "mEn": "phrase have no choice but to", "mVi": "đành phải, không thể không" },
+    { "w": "排队", "p": "páiduì", "mEn": "v. to line up; queue", "mVi": "xếp hàng" },
+    { "w": "浪费", "p": "làngfèi", "mEn": "v. to waste", "mVi": "lãng phí" },
+    { "w": "饺子", "p": "jiǎozi", "mEn": "n. dumplings", "mVi": "sủi cảo, há cảo" },
+    { "w": "寒冷", "p": "hánlěng", "mEn": "adj. cold; frigid", "mVi": "lạnh giá, rét buốt" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "由于……，不得不…… (do/bởi vì… nên đành phải…)",
+      "structure": "由于 + Nguyên nhân khách quan，S + 不得不 + V",
+      "useVi": "由于 nêu nguyên nhân khách quan (văn viết hơn 因为); 不得不 biểu thị việc bắt buộc phải làm do hoàn cảnh ('đành phải, không thể không').",
+      "timeLabel": "01:24",
+      "examples": [
+        {
+          "zh": "由于人太多，我们不得不排了很长时间的队。",
+          "p": "Yóuyú rén tài duō, wǒmen bùdébù páile hěn cháng shíjiān de duì.",
+          "en": "We had to wait in a long line because there were too many people.",
+          "vi": "Do quá đông người nên chúng tôi đành phải xếp hàng rất lâu."
+        },
+        {
+          "zh": "由于下雪，我们不得不推迟了出发的时间。",
+          "p": "Yóuyú xiàxuě, wǒmen bùdébù tuīchíle chūfā de shíjiān.",
+          "en": "We had to postpone the departure time because of the snow.",
+          "vi": "Do trời đổ tuyết nên chúng tôi đành phải hoãn giờ xuất phát."
+        }
+      ]
+    },
+    {
+      "t": "本来 (vốn dĩ) & 浪费 + N (lãng phí)",
+      "structure": "本来 + S + (也)不 + V/Adj | 浪费 + 食物 / 水 / 钱 / 时间 / 生命",
+      "useVi": "本来 nêu tình trạng sẵn có ban đầu; 浪费 dùng với cả vật chất (thức ăn, nước, tiền) lẫn trừu tượng (thời gian, sinh mệnh).",
+      "timeLabel": "04:51",
+      "examples": [
+        {
+          "zh": "本来我也不饿。出门前我吃了块儿巧克力蛋糕。",
+          "p": "Běnlái wǒ yě bú è. Chūmén qián wǒ chīle kuàir qiǎokèlì dàngāo.",
+          "en": "I wasn't hungry in the first place. I had a piece of chocolate cake before going out.",
+          "vi": "Vốn dĩ tôi cũng không đói. Trước khi ra khỏi nhà tôi đã ăn một miếng bánh sô-cô-la."
+        },
+        {
+          "zh": "浪费食物 / 水 / 钱 / 时间 / 生命",
+          "p": "làngfèi shíwù / shuǐ / qián / shíjiān / shēngmìng",
+          "en": "waste food / water / money / time / life",
+          "vi": "lãng phí thức ăn / nước / tiền / thời gian / cuộc đời"
+        }
+      ]
+    },
+    {
+      "t": "除了因为……，还因为…… (ngoài lý do… còn vì…)",
+      "structure": "除了因为 + Lý do 1，还因为 + Lý do 2",
+      "useVi": "Cấu trúc liệt kê bổ sung nhiều nguyên nhân song song để giải thích đầy đủ một hiện tượng.",
+      "timeLabel": "07:00",
+      "examples": [
+        {
+          "zh": "北方人爱吃饺子，除了因为饺子味道鲜美，还因为人们忙了一年，过年时全家人坐在一起包饺子，是很好的交流机会。",
+          "p": "Běifāngrén ài chī jiǎozi, chúle yīnwèi jiǎozi wèidào xiānměi, hái yīnwèi rénmen mángle yìnián, guònián shí quánjiārén zuò zài yìqǐ bāo jiǎozi, shì hěn hǎo de jiāoliú jīhuì.",
+          "en": "Northerners love dumplings not only because they are delicious, but also because making dumplings together at New Year is a great chance for family bonding.",
+          "vi": "Người miền Bắc thích ăn sủi cảo, ngoài vì hương vị thơm ngon còn vì dịp Tết cả nhà quây quần gói bánh là cơ hội gắn kết rất tốt."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 (Reading)",
+      "timeLabel": "01:40",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "那座桥是我和我先生第一次约会的地方，我记得那是一个礼拜天，我们都很开心。后来我们俩去桥下的牛肉面馆儿吃饭，那家店的历史已经超过50年了，名气很大。由于人太多，我们不得不排了好长时间的队。",
+          "p": "Nà zuò qiáo shì wǒ hé wǒ xiānsheng dì-yī cì yuēhuì de dìfang, wǒ jìde nà shì yí ge lǐbàitiān, wǒmen dōu hěn kāixīn. Hòulái wǒmenliǎ qù qiáoxià de niúròumiànguǎnr chīfàn, nà jiā diàn de lìshǐ yǐjīng chāoguò 50 nián le, míngqì hěn dà. Yóuyú rén tài duō, wǒmen bùdébù páile hǎo cháng shíjiān de duì.",
+          "vi": "Cây cầu đó là nơi tôi và chồng hẹn hò lần đầu, tôi nhớ đó là một ngày Chủ nhật, hai đứa đều rất vui. Sau đó hai chúng tôi đến quán mì bò dưới chân cầu ăn cơm, quán đã có lịch sử hơn 50 năm, rất nổi tiếng. Do đông người quá nên chúng tôi đành xếp hàng rất lâu."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening 1)",
+      "timeLabel": "05:07",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "好了吗？你今天吃得不多。",
+          "p": "Hǎo le ma? Nǐ jīntiān chī de bù duō.",
+          "vi": "Xong chưa? Hôm nay anh ăn không nhiều lắm."
+        },
+        {
+          "speaker": "男",
+          "zh": "本来我也不饿。出门前我吃了块儿巧克力蛋糕。",
+          "p": "Běnlái wǒ yě bú è. Chūmén qián wǒ chīle kuàir qiǎokèlì dàngāo.",
+          "vi": "Vốn dĩ anh cũng không đói. Trước lúc ra ngoài anh ăn một miếng bánh sô-cô-la rồi."
+        },
+        {
+          "speaker": "女",
+          "zh": "好吧，剩下的我们带走？",
+          "p": "Hǎo ba, shèngxià de wǒmen dàizǒu?",
+          "vi": "Được thôi, đồ thừa chúng ta gói mang về nhé?"
+        },
+        {
+          "speaker": "男",
+          "zh": "当然，不能浪费。",
+          "p": "Dāngrán, bù néng làngfèi.",
+          "vi": "Đương nhiên rồi, không thể lãng phí."
+        }
+      ]
+    },
+    {
+      "title": "听力短文 (Listening 2 · H41004-36,37)",
+      "timeLabel": "07:00",
+      "lines": [
+        {
+          "speaker": "听力",
+          "zh": "北方人爱吃饺子，除了因为饺子味道鲜美，还因为人们忙了一年，过年时全家人坐在一起包饺子，是很好的交流机会。另外，还跟北方的气候有关，北方比南方寒冷，吃热饺子让人感觉很暖和、很舒服。",
+          "p": "Běifāngrén ài chī jiǎozi, chúle yīnwèi jiǎozi wèidào xiānměi, hái yīnwèi rénmen mángle yìnián, guònián shí quánjiārén zuò zài yìqǐ bāo jiǎozi, shì hěn hǎo de jiāoliú jīhuì. Lìngwài, hái gēn běifāng de qìhòu yǒuguān, běifāng bǐ nánfāng hánlěng, chī rè jiǎozi ràng rén gǎnjué hěn nuǎnhuo, hěn shūfu.",
+          "vi": "Người miền Bắc thích ăn sủi cảo, ngoài hương vị thơm ngon còn vì bận rộn cả năm, dịp Tết cả nhà quây quần gói bánh là cơ hội trò chuyện tuyệt vời. Ngoài ra còn liên quan tới khí hậu miền Bắc lạnh hơn miền Nam, ăn sủi cảo nóng giúp thấy rất ấm áp và dễ chịu."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu (03:16): 这家面馆儿：→ D. 有半个世纪了 (Đã có lịch sử nửa thế kỷ = 超过50年).",
+    "Câu hỏi Nghe hiểu 2 (05:55): ① 北方人过年有什么习惯？→ C. 吃饺子; ② 说话人认为北方的气候怎么？→ B. 寒冷."
+  ]
+}

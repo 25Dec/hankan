@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Practices and Test Strategies",
+  "itemId": "GqhXG",
+  "lessonTitle": "第一课 听力第一部分和第二部分 Listening I and Listening II",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/GqhXG/ting-li-ting-li-di-1-di-20ti",
+  "durationSec": 783,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "水平", "p": "shuǐpíng", "mEn": "level; standard", "mVi": "trình độ (高水平)" },
+    { "w": "照片", "p": "zhàopiàn", "mEn": "photograph", "mVi": "bức ảnh" },
+    { "w": "认真", "p": "rènzhēn", "mEn": "serious; conscientious", "mVi": "nghiêm túc, chăm chú" },
+    { "w": "清楚", "p": "qīngchu", "mEn": "clearly; clear", "mVi": "rõ ràng (清楚地记得)" },
+    { "w": "节目", "p": "jiémù", "mEn": "program; TV show", "mVi": "chương trình" },
+    { "w": "动物", "p": "dòngwù", "mEn": "animal", "mVi": "động vật" },
+    { "w": "害怕", "p": "hàipà", "mEn": "to be afraid of", "mVi": "sợ hãi" },
+    { "w": "影响", "p": "yǐngxiǎng", "mEn": "to affect; to influence", "mVi": "ảnh hưởng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Thực hành Nghe Phần 1 & 2 (Week 4 — Câu 1–5 & 11–15): Thành ngữ khẩu ngữ & bẫy dự định vs đã hoàn thành",
+      "structure": "「打算明天去还」(dự định ngày mai ≠ 已经还了) | Thành ngữ「一个耳朵进，一个耳朵出」(vào tai này ra tai kia) | 「影响了学习成绩」(làm giảm thành tích ≠ 成绩提高了)",
+      "useVi": "Luyện đề tổng hợp tuần 4: phân biệt rõ hành động đã xong「已经看完了」với hành động dự định「打算明天去把它还了」(→ 已经把书还了 là ×); chú ý sắc thái tiêu cực của「影响了学习成绩，我和妻子都很头疼」trái ngược với「成绩提高了」.",
+      "examples": [
+        { "zh": "老师说话的时候，你要认真听，不要老是“一个耳朵进，一个耳朵出”。★ 要认真听老师说的话。（✓）", "p": "Lǎoshī shuōhuà de shíhou, nǐ yào rènzhēn tīng, búyào lǎoshì 'yí ge ěrduo jìn, yí ge ěrduo chū'. ★ Yào rènzhēn tīng lǎoshī shuō de huà.", "en": "Listen carefully when the teacher speaks—don't let it go in one ear and out the other. ★ Must listen carefully. (True)", "vi": "Khi thầy nói con phải nghe nghiêm túc, đừng vào tai này ra tai kia → Đúng (✓)." },
+        { "zh": "女儿最近天天上网玩游戏，影响了学习成绩，我和妻子都很头疼。★ 女儿的成绩提高了。（×）", "p": "Nǚ'ér zuìjìn tiāntiān shàngwǎng wán yóuxì, yǐngxiǎng le xuéxí chéngjì... ★ Nǚ'ér de chéngjì tígāo le.", "en": "Daughter plays online games every day, hurting her grades. ★ Grades improved. (False)", "vi": "Con gái chơi game suốt làm ảnh hưởng thành tích học tập → Thành tích tăng lên là Sai (×)." }
+      ],
+      "timeLabel": "09:23"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Practice Paper 4 Listening I & II (Câu 1–5 & 11–15)",
+      "timeLabel": "03:15",
+      "lines": [
+        { "speaker": "1 (F/M)", "zh": "女：我这是第一次听小李唱歌，他唱得真不错。 / 男：唱歌和跳舞，他都是高水平。（F）", "p": "Chànggē hé tiàowǔ, tā dōu shì gāo shuǐpíng. (F)", "en": "Xiao Li sings and dances at a high level -> F.", "vi": "Tiểu Lý hát và nhảy đều trình độ cao → Đáp án F." },
+        { "speaker": "2 (M/F)", "zh": "男：这是球赛结束后我们照的照片，你看照得怎么样？ / 女：球赛？你参加足球比赛了？（A）", "p": "Zhè shì qiúsài jiéshù hòu wǒmen zhào de zhàopiàn... (A)", "en": "Photo taken after the soccer match -> A.", "vi": "Ảnh chụp sau khi kết thúc trận bóng đá → Đáp án A." },
+        { "speaker": "3 (F/M)", "zh": "女：今天第一天上课，你觉得怎么样？ / 男：很好，我喜欢这儿，谢谢您的关心。（B）", "p": "Jīntiān dì yī tiān shàngkè, nǐ juéde zěnmeyàng? (B)", "en": "First day of class -> B.", "vi": "Ngày đầu tiên đi học trên lớp → Đáp án B." },
+        { "speaker": "4 (M/F)", "zh": "男：这个礼物真的是送给我的吗？ / 女：当然了，祝你生日快乐！（C）", "p": "Zhège lǐwù zhēnde shì sòng gěi wǒ de ma? (C)", "en": "Birthday gift -> C.", "vi": "Tặng quà sinh nhật → Đáp án C." },
+        { "speaker": "5 (F/M)", "zh": "女：孩子总是一边听音乐一边看书，她能记住吗？ / 男：没关系，年轻人都这样。（E）", "p": "Háizi zǒngshì yìbiān tīng yīnyuè yìbiān kànshū... (E)", "en": "Child always listens to music while reading -> E.", "vi": "Con cứ vừa nghe nhạc vừa đọc sách → Đáp án E." },
+        { "speaker": "11–15", "zh": "11. 帮我拿鸡蛋，今天晚上多做几个菜 → 在准备晚饭 (✓) | 12. 认真听老师说话 (✓) | 13. 打算明天去还 ≠ 已经还了 (×) | 14. 每天看《动物世界》≠ 害怕小动物 (×) | 15. 玩游戏影响成绩 ≠ 成绩提高了 (×)", "p": "11-✓, 12-✓, 13-×, 14-×, 15-×", "en": "True/False answers Q11–15: 11-T, 12-T, 13-F, 14-F, 15-F.", "vi": "Đáp án Đúng/Sai Câu 11–15: 11-✓, 12-✓, 13-×, 14-×, 15-×." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Đáp án Practice 4 Nghe Phần 1 (Câu 1–5): 1-F, 2-A, 3-B, 4-C, 5-E.",
+    "Đáp án Practice 4 Nghe Phần 2 (Câu 11–15): 11-✓, 12-✓, 13-×, 14-×, 15-×."
+  ]
+}

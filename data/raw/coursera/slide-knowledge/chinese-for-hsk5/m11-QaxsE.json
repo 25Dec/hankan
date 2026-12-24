@@ -1,0 +1,52 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 11,
+  "moduleTitle": "考试指导·三 阅读考试指导&写作考试指导篇",
+  "itemId": "QaxsE",
+  "lessonTitle": "考试指导第11课 阅读三·题目分析 (Đọc P3 Q71–90: Cấu trúc & Các mẫu câu hỏi nhận diện)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/QaxsE/kao-shi-zhi-dao-di-11ke",
+  "durationSec": 824,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "叙述", "p": "xùshù", "mEn": "v./n. to narrate; narration", "mVi": "tự sự, kể chuyện (叙述加议论)" },
+    { "w": "前途", "p": "qiántú", "mEn": "n. future; prospects", "mVi": "tiền đồ, tương lai" },
+    { "w": "放弃", "p": "fàngqì", "mEn": "v. to give up; to abandon", "mVi": "từ bỏ (如何迅速放弃)" },
+    { "w": "上文", "p": "shàngwén", "mEn": "n. the preceding text/passage", "mVi": "đoạn văn trên" },
+    { "w": "标题", "p": "biāotí", "mEn": "n. title; heading", "mVi": "tiêu đề (最适合做上文标题的是)" },
+    { "w": "俗语", "p": "súyǔ", "mEn": "n. common saying; folk adage", "mVi": "tục ngữ, câu nói cửa miệng" },
+    { "w": "划线", "p": "huàxiàn", "mEn": "v. to underline (a word/phrase)", "mVi": "gạch chân (划线词语)" },
+    { "w": "苦恼", "p": "kǔnǎo", "mEn": "adj./v. distressed; vexed; troubled", "mVi": "phiền muộn, khổ tâm" },
+    { "w": "夜来香", "p": "yèláixiāng", "mEn": "n. night-blooming jasmine / tuberose", "mVi": "hoa dạ lý hương" },
+    { "w": "取悦", "p": "qǔyuè", "mEn": "v. to please; to curry favor with", "mVi": "làm vui lòng (取悦自己)" },
+    { "w": "稿费", "p": "gǎofèi", "mEn": "n. author's remuneration; royalty", "mVi": "nhuận bút" },
+    { "w": "责备", "p": "zébèi", "mEn": "v. to blame; to reproach", "mVi": "trách móc, khiển trách" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc hiểu Phần 3 (Q71–90): Đặc điểm bài dài & 3 nhóm mẫu câu hỏi (总结主题 · 查找细节 · 猜测难词)",
+      "structure": "5 bài (250–570 chữ/bài, ~400 chữ phổ biến, 4 câu/bài = 20 câu) | 2 dạng đặt câu hỏi: câu hỏi đầy đủ (?) & câu bỏ lửng có dấu hai chấm (作者认为优秀的人：) | 3 dạng trọng tâm nhận diện ngay từ câu hỏi",
+      "useVi": "Đọc Phần 3 là dạng mới ở HSK 5, phổ biến nhất là '小故事加大道理' (tự sự + nghị luận), dài và có từ vượt cấp (bỏ qua vẫn hiểu ý chính). Nhìn câu hỏi là phân loại ngay: ① 总结主题 (上文主要想告诉我们什么？/ 上文主要谈什么？/ 最适合做上文标题的是：); ② 查找细节 (为什么/是什么/怎么了 / 根据第__段，可以知道什么？/ 下列哪项正确？/ 关于__，我们可以知道：); ③ 猜测难词 (第__段中\"__\"的意思最可能是：/ \"__\"指的是：/ 划线词语说明：).",
+      "timeLabel": "07:18",
+      "examples": [
+        {
+          "zh": "【查找细节】79. 诗人为什么苦恼？ | 80. 关于夜来香，可以知道什么？",
+          "p": "79. Shīrén wèishénme kǔnǎo? | 80. Guānyú yèláixiāng, kěyǐ zhīdào shénme?",
+          "en": "Detail questions: why is the poet troubled? What can we learn about night-blooming jasmine?",
+          "vi": "Nhóm Tìm chi tiết (Q79–80): mang từ khóa '苦恼' và '夜来香' dò thẳng vào đoạn tương ứng."
+        },
+        {
+          "zh": "【猜测难词 & 总结主题】81. 上文中\"取悦自己\"的意思是： | 82. 最适合做上文标题的是：",
+          "p": "81. Shàngwén zhōng \"qǔyuè zìjǐ\" de yìsi shì: | 82. Zuì shìhé zuò shàngwén biāotí de shì:",
+          "en": "Hard-word guessing (Q81) & main-idea title selection (Q82).",
+          "vi": "Nhóm Đoán từ khó (Q81: '取悦自己' vượt cả HSK 6 → đoán theo ngữ cảnh) và Tổng kết tiêu đề (Q82)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Cấu trúc Đọc P3 (slide 00:41–01:00): Q71–90 gồm 5 bài (~3–4 phút/bài); hình minh họa kèm theo chỉ gợi ý chủ đề (VD: ô tô), không chứa đáp án nên có thể bỏ qua.",
+    "4 đặc điểm Đọc P3 (slide 03:24): ① 叙述加议论比较多 (chuyện nhỏ rút ra đạo lý lớn); ② 故事内容丰富; ③ 文章长、内容多，需要快速阅读; ④ 经常有较难词语（考察跳过难词理解大意的能力）."
+  ]
+}

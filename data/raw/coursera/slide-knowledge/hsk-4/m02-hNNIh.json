@@ -1,0 +1,125 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 2,
+  "moduleTitle": "第2周  工作与经济 (WEEK 2 JOB AND ECONOMICS)",
+  "itemId": "hNNIh",
+  "lessonTitle": "第5课 丰富工作经验 (Lesson 5 Enrich work experience)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/hNNIh/feng-fu-gong-zuo-jing-yan-fengfu-gongzuo-jingyan",
+  "durationSec": 600,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "刚刚", "p": "gānggāng", "mEn": "adv. just; just now", "mVi": "vừa mới" },
+    { "w": "社会", "p": "shèhuì", "mEn": "n. society", "mVi": "xã hội" },
+    { "w": "赚", "p": "zhuàn", "mEn": "v. to earn (money)", "mVi": "kiếm (tiền)" },
+    { "w": "奖金", "p": "jiǎngjīn", "mEn": "n. bonus", "mVi": "tiền thưởng" },
+    { "w": "实际上", "p": "shíjìshang", "mEn": "adv. in fact; actually", "mVi": "thực ra, trên thực tế" },
+    { "w": "正确", "p": "zhèngquè", "mEn": "adj. correct", "mVi": "chính xác, đúng đắn" },
+    { "w": "重点", "p": "zhòngdiǎn", "mEn": "n. key point; focus", "mVi": "trọng điểm" },
+    { "w": "丰富", "p": "fēngfù", "mEn": "adj./v. rich; to enrich", "mVi": "phong phú; làm phong phú" },
+    { "w": "经验", "p": "jīngyàn", "mEn": "n. experience", "mVi": "kinh nghiệm" },
+    { "w": "例如", "p": "lìrú", "mEn": "v. for example", "mVi": "ví dụ như" },
+    { "w": "与", "p": "yǔ", "mEn": "prep./conj. with; and", "mVi": "cùng với, và" },
+    { "w": "方法", "p": "fāngfǎ", "mEn": "n. method", "mVi": "phương pháp" },
+    { "w": "积累", "p": "jīlěi", "mEn": "v. accumulate", "mVi": "tích lũy" },
+    { "w": "专业", "p": "zhuānyè", "mEn": "n. major; specialized", "mVi": "chuyên ngành, chuyên môn" },
+    { "w": "知识", "p": "zhīshi", "mEn": "n. knowledge", "mVi": "kiến thức" },
+    { "w": "职业", "p": "zhíyè", "mEn": "n. occupation; professional", "mVi": "nghề nghiệp" },
+    { "w": "态度", "p": "tàidù", "mEn": "n. attitude", "mVi": "thái độ" },
+    { "w": "收入", "p": "shōurù", "mEn": "n. income", "mVi": "thu nhập" },
+    { "w": "丢", "p": "diū", "mEn": "v. to lose", "mVi": "làm mất, đánh mất" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "刚（刚） (vừa mới)",
+      "structure": "S + 刚（刚） + V",
+      "useVi": "Phó từ chỉ hành động hoặc tình huống vừa mới xảy ra không lâu trước thời điểm nói.",
+      "timeLabel": "01:23",
+      "examples": [
+        {
+          "zh": "他刚（刚）从国外旅行回来。",
+          "p": "Tā gāng(gāng) cóng guówài lǚxíng huílái.",
+          "en": "He has just returned from his trip abroad.",
+          "vi": "Anh ấy vừa mới đi du lịch nước ngoài về."
+        },
+        {
+          "zh": "年轻人刚（刚）进入社会的时候，不要太急着赚钱。",
+          "p": "Niánqīngrén gāng(gāng) jìnrù shèhuì de shíhou, búyào tài jízhe zhuànqián.",
+          "en": "Young people should not be too anxious to make money when they just enter society.",
+          "vi": "Người trẻ lúc vừa mới bước vào xã hội đừng quá vội kiếm tiền."
+        }
+      ]
+    },
+    {
+      "t": "实际上 (thực ra / trên thực tế)",
+      "structure": "实际上，S + V/Adj",
+      "useVi": "Phó từ chuyển ngoặt hoặc làm rõ sự thật khách quan khác với suy nghĩ/ấn tượng ban đầu ('thực ra, trên thực tế').",
+      "timeLabel": "01:56",
+      "examples": [
+        {
+          "zh": "实际上，他来这儿的时候没有堵车。",
+          "p": "Shíjìshang, tā lái zhèr de shíhou méiyǒu dǔchē.",
+          "en": "Actually there were no traffic jams when he came here.",
+          "vi": "Thực ra lúc anh ấy tới đây không hề tắc đường."
+        },
+        {
+          "zh": "实际上，正确的做法应该是先丰富自己的工作经验。",
+          "p": "Shíjìshang, zhèngquè de zuòfǎ yīnggāi shì xiān fēngfù zìjǐ de gōngzuò jīngyàn.",
+          "en": "In fact, the correct approach is enriching work experience first.",
+          "vi": "Thực tế, cách làm đúng nên là làm phong phú kinh nghiệm làm việc của bản thân trước."
+        }
+      ]
+    },
+    {
+      "t": "丢 (đánh mất) & Câu giả thiết trái thực tế 如果没……，现在已经……",
+      "structure": "丢 + O (丢工作, 丢东西, 丢脸) | 如果没 + V1，现在已经 + V2 了",
+      "useVi": "Động từ 丢 dùng cho cả mất đồ, mất việc lẫn mất mặt (丢脸); mệnh đề 如果没…… diễn đạt kết quả giả định ngược thực tế.",
+      "timeLabel": "07:00",
+      "examples": [
+        {
+          "zh": "孩子说刚才不小心丢了十块钱。",
+          "p": "Háizi shuō gāngcái bù xiǎoxīn diūle shí kuài qián.",
+          "en": "The child said he accidentally lost ten yuan just now.",
+          "vi": "Đứa bé nói vừa nãy lỡ tay đánh mất 10 tệ."
+        },
+        {
+          "zh": "如果没丢那十块钱，我现在已经有二十块了。",
+          "p": "Rúguǒ méi diū nà shí kuài qián, wǒ xiànzài yǐjīng yǒu èrshí kuài le.",
+          "en": "If I hadn't lost the previous ten yuan, I would have twenty yuan now.",
+          "vi": "Nếu không làm mất 10 tệ kia, bây giờ cháu đã có 20 tệ rồi."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 (Reading · H41002-80-81)",
+      "timeLabel": "02:27",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "年轻人刚刚进入社会的时候，不要太急着赚钱，不要眼睛里只有工资和奖金。实际上，正确的做法应该是，在工作的前几年，重点要丰富自己的工作经验。例如，学习与同事们交流的方法，积累专业的知识和技术，还有，要懂得什么是职业的态度等。这些比收入重要多了。",
+          "p": "Niánqīngrén gānggāng jìnrù shèhuì de shíhou, búyào tài jízhe zhuànqián, búyào yǎnjing li zhǐ yǒu gōngzī hé jiǎngjīn. Shíjìshang, zhèngquè de zuòfǎ yīnggāi shì, zài gōngzuò de qián jǐ nián, zhòngdiǎn yào fēngfù zìjǐ de gōngzuò jīngyàn. Lìrú, xuéxí yǔ tóngshìmen jiāoliú de fāngfǎ, jīlěi zhuānyè de zhīshi hé jìshù, háiyǒu, yào dǒngde shénme shì zhíyè de tàidù děng. Zhèxiē bǐ shōurù zhòngyào duō le.",
+          "vi": "Người trẻ khi vừa mới bước vào xã hội đừng quá vội kiếm tiền, đừng chỉ nhìn thấy lương và thưởng. Thực ra cách làm đúng nên là trong vài năm đầu đi làm tập trung làm phong phú kinh nghiệm làm việc của bản thân. Ví dụ học cách giao tiếp với đồng nghiệp, tích lũy kiến thức và kỹ năng chuyên môn, đồng thời hiểu thế nào là thái độ nghề nghiệp... Những điều này quan trọng hơn thu nhập rất nhiều."
+        }
+      ]
+    },
+    {
+      "title": "听力短文 (Listening · H41005-38)",
+      "timeLabel": "07:31",
+      "lines": [
+        {
+          "speaker": "听力",
+          "zh": "有个人看见一个孩子在路边哭，就问他为什么哭。孩子说刚才不小心丢了十块钱。见孩子那么难过，那个人就拿出十块钱送给他。没想到孩子哭得更难过了。那个人很奇怪，就问：“我刚才不是给你十块钱了吗？为什么还哭呢？”孩子回答：“如果没丢那十块钱，我现在已经有二十块了。”",
+          "p": "Yǒu ge rén kànjiàn yí ge háizi zài lùbiān kū, jiù wèn tā wèishénme kū. Háizi shuō gāngcái bù xiǎoxīn diūle shí kuài qián. Jiàn háizi nàme nánguò, nàge rén jiù náchū shí kuài qián sòng gěi tā. Méi xiǎngdào háizi kū de gèng nánguò le. Nàge rén hěn qíguài, jiù wèn: “Wǒ gāngcái búshì gěi nǐ shí kuài qián le ma? Wèishénme hái kū ne?” Háizi huídá: “Rúguǒ méi diū nà shí kuài qián, wǒ xiànzài yǐjīng yǒu èrshí kuài le.”",
+          "vi": "Có một người thấy đứa bé khóc bên đường bèn hỏi sao lại khóc. Đứa bé bảo vừa lỡ đánh mất 10 tệ. Thấy bé buồn quá, người đó lấy 10 tệ cho bé. Không ngờ đứa bé càng khóc thảm hơn. Người đó lấy làm lạ bèn hỏi: 'Vừa nãy chẳng phải chú đã cho cháu 10 tệ rồi sao? Sao vẫn khóc?' Đứa bé đáp: 'Nếu không làm mất 10 tệ kia thì giờ cháu đã có 20 tệ rồi.'"
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Các cụm từ phổ biến với 丢 (07:00): 丢了工作 (mất việc), 没丢东西 (không mất đồ), 丢脸 (mất mặt).",
+    "Câu hỏi Đọc hiểu (04:35): ① 什么更重要 → A. 经验 (kinh nghiệm); ② 这段话主要提醒刚进入社会的年轻人什么？→ A. 要有耐心 (cần có sự kiên nhẫn).",
+    "Câu hỏi Nghe hiểu (05:39): 那个孩子为什么哭？→ A. 钱丢了 (Bị mất tiền)."
+  ]
+}

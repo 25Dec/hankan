@@ -1,0 +1,76 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 9,
+  "moduleTitle": "考试指导·一 听力考试指导篇",
+  "itemId": "6rv1w",
+  "lessonTitle": "考试指导第4课 听较长的对话 (Nghe P2 Q21–30: Hội thoại dài 2 lượt lời & 4 mẫu câu hỏi phản vấn)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/6rv1w/kao-shi-zhi-dao-di-4ke",
+  "durationSec": 664,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "话轮", "p": "huàlún", "mEn": "n. conversational turn (Q&A exchange)", "mVi": "lượt lời hội thoại" },
+    { "w": "降温", "p": "jiàngwēn", "mEn": "v. to drop in temperature", "mVi": "giảm nhiệt độ, trở lạnh" },
+    { "w": "晒伤", "p": "shàishāng", "mEn": "v. to get sunburned", "mVi": "bị cháy nắng" },
+    { "w": "何必", "p": "hébì", "mEn": "adv. why bother; there is no need to", "mVi": "hà tất gì phải" },
+    { "w": "失眠", "p": "shīmián", "mEn": "v./n. to suffer from insomnia", "mVi": "mất ngủ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "4 mẫu Câu hỏi phản vấn khẩu ngữ trong Nghe Phần 2 (Q21–30) & chiến lược theo lượt lời",
+      "structure": "难道你不知道？ (= 你一定知道) | 你何必去呢？ (= 你不应该去) | 这个还小呐？ (= 这个不小了) | 不是很好吗？ (= 很好)",
+      "useVi": "Nghe Phần 2 (Q21–30) là hội thoại 4 câu gồm 2 lượt lời (话轮). Cần lưu ý 3 chiến lược: (1) theo sát cả lượt 1 và lượt 2 vì đáp án hay nằm ở lượt 2 (Q24 出租车公司); (2) tận dụng thông tin phụ ở lượt 2 để khẳng định chắc đáp án (Q28 晒太阳很舒服 → 海边); (3) dịch ngược nghĩa câu hỏi phản vấn (星期天免费，你何必今天去呢？ → đề nghị đi Chủ nhật).",
+      "timeLabel": "07:16",
+      "examples": [
+        {
+          "zh": "难道你不知道？(= 你一定知道) / 你何必去呢？(= 你不应该去)",
+          "p": "Nándào nǐ bù zhīdào? / Nǐ hébì qù ne?",
+          "en": "Don't you know? (= You must know) / Why bother going? (= You shouldn't go)",
+          "vi": "Chẳng lẽ bạn không biết sao? (= Chắc chắn biết) / Bạn hà tất gì phải đi? (= Không nên đi)"
+        },
+        {
+          "zh": "这个还小呐？(= 这个不小了) / 不是很好吗？(= 很好)",
+          "p": "Zhège hái xiǎo na? / Búshì hěn hǎo ma?",
+          "en": "You still call this small? (= Not small at all) / Isn't it great? (= Very good)",
+          "vi": "Cái này mà còn nhỏ à? (= Không nhỏ đâu) / Chẳng phải rất tốt sao? (= Rất tốt)"
+        },
+        {
+          "zh": "星期天免费，你何必今天去呢？（→ 男的建议星期天去博物馆）",
+          "p": "Xīngqītiān miǎnfèi, nǐ hébì jīntiān qù ne?",
+          "en": "It's free on Sunday, why bother going today?",
+          "vi": "Chủ nhật miễn phí, bạn hà tất gì phải đi hôm nay? (→ khuyên đi vào Chủ nhật)"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "真题 Q24 & Q28 — 掌握话轮与利用多余信息 (Quên túi trên taxi & cháy nắng ở bãi biển)",
+      "timeLabel": "03:48",
+      "lines": [
+        {
+          "speaker": "Q24",
+          "zh": "男：刚才坐出租车的时候，我把包儿忘在车上了。/ 女：跟司机要发票了吗？/ 男：要了，在这儿呢。/ 女：发票上有出租车公司的电话，你现在就打。（问：男的要给谁打电话？→ D 出租车公司）",
+          "p": "Q24: Answer appears in turn 2 (出租车公司)",
+          "vi": "Đáp án nằm ở lượt lời 2: D. Công ty taxi (bẫy nhiễu lượt 1 là A. Tài xế)."
+        },
+        {
+          "speaker": "Q28",
+          "zh": "男：你怎么变得这么黑？/ 女：都是在海滩上晒的，晒伤了，疼死了。/ 男：既然疼，你还晒？/ 女：当时只觉得太阳晒得挺舒服的。（问：女的去哪里玩儿了？→ A 海边）",
+          "p": "Q28: Turn 2 confirms Turn 1 (海滩 + 晒太阳舒服 → 海边)",
+          "vi": "Thông tin chính ở lượt 1 (海滩), lượt 2 xác nhận thêm (tắm nắng dễ chịu → A. Bờ biển)."
+        },
+        {
+          "speaker": "练 1 & 2",
+          "zh": "练1. 烧倒是没有了，胃也不疼了，咳嗽也没事儿了，我现在的问题是晚上睡不着觉 → D 失眠 | 练2. 星期天免费，你何必今天去呢？→ A 星期天",
+          "p": "Practice 1 (insomnia) & Practice 2 (rhetorical question)",
+          "vi": "Luyện 1: 晚上睡不着觉 = 失眠 (3 đáp án kia đều đã hết); Luyện 2: câu phản vấn 何必 → A. Chủ nhật."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cấu trúc Nghe Phần 2 (Q21–45, slide 00:36): Q21–30 là hội thoại dài 2 lượt (10 câu); Q31–45 là đoạn văn độc thoại (15 câu).",
+    "Tổng kết Bài 4 (10:28): ① 掌握好话轮; ② 利用多余信息，抓住关键信息; ③ 注意对话中的回答方式 (đặc biệt là câu hỏi phản vấn)."
+  ]
+}

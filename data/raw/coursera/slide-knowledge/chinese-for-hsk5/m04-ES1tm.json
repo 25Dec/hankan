@@ -1,0 +1,80 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 4,
+  "moduleTitle": "汉语知识与技能·四 写作篇（一）",
+  "itemId": "ES1tm",
+  "lessonTitle": "第17课 汉语中的虚词 (Viết — Hư từ: Giới từ, Liên từ & 3 loại Trợ từ)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/ES1tm/zhi-shi-yu-ji-neng-di-17ke",
+  "durationSec": 432,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "介词", "p": "jiècí", "mEn": "n. preposition", "mVi": "giới từ" },
+    { "w": "连词", "p": "liáncí", "mEn": "n. conjunction", "mVi": "liên từ" },
+    { "w": "助词", "p": "zhùcí", "mEn": "n. particle", "mVi": "trợ từ" },
+    { "w": "由远而近", "p": "yóu yuǎn ér jìn", "mEn": "from far to near", "mVi": "từ xa tiến lại gần" },
+    { "w": "健身", "p": "jiànshēn", "mEn": "v. to work out; to keep fit", "mVi": "tập thể hình, rèn luyện sức khỏe" },
+    { "w": "干杯", "p": "gānbēi", "mEn": "v. to toast; cheers", "mVi": "cạn ly, nâng cốc chúc mừng" },
+    { "w": "经营", "p": "jīngyíng", "mEn": "v. to operate; to run a business", "mVi": "kinh doanh" },
+    { "w": "来着", "p": "láizhe", "mEn": "part. (recent past particle)", "mVi": "ấy nhỉ, vừa nãy (trợ từ động thái khẩu ngữ)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "3 nhóm Hư từ tiếng Hán — Đặc điểm & vai trò của Giới từ (介词)",
+      "structure": "Hư từ = 介词 + 连词 + 助词 | 介词 + 名词/代词/形容词/动词短语 → 介词短语 (dẫn xuất đối tượng, nơi chốn, thời gian, mục đích)",
+      "useVi": "Hư từ không mang nghĩa từ vựng trọn vẹn nhưng tần suất xuất hiện cực cao (~1.000 từ). Giới từ không bao giờ đứng một mình mà bắt buộc kết hợp với danh/đại/tính/cụm động từ tạo thành đoản ngữ giới từ để dẫn ra đối tượng (让), nơi chốn (从哪儿), thời gian (从去年), mục đích (为友谊).",
+      "timeLabel": "03:16",
+      "examples": [
+        {
+          "zh": "那个人由远而近，慢慢地走过来了。",
+          "p": "Nàge rén yóu yuǎn ér jìn, mànmàn de zǒu guòlái le.",
+          "en": "That person walked over slowly from afar.",
+          "vi": "Người đó từ xa tiến lại gần, chầm chậm bước tới. (giới từ + tính từ)"
+        },
+        {
+          "zh": "周六上午我除了洗衣服，什么也没干。",
+          "p": "Zhōuliù shàngwǔ wǒ chúle xǐ yīfu, shénme yě méi gàn.",
+          "en": "On Saturday morning I did nothing besides washing clothes.",
+          "vi": "Sáng thứ Bảy ngoài giặt quần áo ra tôi chẳng làm gì cả. (giới từ + cụm động từ)"
+        },
+        {
+          "zh": "我的自行车让王燕借走了。/ 咱们为友谊干杯。",
+          "p": "Wǒ de zìxíngchē ràng Wáng Yàn jièzǒu le. / Zánmen wèi yǒuyì gānbēi.",
+          "en": "My bicycle was borrowed by Wang Yan. / Let's toast to friendship.",
+          "vi": "Xe đạp của tôi bị Vương Yến mượn mất rồi. / Chúng ta cạn ly vì tình bạn nào."
+        }
+      ]
+    },
+    {
+      "t": "Liên từ (连词) & 3 loại Trợ từ (结构 · 动态 · 语气助词)",
+      "structure": "结构助词: 的、地、得、所、给 | 动态助词: 了、着、过、来着 | 语气助词: 啊、吧、吗、呢、嘛、了 (đều đọc thanh nhẹ)",
+      "useVi": "Liên từ nối từ/cụm từ đẳng lập (和, 以及) hoặc thể hiện quan hệ logic giữa các phân câu (因为…所以…, 与其…宁可…). Trợ từ chia 3 nhóm (kết cấu, động thái, ngữ khí), đều không đứng độc lập và đều đọc thanh nhẹ. Chú ý trợ từ động thái khẩu ngữ 来着 dùng cuối câu hỏi lại việc vừa xảy ra.",
+      "timeLabel": "05:56",
+      "examples": [
+        {
+          "zh": "与其麻烦别人，宁可自己辛苦一点儿。",
+          "p": "Yǔqí máfan biérén, nìngkě zìjǐ xīnkǔ yìdiǎnr.",
+          "en": "Rather than troubling others, I'd rather work a bit harder myself.",
+          "vi": "Thay vì làm phiền người khác, thà tự mình vất vả một chút."
+        },
+        {
+          "zh": "你刚才说这个菜叫什么名字来着？",
+          "p": "Nǐ gāngcái shuō zhège cài jiào shénme míngzi láizhe?",
+          "en": "What did you just say this dish was called again?",
+          "vi": "Vừa nãy bạn nói món ăn này tên là gì ấy nhỉ?"
+        },
+        {
+          "zh": "今天搬家，累得要死。/ 要迟到了，咱们快走吧！",
+          "p": "Jīntiān bānjiā, lèide yàosǐ. / Yào chídào le, zánmen kuài zǒu ba!",
+          "en": "Moving house today, I'm dead tired. / We're going to be late, let's hurry up!",
+          "vi": "Hôm nay chuyển nhà, mệt muốn chết. / Sắp muộn rồi, chúng ta mau đi thôi!"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Trong đề Viết Q99 không cho sẵn hư từ, nhưng gần như câu nào trong bài viết 80 chữ cũng cần hư từ để nối mạch câu đúng ngữ pháp.",
+    "Cần phân biệt hai chữ 了: 了 ngay sau động từ (买了一辆新车) là trợ từ động thái; 了 cuối câu (要迟到了) là trợ từ ngữ khí."
+  ]
+}

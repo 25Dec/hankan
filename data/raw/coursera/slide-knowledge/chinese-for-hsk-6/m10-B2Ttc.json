@@ -1,0 +1,60 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 10,
+  "moduleTitle": "考试指导 二 阅读考试指导篇（一）",
+  "itemId": "B2Ttc",
+  "lessonTitle": "第10课 阅读二考点与难点（二）（三）（四） (Đọc Phần 2 — Điền từ 2: Hư từ 虚词 · 16 Hậu tố 后缀 · Thành ngữ 成语)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/B2Ttc/kao-shi-zhi-dao-di-10ke",
+  "durationSec": 684,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "虚词", "p": "xūcí", "mEn": "n. function word (连词、副词、介词、助词)", "mVi": "hư từ (liên, phó, giới, trợ từ)" },
+    { "w": "后缀", "p": "hòuzhuì", "mEn": "n. suffix (度·率·化·力·家·迷·者·感·观·热·风·型·式·性·界·坛)", "mVi": "hậu tố (phụ tố đứng sau từ)" },
+    { "w": "利用率", "p": "lìyònglǜ", "mEn": "n. utilization rate (提高资源的利用率)", "mVi": "tỷ lệ tận dụng / sử dụng" },
+    { "w": "与其……不如……", "p": "yǔqí... bùrú...", "mEn": "conj. rather than A, it is better to B (fixed correlative pair)", "mVi": "thà rằng... còn hơn... / nói là A chi bằng nói B" },
+    { "w": "如释重负", "p": "rúshì zhòngfù", "mEn": "idiom. feel as if relieved of a heavy load", "mVi": "như trút được gánh nặng" },
+    { "w": "不以为然", "p": "bùyǐwéirán", "mEn": "idiom. not care; not take seriously; disapprove of", "mVi": "không lấy làm quan trọng, coi thường / không đồng tình" },
+    { "w": "漠不关心", "p": "mòbù guānxīn", "mEn": "idiom. completely indifferent; unconcerned", "mVi": "thờ ơ lãnh đạm, không hề quan tâm" },
+    { "w": "无所作为", "p": "wúsuǒ zuòwéi", "mEn": "idiom. attempt nothing and accomplish nothing", "mVi": "không làm nên trò trống gì" },
+    { "w": "不言而喻", "p": "bùyán éryù", "mEn": "idiom. self-evident; go without saying", "mVi": "không nói cũng hiểu rõ" },
+    { "w": "家喻户晓", "p": "jiāyù hùxiǎo", "mEn": "idiom. known to every household (near-synonyms: 妇孺皆知/尽人皆知/众所周知)", "mVi": "nhà nhà đều biết" },
+    { "w": "众说纷纭", "p": "zhòngshuō fēnyún", "mEn": "idiom. opinions vary widely (contrast: 众口一词/众口难调/人云亦云)", "mVi": "mỗi người một ý, bàn tán xôn xao không thống nhất" },
+    { "w": "众口一词", "p": "zhòngkǒu yīcí", "mEn": "idiom. speak with one voice; unanimous opinion", "mVi": "đồng thanh nhất trí" },
+    { "w": "人云亦云", "p": "rényún yìyún", "mEn": "idiom. echo what others say; parrot others blindly", "mVi": "nói leo theo người khác, không có chính kiến" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "考点（二）（三）Hư từ cặp cố định (虚词) & 16 hậu tố cấu tạo từ (常见后缀) hay ra trong Đọc Phần 2",
+      "structure": "① 虚词: Ghi nhớ trong câu mẫu để bắt cặp cố định cực nhanh (vd: 与其说…不如说… → chọn ngay B không cần đoán) · ② 16 后缀 cốt lõi trên slide: 度(知名度/透明度) · 率(增长率/利用率) · 化(现代化/绿化) · 力(创造力/说服力) · 家(评论家/书法家) · 迷(球迷/影迷) · 者(消费者/爱好者) · 感(责任感/优越感) · 观(人生观/世界观) · 热(足球热/旅游热) · 风(攀比风/抢购风, thường nghĩa xấu) · 型(外向型/事业型) · 式(男式/开放式) · 性(积极性/可行性) · 界(商界/文化界) · 坛(体坛/歌坛)",
+      "useVi": "Trong Đọc Phần 2, chỉ cần nhận ra 1 chỗ trống thuộc hư từ cặp cố định (như 与其…不如…) hoặc 1 chỗ trống phân biệt hậu tố (化 / 率 / 性 / 度 → 提高资源的利用率) là chốt đáp án trong vài giây. 16 hậu tố Hán-Việt này cũng có độ tương ứng rất cao với hậu tố Kanji tiếng Nhật (度・率・化・力・家・者・感・観・型・式・性・界).",
+      "timeLabel": "06:23",
+      "examples": [
+        {
+          "zh": "【虚词与后缀速解】① 与其说他们在竞争中失利，不如说他们败给自己不成熟的心态(B)；② 改善生产条件，提高资源的利用率，不断扩大范围，发挥更大作用(B)。",
+          "p": "① yǔqí shuō... bùrú shuō... (B); ② gǎishàn / lìyònglǜ / búduàn / fāhuī (B).",
+          "en": "Fixed pair 与其…不如… and suffix 率 (utilization rate) immediately identify answer B.",
+          "vi": "Cặp cố định '与其…不如…' và hậu tố '利用率' chốt ngay đáp án B."
+        }
+      ]
+    },
+    {
+      "t": "考点（四）Thành ngữ 4 chữ (成语辨析) — Chiến lược loại trừ theo cặp gần nghĩa & khác nghĩa",
+      "structure": "① Thành ngữ trong đề cương HSK 6 chỉ khoảng ~100+ thành ngữ — hoàn toàn có thể gom theo nhóm nghĩa để học thuộc · ② Chiến lược khi 1 câu có 2 chỗ thành ngữ: bỏ qua chỗ cả 4 thành ngữ gần nghĩa nhau (妇孺皆知 / 尽人皆知 / 家喻户晓 / 众所周知 đều = ai cũng biết), tập trung chốt ở chỗ 4 thành ngữ KHÁC nghĩa (众口一词 đồng thanh vs 众口难调 khó chiều mọi khẩu vị vs 众说纷纭 ý kiến bất đồng vs 人云亦云 nói hùa)",
+      "useVi": "Gặp câu điền thành ngữ, đừng mất thời gian phân tích chỗ mà 4 lựa chọn đồng nghĩa quá sát; hãy nhảy thẳng sang chỗ trống có 4 thành ngữ đối lập nghĩa rõ rệt rồi ghép nghĩa theo mạch văn.",
+      "timeLabel": "08:36",
+      "examples": [
+        {
+          "zh": "【例题1 & 2 成语辨析】① 孩子觉得受批评后如释重负，对过错也就“不以为然”了；父母“保持”沉默，孩子反而“紧张”→ D。② 女娲补天“家喻户晓”，但活动区域却“众说纷纭”，石碑“证实”了发源地 → C。",
+          "p": "① dānxīn / bùyǐwéirán / bǎochí / jǐnzhāng (D); ② jiāyù hùxiǎo / zhòngshuō fēnyún / yǒuguān / zhèngshí (C).",
+          "en": "Contrast 众说纷纭 (widely differing opinions) against 众口一词/人云亦云 to lock in C.",
+          "vi": "Chốt '不以为然' (coi thường lỗi lầm → D) và '众说纷纭' (mỗi người một ý → C)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Mẹo ôn thi (10:47): Toàn bộ đề cương HSK 6 chỉ có khoảng ~100+ thành ngữ; nên lập bảng gom nhóm đồng nghĩa / trái nghĩa để ôn dứt điểm."
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 5,
+  "moduleTitle": "Shopping and food",
+  "itemId": "0CQZE",
+  "lessonTitle": "Lesson 2 多少钱 Duōshao qián? How much is it?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/0CQZE/lecture",
+  "durationSec": 499,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "苹果", "p": "píngguǒ", "mEn": "apple", "mVi": "quả táo" },
+    { "w": "钱", "p": "qián", "mEn": "money", "mVi": "tiền" },
+    { "w": "元", "p": "yuán", "mEn": "yuan (written measure word for money)", "mVi": "tệ, đồng (văn viết)" },
+    { "w": "块", "p": "kuài", "mEn": "kuai (spoken measure word for money)", "mVi": "tệ, đồng (khẩu ngữ)" },
+    { "w": "先生", "p": "xiānsheng", "mEn": "Mr., sir, gentleman", "mVi": "ông, ngài, tiên sinh" },
+    { "w": "前面", "p": "qiánmiàn", "mEn": "front", "mVi": "phía trước" },
+    { "w": "那", "p": "nà", "mEn": "that", "mVi": "kia, đó" },
+    { "w": "件", "p": "jiàn", "mEn": "measure word for clothes", "mVi": "chiếc, bộ (lượng từ quần áo)" },
+    { "w": "衣服", "p": "yīfu", "mEn": "clothes", "mVi": "quần áo" },
+    { "w": "米饭", "p": "mǐfàn", "mEn": "cooked rice", "mVi": "cơm" },
+    { "w": "碗", "p": "wǎn", "mEn": "bowl", "mVi": "bát, chén (一碗米饭)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Hỏi giá tiền: [Món đồ] + 多少钱？",
+      "structure": "这/那 + Lượng từ + Danh từ + 多少钱？ | Trả lời: [Số] + 块 (钱)",
+      "useVi": "Mẫu câu hỏi giá trực tiếp không cần「是」; khẩu ngữ dùng「块」(có thể lược「钱」), văn viết/nhãn giá dùng「元」.",
+      "examples": [
+        { "zh": "这个多少钱？", "p": "Zhè ge duōshao qián?", "en": "How much is this?", "vi": "Cái này bao nhiêu tiền?" },
+        { "zh": "这本书多少钱？", "p": "Zhè běn shū duōshao qián?", "en": "How much is this book?", "vi": "Quyển sách này bao nhiêu tiền?" },
+        { "zh": "你的手机多少钱？", "p": "Nǐ de shǒujī duōshao qián?", "en": "How much is your mobile phone?", "vi": "Điện thoại của bạn bao nhiêu tiền?" }
+      ],
+      "timeLabel": "01:24"
+    },
+    {
+      "t": "Lượng từ mua sắm & định vị: 件 (quần áo), 碗 (cơm), 前面那件",
+      "structure": "这/那 + 件 + 衣服 | 一碗米饭 | 前面那件",
+      "useVi": "Phân biệt lượng từ đi kèm đồ vật:「件」cho áo/quần áo,「碗」cho cơm/canh,「个」cho táo/đồ vật chung.",
+      "examples": [
+        { "zh": "这件衣服多少钱？— 九十八块。", "p": "Zhè jiàn yīfu duōshao qián? — Jiǔshíbā kuài.", "en": "How much is this piece of clothing? — 98 yuan.", "vi": "Chiếc áo này bao nhiêu tiền? — 98 tệ." },
+        { "zh": "前面那件呢？— 那件六十九块。", "p": "Qiánmiàn nà jiàn ne? — Nà jiàn liùshíjiǔ kuài.", "en": "What about the one in front? — That one is 69 yuan.", "vi": "Còn chiếc ở phía trước thì sao? — Chiếc đó 69 tệ." }
+      ],
+      "timeLabel": "04:36"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue 1 (Mua táo)",
+      "timeLabel": "02:59",
+      "lines": [
+        { "speaker": "A", "zh": "你好！一个苹果多少钱？", "p": "Nǐ hǎo! Yí ge píngguǒ duōshao qián?", "en": "Hello! How much is one apple?", "vi": "Xin chào! Một quả táo bao nhiêu tiền?" },
+        { "speaker": "B", "zh": "五块钱。", "p": "Wǔ kuài qián.", "en": "5 yuan.", "vi": "5 tệ." },
+        { "speaker": "A", "zh": "我买三个苹果。", "p": "Wǒ mǎi sān ge píngguǒ.", "en": "I'll buy three apples.", "vi": "Tôi mua ba quả táo." },
+        { "speaker": "B", "zh": "好。三个苹果十五块。", "p": "Hǎo. Sān ge píngguǒ shíwǔ kuài.", "en": "Okay. Three apples are 15 yuan.", "vi": "Vâng. Ba quả táo 15 tệ." }
+      ]
+    },
+    {
+      "title": "Dialogue 2 (Mua quần áo)",
+      "timeLabel": "04:36",
+      "lines": [
+        { "speaker": "A", "zh": "先生，你好！", "p": "Xiānsheng, nǐ hǎo!", "en": "Hello Sir!", "vi": "Chào ông ạ!" },
+        { "speaker": "B", "zh": "你好！这件衣服多少钱？", "p": "Nǐ hǎo! Zhè jiàn yīfu duōshao qián?", "en": "Hello! How much is this piece of clothing?", "vi": "Chào bạn! Chiếc áo này bao nhiêu tiền?" },
+        { "speaker": "A", "zh": "九十八块。", "p": "Jiǔshíbā kuài.", "en": "98 yuan.", "vi": "98 tệ." },
+        { "speaker": "B", "zh": "前面那件呢？", "p": "Qiánmiàn nà jiàn ne?", "en": "What about the front one?", "vi": "Còn chiếc phía trước thì sao?" },
+        { "speaker": "A", "zh": "那件六十九块。", "p": "Nà jiàn liùshíjiǔ kuài.", "en": "That one is 69 yuan.", "vi": "Chiếc đó 69 tệ." }
+      ]
+    },
+    {
+      "title": "Dialogue 3 (Mua cơm)",
+      "timeLabel": "05:24",
+      "lines": [
+        { "speaker": "A", "zh": "米饭多少钱？", "p": "Mǐfàn duōshao qián?", "en": "How much is the rice?", "vi": "Cơm bao nhiêu tiền?" },
+        { "speaker": "B", "zh": "一块。", "p": "Yí kuài.", "en": "1 yuan.", "vi": "1 tệ (một bát cơm 一碗米饭)." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Listening Exercise + Đáp án (07:31): 1D (这件衣服多少钱？85块) | 2B (你买什么？我买苹果) | 3E (米饭多少钱？3块) | 4C (你在哪儿？我在商店) | 5A (你喜欢听音乐吗？不太喜欢)."
+  ]
+}

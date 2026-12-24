@@ -1,0 +1,69 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 6,
+  "moduleTitle": "汉语知识与技能  六 语法词汇篇（二）",
+  "itemId": "ja9PD",
+  "lessonTitle": "第26课 语法词汇（六）副词2 (Phó từ phạm vi 唯独/统统/大体/不止/皆/亦 & Tần suất 时而/时常/不时/屡次)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/ja9PD/zhi-shi-yu-ji-neng-di-26ke",
+  "durationSec": 505,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "唯独", "p": "wéidú", "mEn": "adv. only; alone (singling out one exception)", "mVi": "duy nhất chỉ có, riêng mỗi (唯独他沉默不语)" },
+    { "w": "统统", "p": "tǒngtǒng", "mEn": "adv. all; completely; entirely (colloquial/emphatic)", "mVi": "tất tần tật, toàn bộ" },
+    { "w": "大体", "p": "dàtǐ", "mEn": "adv./n. roughly; on the whole; in general", "mVi": "đại thể, nhìn chung (大体相同/平衡)" },
+    { "w": "不止", "p": "bùzhǐ", "mEn": "adv./v. more than; not limited to (exceeding a number)", "mVi": "không chỉ, hơn mức (不止发生了一次 / 不止六十岁)" },
+    { "w": "皆", "p": "jiē", "mEn": "adv. all; every (literary = 都: 众人皆知, 啼笑皆非)", "mVi": "đều, thảy đều (văn viết = 都)" },
+    { "w": "亦", "p": "yì", "mEn": "adv. also; too (literary = 也: 人云亦云, 反之亦然)", "mVi": "cũng (văn viết = 也)" },
+    { "w": "时而", "p": "shí'ér", "mEn": "adv. now and then; sometimes... sometimes... (时而…时而…)", "mVi": "thỉnh thoảng; lúc thì… lúc thì…" },
+    { "w": "时常", "p": "shícháng", "mEn": "adv. often; frequently (= 常常/经常)", "mVi": "thường xuyên" },
+    { "w": "不时", "p": "bùshí", "mEn": "adv. from time to time; every now and then", "mVi": "thỉnh thoảng lại, chốc chốc lại (不时看表)" },
+    { "w": "屡次", "p": "lǚcì", "mEn": "adv. repeatedly; time and again", "mVi": "nhiều lần, hết lần này đến lần khác" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "6 Phó từ chỉ phạm vi HSK 6: 唯独 · 统统 · 大体 · 不止 · 皆 (= 都) · 亦 (= 也)",
+      "structure": "唯独 (tách riêng 1 ngoại lệ) · 统统 (toàn bộ 100%) · 大体 (phần lớn/nhìn chung) · 不止 + số lượng (vượt quá con số) · 皆 (văn viết = 都) · 亦 (văn viết = 也)",
+      "useVi": "Phân biệt chuẩn sắc thái và văn phong: '唯独' nhấn mạnh sự đối lập của duy nhất 1 cá thể giữa số đông ('大家都在议论，唯独他沉默不语'); '统统' nhấn mạnh bao trùm toàn bộ không sót cái nào; '不止' luôn đi với con số/số lần để chỉ VƯỢT QUÁ; '皆' và '亦' là phó từ văn ngôn hay kết tinh trong thành ngữ bốn chữ (众人皆知, 啼笑皆非, 人云亦云, 反之亦然).",
+      "timeLabel": "04:36",
+      "examples": [
+        {
+          "zh": "大家都在议论，唯独他沉默不语。| 这些事情统统由你负责。| 我们的观点大体相同。| 看他的样子，不止六十岁吧？",
+          "p": "Wéidú tā chénmò bùyǔ | tǒngtǒng yóu nǐ fùzé | dàtǐ xiāngtóng | bùzhǐ liùshí suì ba?",
+          "en": "Everyone talked except him; you handle all of these; broadly similar views; he looks over sixty.",
+          "vi": "Ai cũng bàn tán, riêng mỗi anh ấy im lặng | Mọi việc này tất cả do bạn phụ trách | Quan điểm đại thể giống nhau | Nhìn ông ấy chắc hơn 60 tuổi."
+        },
+        {
+          "zh": "这件事众人皆知。| 这些荒谬的话简直令人啼笑皆非。| 要学会独立思考，而不要人云亦云。| 你尊重别人，别人才会尊重你，反之亦然。",
+          "p": "Zhòngrén jiēzhī | tíxiào jiēfēi | rényún yìyún | fǎnzhī yìrán.",
+          "en": "Known to all; neither to laugh nor cry; parrot others; vice versa.",
+          "vi": "Chuyện này ai ai cũng biết | Dở khóc dở cười | Đừng hùa theo lời người khác | Ngược lại cũng vậy."
+        }
+      ]
+    },
+    {
+      "t": "4 Phó từ chỉ tần suất HSK 6: 时而(…时而…) · 时常 · 不时 · 屡次",
+      "structure": "时而 (không định kỳ; điệp dùng 时而A，时而B chỉ luân phiên) · 时常 (= 常常/经常) · 不时 (chốc chốc lại lặp trong khoảng ngắn) · 屡次 (hết lần này tới lần khác — khuyên nhủ hoặc lập kỷ lục)",
+      "useVi": "Phân biệt 4 mức tần suất rất hay bẫy nhau ở Đọc P2 HSK 6: '时而' có thể dùng cặp '时而下雨，时而晴天' (lúc mưa lúc nắng); '不时' mô tả hành động nhỏ lặp đi lặp lại chốc lát ('上课的时候不时看表 / 不时向外张望'); '时常' là thường xuyên theo thói quen dài hạn; '屡次' nhấn mạnh số lần lặp lại rõ rệt (屡次告诫 / 屡次创造新纪录).",
+      "timeLabel": "07:35",
+      "examples": [
+        {
+          "zh": "清晨，窗外时而传来几声鸟鸣。| 这几天时而下雨，时而晴天。| 这种事时常发生，没什么可大惊小怪的。",
+          "p": "Shí'ér chuánlái jǐ shēng niǎomíng | shí'ér xiàyǔ, shí'ér qíngtiān | shícháng fāshēng.",
+          "en": "Occasional birdsong; alternating rain and sun; happens frequently.",
+          "vi": "Sáng sớm ngoài cửa sổ thỉnh thoảng vọng tiếng chim | Mấy hôm nay lúc mưa lúc nắng | Chuyện này xảy ra thường xuyên."
+        },
+        {
+          "zh": "上课的时候，你不时看表，有什么着急的事情吗？| 我们屡次告诫你，你为什么不听？| 运动员们屡次创造出新纪录。",
+          "p": "Bùshí kànbiǎo | lǚcì gàojiè nǐ | lǚcì chuàngzào chū xīn jìlù.",
+          "en": "Glancing at the watch repeatedly in class; warned you time and again; repeatedly broke new records.",
+          "vi": "Trong giờ học bạn cứ chốc chốc lại nhìn đồng hồ | Chúng tôi nhiều lần căn dặn bạn | Vận động viên liên tục lập kỷ lục mới."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "4 thành ngữ đắt giá từ '皆' và '亦': 众人皆知 (ai cũng biết), 啼笑皆非 (dở khóc dở cười), 人云亦云 (nhai lại ý người khác), 反之亦然 (ngược lại cũng vậy)."
+  ]
+}

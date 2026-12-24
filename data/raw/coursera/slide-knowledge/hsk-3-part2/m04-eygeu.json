@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Practices and Test Strategies",
+  "itemId": "eygeu",
+  "lessonTitle": "第四课 阅读第三部分 Reading III",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/eygeu/yue-du-yue-du-di-61ti-di-70ti",
+  "durationSec": 455,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "新鲜", "p": "xīnxiān", "mEn": "fresh", "mVi": "tươi mới" },
+    { "w": "离开", "p": "líkāi", "mEn": "to leave", "mVi": "rời khỏi" },
+    { "w": "借", "p": "jiè", "mEn": "to borrow", "mVi": "mượn (有借有还，再借不难)" },
+    { "w": "还", "p": "huán", "mEn": "to return", "mVi": "trả lại" },
+    { "w": "相信", "p": "xiāngxìn", "mEn": "to trust", "mVi": "tin tưởng" },
+    { "w": "才", "p": "cái", "mEn": "not until (late)", "mVi": "mãi đến… mới… (两点才睡觉)" },
+    { "w": "层", "p": "céng", "mEn": "floor; deck; layer", "mVi": "tầng (上下两层)" },
+    { "w": "清楚", "p": "qīngchu", "mEn": "clear; clearly", "mVi": "rõ ràng (看得更清楚)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Tổng kết 5 nhóm câu hỏi Đọc Phần 3 (H31005 Reading III Summary)",
+      "structure": "1. Ý chính đoạn: 根据这段话，可以知道 | 2. Ý chính câu: 这句话的主要意思是 / 主要想告诉我们 | 3. Nguyên nhân: 为什么……？ | 4. Chi tiết: 关于……，可以知道 | 5. Suy đoán: 说话人可能是做什么的？",
+      "useVi": "Bảng tổng kết toàn diện 5 dạng câu hỏi trong Đọc Phần 3 HSK 3 (06:27–07:00). Nắm chắc từng loại giúp xác định đúng phạm vi tìm đáp án: tìm từ đồng nghĩa (其实很简单 = 很容易做; 球赛 = 比赛), thành ngữ (有借有还，再借不难 → 要记得还), hoặc suy luận trực tiếp (拿着鲜花站在门口 → 要送她花).",
+      "examples": [
+        { "zh": "中国有句老话，叫“有借有还，再借不难”…… ★ 借了别人的东西：A 要记得还", "p": "Yǒu jiè yǒu huán, zài jiè bù nán... ★ Jiè le biérén de dōngxi: A yào jìde huán", "en": "A Chinese saying goes: 'Return what you borrow, and borrowing again won't be hard.' -> A Remember to return it", "vi": "Có vay có trả, lần sau mượn lại không khó → A Phải nhớ trả lại." },
+        { "zh": "这辆车有上下两层，很多人都愿意坐上边那层，因为坐得高，眼睛看得远。★ 关于这辆车，可以知道：B 一共有两层", "p": "Zhè liàng chē yǒu shàngxià liǎng céng... ★ Guānyú zhè liàng chē: B yígòng yǒu liǎng céng", "en": "This bus has two decks (upper and lower) -> B Has two decks in total.", "vi": "Chiếc xe này có hai tầng trên dưới → B Tổng cộng có hai tầng." }
+      ],
+      "timeLabel": "06:27"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "H31005 Reading III (6 đoạn văn luyện tập) — Phân tích đáp án",
+      "timeLabel": "01:07",
+      "lines": [
+        { "speaker": "Đoạn 1", "zh": "你的菜单里有水果饭吗？……其实很简单，把米饭做好后，再把一块儿一块儿新鲜的水果放进去，水果饭就完成了。★ 水果饭：→ B 很容易做", "p": "Qíshí hěn jiǎndān... → B hěn róngyì zuò", "en": "Actually very simple -> B Very easy to make.", "vi": "Thật ra rất đơn giản → B Rất dễ làm." },
+        { "speaker": "Đoạn 2", "zh": "听说你下个星期就要离开北京回国了？我下星期不在北京，没办法去机场送你了，这个小熊猫送给你。★ 他为什么现在送礼物？→ C 下星期不在北京", "p": "Wǒ xià xīngqī bú zài Běijīng, méi bànfǎ qù jīchǎng sòng nǐ le. → C xià xīngqī bú zài Běijīng", "en": "Won't be in Beijing next week -> C Not in Beijing next week.", "vi": "Tuần sau không ở Bắc Kinh nên không ra sân bay tiễn được → C Tuần sau không ở Bắc Kinh." },
+        { "speaker": "Đoạn 3", "zh": "中国有句老话，叫“有借有还，再借不难”，是说向别人借的东西，用完就要还回去，这样才能让别人相信你。★ 借了别人的东西：→ A 要记得还", "p": "Yǒu jiè yǒu huán, zài jiè bù nán → A yào jìde huán", "en": "Return borrowed things after using -> A Remember to return.", "vi": "Dùng xong phải trả lại để người khác tin tưởng → A Phải nhớ trả lại." },
+        { "speaker": "Đoạn 4", "zh": "小王上午脸色不太好，同事们以为他病了，问他怎么了，他笑着回答说：“昨晚看球赛，两点才睡觉。” ★ 小王昨天晚上：→ B 看比赛了", "p": "Zuówǎn kàn qiúsài, liǎng diǎn cái shuìjiào. → B kàn bǐsài le", "en": "Watched a ball game until 2am -> B Watched a match.", "vi": "Tối qua xem trận bóng, 2 giờ mới ngủ → B Xem thi đấu." },
+        { "speaker": "Đoạn 5", "zh": "2月14号早上，她正要去上班的时候，突然看到男朋友拿着鲜花站在门口，她这才明白今天是他们的节日。★ 根据这段话，可以知道：→ C 男朋友要送她花", "p": "Kàndào nánpéngyou názhe xiānhuā zhàn zài ménkǒu... → C nánpéngyou yào sòng tā huā", "en": "Boyfriend standing at the door holding fresh flowers on Feb 14 -> C Going to give her flowers.", "vi": "Sáng 14/2 bạn trai cầm hoa đứng trước cửa → C Bạn trai định tặng hoa cho cô ấy." },
+        { "speaker": "Đoạn 6", "zh": "这辆车有上下两层，很多人都愿意坐上边那层，因为坐得高，眼睛看得远，一路上经过的地方，你都可以看得更清楚。★ 关于这辆车，可以知道：→ B 一共有两层", "p": "Zhè liàng chē yǒu shàngxià liǎng céng... → B yígòng yǒu liǎng céng", "en": "Double-decker bus -> B Has two levels in total.", "vi": "Xe buýt hai tầng trên dưới → B Tổng cộng có 2 tầng." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Tổng kết đáp án H31005 Đọc Phần 3: 1-B, 2-C, 3-A, 4-B, 5-C, 6-B.",
+    "5 mẫu câu hỏi cốt lõi Reading III (06:27–07:00): 根据这段话，可以知道 / 这句话的主要意思是 / 为什么……？ / 关于……，可以知道 / 说话人可能是做什么的？"
+  ]
+}

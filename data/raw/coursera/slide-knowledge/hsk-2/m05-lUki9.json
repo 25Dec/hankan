@@ -1,0 +1,70 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 5,
+  "moduleTitle": "Week 5 Ask for opinions, comments and suggestion",
+  "itemId": "lUki9",
+  "lessonTitle": "Lesson 17 我觉得红的漂亮 Wǒ Juéde Hónɡ de Piàoliɑnɡ",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/lUki9/di-17ke",
+  "durationSec": 510,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "新", "p": "xīn", "mEn": "new", "mVi": "mới" },
+    { "w": "颜色", "p": "yánsè", "mEn": "color", "mVi": "màu sắc" },
+    { "w": "黑", "p": "hēi", "mEn": "black", "mVi": "đen, màu đen" },
+    { "w": "手表", "p": "shǒubiǎo", "mEn": "watch", "mVi": "đồng hồ đeo tay" },
+    { "w": "后天", "p": "hòutiān", "mEn": "the day after tomorrow", "mVi": "ngày kia" },
+    { "w": "生日", "p": "shēngrì", "mEn": "birthday", "mVi": "sinh nhật" },
+    { "w": "送", "p": "sòng", "mEn": "to give (as a present)", "mVi": "tặng (quà)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "So sánh hơn kèm số liệu chênh lệch cụ thể:「A 比 B + Tính từ + Số lượng」",
+      "structure": "A + 比 (bǐ) + B + Adj. + [Specific Difference]",
+      "useVi": "Đặt con số chênh lệch cụ thể (6 tuổi, 100 tệ...) NGAY SAU tính từ trong câu chữ「比」để diễn tả mức độ hơn chính xác.",
+      "examples": [
+        { "zh": "他比弟弟大6岁。", "p": "Tā bǐ dìdi dà liù suì.", "en": "He is 6 years older than his younger brother.", "vi": "Anh ấy lớn hơn em trai 6 tuổi." },
+        { "zh": "这件衣服比那件贵100块。", "p": "Zhè jiàn yīfu bǐ nà jiàn guì yìbǎi kuài.", "en": "This piece of clothing is 100 yuan more expensive than that one.", "vi": "Chiếc áo này đắt hơn chiếc kia 100 tệ." }
+      ],
+      "timeLabel": "05:23"
+    },
+    {
+      "t": "Định ngữ động từ / mệnh đề với「的」: Verb Phrase + 的 + Noun",
+      "structure": "[Subj. + Verb / Verb Phrase] + 的 (de) + Head Noun",
+      "useVi": "Một động từ hoặc cụm chủ-vị có thể đứng TRƯỚC「的」để bổ nghĩa (làm định ngữ) cho danh từ đứng sau nó (trà đỏ chồng mới mua, người hát cùng bạn).",
+      "examples": [
+        { "zh": "我丈夫新买的红茶，你来一杯？", "p": "Wǒ zhàngfu xīn mǎi de hóngchá, nǐ lái yì bēi?", "en": "Would you like a cup of the black tea my husband just bought?", "vi": "Trà đỏ chồng tôi mới mua, bạn làm một tách nhé?" },
+        { "zh": "和你一起唱歌的人是谁？", "p": "Hé nǐ yìqǐ chànggē de rén shì shuí?", "en": "Who is the person singing with you?", "vi": "Người hát cùng với bạn là ai thế?" },
+        { "zh": "这是你新买的手表吧？", "p": "Zhè shì nǐ xīn mǎi de shǒubiǎo ba?", "en": "This is your newly bought watch, right?", "vi": "Đây là chiếc đồng hồ bạn mới mua phải không?" }
+      ],
+      "timeLabel": "05:56"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Chọn màu điện thoại mới",
+      "timeLabel": "01:40",
+      "lines": [
+        { "speaker": "A", "zh": "我想买个新手机，你们觉得哪个颜色的漂亮？", "p": "Wǒ xiǎng mǎi gè xīn shǒujī, nǐmen juéde nǎ gè yánsè de piàoliang?", "en": "I want to buy a new phone; which color do you think is prettier?", "vi": "Mình muốn mua điện thoại mới, các bạn thấy màu nào đẹp?" },
+        { "speaker": "B", "zh": "我觉得红的漂亮。", "p": "Wǒ juéde hóng de piàoliang.", "en": "I think the red one is pretty.", "vi": "Mình thấy màu đỏ đẹp." },
+        { "speaker": "C", "zh": "我觉得黑的漂亮，也比红的便宜100块。", "p": "Wǒ juéde hēi de piàoliang, yě bǐ hóng de piányi yìbǎi kuài.", "en": "I think the black one is pretty, and it's 100 yuan cheaper than the red one too.", "vi": "Mình thấy màu đen đẹp, lại còn rẻ hơn màu đỏ 100 tệ." },
+        { "speaker": "A", "zh": "好，我买黑的。", "p": "Hǎo, wǒ mǎi hēi de.", "en": "Okay, I'll buy the black one.", "vi": "Được, mình mua cái màu đen." }
+      ]
+    },
+    {
+      "title": "Text (二) — Quà sinh nhật",
+      "timeLabel": "01:55",
+      "lines": [
+        { "speaker": "A", "zh": "这是你新买的手表吧？真漂亮！", "p": "Zhè shì nǐ xīn mǎi de shǒubiǎo ba? Zhēn piàoliang!", "en": "Is this your newly bought watch? So pretty!", "vi": "Đây là chiếc đồng hồ cậu mới mua à? Đẹp thật!" },
+        { "speaker": "B", "zh": "不是我买的，是我生日那天我爸送我的。", "p": "Bú shì wǒ mǎi de, shì wǒ shēngrì nà tiān wǒ bà sòng wǒ de.", "en": "I didn't buy it; my dad gave it to me on my birthday.", "vi": "Không phải mình mua, là bố tặng mình vào ngày sinh nhật đấy." },
+        { "speaker": "A", "zh": "后天是我的生日，不知道我爸会送我什么。", "p": "Hòutiān shì wǒ de shēngrì, bù zhīdào wǒ bà huì sòng wǒ shénme.", "en": "The day after tomorrow is my birthday; I wonder what my dad will give me.", "vi": "Ngày kia là sinh nhật mình, không biết bố sẽ tặng gì nhỉ." },
+        { "speaker": "B", "zh": "你希望是什么？", "p": "Nǐ xīwàng shì shénme?", "en": "What do you hope it is?", "vi": "Cậu mong là gì?" },
+        { "speaker": "A", "zh": "自行车。", "p": "Zìxíngchē.", "en": "A bicycle.", "vi": "Một chiếc xe đạp." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Chuỗi 5 ngày liên tiếp trên slide (03:47): 前天 (hôm kia) — 昨天 (hôm qua) — 今天 (hôm nay) — 明天 (ngày mai) — 后天 (ngày kia); lượng từ đồng hồ: 一块手表.",
+    "Exercise 2 — Viết lại câu (07:32): 1. 我比弟弟大四岁 | 2. 这个手机比那个贵500块 | 3. 我很喜欢昨天买的电脑 | 4. 妈妈吃了我做的晚饭，很高兴。"
+  ]
+}

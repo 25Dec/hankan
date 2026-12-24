@@ -1,0 +1,86 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 1,
+  "moduleTitle": "汉语知识与技能一  听力理解篇（一）",
+  "itemId": "Ww9Fl",
+  "lessonTitle": "第1课 医疗健康 (Nghe hiểu: Ăn vặt đúng thời điểm & Cấu trúc 只要…就… / 以免 / 以便)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/Ww9Fl/yi-liao-jian-kang",
+  "durationSec": 855,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "零食", "p": "língshí", "mEn": "n. snacks", "mVi": "đồ ăn vặt" },
+    { "w": "不利", "p": "bùlì", "mEn": "adj. disadvantageous; unfavorable; harmful", "mVi": "bất lợi, có hại (đối lập: 有利)" },
+    { "w": "餐", "p": "cān", "mEn": "n. meal (三餐, 下一餐)", "mVi": "bữa ăn" },
+    { "w": "固定", "p": "gùdìng", "mEn": "adj. fixed; regular", "mVi": "cố định" },
+    { "w": "佳", "p": "jiā", "mEn": "adj. good; fine (formal: 最佳时间)", "mVi": "tốt đẹp, tuyệt hảo (văn viết)" },
+    { "w": "正值", "p": "zhèngzhí", "mEn": "v. just in (a period/season)", "mVi": "đúng vào dịp/lúc (正值两餐之间)" },
+    { "w": "血糖值", "p": "xuètángzhí", "mEn": "n. blood sugar level", "mVi": "chỉ số đường huyết" },
+    { "w": "消除", "p": "xiāochú", "mEn": "v. to clear up; to eliminate", "mVi": "xóa bỏ, giải tỏa (消除疲劳)" },
+    { "w": "调节", "p": "tiáojié", "mEn": "v. to adjust; to regulate", "mVi": "điều tiết, điều chỉnh (调节心情)" },
+    { "w": "缓解", "p": "huǎnjiě", "mEn": "v. to relieve; to ease; to alleviate", "mVi": "làm dịu, giảm bớt (缓解压力)" },
+    { "w": "压力", "p": "yālì", "mEn": "n. pressure; stress", "mVi": "áp lực" },
+    { "w": "坚果", "p": "jiānguǒ", "mEn": "n. nut; dry fruit", "mVi": "các loại hạt cứng (quả hạch)" },
+    { "w": "粒", "p": "lì", "mEn": "m.w. grain; pellet (small round particles)", "mVi": "hạt, viên (两粒坚果, 一粒米)" },
+    { "w": "益处", "p": "yìchù", "mEn": "n. benefit; advantage", "mVi": "lợi ích (对身体很有益处)" },
+    { "w": "驱逐", "p": "qūzhú", "mEn": "v. to drive out; to expel", "mVi": "xua đuổi, đẩy lùi (驱逐饥饿感)" },
+    { "w": "效率", "p": "xiàolǜ", "mEn": "n. efficiency", "mVi": "hiệu suất (提高工作效率)" },
+    { "w": "热量", "p": "rèliàng", "mEn": "n. heat quantity; calories", "mVi": "nhiệt lượng, calo" },
+    { "w": "以免", "p": "yǐmiǎn", "mEn": "conj. in order to avoid; lest", "mVi": "để tránh, kẻo" },
+    { "w": "进食", "p": "jìnshí", "mEn": "v. to take food; to have a meal (formal)", "mVi": "ăn uống, nạp thức ăn (văn viết)" },
+    { "w": "替补品", "p": "tìbǔpǐn", "mEn": "n. substitute product", "mVi": "sản phẩm thay thế, đồ bổ sung thay bữa" },
+    { "w": "以便", "p": "yǐbiàn", "mEn": "conj. in order to; so that", "mVi": "để tiện, nhằm mục đích" },
+    { "w": "酸奶", "p": "suānnǎi", "mEn": "n. yogurt", "mVi": "sữa chua" },
+    { "w": "能量", "p": "néngliàng", "mEn": "n. energy", "mVi": "năng lượng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cặp liên từ mục đích văn viết HSK 6: 以免 (để tránh) vs 以便 (để tiện/nhằm)",
+      "structure": "Vế 1 (biện pháp/lời khuyên) + 以免 + hậu quả xấu cần tránh | Vế 1 (hành động) + 以便 + mục đích tích cực muốn đạt",
+      "useVi": "Cả hai đều mở đầu vế sau biểu thị mục đích trong văn thuyết minh/báo chí HSK 6: '以免' dẫn ra điều bất lợi muốn phòng tránh (热量不能太高，以免影响下一餐的进食); '以便' dẫn ra mục đích thuận lợi muốn dễ dàng thực hiện (越早吃越好，以便及时补充能量).",
+      "timeLabel": "06:26",
+      "examples": [
+        {
+          "zh": "这时选择的零食，热量不能太高，以免影响接下来的工作和下一餐的进食。",
+          "p": "Zhè shí xuǎnzé de língshí, rèliàng bù néng tài gāo, yǐmiǎn yǐngxiǎng jiē xiàlái de gōngzuò hé xià yī cān de jìnshí.",
+          "en": "Snacks chosen at this time must not be too high in calories, lest they affect upcoming work and the next meal.",
+          "vi": "Đồ ăn vặt chọn lúc này không được quá nhiều calo, để tránh ảnh hưởng tới công việc kế tiếp và bữa ăn sau."
+        },
+        {
+          "zh": "如果三餐不固定，作为替补品的零食当然是越早吃越好，以便及时为身体补充能量。",
+          "p": "Rúguǒ sāncān bù gùdìng, zuòwéi tìbǔpǐn de língshí dāngrán shì yuè zǎo chī yuè hǎo, yǐbiàn jíshí wèi shēntǐ bǔchōng néngliàng.",
+          "en": "If meals are irregular, substitute snacks are best eaten early so as to replenish energy in time.",
+          "vi": "Nếu ba bữa không cố định, đồ ăn vặt thay thế đương nhiên ăn càng sớm càng tốt để kịp thời bổ sung năng lượng cho cơ thể."
+        }
+      ]
+    },
+    {
+      "t": "Đoản văn nghe chủ đề Y tế – Sức khỏe: 最佳时间 · 正值 · 不仅…还…",
+      "structure": "一说起…，很多人都认为… | 正值 + khoảng thời gian/mùa | 不仅 + V1，还 + V2 | 越 + A + 越 + B",
+      "useVi": "Bài nghe thuyết minh sức khỏe HSK 6 thường mở bằng quan niệm phổ biến ('一说起吃零食，很多人都认为对健康不利'), sau đó lật ngược bằng '其实' và nêu thời điểm/lưu ý khoa học. Đáp án 4 câu nghe (Q34–37): Q34-D (上午10点和下午3点左右), Q35-A (下午茶), Q36-D (热量不能太高), Q37-A (两餐间适合吃零食).",
+      "timeLabel": "11:46",
+      "examples": [
+        {
+          "zh": "如果三餐固定，上午十点和下午三点左右是吃零食的最佳时间。此时正值两餐之间，人体血糖值较低，适当补充些能量，可以消除疲劳，调节心情，缓解压力。",
+          "p": "Rúguǒ sāncān gùdìng, shàngwǔ shí diǎn hé xiàwǔ sān diǎn zuǒyòu shì chī língshí de zuìjiā shíjiān. Cǐshí zhèngzhí liǎng cān zhījiān...",
+          "en": "Around 10 a.m. and 3 p.m., right between meals when blood sugar is low, light snacks relieve fatigue and stress.",
+          "vi": "Nếu ba bữa cố định, khoảng 10 giờ sáng và 3 giờ chiều là thời điểm vàng ăn vặt — đúng khoảng giữa hai bữa khi đường huyết thấp, bổ sung nhẹ giúp xóa mệt mỏi, điều tiết tâm trạng và giảm áp lực."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听短文：合理吃零食 (Q34–37)",
+      "lines": [
+        { "speaker": "短文", "zh": "一说起吃零食，很多人都认为是不好的习惯，对健康不利。其实，有些时候，人是需要零食的，只要在合适的时间吃零食，就可以让你更健康。", "p": "Yī shuōqǐ chī língshí, hěn duō rén dōu rènwéi shì bù hǎo de xíguàn, duì jiànkāng bùlì. Qíshí, zhǐyào zài héshì de shíjiān chī língshí, jiù kěyǐ ràng nǐ gèng jiànkāng.", "vi": "Hễ nhắc tới ăn vặt, nhiều người cho là thói quen xấu. Kỳ thực chỉ cần ăn đúng thời điểm sẽ giúp khỏe mạnh hơn." },
+        { "speaker": "短文", "zh": "如果三餐固定，上午十点和下午三点左右是吃零食的最佳时间。此时正值两餐之间，人体血糖值较低，适当补充些能量，可以消除疲劳，调节心情，缓解压力。这时，吃两粒坚果，喝一杯酸奶，再吃点水果，对身体很有益处。", "p": "Shàngwǔ shí diǎn hé xiàwǔ sān diǎn zuǒyòu shì chī língshí de zuìjiā shíjiān... chī liǎng lì jiānguǒ, hē yī bēi suānnǎi, zài chī diǎn shuǐguǒ, duì shēntǐ hěn yǒu yìchù.", "vi": "10h sáng và 3h chiều là lúc tốt nhất để ăn 2 hạt khô, 1 cốc sữa chua và chút trái cây." },
+        { "speaker": "短文", "zh": "广东等地流行的下午茶就是这样，一杯红茶或咖啡，加上几块饼干或蛋糕，不仅驱逐了饥饿感，还使人心情变得愉悦，可以提高工作效率。这时选择的零食，热量不能太高，以免影响接下来的工作和下一餐的进食。", "p": "Guǎngdōng děng dì liúxíng de xiàwǔchá jiùshì zhèyàng... bùjǐn qūzhú le jī'ègǎn, hái shǐ rén xīnqíng biànde yúyuè...", "vi": "Trà chiều Quảng Đông vừa xua cơn đói vừa giúp vui vẻ, tăng hiệu suất — nhưng cần tránh đồ quá nhiều calo." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Chủ đề mở rộng Y tế – Sức khỏe hay thi HSK 6 (slide 13:26): ① 哭对于健康是有利还是不利？ ② 晕机的人乘坐飞机应该坐在哪里？ ③ 运动可能产生什么心理效果？ ④ 人为什么会打哈欠？ ⑤ 色彩对人有什么作用？",
+    "Lưu ý từ văn viết: 佳 (= 好: 最佳时间/成绩不佳), 进食 (= 吃饭), 驱逐/驱除饥饿感, 粒 (lượng từ cho vật nhỏ tròn: 一粒米/两粒坚果)."
+  ]
+}

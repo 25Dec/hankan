@@ -1,0 +1,48 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 8,
+  "moduleTitle": "汉语知识与技能·八 写作篇（二）",
+  "itemId": "oljW6",
+  "lessonTitle": "第40课 表达方法——说明 (Viết — Thuyết minh: 4 yêu cầu, 3 trình tự 时间/空间/逻辑 & 2 bài mẫu Q100)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/oljW6/zhi-shi-yu-ji-neng-di-40ke",
+  "durationSec": 519,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "说明", "p": "shuōmíng", "mEn": "v./n. to explain; exposition", "mVi": "thuyết minh, giải thích rõ" },
+    { "w": "简明扼要", "p": "jiǎnmíng èyào", "mEn": "idiom: concise and to the point", "mVi": "ngắn gọn súc tích" },
+    { "w": "客观", "p": "kèguān", "mEn": "adj. objective", "mVi": "khách quan" },
+    { "w": "条理", "p": "tiáolǐ", "mEn": "n. orderly arrangement; coherence", "mVi": "mạch lạc, có trình tự" },
+    { "w": "一目了然", "p": "yímù liǎorán", "mEn": "idiom: clear at a glance", "mVi": "nhìn qua là hiểu ngay" },
+    { "w": "缩手缩脚", "p": "suōshǒu suōjiǎo", "mEn": "idiom: timid; shrinking back", "mVi": "rụt rè, co tay co chân" },
+    { "w": "一马当先", "p": "yìmǎ dāngxiān", "mEn": "idiom: to take the lead", "mVi": "đi đầu, tiên phong dẫn lối" },
+    { "w": "伟大", "p": "wěidà", "mEn": "adj. great; mighty; noble", "mVi": "vĩ đại, cao cả" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "4 nguyên tắc & 3 trình tự Thuyết minh (时间 · 空间 · 逻辑顺序) cho Viết tranh Q100",
+      "structure": "4 nguyên tắc: ① 客观性 · ② 科学性 · ③ 条理性 · ④ 准确性 | 3 trình tự: ① 时间顺序 · ② 空间顺序 (从上到下 / 从左到右 / 从内到外) · ③ 逻辑顺序 (从总到分 / 从具体到抽象 / 从原因到结果)",
+      "useVi": "Thuyết minh giải thích khách quan hình dáng, tính chất, công dụng của sự vật thực thể hoặc đạo lý trừu tượng. Cùng một bức tranh (biển cấm câu cá), Bài 38 viết kiểu Nghị luận (nêu quan điểm cần thiết), còn Bài 40 viết kiểu Thuyết minh theo trình tự không gian (vuông → vòng tròn → cá & lưỡi câu → gạch chéo → ý nghĩa cấm câu). Với tranh gấu mẹ dẫn đàn con qua sông, kết hợp trình tự thời gian (tả cảnh cụ thể) → trình tự logic từ cụ thể đến trừu tượng (ca ngợi tình mẫu tử).",
+      "timeLabel": "06:59",
+      "examples": [
+        {
+          "zh": "[Bài mẫu 1 — Thuyết minh theo không gian: Biển cấm câu cá] 这是一个告示牌。牌子呈正方形，上面画了一个大大的圆圈，圆圈中间有一条小鱼，它的前方垂下一个鱼钩。说到这里，你大概会以为这是表示可以钓鱼的意思吧？但其实正好相反，因为圆圈中间还有一道粗粗的斜线，它表示的意思是：这里禁止垂钓。",
+          "p": "Zhè shì yí ge gàoshìpái. Páizi chéng zhèngfāngxíng...",
+          "en": "Expository Q100 model (spatial order): describes the square sign, circle, fish, hook, and bold slash to explain 'no fishing'.",
+          "vi": "Bài mẫu thuyết minh theo không gian (ngoài vào trong): hình vuông → vòng tròn → cá & lưỡi câu → đường gạch chéo → ý nghĩa cấm câu cá."
+        },
+        {
+          "zh": "[Bài mẫu 2 — Thời gian + Logic cụ thể → trừu tượng: Gấu mẹ dẫn con qua sông] 母熊带着它三个可爱的孩子在过河。小熊们看起来有点害怕，缩手缩脚的不敢往前走。熊妈妈一马当先，勇敢地为孩子们开路。她好像在说：“孩子们，来吧，别害怕，妈妈会保护你们的。”（时间顺序）多么感人的一幅画面啊！动物的母爱也同样伟大！（逻辑顺序：从具体到抽象）",
+          "p": "Mǔxióng dàizhe tā sān ge kě'ài de háizi zài guòhé...",
+          "en": "Q100 model combining chronological description (mother bear leading cubs across the river) with logical abstraction ('motherly love in animals is equally great').",
+          "vi": "Bài mẫu Q100 kết hợp tả cảnh theo thời gian (gấu mẹ dẫn 3 gấu con qua sông) rồi khái quát lên tình mẫu tử (từ cụ thể đến trừu tượng)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Hoàn thành trọn bộ 40/40 bài Phần I (汉语知识与技能) của khóa Chinese for HSK 5; phần tiếp theo của khóa là 20 bài 考试指导 (Module 9–12).",
+    "Cặp câu cảm thán nâng điểm kết bài Q100: 多么感人的一幅画面啊！(Thật là một khung cảnh cảm động biết bao!)."
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 3,
+  "moduleTitle": "第3周 性格与情感 (WEEK 3 PERSONALITY AND EMOTION)",
+  "itemId": "vrChQ",
+  "lessonTitle": "第5课 最大的幸福 (Lesson 5 The greatest happiness)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/vrChQ/zui-da-de-xing-fu-zui-da-de-xingfu",
+  "durationSec": 797,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "亲戚", "p": "qīnqi", "mEn": "n. relative", "mVi": "họ hàng, người thân" },
+    { "w": "律师", "p": "lǜshī", "mEn": "n. lawyer", "mVi": "luật sư" },
+    { "w": "号码", "p": "hàomǎ", "mEn": "n. number", "mVi": "số (điện thoại, phòng, hộ chiếu)" },
+    { "w": "许多", "p": "xǔduō", "mEn": "num. many; a lot of", "mVi": "rất nhiều" },
+    { "w": "发生", "p": "fāshēng", "mEn": "v. happen; occur", "mVi": "xảy ra, phát sinh" },
+    { "w": "千万", "p": "qiānwàn", "mEn": "adv. make sure to; by all means", "mVi": "nhất định phải, tuyệt đối đừng" },
+    { "w": "乱", "p": "luàn", "mEn": "adj. in a mess; carelessly", "mVi": "loạn, bừa bãi" },
+    { "w": "小说", "p": "xiǎoshuō", "mEn": "n. novel", "mVi": "tiểu thuyết" },
+    { "w": "经历", "p": "jīnglì", "mEn": "n./v. experience", "mVi": "trải nghiệm, trải qua" },
+    { "w": "酸", "p": "suān", "mEn": "adj. sour; acid", "mVi": "chua" },
+    { "w": "苦", "p": "kǔ", "mEn": "adj. bitter", "mVi": "đắng" },
+    { "w": "辣", "p": "là", "mEn": "adj. hot; spicy", "mVi": "cay" },
+    { "w": "深厚", "p": "shēnhòu", "mEn": "adj. deep; profound", "mVi": "sâu sắc, thâm hậu" },
+    { "w": "重视", "p": "zhòngshì", "mEn": "v. attach importance to", "mVi": "coi trọng" },
+    { "w": "幸福", "p": "xìngfú", "mEn": "n./adj. happiness; happy", "mVi": "hạnh phúc" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "号码 (số hiệu / số điện thoại, phòng, hộ chiếu)",
+      "structure": "Danh từ + 号（码）",
+      "useVi": "Danh từ chỉ mã số; trong khẩu ngữ có thể rút gọn bỏ 码 (电话号, 手机号, 房间号, 护照号).",
+      "timeLabel": "01:39",
+      "examples": [
+        {
+          "zh": "电话号（码）/ 手机号（码）/ 房间号（码）/ 护照号（码）",
+          "p": "diànhuà hào(mǎ) / shǒujī hào(mǎ) / fángjiān hào(mǎ) / hùzhào hào(mǎ)",
+          "en": "telephone number / cellphone number / room number / passport number",
+          "vi": "số điện thoại / số di động / số phòng / số hộ chiếu"
+        }
+      ]
+    },
+    {
+      "t": "千万（要 / 不要 / 别） (nhất định phải / tuyệt đối đừng)",
+      "structure": "千万 + 要 / 不要 / 别 + V",
+      "useVi": "Phó từ dùng trong câu cầu khiến để nhấn mạnh lời căn dặn hoặc cảnh báo khẩn thiết ('nhất định phải… / tuyệt đối không được…').",
+      "timeLabel": "03:16",
+      "examples": [
+        {
+          "zh": "你一个人旅行的时候，千万要注意安全！",
+          "p": "Nǐ yí ge rén lǚxíng de shíhou, qiānwàn yào zhùyì ānquán!",
+          "en": "When you travel alone, you must pay attention to safety!",
+          "vi": "Khi bạn đi du lịch một mình, nhất định phải chú ý an toàn!"
+        },
+        {
+          "zh": "而不能肯定的事、没发生过的事，千万不要乱说。",
+          "p": "Ér bù néng kěndìng de shì, méi fāshēngguo de shì, qiānwàn búyào luàn shuō.",
+          "en": "For uncertain things or things that have not happened, never speak carelessly.",
+          "vi": "Còn những việc không chắc chắn hay chưa từng xảy ra, tuyệt đối đừng nói bừa."
+        }
+      ]
+    },
+    {
+      "t": "正(是) (chính là) & Thành ngữ 酸甜苦辣",
+      "structure": "A + 正是 + B",
+      "useVi": "正是 nhấn mạnh sự khẳng định chính xác đối tượng ('chính là…'); 酸甜苦辣 (chua ngọt đắng cay) ẩn dụ những thăng trầm cuộc đời.",
+      "timeLabel": "09:39",
+      "examples": [
+        {
+          "zh": "很多女孩子羡慕小说里浪漫、复杂的爱情，认为经历了酸甜苦辣的爱情才算是深厚的。",
+          "p": "Hěn duō nǚháizi xiànmù xiǎoshuō li làngmàn, fùzá de àiqíng, rènwéi jīnglìle suāntián kǔlà de àiqíng cái suàn shì shēnhòu de.",
+          "en": "Many girls envy the romantic and complex love in novels, thinking love is deep only after experiencing the sweets and bitters of life.",
+          "vi": "Nhiều cô gái ngưỡng mộ tình yêu lãng mạn, phức tạp trong tiểu thuyết, cho rằng tình yêu trải qua chua ngọt đắng cay mới coi là sâu đậm."
+        },
+        {
+          "zh": "其实，更值得我们重视和尊重的，正是实际生活中简单的爱情。",
+          "p": "Qíshí, gèng zhíde wǒmen zhòngshì hé zūnzhòng de, zhèng shì shíjì shēnghuó zhōng jiǎndān de àiqíng.",
+          "en": "In fact, what deserves our attention and respect more is precisely the simple love in real life.",
+          "vi": "Thực ra điều càng đáng để chúng ta coi trọng và trân trọng chính là tình yêu giản dị trong cuộc sống thực tế."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41005-71)",
+      "timeLabel": "01:55",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "小刘，这方面的问题我也不太懂，不过我有一个亲戚是律师，我给你他的电话号码，有什么问题，你可以直接问他。",
+          "p": "Xiǎo Liú, zhè fāngmiàn de wèntí wǒ yě bú tài dǒng, búguò wǒ yǒu yí ge qīnqi shì lǜshī, wǒ gěi nǐ tā de diànhuà hàomǎ, yǒu shénme wèntí, nǐ kěyǐ zhíjiē wèn tā.",
+          "vi": "Tiểu Lưu, vấn đề về mặt này tôi cũng không rõ lắm, nhưng tôi có người họ hàng là luật sư, tôi cho bạn số điện thoại của anh ấy, có câu hỏi gì bạn cứ trực tiếp hỏi."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41005-80-81)",
+      "timeLabel": "04:03",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "说话虽然是生活中最普通的事，却不简单，有许多地方值得注意：着急的事，要慢慢地说；别人的事，要小心地说；伤心的事，不要见人就说；讨厌的事，要对事不对人地说；现在的事，做了再说；以后的事，以后再说；而不能肯定的事、没发生过的事，千万不要乱说。",
+          "p": "Shuōhuà suīrán shì shēnghuó zhōng zuì pǔtōng de shì, què bù jiǎndān, yǒu xǔduō dìfang zhíde zhùyì: zháojí de shì, yào mànmàn de shuō; biérén de shì, yào xiǎoxīn de shuō; shāngxīn de shì, búyào jiàn rén jiù shuō; tǎoyàn de shì, yào duì shì bú duì rén de shuō; xiànzài de shì, zuòle zài shuō; yǐhòu de shì, yǐhòu zài shuō; ér bù néng kěndìng de shì, méi fāshēngguo de shì, qiānwàn búyào luàn shuō.",
+          "vi": "Nói chuyện tuy là việc bình thường nhất trong cuộc sống nhưng không đơn giản, có nhiều điều đáng lưu ý: việc gấp phải nói từ từ; chuyện người khác phải nói cẩn thận; chuyện buồn đừng gặp ai cũng kể; chuyện khó chịu hãy nói vào việc chứ không nhằm vào người; việc hiện tại làm xong rồi hãy nói; việc tương lai để sau hãy nói; còn việc chưa chắc chắn, chưa từng xảy ra thì tuyệt đối đừng nói bừa."
+        }
+      ]
+    },
+    {
+      "title": "听力短文 (Listening · H41003-44)",
+      "timeLabel": "10:44",
+      "lines": [
+        {
+          "speaker": "听力",
+          "zh": "很多女孩子羡慕小说里浪漫、复杂的爱情，认为经历了酸甜苦辣的爱情才算是深厚的。其实，更值得我们重视和尊重的，正是实际生活中简单的爱情。有时候，简单就是最大的幸福。",
+          "p": "Hěn duō nǚháizi xiànmù xiǎoshuō li làngmàn, fùzá de àiqíng, rènwéi jīnglìle suāntián kǔlà de àiqíng cái suàn shì shēnhòu de. Qíshí, gèng zhíde wǒmen zhòngshì hé zūnzhòng de, zhèng shì shíjì shēnghuó zhōng jiǎndān de àiqíng. Yǒushíhou, jiǎndān jiùshì zuì dà de xìngfú.",
+          "vi": "Nhiều cô gái ngưỡng mộ tình yêu lãng mạn, phức tạp trong tiểu thuyết, cho rằng trải qua chua ngọt đắng cay mới là sâu đậm. Thực ra điều đáng trân trọng hơn chính là tình yêu giản dị trong đời thực. Đôi khi, giản dị chính là hạnh phúc lớn nhất."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (02:44): 小刘想了解哪方面的情况？→ C. 法律 (Pháp luật).",
+    "Câu hỏi Đọc hiểu 2 (06:43): ① 遇到伤心的事，应该怎么说？→ B. 别到处说; ② 将来的事，应该怎么说？→ B. 将来说.",
+    "Câu hỏi Nghe hiểu (11:32): 女孩子为什么喜欢小说里的爱情？→ A. 很浪漫 (Rất lãng mạn)."
+  ]
+}

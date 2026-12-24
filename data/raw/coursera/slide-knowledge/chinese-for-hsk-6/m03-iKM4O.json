@@ -1,0 +1,54 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 3,
+  "moduleTitle": "汉语知识与技能三 阅读理解篇（一）",
+  "itemId": "iKM4O",
+  "lessonTitle": "第13课 中国建筑 (Đọc hiểu P4: Kiến trúc cổ '山西悬空寺' & Kỹ thuật đối chiếu chi tiết)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/iKM4O/zhi-shi-yu-ji-neng-di-13ke",
+  "durationSec": 782,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "侧", "p": "cè", "mEn": "v./n. to incline; to lean; side (侧身探头)", "mVi": "nghiêng (người/mặt), bên cạnh" },
+    { "w": "凌空", "p": "língkōng", "mEn": "v./adj. be high up in the air; suspended mid-air", "mVi": "treo lơ lửng trên không (凌空的走廊)" },
+    { "w": "走廊", "p": "zǒuláng", "mEn": "n. corridor; hallway; gallery", "mVi": "hành lang" },
+    { "w": "支撑", "p": "zhīchēng", "mEn": "v. to support; to prop up; to sustain", "mVi": "chống đỡ, nâng đỡ" },
+    { "w": "扁担", "p": "biǎndan", "mEn": "n. carrying pole (铁扁担)", "mVi": "đòn gánh (xà gỗ ngang 'đòn gánh sắt')" },
+    { "w": "岩石", "p": "yánshí", "mEn": "n. rock; bedrock; cliff stone", "mVi": "đá tảng, vách đá" },
+    { "w": "加工", "p": "jiāgōng", "mEn": "v. to process; to machine; to craft", "mVi": "gia công, chế tác" },
+    { "w": "白蚁", "p": "báiyǐ", "mEn": "n. termite", "mVi": "con mối (mối ăn gỗ)" },
+    { "w": "腐", "p": "fǔ", "mEn": "v. to decompose; to rot (防腐 chống mục)", "mVi": "mục nát, thối rữa (防腐: chống mục)" },
+    { "w": "悬", "p": "xuán", "mEn": "v. to hang; to suspend in mid-air", "mVi": "treo lơ lửng (悬空寺)" },
+    { "w": "借助", "p": "jièzhù", "mEn": "v. to draw support from; with the help of", "mVi": "nhờ vào, mượn sức từ (借助…之力)" },
+    { "w": "柱", "p": "zhù", "mEn": "n. pillar; post; column", "mVi": "cây cột (chống mái nhà)" },
+    { "w": "汗马功劳", "p": "hànmǎ gōngláo", "mEn": "idiom. great contributions / distinguished service", "mVi": "công lao to lớn (立下汗马功劳)" },
+    { "w": "精心", "p": "jīngxīn", "mEn": "adv. painstakingly; meticulously", "mVi": "tỉ mỉ, dày công (精心计算/设计)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc bài thuyết minh Kiến trúc cổ HSK 6: 之所以…，除了借助…外，还/也… · 以保证…",
+      "structure": "Mô hình 3 phần: ① 地点、简介 (vị trí, lịch sử) → ② 建筑特点 → ③ 详情、成因 (cấu tạo & nguyên lý) | Khung giải thích: X之所以能够…，除了借助A之力外，B也… + 以保证…",
+      "useVi": "Bài đọc kiến trúc cổ tập trung giải thích nguyên lý xây dựng và câu hỏi chi tiết thường giăng bẫy phủ định/đánh tráo: A (怕被白蚁咬 ← bài ghi 不怕被白蚁咬), B (独立支撑 ← bài ghi 除了铁扁担外，柱子也立下汗马功劳), C (立木 ← bài ghi 横木叫做铁扁担), D (用铁杉木加工而成 ← KHỚP 100%).",
+      "timeLabel": "08:05",
+      "examples": [
+        {
+          "zh": "这些横木又叫做“铁扁担”，是用当地的特产铁杉木加工成为方形的木梁，深深插进岩石里去的。据说，木梁用桐油浸过，所以不怕被白蚁咬，还有防腐作用。",
+          "p": "Zhèxiē héngmù yòu jiàozuò \"tiěbiǎndan\", shì yòng dāngdì de tèchǎn tiěshānmù jiāgōng chéngwéi fāngxíng de mùliáng...",
+          "en": "These crossbeams, called 'iron carrying poles', are crafted from local hemlock wood and soaked in tung oil to resist termites and rot.",
+          "vi": "Những thanh gỗ ngang gọi là 'đòn gánh sắt' làm từ gỗ thiết sam địa phương, tẩm dầu trẩu nên chống mối mọt và mục nát → Đáp án D."
+        },
+        {
+          "zh": "其实，悬空寺之所以能够悬空，除了借助“铁扁担”之力外，柱子也立下了汗马功劳。这些柱子，每个落点都经过精心计算，以保证能把整座悬空寺支撑起来。",
+          "p": "Xuánkōngsì zhīsuǒyǐ nénggòu xuánkōng, chúle jièzhù \"tiěbiǎndan\" zhī lì wài, zhùzi yě lìxià le hànmǎ gōngláo.",
+          "en": "The Hanging Temple stays suspended thanks to both the 'iron carrying poles' and meticulously calculated pillars.",
+          "vi": "Sở dĩ Huyền Không Tự treo được trên vách đá là nhờ cả thanh 'đòn gánh sắt' lẫn hệ cột được tính toán tỉ mỉ."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "4 đặc điểm chủ đề Kiến trúc Trung Quốc (slide 02:25): ① 一般为中国传统建筑; ② 有部分建筑专用语言等专有名词 (không thi nghĩa thuật ngữ); ③ 包括地理、历史、科技、文化; ④ 说明为主，有时包括议论分析.",
+    "Chủ đề mở rộng hay thi (slide 12:05): 新疆坎儿井 · 黄土高原窑洞 · 北京四合院 · 哈尼族的蘑菇房."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 9,
+  "moduleTitle": "考试指导  一  听力考试指导篇",
+  "itemId": "NbRVe",
+  "lessonTitle": "第1课 听力一考点与难点1 (Tổng quan đề HSK 6 & Nghe Phần 1: Xử lý 长选项 — Đọc trước & Làm song song)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/NbRVe/kao-shi-zhi-dao-ting-duan-hua",
+  "durationSec": 730,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "笔试", "p": "bǐshì", "mEn": "n. written examination (HSK6: 听力50 + 阅读50 + 书写1 = 101题 / 约135分钟)", "mVi": "thi viết (tổng 101 câu / ~135 phút)" },
+    { "w": "选项", "p": "xuǎnxiàng", "mEn": "n. multiple-choice option (长选项: long sentence options)", "mVi": "phương án lựa chọn (đáp án A/B/C/D)" },
+    { "w": "应试", "p": "yìngshì", "mEn": "v./adj. exam-oriented; test-taking (应试策略与技巧)", "mVi": "ứng thí, chiến lược làm bài thi" },
+    { "w": "观赏", "p": "guānshǎng", "mEn": "v. to view and admire (观赏枫叶)", "mVi": "thưởng ngoạn, ngắm cảnh" },
+    { "w": "持续", "p": "chíxù", "mEn": "v. to continue; to last (持续到十一月份)", "mVi": "kéo dài, tiếp diễn" },
+    { "w": "多元化", "p": "duōyuánhuà", "mEn": "n./v. diversification; diversified (多元化旅游需求)", "mVi": "đa dạng hóa" },
+    { "w": "风情", "p": "fēngqíng", "mEn": "n. local customs and charm (多彩的民族风情)", "mVi": "phong tình, nét văn hóa đặc sắc" },
+    { "w": "风貌", "p": "fēngmào", "mEn": "n. style and features; cityscape (独特的城市风貌)", "mVi": "diện mạo, phong mạo" },
+    { "w": "平均", "p": "píngjūn", "mEn": "adj./adv. average; on average (平均寿命)", "mVi": "trung bình, bình quân" },
+    { "w": "寿命", "p": "shòumìng", "mEn": "n. lifespan; life expectancy (男女寿命都是最长的)", "mVi": "tuổi thọ" },
+    { "w": "纪录", "p": "jìlù", "mEn": "n. record (打破保持了26年的纪录)", "mVi": "kỷ lục" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc đề HSK 6 & Chiến lược Nghe Phần 1 (15 câu — 听一小段话): Xử lý 長选项 (đáp án dài)",
+      "structure": "① Cấu trúc HSK 6: 听力 50 câu (~35p: P1 15 + P2 15 + P3 20) · 阅读 50 câu (45p: 10+10+10+20) · 书写 1 bài (45p) = 101 câu / ~135 phút · ② 考点与难点: 长选项 (đoạn băng chỉ ~80 chữ nhưng 4 đáp án cộng lại ~46 chữ, KHÔNG có câu hỏi sau băng — mặc định hỏi 'câu nào đúng?') · ③ 应试策略: (1) 先读选项，有重点地听 (nhặt phần chung = chủ đề chính, so phần khác = điểm nghe loại trừ); (2) 边听边答题 (loại ngay phương án sai ngay khi nghe câu 1, không cần chờ hết băng)",
+      "useVi": "Nghe Phần 1 không đọc câu hỏi cuối băng mà chỉ kiểm tra câu nào khớp nội dung đoạn thoại. Hãy quét nhanh 4 đáp án trước: phần lặp ở cả 4 câu (vd: 红叶 / 桂林) cho biết chủ đề, còn phần khác nhau (thời gian, vị trí, đánh giá) chính là điểm mấu chốt để gạch loại trực tiếp ngay trong lúc nghe.",
+      "timeLabel": "04:03",
+      "examples": [
+        {
+          "zh": "【例5 香山红叶】先读4选项（均有“红叶”，差异在时间/季节）→ 听录音“十月中旬举行，持续到十一月份”→ 立刻排除A/B/C，选D（人们喜欢秋天去香山看红叶）。",
+          "p": "Xiān dú xuǎnxiàng, yǒu zhòngdiǎn de tīng → pái chú cuòwù xuǎnxiàng, xuǎn D.",
+          "en": "Scan options first (shared topic 'red leaves', differing times) to eliminate A/B/C and pick D.",
+          "vi": "Đọc trước 4 đáp án (đều có 'lá đỏ', khác thời gian) → nghe 'giữa tháng 10 đến tháng 11' là loại ngay A/B/C, chọn D."
+        },
+        {
+          "zh": "【例10 边听边答题】听第一句“桂林位于广西东北部，悠久的历史文化、一流的生态环境”→ 边听边直接排除A(历史不长)、B(广西南部)、C(经济落后)，锁定D(桂林是一个旅游城市)。",
+          "p": "Biān tīng biān dátí: tīng dì-yī jù jí kě páichú A/B/C, suǒdìng D.",
+          "en": "Answer while listening: the first sentence alone eliminates A, B, and C, locking in D.",
+          "vi": "Vừa nghe vừa chốt đáp án: mới hết câu đầu đã loại ngay A, B, C và chọn D."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Luyện tập trên slide: Câu 1 (新同学提前在网上了解情况、找同专业同学交流) → A (新同学提前上网联系); Câu 2 (香港女性平均86.7岁打破日本纪录、男性80.5岁全球之首) → B (香港男女寿命都是最长的)."
+  ]
+}

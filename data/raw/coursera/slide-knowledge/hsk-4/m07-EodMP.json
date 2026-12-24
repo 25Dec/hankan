@@ -1,0 +1,87 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 7,
+  "moduleTitle": "第7周 HSK4级听力-1 (WEEK 7 HSK 4-LEVEL LISTENING COMPREHENSION-1)",
+  "itemId": "EodMP",
+  "lessonTitle": "第1课 听力1 (Lesson 1 Listening comprehension part I)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/EodMP/ting-li-1",
+  "durationSec": 643,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "详细", "p": "xiángxì", "mEn": "adj. detailed", "mVi": "chi tiết, tỉ mỉ" },
+    { "w": "生命", "p": "shēngmìng", "mEn": "n. life", "mVi": "sinh mệnh, cuộc đời" },
+    { "w": "大概", "p": "dàgài", "mEn": "adj./adv. rough; general", "mVi": "đại khái, sơ lược" },
+    { "w": "麻烦", "p": "máfan", "mEn": "v./adj. to trouble (sb.); troublesome", "mVi": "làm phiền; phiền phức" },
+    { "w": "大夫", "p": "dàifu", "mEn": "n. doctor", "mVi": "bác sĩ" },
+    { "w": "联系", "p": "liánxì", "mEn": "v. to contact", "mVi": "liên hệ" },
+    { "w": "困", "p": "kùn", "mEn": "adj. sleepy", "mVi": "buồn ngủ" },
+    { "w": "吵", "p": "chǎo", "mEn": "v. to make a fuss; noisy", "mVi": "làm ầm ĩ, ồn ào" },
+    { "w": "信用卡", "p": "xìnyòngkǎ", "mEn": "n. credit card", "mVi": "thẻ tín dụng" },
+    { "w": "广告", "p": "guǎnggào", "mEn": "n. advertisement", "mVi": "quảng cáo" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Nghe HSK 4 Phần 1 (Phán đoán Đúng/Sai — 10 câu)",
+      "structure": "Đọc trước mệnh đề ★ → Nghe 1 lần → Đối chiếu đồng nghĩa / phủ định (不、不用、但是、结果)",
+      "useVi": "Nghe Phần 1 HSK 4 gồm 10 câu Đúng/Sai (mỗi đoạn ngắn đọc 1 lần). Cần đọc sẵn mệnh đề ★ để bắt các cụm đồng nghĩa (查手机号码 + 有事情要找她 = 要联系黄大夫) hoặc điểm phủ định/đảo ý (不用安排得特别详细 ≠ 当然要很详细).",
+      "timeLabel": "05:56",
+      "examples": [
+        {
+          "zh": "爱情是照亮生活的阳光，但不应该成为我们生命的全部。→ ★爱情不是生命的全部。(✓)",
+          "p": "Àiqíng shì zhàoliàng shēnghuó de yángguāng, dàn bù yīnggāi chéngwéi wǒmen shēngmìng de quánbù.",
+          "en": "Love is sunshine illuminating life, yet it should not become the entirety of our life. (True)",
+          "vi": "Tình yêu là ánh nắng soi sáng cuộc sống, nhưng không nên trở thành tất cả cuộc đời ta. (Đúng)"
+        },
+        {
+          "zh": "不管做什么事情，提前做计划总是好的……不用安排得特别详细，但必须有一个大概的想法。→ ★做计划当然要很详细。(✗)",
+          "p": "Bùguǎn zuò shénme shìqing, tíqián zuò jìhuà zǒngshì hǎo de... búyòng ānpái de tèbié xiángxì, dàn bìxū yǒu yí ge dàgài de xiǎngfǎ.",
+          "en": "No matter what you do, planning ahead is good... no need to be overly detailed, just have a general idea. (False)",
+          "vi": "Bất kể làm gì, lập kế hoạch trước luôn tốt… không cần sắp xếp quá chi tiết nhưng phải có ý tưởng đại khái. (Sai)"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Đề mẫu Nghe Phần 1 — Câu 1–5 (H4 Sample Paper)",
+      "timeLabel": "05:56",
+      "lines": [
+        {
+          "speaker": "题1 (✓)",
+          "zh": "爱情是照亮生活的阳光，但不应该成为我们生命的全部。★爱情不是生命的全部。",
+          "p": "Àiqíng shì zhàoliàng shēnghuó de yángguāng, dàn bù yīnggāi chéngwéi wǒmen shēngmìng de quánbù.",
+          "vi": "Tình yêu là ánh nắng soi sáng cuộc sống, nhưng không nên trở thành tất cả cuộc đời ta. ★Tình yêu không phải là toàn bộ cuộc sống. (Đúng)"
+        },
+        {
+          "speaker": "题2 (✓)",
+          "zh": "世界上没有两个性格完全相同的人，这就像世界上没有完全相同的叶子一样。★人们的性格各不相同。",
+          "p": "Shìjiè shang méiyǒu liǎng ge xìnggé wánquán xiāngtóng de rén, zhè jiù xiàng shìjiè shang méiyǒu wánquán xiāngtóng de yèzi yíyàng.",
+          "vi": "Trên đời không có hai người tính cách hoàn toàn giống nhau, cũng giống như không có hai chiếc lá giống hệt nhau. ★Tính cách mỗi người đều khác nhau. (Đúng)"
+        },
+        {
+          "speaker": "题3 (✗)",
+          "zh": "不管做什么事情，提前做计划总是好的。每一步应该做什么、怎么做，不用安排得特别详细，但必须有一个大概的想法。★做计划当然要很详细。",
+          "p": "Bùguǎn zuò shénme shìqing, tíqián zuò jìhuà zǒngshì hǎo de. Měi yí bù yīnggāi zuò shénme, zěnme zuò, búyòng ānpái de tèbié xiángxì, dàn bìxū yǒu yí ge dàgài de xiǎngfǎ.",
+          "vi": "Bất kể làm gì, lên kế hoạch trước luôn tốt. Không cần sắp xếp quá chi tiết nhưng phải có ý tưởng đại khái. ★Lập kế hoạch đương nhiên phải rất chi tiết. (Sai)"
+        },
+        {
+          "speaker": "题4 (✓)",
+          "zh": "麻烦你帮我查一下黄大夫的手机号码，我有事情要找她，但是我现在没有她的电话号码。★他要联系黄大夫。",
+          "p": "Máfan nǐ bāng wǒ chá yíxià Huáng dàifu de shǒujī hàomǎ, wǒ yǒu shìqing yào zhǎo tā, dànshì wǒ xiànzài méiyǒu tā de diànhuà hàomǎ.",
+          "vi": "Phiền bạn tra giúp tôi số di động của bác sĩ Hoàng, tôi có việc cần tìm bà ấy nhưng hiện không có số. ★Anh ấy muốn liên hệ bác sĩ Hoàng. (Đúng)"
+        },
+        {
+          "speaker": "题5 (✗)",
+          "zh": "知道你今天回家，儿子一直吵着说要等你回来，怎么也不愿意去睡觉。结果实在太困了，在沙发上就睡着了。★儿子在写作业。",
+          "p": "Zhīdào nǐ jīntiān huíjiā, érzi yìzhí chǎozhe shuō yào děng nǐ huílái, zěnme yě bú yuànyì qù shuìjiào. Jiéguǒ shízài tài kùn le, zài shāfā shang jiù shuìzháo le.",
+          "vi": "Biết hôm nay anh về nhà, con trai cứ nằng nặc đòi chờ bố, nhất định không chịu đi ngủ. Kết quả buồn ngủ quá nên ngủ thiếp luôn trên ghế sofa. ★Con trai đang làm bài tập. (Sai)"
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cấu trúc toàn bài thi HSK 4 (slide 00:20): Tổng 100 câu / ~100 phút — Nghe 45 câu (~30p + 5p tô phiếu: P1 10 câu Đúng/Sai, P2 15 câu hội thoại ngắn, P3 20 câu hội thoại dài/đoạn văn); Đọc 40 câu (40p: P1 10, P2 10, P3 20); Viết 15 câu (25p: P1 10 sắp xếp câu, P2 5 nhìn tranh đặt câu).",
+    "Mẹo làm Nghe Phần 1: Đọc kỹ câu ★ trước khi băng chạy; chú ý cách diễn đạt đồng nghĩa (没有完全相同的 = 各不相同; 找她/查号码 = 联系) và các bẫy trái nghĩa (不用特别详细 vs 当然要很详细; 睡着了 vs 在写作业)."
+  ]
+}

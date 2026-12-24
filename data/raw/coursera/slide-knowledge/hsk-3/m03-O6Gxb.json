@@ -1,0 +1,63 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Arrangements and Plans",
+  "itemId": "O6Gxb",
+  "lessonTitle": "第二课 我不能迟到 (Lesson 2 I cannot be late!)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/O6Gxb/wo-bu-neng-chi-dao-wo-bu-neng-chidao",
+  "durationSec": 430,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "同事", "p": "tóngshì", "mEn": "colleague", "mVi": "đồng nghiệp" },
+    { "w": "见面", "p": "jiànmiàn", "mEn": "to meet (separable verb: 和……见面)", "mVi": "gặp mặt (động từ ly hợp)" },
+    { "w": "图书馆", "p": "túshūguǎn", "mEn": "library", "mVi": "thư viện" },
+    { "w": "复习", "p": "fùxí", "mEn": "to review", "mVi": "ôn tập" },
+    { "w": "迟到", "p": "chídào", "mEn": "to be late", "mVi": "đến muộn, trễ giờ" },
+    { "w": "骑", "p": "qí", "mEn": "to ride (bike, horse)", "mVi": "đạp (xe), cưỡi" },
+    { "w": "种", "p": "zhǒng", "mEn": "measure word for kind or type of things", "mVi": "loại, kiểu (lượng từ)" },
+    { "w": "自行车", "p": "zìxíngchē", "mEn": "bicycle", "mVi": "xe đạp" },
+    { "w": "更", "p": "gèng", "mEn": "more; even more", "mVi": "càng, hơn nữa" },
+    { "w": "应该", "p": "yīnggāi", "mEn": "to be supposed to; should", "mVi": "nên, phải" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phó từ chỉ mức độ tăng tiến「更」(gèng — càng... hơn)",
+      "structure": "Subj. + 更 + Adj./V.  |  A + 比 + B + 更 + Adj.",
+      "useVi": "Biểu thị mức độ cao hơn nữa so với một chuẩn đã được nhắc tới (\"càng... hơn\"). Khi kết hợp với câu so sánh chữ「比」, A và B đều có tính chất đó nhưng A ở mức cao hơn nữa.",
+      "examples": [
+        { "zh": "昨天很冷，今天更冷。", "p": "Zuótiān hěn lěng, jīntiān gèng lěng.", "en": "Yesterday was cold, and today is even colder.", "vi": "Hôm qua đã rất lạnh, hôm nay còn lạnh hơn." },
+        { "zh": "今天比昨天更冷。", "p": "Jīntiān bǐ zuótiān gèng lěng.", "en": "Today is even colder than yesterday.", "vi": "Hôm nay lạnh hơn hôm qua nữa." }
+      ],
+      "timeLabel": "04:20"
+    },
+    {
+      "t": "Động từ năng nguyện khuyên nhủ/nghĩa vụ「应该」(yīnggāi — nên / không nên)",
+      "structure": "Subj. + (不)应该 + V.  |  A 应该不应该 + V.？",
+      "useVi": "Biểu thị lẽ phải, lời khuyên hoặc nghĩa vụ (\"nên / không nên làm gì\"); phủ định là「不应该」, câu hỏi chính phản là「应该不应该」.",
+      "examples": [
+        { "zh": "你应该去睡觉，不应该玩游戏。", "p": "Nǐ yīnggāi qù shuìjiào, bù yīnggāi wán yóuxì.", "en": "You are supposed to go to sleep instead of playing games.", "vi": "Bạn nên đi ngủ, không nên chơi game." },
+        { "zh": "我应该不应该告诉他我爱他？— 我觉得你应该告诉他。", "p": "Wǒ yīnggāi bù yīnggāi gàosu tā wǒ ài tā? — Wǒ juéde nǐ yīnggāi gàosu tā.", "en": "Am I supposed to tell him that I love him? — I think you should tell him.", "vi": "Mình có nên nói với anh ấy là mình yêu anh ấy không? — Mình nghĩ bạn nên nói với anh ấy." }
+      ],
+      "timeLabel": "05:08"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Không thể đến muộn!",
+      "timeLabel": "03:00",
+      "lines": [
+        { "speaker": "A", "zh": "你去哪儿？", "p": "Nǐ qù nǎr?", "en": "Where are you going?", "vi": "Bạn đi đâu thế?" },
+        { "speaker": "B", "zh": "我去图书馆旁边的咖啡店和一个同事见面。", "p": "Wǒ qù túshūguǎn pángbiān de kāfēidiàn hé yí ge tóngshì jiànmiàn.", "en": "I'm going to the coffee shop next to the library to meet a colleague.", "vi": "Mình đến quán cà phê cạnh thư viện gặp một đồng nghiệp." },
+        { "speaker": "A", "zh": "我打算去图书馆复习，一起去吧。", "p": "Wǒ dǎsuàn qù túshūguǎn fùxí, yìqǐ qù ba.", "en": "I plan to go to the library to review; let's go together.", "vi": "Mình định đến thư viện ôn bài, cùng đi nhé." },
+        { "speaker": "B", "zh": "我不能迟到！", "p": "Wǒ bù néng chídào!", "en": "I cannot be late!", "vi": "Mình không thể đến muộn được!" },
+        { "speaker": "A", "zh": "我们骑这种黄色的自行车去，这样更快！你有它的APP吗？", "p": "Wǒmen qí zhè zhǒng huángsè de zìxíngchē qù, zhèyàng gèng kuài! Nǐ yǒu tā de APP ma?", "en": "Let's ride this kind of yellow shared bicycle there; it's faster! Do you have its app?", "vi": "Chúng ta đạp loại xe đạp màu vàng này đi, như vậy nhanh hơn! Bạn có app của nó không?" },
+        { "speaker": "B", "zh": "我还没有，我应该也用这个APP。", "p": "Wǒ hái méiyǒu, wǒ yīnggāi yě yòng zhège APP.", "en": "Not yet; I should use this app too.", "vi": "Mình vẫn chưa có, mình cũng nên dùng app này." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「见面」là động từ ly hợp (phải dùng「和/跟 + ai + 见面」, không đặt tân ngữ trực tiếp sau 见面): 你经常和你的好朋友见面吗？; 「种」(loại): 你觉得这种自行车怎么样？这种车骑起来很快。",
+    "Exercise (06:12): 1. 你喜欢哪种颜色？→ a. 红色 | 2. 这两种咖啡，你觉得哪种更好喝？→ b. 那种 | 3. 你怎么去公司？→ c. 骑自行车去。"
+  ]
+}

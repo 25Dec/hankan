@@ -1,0 +1,73 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 6,
+  "moduleTitle": "汉语知识与技能·六 语法词汇篇（二）",
+  "itemId": "NcSS8",
+  "lessonTitle": "第28课 补语（一）(Bổ ngữ Kết quả · Bổ ngữ Trình độ có tân ngữ · Bổ ngữ Số lượng động lượng & thời lượng)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/NcSS8/zhi-shi-yu-ji-neng-di-28ke",
+  "durationSec": 508,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "补语", "p": "bǔyǔ", "mEn": "n. complement", "mVi": "bổ ngữ" },
+    { "w": "碎", "p": "suì", "mEn": "v./adj. broken to pieces; shattered", "mVi": "vỡ vụn, bể nát" },
+    { "w": "把握", "p": "bǎwò", "mEn": "v. to seize; to grasp (an opportunity)", "mVi": "nắm bắt (cơ hội)" },
+    { "w": "招待", "p": "zhāodài", "mEn": "v. to receive; to entertain (guests)", "mVi": "tiếp đãi, chiêu đãi" },
+    { "w": "周到", "p": "zhōudào", "mEn": "adj. thoughtful; considerate; thorough", "mVi": "chu đáo" },
+    { "w": "主持", "p": "zhǔchí", "mEn": "v. to host; to preside over", "mVi": "dẫn chương trình, chủ trì" },
+    { "w": "顿", "p": "dùn", "mEn": "m.w. (for meals, scoldings, beatings)", "mVi": "trận (mắng/đánh), bữa (cơm)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Bổ ngữ Kết quả (结果补语) & Bổ ngữ Trình độ khi có Tân ngữ (程度补语)",
+      "structure": "Kết quả: V/Adj + Động/Tính từ kết quả (打碎 / 把握住) | Trình độ: V + 得 + Trình độ (khẳng định / 不太… / 正反问) | Có tân ngữ: ① V + O + V + 得 + Trình độ; ② O + V + 得 + Trình độ",
+      "useVi": "Khi câu có bổ ngữ trình độ V得… đồng thời mang tân ngữ, KHÔNG được đặt tân ngữ sau 得 mà phải chọn 1 trong 2 cách: (1) lặp lại động từ (他主持节目主持得非常成功); hoặc (2) đảo tân ngữ lên trước động từ (他节目主持得非常成功).",
+      "timeLabel": "03:32",
+      "examples": [
+        {
+          "zh": "他打碎了玻璃。/ 你要把握住这个机会。",
+          "p": "Tā dǎsuìle bōli. / Nǐ yào bǎwòzhù zhège jīhuì.",
+          "en": "He broke the glass. / You must seize this opportunity.",
+          "vi": "Anh ấy làm vỡ kính rồi. / Bạn phải nắm bắt lấy cơ hội này. (bổ ngữ kết quả)"
+        },
+        {
+          "zh": "主人招待得非常周到。/ 不太周到。/ 周到不周到？",
+          "p": "Zhǔrén zhāodài de fēicháng zhōudào / bú tài zhōudào / zhōudào bù zhōudào?",
+          "en": "The host received guests very thoughtfully / not very thoughtfully / thoughtfully or not?",
+          "vi": "Chủ nhà tiếp đãi vô cùng chu đáo / không chu đáo lắm / có chu đáo không?"
+        },
+        {
+          "zh": "他主持节目主持得非常成功。/ 他节目主持得非常成功。",
+          "p": "Tā zhǔchí jiémù zhǔchí de fēicháng chénggōng. / Tā jiémù zhǔchí de fēicháng chénggōng.",
+          "en": "He hosted the show very successfully.",
+          "vi": "Anh ấy dẫn chương trình vô cùng thành công. (hai mẫu xử lý tân ngữ với bổ ngữ trình độ)"
+        }
+      ]
+    },
+    {
+      "t": "Bổ ngữ Số lượng: Bổ ngữ Động lượng (动量补语) & Bổ ngữ Thời lượng (时量补语)",
+      "structure": "Động lượng: V(+了/过) + 数词 + 动量词 (把学生批评了一顿 / 批评了他一顿) | Thời lượng: ① V(+了/过) + 时段 (下了一阵) ② V + 了 + 时段 + O (下了一阵雨) ③ V + O + V + 了 + 时段 (下雨下了一阵)",
+      "useVi": "Bổ ngữ số lượng chia làm hai loại: (1) Động lượng bổ ngữ dùng lượng từ hành động như 次, 遍, 顿 (khi tân ngữ là đại từ nhân xưng đặt trước bổ ngữ: 批评了他一顿; dùng câu chữ 把 thì tân ngữ lên trước: 把学生批评了一顿); (2) Thời lượng bổ ngữ dùng từ chỉ khoảng thời gian như 一阵, 半个小时, với động từ ly hợp 下雨 có 3 cách đặt câu hợp lệ.",
+      "timeLabel": "07:16",
+      "examples": [
+        {
+          "zh": "老师把学生批评了一顿。/ 老师批评了他一顿。",
+          "p": "Lǎoshī bǎ xuésheng pīpíngle yí dùn. / Lǎoshī pīpíngle tā yí dùn.",
+          "en": "The teacher gave the students a scolding. / The teacher scolded him.",
+          "vi": "Thầy giáo mắng học sinh một trận. / Thầy phê bình anh ấy một trận."
+        },
+        {
+          "zh": "雨下了一阵就停了。/ 晚上下了一阵雨。/ 晚上下雨下了一阵。",
+          "p": "Yǔ xiàle yí zhèn jiù tíng le. / Wǎnshang xiàle yí zhèn yǔ. / Wǎnshang xiàyǔ xiàle yí zhèn.",
+          "en": "It rained for a while and then stopped. / It rained for a spell in the evening.",
+          "vi": "Mưa rơi một trận rồi tạnh. / Buổi tối có mưa một trận. (3 vị trí bổ ngữ thời lượng)"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Tổng kết Bài 28 (08:04): 3 loại bổ ngữ cốt lõi — 结果补语, 程度补语, 数量补语 (动量 · 时量).",
+    "Chú ý khi động từ mang tân ngữ và bổ ngữ trình độ: tuyệt đối không viết *主持节目得非常成功."
+  ]
+}

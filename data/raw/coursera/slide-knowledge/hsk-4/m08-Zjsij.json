@@ -1,0 +1,86 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 8,
+  "moduleTitle": "第8周  HSK4级阅读和写作-1 (WEEK 8 HSK 4-LEVEL READING AND WRITING-1)",
+  "itemId": "Zjsij",
+  "lessonTitle": "第3课 HSK4级阅读3 (Lesson3 Reading part III)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/Zjsij/yue-du-3",
+  "durationSec": 449,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "排列", "p": "páiliè", "mEn": "v. to arrange in order", "mVi": "sắp xếp thứ tự" },
+    { "w": "顺序", "p": "shùnxù", "mEn": "n. sequence; order", "mVi": "trình tự, thứ tự" },
+    { "w": "护士", "p": "hùshi", "mEn": "n. nurse", "mVi": "y tá" },
+    { "w": "注意力", "p": "zhùyìlì", "mEn": "n. attention", "mVi": "sự chú ý" },
+    { "w": "预习", "p": "yùxí", "mEn": "v. to preview (lessons)", "mVi": "chuẩn bị bài trước" },
+    { "w": "必不可少", "p": "bìbùkěshǎo", "mEn": "idiom indispensable; essential", "mVi": "không thể thiếu" },
+    { "w": "情人节", "p": "Qíngrénjié", "mEn": "n. Valentine's Day", "mVi": "lễ Tình nhân (14/2)" },
+    { "w": "鼓掌", "p": "gǔzhǎng", "mEn": "v. to applaud; clap", "mVi": "vỗ tay" },
+    { "w": "工具", "p": "gōngjù", "mEn": "n. tool", "mVi": "công cụ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Đọc HSK 4 Phần 2 (Sắp xếp trật tự 3 câu A/B/C · Đề H41221 Q56–60)",
+      "structure": "1. Đại từ 他/她/它/这/那 KHÔNG đứng câu đầu → 2. Liên từ 所以/可是/那么/不仅…还 chốt thứ tự trước–sau → 3. Cụm mở đầu 当……时 / 从……来看 đứng đầu đoạn",
+      "useVi": "Đọc Phần 2 gồm 10 câu sắp xếp 3 mệnh đề (10 phút). Kiểm tra 3 dấu hiệu: chủ ngữ đầy đủ trước đại từ thay thế (王护士→她, 母亲→这, 小猴子→它), quan hệ liên từ (光…不够→那么再…; 不仅→还), và cụm khung mở đề (从调查结果来看).",
+      "timeLabel": "07:00",
+      "examples": [
+        {
+          "zh": "B 王护士经验丰富 → A 每当给小孩子打针时 → C 她都会有很多办法引开孩子的注意力。(BAC)",
+          "p": "Wáng hùshi jīngyàn fēngfù, měidāng gěi xiǎo háizi dǎzhēn shí, tā dōu huì yǒu hěn duō bànfǎ yǐnkāi háizi de zhùyìlì.",
+          "en": "Nurse Wang is experienced; whenever giving kids an injection, she has many ways to distract them.",
+          "vi": "Y tá Vương kinh nghiệm phong phú, mỗi khi tiêm cho trẻ nhỏ, cô đều có nhiều cách đánh lạc hướng sự chú ý của trẻ."
+        },
+        {
+          "zh": "A 从我们这次的调查结果来看 → C 有近70%的学生认为 → B 课前预习和课后复习是必不可少的。(ACB)",
+          "p": "Cóng wǒmen zhè cì de diàochá jiéguǒ láikàn, yǒu jìn 70% de xuésheng rènwéi kèqián yùxí hé kèhòu fùxí shì bìbùkěshǎo de.",
+          "en": "Judging from our survey results, nearly 70% of students believe previewing and reviewing are essential.",
+          "vi": "Xét từ kết quả khảo sát lần này, gần 70% học sinh cho rằng chuẩn bị bài trước và ôn tập sau giờ học là không thể thiếu."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Giải đề Đọc Phần 2 — H41221 Câu 56–60 (Sắp xếp câu)",
+      "timeLabel": "03:16",
+      "lines": [
+        {
+          "speaker": "题56 (BAC)",
+          "zh": "王护士经验丰富，每当给小孩子打针时，她都会有很多办法引开孩子的注意力。",
+          "p": "Wáng hùshi jīngyàn fēngfù, měidāng gěi xiǎo háizi dǎzhēn shí, tā dōu huì yǒu hěn duō bànfǎ yǐnkāi háizi de zhùyìlì.",
+          "vi": "Chủ ngữ 王护士 (B) đứng trước đại từ 她 (C); 当……时 (A) đứng trước kết quả (C) → BAC."
+        },
+        {
+          "speaker": "题57 (CBA)",
+          "zh": "母亲从小就教育我和弟弟妹妹不要浪费，这使得我们养成了节约的习惯，直到今天，我们仍然都很注意这一点。",
+          "p": "Mǔqīn cóngxiǎo jiù jiàoyù wǒ hé dìdi mèimei búyào làngfèi, zhè shǐde wǒmen yǎngchéngle jiéyuē de xíguàn, zhídào jīntiān, wǒmen réngrán dōu hěn zhùyì zhè yì diǎn.",
+          "vi": "母亲 (C) đứng trước 这使得 (B) và 这一点 (A) → CBA."
+        },
+        {
+          "speaker": "题58 (ACB)",
+          "zh": "从我们这次的调查结果来看，有近70%的学生认为，课前预习和课后复习是必不可少的。",
+          "p": "Cóng wǒmen zhè cì de diàochá jiéguǒ láikàn, yǒu jìn 70% de xuésheng rènwéi, kèqián yùxí hé kèhòu fùxí shì bìbùkěshǎo de.",
+          "vi": "Cụm mở đầu 从……来看 (A) → động từ 认为 (C) → tân ngữ mệnh đề (B) → ACB."
+        },
+        {
+          "speaker": "题59 (CBA)",
+          "zh": "是不是觉得情人节光送巧克力不够浪漫？那么，再来看一场爱情电影吧，《将爱情进行到底》，2月14日与您相约。",
+          "p": "Shìbushì juéde Qíngrénjié guāng sòng qiǎokèlì bú gòu làngmàn? Nàme, zài lái kàn yì chǎng àiqíng diànyǐng ba, 《Jiāng Àiqíng Jìnxíng Dàodǐ》, 2 yuè 14 rì yǔ nín xiāngyuē.",
+          "vi": "Câu hỏi mở đầu 光送巧克力 (C) → liên từ gợi ý 那么，再来看… (B) → tên phim quảng cáo (A) → CBA."
+        },
+        {
+          "speaker": "题60 (BAC)",
+          "zh": "那只小猴子很聪明，它不仅能按照人的要求做一些简单的动作，例如握手、鼓掌等，还会使用一些简单的工具。",
+          "p": "Nà zhī xiǎo hóuzi hěn cōngming, tā bùjǐn néng ànzhào rén de yāoqiú zuò yìxiē jiǎndān de dòngzuò, lìrú wòshǒu, gǔzhǎng děng, hái huì shǐyòng yìxiē jiǎndān de gōngjù.",
+          "vi": "那只小猴子 (B) đứng trước đại từ 它 + 不仅 (A) → 例如…还会 (C) → BAC."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "3 quy tắc vàng làm Đọc Phần 2 (slide 07:00): ① Chủ ngữ/đại từ (他、她、它、这、那 không đứng đầu); ② Liên từ & quan hệ câu (所以、那么、不仅……还); ③ Cụm khung cố định (当……时、从……来看).",
+    "Thành ngữ mới trên slide: 必不可少 (bìbùkěshǎo — không thể thiếu, vô cùng quan trọng)."
+  ]
+}

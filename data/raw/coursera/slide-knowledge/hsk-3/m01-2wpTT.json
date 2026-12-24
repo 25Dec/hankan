@@ -1,0 +1,61 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Hobbies and Interests",
+  "itemId": "2wpTT",
+  "lessonTitle": "第二课 你经常照相吗？(Lesson 2 Do you often take photos?)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/2wpTT/ni-jing-chang-zhao-xiang-ma-ni-jingchang-zhaoxiang-ma",
+  "durationSec": 427,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "张", "p": "zhāng", "mEn": "measure word for flat objects (paper, photo, table)", "mVi": "tấm, tờ, chiếc (lượng từ cho ảnh, giấy, bàn)" },
+    { "w": "照片", "p": "zhàopiàn", "mEn": "photo; photograph", "mVi": "bức ảnh" },
+    { "w": "附近", "p": "fùjìn", "mEn": "nearby; vicinity", "mVi": "gần đây, lân cận" },
+    { "w": "公园", "p": "gōngyuán", "mEn": "park", "mVi": "công viên" },
+    { "w": "水平", "p": "shuǐpíng", "mEn": "standard; level", "mVi": "trình độ, mức độ" },
+    { "w": "经常", "p": "jīngcháng", "mEn": "often; frequently", "mVi": "thường xuyên" },
+    { "w": "周末", "p": "zhōumò", "mEn": "weekend", "mVi": "cuối tuần" },
+    { "w": "总是", "p": "zǒngshì", "mEn": "always", "mVi": "luôn luôn" },
+    { "w": "带", "p": "dài", "mEn": "to bring; to carry", "mVi": "mang theo, đem theo" },
+    { "w": "照相机", "p": "zhàoxiàngjī", "mEn": "camera", "mVi": "máy ảnh" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc nhấn mạnh quá khứ「是……的」",
+      "structure": "Subj. + 是 + [Thời gian / Địa điểm / Cách thức / Tác nhân] + V + 的",
+      "useVi": "Nhấn mạnh thời gian, địa điểm, cách thức hoặc người thực hiện của một sự việc đã xảy ra trong quá khứ.",
+      "examples": [
+        { "zh": "他是从哪儿来的？— 他是从美国来的。", "p": "Tā shì cóng nǎr lái de? — Tā shì cóng Měiguó lái de.", "en": "Where did he come from? — He came from the US.", "vi": "Anh ấy đến từ đâu vậy? — Anh ấy đến từ Mỹ." },
+        { "zh": "你是什么时候来北京的？— 我是三年以前来北京的。", "p": "Nǐ shì shénme shíhou lái Běijīng de? — Wǒ shì sān nián yǐqián lái Běijīng de.", "en": "When did you come to Beijing? — I came to Beijing three years ago.", "vi": "Bạn đến Bắc Kinh khi nào? — Tôi đến Bắc Kinh cách đây 3 năm." }
+      ],
+      "timeLabel": "04:03"
+    },
+    {
+      "t": "Trợ từ trạng thái tiếp diễn「V + 着 (zhe)」",
+      "structure": "Subj. + V + 着 + (Obj.)",
+      "useVi": "Biểu thị trạng thái đang duy trì, kéo dài do động tác để lại (cầm, mặc, mang theo...).",
+      "examples": [
+        { "zh": "他手里拿着什么？— 他拿着一张照片。", "p": "Tā shǒulǐ názhe shénme? — Tā názhe yì zhāng zhàopiàn.", "en": "What is he holding in his hand? — He is holding a photo.", "vi": "Trong tay anh ấy đang cầm gì vậy? — Anh ấy đang cầm một tấm ảnh." },
+        { "zh": "谁是王老师？— 那是王老师，他穿着白色的衣服。", "p": "Shéi shì Wáng lǎoshī? — Nà shì Wáng lǎoshī, tā chuānzhe báisè de yīfu.", "en": "Who is Teacher Wang? — That is Teacher Wang; he is wearing white clothes.", "vi": "Ai là thầy Vương? — Kia là thầy Vương, thầy đang mặc áo màu trắng." }
+      ],
+      "timeLabel": "05:08"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Bạn có thường xuyên chụp ảnh không?",
+      "timeLabel": "03:00",
+      "lines": [
+        { "speaker": "A", "zh": "你这张照片是在哪儿照的？真漂亮！", "p": "Nǐ zhè zhāng zhàopiàn shì zài nǎr zhào de? Zhēn piàoliang!", "en": "Where was this photo of yours taken? It's really beautiful!", "vi": "Bức ảnh này của bạn chụp ở đâu thế? Đẹp thật đấy!" },
+        { "speaker": "B", "zh": "是在我家附近的公园照的。", "p": "Shì zài wǒ jiā fùjìn de gōngyuán zhào de.", "en": "It was taken at the park near my home.", "vi": "Chụp ở công viên gần nhà mình đấy." },
+        { "speaker": "A", "zh": "你照相的水平真不错，你经常照相吗？", "p": "Nǐ zhàoxiàng de shuǐpíng zhēn búcuò, nǐ jīngcháng zhàoxiàng ma?", "en": "Your photography skill is really good; do you often take photos?", "vi": "Trình độ chụp ảnh của bạn khá thật, bạn có thường chụp ảnh không?" },
+        { "speaker": "B", "zh": "是的，周末出去玩儿的时候，我总是带着照相机。", "p": "Shì de, zhōumò chūqù wánr de shíhou, wǒ zǒngshì dàizhe zhàoxiàngjī.", "en": "Yes, when I go out to have fun on weekends, I always bring my camera.", "vi": "Có chứ, cuối tuần lúc ra ngoài chơi, mình luôn mang theo máy ảnh." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Lượng từ「张」(zhāng) dùng cho vật mặt phẳng: 一张照片 (một bức ảnh), 一张纸 (một tờ giấy), 一张报纸 (một tờ báo), 一张桌子 (một cái bàn); 我照了几百张照片 (Tôi đã chụp mấy trăm tấm ảnh).",
+    "Exercise (06:11): 1. 这张照片是在哪儿照的？→ b. 公园 | 2. 你家附近有没有公园？→ a. 有一个 | 3. 周末你想去哪儿？→ c. 公园。"
+  ]
+}

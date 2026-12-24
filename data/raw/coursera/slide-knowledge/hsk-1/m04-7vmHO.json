@@ -1,0 +1,71 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 4,
+  "moduleTitle": "Work and hobbies",
+  "itemId": "7vmHO",
+  "lessonTitle": "Lesson 2 我姐姐在医院工作 Wǒ jiějie zài yīyuàn ɡōnɡzuò  My elder sister works in hospital",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/7vmHO/lecture",
+  "durationSec": 455,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "医院", "p": "yīyuàn", "mEn": "hospital", "mVi": "bệnh viện" },
+    { "w": "医生", "p": "yīshēng", "mEn": "doctor", "mVi": "bác sĩ" },
+    { "w": "住院", "p": "zhùyuàn", "mEn": "be in hospital, be hospitalized", "mVi": "nhập viện, nằm viện" },
+    { "w": "昨天", "p": "zuótiān", "mEn": "yesterday", "mVi": "hôm qua" },
+    { "w": "看见", "p": "kànjiàn", "mEn": "catch sight of, see", "mVi": "nhìn thấy, trông thấy" },
+    { "w": "姐姐", "p": "jiějie", "mEn": "elder sister", "mVi": "chị gái" },
+    { "w": "电影院", "p": "diànyǐngyuàn", "mEn": "cinema", "mVi": "rạp chiếu phim" },
+    { "w": "嗯", "p": "ńg / ňg / ǹg", "mEn": "Huh; Well; Hmm; Yeah", "mVi": "ừ, ừm, hả (thán từ theo thanh điệu)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Kết hợp「想」+「在 + Place」+ Verb",
+      "structure": "Subj. + (不)想 + 在 + Place + Verb",
+      "useVi": "Động từ năng nguyện「想」đứng TRƯỚC cụm giới từ chỉ nơi chốn「在 + Địa điểm」rồi mới đến động từ chính「工作」.",
+      "examples": [
+        { "zh": "你想在医院工作吗？", "p": "Nǐ xiǎng zài yīyuàn gōngzuò ma?", "en": "Do you want to work in a hospital?", "vi": "Bạn có muốn làm việc ở bệnh viện không?" },
+        { "zh": "嗯……我不想。", "p": "Èn... wǒ bù xiǎng.", "en": "Well... I don't want to.", "vi": "Ừm... tôi không muốn." },
+        { "zh": "我想在电影院工作。", "p": "Wǒ xiǎng zài diànyǐngyuàn gōngzuò.", "en": "I want to work in a cinema.", "vi": "Tôi muốn làm việc ở rạp chiếu phim." }
+      ],
+      "timeLabel": "06:12"
+    },
+    {
+      "t": "Động từ kết quả「看见」(kànjiàn — nhìn thấy) và thán từ「嗯」",
+      "structure": "Subj. + 看见 + Obj. + 了 | 嗯 (ǹg: ừ/đồng ý)",
+      "useVi": "「看」chỉ hành động nhìn, còn「看见」nhấn mạnh kết quả đã trông thấy;「嗯」thay đổi sắc thái theo thanh điệu (thanh 2 hỏi lại, thanh 3 nghi ngờ/ngập ngừng, thanh 4 đồng ý).",
+      "examples": [
+        { "zh": "昨天我看见你姐姐了。", "p": "Zuótiān wǒ kànjiàn nǐ jiějie le.", "en": "Yesterday I saw your elder sister.", "vi": "Hôm qua tôi đã trông thấy chị gái bạn." },
+        { "zh": "你喜欢猫吗？— 嗯，喜欢。", "p": "Nǐ xǐhuan māo ma? — Ǹg, xǐhuan.", "en": "Do you like cats? — Yeah, I do.", "vi": "Bạn thích mèo không? — Ừ, thích." }
+      ],
+      "timeLabel": "01:08"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue Part 1",
+      "timeLabel": "05:39",
+      "lines": [
+        { "speaker": "A", "zh": "昨天我看见你姐姐了。", "p": "Zuótiān wǒ kànjiàn nǐ jiějie le.", "en": "Yesterday I saw your elder sister.", "vi": "Hôm qua mình trông thấy chị gái bạn đấy." },
+        { "speaker": "B", "zh": "哦，在哪儿？", "p": "Ò, zài nǎr?", "en": "Oh, where?", "vi": "Ồ, ở đâu vậy?" },
+        { "speaker": "A", "zh": "在医院。我有一个朋友住院呢！我昨天去看他了。你姐姐是医生吗？", "p": "Zài yīyuàn. Wǒ yǒu yí ge péngyou zhùyuàn ne! Wǒ zuótiān qù kàn tā le. Nǐ jiějie shì yīshēng ma?", "en": "In the hospital. A friend of mine is hospitalized! I went to visit him yesterday. Is your sister a doctor?", "vi": "Ở bệnh viện. Mình có một người bạn đang nằm viện! Hôm qua mình đi thăm cậu ấy. Chị bạn là bác sĩ à?" },
+        { "speaker": "B", "zh": "对，她是医生。", "p": "Duì, tā shì yīshēng.", "en": "Yes, she is a doctor.", "vi": "Đúng vậy, chị mình là bác sĩ." }
+      ]
+    },
+    {
+      "title": "Dialogue Part 2",
+      "timeLabel": "06:12",
+      "lines": [
+        { "speaker": "A", "zh": "她喜欢她的工作吗？", "p": "Tā xǐhuan tā de gōngzuò ma?", "en": "Does she like her job?", "vi": "Chị ấy có thích công việc của mình không?" },
+        { "speaker": "B", "zh": "很喜欢。", "p": "Hěn xǐhuan.", "en": "Very much.", "vi": "Rất thích." },
+        { "speaker": "A", "zh": "你想在医院工作吗？", "p": "Nǐ xiǎng zài yīyuàn gōngzuò ma?", "en": "Do you want to work in a hospital?", "vi": "Bạn có muốn làm ở bệnh viện không?" },
+        { "speaker": "B", "zh": "嗯……我不想。", "p": "Èn... wǒ bù xiǎng.", "en": "Well... I don't want to.", "vi": "Ừm... mình không muốn." },
+        { "speaker": "A", "zh": "你想做什么？", "p": "Nǐ xiǎng zuò shénme?", "en": "What do you want to do?", "vi": "Bạn muốn làm gì?" },
+        { "speaker": "B", "zh": "我想在电影院工作。", "p": "Wǒ xiǎng zài diànyǐngyuàn gōngzuò.", "en": "I want to work in a cinema.", "vi": "Mình muốn làm việc ở rạp chiếu phim." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "True/False Exercise (07:00): 1. 医院 + ảnh Bank of China (✗) | 2. 学校 (✓) | 3. 医生 (✓) | 4. 银行 + ảnh Bệnh viện (✗) | 5. 电影院 (✓)."
+  ]
+}

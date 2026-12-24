@@ -1,0 +1,74 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 5,
+  "moduleTitle": "Week 5 Appearance and Environment",
+  "itemId": "uvjm5",
+  "lessonTitle": "第五课 楼下的咖啡馆 (Lesson 5 The Cafe downstairs)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/uvjm5/lou-xia-de-ka-pei-guan-lou-xia-de-kafeiguan",
+  "durationSec": 736,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "渴", "p": "kě", "mEn": "thirsty", "mVi": "khát nước" },
+    { "w": "楼", "p": "lóu", "mEn": "floor; building", "mVi": "tòa nhà, lầu (楼下 = dưới lầu)" },
+    { "w": "聊天儿", "p": "liáotiānr", "mEn": "to chat (和/跟……聊天儿)", "mVi": "trò chuyện, tán gẫu (động từ ly hợp)" },
+    { "w": "安静", "p": "ānjìng", "mEn": "quiet", "mVi": "yên tĩnh" },
+    { "w": "舒服", "p": "shūfu", "mEn": "comfortable", "mVi": "thoải mái, dễ chịu" },
+    { "w": "面包", "p": "miànbāo", "mEn": "bread", "mVi": "bánh mì" },
+    { "w": "蛋糕", "p": "dàngāo", "mEn": "cake", "mVi": "bánh ngọt, bánh kem" },
+    { "w": "新鲜", "p": "xīnxiān", "mEn": "fresh", "mVi": "tươi mới" },
+    { "w": "相信", "p": "xiāngxìn", "mEn": "to trust; to believe", "mVi": "tin tưởng" },
+    { "w": "尝", "p": "cháng", "mEn": "to have a taste of something", "mVi": "nếm thử" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Lặp lại động từ ly hợp kiểu「AAB」(聊聊天儿、吃吃饭、上上网)",
+      "structure": "A + A + B  (lặp lại phần động từ A, không lặp phần tân ngữ B)",
+      "useVi": "Biểu thị động tác diễn ra trong thời gian ngắn, nhẹ nhàng, mang sắc thái thư giãn (聊聊天儿, 吃吃饭, 上上网, 唱唱歌).",
+      "examples": [
+        { "zh": "周末的时候，我和朋友一起吃吃饭、聊聊天儿、上上网。", "p": "Zhōumò de shíhou, wǒ hé péngyou yìqǐ chīchifàn, liáoliáotiānr, shàngshangwǎng.", "en": "On weekends, I eat, chat, and surf the Internet with my friends.", "vi": "Cuối tuần tôi cùng bạn bè ăn uống, trò chuyện và lướt mạng chút ít." },
+        { "zh": "不忙的时候，我喜欢唱唱歌。", "p": "Bù máng de shíhou, wǒ xǐhuan chàngchanggē.", "en": "When I am not busy, I like to sing a bit.", "vi": "Lúc không bận tôi thích hát hò một chút." }
+      ],
+      "timeLabel": "07:00"
+    },
+    {
+      "t": "Lặp lại tính từ「AA的」&「AABB的」(高高的、安安静静、舒舒服服)",
+      "structure": "Tính từ 1 âm tiết: AA的 (高高的, 大大的)  |  Tính từ 2 âm tiết: AABB(的) (安安静静, 舒舒服服)",
+      "useVi": "Tăng cường sắc thái miêu tả sống động, thân mật. Lưu ý khi chữ thứ 2 vốn là thanh nhẹ (舒服 shūfu), sang dạng AABB chữ thứ 3 và 4 đọc thanh 1 (舒舒服服 shūshufūfū).",
+      "examples": [
+        { "zh": "她的个子高高的，眼睛大大的，非常漂亮。", "p": "Tā de gèzi gāogāo de, yǎnjing dàdà de, fēicháng piàoliang.", "en": "She is tall with big eyes, very pretty.", "vi": "Dáng cô ấy cao cao, mắt to tròn, rất xinh đẹp." },
+        { "zh": "我喜欢安安静静、舒舒服服的地方。", "p": "Wǒ xǐhuan ān'ānjìngjìng, shūshufūfū de dìfang.", "en": "I like quiet and comfortable places.", "vi": "Tôi thích những nơi thật yên tĩnh và thật thoải mái." }
+      ],
+      "timeLabel": "07:32"
+    },
+    {
+      "t": "Hai hành động nối tiếp lập tức「一 + V1 + 就 + V2」(hễ... là... / vừa... thì...)",
+      "structure": "Cùng chủ ngữ: Subj. + 一 + V1 + 就 + V2  |  Khác chủ ngữ: Subj.1 + 一 + V1 + Subj.2 + 就 + V2",
+      "useVi": "Biểu thị hành động 2 xảy ra ngay lập tức sau hành động 1 (\"vừa mới... thì đã...\" hoặc \"hễ... là...\"). Lưu ý khi khác chủ ngữ, Subj.2 đứng TRƯỚC「就」.",
+      "examples": [
+        { "zh": "我一进门就看见他了。", "p": "Wǒ yí jìn mén jiù kànjiàn tā le.", "en": "I saw him as soon as I entered the door.", "vi": "Tôi vừa bước vào cửa là thấy anh ấy ngay." },
+        { "zh": "我一有机会就去这家咖啡馆。", "p": "Wǒ yì yǒu jīhuì jiù qù zhè jiā kāfēiguǎn.", "en": "I go to this cafe as soon as I get a chance.", "vi": "Hễ có dịp là tôi lại đến quán cà phê này." },
+        { "zh": "他一来我就看见他了。", "p": "Tā yì lái wǒ jiù kànjiàn tā le.", "en": "I saw him as soon as he walked in.", "vi": "Anh ấy vừa đến là tôi nhìn thấy anh ấy ngay." }
+      ],
+      "timeLabel": "09:08"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Quán cà phê dưới lầu",
+      "timeLabel": "04:19",
+      "lines": [
+        { "speaker": "A", "zh": "你渴吗？我们去楼下的咖啡馆坐着聊聊天儿？", "p": "Nǐ kě ma? Wǒmen qù lóuxià de kāfēiguǎn zuòzhe liáoliáotiānr?", "en": "Are you thirsty? Shall we go sit and chat at the cafe downstairs?", "vi": "Bạn có khát không? Chúng mình xuống quán cà phê dưới lầu ngồi tán gẫu nhé?" },
+        { "speaker": "B", "zh": "我发现你一有机会就去这家咖啡馆。", "p": "Wǒ fāxiàn nǐ yì yǒu jīhuì jiù qù zhè jiā kāfēiguǎn.", "en": "I noticed you go to this cafe whenever you get a chance.", "vi": "Mình thấy bạn hễ có dịp là lại đến quán cà phê này." },
+        { "speaker": "A", "zh": "我喜欢安安静静、舒舒服服的地方。", "p": "Wǒ xǐhuan ān'ānjìngjìng, shūshufūfū de dìfang.", "en": "I like quiet and comfortable places.", "vi": "Mình thích những nơi yên yên tĩnh tĩnh, thật thoải mái." },
+        { "speaker": "B", "zh": "他们的咖啡怎么样？", "p": "Tāmen de kāfēi zěnmeyàng?", "en": "How is their coffee?", "vi": "Cà phê ở đó thế nào?" },
+        { "speaker": "A", "zh": "又好喝又便宜，面包和蛋糕也很新鲜。我相信你会喜欢的。", "p": "Yòu hǎohē yòu piányi, miànbāo hé dàngāo yě hěn xīnxiān. Wǒ xiāngxìn nǐ huì xǐhuan de.", "en": "Both tasty and cheap, and the bread and cakes are very fresh too. I believe you'll like it.", "vi": "Vừa ngon vừa rẻ, bánh mì và bánh kem cũng rất tươi. Mình tin bạn sẽ thích." },
+        { "speaker": "B", "zh": "好，我们去尝尝。", "p": "Hǎo, wǒmen qù chángchang.", "en": "Okay, let's go give it a try.", "vi": "Được, chúng ta đi nếm thử nào." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「聊天儿」là động từ ly hợp, dùng「和/跟 + someone + 聊天儿」(không nói 聊天儿 someone); 「尝」(nếm thử): 快来尝尝！",
+    "Exercise (10:59): 1. 你喜欢去什么样的咖啡馆？→ a. 安安静静的 | 2. 你刚才在和谁聊天儿？→ b. 我同事 | 3. 这里的咖啡很好喝，我们去尝尝？→ c. 好的，什么时候？"
+  ]
+}

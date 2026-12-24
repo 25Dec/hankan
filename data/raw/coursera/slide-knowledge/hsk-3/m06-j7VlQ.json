@@ -1,0 +1,52 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 6,
+  "moduleTitle": "Week 6 Commonly used sentence structures learning",
+  "itemId": "j7VlQ",
+  "lessonTitle": "第五课 去机场接阿姨 (Lesson 5 Go to the airport to pick up my aunt)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/j7VlQ/qu-ji-chang-jie-a-yi-qu-jichang-jie-a-yi",
+  "durationSec": 758,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "阿姨", "p": "āyí", "mEn": "aunt", "mVi": "dì, cô" },
+    { "w": "起飞", "p": "qǐfēi", "mEn": "to take off (airplane)", "mVi": "cất cánh" },
+    { "w": "坏", "p": "huài", "mEn": "bad; unpleasant; broken", "mVi": "xấu, tồi tệ, hỏng" },
+    { "w": "刻", "p": "kè", "mEn": "a quarter (15 minutes)", "mVi": "khắc (15 phút: 四点一刻 = 4:15)" },
+    { "w": "放心", "p": "fàngxīn", "mEn": "to be at ease; to rest assured", "mVi": "yên tâm" },
+    { "w": "接", "p": "jiē", "mEn": "to pick up; to receive", "mVi": "đón (người), nhận" },
+    { "w": "辆", "p": "liàng", "mEn": "measure word for vehicles (cars, bikes)", "mVi": "chiếc (lượng từ cho xe cộ)" },
+    { "w": "司机", "p": "sījī", "mEn": "driver", "mVi": "tài xế, lái xe" },
+    { "w": "护照", "p": "hùzhào", "mEn": "passport", "mVi": "hộ chiếu" },
+    { "w": "照顾", "p": "zhàogù", "mEn": "to take care of; to look after", "mVi": "chăm sóc" },
+    { "w": "自己", "p": "zìjǐ", "mEn": "self; oneself", "mVi": "tự mình, bản thân" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Tổng ôn 3 mẫu câu trọng tâm Tuần 6:「把」+「Location + 有 + O」+「被」",
+      "structure": "把 + O + V + R/在+Place  |  Location + 有 + O  |  Subj. + 被 + (Agent) + V + ...了",
+      "useVi": "Bài tổng kết phần I đối chiếu 3 mẫu câu cốt lõi: (1) Câu chữ「把」nhấn mạnh sự xử trí làm đổi vị trí/kết quả (phủ định「没」đặt trước 把); (2) Câu tồn hiện「Nơi chốn + 有 + Đối tượng」; (3) Câu bị động chữ「被」.",
+      "examples": [
+        { "zh": "我们把房间打扫干净。/ 她没把盘子放在桌子上。", "p": "Wǒmen bǎ fángjiān dǎsǎo gānjìng. / Tā méi bǎ pánzi fàng zài zhuōzi shang.", "en": "We clean up the room. / She didn't put the plate on the table.", "vi": "Chúng tôi dọn phòng sạch sẽ. / Cô ấy không đặt cái đĩa lên trên bàn." },
+        { "zh": "包里有两本书。/ 桌子上还有最后一个香蕉和半个面包。", "p": "Bāo lǐ yǒu liǎng běn shū. / Zhuōzi shang hái yǒu zuìhòu yí ge xiāngjiāo hé bàn ge miànbāo.", "en": "There are two books in the bag. / There is one last banana and half a loaf of bread left on the table.", "vi": "Trong túi có hai quyển sách. / Trên bàn còn một quả chuối cuối cùng và nửa cái bánh mì." },
+        { "zh": "你的自行车呢？— 被我借给我姐姐了。", "p": "Nǐ de zìxíngchē ne? — Bèi wǒ jiè gěi wǒ jiějie le.", "en": "Where is your bike? — It was lent to my older sister by me.", "vi": "Xe đạp của bạn đâu? — Bị mình cho chị gái mượn rồi." }
+      ],
+      "timeLabel": "07:16"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Tin nhắn thoại cho mẹ trước khi ra sân bay đón dì",
+      "timeLabel": "05:24",
+      "lines": [
+        { "speaker": "A", "zh": "妈妈，我查了一下，阿姨的飞机已经起飞了。今天遇到了坏天气，飞机是四点一刻才起飞的。", "p": "Māma, wǒ chá le yíxià, āyí de fēijī yǐjīng qǐfēi le. Jīntiān yùdào le huài tiānqì, fēijī shì sì diǎn yí kè cái qǐfēi de.", "en": "Mom, I checked—Aunt's plane has already taken off. Because of bad weather today, the plane didn't take off until 4:15.", "vi": "Mẹ ơi, con kiểm tra rồi, máy bay của dì đã cất cánh rồi. Hôm nay gặp thời tiết xấu nên mãi 4 giờ 15 máy bay mới cất cánh." },
+        { "speaker": "A", "zh": "你放心，我一定会去接她。我刚才在网上找了辆出租车，司机马上来接我。", "p": "Nǐ fàngxīn, wǒ yídìng huì qù jiē tā. Wǒ gāngcái zài wǎngshang zhǎo le liàng chūzūchē, sījī mǎshàng lái jiē wǒ.", "en": "Don't worry, I'll definitely go pick her up. I just booked a taxi online; the driver will pick me up right away.", "vi": "Mẹ yên tâm, con nhất định sẽ đi đón dì. Vừa nãy con đặt một chiếc taxi trên mạng, tài xế sắp đến đón con rồi." },
+        { "speaker": "A", "zh": "我一接到阿姨就给你电话。对了，阿姨的护照，你拿到了吗？再见，爱你！好好儿照顾自己！", "p": "Wǒ yì jiēdào āyí jiù gěi nǐ diànhuà. Duìle, āyí de hùzhào, nǐ nádào le ma? Zàijiàn, ài nǐ! Hǎohaor zhàogù zìjǐ!", "en": "I'll call you as soon as I pick up Aunt. By the way, did you get Aunt's passport? Bye, love you! Take good care of yourself!", "vi": "Con đón được dì là gọi điện cho mẹ ngay. À đúng rồi, hộ chiếu của dì mẹ đã cầm chưa? Tạm biệt mẹ, yêu mẹ! Mẹ nhớ chăm sóc tốt bản thân nhé!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「刻」(15 phút: 四点一刻 = 4:15); cặp động từ đối nghĩa「接 (đón) — 送 (tiễn)」: 我去机场接阿姨 / 我一接到阿姨就给你电话; 「照顾」(chăm sóc): 你要好好儿照顾自己 / 我不在家的时候，你可以帮我照顾我的猫吗？",
+    "Exercise (11:15): 1. 飞机是什么时候起飞的？→ b. 四点一刻 | 2. 谁会来接我？→ a. 司机 | 3. 我什么时候会给妈妈打电话？→ a. 接到阿姨以后。"
+  ]
+}

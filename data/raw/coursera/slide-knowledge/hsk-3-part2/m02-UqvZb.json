@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Practices and Test Strategies",
+  "itemId": "UqvZb",
+  "lessonTitle": "第二课 听力第三和第四部分 Listening III and Listening IV",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/UqvZb/ting-li-ting-li-di-21-di-40ti",
+  "durationSec": 667,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "关心", "p": "guānxīn", "mEn": "to care about", "mVi": "quan tâm" },
+    { "w": "担心", "p": "dānxīn", "mEn": "to worry", "mVi": "lo lắng" },
+    { "w": "灯", "p": "dēng", "mEn": "lamp; light", "mVi": "đèn" },
+    { "w": "马上", "p": "mǎshàng", "mEn": "right away; immediately", "mVi": "lập tức, ngay" },
+    { "w": "奇怪", "p": "qíguài", "mEn": "strange; weird", "mVi": "kỳ lạ" },
+    { "w": "安静", "p": "ānjìng", "mEn": "quiet", "mVi": "yên tĩnh" },
+    { "w": "行李箱", "p": "xínglixiāng", "mEn": "suitcase", "mVi": "vali hành lý" },
+    { "w": "蓝", "p": "lán", "mEn": "blue", "mVi": "màu xanh lam" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Làm quen 9 nhóm từ để hỏi trong Nghe Phần 3 & 4 (Familiar with the questions)",
+      "structure": "什么 (gì) · 谁 (ai) · 谁的 (của ai) · 哪 (nào) · 什么时候 (khi nào) · 什么地方/哪儿 (ở đâu) · 为什么 (tại sao) · 怎么 (thế nào) · 多少/几 (bao nhiêu)",
+      "useVi": "Trong Nghe Phần 3 & 4, nắm chắc câu hỏi mẫu (男的怎么了 / 他们最可能在哪里 / 说话人最可能是什么关系 / 那个行李箱是什么样的) giúp khoanh vùng ngay thông tin cần bắt như: danh xưng「妈」→ quan hệ 妈妈和儿子; 「服务员，我房间的灯坏了」→ 宾馆.",
+      "examples": [
+        { "zh": "男：服务员，我房间的灯坏了。女：好的，先生，我马上让人来换一个。问：他们最可能在哪里？→ C 宾馆", "p": "Nán: Fúwùyuán, wǒ fángjiān de dēng huài le. Nǚ: Hǎo de, xiānsheng, wǒ mǎshàng ràng rén lái huàn yí ge. → C bīnguǎn", "en": "M: Attendant, the light in my room is broken. F: Sure sir, I'll have someone replace it right away. Q: Where are they? -> C Hotel", "vi": "Nam: Phục vụ ơi, đèn phòng tôi hỏng rồi. Nữ: Vâng thưa ông, tôi lập tức cho người tới thay → C Khách sạn." },
+        { "zh": "女：再拿两双，你爷爷奶奶一会儿就过来。男：好，妈，碗在哪儿呢？问：说话人最可能是什么关系？→ B 妈妈和儿子", "p": "Nǚ: Zài ná liǎng shuāng, nǐ yéye nǎinai yíhuìr jiù guòlái. Nán: Hǎo, mā, wǎn zài nǎr ne? → B māma hé érzi", "en": "F: Get two more pairs for grandpa and grandma. M: Okay, Mom, where are the bowls? -> B Mother and son", "vi": "Nữ: Lấy thêm hai đôi đũa cho ông bà nội. Nam: Vâng mẹ, bát ở đâu ạ? → B Mẹ và con trai." }
+      ],
+      "timeLabel": "09:55"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Practice Paper 2 Listening III & IV (Câu 21–23 & 31–33)",
+      "timeLabel": "03:00",
+      "lines": [
+        { "speaker": "21", "zh": "女：大家都很关心您的身体，现在好些了吗？ / 男：没事，不用担心。就是感冒发烧，很快就会好的。问：男的怎么了？→ B 生病了", "p": "Nán: Jiùshì gǎnmào fāshāo, hěn kuài jiù huì hǎo de. → B shēngbìng le", "en": "Caught a cold and fever -> B Got sick.", "vi": "Bị cảm và sốt → B Bị ốm." },
+        { "speaker": "22", "zh": "男：服务员，我房间的灯坏了。 / 女：好的，先生，我马上让人来换一个。问：他们最可能在哪里？→ C 宾馆", "p": "Nán: Fúwùyuán, wǒ fángjiān de dēng huài le. → C bīnguǎn", "en": "Room lamp broken, speaking to attendant -> C Hotel.", "vi": "Gọi nhân viên báo đèn phòng hỏng → C Khách sạn." },
+        { "speaker": "23", "zh": "女：真奇怪，动物园里今天怎么这么安静？ / 男：大家都在那边儿看新来的大熊猫呢。问：关于大熊猫，可以知道什么？→ C 是新来的", "p": "Nán: Dàjiā dōu zài nàbiānr kàn xīn lái de dà xióngmāo ne. → C shì xīn lái de", "en": "Everyone is watching the newly arrived giant panda -> C Newly arrived.", "vi": "Mọi người đang xem gấu trúc lớn mới tới → C Mới đến." },
+        { "speaker": "31", "zh": "男：刚才天气多好啊，突然就刮起大风了。女：北方的秋天就是这样的。男：你是南方人，你们那儿这个季节怎么样？女：也刮风，但没有这么大。问：他们在说什么？→ B 天气", "p": "Gāngcái tiānqì duō hǎo a, tūrán jiù guā qǐ dàfēng le. → B tiānqì", "en": "Talking about autumn wind and weather -> B Weather.", "vi": "Nói về gió lớn và thời tiết mùa thu → B Thời tiết." },
+        { "speaker": "32", "zh": "女：你准备了几双筷子？男：三双啊。女：再拿两双，你爷爷奶奶一会儿就过来，我们一起吃。男：好，妈，碗在哪儿呢？问：说话人最可能是什么关系？→ B 妈妈和儿子", "p": "Nán: Hǎo, mā, wǎn zài nǎr ne? → B māma hé érzi", "en": "Man calls woman 'Mom' -> B Mother and son.", "vi": "Người nam gọi người nữ là 'mẹ' → B Mẹ và con trai." },
+        { "speaker": "33", "zh": "男：我帮您拿行李吧。女：好的，谢谢你。那个蓝色的是我的。男：哪个是您的？女：右边那个最大的，蓝色的，上面有我的名字。问：那个行李箱是什么样的？→ B 很大", "p": "Nǚ: Yòubian nàge zuì dà de, lánsè de, shàngmian yǒu wǒ de míngzi. → B hěn dà", "en": "The biggest blue one on the right -> B Very big.", "vi": "Cái màu xanh lam to nhất bên phải → B Rất to." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Danh sách câu hỏi thường gặp trong đề Nghe Phần 3 & 4 (10:43): 怎么了 (bị sao), 最可能在哪里 (nhiều khả năng ở đâu), 关于…可以知道什么 (biết được gì về…), 他们在说什么 (họ đang nói về gì), 最可能是什么关系 (mối quan hệ), …是什么样的 (như thế nào).",
+    "Tổng kết đáp án Practice 2 (Câu 21–23 & 31–33): 21-B, 22-C, 23-C | 31-B, 32-B, 33-B."
+  ]
+}

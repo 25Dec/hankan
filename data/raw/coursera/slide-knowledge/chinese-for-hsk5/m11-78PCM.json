@@ -1,0 +1,65 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 11,
+  "moduleTitle": "考试指导·三 阅读考试指导&写作考试指导篇",
+  "itemId": "78PCM",
+  "lessonTitle": "考试指导第15课 写作第一部分（二）：8个典型例句与提问法 (Viết P1: 8 mẫu câu kinh điển & Phương pháp đặt câu hỏi)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/78PCM/kao-shi-zhi-dao-di-15ke",
+  "durationSec": 713,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "手术", "p": "shǒushù", "mEn": "n. surgical operation; surgery", "mVi": "ca phẫu thuật (这次手术很成功)" },
+    { "w": "破产", "p": "pòchǎn", "mEn": "v. to go bankrupt", "mVi": "phá sản (面临破产的危险)" },
+    { "w": "良好", "p": "liánghǎo", "mEn": "adj. good; favorable; well", "mVi": "tốt đẹp (受过良好的教育)" },
+    { "w": "木结构", "p": "mù jiégòu", "mEn": "n. wooden structure; timber frame", "mVi": "kết cấu gỗ (以木结构为主)" },
+    { "w": "方案", "p": "fāng'àn", "mEn": "n. plan; proposal; scheme", "mVi": "phương án, kế hoạch" },
+    { "w": "总裁", "p": "zǒngcái", "mEn": "n. president; CEO; director-general", "mVi": "tổng giám đốc, chủ tịch tập đoàn" },
+    { "w": "否定", "p": "fǒudìng", "mEn": "v. to reject; to negate; to veto", "mVi": "phủ quyết, bác bỏ" },
+    { "w": "佩服", "p": "pèifú", "mEn": "v. to admire; to respect", "mVi": "khâm phục, nể phục" },
+    { "w": "设施", "p": "shèshī", "mEn": "n. facilities; installations", "mVi": "cơ sở vật chất, thiết bị (运动设施)" },
+    { "w": "利率", "p": "lìlǜ", "mEn": "n. interest rate", "mVi": "lãi suất (对利率又做了调整)" },
+    { "w": "调整", "p": "tiáozhěng", "mEn": "v./n. to adjust; adjustment", "mVi": "điều chỉnh" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phương pháp Đặt câu hỏi (提问法) ghép câu đơn: 谁/什么 → 怎么/怎么样 → 什么样的/在哪儿",
+      "structure": "[Định ngữ 这次/那家/良好的] + Chủ ngữ + [Phó từ 很/又] + Vị ngữ (Động/Tính) + [Định ngữ] + Tân ngữ",
+      "useVi": "Khi xếp câu đơn chuẩn (S-V-O hoặc S-Adj), bước 1 tìm khung nòng cốt bằng câu hỏi 'Ai / Cái gì?' + 'Như thế nào / Làm gì?' (手术成功; 工厂面临危险; 她受过教育); bước 2 lắp định ngữ/lượng từ/phó từ mức độ vào trước thành phần tương ứng (这次手术很成功; 那家工厂面临破产的危险; 她受过良好的教育).",
+      "timeLabel": "10:36",
+      "examples": [
+        {
+          "zh": "例1：这次手术很成功。| 例2：那家工厂面临破产的危险。| 例3：她受过良好的教育。",
+          "p": "Zhè cì shǒushù hěn chénggōng. | Nà jiā gōngchǎng miànlín pòchǎn de wēixiǎn. | Tā shòuguò liánghǎo de jiàoyù.",
+          "en": "1) This surgery was very successful. 2) That factory faces the risk of bankruptcy. 3) She received a good education.",
+          "vi": "1) Ca phẫu thuật lần này rất thành công. 2) Nhà máy đó đối mặt nguy cơ phá sản. 3) Cô ấy từng nhận được nền giáo dục tốt."
+        }
+      ]
+    },
+    {
+      "t": "5 mẫu câu đặc biệt hay thi nhất ở Q91–98: 以…为主 · 被字句 · 兼语句 (让) · 存现句 · 对…做了…",
+      "structure": "① A + 以 + B + 为主 | ② Bị động: S + 被 + Tác nhân + V了 | ③ Kiêm ngữ: S + 让 + Người + V/Adj | ④ Tồn hiện: Địa điểm + V了 + Số lượng + N | ⑤ Giới từ: S + 对 + Đối tượng + (又) + 做了 + N(động từ hóa)",
+      "useVi": "Khi thấy dấu hiệu khung cố định (以…为主, 被, 让, cụm nơi chốn 操场上, giới từ 对), DỰNG NGAY KHUNG MẪU CÂU trước rồi mới điền chủ ngữ/tân ngữ/định ngữ vào các vị trí trống — nhanh và chính xác hơn nhiều so với dò từ trái sang phải.",
+      "timeLabel": "05:47",
+      "examples": [
+        {
+          "zh": "例4 (以…为主)：中国传统的建筑以木结构为主。| 例5 (被字句)：这项方案被总裁否定了。",
+          "p": "Zhōngguó chuántǒng de jiànzhù yǐ mù jiégòu wéizhǔ. | Zhè xiàng fāng'àn bèi zǒngcái fǒudìng le.",
+          "en": "4) Traditional Chinese architecture is mainly wooden-structured. 5) This proposal was rejected by the CEO.",
+          "vi": "4) Kiến trúc truyền thống Trung Quốc lấy kết cấu gỗ làm chủ đạo. 5) Phương án này đã bị tổng giám đốc bác bỏ."
+        },
+        {
+          "zh": "例6 (兼语句 让)：他的乐观精神让大家很佩服。| 例7 (存现句)：我们操场上新增了许多运动设施。| 例8 (对…做了…)：银行对利率又做了调整。",
+          "p": "Tā de lèguān jīngshén ràng dàjiā hěn pèifú. | Wǒmen cāochǎng shàng xīnzēng le xǔduō yùndòng shèshī. | Yínháng duì lìlǜ yòu zuòle tiáozhěng.",
+          "en": "6) His optimism makes everyone admire him. 7) Many sports facilities were newly added on our playground. 8) The bank adjusted interest rates again.",
+          "vi": "6) Tinh thần lạc quan của anh ấy khiến mọi người rất khâm phục. 7) Trên sân tập của chúng tôi mới bổ sung nhiều thiết bị thể thao. 8) Ngân hàng lại điều chỉnh lãi suất."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Tổng kết phương pháp 提问法 (slide 10:36): hỏi lần lượt '谁、什么、怎么、在哪儿、什么样的、怎么样' để dựng khung chính trước, lắp định ngữ/trạng ngữ sau.",
+    "5 tín hiệu ưu tiên dựng khung ngay lập tức: 以…为主 (例4), 被+人 (例5), 让+人 (例6), 处所+V了 (例7), 对+对象+做了+动名词 (例8)."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 3,
+  "moduleTitle": "汉语知识与技能·三 阅读理解篇（一）",
+  "itemId": "gFId5",
+  "lessonTitle": "第14课 小故事大道理 (Đọc hiểu — Chuyện nhỏ đạo lý lớn: 尽力而为 vs 用尽全力)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/gFId5/yi-yu-zhi-shi-yu-ji-neng-di-14ke",
+  "durationSec": 1069,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "猎狗", "p": "liègǒu", "mEn": "n. hunting dog; hound", "mVi": "chó săn" },
+    { "w": "打猎", "p": "dǎliè", "mEn": "v. to go hunting", "mVi": "đi săn" },
+    { "w": "服气", "p": "fúqì", "mEn": "adj. to be convinced; to accept defeat", "mVi": "phục, tâm phục" },
+    { "w": "尽力", "p": "jìnlì", "mEn": "v. to do one's best", "mVi": "tận lực, cố hết sức" },
+    { "w": "甩", "p": "shuǎi", "mEn": "v. to get rid of; to shake off", "mVi": "cắt đuôi, hất bỏ" },
+    { "w": "潜能", "p": "qiánnéng", "mEn": "n. potentiality; latent ability", "mVi": "tiềm năng" },
+    { "w": "开发", "p": "kāifā", "mEn": "v. to develop; to tap (potential)", "mVi": "khai phá, phát triển" },
+    { "w": "状态", "p": "zhuàngtài", "mEn": "n. state; condition", "mVi": "trạng thái" },
+    { "w": "创造", "p": "chuàngzào", "mEn": "v. to create", "mVi": "sáng tạo, tạo nên" },
+    { "w": "奇迹", "p": "qíjì", "mEn": "n. miracle", "mVi": "kỳ tích" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc bài đọc nghị luận qua truyện ngụ ngôn: 尽力而为 vs 用尽全力 & 仅仅……还远远不够，必须……才行",
+      "structure": "连 + N + 都 + 不V (连一只受伤的兔子都追不到) | 正如……所指出的 | 仅仅……还远远不够，必须……才行",
+      "useVi": "Bài đọc dạng 小故事大道理 kết hợp Tự sự (phần 1–2 kể chuyện) + Nghị luận (phần 3 rút ra đạo lý ở đầu hoặc cuối bài). Cấu trúc 仅仅……还远远不够，必须……才行 nhấn mạnh chỉ dừng ở mức cơ bản là chưa đủ, bắt buộc phải làm tới mức cao hơn mới thành công.",
+      "timeLabel": "16:51",
+      "examples": [
+        {
+          "zh": "你真没用，连一只受伤的兔子都追不到！",
+          "p": "Nǐ zhēn méiyòng, lián yì zhī shòushāng de tùzi dōu zhuī bú dào!",
+          "en": "You're so useless—you can't even catch an injured rabbit!",
+          "vi": "Mày thật vô dụng, ngay cả một con thỏ bị thương cũng không đuổi kịp!"
+        },
+        {
+          "zh": "它是尽力而为，我是用尽全力呀！",
+          "p": "Tā shì jìnlì ér wéi, wǒ shì yòngjìn quánlì ya!",
+          "en": "It merely tried its best, whereas I ran with every ounce of my strength!",
+          "vi": "Nó chỉ là cố sức làm, còn tôi là dốc toàn bộ sinh lực!"
+        },
+        {
+          "zh": "谁要想成功，创造奇迹，仅仅做到尽力而为还远远不够，必须用尽全力才行。",
+          "p": "Shéi yào xiǎng chénggōng, chuàngzào qíjì, jǐnjǐn zuòdào jìnlì ér wéi hái yuǎnyuǎn bú gòu, bìxū yòngjìn quánlì cái xíng.",
+          "en": "Whoever wants to succeed and create miracles must go far beyond merely trying their best and give it everything they have.",
+          "vi": "Ai muốn thành công, tạo nên kỳ tích thì chỉ làm hết sức bình thường thôi còn xa mới đủ, bắt buộc phải dốc toàn lực mới được."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "短文（三部分）— 猎狗追兔子与潜能 (Chó săn đuổi thỏ & bài học khai phá tiềm năng)",
+      "timeLabel": "05:24",
+      "lines": [
+        {
+          "speaker": "第一部分",
+          "zh": "一个冬天，一个人带着猎狗去打猎。那个人一枪击中了一只兔子的腿，受伤的兔子拼命地跑，猎狗在它后面一直追。可是追了一阵，兔子跑得越来越远。猎狗知道实在是追不上了，只好回到猎人身边。那个人非常生气地说：“你真没用，连一只受伤的兔子都追不到！”猎狗听了很不服气地说：“我已经尽力而为了！”",
+          "p": "Yí ge dōngtiān, yí ge rén dàizhe liègǒu qù dǎliè...",
+          "vi": "Mùa đông, người thợ săn bắn trúng chân thỏ. Thỏ bị thương chạy bán sống bán chết, chó săn đuổi không kịp bị chủ mắng liền cãi rằng mình đã cố hết sức (尽力而为)."
+        },
+        {
+          "speaker": "第二部分",
+          "zh": "那只兔子带着枪伤成功地逃回家里，同伴们都围过来惊讶地问它：“那只猎狗很凶呀，你又带了伤，是怎么甩掉它的呢？”兔子说：“它是尽力而为，我是用尽全力呀！它没追上我，最多挨一顿骂，而我若不用尽全力地跑，可就没命了！”",
+          "p": "Nà zhī tùzi dàizhe qiāngshāng chénggōng de táo huí jiālǐ...",
+          "vi": "Thỏ trốn thoát về nhà kể với đồng loại: chó săn không đuổi kịp cùng lắm bị mắng một trận, còn thỏ không dốc toàn lực (用尽全力) thì sẽ mất mạng."
+        },
+        {
+          "speaker": "第三部分",
+          "zh": "每个人都有很大的潜能。正如心理学家所指出的，一般人的潜能只开发了2%-8%左右。也就是说，我们还有90%多的潜能处于沉睡状态。谁要想成功，创造奇迹，仅仅做到尽力而为还远远不够，必须用尽全力才行。",
+          "p": "Měi ge rén dōu yǒu hěn dà de qiánnéng...",
+          "vi": "Mỗi người đều có tiềm năng lớn (người thường mới khai phá 2%–8%, hơn 90% đang ngủ yên). Muốn thành công và tạo kỳ tích, chỉ cố sức chưa đủ mà phải dốc toàn lực."
+        },
+        {
+          "speaker": "真题 1-4",
+          "zh": "1. 兔子的腿怎么了？(C 被枪打中了) | 2. 猎狗为什么被主人骂了？(B 没有追到兔子) | 3. 兔子最后怎么了？(A 逃跑了) | 4. 这个故事说明了什么道理？(C 尽全力才能成功)",
+          "p": "1.C | 2.B | 3.A | 4.C",
+          "vi": "Đáp án 4 câu đọc hiểu Phần 3: 1-C bị bắn trúng; 2-B không đuổi kịp thỏ; 3-A chạy thoát; 4-C dốc toàn lực mới thành công."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "3 đặc điểm chủ đề 小故事大道理 (03:00): ① 故事有一个主题; ② 常常会在开头或结尾说明道理; ③ 主要是叙述和议论.",
+    "Cặp từ đồng nghĩa/trọng tâm HSK 5 trong bài: 击中 = 打中; 处于沉睡状态 (ở trạng thái ngủ yên); 最多……而……若……可就…… (cùng lắm thì… còn nếu tôi không… thì mất mạng)."
+  ]
+}

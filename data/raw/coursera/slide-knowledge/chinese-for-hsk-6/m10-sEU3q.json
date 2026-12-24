@@ -1,0 +1,55 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 10,
+  "moduleTitle": "考试指导 二 阅读考试指导篇（一）",
+  "itemId": "sEU3q",
+  "lessonTitle": "第8课 阅读一考点与难点（三）（四） (Đọc Phần 1 — Tìm câu sai 病句 3–4: Mẫu câu thường gặp 常用句式 & Trật tự từ 语序)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/sEU3q/kao-shi-zhi-dao-di-8ke",
+  "durationSec": 450,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "句式", "p": "jùshì", "mEn": "n. sentence pattern (把字句、被动句、比较句、“是……的”句、使令句、兼语句)", "mVi": "mẫu câu, kiểu câu" },
+    { "w": "杂糅", "p": "záróu", "mEn": "v. to blend/jumbled together improperly (句式杂糅、重复)", "mVi": "pha tạp, trộn lẫn hai mẫu câu" },
+    { "w": "语序", "p": "yǔxù", "mEn": "n. word order (使令句·状语·定语·补语语序)", "mVi": "trật tự từ" },
+    { "w": "疲乏", "p": "pífá", "mEn": "adj. weary; exhausted (消除紧张和疲乏)", "mVi": "mệt mỏi, rã rời" },
+    { "w": "缺一不可", "p": "quēyī bùkě", "mEn": "idiom. not a single one can be dispensed with; both are essential", "mVi": "thiếu một cũng không được" },
+    { "w": "受挫", "p": "shòucuò", "mEn": "v. to suffer a setback (导致我们内心受挫)", "mVi": "gặp trắc trở, bị đả kích" },
+    { "w": "提拔", "p": "tíbá", "mEn": "v. to promote (to a higher post) (我为什么想提拔他的理由)", "mVi": "đề bạt, cất nhắc" },
+    { "w": "一尘不染", "p": "yīchén bùrǎn", "mEn": "idiom. spotless; not a speck of dust (擦得干净得一尘不染)", "mVi": "sạch bóng không một hạt bụi" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "考点（三）Mẫu câu thường gặp (常用句式): Thiếu động từ sai khiến · Sai 是……的 · Pha tạp câu (句式杂糅)",
+      "structure": "① 使令句缺使令动词: × 并且脑力、体力得到恢复 → √ 并且使脑力、体力得到恢复 · ② “是……的”句误用“了”: × 兵马俑是在1974年发现了 → √ 是在1974年发现的 (nhấn thời gian/địa điểm/cách thức trong quá khứ) · ③ 句式杂糅/重复: × 一方面要…，一方面要…也是非常重要的，两者缺一不可 → bỏ 也是非常重要的",
+      "useVi": "Tạo 'phản xạ nhạy' (敏感反应) với 6 mẫu câu cốt lõi (把, 被, 比, 是…的, 使令, 兼语): hễ thấy câu dài có '是 + mốc thời gian' phải kiểm tra đuôi '的' (không dùng '了'); thấy '一方面…一方面…' phải kiểm tra xem có bị nhét thừa cụm đánh giá làm pha tạp hai cấu trúc hay không.",
+      "timeLabel": "03:06",
+      "examples": [
+        {
+          "zh": "【病例2 & 3】× 秦始皇兵马俑是在1974年发现了。→ √ 秦始皇兵马俑是在1974年发现的。｜× 一方面要学好外语，一方面要学好本民族语言也是非常重要的。→ √ 删去“也是非常重要的”。",
+          "p": "√ Qínshǐhuáng bīngmǎyǒng shì zài 1974 nián fāxiàn de. | Shānqù 'yě shì fēicháng zhòngyào de'.",
+          "en": "Use 是…的 (not 了) to emphasize past time; remove the redundant predicate blended into 一方面…一方面.",
+          "vi": "Nhấn thời điểm đã xảy ra phải dùng '是…的' thay vì '了'; bỏ phần thừa '也是非常重要的' tránh pha tạp mẫu câu."
+        }
+      ]
+    },
+    {
+      "t": "考点（四）Lỗi trật tự từ (语序错误): Câu sai khiến · Trạng ngữ · Định ngữ · Bổ ngữ",
+      "structure": "① 使令句语序: × 缺乏安全感让我们 → √ 让我们缺乏安全感 (让 + đối tượng + kết quả) · ② 状语语序: × 穿多点儿衣服 → √ 多穿点儿衣服 (多/少 làm trạng ngữ đứng TRƯỚC động từ) · ③ 定语语序: × 我的理由为什么我想提拔他 → √ 我为什么想提拔他的理由 (định ngữ dài đặt TRƯỚC danh từ trung tâm + 的) · ④ 补语语序: × 擦得一尘不染得干净 → √ 擦得干净得一尘不染 (trạng thái nền trước → mức độ cực hạn sau)",
+      "useVi": "Tiếng Trung không biến đổi hình thái nên trật tự từ quyết định trực tiếp tính đúng sai. Cách chắc nhất là ghi nhớ 4 câu mẫu chuẩn: 让+O+V, 多/少+V, [mệnh đề định ngữ]+的+N (giống hệt cấu trúc định ngữ tiếng Nhật!), và V+得+tính từ+得+bổ ngữ mức độ.",
+      "timeLabel": "06:02",
+      "examples": [
+        {
+          "zh": "【4类语序纠错】√ 怀疑别人，则让我们缺乏安全感；√ 天凉了，你要多穿点儿衣服；√ 那就是我为什么想提拔他的理由；√ 妈妈把茶几擦得干净得一尘不染。",
+          "p": "√ ràng wǒmen quēfá ānquángǎn; √ duō chuān diǎnr yīfu; √ wǒ wèishénme xiǎng tíbá tā de lǐyóu; √ cā de gānjìng de yīchén bùrǎn.",
+          "en": "Correct order: 让+us+lack security; 多+wear; [why I want to promote him]+的+reason; wiped clean to spotlessness.",
+          "vi": "Trật tự chuẩn: 让+chúng ta+thiếu an toàn; 多+mặc; [tại sao tôi muốn đề bạt anh ấy]+的+lý do; lau sạch đến không hạt bụi."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Chiến lược ôn Đọc Phần 1: Học thuộc 1 câu ví dụ mẫu điển hình cho mỗi quy tắc trật tự từ (定语/状语/补语/使令) để đối chiếu tức thì khi gặp câu dài."
+  ]
+}

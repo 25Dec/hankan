@@ -1,0 +1,176 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 2,
+  "moduleTitle": "第2周  工作与经济 (WEEK 2 JOB AND ECONOMICS)",
+  "itemId": "WReGk",
+  "lessonTitle": "第1课  生意越做越大 (Lesson 1 The business grew bigger and bigger)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/WReGk/sheng-yi-yue-zuo-yue-da-shengyi-yue-zuo-yue-da",
+  "durationSec": 564,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "生意", "p": "shēngyi", "mEn": "n. business", "mVi": "việc kinh doanh, buôn bán" },
+    { "w": "一切", "p": "yíqiè", "mEn": "n. everything", "mVi": "tất cả, mọi thứ" },
+    { "w": "信心", "p": "xìnxīn", "mEn": "n. confidence", "mVi": "lòng tin, sự tự tin" },
+    { "w": "沙发", "p": "shāfā", "mEn": "n. sofa", "mVi": "ghế sofa" },
+    { "w": "底", "p": "dǐ", "mEn": "n. bottom; end (e.g., 年底)", "mVi": "đáy; cuối (cuối năm)" },
+    { "w": "打折", "p": "dǎzhé", "mEn": "v. discount", "mVi": "giảm giá, chiết khấu" },
+    { "w": "平时", "p": "píngshí", "mEn": "n. ordinary times", "mVi": "bình thường, ngày thường" },
+    { "w": "流行", "p": "liúxíng", "mEn": "v. popular; fashionable", "mVi": "thịnh hành, phổ biến" },
+    { "w": "受不了", "p": "shòubuliǎo", "mEn": "vp. cannot bear", "mVi": "không chịu nổi" },
+    { "w": "逛", "p": "guàng", "mEn": "v. stroll; shop around", "mVi": "đi dạo, lượn phố" },
+    { "w": "辛苦", "p": "xīnkǔ", "mEn": "adj. hard; tiring", "mVi": "vất vả, cực nhọc" },
+    { "w": "正好", "p": "zhènghǎo", "mEn": "adj./adv. just in time; just right", "mVi": "vừa hay, vừa đúng lúc" },
+    { "w": "台", "p": "tái", "mEn": "m. measure word for a machine", "mVi": "chiếc, cái (máy móc, thiết bị)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "一切 (tất cả / mọi thứ)",
+      "structure": "一切 + 都 + V | N + 的 + 一切",
+      "useVi": "Đại từ/danh từ chỉ toàn bộ sự vật, sự việc không ngoại lệ ('mọi thứ, tất cả').",
+      "timeLabel": "01:07",
+      "examples": [
+        {
+          "zh": "一切都在往好的方向发展。",
+          "p": "Yíqiè dōu zài wǎng hǎo de fāngxiàng fāzhǎn.",
+          "en": "Everything was heading for good development.",
+          "vi": "Mọi thứ đều đang phát triển theo hướng tốt đẹp."
+        },
+        {
+          "zh": "爱一个人，就要接受他/她的一切吗？",
+          "p": "Ài yí ge rén, jiù yào jiēshòu tā de yíqiè ma?",
+          "en": "If you love someone, will you accept everything about him/her?",
+          "vi": "Yêu một người thì phải chấp nhận tất cả của người ấy sao?"
+        }
+      ]
+    },
+    {
+      "t": "平时 (ngày thường / bình thường)",
+      "structure": "S + 平时 + V | 比平时 + Adj",
+      "useVi": "Danh từ thời gian chỉ những ngày bình thường (đối lập với dịp lễ, cuối tuần, đợt khuyến mãi).",
+      "timeLabel": "03:15",
+      "examples": [
+        {
+          "zh": "她平时住在学校，星期六才回家。",
+          "p": "Tā píngshí zhù zài xuéxiào, xīngqīliù cái huíjiā.",
+          "en": "Ordinarily she lives at the school and goes home only on Saturdays.",
+          "vi": "Ngày thường cô ấy ở trường, thứ Bảy mới về nhà."
+        },
+        {
+          "zh": "我们年底有活动，正在打折，比平时便宜了一千块。",
+          "p": "Wǒmen niándǐ yǒu huódòng, zhèngzài dǎzhé, bǐ píngshí piányi le yìqiān kuài.",
+          "en": "We have discounting activity at the end of the year. It is on sale and one thousand yuan cheaper than its original price.",
+          "vi": "Cuối năm chúng tôi có chương trình khuyến mãi đang giảm giá, rẻ hơn ngày thường 1.000 tệ."
+        }
+      ]
+    },
+    {
+      "t": "受不了 (không chịu nổi) & 受得了 (chịu được)",
+      "structure": "S + 受不了 / 受得了 + Đối tượng",
+      "useVi": "Bổ ngữ khả năng của 承受/受 biểu thị không thể chịu đựng nổi (受不了) hoặc có thể chịu đựng được (受得了).",
+      "timeLabel": "06:11",
+      "examples": [
+        {
+          "zh": "我真的受不了你了，你到底还要逛多久？",
+          "p": "Wǒ zhēnde shòubuliǎo nǐ le, nǐ dàodǐ hái yào guàng duōjiǔ?",
+          "en": "I really cannot bear you. How long on earth will you shop?",
+          "vi": "Anh thật sự không chịu nổi em nữa rồi, rốt cuộc em còn định lượn bao lâu nữa?"
+        },
+        {
+          "zh": "你受得了这样的人吗？",
+          "p": "Nǐ shòudeliǎo zhèyàng de rén ma?",
+          "en": "Can you bear such a person?",
+          "vi": "Bạn có chịu nổi người như vậy không?"
+        }
+      ]
+    },
+    {
+      "t": "正好 (vừa hay / đúng lúc) & Lượng từ 台 (máy móc)",
+      "structure": "S + 正好 + V | V + 得 + 正好 | 一台 + Máy móc",
+      "useVi": "正好 diễn đạt sự trùng hợp thuận lợi về thời điểm/điều kiện; 台 là lượng từ cho máy móc (洗衣机, 电脑, 电视).",
+      "timeLabel": "07:00",
+      "examples": [
+        {
+          "zh": "咱家的洗衣机坏了，对面的商场正好打折，我们顺便买一台。",
+          "p": "Zán jiā de xǐyījī huàile, duìmiàn de shāngchǎng zhènghǎo dǎzhé, wǒmen shùnbiàn mǎi yì tái.",
+          "en": "Our washing machine is broken. Let's buy one since it is discounted in the shopping mall across the street.",
+          "vi": "Máy giặt nhà mình hỏng rồi, trung tâm thương mại đối diện vừa hay đang giảm giá, tiện thể ta mua một chiếc."
+        },
+        {
+          "zh": "你来得正好。",
+          "p": "Nǐ lái de zhènghǎo.",
+          "en": "You've come just at the right moment.",
+          "vi": "Bạn đến vừa đúng lúc."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41002-78)",
+      "timeLabel": "01:39",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "经过他的努力，公司的生意越做越大，最近又在三个城市开了新的分公司。一切都在往好的方向发展，他也更有信心了。",
+          "p": "Jīngguò tā de nǔlì, gōngsī de shēngyi yuè zuò yuè dà, zuìjìn yòu zài sān ge chéngshì kāile xīn de fēngōngsī. Yíqiè dōu zài wǎng hǎo de fāngxiàng fāzhǎn, tā yě gèng yǒu xìnxīn le.",
+          "vi": "Trải qua nỗ lực của anh ấy, việc kinh doanh của công ty làm ăn càng lúc càng lớn, gần đây lại mở thêm chi nhánh mới ở ba thành phố. Mọi thứ đều đang phát triển theo chiều hướng tốt, anh ấy cũng càng thêm tự tin."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41002-69)",
+      "timeLabel": "03:47",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "您看这个沙发怎么样？我们年底有活动，正在打折，比平时便宜了一千块。不过您放心，质量肯定不“打折”，这种沙发是今年最流行的，有很多种颜色可以选择，您可以考虑一下。",
+          "p": "Nín kàn zhège shāfā zěnmeyàng? Wǒmen niándǐ yǒu huódòng, zhèngzài dǎzhé, bǐ píngshí piányi le yìqiān kuài. Búguò nín fàngxīn, zhìliàng kěndìng bù “dǎzhé”, zhè zhǒng shāfā shì jīnnián zuì liúxíng de, yǒu hěn duō zhǒng yánsè kěyǐ xuǎnzé, nín kěyǐ kǎolǜ yíxià.",
+          "vi": "Quý khách xem bộ sofa này thế nào? Cuối năm chúng tôi có chương trình giảm giá, rẻ hơn ngày thường 1.000 tệ. Nhưng quý khách yên tâm, chất lượng chắc chắn không 'giảm giá', kiểu sofa này thịnh hành nhất năm nay, có nhiều màu để chọn, quý khách có thể cân nhắc."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening · 改H41003-28, 32)",
+      "timeLabel": "07:32",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "我们去对面的商店看看吧。",
+          "p": "Wǒmen qù duìmiàn de shāngdiàn kànkan ba.",
+          "vi": "Chúng ta sang cửa hàng đối diện xem thử đi."
+        },
+        {
+          "speaker": "男",
+          "zh": "我真的受不了你了，你到底还要逛多久？",
+          "p": "Wǒ zhēnde shòubuliǎo nǐ le, nǐ dàodǐ hái yào guàng duōjiǔ?",
+          "vi": "Anh thật sự không chịu nổi em nữa rồi, rốt cuộc em còn định lượn bao lâu?"
+        },
+        {
+          "speaker": "女",
+          "zh": "我们才逛了一个小时。",
+          "p": "Wǒmen cái guàngle yí ge xiǎoshí.",
+          "vi": "Chúng ta mới đi dạo có một tiếng thôi mà."
+        },
+        {
+          "speaker": "男",
+          "zh": "和你逛街比上班还辛苦。",
+          "p": "Hé nǐ guàngjiē bǐ shàngbān hái xīnkǔ.",
+          "vi": "Đi dạo phố với em còn vất vả hơn đi làm."
+        },
+        {
+          "speaker": "女",
+          "zh": "咱家的洗衣机坏了，对面的商场正好打折，我们顺便买一台。",
+          "p": "Zán jiā de xǐyījī huàile, duìmiàn de shāngchǎng zhènghǎo dǎzhé, wǒmen shùnbiàn mǎi yì tái.",
+          "vi": "Máy giặt nhà mình hỏng rồi, trung tâm thương mại đối diện vừa hay đang giảm giá, ta tiện thể mua một chiếc."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng khẩu ngữ trên slide (06:11 & 07:00): 多久 = 多长时间 (bao lâu), 咱家 = 我们家 (nhà chúng mình).",
+    "Câu hỏi Đọc hiểu 1 (02:28): 公司现在怎么样？→ B. 发展很快 (Phát triển rất nhanh).",
+    "Câu hỏi Đọc hiểu 2 (04:52): 这种沙发怎么样？→ C. 样子很流行 (Kiểu dáng rất thịnh hành).",
+    "Câu hỏi Nghe hiểu (08:04): 男的现在是什么感觉？→ A. 太累 (Quá mệt)."
+  ]
+}

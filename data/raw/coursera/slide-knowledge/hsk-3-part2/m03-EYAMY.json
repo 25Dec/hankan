@@ -1,0 +1,50 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Practices and Test Strategies",
+  "itemId": "EYAMY",
+  "lessonTitle": "第三课 阅读第一和第二部分 Reading I and Reading II",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/EYAMY/yue-du-yue-du-di-41ti-di-60ti",
+  "durationSec": 628,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "简单", "p": "jiǎndān", "mEn": "simple", "mVi": "đơn giản" },
+    { "w": "举行", "p": "jǔxíng", "mEn": "to hold (a meeting, sports meet)", "mVi": "tổ chức (hội nghị, đại hội thể thao)" },
+    { "w": "像", "p": "xiàng", "mEn": "to look like; to resemble", "mVi": "giống như" },
+    { "w": "复习", "p": "fùxí", "mEn": "to review", "mVi": "ôn tập" },
+    { "w": "普通话", "p": "pǔtōnghuà", "mEn": "Mandarin Chinese", "mVi": "tiếng Phổ thông Trung Quốc" },
+    { "w": "满意", "p": "mǎnyì", "mEn": "satisfied", "mVi": "hài lòng" },
+    { "w": "骑", "p": "qí", "mEn": "to ride (horse, bike)", "mVi": "cưỡi (ngựa), đạp (xe)" },
+    { "w": "一会儿", "p": "yíhuìr", "mEn": "a moment; a little while", "mVi": "một lát (再睡一会儿)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Đọc Phần 2 (H31003): Cặp từ trái nghĩa & Kết hợp Động-Tân cố định",
+      "structure": "1. Cặp trái nghĩa: 简单 ↔ 不容易 (有些事情看上去很简单，但要做好，其实不容易) → 2. Động-Tân cố định: 举行会议 / 举行运动会 · 骑马 / 骑自行车 · 睡一会儿",
+      "useVi": "Trong câu điền từ HSK 3 (Câu 51–60), hai manh mối cực mạnh để chọn nhanh đáp án là cặp từ trái nghĩa trong câu chuyển ngoặt「但」(简单 ↔ 不容易) và cụm động-tân cố định (举行会议, 骑马, 睡一会儿, 说普通话).",
+      "examples": [
+        { "zh": "有些事情看上去很（简单），但要做好，其实不容易。", "p": "Yǒuxiē shìqing kàn shàngqù hěn (jiǎndān), dàn yào zuò hǎo, qíshí bù róngyì.", "en": "Some things look simple, but doing them well is actually not easy.", "vi": "Có những việc trông có vẻ rất đơn giản, nhưng muốn làm tốt thì thật ra không dễ." },
+        { "zh": "2022年冬季奥林匹克运动会（奥运会）会在北京举行。", "p": "Èr líng èr èr nián dōngjì Àolínpǐkè yùndònghuì huì zài Běijīng jǔxíng.", "en": "Beijing will hold the 2022 Winter Olympic Games.", "vi": "Thế vận hội mùa đông 2022 sẽ được tổ chức tại Bắc Kinh." }
+      ],
+      "timeLabel": "09:39"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "H31003 Reading I (Câu 41–45) — Ghép câu đối đáp",
+      "timeLabel": "00:52",
+      "lines": [
+        { "speaker": "41", "zh": "他女朋友比他大一岁，很可爱，而且很聪明。 → E 我们是经过朋友介绍认识的，已经认识两年了。", "p": "Tā nǚpéngyou bǐ tā dà yí suì... → E Wǒmen shì jīngguò péngyou jièshào rènshi de...", "en": "Discussing girlfriend -> E Met through a friend's introduction two years ago.", "vi": "Nhắc đến bạn gái → E Chúng mình quen nhau qua bạn bè giới thiệu được hai năm rồi." },
+        { "speaker": "42", "zh": "奶奶，家里是不是没水果了？ → C 冰箱里还有不少香蕉和葡萄呢。", "p": "Nǎinai, jiālǐ shì bu shì méi shuǐguǒ le? → C Bīngxiāng lǐ hái yǒu bùshǎo xiāngjiāo hé pútao ne.", "en": "Are we out of fruit? -> C Still plenty of bananas and grapes in the fridge.", "vi": "Bà ơi, nhà hết hoa quả rồi à? → C Trong tủ lạnh vẫn còn nhiều chuối và nho lắm." },
+        { "speaker": "43", "zh": "上次会上说到的那些问题，怎么样了？ → A 已经都解决了，校长，您放心吧。", "p": "Shàng cì huì shang shuōdào de nàxiē wèntí... → A Yǐjīng dōu jiějué le, xiàozhǎng, nín fàngxīn ba.", "en": "How are the issues from the last meeting? -> A All resolved, principal, rest assured.", "vi": "Mấy vấn đề nêu trong cuộc họp lần trước thế nào rồi? → A Đã giải quyết hết rồi, hiệu trưởng yên tâm." },
+        { "speaker": "44", "zh": "你等我一下，我去换一双鞋就来。 → B 一起去踢足球，好不好？", "p": "Nǐ děng wǒ yíxià, wǒ qù huàn yì shuāng xié jiù lái. → B Yìqǐ qù tī zúqiú, hǎo bu hǎo?", "en": "Wait a second while I change shoes -> B Let's go play soccer together?", "vi": "Đợi mình chút đi đổi đôi giày → B Cùng đi đá bóng nhé?" },
+        { "speaker": "45", "zh": "他去火车站了，我刚才在电梯门口看见他了。 → D 小王没来？为什么没来？", "p": "Tā qù huǒchēzhàn le... → D Xiǎo Wáng méi lái?", "en": "He went to the train station -> D Xiao Wang didn't come?", "vi": "Anh ấy ra ga tàu hỏa rồi, vừa nãy mình thấy ở cửa thang máy → D Tiểu Vương không đến à?" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Đáp án H31003 Đọc Phần 2 (Câu 51–55): 51-A (简单), 52-F (机场附近), 53-B (在我们学校举行), 54-C (长得真像), 55-D (复习得怎么样了).",
+    "Đáp án H31003 Đọc Phần 2 (Câu 56–60): 56-C (您还满意吧), 57-E (骑马), 58-F (再睡一会儿), 59-B (他的普通话说得真好), 60-A (8年了，她终于同意跟我结婚了)."
+  ]
+}

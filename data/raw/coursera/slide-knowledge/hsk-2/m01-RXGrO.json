@@ -1,0 +1,87 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Talk about your daily life 1",
+  "itemId": "RXGrO",
+  "lessonTitle": "Lesson 4 你们喜欢什么运动？ Nǐmen xǐhuɑn shénme yùndònɡ ?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/RXGrO/di-4ke",
+  "durationSec": 488,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "运动", "p": "yùndòng", "mEn": "sport; to take physical exercise", "mVi": "thể thao, vận động" },
+    { "w": "游泳", "p": "yóuyǒng", "mEn": "to swim; swimming", "mVi": "bơi lội" },
+    { "w": "打篮球", "p": "dǎ lánqiú", "mEn": "play basketball", "mVi": "chơi bóng rổ" },
+    { "w": "踢足球", "p": "tī zúqiú", "mEn": "play soccer", "mVi": "đá bóng" },
+    { "w": "跑步", "p": "pǎobù", "mEn": "to run; to jog", "mVi": "chạy bộ" },
+    { "w": "跑", "p": "pǎo", "mEn": "to run", "mVi": "chạy" },
+    { "w": "次", "p": "cì", "mEn": "time (measure word for frequency)", "mVi": "lần (lượng từ động tác)" },
+    { "w": "小时", "p": "xiǎoshí", "mEn": "hour", "mVi": "tiếng, giờ đồng hồ" },
+    { "w": "吧", "p": "ba", "mEn": "modal particle (guessing)", "mVi": "nhỉ, chắc là (trợ từ suy đoán)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Lượng từ động tác「次」(cì — lần) biểu thị tần suất",
+      "structure": "Verb + (了/过) + Số từ + 次 (cì) | Khoảng thời gian + Số từ + 次",
+      "useVi": "Dùng lượng từ「次」sau động từ (hoặc sau khung thời gian) để nhấn mạnh số lần thực hiện hành động; với động từ ly hợp (như 游泳), đặt「次」vào giữa: 游了一次泳.",
+      "examples": [
+        { "zh": "去一次 / 说一次 / 做一次", "p": "qù yí cì / shuō yí cì / zuò yí cì", "en": "go once / say once / do once", "vi": "đi một lần / nói một lần / làm một lần" },
+        { "zh": "看过三次", "p": "kànguo sān cì", "en": "have seen three times", "vi": "đã từng xem ba lần" },
+        { "zh": "一个星期三次", "p": "yí gè xīngqī sān cì", "en": "three times a week", "vi": "một tuần ba lần" },
+        { "zh": "这个星期我游了一次泳。", "p": "Zhège xīngqī wǒ yóu le yí cì yǒng.", "en": "I swam once this week.", "vi": "Tuần này tôi đã đi bơi một lần." }
+      ],
+      "timeLabel": "04:03"
+    },
+    {
+      "t": "Bổ ngữ thời lượng (Complement of Duration): V + (了) + Thời lượng",
+      "structure": "Verb + (了) + Complement of Duration (e.g. 跑一个小时 / 看了一天)",
+      "useVi": "Đặt cụm chỉ thời lượng ngay sau động từ (kèm「了」nếu đã xảy ra) để nói hành động kéo dài bao lâu; với động từ ly hợp (看书, 睡觉), thời lượng chèn vào giữa: 看一个小时书, 睡一个小时觉.",
+      "examples": [
+        { "zh": "这本书我看了一天。", "p": "Zhè běn shū wǒ kànle yì tiān.", "en": "I read this book for a whole day.", "vi": "Cuốn sách này tôi đã đọc suốt một ngày." },
+        { "zh": "我每天早上跑一个小时。", "p": "Wǒ měitiān zǎoshang pǎo yí gè xiǎoshí.", "en": "I run for an hour every morning.", "vi": "Mỗi sáng tôi chạy bộ một tiếng đồng hồ." },
+        { "zh": "看一个小时书 / 睡一个小时觉", "p": "kàn yí gè xiǎoshí shū / shuì yí gè xiǎoshí jiào", "en": "read for an hour / sleep for an hour", "vi": "đọc sách một tiếng / ngủ một tiếng" }
+      ],
+      "timeLabel": "04:20"
+    },
+    {
+      "t": "Trợ từ ngữ khí「吧₁」(ba) cuối câu hỏi để suy đoán",
+      "structure": "Clause + 吧 (ba)?",
+      "useVi": "Đặt「吧」cuối câu hỏi khi người nói đã có phỏng đoán và muốn xác nhận lại (\"... phải không / ... chắc là vậy nhỉ?\").",
+      "examples": [
+        { "zh": "你是中国人吧？", "p": "Nǐ shì Zhōngguó rén ba?", "en": "You are Chinese, aren't you?", "vi": "Bạn là người Trung Quốc phải không?" },
+        { "zh": "你来过北京吧？", "p": "Nǐ láiguo Běijīng ba?", "en": "You have been to Beijing before, right?", "vi": "Bạn đã từng đến Bắc Kinh rồi nhỉ?" }
+      ],
+      "timeLabel": "04:36"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Các môn thể thao yêu thích",
+      "timeLabel": "01:08",
+      "lines": [
+        { "speaker": "A", "zh": "你们喜欢什么运动？", "p": "Nǐmen xǐhuan shénme yùndòng?", "en": "What sports do you guys like?", "vi": "Các bạn thích môn thể thao nào?" },
+        { "speaker": "B", "zh": "我喜欢游泳。", "p": "Wǒ xǐhuan yóuyǒng.", "en": "I like swimming.", "vi": "Mình thích bơi lội." },
+        { "speaker": "C", "zh": "我喜欢打篮球。", "p": "Wǒ xǐhuan dǎ lánqiú.", "en": "I like playing basketball.", "vi": "Mình thích chơi bóng rổ." },
+        { "speaker": "D", "zh": "我喜欢踢足球。", "p": "Wǒ xǐhuan tī zúqiú.", "en": "I like playing soccer.", "vi": "Mình thích đá bóng." },
+        { "speaker": "A", "zh": "李雪，你呢？", "p": "Lǐ Xuě, nǐ ne?", "en": "Li Xue, what about you?", "vi": "Lý Tuyết, còn bạn?" },
+        { "speaker": "E", "zh": "我不喜欢运动，我喜欢看书。", "p": "Wǒ bù xǐhuan yùndòng, wǒ xǐhuan kànshū.", "en": "I don't like sports; I like reading.", "vi": "Mình không thích thể thao, mình thích đọc sách." }
+      ]
+    },
+    {
+      "title": "Text (二) — Tần suất chạy bộ",
+      "timeLabel": "01:40",
+      "lines": [
+        { "speaker": "A", "zh": "你喜欢什么运动？", "p": "Nǐ xǐhuan shénme yùndòng?", "en": "What sport do you like?", "vi": "Bạn thích môn thể thao nào?" },
+        { "speaker": "B", "zh": "我喜欢跑步。", "p": "Wǒ xǐhuan pǎobù.", "en": "I like jogging.", "vi": "Mình thích chạy bộ." },
+        { "speaker": "A", "zh": "你每天都跑步吗？", "p": "Nǐ měitiān dōu pǎobù ma?", "en": "Do you jog every day?", "vi": "Ngày nào bạn cũng chạy bộ à?" },
+        { "speaker": "B", "zh": "不，一个星期三次。你呢？你喜欢跑步吗？", "p": "Bù, yí gè xīngqī sān cì. Nǐ ne? Nǐ xǐhuan pǎobù ma?", "en": "No, three times a week. What about you? Do you like jogging?", "vi": "Không, một tuần ba lần. Còn bạn? Bạn có thích chạy bộ không?" },
+        { "speaker": "A", "zh": "喜欢，每天早上我都跑一个小时。", "p": "Xǐhuan, měitiān zǎoshang wǒ dōu pǎo yí gè xiǎoshí.", "en": "Yes, every morning I run for an hour.", "vi": "Thích chứ, sáng nào mình cũng chạy một tiếng." },
+        { "speaker": "B", "zh": "王远，你呢？你也喜欢跑步吧？", "p": "Wáng Yuǎn, nǐ ne? Nǐ yě xǐhuan pǎobù ba?", "en": "Wang Yuan, what about you? You like jogging too, right?", "vi": "Vương Viễn, còn bạn? Bạn cũng thích chạy bộ nhỉ?" },
+        { "speaker": "C", "zh": "不喜欢，我喜欢睡觉。", "p": "Bù xǐhuan, wǒ xǐhuan shuìjiào.", "en": "No, I like sleeping.", "vi": "Không thích, mình thích ngủ cơ." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise 2 — Điền từ vào chỗ trống (06:12): 1. 你喜欢什么(运动)？ | 2. 我喜欢踢(足球)。 | 3. 我不喜欢打(篮球)。 | 4. 这个星期我游了一(次)泳。 | 5. 我每天早上都跑步，今天我跑了一个(小时)。"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 2,
+  "moduleTitle": "Family and school/university",
+  "itemId": "iD9db",
+  "lessonTitle": "Lesson 5 他是你的同学吗 Tā shì nǐ de tónɡxué mɑ？Is he your classmate?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/iD9db/lecture",
+  "durationSec": 381,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "同学", "p": "tóngxué", "mEn": "classmate", "mVi": "bạn học" },
+    { "w": "年", "p": "nián", "mEn": "year", "mVi": "năm" },
+    { "w": "朋友", "p": "péngyou", "mEn": "friend", "mVi": "bạn bè" },
+    { "w": "一起", "p": "yìqǐ", "mEn": "together", "mVi": "cùng nhau" },
+    { "w": "看电影", "p": "kàn diànyǐng", "mEn": "to watch a film", "mVi": "xem phim" },
+    { "w": "今天", "p": "jīntiān", "mEn": "today", "mVi": "hôm nay" },
+    { "w": "想", "p": "xiǎng", "mEn": "would like to, want to", "mVi": "muốn, định" },
+    { "w": "呀", "p": "ya", "mEn": "modal particle", "mVi": "nha, ấy (trợ từ ngữ khí)" },
+    { "w": "功夫熊猫", "p": "Gōngfu Xióngmāo", "mEn": "Kung Fu Panda", "mVi": "Kung Fu Panda" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Diễn tả mong muốn với「想」(xiǎng) và làm cùng nhau「一起」(yìqǐ)",
+      "structure": "Subj. + (Time) + 想 (xiǎng) + Verb + Obj. | Subj. + 一起 (yìqǐ) + Verb",
+      "useVi": "Động từ năng nguyện「想」đứng trước động từ chính diễn tả ý muốn (would like to); phó từ「一起」(cùng nhau) đặt ngay trước động từ.",
+      "examples": [
+        { "zh": "我们一起看电影。", "p": "Wǒmen yìqǐ kàn diànyǐng.", "en": "We watch films together.", "vi": "Chúng tôi cùng nhau xem phim." },
+        { "zh": "你们今天想看电影吗？", "p": "Nǐmen jīntiān xiǎng kàn diànyǐng ma?", "en": "Would you like to watch a film today?", "vi": "Hôm nay các bạn muốn đi xem phim không?" },
+        { "zh": "想看呀！我们想看《功夫熊猫》。", "p": "Xiǎng kàn ya! Wǒmen xiǎng kàn Gōngfu Xióngmāo.", "en": "Yes! We want to watch Kung Fu Panda.", "vi": "Muốn xem chứ! Bọn mình muốn xem Kung Fu Panda." }
+      ],
+      "timeLabel": "03:16"
+    },
+    {
+      "t": "Thời lượng hành động đã kéo dài với「了」: Subj. + V + Thời lượng + 了",
+      "structure": "Subj. + 认识 + [Số] + 年 + 了",
+      "useVi": "Biểu thị trạng thái/hành động đã kéo dài bao lâu tính đến hiện tại (ví dụ: quen biết nhau được 3 năm rồi).",
+      "examples": [
+        { "zh": "我们认识三年了。", "p": "Wǒmen rènshi sān nián le.", "en": "We have known each other for three years.", "vi": "Chúng tôi quen nhau 3 năm rồi." }
+      ],
+      "timeLabel": "02:11"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue Part 1",
+      "timeLabel": "02:11",
+      "lines": [
+        { "speaker": "A", "zh": "他是你的同学吗？", "p": "Tā shì nǐ de tóngxué ma?", "en": "Is he your classmate?", "vi": "Anh ấy là bạn học của bạn à?" },
+        { "speaker": "B", "zh": "是。我们认识三年了。", "p": "Shì. Wǒmen rènshi sān nián le.", "en": "Yes. We have known each other for three years.", "vi": "Đúng vậy. Bọn mình quen nhau 3 năm rồi." },
+        { "speaker": "A", "zh": "她也是你的同学吗？", "p": "Tā yě shì nǐ de tóngxué ma?", "en": "Is she also your classmate?", "vi": "Cô ấy cũng là bạn học của bạn à?" },
+        { "speaker": "B", "zh": "不是。她是我的朋友，我们一起看电影。", "p": "Bú shì. Tā shì wǒ de péngyou, wǒmen yìqǐ kàn diànyǐng.", "en": "No. She is my friend, we watch films together.", "vi": "Không phải. Cô ấy là bạn của mình, bọn mình cùng xem phim." }
+      ]
+    },
+    {
+      "title": "Dialogue Part 2",
+      "timeLabel": "03:16",
+      "lines": [
+        { "speaker": "A", "zh": "你们今天想看电影吗？", "p": "Nǐmen jīntiān xiǎng kàn diànyǐng ma?", "en": "Would you like to watch a movie today?", "vi": "Hôm nay các bạn muốn xem phim không?" },
+        { "speaker": "B", "zh": "想看呀！我们想看《功夫熊猫》。看，是这个！", "p": "Xiǎng kàn ya! Wǒmen xiǎng kàn Gōngfu Xióngmāo. Kàn, shì zhè ge!", "en": "Yes! We want to watch Kung Fu Panda. Look, it's this one!", "vi": "Muốn xem chứ! Bọn mình muốn xem Kung Fu Panda. Nhìn kìa, là phim này này!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Comprehension Quiz (01:08): 1. The boy in the picture is Tingna's (同学) | 2. The girl in the picture is Tingna's (朋友) | 3. The animal mentioned at the end is (熊猫).",
+    "Listening Exercise True/False (04:36): 5 hình ảnh kiểm tra nghe hiểu từ vựng Module 2."
+  ]
+}

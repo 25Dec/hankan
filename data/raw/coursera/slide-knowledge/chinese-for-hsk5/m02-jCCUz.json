@@ -1,0 +1,176 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 2,
+  "moduleTitle": "汉语知识与技能·二 语法词汇篇（一）",
+  "itemId": "jCCUz",
+  "lessonTitle": "第7课 语法词汇（二）(Phó từ HSK 5: 果然, 忽然, 简直, 连忙, 难怪, 始终, 勿)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/jCCUz/zhi-shi-yu-ji-neng-di-7ke",
+  "durationSec": 673,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "果然", "p": "guǒrán", "mEn": "adv. really; as expected; sure enough", "mVi": "quả nhiên, đúng như dự đoán" },
+    { "w": "忽然", "p": "hūrán", "mEn": "adv. suddenly; all of a sudden", "mVi": "bỗng nhiên, đột nhiên" },
+    { "w": "简直", "p": "jiǎnzhí", "mEn": "adv. simply; virtually; practically", "mVi": "thật là, quả thực (mức độ cực cao)" },
+    { "w": "天才", "p": "tiāncái", "mEn": "n. genius; talent", "mVi": "thiên tài" },
+    { "w": "连忙", "p": "liánmáng", "mEn": "adv. promptly; hastily; right away", "mVi": "vội vàng, lập tức" },
+    { "w": "难怪", "p": "nánguài", "mEn": "adv. no wonder", "mVi": "hèn chi, thảo nào, chẳng trách" },
+    { "w": "始终", "p": "shǐzhōng", "mEn": "adv. from beginning to end; all along", "mVi": "từ đầu đến cuối, trước sau như một" },
+    { "w": "友谊", "p": "yǒuyì", "mEn": "n. friendship", "mVi": "tình hữu nghị, tình bạn" },
+    { "w": "勿", "p": "wù", "mEn": "adv. do not (formal/written)", "mVi": "chớ, đừng (văn viết/biển báo)" },
+    { "w": "拍照", "p": "pāizhào", "mEn": "v. to take a photo", "mVi": "chụp ảnh" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phó từ 果然 (quả nhiên — đúng như đã dự đoán/nghe nói)",
+      "structure": "Dự đoán / Nghe nói……，果然 + V/Adj",
+      "useVi": "Biểu thị sự việc thực tế xảy ra hoàn toàn khớp với dự báo, suy đoán hoặc lời nghe kể trước đó.",
+      "timeLabel": "00:35",
+      "examples": [
+        {
+          "zh": "天气预报说今天有雨，下午果然下起来了。",
+          "p": "Tiānqì yùbào shuō jīntiān yǒu yǔ, xiàwǔ guǒrán xià qǐlái le.",
+          "en": "The weather forecast said it would rain today, and sure enough it started raining in the afternoon.",
+          "vi": "Dự báo thời tiết nói hôm nay có mưa, buổi chiều quả nhiên trời đổ mưa."
+        },
+        {
+          "zh": "湖南菜果然很辣！",
+          "p": "Húnán cài guǒrán hěn là!",
+          "en": "Hunan food really is spicy as expected!",
+          "vi": "Món Hồ Nam quả nhiên rất cay!"
+        }
+      ]
+    },
+    {
+      "t": "Phó từ 忽然 (bỗng nhiên, đột nhiên)",
+      "structure": "S + 忽然 + V",
+      "useVi": "Chỉ hành động hoặc tình huống xảy ra bất ngờ, nhanh chóng, ngoài dự tính.",
+      "timeLabel": "02:28",
+      "examples": [
+        {
+          "zh": "走到半路，我忽然想起忘了带手机。",
+          "p": "Zǒudào bànlù, wǒ hūrán xiǎngqǐ wàngle dài shǒujī.",
+          "en": "Halfway there, I suddenly remembered I forgot my phone.",
+          "vi": "Đi được nửa đường, tôi bỗng nhớ ra mình quên mang điện thoại."
+        },
+        {
+          "zh": "不知道为什么，孩子忽然哭了起来。",
+          "p": "Bù zhīdào wèishénme, háizi hūrán kūle qǐlái.",
+          "en": "For some unknown reason, the child suddenly burst into tears.",
+          "vi": "Không biết vì sao, đứa bé bỗng nhiên bật khóc."
+        }
+      ]
+    },
+    {
+      "t": "Phó từ 简直 (thật là, gần như — nhấn mạnh mức độ cực đại)",
+      "structure": "S + 简直 + Adj死 / 是+N cực đoan / 跟……一样",
+      "useVi": "Nhấn mạnh mức độ cực kỳ cao (mang sắc thái phóng đại). Phía sau thường đi kèm từ ngữ chỉ mức độ cực điểm như 热死了, 天才, 跟……一样.",
+      "timeLabel": "03:47",
+      "examples": [
+        {
+          "zh": "今年夏天简直热死了！",
+          "p": "Jīnnián xiàtiān jiǎnzhí rè sǐ le!",
+          "en": "This summer is simply unbearably hot!",
+          "vi": "Mùa hè năm nay nóng chết đi được!"
+        },
+        {
+          "zh": "这个孩子简直是个音乐天才！",
+          "p": "Zhège háizi jiǎnzhí shì ge yīnyuè tiāncái!",
+          "en": "This child is simply a musical genius!",
+          "vi": "Đứa trẻ này quả thực là một thiên tài âm nhạc!"
+        },
+        {
+          "zh": "他长得简直跟他爸爸一样。",
+          "p": "Tā zhǎngde jiǎnzhí gēn tā bàba yíyàng.",
+          "en": "He looks practically identical to his father.",
+          "vi": "Cậu ấy trông giống hệt bố mình."
+        }
+      ]
+    },
+    {
+      "t": "Phó từ 连忙 (vội vàng, lập tức làm gì ngay sau tình huống)",
+      "structure": "Tình huống phát sinh，S + 连忙 + V",
+      "useVi": "Diễn tả phản ứng hành động rất nhanh ngay lập tức sau khi nhận thấy một tình huống ở vế trước.",
+      "timeLabel": "05:40",
+      "examples": [
+        {
+          "zh": "听到敲门声，我连忙跑去开门。",
+          "p": "Tīngdào qiāomén shēng, wǒ liánmáng pǎo qù kāimén.",
+          "en": "Hearing a knock on the door, I hurried over to open it.",
+          "vi": "Nghe tiếng gõ cửa, tôi vội vàng chạy ra mở cửa."
+        },
+        {
+          "zh": "看到妈妈回来了，弟弟连忙关上电视。",
+          "p": "Kàndào māma huílai le, dìdi liánmáng guānshàng diànshì.",
+          "en": "Seeing Mom come back, my younger brother hurriedly turned off the TV.",
+          "vi": "Thấy mẹ về, em trai vội vàng tắt ti vi."
+        }
+      ]
+    },
+    {
+      "t": "Phó từ 难怪 (hèn chi, thảo nào)",
+      "structure": "Nguyên nhân mới biết，难怪 + Kết quả",
+      "useVi": "Biểu thị sau khi biết rõ nguyên nhân thì không còn thấy kết quả đó kỳ lạ nữa mà thấy hoàn toàn hợp lý.",
+      "timeLabel": "07:15",
+      "examples": [
+        {
+          "zh": "你的房间这么乱，难怪你妈妈生气。",
+          "p": "Nǐ de fángjiān zhème luàn, nánguài nǐ māma shēngqì.",
+          "en": "Your room is so messy; no wonder your mom is angry.",
+          "vi": "Phòng cậu bừa bộn thế này, thảo nào mẹ cậu tức giận."
+        },
+        {
+          "zh": "他的妈妈是中国人，难怪他的汉语说得这么好。",
+          "p": "Tā de māma shì Zhōngguórén, nánguài tā de Hànyǔ shuōde zhème hǎo.",
+          "en": "His mother is Chinese; no wonder his Chinese is so good.",
+          "vi": "Mẹ anh ấy là người Trung Quốc, hèn chi anh ấy nói tiếng Hán giỏi thế."
+        }
+      ]
+    },
+    {
+      "t": "Phó từ 始终 (từ đầu đến cuối, luôn luôn)",
+      "structure": "S + 始终 + V / 没V",
+      "useVi": "始 (bắt đầu) + 终 (kết thúc): nhấn mạnh trạng thái hoặc hành động giữ nguyên xuyên suốt từ đầu đến cuối không hề thay đổi (tương đương 一直 nhưng văn viết hơn).",
+      "timeLabel": "09:08",
+      "examples": [
+        {
+          "zh": "四年以来，我们的友谊始终没变。",
+          "p": "Sì nián yǐlái, wǒmen de yǒuyì shǐzhōng méi biàn.",
+          "en": "Over the past four years, our friendship has never changed.",
+          "vi": "Suốt bốn năm qua, tình bạn của chúng tôi trước sau vẫn không đổi."
+        },
+        {
+          "zh": "他始终坚持着自己的理想。",
+          "p": "Tā shǐzhōng jiānchízhe zìjǐ de lǐxiǎng.",
+          "en": "He has always stuck to his ideal from start to finish.",
+          "vi": "Anh ấy từ đầu đến cuối vẫn luôn kiên trì theo đuổi lý tưởng của mình."
+        }
+      ]
+    },
+    {
+      "t": "Phó từ văn viết 勿 (chớ, xin đừng — biển báo công cộng)",
+      "structure": "请勿 + V (请勿抽烟 / 请勿拍照)",
+      "useVi": "Tương đương 不要 nhưng mang sắc thái văn viết trang trọng, thường xuất hiện trong cụm cố định 请勿 + động từ trên biển báo ở nơi công cộng, bảo tàng, nhà hàng.",
+      "timeLabel": "09:55",
+      "examples": [
+        {
+          "zh": "请勿抽烟。",
+          "p": "Qǐng wù chōuyān.",
+          "en": "Please do not smoke.",
+          "vi": "Xin vui lòng không hút thuốc."
+        },
+        {
+          "zh": "请勿拍照。",
+          "p": "Qǐng wù pāizhào.",
+          "en": "Please do not take photos.",
+          "vi": "Xin vui lòng không chụp ảnh."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Tổng kết Bài 7 (10:27): 7 phó từ tần suất cao trong HSK 5 — 果然, 忽然, 简直, 连忙, 难怪, 始终, 勿.",
+    "Cần phân biệt 忽然 (chỉ dùng làm phó từ) với 突然 (vừa là phó từ vừa là tính từ)."
+  ]
+}

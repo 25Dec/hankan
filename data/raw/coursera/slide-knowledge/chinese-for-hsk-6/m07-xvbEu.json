@@ -1,0 +1,53 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 7,
+  "moduleTitle": "汉语知识与技能  七  阅读理解篇（二）",
+  "itemId": "xvbEu",
+  "lessonTitle": "第31课 心理社交 (Đọc hiểu P4: Thí nghiệm tâm lý '倾诉 vs 转移注意力' & Cấu trúc nghiên cứu)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/xvbEu/zhi-shi-yu-ji-neng-di-31ke",
+  "durationSec": 1027,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "倾诉", "p": "qīngsù", "mEn": "v. to pour out (one's heart/troubles)", "mVi": "tâm sự, trút bầu tâm sự" },
+    { "w": "释放", "p": "shìfàng", "mEn": "v. to release; to set free (释放压力/负面情绪)", "mVi": "giải phóng, xả (áp lực/cảm xúc tiêu cực)" },
+    { "w": "相悖", "p": "xiāngbèi", "mEn": "v. to be contrary to; inconsistent with (与传统观点相悖)", "mVi": "trái ngược với, mâu thuẫn với" },
+    { "w": "挫折", "p": "cuòzhé", "mEn": "n./v. setback; frustration; defeat", "mVi": "trắc trở, thất bại, cú sốc" },
+    { "w": "情结", "p": "qíngjié", "mEn": "n. psychological complex (完美主义情结)", "mVi": "mặc cảm, chấp niệm tâm lý" },
+    { "w": "征集", "p": "zhēngjí", "mEn": "v. to collect; to recruit (participants/volunteers)", "mVi": "chiêu mộ, tuyển tập, thu thập" },
+    { "w": "典型", "p": "diǎnxíng", "mEn": "adj./n. typical; representative case", "mVi": "điển hình (典型特征)" },
+    { "w": "提交", "p": "tíjiāo", "mEn": "v. to submit (a report/assignment)", "mVi": "nộp, đệ trình (提交报告)" },
+    { "w": "对策", "p": "duìcè", "mEn": "n. countermeasure; way to deal with a situation", "mVi": "đối sách, cách ứng phó" },
+    { "w": "策略", "p": "cèlüè", "mEn": "n. tactics; strategy", "mVi": "chiến lược, sách lược" },
+    { "w": "转移", "p": "zhuǎnyí", "mEn": "v. to transfer; to shift (转移注意力)", "mVi": "chuyển hướng, dời (sự chú ý)" },
+    { "w": "谴责", "p": "qiǎnzé", "mEn": "v. to condemn; to censure; to blame (自我谴责)", "mVi": "lên án, tự trách móc" },
+    { "w": "频繁", "p": "pínfán", "mEn": "adj. frequent; occurring often", "mVi": "thường xuyên, dày đặc" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Bài đọc Thực nghiệm Tâm lý HSK 6: 很多人一直认为…然而与传统观点相悖 · 除了X外，其他都…",
+      "structure": "Mô hình 3–4 đoạn chuẩn: ① 问题与结论 (quan niệm cũ ↔ phát hiện mới trái ngược '相悖') → ② 实验过程与结果 (除了X外，其他都…) → ③ 原因分析 → ④ 建议指导 | Cấu trúc: 不但无助于A，反而会更添B",
+      "useVi": "Bài tâm lý học thường phản biện trực diện thói quen phổ biến bằng cấu trúc '很多人一直认为…然而近期研究报告却与传统观点相悖' (trả lời Q1: B 倾诉能释放负面情绪 — câu chữ '倾吐' ≈ '倾诉'). Trong đoạn thí nghiệm, từ khóa '除了…外' khóa chặt đáp án phủ định Q2 ('不会让学生感觉更糟' → C 转移注意力).",
+      "timeLabel": "11:17",
+      "examples": [
+        {
+          "zh": "很多人一直认为，当情绪低落的时候，找一个好朋友，将自己的烦恼和痛苦倾吐出来，是一种释放负面情绪的好方法。然而，近期发表的研究报告却与传统观点相悖——遇到挫折时，向朋友大倒苦水不但无助于减压，反而会更添烦恼。→ Q1: B",
+          "p": "Rán'ér, jìnqī fābiǎo de yánjiū bàogào què yǔ chuántǒng guāndiǎn xiāngbèi... bùdàn wúzhùyú jiǎnyā, fǎn'ér huì gèng tiān fánnǎo.",
+          "en": "Contrary to the traditional belief that venting releases negative emotions (Q1-B), new research shows it adds distress.",
+          "vi": "Trái với quan niệm truyền thống cho rằng trút bầu tâm sự giúp giải tỏa (Q1-B), nghiên cứu mới chỉ ra than vãn chẳng những không giảm áp lực mà còn thêm phiền muộn."
+        },
+        {
+          "zh": "其中，除了“转移注意力”这一项外，采用其他策略都让学生感觉更糟。也就是说，他们越频繁地自责、逃避、向朋友倾诉，对生活的满意度就越低。→ Q2: C 转移注意力",
+          "p": "Chúle \"zhuǎnyí zhùyìlì\" zhè yī xiàng wài, cǎiyòng qítā cèlüè dōu ràng xuésheng gǎnjué gèng zāo.",
+          "en": "Except for shifting attention (Q2-C), every other coping tactic made students feel worse.",
+          "vi": "Ngoại trừ 'chuyển hướng chú ý' (Q2-C), tất cả chiến lược khác đều khiến sinh viên thấy tệ hơn."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "2 đặc điểm bài Tâm lý – Giao tiếp xã hội (slide 02:05): ① 常有实验依据 (bám số liệu và kết luận thí nghiệm); ② 常有我们应该怎么做的指导 (thường nằm ở đoạn cuối).",
+    "Chủ đề mở rộng hay thi (slide 15:42): 情绪周期 · 恐惧感的来源 · 缺乏沟通导致竞争而不是合作 · 注意力心理学实验."
+  ]
+}

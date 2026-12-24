@@ -1,0 +1,81 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 4,
+  "moduleTitle": "Work and hobbies",
+  "itemId": "G7m21",
+  "lessonTitle": "Lesson 1 我妈妈是中学老师 Wǒ māmɑ shì zhōnɡxué lǎoshī My mother is a secondary school teacher",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/G7m21/lecture",
+  "durationSec": 578,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "中学", "p": "zhōngxué", "mEn": "high school, secondary school", "mVi": "trường trung học" },
+    { "w": "银行", "p": "yínháng", "mEn": "bank", "mVi": "ngân hàng" },
+    { "w": "明年", "p": "míngnián", "mEn": "next year", "mVi": "năm sau, sang năm" },
+    { "w": "外国人", "p": "wàiguó rén", "mEn": "foreigner", "mVi": "người nước ngoài" },
+    { "w": "做", "p": "zuò", "mEn": "to do", "mVi": "làm" },
+    { "w": "学生", "p": "xuésheng", "mEn": "student", "mVi": "học sinh, sinh viên" },
+    { "w": "少", "p": "shǎo", "mEn": "less, little, few", "mVi": "ít" },
+    { "w": "哦", "p": "ò / ó", "mEn": "oh; ah; I see", "mVi": "ồ, à (thán từ hiểu ra)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Hỏi nghề nghiệp & nơi làm việc: 做什么工作？ / 在哪儿工作？",
+      "structure": "Subj. + 做什么工作？ | Subj. + 在哪儿工作？",
+      "useVi": "Hai mẫu câu cơ bản hỏi nghề nghiệp (làm nghề gì) và địa điểm làm việc (làm ở đâu).",
+      "examples": [
+        { "zh": "你妈妈做什么工作？", "p": "Nǐ māma zuò shénme gōngzuò?", "en": "What does your mother do?", "vi": "Mẹ bạn làm nghề gì?" },
+        { "zh": "我妈妈是中学老师。", "p": "Wǒ māma shì zhōngxué lǎoshī.", "en": "My mother is a high school teacher.", "vi": "Mẹ tôi là giáo viên trung học." },
+        { "zh": "你爸爸在哪儿工作？", "p": "Nǐ bàba zài nǎr gōngzuò?", "en": "Where does your father work?", "vi": "Bố bạn làm việc ở đâu?" },
+        { "zh": "我爸爸在银行工作。", "p": "Wǒ bàba zài yínháng gōngzuò.", "en": "My father works in a bank.", "vi": "Bố tôi làm việc ở ngân hàng." }
+      ],
+      "timeLabel": "04:35"
+    },
+    {
+      "t": "Câu liên động (Serial Verb Sentence): 来/去 + Địa điểm + Động từ",
+      "structure": "Subj. + 来/去 + Place + Verb + (Obj.)",
+      "useVi": "Câu có hai động từ nối tiếp nhau, động từ thứ nhất là「来」(đến) hoặc「去」(đi) tới một địa điểm, động từ thứ hai nêu mục đích đến đó làm gì.",
+      "examples": [
+        { "zh": "妹妹来中国学习汉语。", "p": "Mèimei lái Zhōngguó xuéxí hànyǔ.", "en": "Younger sister comes to China to study Chinese.", "vi": "Em gái sang Trung Quốc học tiếng Trung." },
+        { "zh": "弟弟去电影院看电影。", "p": "Dìdi qù diànyǐngyuàn kàn diànyǐng.", "en": "Younger brother goes to the cinema to watch a movie.", "vi": "Em trai đến rạp chiếu phim xem phim." },
+        { "zh": "你明年去香港工作，是吗？", "p": "Nǐ míngnián qù Xiānggǎng gōngzuò, shì ma?", "en": "You are going to Hong Kong to work next year, right?", "vi": "Sang năm bạn sang Hồng Kông làm việc phải không?" }
+      ],
+      "timeLabel": "06:11"
+    },
+    {
+      "t": "Phủ định bộ phận「不都」(không phải tất cả đều)",
+      "structure": "Subj. + 不都 + Verb/Adj (khác với 都不 — đều không)",
+      "useVi": "「不都是」biểu thị phủ định một phần (không phải tất cả đều là..., có người phải có người không).",
+      "examples": [
+        { "zh": "他们都是中国人吗？— 不都是中国人，也有外国人。", "p": "Tāmen dōu shì Zhōngguó rén ma? — Bù dōu shì Zhōngguó rén, yě yǒu wàiguó rén.", "en": "Are they all Chinese? — Not all of them are Chinese, there are also foreigners.", "vi": "Họ đều là người Trung Quốc à? — Không phải tất cả đều là người Trung Quốc, còn có cả người nước ngoài." }
+      ],
+      "timeLabel": "05:40"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue Part 1",
+      "timeLabel": "05:40",
+      "lines": [
+        { "speaker": "A", "zh": "你妈妈做什么工作？", "p": "Nǐ māma zuò shénme gōngzuò?", "en": "What does your mother do?", "vi": "Mẹ bạn làm nghề gì?" },
+        { "speaker": "B", "zh": "我妈妈是中学老师。", "p": "Wǒ māma shì zhōngxué lǎoshī.", "en": "My mother is a high school teacher.", "vi": "Mẹ mình là giáo viên trung học." },
+        { "speaker": "A", "zh": "她的学生多吗？", "p": "Tā de xuésheng duō ma?", "en": "Does she have many students?", "vi": "Học sinh của mẹ bạn có đông không?" },
+        { "speaker": "B", "zh": "不少。她有五十六个学生。", "p": "Bù shǎo. Tā yǒu wǔshíliù ge xuésheng.", "en": "Quite a few. She has 56 students.", "vi": "Không ít đâu. Mẹ mình có 56 học sinh." },
+        { "speaker": "A", "zh": "他们都是中国人吗？", "p": "Tāmen dōu shì Zhōngguó rén ma?", "en": "Are they all Chinese?", "vi": "Họ đều là người Trung Quốc à?" },
+        { "speaker": "B", "zh": "不都是中国人，也有外国人。", "p": "Bù dōu shì Zhōngguó rén, yě yǒu wàiguó rén.", "en": "Not all are Chinese, there are also foreigners.", "vi": "Không phải tất cả, còn có cả người nước ngoài nữa." }
+      ]
+    },
+    {
+      "title": "Dialogue Part 2",
+      "timeLabel": "06:11",
+      "lines": [
+        { "speaker": "A", "zh": "你爸爸在哪儿工作？", "p": "Nǐ bàba zài nǎr gōngzuò?", "en": "Where does your father work?", "vi": "Bố bạn làm việc ở đâu?" },
+        { "speaker": "B", "zh": "我爸爸在银行工作。", "p": "Wǒ bàba zài yínháng gōngzuò.", "en": "My father works in a bank.", "vi": "Bố mình làm ở ngân hàng." },
+        { "speaker": "A", "zh": "哦。你明年去香港工作，是吗？", "p": "Ò. Nǐ míngnián qù Xiānggǎng gōngzuò, shì ma?", "en": "Oh. You're going to Hong Kong to work next year, right?", "vi": "Ồ. Sang năm bạn qua Hồng Kông làm việc phải không?" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Luyện hỏi đáp theo ảnh lớp học (07:15): 他做什么工作？ / 他在哪儿工作？ / 他的学生多吗？ / 他们都是中国人吗？ / 他们在做什么？"
+  ]
+}

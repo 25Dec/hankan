@@ -1,0 +1,177 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 2,
+  "moduleTitle": "第2周  工作与经济 (WEEK 2 JOB AND ECONOMICS)",
+  "itemId": "Uxc0a",
+  "lessonTitle": "第4课 保证很漂亮(Lesson 4 I promise it’s beautiful)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/Uxc0a/bao-zheng-hen-piao-liang-baozheng-hen-piaoliang",
+  "durationSec": 633,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "部分", "p": "bùfen", "mEn": "n. part; section", "mVi": "phần, bộ phận" },
+    { "w": "经济", "p": "jīngjì", "mEn": "n. economics; financial situation", "mVi": "kinh tế" },
+    { "w": "困难", "p": "kùnnan", "mEn": "n. difficulty", "mVi": "khó khăn" },
+    { "w": "获得", "p": "huòdé", "mEn": "v. to get; obtain", "mVi": "đạt được, giành được" },
+    { "w": "尊重", "p": "zūnzhòng", "mEn": "v. to respect", "mVi": "tôn trọng" },
+    { "w": "实在", "p": "shízài", "mEn": "adv. really; indeed", "mVi": "thật sự, quả thực" },
+    { "w": "谈", "p": "tán", "mEn": "v. to talk; discuss", "mVi": "nói chuyện, bàn luận" },
+    { "w": "要是", "p": "yàoshi", "mEn": "conj. if", "mVi": "nếu, giá như" },
+    { "w": "输", "p": "shū", "mEn": "v. to lose", "mVi": "thua" },
+    { "w": "掉", "p": "diào", "mEn": "v. fall; off; away", "mVi": "rơi, mất, bỏ đi" },
+    { "w": "样子", "p": "yàngzi", "mEn": "n. appearance; style", "mVi": "kiểu dáng, bộ dạng" },
+    { "w": "保证", "p": "bǎozhèng", "mEn": "v. ensure; promise", "mVi": "bảo đảm, cam đoan" },
+    { "w": "棒", "p": "bàng", "mEn": "adj. excellent; terrific", "mVi": "tuyệt vời, giỏi" },
+    { "w": "够", "p": "gòu", "mEn": "v. enough", "mVi": "đủ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "实在 (thật sự / quả thực)",
+      "structure": "S + 实在 + Adj / 是 / 受不了……",
+      "useVi": "Phó từ nhấn mạnh mức độ cao hoặc tính xác thực ('thật sự, quả thật').",
+      "timeLabel": "01:24",
+      "examples": [
+        {
+          "zh": "大家都说他实在是一个好人。",
+          "p": "Dàjiā dōu shuō tā shízài shì yí ge hǎorén.",
+          "en": "It's said he is really a nice person.",
+          "vi": "Mọi người đều nói anh ấy quả thực là một người tốt."
+        },
+        {
+          "zh": "我实在受不了这样的考试了。",
+          "p": "Wǒ shízài shòubuliǎo zhèyàng de kǎoshì le.",
+          "en": "I really can't stand this kind of test.",
+          "vi": "Tôi thật sự không chịu nổi kỳ thi như thế này nữa rồi."
+        }
+      ]
+    },
+    {
+      "t": "要是 (nếu — liên từ giả thiết khẩu ngữ)",
+      "structure": "要是 + Điều kiện，(就) + Kết quả",
+      "useVi": "Liên từ điều kiện mang sắc thái khẩu ngữ tương đương 如果 ('nếu như'). Lưu ý: không dùng 要是 cho mệnh đề nghi vấn gián tiếp ('whether' → dùng 是不是).",
+      "timeLabel": "02:59",
+      "examples": [
+        {
+          "zh": "要是你实在不想去，我们就不去了。",
+          "p": "Yàoshi nǐ shízài bù xiǎng qù, wǒmen jiù bú qù le.",
+          "en": "If you really don't want to go, we won't go.",
+          "vi": "Nếu bạn thật sự không muốn đi thì chúng ta không đi nữa."
+        },
+        {
+          "zh": "要是西瓜的大小代表钱的多少，你选哪块？",
+          "p": "Yàoshi xīguā de dàxiǎo dàibiǎo qián de duōshǎo, nǐ xuǎn nǎ kuài?",
+          "en": "If the size of the watermelon represents the amount of money, which would you choose?",
+          "vi": "Nếu kích cỡ miếng dưa hấu đại diện cho số tiền, anh chọn miếng nào?"
+        }
+      ]
+    },
+    {
+      "t": "V + 掉 (bổ ngữ kết quả: mất đi / hết sạch / bỏ đi)",
+      "structure": "V + 掉 (拿掉, 洗掉, 用掉, 吃掉, 输掉)",
+      "useVi": "Đặt sau động từ làm bổ ngữ kết quả chỉ sự loại bỏ, biến mất hoàn toàn hoặc tiêu hao hết.",
+      "timeLabel": "03:47",
+      "examples": [
+        {
+          "zh": "只看眼前一定会输掉更多。",
+          "p": "Zhǐ kàn yǎnqián yídìng huì shūdiào gèng duō.",
+          "en": "A person will lose more if he focuses only on the present.",
+          "vi": "Chỉ nhìn cái trước mắt thì nhất định sẽ mất đi nhiều hơn."
+        },
+        {
+          "zh": "拿掉 / 洗掉 / 用掉 / 吃掉",
+          "p": "nádiào / xǐdiào / yòngdiào / chīdiào",
+          "en": "take off / wash away / use up / eat up",
+          "vi": "bỏ đi / rửa sạch / dùng hết / ăn hết"
+        }
+      ]
+    },
+    {
+      "t": "保证 (đảm bảo / cam đoan) & 够 (đủ)",
+      "structure": "(S +) 保证 + V/Adj | N + 够 / 不够",
+      "useVi": "保证 biểu thị lời cam kết chắc chắn; 够 biểu thị số lượng/mức độ đã đạt yêu cầu.",
+      "timeLabel": "08:19",
+      "examples": [
+        {
+          "zh": "你试试吧，保证很漂亮。",
+          "p": "Nǐ shìshi ba, bǎozhèng hěn piàoliang.",
+          "en": "Try it, I promise it's beautiful.",
+          "vi": "Em thử đi, đảm bảo rất đẹp."
+        },
+        {
+          "zh": "我保证明天做完。",
+          "p": "Wǒ bǎozhèng míngtiān zuòwán.",
+          "en": "I promise to finish it tomorrow.",
+          "vi": "Tôi cam đoan ngày mai sẽ làm xong."
+        },
+        {
+          "zh": "唉！我用掉好多钱！钱不够了！",
+          "p": "Āi! Wǒ yòngdiào hǎoduō qián! Qián bú gòu le!",
+          "en": "Oh! I've used up a lot of money! I don't have enough money left!",
+          "vi": "Ôi! Em tiêu mất bao nhiêu tiền rồi! Không đủ tiền nữa!"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41005-74)",
+      "timeLabel": "01:40",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "他这些年做生意赚了不少钱，还拿出很大一部分去帮助那些经济有困难的人，所以获得了大家的尊重。大家都说他实在是一个好人。",
+          "p": "Tā zhèxiē nián zuò shēngyi zhuànle bùshǎo qián, hái náchū hěn dà yí bùfen qù bāngzhù nàxiē jīngjì yǒu kùnnan de rén, suǒyǐ huòdéle dàjiā de zūnzhòng. Dàjiā dōu shuō tā shízài shì yí ge hǎorén.",
+          "vi": "Những năm nay anh ấy kinh doanh kiếm được không ít tiền, còn trích ra một phần rất lớn giúp đỡ những người khó khăn về kinh tế nên nhận được sự tôn trọng của mọi người. Ai cũng nói anh ấy quả thực là một người tốt."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41004-84-85)",
+      "timeLabel": "04:20",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "一个年轻人跟一个富人在一起谈经济，他问富人怎么才能赚更多的钱。富人拿出3块大小不同的西瓜说：“要是西瓜的大小代表钱的多少，你选哪块？”年轻人想都没想就拿了最大的一块。而富人自己吃了最小的一块。很快富人就吃完了，又拿起最后一块西瓜吃起来，一边吃一边说：“还是我吃得多吧。”年轻人突然明白了，只看眼前一定会输掉更多。",
+          "p": "Yí ge niánqīngrén gēn yí ge fùrén zài yìqǐ tán jīngjì, tā wèn fùrén zěnme cái néng zhuàn gèng duō de qián. Fùrén náchū 3 kuài dàxiǎo bùtóng de xīguā shuō: “Yàoshi xīguā de dàxiǎo dàibiǎo qián de duōshǎo, nǐ xuǎn nǎ kuài?” Niánqīngrén xiǎng dōu méi xiǎng jiù nále zuì dà de yí kuài. Ér fùrén zìjǐ chīle zuì xiǎo de yí kuài. Hěn kuài fùrén jiù chīwán le, yòu náqǐ zuìhòu yí kuài xīguā chī qǐlái, yìbiān chī yìbiān shuō: “Háishi wǒ chī de duō ba.” Niánqīngrén tūrán míngbai le, zhǐ kàn yǎnqián yídìng huì shūdiào gèng duō.",
+          "vi": "Một thanh niên ngồi nói chuyện kinh tế với một người giàu, hỏi làm sao để kiếm được nhiều tiền hơn. Người giàu lấy ra 3 miếng dưa hấu kích cỡ khác nhau nói: 'Nếu cỡ miếng dưa đại diện cho số tiền, cậu chọn miếng nào?' Anh thanh niên chẳng nghĩ ngợi liền cầm miếng to nhất. Còn người giàu ăn miếng nhỏ nhất. Rất nhanh ông ăn xong rồi cầm tiếp miếng cuối cùng vừa ăn vừa nói: 'Vẫn là tôi ăn nhiều hơn chứ.' Chàng trai chợt hiểu ra, chỉ nhìn lợi ích trước mắt nhất định sẽ mất nhiều hơn."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening)",
+      "timeLabel": "08:51",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "这件衣服的样子真好看，你试试吧，保证很漂亮。",
+          "p": "Zhè jiàn yīfu de yàngzi zhēn hǎokàn, nǐ shìshi ba, bǎozhèng hěn piàoliang.",
+          "vi": "Kiểu dáng chiếc áo này đẹp thật đấy, em thử đi, đảm bảo rất xinh."
+        },
+        {
+          "speaker": "女",
+          "zh": "真的啊？太棒了，你说我穿哪个颜色更好呢？",
+          "p": "Zhēnde a? Tài bàng le, nǐ shuō wǒ chuān nǎge yánsè gèng hǎo ne?",
+          "vi": "Thật à? Tuyệt quá, anh bảo em mặc màu nào đẹp hơn?"
+        },
+        {
+          "speaker": "男",
+          "zh": "你穿这件黄色的就行，不过白的也不错。",
+          "p": "Nǐ chuān zhè jiàn huángsè de jiù xíng, búguò bái de yě búcuò.",
+          "vi": "Em mặc chiếc màu vàng này là được rồi, nhưng màu trắng cũng khá ổn."
+        },
+        {
+          "speaker": "女",
+          "zh": "唉！我用掉好多钱了！钱不够了！",
+          "p": "Āi! Wǒ yòngdiào hǎoduō qián le! Qián bú gòu le!",
+          "vi": "Ôi! Em tiêu mất nhiều tiền quá rồi! Không đủ tiền nữa!"
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Lưu ý ngữ pháp trên slide (02:59): Không dùng 要是 dịch 'if/whether' trong câu gián tiếp — 'I want to know if you like her or not' phải nói 我想知道你是不是喜欢她.",
+    "Câu hỏi Đọc hiểu 1 (02:43): 他为什么获得了尊重？→ D. 帮助穷人.",
+    "Câu hỏi Đọc hiểu 2 (07:00): 富人为什么选小块西瓜？→ D. 有机会吃到第3块.",
+    "Câu hỏi Nghe hiểu (09:24): 女的是什么意思？→ C. 她的钱不够."
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 2,
+  "moduleTitle": "汉语知识与技能·二 语法词汇篇（一）",
+  "itemId": "MIQ1m",
+  "lessonTitle": "第9课 语法词汇（四）(Liên từ, trợ từ, động từ kiêm ngữ & bị động văn viết: 以及, 似的, 所, 令, 派, 不如, 为……所……)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/MIQ1m/zhi-shi-yu-ji-neng-di-9ke",
+  "durationSec": 595,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "以及", "p": "yǐjí", "mEn": "conj. as well as; and (formal)", "mVi": "cũng như, và (văn viết)" },
+    { "w": "出席", "p": "chūxí", "mEn": "v. to attend (a meeting)", "mVi": "tham dự (hội nghị)" },
+    { "w": "似的", "p": "shìde", "mEn": "part. seeming like; as if", "mVi": "dường như, giống như" },
+    { "w": "所", "p": "suǒ", "mEn": "part. (formal nominalizer before verb)", "mVi": "cái mà, điều mà (trợ từ trước động từ)" },
+    { "w": "所见所闻", "p": "suǒjiàn suǒwén", "mEn": "what one sees and hears", "mVi": "những điều tai nghe mắt thấy" },
+    { "w": "令", "p": "lìng", "mEn": "v. to make; to cause (formal 让)", "mVi": "khiến cho, làm cho (văn viết)" },
+    { "w": "深思", "p": "shēnsī", "mEn": "v. to ponder deeply", "mVi": "suy ngẫm sâu sắc" },
+    { "w": "派", "p": "pài", "mEn": "v. to dispatch; to send (by a superior/org)", "mVi": "cử, phái (cấp trên/tổ chức cử đi)" },
+    { "w": "不如", "p": "bùrú", "mEn": "v. not as good as; inferior to", "mVi": "không bằng" },
+    { "w": "销售量", "p": "xiāoshòuliàng", "mEn": "n. sales volume", "mVi": "doanh số bán hàng, lượng tiêu thụ" },
+    { "w": "为……所……", "p": "wéi...suǒ...", "mEn": "passive construction (formal 被)", "mVi": "bị/được … (bị động văn viết)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Liên từ văn viết 以及 (và, cũng như)",
+      "structure": "A + 以及 + B",
+      "useVi": "Liên từ nối hai thành phần đẳng lập (tương đương 和) nhưng mang sắc thái văn viết trang trọng, hay dùng trong hội nghị, báo cáo, giới thiệu.",
+      "timeLabel": "00:51",
+      "examples": [
+        {
+          "zh": "各公司的领导以及相关负责人都出席了会议。",
+          "p": "Gè gōngsī de lǐngdǎo yǐjí xiāngguān fùzérén dōu chūxíle huìyì.",
+          "en": "Leaders of all companies as well as relevant managers attended the meeting.",
+          "vi": "Lãnh đạo các công ty cũng như những người phụ trách liên quan đều đã tham dự hội nghị."
+        },
+        {
+          "zh": "不少外国人对中国茶以及茶文化感兴趣。",
+          "p": "Bùshǎo wàiguórén duì Zhōngguó chá yǐjí chá wénhuà gǎn xìngqù.",
+          "en": "Many foreigners are interested in Chinese tea as well as tea culture.",
+          "vi": "Không ít người nước ngoài hứng thú với trà Trung Quốc cũng như văn hóa trà."
+        }
+      ]
+    },
+    {
+      "t": "Trợ từ 似的 (shìde — hình như / giống như)",
+      "structure": "① Cụm từ + 似的 (ngữ khí ước đoán không khẳng định tuyệt đối) | ② 像 + N + 似的 (so sánh ví von = 像……一样)",
+      "useVi": "Lưu ý đọc là shìde (không đọc sìde). Có 2 cách dùng: (1) đặt sau cụm động/tính từ diễn tả cảm giác \"hình như…\"; (2) ghép cặp 像……似的 để ví von \"giống như…\".",
+      "timeLabel": "01:56",
+      "examples": [
+        {
+          "zh": "看起来你很紧张似的。",
+          "p": "Kàn qǐlái nǐ hěn jǐnzhāng shìde.",
+          "en": "You look as if you are very nervous.",
+          "vi": "Trông có vẻ như bạn đang rất căng thẳng."
+        },
+        {
+          "zh": "他已经三十多岁了，可很多想法还像孩子似的。",
+          "p": "Tā yǐjīng sānshí duō suì le, kě hěn duō xiǎngfǎ hái xiàng háizi shìde.",
+          "en": "He is already over thirty, yet many of his ideas are still like a child's.",
+          "vi": "Anh ấy đã hơn ba mươi tuổi rồi, nhưng nhiều suy nghĩ vẫn còn giống trẻ con."
+        }
+      ]
+    },
+    {
+      "t": "Trợ từ văn viết 所 + Động từ (điều mà…)",
+      "structure": "所 + V (所见所闻) | S + 所 + V + 的 + N (我所知道的事情)",
+      "useVi": "Đặt trước động từ để danh từ hóa đối tượng của động tác, làm câu văn trang trọng hơn (所见 = những điều nhìn thấy, 所闻 = những điều nghe thấy; 我所知道的事情 ≈ 我知道的事情).",
+      "timeLabel": "03:31",
+      "examples": [
+        {
+          "zh": "他把在国外的所见所闻都记了下来。",
+          "p": "Tā bǎ zài guówài de suǒjiàn suǒwén dōu jìle xiàlái.",
+          "en": "He wrote down everything he saw and heard abroad.",
+          "vi": "Anh ấy đã ghi chép lại tất cả những điều mắt thấy tai nghe ở nước ngoài."
+        },
+        {
+          "zh": "我所知道的事情就是这些。",
+          "p": "Wǒ suǒ zhīdào de shìqing jiùshì zhèxiē.",
+          "en": "Everything I know is just this.",
+          "vi": "Những việc tôi biết chỉ có thế này thôi."
+        }
+      ]
+    },
+    {
+      "t": "Động từ sai khiến văn viết 令 (khiến cho, làm cho)",
+      "structure": "S + 令 + Đối tượng + V/Adj (câu kiêm ngữ)",
+      "useVi": "Động từ sai khiến (tương đương 让 trong khẩu ngữ nhưng trang trọng hơn), tạo thành câu kiêm ngữ 令 + Người + Cảm xúc/Hành động.",
+      "timeLabel": "04:03",
+      "examples": [
+        {
+          "zh": "这个消息令大家感到非常兴奋。",
+          "p": "Zhège xiāoxi lìng dàjiā gǎndào fēicháng xīngfèn.",
+          "en": "This news made everyone feel very excited.",
+          "vi": "Tin tức này khiến mọi người cảm thấy vô cùng phấn khích."
+        },
+        {
+          "zh": "他的话令人深思。",
+          "p": "Tā de huà lìngrén shēnsī.",
+          "en": "His words give people much food for thought.",
+          "vi": "Lời nói của ông ấy khiến người ta phải suy ngẫm sâu sắc."
+        }
+      ]
+    },
+    {
+      "t": "Động từ 派 (cấp trên/tổ chức cử ai làm gì)",
+      "structure": "Tổ chức/Cấp trên + 派 + Ai + Làm gì (câu kiêm ngữ)",
+      "useVi": "Chủ ngữ đứng trước 派 thường là cơ quan, tổ chức hoặc người có địa vị cao hơn tân ngữ (公司派我, 经理派了两个人).",
+      "timeLabel": "05:08",
+      "examples": [
+        {
+          "zh": "公司派我来北京出差。",
+          "p": "Gōngsī pài wǒ lái Běijīng chūchāi.",
+          "en": "The company sent me to Beijing on a business trip.",
+          "vi": "Công ty cử tôi đến Bắc Kinh công tác."
+        },
+        {
+          "zh": "经理派了两个人参加下周的活动。",
+          "p": "Jīnglǐ pàile liǎng ge rén cānjiā xiàzhōu de huódòng.",
+          "en": "The manager assigned two people to attend next week's event.",
+          "vi": "Giám đốc đã cử hai người tham gia hoạt động tuần tới."
+        }
+      ]
+    },
+    {
+      "t": "Động từ so sánh 不如 (không bằng)",
+      "structure": "A + 不如 + B + (Adj)",
+      "useVi": "Biểu thị A kém hơn (hoặc không hơn) B. Phía sau B có thể có tính từ (不如你高) hoặc lược bỏ tính từ khi ngữ cảnh đã rõ (今年不如去年).",
+      "timeLabel": "06:43",
+      "examples": [
+        {
+          "zh": "我的汉语水平不如你高。",
+          "p": "Wǒ de Hànyǔ shuǐpíng bùrú nǐ gāo.",
+          "en": "My Chinese level is not as high as yours.",
+          "vi": "Trình độ tiếng Hán của tôi không cao bằng bạn."
+        },
+        {
+          "zh": "从销售量来看，今年不如去年。",
+          "p": "Cóng xiāoshòuliàng lái kàn, jīnnián bùrú qùnián.",
+          "en": "Judging from sales volume, this year is not as good as last year.",
+          "vi": "Xét về doanh số bán hàng, năm nay không bằng năm ngoái."
+        }
+      ]
+    },
+    {
+      "t": "Cấu trúc bị động văn viết 为 + Danh từ + 所 + Động từ",
+      "structure": "S + 为 + Danh từ + 所 + Động từ (= 被 + Danh từ + Động từ)",
+      "useVi": "Slide nhấn mạnh khung cam 「为 + 名词 + 所 + 动词」: cấu trúc bị động trang trọng trong văn viết, tương đương câu chữ 被 (为人所知 = 被人知道).",
+      "timeLabel": "09:08",
+      "examples": [
+        {
+          "zh": "这个地方的风景不错，但还不为人所知。",
+          "p": "Zhège dìfang de fēngjǐng búcuò, dàn hái bù wéi rén suǒ zhī.",
+          "en": "The scenery of this place is nice, but it is still not well known.",
+          "vi": "Phong cảnh nơi này rất đẹp, nhưng vẫn chưa được nhiều người biết đến."
+        },
+        {
+          "zh": "大家都为她的热情所感动了。",
+          "p": "Dàjiā dōu wéi tā de rèqíng suǒ gǎndòng le.",
+          "en": "Everyone was moved by her enthusiasm.",
+          "vi": "Mọi người đều bị sự nhiệt tình của cô ấy làm cảm động."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Tổng kết Bài 9 (09:23): 7 từ ngữ pháp trọng tâm — 令, 派, 以及, 似的, 不如, 所, 为……所…….",
+    "Cần lưu ý phát âm đặc biệt của trợ từ 似的 là shìde (không đọc sìde)."
+  ]
+}

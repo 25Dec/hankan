@@ -1,0 +1,90 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 9,
+  "moduleTitle": "考试指导·一 听力考试指导篇",
+  "itemId": "qOZqX",
+  "lessonTitle": "考试指导第3课 判断事实与长对话 (Nghe P1 & P2: Phán đoán sự thật & 5 mẫu câu hỏi thường gặp)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/qOZqX/kao-shi-zhi-dao-di-3ke",
+  "durationSec": 720,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "降低", "p": "jiàngdī", "mEn": "v. to lower; to reduce (price/cost)", "mVi": "hạ thấp, giảm xuống" },
+    { "w": "合作", "p": "hézuò", "mEn": "v./n. to cooperate; cooperation", "mVi": "hợp tác" },
+    { "w": "装修", "p": "zhuāngxiū", "mEn": "v./n. to renovate; interior decoration", "mVi": "sửa sang, trang trí nội thất" },
+    { "w": "方案", "p": "fāng'àn", "mEn": "n. plan; proposal; design scheme", "mVi": "phương án, kế hoạch" },
+    { "w": "录取通知书", "p": "lùqǔ tōngzhīshū", "mEn": "n. admission letter / acceptance notice", "mVi": "giấy báo trúng tuyển đại học" },
+    { "w": "祝贺", "p": "zhùhè", "mEn": "v. to congratulate", "mVi": "chúc mừng" },
+    { "w": "录用", "p": "lùyòng", "mEn": "v. to employ; to hire (an applicant)", "mVi": "tuyển dụng, nhận vào làm" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "3 chiến lược nghe Phán đoán sự thật (判断事实) & 5 mẫu câu hỏi cố định HSK 5",
+      "structure": "5 câu hỏi chuẩn: 关于男的/女的，可以知道什么？ | 关于……，可以知道什么？ | 关于……，下列哪项正确？ | 从对话中可以知道什么？ | 根据对话，可以知道什么？",
+      "useVi": "Ở dạng Phán đoán sự thật, mỗi phương án A/B/C/D đều là một câu hoàn chỉnh chứ không phải từ đơn lẻ. Cần tránh 3 bẫy: (1) nghe một từ khóa rồi chọn vội mà bỏ qua câu điều kiện phủ định (如果不降低价格，恐怕放弃合作 → 需要降低价格, không phải 价格已经谈好); (2) nghe nhầm đối tượng câu hỏi (có khi hỏi người thứ ba như 小王); (3) hội thoại dài 4 lượt dễ gài bẫy ở lượt 1 (男的下班晚了 là bẫy nhiễu khi câu hỏi hỏi về 女的).",
+      "timeLabel": "06:11",
+      "examples": [
+        {
+          "zh": "如果我们不降低价格，他们恐怕就会放弃和我们合作。（→ D 需要降低价格）",
+          "p": "Rúguǒ wǒmen bù jiàngdī jiàgé, tāmen kǒngpà jiù huì fàngqì hé wǒmen hézuò.",
+          "en": "If we don't lower the price, I'm afraid they'll give up cooperating with us.",
+          "vi": "Nếu chúng ta không hạ giá, e rằng họ sẽ từ bỏ hợp tác với chúng ta."
+        },
+        {
+          "zh": "两家公司都同意录用我，我反而不知道该去哪家了。（→ A 很难决定去哪家）",
+          "p": "Liǎng jiā gōngsī dōu tóngyì lùyòng wǒ, wǒ fǎn'ér bù zhīdào gāi qù nǎ jiā le.",
+          "en": "Both companies agreed to hire me, and instead I don't know which one to choose.",
+          "vi": "Cả hai công ty đều đồng ý nhận tôi, tôi trái lại chẳng biết nên chọn công ty nào."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "长对话真题 Q23 — 新家装修 (Hội thoại dài 4 lượt: bẫy nhiễu đối tượng)",
+      "timeLabel": "06:59",
+      "lines": [
+        {
+          "speaker": "女 / 男",
+          "zh": "女：怎么现在才来？快请进。 / 男：下班时又写了两封邮件，晚了会儿。你的新家装修得真漂亮，找哪家公司设计的？",
+          "p": "Nǚ: Zěnme xiànzài cái lái? / Nán: Xiàbān shí yòu xiěle liǎng fēng yóujiàn...",
+          "vi": "Nữ: Sao giờ mới tới? Vào đi. / Nam: Lúc tan làm viết thêm 2 email nên muộn chút. Nhà mới cậu sửa đẹp quá, thuê công ty nào thiết kế thế?"
+        },
+        {
+          "speaker": "女 / 男",
+          "zh": "女：是我自己设计的，虽然累了点，但是完全是按照我的要求来装修的。 / 男：真不错，下次我家装修不用请外面的公司了，直接找你。",
+          "p": "Nǚ: Shì wǒ zìjǐ shèjì de... / Nán: Zhēn búcuò...",
+          "vi": "Nữ: Tự mình thiết kế đấy, hơi mệt chút nhưng hoàn toàn đúng ý mình. / Nam: Đẹp thật, lần sau nhà mình sửa khỏi thuê công ty ngoài, nhờ thẳng cậu."
+        },
+        {
+          "speaker": "问",
+          "zh": "关于女的，可以知道什么？（A 下班晚了 B 在帮男的装修 C 自己设计了装修方案 D 不满意现在的装修效果 → Đáp án: C）",
+          "p": "Guānyú nǚde, kěyǐ zhīdào shénme? → C",
+          "vi": "Về người nữ biết được điều gì? → C. Tự thiết kế phương án trang trí (A là bẫy của người nam!)."
+        }
+      ]
+    },
+    {
+      "title": "真题例句 5, 15 & 练习 1–2 (Phán đoán sự thật — người thứ ba & tuyển dụng)",
+      "timeLabel": "08:52",
+      "lines": [
+        {
+          "speaker": "例 5 & 例 15",
+          "zh": "5. 我习惯吃完饭以后出去走一走 → D 要去散步 | 15. 他早就辞职了，听说现在在银行上班（问小王）→ C 换工作了",
+          "p": "Examples 5 & 15",
+          "vi": "Ví dụ 5: 出去走一走 = 散步; Ví dụ 15: hỏi người thứ 3 Tiểu Vương (辞职 + 在银行上班 = 换工作了)."
+        },
+        {
+          "speaker": "练 1 & 练 2",
+          "zh": "1. 听说你收到录取通知书了，是哪个大学？— 中山大学中文系。（→ A 考上了大学） | 2. 两家公司都同意录用我，我反而不知道该去哪家了。（→ A 很难决定去哪家）",
+          "p": "Practice 1 & 2",
+          "vi": "Luyện 1: 收到录取通知书 = 考上了大学; Luyện 2: 两家都同意录用 + 不知道该去哪家 = 很难决定去哪家."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Tổng kết Bài 3 (11:32): 3 chiến lược Phán đoán sự thật — ① 抓住句子的意思; ② 注意听问题 (nhất là hỏi ai); ③ 注意整个谈话 (đừng vội chọn ngay từ câu đầu tiên).",
+    "Phân biệt 录取 (trúng tuyển đại học: 录取通知书) vs 录用 (tuyển dụng nhân sự vào công ty)."
+  ]
+}

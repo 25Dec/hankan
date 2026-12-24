@@ -1,0 +1,50 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 9,
+  "moduleTitle": "考试指导  一  听力考试指导篇",
+  "itemId": "oaN3k",
+  "lessonTitle": "第4课听力三考点与难点4 (Nghe Phần 3 — Đoạn văn 1: Khái quát đại ý 概括短文主要意思 & 3 kỹ năng bắt thông tin mới)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/oaN3k/kao-shi-zhi-dao-si-ting-duan-wen-1",
+  "durationSec": 907,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "概括", "p": "gàikuò", "mEn": "v. to summarize; to generalize (概括短文的主要意思)", "mVi": "khái quát, tóm lược ý chính" },
+    { "w": "好评", "p": "hǎopíng", "mEn": "n. favorable comment; praise (赢得好评)", "mVi": "đánh giá tốt, lời khen" },
+    { "w": "细微", "p": "xìwēi", "mEn": "adj. tiny; subtle (对方的细微变化)", "mVi": "tinh tế, nhỏ nhặt" },
+    { "w": "由衷", "p": "yóuzhōng", "mEn": "adj. heartfelt; sincere (由衷的欣喜)", "mVi": "từ đáy lòng, chân thành" },
+    { "w": "兴致勃勃", "p": "xìngzhì bóbó", "mEn": "idiom. in high spirits; full of zest", "mVi": "hào hứng sôi nổi" },
+    { "w": "微不足道", "p": "wēibùzúdào", "mEn": "idiom. negligible; not worth mentioning", "mVi": "nhỏ bé không đáng kể" },
+    { "w": "天分", "p": "tiānfèn", "mEn": "n. natural gift; talent (打乒乓球的天分)", "mVi": "thiên phú, năng khiếu" },
+    { "w": "莫名其妙", "p": "mòmíng qímiào", "mEn": "idiom. inexplicable; baffling (输得莫名其妙)", "mVi": "kỳ lạ khó hiểu, không hiểu ra sao" },
+    { "w": "瞩目", "p": "zhǔmù", "mEn": "v. to focus attention on (令人瞩目的成就)", "mVi": "chú mục, khiến người ta ngưỡng mộ" },
+    { "w": "以貌取人", "p": "yǐ mào qǔ rén", "mEn": "idiom. judge people by their appearance", "mVi": "nhìn mặt mà bắt hình dong" },
+    { "w": "力所能及", "p": "lìsuǒnéngjí", "mEn": "idiom. within one's power/ability (干些力所能及的活)", "mVi": "trong khả năng của mình" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Nghe Phần 3 — Đoạn văn (20 câu = 6 đoạn × 3–4 câu): Khái quát đại ý (概括短文主要意思) & 3 chiến lược",
+      "structure": "① 策略1: 抓新信息 (chọn thông tin MỚI mà bài thực sự chứng minh, tránh bẫy 'chân lý hiển nhiên / 常识' như 不能以貌取人, 努力比天分更重要) · ② 策略2: 概括 — nhận diện sớm câu khái quát ở vị trí câu cuối (câu 3/4) qua 4 đáp án dạng câu hoàn chỉnh / tiêu đề ngắn (4 câu hỏi: 如何…/怎么…/怎样… hoặc 4 câu trần thuật kiểu chân lý) · ③ 策略3: 4 mẫu câu hỏi khái quát cố định: 这段讲话主要谈的是什么？ / 主要讲了什么？ / 主要想告诉我们什么？ / 主要想说明什么？",
+      "useVi": "Nghe Phần 1 quá ngắn còn Phần 2 bám theo câu hỏi phỏng vấn, nên kỹ năng khái quát đại ý chỉ xuất hiện ở Phần 3 và thường rơi vào câu cuối của mỗi đoạn. Khi quét trước 4 phương án thấy cả 4 đều là câu trần thuật hoặc câu nghi vấn giống tiêu đề nhỏ, lập tức xác định đây là câu hỏi đại ý để gom toàn bộ luận điểm bài nói và tránh sập bẫy những câu 'đúng về mặt đạo lý chung' nhưng sai trọng tâm đoạn văn.",
+      "timeLabel": "10:33",
+      "examples": [
+        {
+          "zh": "【例39 抓新信息 vs 常识陷阱】张五常教小孩打乒乓球反被击败（后来得知小孩是世界冠军荣国团），转行经济学大获成功 → 排除常识A(不能以貌取人)/C/D，选B(要做适合自己的事)。",
+          "p": "Páichú chángshí xuǎnxiàng A/C/D, zhuāzhù běnwén xīn xìnxī → xuǎn B (yào zuò shìhé zìjǐ de shì).",
+          "en": "Reject generic truisms A/C/D and pick the passage's actual point B ('do what suits you').",
+          "vi": "Loại các câu 'đạo lý chung' A/C/D, bám thông tin mới bài muốn nói → chọn B ('làm việc phù hợp với bản thân')."
+        },
+        {
+          "zh": "【例42 概括提问识别】4个选项呈疑问短句（如何称赞别人 / 怎么表达想法 / 选择什么样的男朋友 / 怎样获得别人的好感）→ 听全文总旨选D(怎样获得别人的好感)。",
+          "p": "Sì gè yíwèn duǎnjù xuǎnxiàng jí wéi gàikuò tí → xuǎn D (zěnyàng huòdé biérén de hǎogǎn).",
+          "en": "Four question-phrase options signal a main-idea summary question -> answer D.",
+          "vi": "4 đáp án dạng cụm câu hỏi ngắn báo hiệu câu hỏi đại ý → chọn D ('làm sao để có được thiện cảm')."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Đáp án Luyện tập (Diễn viên tự dọn phòng khách sạn): 1A (演员 — bẫy B: ví dọn phòng như ca hát chứ không phải ca sĩ), 2B (宾馆的客人也可收拾房间), 3C (这人的生活习惯 — câu khái quát đại ý)."
+  ]
+}

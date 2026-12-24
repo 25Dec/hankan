@@ -1,0 +1,94 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 10,
+  "moduleTitle": "第10周  HSK4级阅读和写作-2  (WEEK 10 HSK 4-LEVEL READING AND WRITING-2)",
+  "itemId": "BjHPU",
+  "lessonTitle": "第4课 写作 (Lesson 4 Writing part I and part II)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/BjHPU/xie-zuo",
+  "durationSec": 477,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "满", "p": "mǎn", "mEn": "adj. full", "mVi": "đầy" },
+    { "w": "入口处", "p": "rùkǒuchù", "mEn": "n. entrance", "mVi": "lối vào, cửa vào" },
+    { "w": "停车", "p": "tíngchē", "mEn": "v. to park a car", "mVi": "đỗ xe" },
+    { "w": "考生", "p": "kǎoshēng", "mEn": "n. examinee; test candidate", "mVi": "thí sinh" },
+    { "w": "数量", "p": "shùliàng", "mEn": "n. quantity; number", "mVi": "số lượng" },
+    { "w": "增长", "p": "zēngzhǎng", "mEn": "v. to grow; increase", "mVi": "tăng trưởng, gia tăng" },
+    { "w": "生长", "p": "shēngzhǎng", "mEn": "v. to grow (of plants)", "mVi": "sinh trưởng, mọc" },
+    { "w": "主要", "p": "zhǔyào", "mEn": "adv./adj. mainly; main", "mVi": "chủ yếu" },
+    { "w": "坏消息", "p": "huài xiāoxi", "mEn": "n. bad news", "mVi": "tin xấu" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc ngữ pháp cốt lõi trong Viết HSK 4 Phần 1: Câu chữ 把 & Câu so sánh 比 + V + Số lần (倍)",
+      "structure": "S + 把 + O + V + 了 | A + 比 + B + V + 数量/倍 | S + 主要 + 生长在 + Địa điểm",
+      "useVi": "Khi sắp xếp câu ở Đề H41222 Q86–95, nhận diện ngay từ khung cấu trúc để dựng câu trong 10 giây: có 把 → dựng S + 把 + O + V了; có 比 → dựng A + 比 + B + Adj hoặc A + 比 + B + cụm động từ (增长了5倍); có 在 → gắn địa điểm sau V+在 (生长在亚洲).",
+      "timeLabel": "04:20",
+      "examples": [
+        {
+          "zh": "你爸把信用卡的密码改了。",
+          "p": "Nǐ bà bǎ xìnyòngkǎ de mìmǎ gǎile.",
+          "en": "Your dad changed the credit card password.",
+          "vi": "Bố bạn đã đổi mật khẩu thẻ tín dụng rồi."
+        },
+        {
+          "zh": "考生的数量比去年增长了5倍。",
+          "p": "Kǎoshēng de shùliàng bǐ qùnián zēngzhǎngle 5 bèi.",
+          "en": "The number of examinees increased fivefold compared with last year.",
+          "vi": "Số lượng thí sinh đã tăng gấp 5 lần so với năm ngoái."
+        },
+        {
+          "zh": "这种植物主要生长在亚洲。",
+          "p": "Zhè zhǒng zhíwù zhǔyào shēngzhǎng zài Yàzhōu.",
+          "en": "This kind of plant mainly grows in Asia.",
+          "vi": "Loài thực vật này chủ yếu sinh trưởng ở châu Á."
+        }
+      ]
+    },
+    {
+      "t": "Mở rộng câu hoàn chỉnh ở Viết Phần 2 (Từ đơn → Cụm → Câu có ngữ cảnh)",
+      "structure": "Động từ (尝) → Láy động từ + 吧 (你尝尝这个蛋糕吧。) | Tính từ (伤心) → Nguyên nhân + 很/非常 + Adj (听到这个坏消息后，她很伤心。)",
+      "useVi": "Mẹo viết câu ăn điểm tối đa: không để cụm động từ lơ lửng (尝尝这个蛋糕 là cụm, chưa thành câu), phải thêm chủ ngữ và ngữ khí từ 吧 hoặc bổ sung mệnh đề nguyên nhân/thời gian phía trước tính từ.",
+      "timeLabel": "06:43",
+      "examples": [
+        {
+          "zh": "[尝] 你尝尝这个蛋糕吧。",
+          "p": "Nǐ chángchang zhège dàngāo ba.",
+          "en": "Have a taste of this cake.",
+          "vi": "Bạn nếm thử chiếc bánh kem này đi."
+        },
+        {
+          "zh": "[伤心] 听到这个坏消息后，她很伤心。",
+          "p": "Tīngdào zhège huài xiāoxi hòu, tā hěn shāngxīn.",
+          "en": "After hearing the bad news, she felt very sad.",
+          "vi": "Sau khi nghe tin xấu này, cô ấy rất đau lòng."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Giải đề Viết Phần 1 & 2 — H41222 (Tổng kết khóa HSK 4)",
+      "timeLabel": "04:36",
+      "lines": [
+        {
+          "speaker": "书写 P1",
+          "zh": "87. 瓶子里的水满了。 | 88. 入口处不允许停车。 | 89. 你爸把信用卡的密码改了。 | 90. 考生的数量比去年增长了5倍。 | 92. 这种植物主要生长在亚洲。",
+          "p": "H41222 Writing Part I solutions",
+          "vi": "5 câu sắp xếp tiêu biểu H41222: định ngữ 的, phủ định 不允许+V, câu chữ 把, so sánh 比+V+5倍, bổ ngữ địa điểm 生长在."
+        },
+        {
+          "speaker": "书写 P2",
+          "zh": "[尝] 你尝尝这个蛋糕吧。 | [伤心] 听到这个坏消息后，她很伤心。",
+          "p": "H41222 Writing Part II picture prompts",
+          "vi": "Hoàn thành toàn bộ 10 tuần khóa Chinese for HSK 4 (Phần I & Phần II)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Ôn hai mẫu câu so sánh chữ 比 trên slide (04:20): ① A 比 B + Adj (今天比昨天热); ② A 比 B + cụm động từ (她比我早来5分钟 / 考生的数量比去年增长了5倍).",
+    "Hoàn thành toàn bộ khóa học Chinese for HSK 4 — 10 tuần (46/46 video bài giảng Phần I & Phần II; slide 07:31: Zhùhè! 祝贺!)."
+  ]
+}

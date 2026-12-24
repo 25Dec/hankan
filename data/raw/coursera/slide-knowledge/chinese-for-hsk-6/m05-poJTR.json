@@ -1,0 +1,68 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 5,
+  "moduleTitle": "汉语知识与技能  五 听力理解篇（二）",
+  "itemId": "poJTR",
+  "lessonTitle": "第23课 名人 (Nghe phỏng vấn Q26–30: Nhà văn Mạc Ngôn 莫言 bàn về văn hóa dân gian & văn học mạng)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/poJTR/ming-ren",
+  "durationSec": 814,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "来源", "p": "láiyuán", "mEn": "n. source; origin (灵感的来源)", "mVi": "nguồn gốc, cội nguồn" },
+    { "w": "故乡", "p": "gùxiāng", "mEn": "n. hometown; native place", "mVi": "quê hương, cố hương" },
+    { "w": "生发", "p": "shēngfā", "mEn": "v. to be born out of; to spring forth from", "mVi": "nảy sinh, sinh ra từ" },
+    { "w": "持续", "p": "chíxù", "mEn": "v. to continue; to sustain (持续不断)", "mVi": "liên tục, kéo dài bền bỉ" },
+    { "w": "民间", "p": "mínjiān", "mEn": "n./adj. folk; popular; among the people", "mVi": "dân gian (民间文化/传说)" },
+    { "w": "体现", "p": "tǐxiàn", "mEn": "v. to embody; to reflect; to show", "mVi": "thể hiện, phản ánh" },
+    { "w": "风格", "p": "fēnggé", "mEn": "n. style; manner", "mVi": "phong cách" },
+    { "w": "至关重要", "p": "zhìguān zhòngyào", "mEn": "idiom. vital; of utmost importance", "mVi": "vô cùng quan trọng, sống còn" },
+    { "w": "毫无疑问", "p": "háowú yíwèn", "mEn": "idiom. beyond a shadow of a doubt; undoubtedly", "mVi": "không còn nghi ngờ gì nữa" },
+    { "w": "施展", "p": "shīzhǎn", "mEn": "v. to give full play to; to display (施展才华)", "mVi": "thi triển, phát huy hết (tài năng)" },
+    { "w": "才华", "p": "cáihuá", "mEn": "n. literary or artistic talent", "mVi": "tài hoa, tài năng" },
+    { "w": "写手", "p": "xiěshǒu", "mEn": "n. writer (esp. young/online writer; cf. 歌手/水手)", "mVi": "cây bút, tác giả trẻ/tác giả mạng" },
+    { "w": "冒", "p": "mào", "mEn": "v. to emerge; to pop up (年轻的写手冒了出来)", "mVi": "nổi lên, xuất hiện rộ lên" },
+    { "w": "回归", "p": "huíguī", "mEn": "v. to return to (回归传统出版)", "mVi": "quay trở về, trở lại" },
+    { "w": "跳跃感", "p": "tiàoyuègǎn", "mEn": "n. leaping/dynamic quality (of language)", "mVi": "nhịp nhảy linh hoạt (của ngôn ngữ)" },
+    { "w": "朝气蓬勃", "p": "zhāoqì péngbó", "mEn": "idiom. full of youthful vigor and vitality", "mVi": "tràn đầy sức trẻ, khí thế bừng bừng" },
+    { "w": "势必", "p": "shìbì", "mEn": "adv. certainly will; is bound to", "mVi": "tất yếu sẽ, chắc chắn sẽ" },
+    { "w": "蛮", "p": "mán", "mEn": "adv. quite; pretty (colloquial: 写得蛮好的)", "mVi": "khá là, rất (khẩu ngữ = 很)" },
+    { "w": "根本", "p": "gēnběn", "mEn": "adv. fundamentally; utterly; at all (根本不一样)", "mVi": "căn bản, hoàn toàn" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Nghe phỏng vấn Danh nhân (Q26–30): Ngữ khí khẳng định '至关重要 · 毫无疑问 · 势必' & Nghĩa bóng '冒了出来'",
+      "structure": "对X是至关重要的 | 毫无疑问给…提供了…的机会 | 势必会影响… | 写手冒了出来 (= 出现了许多年轻作者)",
+      "useVi": "Bài phỏng vấn Mạc Ngôn (Nobel Văn học) sử dụng nhiều cụm khẳng định mạnh đặc trưng HSK 6: '至关重要' (chốt vai trò văn hóa dân gian → Q27-D 让作家具有不同的风格), '毫无疑问' & '势必' (thể hiện thái độ ủng hộ văn học mạng → Q29-B 认同网络文学), động từ khẩu ngữ '冒了出来' (→ Q28-B 出现了许多年轻作者), và nhận xét về Quách Kính Minh '写得蛮好的，和我写的根本不一样' (→ Q30-D 和自己风格完全不同).",
+      "timeLabel": "12:06",
+      "examples": [
+        {
+          "zh": "网络文学毫无疑问给很多有才华的年轻作者提供了施展才华的机会。通过网络写作，很多年轻的写手冒了出来……这样的写作势必会影响我们的文学。",
+          "p": "Wǎngluò wénxué háowú yíwèn gěi hěn duō yǒu cáihuá de niánqīng zuòzhě tígōngle shīzhǎn cáihuá de jīhuì... zhèyàng de xiězuò shìbì huì yǐngxiǎng wǒmen de wénxué.",
+          "en": "Online literature undoubtedly gives talented young writers a stage; many young writers emerged, bound to influence our literature.",
+          "vi": "Văn học mạng chắc chắn trao cơ hội phát huy tài năng cho tác giả trẻ; nhiều cây bút trẻ nổi lên và tất yếu sẽ ảnh hưởng nền văn học (Q28-B, Q29-B)."
+        },
+        {
+          "zh": "我曾经看过郭敬明写的《幻城》，我觉得写得蛮好的。他写的和我写的是根本不一样，他写的东西我写不了，我写的可能他也写不了。→ Q30: D",
+          "p": "Wǒ juéde xiě de mán hǎo de. Tā xiě de hé wǒ xiě de shì gēnběn bù yīyàng...",
+          "en": "I read Guo Jingming's 'Ice Fantasy'—quite good, completely different in style from mine → Q30-D.",
+          "vi": "Tôi thấy viết khá hay, hoàn toàn khác phong cách tôi viết (cái cậu ấy viết tôi không viết nổi, cái tôi viết cậu ấy cũng khó viết) → Q30 chọn D."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听采访：著名作家莫言谈创作与网络文学 (Q26–30)",
+      "lines": [
+        { "speaker": "女", "zh": "大家很想知道您创作的小说灵感来源是什么？", "p": "Dàjiā hěn xiǎng zhīdào nín chuàngzuò de xiǎoshuō línggǎn láiyuán shì shénme?", "vi": "Mọi người rất muốn biết nguồn cảm hứng sáng tác tiểu thuyết của ông từ đâu?" },
+        { "speaker": "莫言", "zh": "故乡可以算是一个最大的来源，因为我很多的人物、很多的故事都是从故乡生发出来的。", "p": "Gùxiāng kěyǐ suànshì yī gè zuìdà de láiyuán...", "vi": "Quê hương là nguồn lớn nhất (Q26-A), rất nhiều nhân vật và câu chuyện nảy sinh từ quê hương." },
+        { "speaker": "莫言", "zh": "为什么会有这么多的作家形成各自不同的风格？因为我们接受来自民间的文化不一样，这块东西对一个作家的风格是至关重要的。", "p": "Yīnwèi wǒmen jiēshòu láizì mínjiān de wénhuà bù yīyàng, zhè kuài dōngxi duì yī gè zuòjiā de fēnggé shì zhìguān zhòngyào de.", "vi": "Văn hóa dân gian khác nhau quyết định phong cách riêng của từng nhà văn (Q27-D)." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Chủ đề mở rộng Danh nhân HSK 6 (slide 12:54): ① 名人介绍（张衡、茅盾） · ② 采访名人（李宁品牌、刘心武改写《红楼梦》、王安忆谈创作、吴冠中弃工从艺） · ③ 名人故事（老舍收藏、邓亚萍练乒乓球）.",
+    "Hậu tố nghề nghiệp '-手': 写手 (cây bút/tác giả), 歌手 (ca sĩ), 水手 (thủy thủ)."
+  ]
+}

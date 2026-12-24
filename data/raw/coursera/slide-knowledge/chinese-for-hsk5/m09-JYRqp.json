@@ -1,0 +1,68 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 9,
+  "moduleTitle": "考试指导·一 听力考试指导篇",
+  "itemId": "JYRqp",
+  "lessonTitle": "考试指导第2课 听力细节与推测 (Nghe P1: Bắt chi tiết & Suy luận nghề nghiệp/địa điểm)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/JYRqp/kao-shi-zhi-dao-di-2ke",
+  "durationSec": 591,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "推测", "p": "tuīcè", "mEn": "v. to infer; to speculate", "mVi": "suy đoán, suy luận" },
+    { "w": "出版社", "p": "chūbǎnshè", "mEn": "n. publishing house", "mVi": "nhà xuất bản" },
+    { "w": "出版", "p": "chūbǎn", "mEn": "v. to publish", "mVi": "xuất bản" },
+    { "w": "调查报告", "p": "diàochá bàogào", "mEn": "n. survey / investigation report", "mVi": "báo cáo điều tra" },
+    { "w": "地道", "p": "dìdao", "mEn": "adj. authentic; genuine (food/language)", "mVi": "chính gốc, chuẩn vị" },
+    { "w": "怪不得", "p": "guàibude", "mEn": "adv. no wonder (colloquial 难怪)", "mVi": "thảo nào, hèn chi" },
+    { "w": "前台", "p": "qiántái", "mEn": "n. front desk; reception", "mVi": "quầy lễ tân" },
+    { "w": "宴会", "p": "yànhuì", "mEn": "n. banquet; formal dinner", "mVi": "buổi tiệc, yến tiệc" },
+    { "w": "秘书", "p": "mìshū", "mEn": "n. secretary", "mVi": "thư ký" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "3 chiến lược nghe Chi tiết & Suy luận (先看选项 · 听准问题 · 依据关键词推测)",
+      "structure": "Nhìn đáp án đoán câu hỏi: 下个星期/月底/下个月/明年 → 什么时候 | 我/领导/小张/小张和我 → 谁 | 经理/主任/客人/秘书 → 身份/职业 | 怪不得……呢 (suy luận nguyên nhân → kết quả)",
+      "useVi": "3 lỗi thí sinh hay mắc ở câu chi tiết & suy luận: nghe xong mới đọc đáp án, không nghe rõ câu hỏi hỏi ai/cái gì (ví dụ hỏi 谁来写 vs 谁安排), và chỉ chọn từ nghe thấy nguyên văn mà không suy luận (生意这么好 → 顾客多; báo cáo lịch họp/yến tiệc và nhận lệnh viết báo cáo → 秘书).",
+      "timeLabel": "09:24",
+      "examples": [
+        {
+          "zh": "这次的调查报告是由你来写吗？— 领导安排我和小张写，我俩一人负责一部分。",
+          "p": "Zhè cì de diàochá bàogào shì yóu nǐ lái xiě ma? — Lǐngdǎo ānpái wǒ hé Xiǎo Zhāng xiě, wǒ liǎ yì rén fùzé yí bùfen.",
+          "en": "Are you writing the survey report this time? — The boss assigned Xiao Zhang and me; each handles half.",
+          "vi": "Báo cáo điều tra lần này do cậu viết à? — Lãnh đạo phân công tôi và Tiểu Trương viết, mỗi người phụ trách một phần. (chú ý câu trúc 由 + Ai + 来 + V)"
+        },
+        {
+          "zh": "很多四川人都说这个饭店做的川菜最地道。— 怪不得每天生意这么好呢！（→ A 顾客多）",
+          "p": "Hěn duō Sìchuānrén dōu shuō zhège fàndiàn zuò de Chuāncài zuì dìdao. — Guàibude měitiān shēngyi zhème hǎo ne!",
+          "en": "Many Sichuan locals say this restaurant makes the most authentic Sichuan food. — No wonder business is so good every day!",
+          "vi": "Nhiều người Tứ Xuyên nói nhà hàng này nấu món Tứ Xuyên chuẩn vị nhất. — Thảo nào ngày nào buôn bán cũng đông khách thế! (suy luận 生意好 → 顾客多)"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "真题例句与练习 — 细节与身份推测 (Đề mẫu 4, 10, 13 & Luyện tập 1–2)",
+      "timeLabel": "05:07",
+      "lines": [
+        {
+          "speaker": "例 4 & 例 10",
+          "zh": "4. 下个月就能出版 → C 下个月 (thời gian) | 10. 调查报告由谁来写？→ D 小张和我 (bẫy: 领导 chỉ là người phân công)",
+          "p": "Specific detail questions (when / who)",
+          "vi": "Đọc trước đáp án để khóa trọng tâm thời gian/nhân vật, rồi nghe chuẩn động từ trong câu hỏi."
+        },
+        {
+          "speaker": "练 1 & 练 2",
+          "zh": "1. 这里是前台吧，请问一下卫生间在哪儿？— 在电梯旁边。（问：女的要找什么？→ B 厕所） | 2. 经理，上午九点那家公司来谈合同，宴会是晚上七点…… — 这个报告你来写一下。（问：男的最可能是做什么的？→ D 秘书）",
+          "p": "Location & occupation inference",
+          "vi": "Luyện tập 1: 卫生间 = 厕所 (cẩn thận bẫy 前台/电梯); Luyện tập 2: dựa vào xưng hô 经理 và đầu việc sắp xếp lịch họp/viết báo cáo suy ra D 秘书."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Tổng kết Bài 2 (09:24): ① 先看选项，听准问题; ② 有针对性地听; ③ 根据有关的词句进行推测.",
+    "Cặp khẩu ngữ đồng nghĩa với 难怪: 怪不得……呢 (thảo nào…)."
+  ]
+}

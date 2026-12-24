@@ -1,0 +1,83 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 7,
+  "moduleTitle": "第7周 HSK4级听力-1 (WEEK 7 HSK 4-LEVEL LISTENING COMPREHENSION-1)",
+  "itemId": "l0ZqA",
+  "lessonTitle": "第3课 听力3  (Lesson 3 Listening comprehension part III)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/l0ZqA/ting-li-3",
+  "durationSec": 598,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "传真机", "p": "chuánzhēnjī", "mEn": "n. fax machine", "mVi": "máy fax" },
+    { "w": "制冷", "p": "zhìlěng", "mEn": "v. refrigeration; cooling", "mVi": "làm lạnh" },
+    { "w": "博士", "p": "bóshì", "mEn": "n. Ph.D.; doctor", "mVi": "tiến sĩ" },
+    { "w": "定下来", "p": "dìng xiàlái", "mEn": "vp. settle down; finalize; decide", "mVi": "chốt lại, quyết định xong" },
+    { "w": "正式", "p": "zhèngshì", "mEn": "adj. formal; official", "mVi": "chính thức" },
+    { "w": "省", "p": "shěng", "mEn": "n. province", "mVi": "tỉnh" },
+    { "w": "新鲜", "p": "xīnxiān", "mEn": "adj. fresh", "mVi": "trong lành, tươi mới" },
+    { "w": "购物", "p": "gòuwù", "mEn": "v. shopping", "mVi": "mua sắm" },
+    { "w": "推迟", "p": "tuīchí", "mEn": "v. to postpone", "mVi": "hoãn lại, lùi lại" },
+    { "w": "复印", "p": "fùyìn", "mEn": "v. to photocopy", "mVi": "phô-tô, sao chụp" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Adj + 是 + Adj，可是/但是…… (tuy… nhưng… — cấu trúc nhượng bộ khẩu ngữ)",
+      "structure": "A + 是 + A，可是/但是 + Ý tương phản",
+      "useVi": "Thừa nhận tính chất A ở vế trước rồi lập tức chuyển ý sang khía cạnh tích cực/trái ngược ở vế sau (tương đương 虽然 A，但是……).",
+      "timeLabel": "05:56",
+      "examples": [
+        {
+          "zh": "冷是冷，可是那儿冬天也很漂亮。",
+          "p": "Lěng shì lěng, kěshì nàr dōngtiān yě hěn piàoliang.",
+          "en": "It is cold indeed, yet winter there is also very beautiful.",
+          "vi": "Lạnh thì lạnh thật, nhưng mùa đông ở đó cũng rất đẹp."
+        }
+      ]
+    },
+    {
+      "t": "V + 下来 (bổ ngữ xu hướng mở rộng: ổn định / chốt lại)",
+      "structure": "定下来 (chốt xong / quyết định xong)",
+      "useVi": "下来 sau động từ 定 biểu thị kết quả đã cố định, chắc chắn không thay đổi nữa.",
+      "timeLabel": "09:39",
+      "examples": [
+        {
+          "zh": "挺顺利的，已经定下来了。",
+          "p": "Tǐng shùnlì de, yǐjīng dìng xiàlái le.",
+          "en": "Quite smoothly, it's already settled.",
+          "vi": "Khá thuận lợi, đã chốt xong rồi."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Đề mẫu Nghe Phần 3 (Hội thoại dài) — Câu 26–28",
+      "timeLabel": "04:36",
+      "lines": [
+        {
+          "speaker": "题26 (A 空调)",
+          "zh": "女：咱们家这个空调太旧了。男：是，制冷效果不太好了。女：那咱们星期六去商店看看，买一台新的？男：行。问：他们打算买什么？",
+          "p": "Nǚ: Zánmen jiā zhège kōngtiáo tài jiù le. Nán: Shì, zhìlěng xiàoguǒ bú tài hǎo le. Nǚ: Nà zánmen xīngqīliù qù shāngdiàn kànkan, mǎi yì tái xīn de? Nán: Xíng.",
+          "vi": "Nữ: Điều hòa nhà mình cũ quá rồi. Nam: Ừ, hiệu quả làm lạnh kém rồi. Nữ: Thứ Bảy ta đi xem mua cái mới nhé? Nam: Được. → Đáp án: A 空调."
+        },
+        {
+          "speaker": "题27 (D 找到工作了)",
+          "zh": "男：你工作找得怎么样了？女：挺顺利的，已经定下来了。男：太好了！祝贺你！什么时候正式上班？女：7月9号。问：关于女的，可以知道什么？",
+          "p": "Nán: Nǐ gōngzuò zhǎo de zěnmeyàng le? Nǚ: Tǐng shùnlì de, yǐjīng dìng xiàlái le. Nán: Tài hǎo le! Zhùhè nǐ! Shénme shíhou zhèngshì shàngbān? Nǚ: 7 yuè 9 hào.",
+          "vi": "Nam: Việc tìm việc của bạn sao rồi? Nữ: Khá suôn sẻ, đã chốt xong rồi. Nam: Tuyệt quá, chúc mừng nhé! Bao giờ đi làm chính thức? Nữ: 9/7. → Đáp án: D 找到工作了."
+        },
+        {
+          "speaker": "题28 (D 冬天很冷)",
+          "zh": "女：快放寒假了，你有什么安排？男：我打算去东北玩儿。女：东三省？那儿冬天多冷啊！你怎么会想去那儿玩儿？男：冷是冷，可是那儿冬天也很漂亮。问：女的觉得东北怎么样？",
+          "p": "Nǚ: Kuài fàng hánjià le, nǐ yǒu shénme ānpái? Nán: Wǒ dǎsuàn qù Dōngběi wánr. Nǚ: Dōngsānshěng? Nàr dōngtiān duō lěng a! Nǐ zěnme huì xiǎng qù nàr wánr? Nán: Lěng shì lěng, kěshì nàr dōngtiān yě hěn piàoliang.",
+          "vi": "Nữ: Sắp nghỉ đông rồi cậu có kế hoạch gì? Nam: Mình định đi Đông Bắc chơi. Nữ: Ba tỉnh Đông Bắc á? Mùa đông ở đó lạnh lắm! Nam: Lạnh thì lạnh nhưng mùa đông ở đó cũng rất đẹp. → Đáp án: D 冬天很冷."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Mẹo dự đoán câu hỏi từ 4 đáp án Nghe Phần 3 (slide 07:48 & 09:39): Nhóm đồ vật (空调/冰箱/家具/传真机) → đoán hỏi mua/sửa cái gì; Nhóm trạng thái cá nhân (博士/留学/放暑假/找工作) → đoán hỏi '关于男/女的可以知道什么'; Nhóm đặc điểm địa điểm (交通方便/空气新鲜/冬天很冷) → đoán hỏi nhận xét về nơi đó.",
+    "Kiến thức văn hóa trên slide (05:56): 东三省 (Đông Tam Tỉnh / Đông Bắc Trung Quốc) gồm 黑龙江 (Hắc Long Giang), 吉林 (Cát Lâm), 辽宁 (Liêu Ninh)."
+  ]
+}

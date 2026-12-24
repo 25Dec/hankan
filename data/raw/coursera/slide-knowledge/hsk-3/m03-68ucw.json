@@ -1,0 +1,63 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Arrangements and Plans",
+  "itemId": "68ucw",
+  "lessonTitle": "第三课 看熊猫 (Lesson 3 To see pandas)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/68ucw/kan-xiong-mao-kan-xiongmao",
+  "durationSec": 511,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "行李箱", "p": "xínglixiāng", "mEn": "suitcase; baggage", "mVi": "vali hành lý" },
+    { "w": "决定", "p": "juédìng", "mEn": "to decide; decision", "mVi": "quyết định" },
+    { "w": "四川", "p": "Sìchuān", "mEn": "Sichuan (a province in China)", "mVi": "Tứ Xuyên (tỉnh ở Trung Quốc)" },
+    { "w": "熊猫", "p": "xióngmāo", "mEn": "panda", "mVi": "gấu trúc" },
+    { "w": "动物", "p": "dòngwù", "mEn": "animal", "mVi": "động vật" },
+    { "w": "太阳", "p": "tàiyáng", "mEn": "sun", "mVi": "mặt trời" },
+    { "w": "突然", "p": "tūrán", "mEn": "sudden; suddenly", "mVi": "đột ngột, bất ngờ" },
+    { "w": "伞", "p": "sǎn", "mEn": "umbrella", "mVi": "ô, dù" },
+    { "w": "南方", "p": "nánfāng", "mEn": "south; the Southern part", "mVi": "miền Nam, phương Nam" },
+    { "w": "简单", "p": "jiǎndān", "mEn": "simple", "mVi": "đơn giản" },
+    { "w": "只", "p": "zhǐ", "mEn": "only (adverb)", "mVi": "chỉ (phó từ)" },
+    { "w": "包", "p": "bāo", "mEn": "bag", "mVi": "túi, ba lô" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Tính từ「突然」(tūrán — đột ngột, bất ngờ)",
+      "structure": "Subj. + 很 / 有点儿 / 太 + 突然",
+      "useVi": "Làm tính từ vị ngữ biểu thị sự việc xảy ra nhanh chóng, bất ngờ ngoài dự tính; có thể kết hợp với phó từ chỉ mức độ như「很、有点儿、不」.",
+      "examples": [
+        { "zh": "这个考试很突然，我没时间准备。", "p": "Zhège kǎoshì hěn tūrán, wǒ méi shíjiān zhǔnbèi.", "en": "This test came suddenly, and I do not have enough time to prepare.", "vi": "Kỳ thi này đột ngột quá, tôi không có thời gian chuẩn bị." },
+        { "zh": "我这次回家有点儿突然，所以没给家人带礼物。", "p": "Wǒ zhè cì huíjiā yǒudiǎnr tūrán, suǒyǐ méi gěi jiārén dài lǐwù.", "en": "My visit home this time was a bit sudden, so I did not bring gifts for my family.", "vi": "Lần này tôi về nhà hơi đột ngột nên không mang quà cho gia đình." }
+      ],
+      "timeLabel": "05:08"
+    },
+    {
+      "t": "Phó từ hạn định「只」(zhǐ — chỉ)",
+      "structure": "Subj. + 只 (zhǐ) + V./VP",
+      "useVi": "Đứng trước động từ/cụm động từ để giới hạn phạm vi hành động hoặc số lượng (\"chỉ...\"). Chú ý phân biệt thanh 3「zhǐ」(chỉ) với lượng từ thanh 1「zhī」(con: 一只熊猫).",
+      "examples": [
+        { "zh": "你想不想出去玩儿？— 我只想在家休息休息。", "p": "Nǐ xiǎng bu xiǎng chūqù wánr? — Wǒ zhǐ xiǎng zài jiā xiūxi xiūxi.", "en": "Do you want to hang out? — I only want to have a rest at home.", "vi": "Bạn có muốn ra ngoài chơi không? — Tôi chỉ muốn ở nhà nghỉ ngơi thôi." }
+      ],
+      "timeLabel": "05:40"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Đi Tứ Xuyên xem gấu trúc",
+      "timeLabel": "03:31",
+      "lines": [
+        { "speaker": "A", "zh": "你带着行李箱打算去哪儿？", "p": "Nǐ dàizhe xínglixiāng dǎsuàn qù nǎr?", "en": "Where are you planning to go with your suitcase?", "vi": "Bạn mang theo vali định đi đâu thế?" },
+        { "speaker": "B", "zh": "我决定去四川旅游，看看熊猫，那是我最喜欢的动物。", "p": "Wǒ juédìng qù Sìchuān lǚyóu, kànkan xióngmāo, nà shì wǒ zuì xǐhuan de dòngwù.", "en": "I decided to travel to Sichuan to see pandas; that's my favorite animal.", "vi": "Mình quyết định đi du lịch Tứ Xuyên xem gấu trúc, đó là loài động vật mình thích nhất." },
+        { "speaker": "A", "zh": "四川的冬天比这儿更冷，经常看不到太阳，天气变化也很突然。", "p": "Sìchuān de dōngtiān bǐ zhèr gèng lěng, jīngcháng kàn bu dào tàiyáng, tiānqì biànhuà yě hěn tūrán.", "en": "Winter in Sichuan is even colder than here; you often can't see the sun, and the weather changes suddenly too.", "vi": "Mùa đông ở Tứ Xuyên còn lạnh hơn ở đây, thường xuyên không thấy mặt trời, thời tiết thay đổi cũng rất đột ngột." },
+        { "speaker": "B", "zh": "所以我带了很多衣服，也带了伞，南方常常下雨。", "p": "Suǒyǐ wǒ dài le hěn duō yīfu, yě dài le sǎn, nánfāng chángcháng xià yǔ.", "en": "So I brought lots of clothes and an umbrella too; it often rains in the south.", "vi": "Vì vậy mình mang rất nhiều quần áo, cũng mang theo ô nữa, miền Nam hay mưa lắm." },
+        { "speaker": "A", "zh": "如果我去，我的行李很简单，只带一个大包。", "p": "Rúguǒ wǒ qù, wǒ de xíngli hěn jiǎndān, zhǐ dài yí ge dà bāo.", "en": "If I went, my luggage would be very simple—I'd only bring one big bag.", "vi": "Nếu mình đi thì hành lý đơn giản lắm, chỉ mang một cái túi lớn thôi." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「决定」(v. & n.): 你决定吧。你的决定就是我的决定。; Lượng từ「只」(zhī) cho động vật: 一只熊 (một con gấu), 两只猫 (hai con mèo), 三只熊猫 (ba con gấu trúc).",
+    "Exercise (07:15): 1. 你决定去哪儿工作了吗？→ a. 还没决定 | 2. 你有几个弟弟妹妹？→ c. 只有一个弟弟 | 3. 他回来了！你觉得突然不突然？→ b. 有点儿突然。"
+  ]
+}

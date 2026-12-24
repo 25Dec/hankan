@@ -1,0 +1,40 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 4,
+  "moduleTitle": "汉语知识与技能  四 写作篇（一）",
+  "itemId": "g5u7g",
+  "lessonTitle": "第20课 实例分析 (Chẩn đoán 6 lỗi mất điểm kinh điển qua bài tóm tắt Q101 của thí sinh thật)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/g5u7g/zhi-shi-yu-ji-neng-di-20ke",
+  "durationSec": 544,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "病句", "p": "bìngjù", "mEn": "n. ungrammatical / defective sentence", "mVi": "câu sai ngữ pháp, câu què" },
+    { "w": "缺损", "p": "quēsǔn", "mEn": "v./n. to be missing/incomplete; gap; defect", "mVi": "thiếu hụt, mất mát (重要情节缺损)" },
+    { "w": "审题", "p": "shěntí", "mEn": "v. to read and analyze the exam prompt carefully", "mVi": "đọc kỹ và phân tích yêu cầu đề bài" },
+    { "w": "分段", "p": "fēnduàn", "mEn": "v. to divide into paragraphs", "mVi": "chia đoạn văn" },
+    { "w": "卷面", "p": "juànmiàn", "mEn": "n. appearance/neatness of an exam paper", "mVi": "trình bày mặt giấy thi" },
+    { "w": "凌乱", "p": "língluàn", "mEn": "adj. messy; cluttered; untidy", "mVi": "lộn xộn, rối mắt (卷面凌乱)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chẩn đoán 6 lỗi mất điểm nặng ở bài tóm tắt Q101 (实例分析)",
+      "structure": "① Nhiều chữ viết sai (错别字) + câu sai ngữ pháp (病句) + chữ viết ẩu → rớt ngay ít nhất 1 bậc điểm · ② Thiếu tình tiết then chốt (quá trình xin việc, lời cha lúc lâm chung, bức thư) · ③ Phân bổ 10 phút đọc kém ('前面看得细，后面看得粗') · ④ Chèn bình luận cá nhân thừa ('画蛇添足') · ⑤ Tiêu đề ('人生的真正价值') không ăn nhập nội dung · ⑥ Viết liền 1 khối 400 chữ không chia đoạn",
+      "useVi": "Qua bài thi thật của thí sinh tóm tắt đề mẫu 2010 (dù đủ 400 chữ, có tiêu đề và hiểu đại ý), 6 lỗi chí mạng khiến điểm tụt mạnh đều xoay quanh kỹ năng thực chiến: phải chia đều 10 phút đọc cả đầu lẫn cuối (không bị hụt đoạn kết), tuyệt đối KHÔNG chèn đoạn bình luận cuối bài, chia 3–4 đoạn rõ ràng, và nếu lỡ quên chừa dòng viết tiêu đề thì ghi gọn chính giữa lề trên thay vì kẻ thêm ô làm rối mặt giấy.",
+      "timeLabel": "05:17",
+      "examples": [
+        {
+          "zh": "【6大扣分警示】① 错别字与病句多 → ② 重要情节缺损 → ③ 10分钟阅读前细后粗 → ④ 结尾加个人议论（画蛇添足） → ⑤ 标题与内容脱节 → ⑥ 全文400字未分段。",
+          "p": "① Cuòbiézì yǔ bìngjù duō → ② Zhòngyào qíngjié quēsǔn → ③ Qián xì hòu cū → ④ Huàshé tiānzú → ⑤ Biāotí yǔ nèiróng tuōjié → ⑥ Wèi fēnduàn.",
+          "en": "6 classic Q101 pitfalls: typos/grammar errors, missing key plot points, uneven 10-min reading, personal commentary, mismatched title, no paragraph breaks.",
+          "vi": "6 lỗi cần tránh tuyệt đối ở Q101: sai chữ/sai ngữ pháp, sót tình tiết cốt lõi, đọc kỹ đầu bỏ cuối, chèn bình luận thừa, tiêu đề lạc quẻ, không chia đoạn."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Mẹo xử lý mặt giấy thi 稿纸 (slide 04:30): nếu lỡ quên chừa dòng 1 để ghi tiêu đề, viết bổ sung ngay chính giữa khoảng trắng phía trên khung ô — ĐỪNG tự vẽ thêm ô vuông vì làm rối 卷面.",
+    "Bài tóm tắt 400 chữ bắt buộc phải chia thành các đoạn hợp lý theo diễn biến truyện (mỗi đoạn thụt đầu dòng 2 ô)."
+  ]
+}

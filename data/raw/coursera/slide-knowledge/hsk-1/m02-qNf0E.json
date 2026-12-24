@@ -1,0 +1,73 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 2,
+  "moduleTitle": "Family and school/university",
+  "itemId": "qNf0E",
+  "lessonTitle": "Lesson 4 会说汉语很酷！Huì shuō hànyǔ hěn kù! Speaking Chinese is cool!",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/qNf0E/lecture",
+  "durationSec": 453,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "弟弟", "p": "dìdi", "mEn": "younger brother", "mVi": "em trai" },
+    { "w": "会", "p": "huì", "mEn": "can (learned skill)", "mVi": "biết (kỹ năng qua học tập)" },
+    { "w": "说", "p": "shuō", "mEn": "to speak, to say", "mVi": "nói" },
+    { "w": "一点儿", "p": "yì diǎnr", "mEn": "a little", "mVi": "một chút, một ít" },
+    { "w": "酷", "p": "kù", "mEn": "cool", "mVi": "ngầu, chất" },
+    { "w": "对", "p": "duì", "mEn": "right, correct", "mVi": "đúng" },
+    { "w": "写", "p": "xiě", "mEn": "to write", "mVi": "viết" },
+    { "w": "汉字", "p": "hànzì", "mEn": "Chinese character", "mVi": "chữ Hán" },
+    { "w": "太……了", "p": "tài ...... le", "mEn": "too, very", "mVi": "quá... rồi, thật là..." },
+    { "w": "怎么", "p": "zěnme", "mEn": "how", "mVi": "như thế nào, làm sao" },
+    { "w": "读", "p": "dú", "mEn": "to read", "mVi": "đọc" },
+    { "w": "北京大学", "p": "Běijīng dàxué", "mEn": "Peking University", "mVi": "Đại học Bắc Kinh" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Động từ năng nguyện「会 / 不会」(biết làm kỹ năng qua học tập)",
+      "structure": "Subj. + 会 (huì) / 不会 (bú huì) + Verb + (Obj.)",
+      "useVi": "Biểu thị khả năng/kỹ năng có được nhờ học tập (nói tiếng Trung, đọc/viết chữ Hán); phủ định là「不会」(biến điệu bú huì).",
+      "examples": [
+        { "zh": "你弟弟会说汉语吗？", "p": "Nǐ dìdi huì shuō hànyǔ ma?", "en": "Can your brother speak Chinese?", "vi": "Em trai bạn biết nói tiếng Trung không?" },
+        { "zh": "会说一点儿。", "p": "Huì shuō yì diǎnr.", "en": "Yes, he can speak a little.", "vi": "Biết nói một chút." },
+        { "zh": "我会读，不会写。", "p": "Wǒ huì dú, bú huì xiě.", "en": "I can read. I can't write.", "vi": "Tôi biết đọc, không biết viết." }
+      ],
+      "timeLabel": "06:44"
+    },
+    {
+      "t": "Cấu trúc cảm thán「太 + Adj + 了」và hỏi cách làm「怎么 + Verb」",
+      "structure": "太 + Adj + 了！ | Subj. + 怎么 (zěnme) + Verb?",
+      "useVi": "「太...了」dùng để cảm thán mức độ cao (太酷了！); đại từ nghi vấn「怎么」đặt trước động từ để hỏi cách thức thực hiện (怎么读 — đọc như thế nào?).",
+      "examples": [
+        { "zh": "对！太酷了！", "p": "Duì! Tài kù le!", "en": "Yes, it is very cool!", "vi": "Đúng vậy! Quá ngầu luôn!" },
+        { "zh": "这四个字怎么读？", "p": "Zhè sì gè zì zěnme dú?", "en": "How to read these four characters?", "vi": "Bốn chữ này đọc thế nào?" }
+      ],
+      "timeLabel": "07:15"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue Part 1",
+      "timeLabel": "06:44",
+      "lines": [
+        { "speaker": "A", "zh": "乔治，你弟弟会说汉语吗？", "p": "Qiáozhì, nǐ dìdi huì shuō hànyǔ ma?", "en": "Qiaozhi, can your brother speak Chinese?", "vi": "George, em trai bạn biết nói tiếng Trung không?" },
+        { "speaker": "B", "zh": "会说一点儿。他说，会说汉语很酷！", "p": "Huì shuō yì diǎnr. Tā shuō, huì shuō hànyǔ hěn kù!", "en": "Yes, he can speak a little. He said, speaking Chinese is cool!", "vi": "Biết nói một chút. Cậu ấy nói biết nói tiếng Trung rất ngầu!" },
+        { "speaker": "A", "zh": "对！太酷了！他会写汉字吗？", "p": "Duì! Tài kù le! Tā huì xiě hànzì ma?", "en": "Yes, it is very cool! Can he write Chinese characters?", "vi": "Đúng! Ngầu quá! Em ấy biết viết chữ Hán không?" },
+        { "speaker": "B", "zh": "会。他会写二十五个汉字。", "p": "Huì. Tā huì xiě èrshíwǔ gè hànzì.", "en": "Yes, he can. He can write 25 Chinese characters.", "vi": "Biết. Em ấy viết được 25 chữ Hán." }
+      ]
+    },
+    {
+      "title": "Dialogue Part 2",
+      "timeLabel": "07:15",
+      "lines": [
+        { "speaker": "A", "zh": "你会写汉字吗？", "p": "Nǐ huì xiě hànzì ma?", "en": "Can you write Chinese characters?", "vi": "Còn bạn có biết viết chữ Hán không?" },
+        { "speaker": "B", "zh": "我会读，不会写。", "p": "Wǒ huì dú, bú huì xiě.", "en": "I can read. I can't write.", "vi": "Tôi biết đọc, không biết viết." },
+        { "speaker": "A", "zh": "这四个字怎么读？", "p": "Zhè sì gè zì zěnme dú?", "en": "How to read these four characters?", "vi": "Bốn chữ này đọc thế nào?" },
+        { "speaker": "B", "zh": "“北京大学”。", "p": "“Běijīng dàxué”.", "en": "Peking University.", "vi": "\"Đại học Bắc Kinh\"." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Q&A kiểm tra đọc hiểu video (06:28): Em trai George nói tiếng Trung rất ngầu, viết được 25 chữ Hán; George không viết được chữ Hán nhưng đọc được 4 chữ「北京大学」."
+  ]
+}

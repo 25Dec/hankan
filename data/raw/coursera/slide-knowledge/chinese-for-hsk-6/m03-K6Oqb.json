@@ -1,0 +1,52 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 3,
+  "moduleTitle": "汉语知识与技能三 阅读理解篇（一）",
+  "itemId": "K6Oqb",
+  "lessonTitle": "第15课 动植物知识 (Đọc hiểu P4: Phổ biến khoa học '向日葵 = 向热葵' & Khung 过去认为→然而发现→由此可见)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/K6Oqb/zhi-shi-yu-ji-neng-di-15ke",
+  "durationSec": 1026,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "茎", "p": "jīng", "mEn": "n. stem; stalk (of a plant: 根·茎·叶·花)", "mVi": "thân cây, cuống cây" },
+    { "w": "细胞", "p": "xìbāo", "mEn": "n. cell (细胞分裂)", "mVi": "tế bào" },
+    { "w": "分裂", "p": "fēnliè", "mEn": "v. to split; to divide (of cells)", "mVi": "phân chia, phân tách (细胞分裂)" },
+    { "w": "相应", "p": "xiāngyìng", "mEn": "adj./adv. corresponding; correspondingly", "mVi": "tương ứng" },
+    { "w": "打转", "p": "dǎzhuàn", "mEn": "v. to turn round and round; to spin", "mVi": "xoay vòng, quay theo" },
+    { "w": "生理", "p": "shēnglǐ", "mEn": "n. physiology; physiological", "mVi": "sinh lý (植物生理学家)" },
+    { "w": "显而易见", "p": "xiǎn'éryìjiàn", "mEn": "idiom. obvious; self-evident", "mVi": "hiển nhiên, rõ rành rành" },
+    { "w": "温室", "p": "wēnshì", "mEn": "n. greenhouse; hothouse", "mVi": "nhà kính trồng cây" },
+    { "w": "模拟", "p": "mónǐ", "mEn": "v. to simulate; to imitate", "mVi": "mô phỏng (模拟阳光方向)" },
+    { "w": "遮挡", "p": "zhēdǎng", "mEn": "v. to shelter from; to block; to keep out", "mVi": "che chắn, chắn lại (遮挡火光)" },
+    { "w": "纤维", "p": "xiānwéi", "mEn": "n. fiber (植物纤维)", "mVi": "sợi, chất xơ, mô sợi" },
+    { "w": "收缩", "p": "shōusuō", "mEn": "v. to contract; to shrink; to draw back", "mVi": "co rút lại (纤维发生收缩)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc bài Phổ biến khoa học (科普) HSK 6: 过去人们一直认为… → 然而近年来发现…显而易见… → 由此可见，并不是由于…而是由于…",
+      "structure": "Quan niệm cũ (过去人们一直认为…) → Phủ định bằng phát hiện mới (然而近年来…发现…显而易见，就不是…) → Thí nghiệm (尽管…始终没…；然而…却…) → Kết luận nguyên lý (由此可见，并不是由于A，而是由于B)",
+      "useVi": "Bài đọc khoa học động thực vật HSK 6 cực hay ra theo mô hình 'lật lại nhận thức cũ' — câu hỏi thường bẫy bằng cách đưa quan niệm cũ làm đáp án nhiễu (Q1: A/C/D đều là quan niệm cũ về 生长素 → đáp án đúng là B 与生长素无关). Câu chốt nguyên lý sau '由此可见，并不是由于…而是由于…' và câu kết ('向热葵') trả lời thẳng Q2 (A 热量).",
+      "timeLabel": "13:42",
+      "examples": [
+        {
+          "zh": "过去人们一直认为这是植物生长素在起作用……然而，近年来植物生理学家发现，在葵花的花盘基部，向阳和背阳处的生长素分布基本相等。显而易见，葵花向阳就不是植物生长素的作用了。→ Q1: B 与生长素无关",
+          "p": "Guòqù rénmen yīzhí rènwéi... Rán'ér, jìnnián lái zhíwù shēnglǐxuéjiā fāxiàn... Xiǎn'éryìjiàn, kuíhuā xiàngyáng jiù bùshì zhíwù shēngzhǎngsù de zuòyòng le.",
+          "en": "People used to think auxin drove sunflower turning; however, physiologists found auxin is evenly distributed → Q1: B (unrelated to auxin).",
+          "vi": "Trước đây cho là do chất sinh trưởng; tuy nhiên nhà sinh lý học phát hiện phân bố đồng đều → không phải do chất sinh trưởng (Q1 chọn B)."
+        },
+        {
+          "zh": "由此可见，向日葵花盘的转动并不是由于光线的直接影响，而是由于阳光把向日葵花盘中的管状小花晒热了，基部的纤维会发生收缩……所以，向日葵还可以称作“向热葵”。→ Q2: A 热量",
+          "p": "Yóucǐ kějiàn... bìng bùshì yóuyú guāngxiàn de zhíjiē yǐngxiǎng, érshì yóuyú yángguāng... shàirè le... suǒyǐ hái kěyǐ chēngzuò \"xiàngrèkuí\".",
+          "en": "Thus, turning is due not directly to light, but to heat causing basal fibers to contract ('heat-seeking flower') → Q2: A (heat).",
+          "vi": "Từ đó thấy hoa hướng dương xoay không trực tiếp do ánh sáng mà do nhiệt làm sợi co lại ('hướng nhiệt quỳ') → Q2 chọn A 热量."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "4 đặc điểm bài Động thực vật / Khoa học phổ thông (slide 02:05): ① 有部分专业词语 (nhưng được giải thích trong ngữ cảnh); ② 科普内容，面向大众; ③ 细节重要; ④ 注意科学原理 (trọng tâm ra đề).",
+    "Chủ đề mở rộng hay thi (slide 16:06): 树叶为什么会变色？ · 鸟类为什么要迁徙？ · 蚂蚁的生活习性 · 丹顶鹤 · 植物是怎样交流的."
+  ]
+}

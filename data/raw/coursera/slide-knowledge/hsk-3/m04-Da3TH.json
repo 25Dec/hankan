@@ -1,0 +1,74 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Campus Life and Weather",
+  "itemId": "Da3TH",
+  "lessonTitle": "第一课 上网买东西 (Lesson 1 Online Shopping)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/Da3TH/shang-wang-mai-dong-xi-shangwang-mai-dongxi",
+  "durationSec": 681,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "双", "p": "shuāng", "mEn": "a pair of (measure word)", "mVi": "đôi (lượng từ cho giày, tất, đũa...)" },
+    { "w": "皮鞋", "p": "píxié", "mEn": "leather shoes", "mVi": "giày da" },
+    { "w": "脚", "p": "jiǎo", "mEn": "foot", "mVi": "bàn chân" },
+    { "w": "年轻", "p": "niánqīng", "mEn": "young", "mVi": "trẻ tuổi" },
+    { "w": "上网", "p": "shàngwǎng", "mEn": "to surf the Internet; to go online", "mVi": "lên mạng" },
+    { "w": "衬衫", "p": "chènshān", "mEn": "shirt", "mVi": "áo sơ mi" },
+    { "w": "裤子", "p": "kùzi", "mEn": "pants; trousers", "mVi": "quần" },
+    { "w": "帽子", "p": "màozi", "mEn": "hat; cap", "mVi": "mũ, nón" },
+    { "w": "才", "p": "cái", "mEn": "only (small quantity or low degree)", "mVi": "mới chỉ (số lượng ít, mức độ thấp)" },
+    { "w": "解决", "p": "jiějué", "mEn": "to solve; to resolve", "mVi": "giải quyết" },
+    { "w": "拿", "p": "ná", "mEn": "to hold; to take", "mVi": "cầm, lấy" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phó từ chỉ số lượng ít / mức độ thấp「才」(cái — mới chỉ...)",
+      "structure": "Subj. + 才 (cái) + [Số lượng / Tuổi / Giá cả]",
+      "useVi": "Biểu thị người nói cảm thấy số lượng ít, giá rẻ hoặc tuổi nhỏ (\"mới chỉ...\"); ôn lại so sánh với nghĩa muộn màng「才 + V.」(我今天早上十点才起床).",
+      "examples": [
+        { "zh": "这件衣服才200元，不贵！", "p": "Zhè jiàn yīfu cái èrbǎi yuán, bú guì!", "en": "This piece of clothing is only 200 yuan, not expensive!", "vi": "Cái áo này mới chỉ 200 tệ thôi, không đắt đâu!" },
+        { "zh": "这个孩子才4岁，已经很高了！", "p": "Zhège háizi cái sì suì, yǐjīng hěn gāo le!", "en": "This kid is only 4 years old, yet already very tall!", "vi": "Đứa bé này mới 4 tuổi mà đã rất cao rồi!" }
+      ],
+      "timeLabel": "06:43"
+    },
+    {
+      "t": "Cấu trúc nêu ví dụ「拿……来说」(lấy... mà nói / ví dụ như...)",
+      "structure": "拿 (ná) + [Người / Vật] + 来说 (lái shuō)，[Nhận xét]",
+      "useVi": "Dùng để dẫn chứng bằng một đối tượng cụ thể nhằm minh họa cho nhận định chung (\"lấy tôi mà nói / xét riêng trường hợp của...\").",
+      "examples": [
+        { "zh": "拿我来说，我一般很少上网买东西。", "p": "Ná wǒ lái shuō, wǒ yìbān hěn shǎo shàngwǎng mǎi dōngxi.", "en": "Take myself as an example, I seldom shop online.", "vi": "Lấy tôi làm ví dụ, tôi thường rất ít khi mua đồ trên mạng." },
+        { "zh": "拿我来说，我觉得学中文很有意思。", "p": "Ná wǒ lái shuō, wǒ juéde xué zhōngwén hěn yǒu yìsi.", "en": "Take myself as an example, I think learning Chinese is quite interesting.", "vi": "Với bản thân tôi mà nói, tôi thấy học tiếng Trung rất thú vị." }
+      ],
+      "timeLabel": "07:31"
+    },
+    {
+      "t": "Phủ định hoàn toàn「一点儿都/也 + 不/没……」(chút nào cũng không...)",
+      "structure": "Subj. + 一点儿 (yìdiǎnr) + 都 / 也 + 不 / 没 + Adj./V.",
+      "useVi": "Nhấn mạnh mức độ phủ định tuyệt đối (\"hoàn toàn không... chút nào\").",
+      "examples": [
+        { "zh": "这件衬衫一点儿都不贵。", "p": "Zhè jiàn chènshān yìdiǎnr dōu bú guì.", "en": "This shirt is not expensive at all.", "vi": "Chiếc áo sơ mi này chẳng đắt chút nào." },
+        { "zh": "我的脚太小了，买鞋一点儿也不容易。", "p": "Wǒ de jiǎo tài xiǎo le, mǎi xié yìdiǎnr yě bù róngyì.", "en": "My feet are too small; buying shoes isn't easy at all.", "vi": "Chân tôi nhỏ quá, mua giày hoàn toàn không dễ chút nào." }
+      ],
+      "timeLabel": "08:03"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Mua sắm trên mạng",
+      "timeLabel": "04:35",
+      "lines": [
+        { "speaker": "A", "zh": "我想买一双皮鞋，我的脚太小了，买鞋不容易。", "p": "Wǒ xiǎng mǎi yì shuāng píxié, wǒ de jiǎo tài xiǎo le, mǎi xié bù róngyì.", "en": "I want to buy a pair of leather shoes; my feet are too small, so buying shoes isn't easy.", "vi": "Mình muốn mua một đôi giày da, chân mình nhỏ quá nên mua giày không dễ." },
+        { "speaker": "B", "zh": "现在的年轻人一般上网买！拿我来说，我的衬衫、裤子、帽子几乎都是在网上买的。", "p": "Xiànzài de niánqīngrén yìbān shàngwǎng mǎi! Ná wǒ lái shuō, wǒ de chènshān, kùzi, màozi jīhū dōu shì zài wǎngshang mǎi de.", "en": "Young people nowadays usually buy online! Take me for example—my shirts, pants, and hats were almost all bought online.", "vi": "Giới trẻ bây giờ thường mua trên mạng! Lấy mình mà nói, áo sơ mi, quần, mũ của mình hầu như đều mua trên mạng cả." },
+        { "speaker": "A", "zh": "贵不贵？", "p": "Guì bu guì?", "en": "Is it expensive?", "vi": "Có đắt không?" },
+        { "speaker": "B", "zh": "你看这件衣服才200元，一点儿都不贵。", "p": "Nǐ kàn zhè jiàn yīfu cái èrbǎi yuán, yìdiǎnr dōu bú guì.", "en": "Look, this piece of clothing is only 200 yuan—not expensive at all.", "vi": "Bạn xem cái áo này mới có 200 tệ, chẳng đắt chút nào." },
+        { "speaker": "A", "zh": "如果有问题怎么解决？", "p": "Rúguǒ yǒu wèntí zěnme jiějué?", "en": "If there's a problem, how do you resolve it?", "vi": "Nếu có vấn đề thì giải quyết thế nào?" },
+        { "speaker": "B", "zh": "你可以在网上找卖家。", "p": "Nǐ kěyǐ zài wǎngshang zhǎo màijiā.", "en": "You can contact the seller online.", "vi": "Bạn có thể tìm người bán trên mạng." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「年轻」(trẻ): 现在的年轻人喜欢上网买东西 / 你妈妈看起来很年轻; 「解决」(giải quyết): 这个问题很容易解决; 「拿」(cầm): 她拿着一本书.",
+    "Exercise (09:55): 1. 上网买东西贵吗？→ a. 一点儿都不贵 | 2. 你一般在哪儿买裤子？→ b. 在网上 | 3. 你今天买的东西多不多？→ 不多，(c. 才)买了一件衬衫。"
+  ]
+}

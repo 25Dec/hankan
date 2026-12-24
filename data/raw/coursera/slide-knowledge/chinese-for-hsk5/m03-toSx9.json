@@ -1,0 +1,93 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 3,
+  "moduleTitle": "汉语知识与技能·三 阅读理解篇（一）",
+  "itemId": "toSx9",
+  "lessonTitle": "第15课 职业与工作 (Đọc hiểu — Nghề nghiệp, phỏng vấn & tiêu chí chọn việc)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/toSx9/yi-yu-zhi-shi-yu-ji-neng-di-15ke",
+  "durationSec": 762,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "应聘", "p": "yìngpìn", "mEn": "v. to apply for a job", "mVi": "ứng tuyển" },
+    { "w": "招聘", "p": "zhāopìn", "mEn": "v. to recruit; to hire", "mVi": "tuyển dụng" },
+    { "w": "辞职", "p": "cízhí", "mEn": "v. to resign", "mVi": "từ chức, nghỉ việc" },
+    { "w": "跳槽", "p": "tiàocáo", "mEn": "v. to job-hop; to change jobs", "mVi": "nhảy việc" },
+    { "w": "综合", "p": "zōnghé", "mEn": "adj. comprehensive", "mVi": "tổng hợp" },
+    { "w": "充分", "p": "chōngfèn", "mEn": "adj. sufficient; full", "mVi": "đầy đủ, trọn vẹn" },
+    { "w": "全方位", "p": "quánfāngwèi", "mEn": "all-round; comprehensive", "mVi": "toàn diện, mọi phương diện" },
+    { "w": "专长", "p": "zhuāncháng", "mEn": "n. specialty; special skill", "mVi": "sở trường, chuyên môn" },
+    { "w": "阐述", "p": "chǎnshù", "mEn": "v. to expound; to elaborate", "mVi": "trình bày rõ, luận giải" },
+    { "w": "突出", "p": "tūchū", "mEn": "v./adj. to highlight; prominent", "mVi": "làm nổi bật, nổi trội" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc văn nghị luận công sở: 无论……都无法……, 作为……应该做的是……, 以……作为标准, 既……又……",
+      "structure": "无论 + V得如何 + Adj，都无法 + V | 针对 + Đối tượng + V | 以 + A + 作为标准 | 既 + A + 又 + B",
+      "useVi": "Chủ đề 职业与工作 thiên về phân tích thực tế, nhiều cụm kết cấu chặt chẽ: 无论……都无法…… (cho dù chuẩn bị kỹ đến đâu cũng không thể…), 针对……强调/阐述…… (nhắm vào vị trí ứng tuyển để nhấn mạnh/trình bày…), 以……作为标准 (lấy… làm tiêu chuẩn).",
+      "timeLabel": "04:19",
+      "examples": [
+        {
+          "zh": "然而在短暂的面试时间里，无论准备得如何充分，都无法让个人才能全方位地展示出来。",
+          "p": "Rán'ér zài duǎnzàn de miànshì shíjiān lǐ, wúlùn zhǔnbèi de rúhé chōngfèn, dōu wúfǎ ràng gèrén cáinéng quánfāngwèi de zhǎnshì chūlái.",
+          "en": "Yet in a brief interview, no matter how thoroughly one prepares, it is impossible to showcase all personal talents.",
+          "vi": "Tuy nhiên trong thời gian phỏng vấn ngắn ngủi, cho dù chuẩn bị đầy đủ đến đâu cũng không thể phô bày toàn diện năng lực cá nhân."
+        },
+        {
+          "zh": "有相当一部分人会以收入多少作为标准。",
+          "p": "Yǒu xiāngdāng yí bùfen rén huì yǐ shōurù duōshao zuòwéi biāozhǔn.",
+          "en": "A considerable number of people use income level as their criterion.",
+          "vi": "Có một bộ phận không nhỏ lấy mức thu nhập làm tiêu chuẩn."
+        },
+        {
+          "zh": "最理想的情况是能找到一份既让人喜欢又有较多收入的职业。",
+          "p": "Zuì lǐxiǎng de qíngkuàng shì néng zhǎodào yí fèn jì ràng rén xǐhuan yòu yǒu jiào duō shōurù de zhíyè.",
+          "en": "The most ideal situation is finding a career that is both enjoyable and well-paid.",
+          "vi": "Tình huống lý tưởng nhất là tìm được công việc vừa yêu thích vừa có thu nhập cao."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "文章一 — 面试如何展示专长 (Cách thể hiện ưu thế khi phỏng vấn)",
+      "timeLabel": "04:19",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "任何一家公司在招聘时，都会注意一个人的综合能力，然而在短暂的面试时间里，无论准备得如何充分，都无法让个人才能全方位地展示出来。作为求职者，应该做的是，针对所应聘岗位强调个人的能力和专长，针对这项工作阐述自己的优点与长处。",
+          "p": "Rènhé yì jiā gōngsī zài zhāopìn shí...",
+          "vi": "Mọi công ty khi tuyển dụng đều chú ý năng lực tổng hợp, nhưng thời gian phỏng vấn ngắn không thể khoe hết mọi mặt; ứng viên nên nhắm đúng vị trí để nhấn mạnh chuyên môn và ưu điểm."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 招聘过程十分繁杂 B 面试时应把握好时间 C 求职者要全面了解公司 D 面试时要突出自己的优势 → Đáp án: D）",
+          "p": "D miànshì shí yào tūchū zìjǐ de yōushì",
+          "vi": "Đáp án D: Khi phỏng vấn phải làm nổi bật ưu thế của bản thân (đồng nghĩa với 强调专长, 阐述优点与长处)."
+        }
+      ]
+    },
+    {
+      "title": "文章二 — 选择职业的标准 (Tiêu chí chọn nghề nghiệp)",
+      "timeLabel": "09:07",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "现在，如果要问人们选择职业时主要考虑的是什么，有相当一部分人会以收入多少作为标准。当然，也有人主要看自己是否喜欢这份工作。也许，最理想的情况是能找到一份既让人喜欢又有较多收入的职业。可惜的是，这种情况在生活中并不能经常遇到。",
+          "p": "Xiànzài, rúguǒ yào wèn rénmen xuǎnzé zhíyè shí...",
+          "vi": "Khi chọn nghề, một bộ phận lớn lấy thu nhập làm tiêu chuẩn, người khác lại xem có thích việc đó hay không. Lý tưởng nhất là vừa thích vừa thu nhập cao, nhưng đáng tiếc điều này hiếm gặp."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 现在人们经常换工作 B 人们找工作的标准不同 C 喜欢的才是最好的工作 D 找一份满意的工作并不难 → Đáp án: B）",
+          "p": "B rénmen zhǎo gōngzuò de biāozhǔn bùtóng",
+          "vi": "Đáp án B: Tiêu chuẩn tìm việc của mọi người là khác nhau."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "3 đặc điểm chủ đề 职业与工作 (02:44): ① 分析、介绍为主; ② 和工作有关系的词语比较多 (应聘/招聘/辞职/跳槽); ③ 内容比较具体、实用.",
+    "Kỹ thuật đổi từ đồng nghĩa Reading Part 2: 强调专长、阐述优点与长处 ↔ 突出自己的优势."
+  ]
+}

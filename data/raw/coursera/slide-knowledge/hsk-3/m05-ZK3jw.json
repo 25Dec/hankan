@@ -1,0 +1,63 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 5,
+  "moduleTitle": "Week 5 Appearance and Environment",
+  "itemId": "ZK3jw",
+  "lessonTitle": "第二课 她长什么样？(Lesson 2 What does she look like?)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/ZK3jw/ta-chang-shi-yao-yang-ta-zhang-shenmeyang",
+  "durationSec": 621,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "刚才", "p": "gāngcái", "mEn": "just now; a moment ago", "mVi": "vừa nãy, lúc nãy (danh từ thời gian)" },
+    { "w": "个子", "p": "gèzi", "mEn": "height; stature", "mVi": "vóc dáng, chiều cao" },
+    { "w": "矮", "p": "ǎi", "mEn": "short (in height)", "mVi": "thấp, lùn" },
+    { "w": "头发", "p": "tóufa", "mEn": "hair", "mVi": "tóc" },
+    { "w": "条", "p": "tiáo", "mEn": "measure word for long/flexible items (skirt, pants, river)", "mVi": "chiếc, con (lượng từ cho váy, quần, đường, sông)" },
+    { "w": "绿", "p": "lǜ", "mEn": "green", "mVi": "màu xanh lá cây" },
+    { "w": "裙子", "p": "qúnzi", "mEn": "skirt; dress", "mVi": "váy" },
+    { "w": "忘记", "p": "wàngjì", "mEn": "to forget", "mVi": "quên" },
+    { "w": "留学", "p": "liúxué", "mEn": "to study abroad", "mVi": "du học" },
+    { "w": "留学生", "p": "liúxuéshēng", "mEn": "international student; foreign student", "mVi": "du học sinh" },
+    { "w": "一会儿", "p": "yíhuìr", "mEn": "a little while; a moment", "mVi": "một lát, chốc lát" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Danh từ thời gian「刚才」(gāngcái — vừa nãy / lúc nãy)",
+      "structure": "刚才 + Subj. + V.  |  Subj. + 刚才 + V.",
+      "useVi": "Là danh từ chỉ thời gian rất gần trước thời điểm nói (\"vừa mới lúc nãy\"), có thể đặt trước hoặc sau chủ ngữ.",
+      "examples": [
+        { "zh": "刚才有个女孩儿来找你。", "p": "Gāngcái yǒu ge nǚháir lái zhǎo nǐ.", "en": "A girl came looking for you just now.", "vi": "Vừa nãy có một cô gái đến tìm bạn." },
+        { "zh": "你刚才说什么？", "p": "Nǐ gāngcái shuō shénme?", "en": "What did you say just now?", "vi": "Lúc nãy bạn nói gì thế?" }
+      ],
+      "timeLabel": "06:44"
+    },
+    {
+      "t": "Phân biệt vị trí「V. + 一会儿」(một lát) vs「一会儿 + V.」(lát nữa)",
+      "structure": "V. + 一会儿 (thời lượng ngắn: 等一会儿)  |  Subj. + 一会儿 + V. (tương lai gần: 我一会儿去找你)",
+      "useVi": "Đứng SAU động từ chỉ khoảng thời gian ngắn (\"đợi một lát\"); đứng TRƯỚC động từ chỉ thời điểm sắp tới gần (\"lát nữa sẽ...\").",
+      "examples": [
+        { "zh": "等一会儿，我想起她的名字来了。", "p": "Děng yíhuìr, wǒ xiǎng qǐ tā de míngzi lái le.", "en": "Wait a moment, now I remember her name.", "vi": "Đợi một chút, tôi nhớ ra tên cô ấy rồi." },
+        { "zh": "我一会儿去找你。", "p": "Wǒ yíhuìr qù zhǎo nǐ.", "en": "I will come to you in a moment.", "vi": "Lát nữa tôi sẽ đi tìm bạn." }
+      ],
+      "timeLabel": "07:31"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Cô ấy trông như thế nào?",
+      "timeLabel": "04:51",
+      "lines": [
+        { "speaker": "A", "zh": "刚才有个女孩儿来找你，她个子不高也不矮，头发长长的，穿着一条绿裙子。", "p": "Gāngcái yǒu ge nǚháir lái zhǎo nǐ, tā gèzi bù gāo yě bù ǎi, tóufa chángcháng de, chuānzhe yì tiáo lǜ qúnzi.", "en": "A girl came looking for you just now; she's neither tall nor short, has long hair, and is wearing a green dress.", "vi": "Lúc nãy có một cô gái đến tìm bạn, dáng người không cao cũng không thấp, tóc dài dài, mặc một chiếc váy màu xanh lá." },
+        { "speaker": "B", "zh": "你还记得她叫什么名字吗？", "p": "Nǐ hái jìde tā jiào shénme míngzi ma?", "en": "Do you still remember what her name is?", "vi": "Bạn có nhớ tên cô ấy là gì không?" },
+        { "speaker": "A", "zh": "对不起，我忘记了，她是个日本留学生。她说会给你打电话。", "p": "Duìbuqǐ, wǒ wàngjì le, tā shì ge Rìběn liúxuéshēng. Tā shuō huì gěi nǐ dǎ diànhuà.", "en": "Sorry, I forgot—she's a Japanese international student. She said she would call you.", "vi": "Xin lỗi, mình quên mất rồi, cô ấy là du học sinh Nhật Bản. Cô ấy bảo sẽ gọi điện cho bạn." },
+        { "speaker": "B", "zh": "好的，谢谢你告诉我。", "p": "Hǎo de, xièxie nǐ gàosu wǒ.", "en": "Okay, thanks for telling me.", "vi": "Được rồi, cảm ơn bạn đã nói cho mình biết." },
+        { "speaker": "A", "zh": "等一会儿，我想起来了，她姓山下。", "p": "Děng yíhuìr, wǒ xiǎng qǐlai le, tā xìng Shānxià.", "en": "Wait a second, I just remembered—her surname is Yamashita.", "vi": "Đợi chút, mình nhớ ra rồi, cô ấy họ Yamashita (Sơn Hạ)." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「矮」(thấp): 他的个子不高也不矮 / 我的个子比他矮; 「忘记」(quên): 我忘记了她的名字 / 我忘记了考试开始的时间.",
+    "Exercise (09:24): 1. 她长什么样？→ a. 长头发 | 2. 你记得她的名字吗？→ b. 我忘记了 | 3. 刚才谁来找你？→ c. 我奶奶。"
+  ]
+}

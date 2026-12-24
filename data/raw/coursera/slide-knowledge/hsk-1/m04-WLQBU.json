@@ -1,0 +1,65 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 4,
+  "moduleTitle": "Work and hobbies",
+  "itemId": "WLQBU",
+  "lessonTitle": "Lesson 4 我爱看电影 Wǒ ài kàn diànyǐnɡ I love watching films",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/WLQBU/lecture",
+  "durationSec": 490,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "爱", "p": "ài", "mEn": "love", "mVi": "yêu, rất thích" },
+    { "w": "有时候", "p": "yǒushíhou", "mEn": "sometimes", "mVi": "thỉnh thoảng, đôi khi" },
+    { "w": "家", "p": "jiā", "mEn": "home, family, household", "mVi": "nhà, gia đình" },
+    { "w": "里", "p": "lǐ", "mEn": "inside", "mVi": "bên trong" },
+    { "w": "最", "p": "zuì", "mEn": "most, best, worst", "mVi": "nhất (so sánh nhất)" },
+    { "w": "打球", "p": "dǎ qiú", "mEn": "play ball games", "mVi": "chơi bóng" },
+    { "w": "电视", "p": "diànshì", "mEn": "TV, television", "mVi": "ti vi" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc lặp「有时候……，有时候……」(lúc thì..., lúc thì...)",
+      "structure": "Subj. + 有时候 (yǒushíhou) + VP1, 有时候 + VP2",
+      "useVi": "Diễn tả hai tình huống hoặc hoạt động luân phiên xảy ra tùy lúc.",
+      "examples": [
+        { "zh": "我有时候在家里看电影，有时候去电影院。", "p": "Wǒ yǒushíhou zài jiālǐ kàn diànyǐng, yǒushíhou qù diànyǐngyuàn.", "en": "Sometimes I watch movies at home, sometimes I go to the cinema.", "vi": "Thỉnh thoảng tôi xem phim ở nhà, thỉnh thoảng ra rạp." }
+      ],
+      "timeLabel": "04:51"
+    },
+    {
+      "t": "Phó từ so sánh nhất「最」(zuì) và cụm「的」tỉnh lược danh từ",
+      "structure": "Subj. + 最 (zuì) + 喜欢/爱 + Verb | [Định ngữ] + 的 (lược danh từ)",
+      "useVi": "「最」đứng trước động từ tâm lý hoặc tính từ chỉ mức độ cao nhất;「中国的 / 外国的」lược bỏ danh từ「电影」đã nhắc ở câu trước.",
+      "examples": [
+        { "zh": "你最喜欢做什么？— 我最喜欢打球。", "p": "Nǐ zuì xǐhuan zuò shénme? — Wǒ zuì xǐhuan dǎqiú.", "en": "What do you like doing most? — I like playing ball games most.", "vi": "Bạn thích làm gì nhất? — Tôi thích chơi bóng nhất." },
+        { "zh": "中国的和外国的我都喜欢。", "p": "Zhōngguó de hé wàiguó de wǒ dōu xǐhuan.", "en": "I like both Chinese and foreign ones.", "vi": "Phim Trung Quốc và phim nước ngoài tôi đều thích." }
+      ],
+      "timeLabel": "05:23"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue Part 1",
+      "timeLabel": "04:51",
+      "lines": [
+        { "speaker": "A", "zh": "小蓓，你爱看电视吗？", "p": "Xiǎobèi, nǐ ài kàn diànshì ma?", "en": "Xiaobei, do you love watching TV?", "vi": "Tiểu Bội, bạn có thích xem ti vi không?" },
+        { "speaker": "B", "zh": "电视呀？我不爱看。", "p": "Diànshì ya? Wǒ bú ài kàn.", "en": "TV? I don't love watching it.", "vi": "Ti vi á? Mình không thích xem." },
+        { "speaker": "A", "zh": "电影呢？你爱看吗？", "p": "Diànyǐng ne? Nǐ ài kàn ma?", "en": "How about movies? Do you love watching them?", "vi": "Còn phim điện ảnh thì sao? Bạn thích xem không?" },
+        { "speaker": "B", "zh": "爱看。我有时候在家里看电影，有时候去电影院。", "p": "Ài kàn. Wǒ yǒushíhou zài jiālǐ kàn diànyǐng, yǒushíhou qù diànyǐngyuàn.", "en": "Yes. Sometimes I watch movies at home, sometimes I go to the cinema.", "vi": "Thích chứ. Lúc thì mình xem ở nhà, lúc thì ra rạp." }
+      ]
+    },
+    {
+      "title": "Dialogue Part 2",
+      "timeLabel": "05:23",
+      "lines": [
+        { "speaker": "A", "zh": "哦。你爱看什么电影？中国的？外国的？", "p": "Ò. Nǐ ài kàn shénme diànyǐng? Zhōngguó de? Wàiguó de?", "en": "Oh. What movies do you love watching? Chinese or foreign?", "vi": "Ồ. Bạn thích xem phim gì? Phim Trung Quốc hay phim nước ngoài?" },
+        { "speaker": "B", "zh": "中国的和外国的我都喜欢。你最喜欢做什么？", "p": "Zhōngguó de hé wàiguó de wǒ dōu xǐhuan. Nǐ zuì xǐhuan zuò shénme?", "en": "I like both Chinese and foreign ones. What do you like doing most?", "vi": "Phim Trung Quốc và nước ngoài mình đều thích. Bạn thích làm gì nhất?" },
+        { "speaker": "A", "zh": "我最喜欢打球。", "p": "Wǒ zuì xǐhuan dǎqiú.", "en": "I like playing ball games most.", "vi": "Mình thích chơi bóng nhất." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Listening Exercise (05:40): 5 câu nghe chọn hình A/B/C ôn tập từ vựng thiết bị, địa điểm và sở thích."
+  ]
+}

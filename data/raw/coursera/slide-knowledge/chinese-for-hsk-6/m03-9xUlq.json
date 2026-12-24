@@ -1,0 +1,54 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 3,
+  "moduleTitle": "汉语知识与技能三 阅读理解篇（一）",
+  "itemId": "9xUlq",
+  "lessonTitle": "第14课 介绍物品 (Đọc hiểu P4: Nghiên mực cổ '砚台' & 5 tiêu chí đối chiếu chi tiết)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/9xUlq/zhi-shi-yu-ji-neng-di-14ke",
+  "durationSec": 889,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "收藏", "p": "shōucáng", "mEn": "v./n. to collect; collection (收藏砚台/收藏品)", "mVi": "sưu tầm, cất giữ đồ quý" },
+    { "w": "坚实", "p": "jiānshí", "mEn": "adj. solid; substantial; sturdy", "mVi": "rắn chắc, vững chắc (材质坚实)" },
+    { "w": "细腻", "p": "xìnì", "mEn": "adj. fine and smooth; exquisite; minute", "mVi": "mịn màng, tinh tế (坚实细腻)" },
+    { "w": "纹饰", "p": "wénshì", "mEn": "n. decorative patterns; designs; motifs", "mVi": "hoa văn trang trí" },
+    { "w": "呈", "p": "chéng", "mEn": "v. to present; to assume (shape/color: 多呈方形)", "mVi": "có hình dạng/màu sắc (văn viết)" },
+    { "w": "椭圆", "p": "tuǒyuán", "mEn": "n./adj. oval; ellipse (椭圆形)", "mVi": "hình bầu dục, hình elip" },
+    { "w": "次品", "p": "cìpǐn", "mEn": "n. substandard goods; defective product", "mVi": "hàng thứ phẩm, hàng lỗi (đối lập: 珍品)" },
+    { "w": "雕刻", "p": "diāokè", "mEn": "v./n. to engrave; to carve; sculpture", "mVi": "điêu khắc, chạm trổ" },
+    { "w": "造型", "p": "zàoxíng", "mEn": "n./v. modeling; shape; form; design", "mVi": "tạo hình, kiểu dáng (造型完整)" },
+    { "w": "瑕疵", "p": "xiácī", "mEn": "n. flaw; blemish; defect", "mVi": "tì vết, khuyết điểm nhỏ" },
+    { "w": "考究", "p": "kǎojiū", "mEn": "adj. exquisite; meticulous; fine", "mVi": "cầu kỳ, tinh xảo, công phu (材料十分考究)" },
+    { "w": "衬托", "p": "chèntuō", "mEn": "v. to set off; to serve as a foil/background", "mVi": "làm nổi bật, tôn lên" },
+    { "w": "档次", "p": "dàngcì", "mEn": "n. grade; quality level; class", "mVi": "đẳng cấp, hạng mức (提高档次)" },
+    { "w": "迹象", "p": "jìxiàng", "mEn": "n. indication; sign (干燥迹象)", "mVi": "dấu hiệu, triệu chứng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Bài đọc Giới thiệu đồ vật truyền thống HSK 6: Phân lớp liệt kê '第一应看…第二…多呈…多为…以衬托…'",
+      "structure": "Đặc trưng: không có 1 chủ đề duy nhất → Đọc câu hỏi trước rồi dò theo từng tiêu chí (材质 / 品相 / 雕刻 / 装饰 / 落款) | Văn viết liệt kê: 多呈 + hình dáng · 多为 + loại · 以 + V (mục đích)",
+      "useVi": "Bài giới thiệu cổ vật (砚台 nghiên mực) thường trình bày theo từng mục rõ ràng (第一看材质 → 第二看品相 → 第三看雕刻 → 第四看装饰 → 第五看落款). Dù gặp từ hiếm như '砚匣' (hộp đựng nghiên), vế giải thích ngay trước ('用于装砚台的砚匣') đã mở nghĩa; chỉ cần nắm từ HSK 6 cốt lõi như '细腻', '考究', '次品' là chọn ngay đáp án đúng A (材质要细腻) và loại B/C/D.",
+      "timeLabel": "09:42",
+      "examples": [
+        {
+          "zh": "第一应看砚台的材质。名贵砚台的材质都是坚实细腻的，而且纹饰也比较自然。→ A 材质要细腻（对）| B 花纹越多越好（错：要求自然）",
+          "p": "Míngguì yàntái de cáizhì dōu shì jiānshí xìnì de, érqiě wénshì yě bǐjiào zìrán. → A.",
+          "en": "Fine inkstones have solid, fine-grained material and natural patterns → A matches; B is wrong.",
+          "vi": "Nghiên quý có chất liệu rắn chắc, mịn màng và hoa văn tự nhiên → chọn A, loại B."
+        },
+        {
+          "zh": "名砚多呈方形、圆形或椭圆形，而形状不规则的，或有残缺的多为次品……用于装砚台的砚匣的材料应十分考究，以衬托出砚台的卓尔不群。→ C/D đều sai",
+          "p": "Xíngzhuàng bù guīzé de duō wéi cìpǐn (loại D); yànxiá cáiliào yīng shífēn kǎojiū (loại C).",
+          "en": "Irregular shapes are mostly defective (次品 ≠ 珍品, eliminating D); box material must be exquisite (考究, eliminating C).",
+          "vi": "Hình thù bất quy tắc phần lớn là hàng thứ phẩm (次品, loại D); hộp đựng phải rất cầu kỳ (考究, loại C)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "4 đặc điểm bài Giới thiệu đồ vật HSK 6 (slide 01:42): ① 大多是中国传统物品; ② 涉及面广（历史/科技/地域/文化）; ③ 细节很重要（先看题目再定位）; ④ 图片能大大帮助理解.",
+    "Chủ đề mở rộng hay thi (slide 13:42): 介绍点心 · 介绍笛子 · 介绍造纸术 · 介绍《清明上河图》."
+  ]
+}

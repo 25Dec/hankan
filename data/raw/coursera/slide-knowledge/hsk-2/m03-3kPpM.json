@@ -1,0 +1,77 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Help and ask for help",
+  "itemId": "3kPpM",
+  "lessonTitle": "Lesson 10 能帮我们一下吗? Nénɡ Bānɡ Wǒmen Yíxià Mɑ?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/3kPpM/di-10ke",
+  "durationSec": 620,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "时间", "p": "shíjiān", "mEn": "time", "mVi": "thời gian" },
+    { "w": "事情", "p": "shìqing", "mEn": "matter; thing; affair", "mVi": "sự việc, chuyện" },
+    { "w": "一下", "p": "yíxià", "mEn": "a bit; a moment (verbal classifier)", "mVi": "một chút, một lát" },
+    { "w": "帮", "p": "bāng", "mEn": "to help; help out", "mVi": "giúp, giúp đỡ" },
+    { "w": "帮助", "p": "bāngzhù", "mEn": "to help; assistance", "mVi": "giúp đỡ, sự giúp đỡ" },
+    { "w": "手机", "p": "shǒujī", "mEn": "cellphone", "mVi": "điện thoại di động" },
+    { "w": "笑", "p": "xiào", "mEn": "to smile; to laugh", "mVi": "cười" },
+    { "w": "门", "p": "mén", "mEn": "door", "mVi": "cửa" },
+    { "w": "房间", "p": "fángjiān", "mEn": "room", "mVi": "căn phòng" },
+    { "w": "零", "p": "líng", "mEn": "zero", "mVi": "số không (0)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Lượng từ động tác「一下」(yíxià): V + 一下 (làm nhanh / nhẹ nhàng)",
+      "structure": "Verb + (Obj. người) + 一下 (yíxià) + (Obj. vật)",
+      "useVi": "Đặt「一下」sau động từ để biểu thị hành động diễn ra trong thời gian ngắn, làm thử một chút hoặc làm dịu ngữ khí nhờ vả/yêu cầu.",
+      "examples": [
+        { "zh": "请帮我一下。", "p": "Qǐng bāng wǒ yíxià.", "en": "Please help me for a moment.", "vi": "Xin giúp tôi một chút." },
+        { "zh": "这个问题我不懂，我去问一下老师。", "p": "Zhège wèntí wǒ bù dǒng, wǒ qù wèn yíxià lǎoshī.", "en": "I don't understand this question; I'll go ask the teacher quickly.", "vi": "Câu hỏi này tôi không hiểu, tôi đi hỏi thầy một chút." },
+        { "zh": "你想一下再说。", "p": "Nǐ xiǎng yíxià zài shuō.", "en": "Think for a moment before speaking.", "vi": "Bạn suy nghĩ một chút rồi hãy nói." }
+      ],
+      "timeLabel": "05:55"
+    },
+    {
+      "t": "Lặp lại động từ đơn âm tiết: AA & A一A (看看 / 笑一笑)",
+      "structure": "V → VV (看看 / 说说 / 想想) hoặc V一V (看一看 / 说一说 / 想一想 / 笑一笑)",
+      "useVi": "Lặp lại động từ một âm tiết biểu thị thời gian ngắn, mức độ nhẹ, thử làm xem sao, giúp giọng điệu thoải mái và tự nhiên hơn.",
+      "examples": [
+        { "zh": "你看(一)看这是什么？", "p": "Nǐ kàn(yi)kàn zhè shì shénme?", "en": "Take a look at what this is.", "vi": "Bạn xem thử đây là cái gì?" },
+        { "zh": "你再想(一)想，他说什么了？", "p": "Nǐ zài xiǎng(yi)xiǎng, tā shuō shénme le?", "en": "Think again, what did he say?", "vi": "Bạn nghĩ lại chút xem, anh ấy đã nói gì?" },
+        { "zh": "好，笑一笑！一，二，三！", "p": "Hǎo, xiàoyixiào! Yī, èr, sān!", "en": "Okay, give a smile! One, two, three!", "vi": "Nào, cười lên một cái! Một, hai, ba!" }
+      ],
+      "timeLabel": "06:27"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Nhờ chụp ảnh giúp",
+      "timeLabel": "01:39",
+      "lines": [
+        { "speaker": "A", "zh": "您好，您现在有时间吗？", "p": "Nín hǎo, nín xiànzài yǒu shíjiān ma?", "en": "Excuse me, do you have time right now?", "vi": "Chào ngài, bây giờ ngài có thời gian không ạ?" },
+        { "speaker": "B", "zh": "有什么事情？", "p": "Yǒu shénme shìqing?", "en": "What's the matter?", "vi": "Có chuyện gì thế?" },
+        { "speaker": "A", "zh": "能帮我们一下吗？", "p": "Néng bāng wǒmen yíxià ma?", "en": "Could you help us out for a second?", "vi": "Ngài có thể giúp chúng cháu một chút không ạ?" },
+        { "speaker": "B", "zh": "可以。用这个手机吗？", "p": "Kěyǐ. Yòng zhège shǒujī ma?", "en": "Sure. Use this phone?", "vi": "Được chứ. Dùng chiếc điện thoại này à?" },
+        { "speaker": "A", "zh": "对。谢谢。", "p": "Duì. Xièxie.", "en": "Yes. Thank you.", "vi": "Vâng. Cảm ơn ngài." },
+        { "speaker": "B", "zh": "好，笑一笑！一，二，三！", "p": "Hǎo, xiàoyixiào! Yī, èr, sān!", "en": "Okay, smile! One, two, three!", "vi": "Nào, cười lên nào! Một, hai, ba!" }
+      ]
+    },
+    {
+      "title": "Text (二) — Gọi lễ tân kiểm tra cửa phòng",
+      "timeLabel": "02:11",
+      "lines": [
+        { "speaker": "A", "zh": "您好，服务员，我的门有点儿问题。", "p": "Nín hǎo, fúwùyuán, wǒ de mén yǒudiǎnr wèntí.", "en": "Hello, attendant, there's a small problem with my door.", "vi": "Chào nhân viên, cửa phòng tôi có chút trục trặc." },
+        { "speaker": "B", "zh": "什么问题？", "p": "Shénme wèntí?", "en": "What's the problem?", "vi": "Có vấn đề gì vậy ạ?" },
+        { "speaker": "A", "zh": "您可以来看一下吗？", "p": "Nín kěyǐ lái kàn yíxià ma?", "en": "Could you come take a look?", "vi": "Bạn có thể qua xem một chút không?" },
+        { "speaker": "B", "zh": "好，我去看看。您在哪个房间？", "p": "Hǎo, wǒ qù kànkan. Nín zài nǎ gè fángjiān?", "en": "Okay, I'll go take a look. Which room are you in?", "vi": "Vâng, tôi qua xem ngay. Ngài ở phòng nào ạ?" },
+        { "speaker": "A", "zh": "406。", "p": "Sì-líng-liù.", "en": "406.", "vi": "406." },
+        { "speaker": "B", "zh": "四-零-六，好，我现在就来。", "p": "Sì-líng-liù, hǎo, wǒ xiànzài jiù lái.", "en": "4-0-6, okay, I'll be right there.", "vi": "4-0-6, vâng, tôi tới ngay bây giờ." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Phân biệt「问题₁」(câu hỏi — Bài 9) vs「问题₂」(sự cố/vấn đề — Bài 10, ví dụ: 我的门有点儿问题 / 没问题!).",
+    "Exercise 1 — Điền từ (08:19): 1. 他住在四零五(房间) | 2. 对不起，我很忙，没有(时间)去 | 3. 你们看见我的(手机)没有？ | 4. 可以(帮)我吗？ | 5. 你(笑)什么？ | 6. (门)上写着老师的名字 | 7. 没(问题)，我可以帮助你。"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 1,
+  "moduleTitle": "第1周 交通出行  (Week1 transportation)",
+  "itemId": "KcDws",
+  "lessonTitle": "第2课 坐火车更节约时间 (Lesson 2 Traveling by train saves more time)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/KcDws/zuo-huo-che-geng-jie-yue-shi-jian-zuo-huoche-geng-jieyue-shijian",
+  "durationSec": 693,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "速度", "p": "sùdù", "mEn": "n. speed", "mVi": "tốc độ" },
+    { "w": "甚至", "p": "shènzhì", "mEn": "conj. even; to the extent that", "mVi": "thậm chí" },
+    { "w": "节约", "p": "jiéyuē", "mEn": "v. to save; economize", "mVi": "tiết kiệm" },
+    { "w": "距离", "p": "jùlí", "mEn": "n. distance", "mVi": "khoảng cách" },
+    { "w": "公里", "p": "gōnglǐ", "mEn": "m. kilometer", "mVi": "ki-lô-mét (km)" },
+    { "w": "因此", "p": "yīncǐ", "mEn": "conj. therefore", "mVi": "do đó, vì vậy" },
+    { "w": "气候", "p": "qìhòu", "mEn": "n. climate", "mVi": "khí hậu" },
+    { "w": "区别", "p": "qūbié", "mEn": "n. difference", "mVi": "sự khác biệt" },
+    { "w": "温度", "p": "wēndù", "mEn": "n. temperature", "mVi": "nhiệt độ" },
+    { "w": "差不多", "p": "chàbuduō", "mEn": "adv./adj. almost; about the same", "mVi": "gần như, xấp xỉ" },
+    { "w": "暖和", "p": "nuǎnhuo", "mEn": "adj. warm", "mVi": "ấm áp" },
+    { "w": "叶子", "p": "yèzi", "mEn": "n. leaf", "mVi": "lá cây" },
+    { "w": "不过", "p": "búguò", "mEn": "conj. but; however", "mVi": "nhưng mà, tuy nhiên" },
+    { "w": "可惜", "p": "kěxī", "mEn": "adj. it's a pity; unfortunately", "mVi": "đáng tiếc" },
+    { "w": "抱歉", "p": "bàoqiàn", "mEn": "adj. sorry; excuse me", "mVi": "xin lỗi, áy náy" },
+    { "w": "本来", "p": "běnlái", "mEn": "adv. originally; essentially", "mVi": "vốn dĩ, ban đầu" },
+    { "w": "篇", "p": "piān", "mEn": "m. measure word for articles/pieces of writing", "mVi": "bài (lượng từ văn bản, bài viết)" },
+    { "w": "材料", "p": "cáiliào", "mEn": "n. material; document", "mVi": "tài liệu, vật liệu" },
+    { "w": "遍", "p": "biàn", "mEn": "m. time (action carried through from start to finish)", "mVi": "lượt, lần (trọn vẹn từ đầu đến cuối)" },
+    { "w": "交", "p": "jiāo", "mEn": "v. to hand over; submit", "mVi": "nộp, giao" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "甚至 (thậm chí)",
+      "structure": "……，甚至 + V/mệnh đề nổi bật",
+      "useVi": "Liên từ/phó từ nhấn mạnh một ví dụ cực điểm hoặc mức độ vượt trội hơn bình thường ('thậm chí đến mức').",
+      "timeLabel": "01:56",
+      "examples": [
+        {
+          "zh": "有时乘坐火车甚至比乘坐飞机更节约时间。",
+          "p": "Yǒushí chéngzuò huǒchē shènzhì bǐ chéngzuò fēijī gèng jiéyuē shíjiān.",
+          "en": "Sometimes taking a train even saves more time than taking an airplane.",
+          "vi": "Có lúc đi tàu hỏa thậm chí còn tiết kiệm thời gian hơn đi máy bay."
+        },
+        {
+          "zh": "为了节约时间，他甚至没吃午饭。",
+          "p": "Wèile jiéyuē shíjiān, tā shènzhì méi chī wǔfàn.",
+          "en": "To save time, he didn't even eat lunch.",
+          "vi": "Để tiết kiệm thời gian, anh ấy thậm chí không ăn cơm trưa."
+        }
+      ]
+    },
+    {
+      "t": "因此 (do đó / vì vậy)",
+      "structure": "Nguyên nhân，因此 + Kết quả",
+      "useVi": "Liên từ nối mệnh đề nguyên nhân – kết quả mang sắc thái trang trọng/văn viết hơn 所以 ('vì thế, do đó').",
+      "timeLabel": "04:19",
+      "examples": [
+        {
+          "zh": "中国南北距离约5500公里，因此南北气候有很大区别。",
+          "p": "Zhōngguó nánběi jùlí yuē 5500 gōnglǐ, yīncǐ nánběi qìhòu yǒu hěn dà qūbié.",
+          "en": "The north-south distance in China is about 5,500 km, therefore the climates differ greatly.",
+          "vi": "Khoảng cách Nam–Bắc Trung Quốc khoảng 5500 km, do đó khí hậu hai miền có sự khác biệt rất lớn."
+        },
+        {
+          "zh": "他一直按照经理的要求做，因此经理非常满意。",
+          "p": "Tā yìzhí ànzhào jīnglǐ de yāoqiú zuò, yīncǐ jīnglǐ fēicháng mǎnyì.",
+          "en": "He always follows the manager's requirements, so the manager is very satisfied.",
+          "vi": "Anh ấy luôn làm theo yêu cầu của giám đốc, vì vậy giám đốc rất hài lòng."
+        }
+      ]
+    },
+    {
+      "t": "不过 (nhưng mà / tuy nhiên)",
+      "structure": "Mệnh đề 1，不过 + Mệnh đề chuyển ý nhẹ",
+      "useVi": "Liên từ biểu thị chuyển ngoặt nhẹ hơn 但是, thường bổ sung hoặc điều chỉnh ý ở vế trước.",
+      "timeLabel": "04:51",
+      "examples": [
+        {
+          "zh": "不过可惜的是，南方很多地方冬天都看不到雪。",
+          "p": "Búguò kěxī de shì, nánfāng hěn duō dìfang dōngtiān dōu kànbudào xuě.",
+          "en": "However, it's a pity that many places in the south can't see snow in winter.",
+          "vi": "Tuy nhiên điều đáng tiếc là nhiều nơi ở miền Nam mùa đông đều không thấy tuyết."
+        },
+        {
+          "zh": "你问的问题不能太复杂，不过也不能太简单。",
+          "p": "Nǐ wèn de wèntí bù néng tài fùzá, búguò yě bù néng tài jiǎndān.",
+          "en": "The questions you ask cannot be too complex, yet they cannot be too simple either.",
+          "vi": "Câu hỏi bạn đặt ra không thể quá phức tạp, nhưng cũng không thể quá đơn giản."
+        }
+      ]
+    },
+    {
+      "t": "本来 (vốn dĩ) & 遍 (lượt trọn vẹn)",
+      "structure": "本来 + dự định/tình trạng ban đầu | V + Số từ + 遍",
+      "useVi": "本来 diễn đạt kế hoạch hoặc trạng thái ban đầu (sau đó có sự thay đổi); động lượng từ 遍 nhấn mạnh quá trình làm hết từ đầu đến cuối.",
+      "timeLabel": "09:08",
+      "examples": [
+        {
+          "zh": "真抱歉，本来我该去火车站接你的。",
+          "p": "Zhēn bàoqiàn, běnlái wǒ gāi qù huǒchēzhàn jiē nǐ de.",
+          "en": "I'm really sorry, originally I should have gone to the train station to pick you up.",
+          "vi": "Thật xin lỗi, vốn dĩ tôi nên ra ga tàu đón bạn."
+        },
+        {
+          "zh": "我本来想买两张票，没想到只有一张了。",
+          "p": "Wǒ běnlái xiǎng mǎi liǎng zhāng piào, méi xiǎngdào zhǐ yǒu yì zhāng le.",
+          "en": "I originally wanted to buy two tickets, but unexpectedly there was only one left.",
+          "vi": "Tôi vốn định mua hai tấm vé, không ngờ chỉ còn lại một tấm."
+        },
+        {
+          "zh": "我再检查一遍。",
+          "p": "Wǒ zài jiǎnchá yí biàn.",
+          "en": "I'll check it through once more.",
+          "vi": "Tôi kiểm tra lại một lượt nữa."
+        },
+        {
+          "zh": "这本书我看过很多遍。",
+          "p": "Zhè běn shū wǒ kànguo hěn duō biàn.",
+          "en": "I have read this book through many times.",
+          "vi": "Cuốn sách này tôi đã đọc nhiều lượt rồi."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41003-77)",
+      "timeLabel": "02:43",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "现在火车的速度非常快，有时乘坐火车甚至比乘坐飞机更节约时间，因为一般来说，去火车站比去机场的距离要近得多。",
+          "p": "Xiànzài huǒchē de sùdù fēicháng kuài, yǒushí chéngzuò huǒchē shènzhì bǐ chéngzuò fēijī gèng jiéyuē shíjiān, yīnwèi yìbān láishuō, qù huǒchēzhàn bǐ qù jīchǎng de jùlí yào jìn de duō.",
+          "vi": "Hiện nay tốc độ tàu hỏa rất nhanh, có lúc đi tàu hỏa thậm chí còn tiết kiệm thời gian hơn đi máy bay, vì nói chung khoảng cách đi tới ga tàu gần hơn đi tới sân bay rất nhiều."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41002-84,85)",
+      "timeLabel": "05:23",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "中国南北距离约5500公里，因此南北气候有很大区别。南方很多地方的冬天一点儿也不冷，温度跟北方春天差不多，2月份的时候已经很暖和，可以只穿一件毛衣了，树开始长出新叶子，路边的花也开了，非常漂亮。所以很多北方人都喜欢这个时候出发去南方旅游。不过可惜的是，南方很多地方冬天都看不到雪，孩子们少了玩雪的快乐。",
+          "p": "Zhōngguó nánběi jùlí yuē 5500 gōnglǐ, yīncǐ nánběi qìhòu yǒu hěn dà qūbié. Nánfāng hěn duō dìfang de dōngtiān yìdiǎnr yě bù lěng, wēndù gēn běifāng chūntiān chàbuduō, 2 yuèfèn de shíhou yǐjīng hěn nuǎnhuo, kěyǐ zhǐ chuān yí jiàn máoyī le, shù kāishǐ zhǎngchū xīn yèzi, lùbiān de huā yě kāile, fēicháng piàoliang. Suǒyǐ hěn duō běifāngrén dōu xǐhuan zhège shíhou chūfā qù nánfāng lǚyóu. Búguò kěxī de shì, nánfāng hěn duō dìfang dōngtiān dōu kànbudào xuě, háizimen shǎole wán xuě de kuàilè.",
+          "vi": "Khoảng cách Nam–Bắc Trung Quốc khoảng 5500 km, do đó khí hậu hai miền khác biệt rất lớn. Mùa đông nhiều nơi ở miền Nam không lạnh chút nào, nhiệt độ gần giống mùa xuân miền Bắc, tháng 2 đã rất ấm áp, có thể chỉ mặc một chiếc áo len, cây bắt đầu mọc lá mới, hoa ven đường cũng nở, rất đẹp. Vì vậy nhiều người miền Bắc thích khởi hành đi du lịch miền Nam vào lúc này. Tuy nhiên đáng tiếc là mùa đông ở nhiều nơi miền Nam không thấy tuyết, trẻ em thiếu mất niềm vui chơi tuyết."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening · H41002-27)",
+      "timeLabel": "09:39",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "真抱歉，本来我该去火车站接你的。",
+          "p": "Zhēn bàoqiàn, běnlái wǒ gāi qù huǒchēzhàn jiē nǐ de.",
+          "vi": "Thật xin lỗi, vốn dĩ anh nên ra ga tàu đón em."
+        },
+        {
+          "speaker": "女",
+          "zh": "没关系，我打个车就回来了，很方便。你那篇材料写完没？",
+          "p": "Méiguānxi, wǒ dǎ gè chē jiù huílái le, hěn fāngbiàn. Nǐ nà piān cáiliào xiěwán méi?",
+          "vi": "Không sao đâu, em bắt taxi là về ngay, rất tiện. Bản tài liệu đó của anh viết xong chưa?"
+        },
+        {
+          "speaker": "男",
+          "zh": "差不多了，我再检查一遍就可以交了。",
+          "p": "Chàbuduō le, wǒ zài jiǎnchá yí biàn jiù kěyǐ jiāo le.",
+          "vi": "Gần xong rồi, anh kiểm tra lại một lượt nữa là có thể nộp."
+        },
+        {
+          "speaker": "女",
+          "zh": "那你快写吧，写完早点儿休息。",
+          "p": "Nà nǐ kuài xiě ba, xiěwán zǎodiǎnr xiūxi.",
+          "vi": "Vậy anh mau viết đi, viết xong nghỉ sớm nhé."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Phân biệt động lượng từ 遍 (toàn bộ quá trình từ đầu đến cuối: 检查一遍, 看过很多遍) và 次 (số lần nói chung).",
+    "Câu hỏi Đọc hiểu 2 (07:48): 中国南北气候区别大不大？→ 区别很大 (Khác biệt rất lớn).",
+    "Câu hỏi Nghe hiểu (10:11): 根据对话，可以知道什么？→ A. 女的刚回来 (Người nữ vừa mới trở về)."
+  ]
+}

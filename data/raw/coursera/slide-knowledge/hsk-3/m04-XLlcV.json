@@ -1,0 +1,63 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Campus Life and Weather",
+  "itemId": "XLlcV",
+  "lessonTitle": "第三课 你怎么知道得这么多！(Lesson 3 How could you know that much!)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/XLlcV/ni-zen-yao-zhi-dao-de-zhe-yao-duo-ni-zenme-zhidao-de-zheme-duo",
+  "durationSec": 471,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "回答", "p": "huídá", "mEn": "to answer; answer", "mVi": "trả lời" },
+    { "w": "关于", "p": "guānyú", "mEn": "about; with respect to", "mVi": "về, liên quan đến" },
+    { "w": "黄河", "p": "Huáng Hé", "mEn": "The Yellow River", "mVi": "Hoàng Hà (con sông lớn ở Trung Quốc)" },
+    { "w": "历史", "p": "lìshǐ", "mEn": "history", "mVi": "lịch sử" },
+    { "w": "聪明", "p": "cōngming", "mEn": "smart; clever", "mVi": "thông minh" },
+    { "w": "文化", "p": "wénhuà", "mEn": "culture", "mVi": "văn hóa" },
+    { "w": "讲", "p": "jiǎng", "mEn": "to tell; to speak; to explain", "mVi": "kể, giảng giải" },
+    { "w": "故事", "p": "gùshi", "mEn": "story", "mVi": "câu chuyện" },
+    { "w": "一直", "p": "yìzhí", "mEn": "all the time; always", "mVi": "luôn luôn, suốt" },
+    { "w": "夏", "p": "xià", "mEn": "summer (夏天 xiàtiān)", "mVi": "mùa hè" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Giới từ chỉ đề tài/phạm vi「关于 + N./NP」(về... / liên quan đến...)",
+      "structure": "关于 (guānyú) + N./NP，Clause  |  关于 + N./NP + 的 + N.",
+      "useVi": "Dẫn ra chủ đề hoặc phạm vi liên quan: đặt đầu câu làm trạng ngữ (关于黄河的历史，...) hoặc kết hợp「的」làm định ngữ cho danh từ (一本关于中国文化的书).",
+      "examples": [
+        { "zh": "关于黄河的历史，你怎么知道得这么多！", "p": "Guānyú Huáng Hé de lìshǐ, nǐ zěnme zhīdào de zhème duō!", "en": "How could you know this much about the history of the Yellow River!", "vi": "Về lịch sử sông Hoàng Hà, sao bạn biết nhiều thế!" },
+        { "zh": "我最近看了一本关于中国文化的书。", "p": "Wǒ zuìjìn kàn le yì běn guānyú Zhōngguó wénhuà de shū.", "en": "I recently read a book about Chinese culture.", "vi": "Gần đây tôi vừa đọc một cuốn sách về văn hóa Trung Quốc." }
+      ],
+      "timeLabel": "04:36"
+    },
+    {
+      "t": "Phó từ chỉ sự liên tục về thời gian「一直 + VP」(luôn luôn / vẫn cứ...)",
+      "structure": "Subj. + 一直 (yìzhí) + VP (trạng thái/hành động kéo dài)  vs.  一直 + 走 (đi thẳng)",
+      "useVi": "Nhấn mạnh tính liên tục không đổi của hành động hoặc trạng thái trong suốt một khoảng thời gian (我一直发烧 = tôi sốt suốt), mở rộng từ nghĩa không gian \"đi thẳng\" (一直向前走500米) ở bài 3.5.",
+      "examples": [
+        { "zh": "我一直对中国很感兴趣。", "p": "Wǒ yìzhí duì Zhōngguó hěn gǎnxìngqù.", "en": "I have always been very interested in China.", "vi": "Tôi luôn luôn rất hứng thú với Trung Quốc." },
+        { "zh": "我一直发烧。", "p": "Wǒ yìzhí fāshāo.", "en": "I keep having a fever.", "vi": "Tôi cứ bị sốt mãi." }
+      ],
+      "timeLabel": "04:51"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Lịch sử sông Hoàng Hà",
+      "timeLabel": "02:43",
+      "lines": [
+        { "speaker": "A", "zh": "你都回答对了！关于黄河的历史，你怎么知道得这么多！", "p": "Nǐ dōu huídá duì le! Guānyú Huáng Hé de lìshǐ, nǐ zěnme zhīdào de zhème duō!", "en": "You answered them all right! How do you know so much about the history of the Yellow River!", "vi": "Bạn đều trả lời đúng hết rồi! Về lịch sử sông Hoàng Hà, sao bạn biết nhiều thế!" },
+        { "speaker": "B", "zh": "我很聪明吧！昨天的文化课上，老师给我们讲了很多和黄河有关系的小故事。", "p": "Wǒ hěn cōngming ba! Zuótiān de wénhuà kè shang, lǎoshī gěi wǒmen jiǎng le hěn duō hé Huáng Hé yǒu guānxi de xiǎo gùshi.", "en": "Pretty smart, right? In yesterday's culture class, the teacher told us many short stories related to the Yellow River.", "vi": "Mình thông minh đúng không! Trong giờ học văn hóa hôm qua, cô giáo kể cho bọn mình rất nhiều câu chuyện nhỏ liên quan đến sông Hoàng Hà." },
+        { "speaker": "A", "zh": "我发现你对黄河很感兴趣？", "p": "Wǒ fāxiàn nǐ duì Huáng Hé hěn gǎnxìngqù?", "en": "I noticed you're very interested in the Yellow River?", "vi": "Mình phát hiện bạn rất hứng thú với sông Hoàng Hà nhỉ?" },
+        { "speaker": "B", "zh": "我一直对那儿很感兴趣。", "p": "Wǒ yìzhí duì nàr hěn gǎnxìngqù.", "en": "I've always been very interested in that place.", "vi": "Mình luôn rất thích nơi đó." },
+        { "speaker": "A", "zh": "你去过那儿吗？", "p": "Nǐ qù guo nàr ma?", "en": "Have you been there?", "vi": "Bạn từng đến đó chưa?" },
+        { "speaker": "B", "zh": "还没有！明年夏天我打算去一次。", "p": "Hái méiyǒu! Míngnián xiàtiān wǒ dǎsuàn qù yí cì.", "en": "Not yet! Next summer I plan to go once.", "vi": "Vẫn chưa! Mùa hè sang năm mình định đi một chuyến." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「回答」(trả lời): 你能回答这个问题吗？/ 这些问题你都回答对了！; 「聪明」(thông minh): 她很聪明！/ 他是一个聪明的孩子。",
+    "Exercise (06:27): 1. 你在看什么书？→ b. 关于中国文化的 | 2. 你打算什么时候去中国旅游？→ a. 明年夏天 | 3. 这些问题他都回答对了！→ 是啊，他很(a. 聪明)。"
+  ]
+}

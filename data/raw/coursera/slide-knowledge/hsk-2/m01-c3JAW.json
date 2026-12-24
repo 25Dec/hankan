@@ -1,0 +1,80 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Talk about your daily life 1",
+  "itemId": "c3JAW",
+  "lessonTitle": "Lesson 2 我很忙 Wǒ Hěn Mánɡ",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/c3JAW/di-2ke",
+  "durationSec": 472,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "忙", "p": "máng", "mEn": "busy", "mVi": "bận, bận rộn" },
+    { "w": "每", "p": "měi", "mEn": "every; each", "mVi": "mỗi, hàng" },
+    { "w": "过", "p": "guo", "mEn": "aspect particle (past experience / completion)", "mVi": "đã từng, qua (trợ từ động thái)" },
+    { "w": "真", "p": "zhēn", "mEn": "really", "mVi": "thật là, quả thật" },
+    { "w": "早上", "p": "zǎoshang", "mEn": "morning", "mVi": "buổi sáng sớm" },
+    { "w": "起床", "p": "qǐchuáng", "mEn": "to get up", "mVi": "thức dậy, rời giường" },
+    { "w": "早饭", "p": "zǎofàn", "mEn": "breakfast", "mVi": "bữa sáng" },
+    { "w": "到", "p": "dào", "mEn": "to arrive", "mVi": "đến, tới" },
+    { "w": "课", "p": "kè", "mEn": "class; lesson", "mVi": "tiết học, bài học" },
+    { "w": "最", "p": "zuì", "mEn": "the most", "mVi": "nhất (so sánh hơn nhất)" },
+    { "w": "累", "p": "lèi", "mEn": "tired", "mVi": "mệt, mệt mỏi" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Trợ từ động thái「过」(guo): V + 过 (trải nghiệm / hoàn thành)",
+      "structure": "Subj. + (没) + Verb + 过 (guo) + Obj.",
+      "useVi": "Trợ từ「过」đặt ngay sau động từ để biểu thị hành động đã từng xảy ra trong quá khứ (hoặc đã làm xong trước hành động khác); phủ định dùng「没 + V + 过」.",
+      "examples": [
+        { "zh": "我看过这本书。", "p": "Wǒ kànguo zhè běn shū.", "en": "I have read this book before.", "vi": "Tôi đã từng đọc cuốn sách này rồi." },
+        { "zh": "我吃过早饭去学校。", "p": "Wǒ chīguo zǎofàn qù xuéxiào.", "en": "I go to school after having breakfast.", "vi": "Tôi ăn sáng xong rồi đi đến trường." },
+        { "zh": "他没去过北京。", "p": "Tā méi qùguo Běijīng.", "en": "He has never been to Beijing.", "vi": "Anh ấy chưa từng đi Bắc Kinh." }
+      ],
+      "timeLabel": "04:52"
+    },
+    {
+      "t": "Phó từ cảm thán「真」(zhēn): 真 + Tính từ!",
+      "structure": "Subj. + 真 (zhēn) + Adj.!",
+      "useVi": "Dùng phó từ「真」(thật là) trước tính từ để nhấn mạnh mức độ và bày tỏ cảm xúc rõ rệt.",
+      "examples": [
+        { "zh": "天气真好！", "p": "Tiānqì zhēn hǎo!", "en": "The weather is really nice!", "vi": "Thời tiết thật đẹp!" },
+        { "zh": "今天真冷！", "p": "Jīntiān zhēn lěng!", "en": "Today is really cold!", "vi": "Hôm nay thật lạnh!" },
+        { "zh": "今天我真累！", "p": "Jīntiān wǒ zhēn lèi!", "en": "I am really tired today!", "vi": "Hôm nay tôi thật mệt!" }
+      ],
+      "timeLabel": "05:08"
+    },
+    {
+      "t": "Phó từ so sánh hơn nhất「最」(zuì — nhất)",
+      "structure": "Subj. + 最 (zuì) + Adj. / Mental Verb",
+      "useVi": "Đặt「最」trước tính từ hoặc động từ tâm lý (như 喜欢) để biểu thị mức độ cao nhất trong so sánh.",
+      "examples": [
+        { "zh": "今天我最累！", "p": "Jīntiān wǒ zuì lèi!", "en": "Today I am the most tired!", "vi": "Hôm nay tôi mệt nhất!" },
+        { "zh": "他的汉语最好。", "p": "Tā de Hànyǔ zuì hǎo.", "en": "His Chinese is the best.", "vi": "Tiếng Hán của anh ấy giỏi nhất." },
+        { "zh": "爸爸最喜欢喝茶。", "p": "Bàba zuì xǐhuan hē chá.", "en": "Dad likes drinking tea the most.", "vi": "Bố thích uống trà nhất." }
+      ],
+      "timeLabel": "05:23"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Sinh viên bận rộn",
+      "timeLabel": "01:08",
+      "lines": [
+        { "speaker": "Student", "zh": "我是学生，我很忙。我每天吃过早饭去学校。今天我有很多课，真累！", "p": "Wǒ shì xuéshēng, wǒ hěn máng. Wǒ měitiān chīguo zǎofàn qù xuéxiào. Jīntiān wǒ yǒu hěn duō kè, zhēn lèi!", "en": "I am a student, I am very busy. Every day I go to school after breakfast. Today I have many classes, so tired!", "vi": "Tôi là sinh viên, tôi rất bận. Mỗi ngày tôi ăn sáng xong thì đi đến trường. Hôm nay tôi có rất nhiều tiết học, mệt thật!" }
+      ]
+    },
+    {
+      "title": "Text (二) — Lịch trình của giáo viên",
+      "timeLabel": "01:24",
+      "lines": [
+        { "speaker": "Teacher", "zh": "我是老师，我很忙。我每天早上六点起床，七点吃早饭，八点到学校。今天我有很多课，今天我最累！", "p": "Wǒ shì lǎoshī, wǒ hěn máng. Wǒ měitiān zǎoshang liùdiǎn qǐchuáng, qīdiǎn chī zǎofàn, bādiǎn dào xuéxiào. Jīntiān wǒ yǒu hěn duō kè, jīntiān wǒ zuì lèi!", "en": "I am a teacher, I am very busy. Every morning I get up at 6, eat breakfast at 7, and arrive at school at 8. Today I have many classes, today I am the most tired!", "vi": "Tôi là giáo viên, tôi rất bận. Mỗi sáng tôi 6 giờ thức dậy, 7 giờ ăn sáng, 8 giờ đến trường. Hôm nay tôi có rất nhiều tiết, hôm nay tôi mệt nhất!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cụm từ với「每」(02:28): 每天 (mỗi ngày), 每年 (mỗi năm), 每个月 (mỗi tháng), 每个星期 (mỗi tuần), 每个人 (mỗi người), 每个同学 (mỗi bạn học) — lưu ý: 天/年 không cần lượng từ「个」.",
+    "Cụm từ với「到」(03:32): 到学校 (đến trường), 到医院 (đến bệnh viện), 到家 (về đến nhà), 到北京 (đến Bắc Kinh).",
+    "Exercise 2 — Câu hỏi luyện nói (06:59): 1. 你几点起床？ | 2. 你几点吃早饭？ | 3. 你今天忙不忙？ | 4. 你现在累不累？ | 5. 你来过中国吗？"
+  ]
+}

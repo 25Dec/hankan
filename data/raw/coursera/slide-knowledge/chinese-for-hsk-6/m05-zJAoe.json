@@ -1,0 +1,63 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 5,
+  "moduleTitle": "汉语知识与技能  五 听力理解篇（二）",
+  "itemId": "zJAoe",
+  "lessonTitle": "第24课 谈经济 (Nghe hiểu Q44–47: Mua chung trực tuyến '团购' & Tâm lý đám đông 从众心态)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/zJAoe/tan-jing-ji",
+  "durationSec": 736,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "团购", "p": "tuángòu", "mEn": "v./n. group purchasing; group buying", "mVi": "mua chung theo nhóm" },
+    { "w": "消费者", "p": "xiāofèizhě", "mEn": "n. consumer", "mVi": "người tiêu dùng" },
+    { "w": "联合", "p": "liánhé", "mEn": "v. to unite; to join forces", "mVi": "liên kết, hợp sức" },
+    { "w": "增强", "p": "zēngqiáng", "mEn": "v. to enhance; to strengthen", "mVi": "tăng cường (增强谈判能力)" },
+    { "w": "商家", "p": "shāngjiā", "mEn": "n. merchant; vendor; business", "mVi": "nhà bán hàng, thương gia" },
+    { "w": "谈判", "p": "tánpàn", "mEn": "v./n. to negotiate; negotiation", "mVi": "đàm phán, thương lượng" },
+    { "w": "求得", "p": "qiúdé", "mEn": "v. to obtain; to seek and acquire", "mVi": "đạt được, tìm được (以求得最优价格)" },
+    { "w": "吃香", "p": "chīxiāng", "mEn": "adj. popular; sought-after; in favor", "mVi": "được ưa chuộng, đắt giá" },
+    { "w": "装潢", "p": "zhuānghuáng", "mEn": "n./v. interior decoration; to decorate", "mVi": "trang trí nội thất" },
+    { "w": "限于", "p": "xiànyú", "mEn": "v. to be limited to; confined to", "mVi": "giới hạn trong phạm vi" },
+    { "w": "素不相识", "p": "sù bù xiāngshí", "mEn": "idiom. total strangers; never met before", "mVi": "chưa từng quen biết nhau" },
+    { "w": "心得", "p": "xīndé", "mEn": "n. insights/experience gained from study or practice", "mVi": "kinh nghiệm đúc kết, tâm đắc" },
+    { "w": "促使", "p": "cùshǐ", "mEn": "v. to urge; to prompt; to impel", "mVi": "thúc đẩy, thôi thúc" },
+    { "w": "折扣", "p": "zhékòu", "mEn": "n. discount (团购折扣)", "mVi": "chiết khấu, giảm giá" },
+    { "w": "期望值", "p": "qīwàngzhí", "mEn": "n. expectation value", "mVi": "mức kỳ vọng" },
+    { "w": "薄利多销", "p": "bólì duōxiāo", "mEn": "idiom. small profits but quick turnover", "mVi": "lãi mỏng bán nhiều" },
+    { "w": "量大价优", "p": "liàngdà jiàyōu", "mEn": "phr. larger volume, better price", "mVi": "mua số lượng lớn giá ưu đãi" },
+    { "w": "低于", "p": "dīyú", "mEn": "v. to be lower than; below (formal)", "mVi": "thấp hơn, dưới mức (văn viết)" },
+    { "w": "零售", "p": "língshòu", "mEn": "v./n. to retail; retail sale", "mVi": "bán lẻ (零售价)" },
+    { "w": "从众", "p": "cóngzhòng", "mEn": "v./n. conformity; herd mentality (从众心理)", "mVi": "tâm lý đám đông, theo số đông" },
+    { "w": "主流", "p": "zhǔliú", "mEn": "n. mainstream (主流消费模式)", "mVi": "chủ lưu, dòng chính" },
+    { "w": "爆发力", "p": "bàofālì", "mEn": "n. explosive force; sudden surge of power", "mVi": "sức bùng nổ" },
+    { "w": "孤军奋战", "p": "gūjūn fènzhàn", "mEn": "idiom. fight a lone battle; go it alone", "mVi": "đơn thương độc mã chiến đấu" },
+    { "w": "日益壮大", "p": "rìyì zhuàngdà", "mEn": "phr. grow stronger day by day", "mVi": "ngày càng lớn mạnh" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc bài Kinh tế – Thương mại điện tử HSK 6: 以求得… · 低于… · 虽然还不是…但已经逐渐显露…",
+      "structure": "V1，以 + V2 (nhằm đạt mục đích: 以求得最优价格 / 以确定决定是否正确) | 低于 + mốc so sánh (低于零售价格) | 虽然还不是主流，但爆发力已经逐渐显露 + 日益壮大",
+      "useVi": "Bài nghe thương mại điện tử trình bày theo cấu trúc 4 tầng rõ rệt: định nghĩa ('团购就是…以求得最优价格'), thay đổi đặc trưng ('早年限于同一单位 → 如今多是素不相识的陌生人' → Q44-D), phân tích động cơ ('首先折扣期望值 → Q45-C 价格优惠; 其次从众心态 → Q46-A 从众'), và đánh giá triển vọng ('日益壮大' → Q47-B 有发展潜力).",
+      "timeLabel": "10:54",
+      "examples": [
+        {
+          "zh": "根据薄利多销、量大价优的原理，商家可以给出低于零售价格的团购折扣……其次，这里面包含着一种从众心态。",
+          "p": "Gēnjù bólì duōxiāo, liàngdà jiàyōu de yuánlǐ, shāngjiā kěyǐ gěichū dīyú língshòu jiàgé de tuángòu zhékòu...",
+          "en": "Based on small-margin high-volume pricing, merchants offer below-retail discounts, combined with herd mentality.",
+          "vi": "Theo nguyên lý lãi mỏng bán nhiều, mua nhiều giá tốt, người bán chiết khấu thấp hơn giá bán lẻ (Q45-C), kèm tâm lý theo số đông (Q46-A)."
+        },
+        {
+          "zh": "团购作为一种新型的电子商务模式，虽然还不是主流的消费模式，但它所具有的爆发力已经逐渐显露了出来……这支队伍正在日益壮大。→ Q47: B 有发展潜力",
+          "p": "Suīrán hái bùshì zhǔliú de xiāofèi móshì, dàn tā suǒ jùyǒu de bàofālì yǐjīng zhújiàn xiǎnlùle chūlái... rìyì zhuàngdà.",
+          "en": "Though not yet mainstream, group buying's explosive potential is emerging and growing daily → Q47-B.",
+          "vi": "Tuy chưa phải dòng chính nhưng sức bùng nổ đã lộ rõ và đội ngũ ngày càng lớn mạnh → Q47 chọn B 有发展潜力."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Chủ đề mở rộng Kinh tế HSK 6 (slide 11:41): ① 超市商品如何摆放 · ② 市场营销最高境界 · ③ 知识经济时代特点 · ④ 女性购物欲望来源 · ⑤ 妥协在成功中的作用 · ⑥ 买卖故事."
+  ]
+}

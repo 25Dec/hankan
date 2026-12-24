@@ -1,0 +1,148 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 3,
+  "moduleTitle": "第3周 性格与情感 (WEEK 3 PERSONALITY AND EMOTION)",
+  "itemId": "gtyMB",
+  "lessonTitle": "第2课 性格没有好坏 (Lesson 2 Personality don’t have the differences from good to bad)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/gtyMB/xing-ge-mei-you-hao-pi-xingge-meiyou-haohuai",
+  "durationSec": 558,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "性格", "p": "xìnggé", "mEn": "n. personality", "mVi": "tính cách" },
+    { "w": "改变", "p": "gǎibiàn", "mEn": "v. to change", "mVi": "thay đổi" },
+    { "w": "关键", "p": "guānjiàn", "mEn": "n. key; crucial point", "mVi": "then chốt, mấu chốt" },
+    { "w": "特点", "p": "tèdiǎn", "mEn": "n. characteristic; trait", "mVi": "đặc điểm" },
+    { "w": "周围", "p": "zhōuwéi", "mEn": "n. around; surroundings", "mVi": "xung quanh" },
+    { "w": "失败", "p": "shībài", "mEn": "v. fail", "mVi": "thất bại" },
+    { "w": "成功", "p": "chénggōng", "mEn": "v. succeed", "mVi": "thành công" },
+    { "w": "通过", "p": "tōngguò", "mEn": "prep./v. through; pass", "mVi": "thông qua; vượt qua" },
+    { "w": "优点", "p": "yōudiǎn", "mEn": "n. advantage; merit", "mVi": "ưu điểm" },
+    { "w": "缺点", "p": "quēdiǎn", "mEn": "n. shortcoming; weakness", "mVi": "khuyết điểm" },
+    { "w": "刚", "p": "gāng", "mEn": "adv. just", "mVi": "vừa mới" },
+    { "w": "到处", "p": "dàochù", "mEn": "adv. everywhere", "mVi": "khắp nơi" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "关键 (mấu chốt / then chốt)",
+      "structure": "关键 + 的 + N | 关键(是) + V/Mệnh đề",
+      "useVi": "Danh từ/tính từ chỉ điểm quan trọng nhất quyết định kết quả ('mấu chốt là…', 'lúc then chốt').",
+      "timeLabel": "01:07",
+      "examples": [
+        {
+          "zh": "关键的时候 / 关键的技术",
+          "p": "guānjiàn de shíhou / guānjiàn de jìshù",
+          "en": "key time / key techniques",
+          "vi": "lúc then chốt / công nghệ then chốt"
+        },
+        {
+          "zh": "其实性格没有完全好或者坏的区别，关键是要根据自己的性格特点来选择适合自己做的事。",
+          "p": "Qíshí xìnggé méiyǒu wánquán hǎo huòzhě huài de qūbié, guānjiàn shì yào gēnjù zìjǐ de xìnggé tèdiǎn lái xuǎnzé shìhé zìjǐ zuò de shì.",
+          "en": "In fact, no personality is completely good or completely bad. The key is to choose suitable work in accordance with one's personality.",
+          "vi": "Thực ra tính cách không có sự phân biệt hoàn toàn tốt hay xấu, mấu chốt là cần dựa vào đặc điểm tính cách của bản thân để chọn việc phù hợp."
+        }
+      ]
+    },
+    {
+      "t": "通过 (vượt qua / thông qua phương thức...)",
+      "structure": "S + 通过 + 考试/面试 | 通过 + Cách thức/Quá trình + V",
+      "useVi": "Làm động từ nghĩa là 'đạt/vượt qua' (kỳ thi, phỏng vấn); làm giới từ chỉ phương tiện hoặc con đường đạt kết quả ('thông qua…').",
+      "timeLabel": "04:04",
+      "examples": [
+        {
+          "zh": "他通过了最后的面试。",
+          "p": "Tā tōngguòle zuìhòu de miànshì.",
+          "en": "He has passed the final interview.",
+          "vi": "Anh ấy đã vượt qua vòng phỏng vấn cuối cùng."
+        },
+        {
+          "zh": "但是从另一方面（来）看，通过比较又可以发现自己的优点、缺点。",
+          "p": "Dànshì cóng lìng yì fāngmiàn (lái) kàn, tōngguò bǐjiào yòu kěyǐ fāxiàn zìjǐ de yōudiǎn, quēdiǎn.",
+          "en": "But on the other hand, through comparison people can find their own advantages and disadvantages.",
+          "vi": "Nhưng nhìn từ mặt khác, thông qua so sánh lại có thể phát hiện ra ưu điểm và khuyết điểm của bản thân."
+        }
+      ]
+    },
+    {
+      "t": "到处 (khắp nơi) & Khẩu ngữ 黄皮儿的",
+      "structure": "(不用) + 到处 + V",
+      "useVi": "Phó từ chỉ phạm vi rộng khắp ('khắp nơi, đi đâu cũng…'). Cụm 黄皮儿的 dùng để mô tả nhanh 'loại bìa màu vàng'.",
+      "timeLabel": "07:32",
+      "examples": [
+        {
+          "zh": "体育杂志，黄皮儿的。",
+          "p": "Tǐyù zázhì, huángpír de.",
+          "en": "The sports magazine, with a yellow cover.",
+          "vi": "Tạp chí thể thao, cuốn bìa màu vàng ấy."
+        },
+        {
+          "zh": "不用到处找了。",
+          "p": "Búyòng dàochù zhǎo le.",
+          "en": "No need to look for it everywhere.",
+          "vi": "Không cần tìm khắp nơi nữa đâu."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41004-76)",
+      "timeLabel": "01:55",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "有些人对自己的性格总是不很满意，想要改变它。其实性格没有完全好或者坏的区别，关键是要根据自己的性格特点来选择适合自己做的事。",
+          "p": "Yǒuxiē rén duì zìjǐ de xìnggé zǒngshì bù hěn mǎnyì, xiǎng yào gǎibiàn tā. Qíshí xìnggé méiyǒu wánquán hǎo huòzhě huài de qūbié, guānjiàn shì yào gēnjù zìjǐ de xìnggé tèdiǎn lái xuǎnzé shìhé zìjǐ zuò de shì.",
+          "vi": "Một số người luôn không mấy hài lòng với tính cách của mình và muốn thay đổi nó. Thực ra tính cách không có sự phân biệt hoàn toàn tốt hay xấu, mấu chốt là dựa vào đặc điểm tính cách của mình để chọn việc phù hợp."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41004-69)",
+      "timeLabel": "04:36",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "很多人害怕与周围的人比较，比较不但让失败的人更难受，而且让那些成功的人感到有压力，因为肯定还有比他们更成功的人。但是从另一方面来看，通过比较又可以发现自己的优点、缺点，使自己取得更大的成绩。",
+          "p": "Hěn duō rén hàipà yǔ zhōuwéi de rén bǐjiào, bǐjiào búdàn ràng shībài de rén gèng nánshòu, érqiě ràng nàxiē chénggōng de rén gǎndào yǒu yālì, yīnwèi kěndìng hái yǒu bǐ tāmen gèng chénggōng de rén. Dànshì cóng lìng yì fāngmiàn lái kàn, tōngguò bǐjiào yòu kěyǐ fāxiàn zìjǐ de yōudiǎn, quēdiǎn, shǐ zìjǐ qǔdé gèng dà de chéngjì.",
+          "vi": "Nhiều người sợ so sánh với người xung quanh, so sánh không những khiến người thất bại khó chịu hơn mà còn khiến người thành công cảm thấy áp lực, vì chắc chắn vẫn có người thành công hơn họ. Nhưng nhìn từ mặt khác, thông qua so sánh lại có thể phát hiện ưu khuyết điểm của bản thân để đạt thành tích lớn hơn."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening · H41001-29)",
+      "timeLabel": "07:48",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "上午刚借的那本杂志，怎么找不到了？",
+          "p": "Shàngwǔ gāng jiè de nà běn zázhì, zěnme zhǎobudào le?",
+          "vi": "Cuốn tạp chí sáng nay vừa mới mượn sao tìm không thấy nữa?"
+        },
+        {
+          "speaker": "女",
+          "zh": "哪本杂志？",
+          "p": "Nǎ běn zázhì?",
+          "vi": "Cuốn tạp chí nào?"
+        },
+        {
+          "speaker": "男",
+          "zh": "体育杂志，黄皮儿的，我就放在桌子上。",
+          "p": "Tǐyù zázhì, huángpír de, wǒ jiù fàng zài zhuōzi shang.",
+          "vi": "Tạp chí thể thao, cuốn bìa vàng ấy, anh để ngay trên bàn mà."
+        },
+        {
+          "speaker": "女",
+          "zh": "不用到处找了，我刚看了一下，在沙发上呢。",
+          "p": "Búyòng dàochù zhǎo le, wǒ gāng kànle yíxià, zài shāfā shang ne.",
+          "vi": "Không cần tìm khắp nơi nữa đâu, em vừa xem một chút, đang ở trên ghế sofa kia kìa."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (02:59): 关于性格，下列哪个正确？→ B. 各有特点 (Mỗi tính cách đều có đặc điểm riêng).",
+    "Câu hỏi Đọc hiểu 2 (06:12): 比较的好处是可以：→ D. 更了解自己 (Hiểu rõ bản thân hơn).",
+    "Câu hỏi Nghe hiểu (08:20): 男的在找什么？→ A. 杂志 (Tạp chí)."
+  ]
+}

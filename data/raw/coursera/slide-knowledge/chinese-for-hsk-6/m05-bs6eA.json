@@ -1,0 +1,68 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 5,
+  "moduleTitle": "汉语知识与技能  五 听力理解篇（二）",
+  "itemId": "bs6eA",
+  "lessonTitle": "第21课 人生 (Nghe phỏng vấn Q21–25: Nhà văn nghiệp dư & Quan điểm sáng tác)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/bs6eA/ren-sheng",
+  "durationSec": 887,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "创作", "p": "chuàngzuò", "mEn": "v./n. to create; to write (literary/art works)", "mVi": "sáng tác (văn học, âm nhạc)" },
+    { "w": "应酬", "p": "yìngchou", "mEn": "v./n. to socialize; social engagements", "mVi": "xã giao, tiếp khách" },
+    { "w": "状态", "p": "zhuàngtài", "mEn": "n. state (of mind); condition", "mVi": "trạng thái (进入写作状态)" },
+    { "w": "阀门", "p": "fámén", "mEn": "n. valve", "mVi": "cái van (đóng/mở van)" },
+    { "w": "拧", "p": "nǐng", "mEn": "v. to screw; to twist; to turn (a knob/valve)", "mVi": "vặn (拧开开关/阀门)" },
+    { "w": "尘嚣", "p": "chénxiāo", "mEn": "n. hustle and bustle; worldly uproar", "mVi": "sự ồn ào náo nhiệt chốn phàm trần" },
+    { "w": "灵感", "p": "línggǎn", "mEn": "n. inspiration", "mVi": "cảm hứng sáng tạo" },
+    { "w": "奔涌", "p": "bēnyǒng", "mEn": "v. to surge forward; to gush out in waves", "mVi": "tuôn trào cuồn cuộn (灵感奔涌出来)" },
+    { "w": "宽容", "p": "kuānróng", "mEn": "adj./v. tolerant; forgiving; magnanimous", "mVi": "khoan dung, bao dung" },
+    { "w": "定位", "p": "dìngwèi", "mEn": "n./v. positioning; to orient/position", "mVi": "định vị" },
+    { "w": "谋求", "p": "móuqiú", "mEn": "v. to seek; to strive for (status/position)", "mVi": "mưu cầu, tìm kiếm (谋求地位)" },
+    { "w": "充实", "p": "chōngshí", "mEn": "v./adj. to enrich; substantial; fulfilling", "mVi": "làm phong phú thêm (充实生活)" },
+    { "w": "悲剧", "p": "bēijù", "mEn": "n. tragedy; sad event", "mVi": "bi kịch (时代的悲剧)" },
+    { "w": "干枯", "p": "gānkū", "mEn": "adj. dried up; withered; exhausted", "mVi": "cạn kiệt, khô cằn (创作源泉干枯)" },
+    { "w": "进化", "p": "jìnhuà", "mEn": "v./n. to evolve; evolution", "mVi": "tiến hóa (时代的进化)" },
+    { "w": "媒介", "p": "méijiè", "mEn": "n. medium; media (大众媒介)", "mVi": "phương tiện truyền thông, môi giới" },
+    { "w": "传输", "p": "chuánshū", "mEn": "v./n. to transmit; transmission", "mVi": "truyền tải" },
+    { "w": "依赖", "p": "yīlài", "mEn": "v. to rely on; to depend on", "mVi": "ỷ lại, phụ thuộc" },
+    { "w": "留心", "p": "liúxīn", "mEn": "v. to keep one's eyes open; to pay careful attention", "mVi": "lưu tâm, để ý quan sát" },
+    { "w": "绝大多数", "p": "juédàduōshù", "mEn": "n. overwhelming majority", "mVi": "đại đa số" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Nghe Phỏng vấn dài (HSK 6 Nghe P2 Q21–25): Chuyển chủ đề bằng '至于说…' & Cách bắt ý theo từng lượt hỏi–đáp",
+      "structure": "一问…，我说只有一个目的，就是… | 你可以说是A，也可以说是B | 至于说 + chủ đề mới，我觉得可能和…有关",
+      "useVi": "Bài nghe phỏng vấn 5 câu (Q21–25) đi đúng theo trình tự từng cặp hỏi–đáp: mỗi câu hỏi của phóng viên thường tương ứng 1 câu thi (Q21 thời gian ngủ → A 4到5个; Q22 mục đích viết → A 充实生活; Q23 vì sao ít tiểu thuyết hay → D 受到其他媒介的冲击; Q24 chủ đề chính → B 文学创作; Q25 yếu tố quan trọng khi sáng tác → D 对社会的认识与判断). Chú ý cụm '至于说…' đánh dấu chuyển sang ý câu hỏi kế tiếp.",
+      "timeLabel": "12:30",
+      "examples": [
+        {
+          "zh": "现在好的小说少，你可以说是时代的悲剧，也可以说是时代的进化，因为有其他的媒介代替了小说的传输功能。→ Q23: D 受到其他媒介的冲击",
+          "p": "Nǐ kěyǐ shuō shì shídài de bēijù, yě kěyǐ shuō shì shídài de jìnhuà...",
+          "en": "Fewer great novels today can be called either tragedy or evolution, as other media replaced novels' transmission role → Q23-D.",
+          "vi": "Tiểu thuyết hay ít đi vừa có thể gọi là bi kịch vừa là tiến hóa thời đại do các phương tiện mới thay thế → Q23 chọn D."
+        },
+        {
+          "zh": "至于说创作源泉的干枯，我觉得可能和作家的类型有关。有的作家对自己体验生活的依赖太重，对整个社会的深刻认识和判断不足。→ Q25: D 对社会的认识与判断",
+          "p": "Zhìyú shuō chuàngzuò yuánquán de gānkū... duì zhěnggè shèhuì de shēnkè rènshi hé pànduàn bùzú.",
+          "en": "As for running dry creatively, over-relying on personal experience without deep insight into society causes burnout → Q25-D.",
+          "vi": "Còn về cạn kiệt nguồn sáng tác là do thiếu nhận thức và phán đoán sâu sắc về toàn xã hội → Q25 chọn D."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听采访：业余作家的文学创作 (Q21–25)",
+      "lines": [
+        { "speaker": "女", "zh": "您一向说您是一个业余作家，您是怎样抽出时间来创作的呢？晚上休息不了多长时间吧？", "p": "Nín yīxiàng shuō nín shì yī gè yèyú zuòjiā, nín shì zěnyàng chōuchū shíjiān lái chuàngzuò de ne?", "vi": "Ông luôn nhận là nhà văn nghiệp dư, ông thu xếp thời gian sáng tác thế nào? Tối chắc ngủ không được nhiều?" },
+        { "speaker": "男", "zh": "晚上10点以后，早上8点以前都是我的创作时间。我大概一天睡四到五个小时。从现实的尘嚣当中进入安静的状态，这时脑子里就常有灵感奔涌出来。", "p": "Wǒ dàgài yītiān shuì sì dào wǔ gè xiǎoshí... cóng chénxiāo dāngzhōng jìnrù ānjìng de zhuàngtài, línggǎn bēnyǒng chūlái.", "vi": "Tôi ngủ khoảng 4–5 tiếng mỗi ngày; tách khỏi ồn ào đời thường vào trạng thái tĩnh lặng thì cảm hứng tuôn trào." },
+        { "speaker": "男", "zh": "我不在文学界谋求任何地位……为什么这么忙还写小说？我说只有一个目的，就是充实生活。", "p": "Wǒ bù zài wénxuéjiè móuqiú rènhé dìwèi... zhǐyǒu yī gè mùdì, jiùshì chōngshí shēnghuó.", "vi": "Tôi không mưu cầu địa vị trong văn đàn — viết tiểu thuyết chỉ có một mục đích duy nhất là làm phong phú cuộc sống." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Chủ đề mở rộng Nhân sinh HSK 6 (slide 13:13): ① 谈人生感悟（登山者的感悟） · ② 从小事中领会人生道理（英若诚吃饭、老师领学生过果园、老马认路、李将军射箭） · ③ 寓言故事（农夫和大珍珠、兔子钓鱼） · ④ 对友谊/成功/名誉/追求完美的看法 · ⑤ 成语俗话含义（金无足赤，人无完人）."
+  ]
+}

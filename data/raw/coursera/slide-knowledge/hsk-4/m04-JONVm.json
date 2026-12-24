@@ -1,0 +1,171 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 4,
+  "moduleTitle": "第四周 健康与娱乐 (WEEK 4 HEALTH AND ENTERTAINMENT)",
+  "itemId": "JONVm",
+  "lessonTitle": "第二课  医生的建议 (Lesson 2 The doctor's advice) ",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/JONVm/yi-sheng-de-jian-yi-yisheng-de-jianyi",
+  "durationSec": 593,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "来自", "p": "láizì", "mEn": "v. come from", "mVi": "đến từ" },
+    { "w": "建议", "p": "jiànyì", "mEn": "v./n. suggest; suggestion", "mVi": "kiến nghị, lời khuyên" },
+    { "w": "使用", "p": "shǐyòng", "mEn": "v. use", "mVi": "sử dụng" },
+    { "w": "耐心", "p": "nàixīn", "mEn": "adj. patient", "mVi": "kiên nhẫn" },
+    { "w": "仔细", "p": "zǐxì", "mEn": "adj. careful", "mVi": "cẩn thận, tỉ mỉ" },
+    { "w": "阅读", "p": "yuèdú", "mEn": "v. to read", "mVi": "đọc" },
+    { "w": "同时", "p": "tóngshí", "mEn": "conj. meanwhile; at the same time", "mVi": "đồng thời" },
+    { "w": "最好", "p": "zuìhǎo", "mEn": "adv. had better", "mVi": "tốt nhất là nên" },
+    { "w": "作用", "p": "zuòyòng", "mEn": "n. effect; function", "mVi": "tác dụng" },
+    { "w": "至少", "p": "zhìshǎo", "mEn": "adv. at least", "mVi": "ít nhất" },
+    { "w": "标准", "p": "biāozhǔn", "mEn": "n. standard", "mVi": "tiêu chuẩn" },
+    { "w": "百分之", "p": "bǎifēnzhī", "mEn": "phrase percent (%)", "mVi": "phần trăm (%)" },
+    { "w": "即使", "p": "jíshǐ", "mEn": "conj. even though; even if", "mVi": "cho dù, ngay cả khi" },
+    { "w": "咳嗽", "p": "késou", "mEn": "v. have a cough", "mVi": "ho" },
+    { "w": "打针", "p": "dǎzhēn", "mEn": "v. have an injection", "mVi": "tiêm thuốc" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "最好 (tốt nhất là nên — lời khuyên)",
+      "structure": "S + 最好 + (不/别/只) + V",
+      "useVi": "Phó từ đưa ra lời khuyên hoặc lựa chọn tối ưu trong hoàn cảnh hiện tại ('tốt nhất nên…').",
+      "timeLabel": "01:24",
+      "examples": [
+        {
+          "zh": "生病的时候，你最好只选择一种感冒药。",
+          "p": "Shēngbìng de shíhou, nǐ zuìhǎo zhǐ xuǎnzé yì zhǒng gǎnmàoyào.",
+          "en": "You'd better choose only one cold medication when you catch a cold.",
+          "vi": "Lúc bị ốm, bạn tốt nhất chỉ chọn một loại thuốc cảm."
+        },
+        {
+          "zh": "经理现在很忙，你最好半个小时后再给他打电话。",
+          "p": "Jīnglǐ xiànzài hěn máng, nǐ zuìhǎo bàn ge xiǎoshí hòu zài gěi tā dǎ diànhuà.",
+          "en": "The manager is busy now, you'd better call him half an hour later.",
+          "vi": "Giám đốc hiện đang rất bận, tốt nhất nửa tiếng sau bạn hãy gọi lại cho ông ấy."
+        }
+      ]
+    },
+    {
+      "t": "至少 (ít nhất)",
+      "structure": "S + 至少 + V + Số lượng",
+      "useVi": "Phó từ chỉ giới hạn tối thiểu về số lượng, thời gian hoặc mức độ ('ít nhất').",
+      "timeLabel": "03:48",
+      "examples": [
+        {
+          "zh": "我们晚上至少应该睡七个小时。",
+          "p": "Wǒmen wǎnshang zhìshǎo yīnggāi shuì qī ge xiǎoshí.",
+          "en": "We should sleep at least 7 hours a night.",
+          "vi": "Buổi tối chúng ta ít nhất nên ngủ 7 tiếng."
+        },
+        {
+          "zh": "想要减肥成功，每天至少应该走路两个小时。",
+          "p": "Xiǎng yào jiǎnféi chénggōng, měitiān zhìshǎo yīnggāi zǒulù liǎng ge xiǎoshí.",
+          "en": "You should walk at least 2 hours a day if you want to lose weight successfully.",
+          "vi": "Muốn giảm cân thành công thì mỗi ngày ít nhất nên đi bộ 2 tiếng."
+        }
+      ]
+    },
+    {
+      "t": "即使……，也…… (cho dù… cũng…)",
+      "structure": "即使 + Giả thiết nhượng bộ，S + 也 + Kết quả không đổi",
+      "useVi": "Cặp liên từ nhượng bộ giả định: ngay cả khi điều kiện giả thiết ở vế đầu xảy ra thì kết quả vế sau vẫn giữ nguyên.",
+      "timeLabel": "04:20",
+      "examples": [
+        {
+          "zh": "有的人即使不睡觉也很有精神。",
+          "p": "Yǒude rén jíshǐ bú shuìjiào yě hěn yǒu jīngshen.",
+          "en": "Some people are very energetic even if they don't sleep.",
+          "vi": "Có người cho dù không ngủ cũng rất tỉnh táo."
+        },
+        {
+          "zh": "即使明天下雨，我们也要完成工作。",
+          "p": "Jíshǐ míngtiān xiàyǔ, wǒmen yě yào wánchéng gōngzuò.",
+          "en": "Even if it rains tomorrow, we will finish our work.",
+          "vi": "Cho dù ngày mai trời mưa, chúng tôi vẫn phải hoàn thành công việc."
+        }
+      ]
+    },
+    {
+      "t": "并 + 不 / 没 (nhấn mạnh phủ định / bác bỏ)",
+      "structure": "S + 并 + 不/没(有) + V/Adj",
+      "useVi": "Phó từ 并 đặt trước 不/没 để nhấn mạnh ngữ khí phủ định, bác bỏ suy đoán hoặc quan niệm tưởng như đúng ('hoàn toàn không phải…').",
+      "timeLabel": "06:11",
+      "examples": [
+        {
+          "zh": "这件事情并不容易。",
+          "p": "Zhè jiàn shìqing bìng bù róngyì.",
+          "en": "This matter is not easy at all.",
+          "vi": "Việc này hoàn toàn không dễ dàng."
+        },
+        {
+          "zh": "但是这个标准并不适合每一个人。",
+          "p": "Dànshì zhège biāozhǔn bìng bù shìhé měi yí ge rén.",
+          "en": "However, this standard does not suit everyone.",
+          "vi": "Nhưng tiêu chuẩn này không hề phù hợp với tất cả mọi người."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41001-71)",
+      "timeLabel": "02:11",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "来自医生的建议：在使用感冒药之前，一定要耐心、仔细地阅读说明书。同时最好只选择一种感冒药，否则药物之间可能互相作用，会影响我们的健康。",
+          "p": "Láizì yīshēng de jiànyì: zài shǐyòng gǎnmàoyào zhīqián, yídìng yào nàixīn, zǐxì de yuèdú shuōmíngshū. Tóngshí zuìhǎo zhǐ xuǎnzé yì zhǒng gǎnmàoyào, fǒuzé yàowù zhījiān kěnéng hùxiāng zuòyòng, huì yǐngxiǎng wǒmen de jiànkāng.",
+          "vi": "Lời khuyên từ bác sĩ: Trước khi dùng thuốc cảm nhất định phải kiên nhẫn, đọc kỹ tờ hướng dẫn sử dụng. Đồng thời tốt nhất chỉ chọn một loại thuốc cảm, nếu không các loại thuốc có thể tương tác lẫn nhau, ảnh hưởng tới sức khỏe."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41001-77)",
+      "timeLabel": "05:08",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "大部分人每天晚上至少应该睡七个小时，但是这个标准并不适合每一个人，有百分之四十的人即使只睡五个小时也很有精神。",
+          "p": "Dàbùfen rén měitiān wǎnshang zhìshǎo yīnggāi shuì qī ge xiǎoshí, dànshì zhège biāozhǔn bìng bù shìhé měi yí ge rén, yǒu bǎifēnzhī sìshí de rén jíshǐ zhǐ shuì wǔ ge xiǎoshí yě hěn yǒu jīngshen.",
+          "vi": "Phần lớn mọi người mỗi tối ít nhất nên ngủ 7 tiếng, nhưng tiêu chuẩn này không phù hợp với tất cả mọi người, có 40% người cho dù chỉ ngủ 5 tiếng vẫn rất tỉnh táo."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening)",
+      "timeLabel": "07:48",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "你的咳嗽怎么一直没好？去医院看看吧。",
+          "p": "Nǐ de késou zěnme yìzhí méi hǎo? Qù yīyuàn kànkan ba.",
+          "vi": "Cơn ho của anh sao mãi chưa khỏi thế? Đi bệnh viện khám đi."
+        },
+        {
+          "speaker": "男",
+          "zh": "不去，不是很严重，吃点药就行了。",
+          "p": "Bú qù, búshì hěn yánzhòng, chī diǎn yào jiù xíng le.",
+          "vi": "Không đi đâu, không nghiêm trọng lắm, uống chút thuốc là được rồi."
+        },
+        {
+          "speaker": "女",
+          "zh": "关键是你吃了药也没好呀。",
+          "p": "Guānjiàn shì nǐ chīle yào yě méi hǎo ya.",
+          "vi": "Vấn đề là anh uống thuốc rồi cũng có khỏi đâu."
+        },
+        {
+          "speaker": "男",
+          "zh": "不去。我跟你说，其实我是怕打针。",
+          "p": "Bú qù. Wǒ gēn nǐ shuō, qíshí wǒ shì pà dǎzhēn.",
+          "vi": "Không đi. Nói thật với em, anh sợ tiêm lắm."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (03:15): 医生的建议是什么？→ 使用感冒药之前仔细阅读说明书，同时最好只选一种感冒药.",
+    "Câu hỏi Đọc hiểu 2 (06:27): 每天晚上睡7个小时适合：→ D. 大部分人 (Phần lớn mọi người).",
+    "Câu hỏi Nghe hiểu (08:36): 男的为什么不去医院？→ B. 害怕打针 (Sợ tiêm)."
+  ]
+}

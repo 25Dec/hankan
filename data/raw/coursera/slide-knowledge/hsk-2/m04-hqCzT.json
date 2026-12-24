@@ -1,0 +1,69 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Invitation and Reply",
+  "itemId": "hqCzT",
+  "lessonTitle": "Lesson 15 我们出去玩儿吧 Wǒmen Chūqu Wánr Bɑ",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/hqCzT/di-15ke",
+  "durationSec": 454,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "教室", "p": "jiàoshì", "mEn": "classroom", "mVi": "phòng học, lớp học" },
+    { "w": "题", "p": "tí", "mEn": "question; exercise", "mVi": "đề bài, bài tập, câu hỏi thi" },
+    { "w": "比", "p": "bǐ", "mEn": "than (comparison preposition)", "mVi": "so với, hơn" },
+    { "w": "等", "p": "děng", "mEn": "to wait", "mVi": "đợi, chờ" },
+    { "w": "不错", "p": "bú cuò", "mEn": "nice; pretty good", "mVi": "khá tốt, không tệ" },
+    { "w": "玩儿", "p": "wánr", "mEn": "to play; hang out", "mVi": "chơi, đi chơi" },
+    { "w": "几天", "p": "jǐ tiān", "mEn": "several days", "mVi": "mấy ngày, vài ngày" },
+    { "w": "天", "p": "tiān", "mEn": "day", "mVi": "ngày" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu so sánh hơn với「比」(bǐ): A 比 B + Tính từ",
+      "structure": "A + 比 (bǐ) + B + Adj. (KHÔNG dùng「很」trước tính từ)",
+      "useVi": "Biểu thị A vượt trội hơn B ở tính chất nào đó; lưu ý không đặt「很 / 真 / 非常」trước tính từ trong câu chữ「比」.",
+      "examples": [
+        { "zh": "这件衣服比那件漂亮。", "p": "Zhè jiàn yīfu bǐ nà jiàn piàoliang.", "en": "This piece of clothing is prettier than that one.", "vi": "Chiếc áo này đẹp hơn chiếc kia." },
+        { "zh": "今天的天气比昨天好。", "p": "Jīntiān de tiānqì bǐ zuótiān hǎo.", "en": "Today's weather is better than yesterday's.", "vi": "Thời tiết hôm nay đẹp hơn hôm qua." },
+        { "zh": "今天的题比昨天的多。", "p": "Jīntiān de tí bǐ zuótiān de duō.", "en": "Today's exercises are more numerous than yesterday's.", "vi": "Bài tập hôm nay nhiều hơn hôm qua." }
+      ],
+      "timeLabel": "04:19"
+    },
+    {
+      "t": "Lặp lại lượng từ (Reduplication of Measure Words): AA (天天 / 年年 / 件件 / 个个)",
+      "structure": "Measure Word AA (天天 / 年年 / 件件 / 个个) + (都) + Predicate",
+      "useVi": "Lặp lại lượng từ mang nghĩa \"mỗi một... đều / cái nào cũng...\" (天天 = mỗi ngày, 个个 = quả nào/người nào cũng).",
+      "examples": [
+        { "zh": "我天天八点上班。", "p": "Wǒ tiāntiān bādiǎn shàngbān.", "en": "I go to work at 8 o'clock every single day.", "vi": "Ngày nào tôi cũng 8 giờ đi làm." },
+        { "zh": "这儿的苹果个个红。", "p": "Zhèr de píngguǒ gègè hóng.", "en": "Every single apple here is red.", "vi": "Táo ở đây quả nào cũng đỏ." }
+      ],
+      "timeLabel": "04:36"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Làm bài tập ở lớp học",
+      "timeLabel": "01:07",
+      "lines": [
+        { "speaker": "A", "zh": "喂，你在哪儿？我们去打篮球吧！", "p": "Wéi, nǐ zài nǎr? Wǒmen qù dǎ lánqiú ba!", "en": "Hey, where are you? Let's go play basketball!", "vi": "Alo, cậu đang ở đâu? Đi chơi bóng rổ đi!" },
+        { "speaker": "B", "zh": "我在教室做题呢。", "p": "Wǒ zài jiàoshì zuò tí ne.", "en": "I'm doing exercises in the classroom.", "vi": "Mình đang làm bài tập trong phòng học." },
+        { "speaker": "A", "zh": "还没做完？你什么时候能做完？", "p": "Hái méi zuòwán? Nǐ shénme shíhou néng zuòwán?", "en": "Not done yet? When can you finish?", "vi": "Vẫn chưa làm xong à? Khi nào cậu làm xong được?" },
+        { "speaker": "B", "zh": "四点吧，今天的题比昨天的多。", "p": "Sìdiǎn ba, jīntiān de tí bǐ zuótiān de duō.", "en": "Around 4 o'clock; today's exercises are more than yesterday's.", "vi": "Chắc 4 giờ, bài hôm nay nhiều hơn hôm qua." },
+        { "speaker": "A", "zh": "好吧，我等你。", "p": "Hǎo ba, wǒ děng nǐ.", "en": "Okay, I'll wait for you.", "vi": "Được thôi, mình đợi cậu." }
+      ]
+    },
+    {
+      "title": "Text (二) — Từ chối đi chơi vì sắp thi",
+      "timeLabel": "01:40",
+      "lines": [
+        { "speaker": "A", "zh": "今天天气不错，我们出去玩儿吧。", "p": "Jīntiān tiānqì bú cuò, wǒmen chūqu wánr ba.", "en": "The weather is nice today; let's go out and hang out.", "vi": "Hôm nay thời tiết khá đẹp, chúng mình ra ngoài chơi đi." },
+        { "speaker": "B", "zh": "真对不起，星期一有考试，我没时间玩儿，这几天我天天都在准备。", "p": "Zhēn duìbuqǐ, xīngqīyī yǒu kǎoshì, wǒ méi shíjiān wánr, zhè jǐ tiān wǒ tiāntiān dōu zài zhǔnbèi.", "en": "So sorry, there's an exam on Monday; I don't have time to hang out—these days I've been preparing every single day.", "vi": "Thật xin lỗi, thứ Hai có kỳ thi, mình không có thời gian chơi, mấy hôm nay ngày nào mình cũng đang ôn bài." },
+        { "speaker": "A", "zh": "好吧。", "p": "Hǎo ba.", "en": "Alright then.", "vi": "Được rồi." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise 2 — Viết lại câu giữ nguyên nghĩa (06:27): 1. 这儿的苹果每一个都很大 → 这儿的苹果个个大 | 2. 我每天都上汉语课 → 我天天都上汉语课 | 3. 这个电脑贵，那个电脑便宜 → 这个电脑比那个电脑贵 | 4. 今天的题多，昨天的题少 → 今天的题比昨天的多。"
+  ]
+}

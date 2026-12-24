@@ -1,0 +1,49 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 11,
+  "moduleTitle": "考试指导  三  阅读考试指导篇（二）",
+  "itemId": "bgDim",
+  "lessonTitle": "第14课 阅读四解题技巧1 (Đọc Phần 4 — 3 kỹ thuật giải nhóm câu hỏi Chi tiết: Tìm chi tiết · Phán đoán thông tin · Chỉ đại)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/bgDim/kao-shi-zhi-dao-di-14ke",
+  "durationSec": 1172,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "定位", "p": "dìngwèi", "mEn": "v. to locate/pinpoint (the target paragraph or line in a passage)", "mVi": "định vị (đoạn/câu chứa đáp án)" },
+    { "w": "繁多", "p": "fánduō", "mEn": "adj. numerous and varied (种类繁多)", "mVi": "nhiều và đa dạng" },
+    { "w": "挑剔", "p": "tiāoti", "mEn": "adj./v. picky; finicky (对生存环境很挑剔)", "mVi": "kén chọn, soi mói" },
+    { "w": "抚养", "p": "fǔyǎng", "mEn": "v. to raise; to bring up (抚养幼蚁)", "mVi": "nuôi dưỡng, chăm bẵm" },
+    { "w": "井然有序", "p": "jǐngrán yǒuxù", "mEn": "idiom. neat and orderly; methodical (整齐美观，井然有序)", "mVi": "ngăn nắp có trật tự" },
+    { "w": "分工", "p": "fēngōng", "mEn": "n./v. division of labor (有细致的社会分工)", "mVi": "phân công (lao động)" },
+    { "w": "迁徙", "p": "qiānxǐ", "mEn": "v. to migrate (每年秋季迁徙)", "mVi": "di cư, thiên di" },
+    { "w": "细腻", "p": "xìnì", "mEn": "adj. fine and smooth; exquisite (材质要细腻)", "mVi": "mịn màng, tinh tế" },
+    { "w": "珍品", "p": "zhēnpǐn", "mEn": "n. treasure; rare collector's item (contrast 次品: defective item)", "mVi": "vật quý hiếm, trân phẩm" },
+    { "w": "液态", "p": "yètài", "mEn": "n. liquid state (液态水)", "mVi": "trạng thái lỏng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc Phần 4 — 3 bước giải nhóm câu hỏi Chi tiết (细节1 查找 · 细节2 判断信息 · 细节3 询问指代)",
+      "structure": "① 细节1·查找细节: Đọc câu hỏi trước (chưa đọc đáp án) → lấy vị trí ('根据第1段') hoặc từ khóa ('蚂蚁保育员') → đánh dấu câu đích khi đọc bài → quay lại khớp đáp án · ② 细节2·判断信息: Nếu câu hỏi có từ khóa ('蚂蚁城') thì định vị trước; nếu không ('根据上文，蚂蚁：') thì đọc hết bài rồi đối chiếu từng A/B/C/D. Phân biệt 2 dạng bẫy: (a) '根据上文，可以知道' thường có 3 đáp án KHÔNG ĐƯỢC NHẮC TỚI (未提到); (b) '关于…下列哪项正确' thường có 3 đáp án BỊ ĐẢO NGƯỢC SỰ THẬT ngay trong bài (như bài nghiên mực: 珍品 bị tráo từ 次品) · ③ 细节3·询问指代: Đọc câu hỏi lấy cụm gạch chân ('这一推论') → định vị đoạn 2 → đọc ngược ngay câu đứng TRƯỚC cụm chỉ đại (vì '这' luôn quy chiếu điều vừa nêu)",
+      "useVi": "Nhóm câu Chi tiết chiếm tỷ lệ lớn nhất và tốn nhiều thời gian nhất ở Đọc Phần 4. Nguyên tắc sống còn: câu Tìm chi tiết & Chỉ đại PHẢI đọc đề trước rồi mới đọc bài để đánh dấu thẳng vùng đáp án; câu Phán đoán 4 phương án cần phân biệt rõ 'không nhắc trong bài (vẫn là sai dù ngoài đời có thể đúng!)' với 'trái ngược thông tin bài viết'.",
+      "timeLabel": "09:02",
+      "examples": [
+        {
+          "zh": "【文章《蚂蚁》81–84】81查找(第1段特点: 7000多种/适应能力强)→A(种类繁多)；82查找(保育员照料幼蚁)→B(抚养幼蚁)；83判断(蚂蚁城: 原始森林1500窝每窝100多万，整齐有序)→A(结构美观整齐，排B未提/C沙漠错/D总数错)；84判断(全文定位)→D(有细致的社会分工)。",
+          "p": "81A (zhǒnglèi fánduō); 82B (fǔyǎng yòuyǐ); 83A (jiégòu měiguān zhěngqí); 84D (yǒu xìzhì de shèhuì fēngōng).",
+          "en": "Locating keywords solves 81(A) & 82(B); rejecting unmentioned (83B) and contradicted facts (83C/D) solves 83(A) & 84(D).",
+          "vi": "81A, 82B chốt nhanh bằng định vị từ khóa; 83A loại B (không nhắc) & C/D (sai sự thật); 84D chốt bằng '严格和精密的分工'."
+        },
+        {
+          "zh": "【文章《土星》85 询问指代】第2段：“科学家提出，土星上每年大约会下1000吨钻石，但这一推论还未被完全证实。”→ “这一推论”指代前句内容 → 选A(土星会下钻石雨)。",
+          "p": "'Zhè yī tuīlùn' zhǐdài qiánjù 'Tǔxīng shàng měinián huì xià 1000 dūn zuànshí' → A.",
+          "en": "'This inference' refers directly back to the preceding clause -> A (Saturn rains diamonds).",
+          "vi": "Cụm '这一推论' quy chiếu thẳng câu đứng ngay trước nó → chọn A (Sao Thổ có mưa kim cương)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Ví dụ đối chiếu '下列哪项正确' (sưu tầm nghiên mực 砚台): Đáp án A (材质要细腻); B/C/D đều xuất hiện trong bài nhưng bị bẻ ngược (B: 纹饰自然 ≠ 越多越好; C: 砚匣考究 ≠ 无需考虑; D: 形状不规则多为次品 ≠ 珍品)."
+  ]
+}

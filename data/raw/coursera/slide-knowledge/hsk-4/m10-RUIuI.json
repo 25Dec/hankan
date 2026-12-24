@@ -1,0 +1,93 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 10,
+  "moduleTitle": "第10周  HSK4级阅读和写作-2  (WEEK 10 HSK 4-LEVEL READING AND WRITING-2)",
+  "itemId": "RUIuI",
+  "lessonTitle": "第3课 阅读3 (Lesson3 Reading part III)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/RUIuI/yue-du-3",
+  "durationSec": 520,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "按时", "p": "ànshí", "mEn": "adv. on schedule; on time", "mVi": "đúng hạn, đúng giờ" },
+    { "w": "任务", "p": "rènwu", "mEn": "n. task; mission", "mVi": "nhiệm vụ" },
+    { "w": "受", "p": "shòu", "mEn": "v. to receive; be (welcomed)", "mVi": "nhận được, chịu" },
+    { "w": "翻译", "p": "fānyì", "mEn": "v. to translate", "mVi": "phiên dịch, dịch thuật" },
+    { "w": "句子", "p": "jùzi", "mEn": "n. sentence", "mVi": "câu văn" },
+    { "w": "尊重", "p": "zūnzhòng", "mEn": "n./v. respect", "mVi": "sự tôn trọng" },
+    { "w": "香", "p": "xiāng", "mEn": "adj. fragrant; sweet-smelling", "mVi": "thơm" },
+    { "w": "句号", "p": "jùhào", "mEn": "n. period / full stop (。)", "mVi": "dấu chấm câu (。)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Viết HSK 4 Phần 1 (Sắp xếp từ thành câu — Đề H41221 Q86–95)",
+      "structure": "V + 得 + Adj/Adv (下得真及时, 翻译得不对) | S + 很受欢迎 | S + 都 + 希望获得 + O",
+      "useVi": "Lưu ý: Dù Coursera đặt nhãn là '阅读3', nội dung thực tế là bài chữa **书写 (Viết Phần 1 & 2, Đề H41221)** — 10 câu sắp xếp từ (15 phút) + 5 câu nhìn tranh đặt câu (10 phút). Luôn ghép cụm động từ/bổ ngữ trước (按时完成任务, 下得真及时, 翻译得不对, 获得别人的尊重) rồi đặt chủ ngữ lên đầu và nhớ thêm dấu chấm câu (。).",
+      "timeLabel": "04:03",
+      "examples": [
+        {
+          "zh": "这场雨下得真及时。",
+          "p": "Zhè chǎng yǔ xià de zhēn jíshí.",
+          "en": "This rain came at such a timely moment.",
+          "vi": "Trận mưa này rơi thật đúng lúc."
+        },
+        {
+          "zh": "这个句子翻译得不对。",
+          "p": "Zhège jùzi fānyì de bú duì.",
+          "en": "This sentence is translated incorrectly.",
+          "vi": "Câu này dịch không đúng."
+        },
+        {
+          "zh": "每个人都希望获得别人的尊重。",
+          "p": "Měi ge rén dōu xīwàng huòdé biérén de zūnzhòng.",
+          "en": "Everyone hopes to earn others' respect.",
+          "vi": "Mỗi người đều hy vọng nhận được sự tôn trọng của người khác."
+        }
+      ]
+    },
+    {
+      "t": "Chiến lược Viết HSK 4 Phần 2 (Nhìn tranh + từ gợi ý viết câu — Q96–100)",
+      "structure": "Từ là Động từ (起飞) → Thêm Chủ ngữ + 了 (飞机起飞了。) | Từ là Tính từ (香) → Thêm 很/非常 + Chủ thể cảm nhận (这个女孩觉得花很香。)",
+      "useVi": "Phân loại từ gợi ý trước khi viết: nếu là động từ, dựng khung S + V + O/了; nếu là tính từ, thêm phó từ mức độ (很/非常) và ghép với nhân vật/vật thể xuất hiện trong tranh.",
+      "timeLabel": "07:32",
+      "examples": [
+        {
+          "zh": "[起飞] 飞机起飞了。",
+          "p": "Fēijī qǐfēi le.",
+          "en": "The airplane has taken off.",
+          "vi": "Máy bay đã cất cánh rồi."
+        },
+        {
+          "zh": "[香] 这个女孩觉得花很香。",
+          "p": "Zhège nǚhái juéde huā hěn xiāng.",
+          "en": "This girl feels the flower smells very fragrant.",
+          "vi": "Cô gái này thấy bông hoa rất thơm."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Giải đề Viết Phần 1 & 2 — H41221 (Câu 86–90 & 96)",
+      "timeLabel": "05:56",
+      "lines": [
+        {
+          "speaker": "书写 P1",
+          "zh": "86. 我们保证按时完成任务。 | 87. 那个法律节目很受欢迎。 | 88. 这场雨下得真及时。 | 89. 这个句子翻译得不对。 | 90. 每个人都希望获得别人的尊重。",
+          "p": "86–90 H41221 Writing Part I",
+          "vi": "5 câu mẫu ghép trật tự từ H41221: chú ý 按时+V, 很受欢迎, V+得+真及时/不对, 都+希望获得+O."
+        },
+        {
+          "speaker": "书写 P2",
+          "zh": "例 [乒乓球] 她很喜欢打乒乓球。 | [起飞] 飞机起飞了。 | [香] 这个女孩觉得花很香。",
+          "p": "Writing Part II picture-word prompts",
+          "vi": "Viết câu hoàn chỉnh đúng ngữ pháp, chữ viết rõ ràng và bắt buộc có dấu câu (。/？/！) ở cuối."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "2 lưu ý chấm điểm bắt buộc ở phần Viết (slide 08:19): ① Phải có dấu câu cuối câu (句号 。); ② Chữ viết phải rõ ràng, không sai nét.",
+    "Phân bổ thời gian Viết HSK 4 (slide 00:19): Tổng 25 phút — Phần 1 (Q86–95, 10 câu): 15 phút; Phần 2 (Q96–100, 5 câu): 10 phút."
+  ]
+}

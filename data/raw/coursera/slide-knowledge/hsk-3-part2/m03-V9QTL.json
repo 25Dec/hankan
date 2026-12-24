@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Practices and Test Strategies",
+  "itemId": "V9QTL",
+  "lessonTitle": "第一课 听力第一部分和第二部分 Listening I and Listening II",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/V9QTL/ting-li-ting-li-di-1-di-20ti",
+  "durationSec": 834,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "照顾", "p": "zhàogù", "mEn": "to take care of", "mVi": "chăm sóc" },
+    { "w": "借", "p": "jiè", "mEn": "to borrow", "mVi": "mượn" },
+    { "w": "画", "p": "huà", "mEn": "painting; to paint", "mVi": "bức tranh, vẽ" },
+    { "w": "相信", "p": "xiāngxìn", "mEn": "to believe", "mVi": "tin tưởng" },
+    { "w": "裤子", "p": "kùzi", "mEn": "pants", "mVi": "quần" },
+    { "w": "矮", "p": "ǎi", "mEn": "short (height)", "mVi": "thấp, lùn" },
+    { "w": "月亮", "p": "yuèliang", "mEn": "moon", "mVi": "mặt trăng" },
+    { "w": "搬", "p": "bān", "mEn": "to move (house)", "mVi": "chuyển (nhà)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Thực hành Nghe Phần 1 & 2 (Week 3 — Câu 1–5 & 11–15): So sánh ngang bằng, chuyển ngoặt & ví von",
+      "structure": "「虽然…但是…」(tuy… nhưng…) | 「很快就能像以前一样…」(sắp có thể → hiện tại chưa thể) | 「A 和 B 一样高」(cao bằng nhau ≠ 矮) | 「像一个白色的大盘子」",
+      "useVi": "Phân tích nhanh câu Đúng/Sai dựa vào cấu trúc câu: 「很快就能像以前一样打篮球了」suy ra hiện tại VẪN CHƯA chơi bóng rổ được (✓); 「和他爸爸一样高了」trái ngược với「比爸爸矮」(×); 「月亮就像一个白色的大盘子」tương ứng「月亮大」(✓).",
+      "examples": [
+        { "zh": "医生说他很快就能像以前一样打篮球了。★ 他现在还不能打篮球。（✓）", "p": "Yīshēng shuō tā hěn kuài jiù néng xiàng yǐqián yíyàng dǎ lánqiú le. ★ Tā xiànzài hái bù néng dǎ lánqiú.", "en": "The doctor says he will soon be able to play basketball like before. ★ He still can't play basketball now. (True)", "vi": "Bác sĩ nói anh ấy sắp có thể chơi bóng rổ như trước → Hiện tại vẫn chưa chơi được (Đúng)." },
+        { "zh": "八月十五的晚上，月亮就像一个白色的大盘子，非常漂亮。★ 八月十五的月亮大。（✓）", "p": "Bā yuè shíwǔ de wǎnshang, yuèliang jiù xiàng yí ge báisè de dà pánzi... ★ Bā yuè shíwǔ de yuèliang dà.", "en": "On the night of Aug 15 (Mid-Autumn), the moon looks like a big white plate. ★ The moon is big. (True)", "vi": "Đêm rằm tháng 8 mặt trăng giống một cái đĩa trắng lớn → Mặt trăng to (Đúng)." }
+      ],
+      "timeLabel": "10:12"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Practice Paper 3 Listening I & II (Câu 1–5 & 11–15)",
+      "timeLabel": "03:15",
+      "lines": [
+        { "speaker": "1 (F/M)", "zh": "女：下了飞机，就给我来电话。 / 男：好的。你到中国以后，自己照顾好自己。", "p": "Nǚ: Xià le fēijī, jiù gěi wǒ lái diànhuà. / Nán: Hǎo de. Nǐ dào Zhōngguó yǐhòu, zìjǐ zhàogù hǎo zìjǐ.", "en": "Call me after getting off the plane; take care of yourself in China.", "vi": "Xuống máy bay thì gọi điện cho mình nhé; sang Trung Quốc nhớ tự chăm sóc bản thân." },
+        { "speaker": "2 (M/F)", "zh": "男：请问，二零四房间在哪儿？ / 女：请这边走，前面左边第二个就是。", "p": "Nán: Qǐngwèn, èr líng sì fángjiān zài nǎr? / Nǚ: Qǐng zhèbiān zǒu, qiánmian zuǒbian dì èr ge jiù shì.", "en": "Where is Room 204? This way, second on the left ahead.", "vi": "Cho hỏi phòng 204 ở đâu? Mời đi lối này, phòng thứ hai bên trái phía trước." },
+        { "speaker": "3 (F/M)", "zh": "女：眼药水用了吗？有作用没？ / 男：有作用，现在眼睛已经不红了。", "p": "Nǚ: Yǎnyàoshuǐ yòng le ma? Yǒu zuòyòng méi? / Nán: Yǒu zuòyòng, xiànzài yǎnjing yǐjīng bù hóng le.", "en": "Did the eye drops work? Yes, my eyes aren't red anymore.", "vi": "Dùng thuốc nhỏ mắt chưa, có tác dụng không? Có, mắt hết đỏ rồi." },
+        { "speaker": "4 (M/F)", "zh": "男：这些书我可以借多长时间？ / 女：一个月。如果看不完，可以再借一个月。", "p": "Nán: Zhèxiē shū wǒ kěyǐ jiè duō cháng shíjiān? / Nǚ: Yí ge yuè. Rúguǒ kàn bu wán, kěyǐ zài jiè yí ge yuè.", "en": "How long can I borrow these books? One month, renewable for another month.", "vi": "Mấy quyển sách này tôi mượn được bao lâu? Một tháng, đọc không hết có thể mượn thêm một tháng." },
+        { "speaker": "5 (F/M)", "zh": "女：这张画是你画的吗？ / 男：是我爷爷画的，这是他的一张花鸟画。", "p": "Nǚ: Zhè zhāng huà shì nǐ huà de ma? / Nán: Shì wǒ yéye huà de, zhè shì tā de yì zhāng huāniǎohuà.", "en": "Did you paint this? My grandpa painted it, a flower-and-bird painting.", "vi": "Bức tranh này bạn vẽ à? Ông nội mình vẽ, là bức tranh hoa điểu." },
+        { "speaker": "11–15", "zh": "11. 冬天水果比夏天贵 → 很便宜 (×) | 12. 很快就能打篮球 → 现在还不能 (✓) | 13. 和爸爸一样高 → 比爸爸矮 (×) | 14. 月亮像白色大盘子 → 月亮大 (✓) | 15. 新房子离公司很近 → 住在公司附近 (✓)", "p": "11-×, 12-✓, 13-×, 14-✓, 15-✓", "en": "True/False answers for Q11–15: 11-F, 12-T, 13-F, 14-T, 15-T.", "vi": "Đáp án Đúng/Sai Câu 11–15: 11-×, 12-✓, 13-×, 14-✓, 15-✓." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Từ vựng mở rộng trong bài nghe: 眼药水 (yǎnyàoshuǐ = thuốc nhỏ mắt), 作用 (zuòyòng = tác dụng), 花鸟画 (huāniǎohuà = tranh hoa điểu), 八月十五 (Rằm tháng 8 — Tết Trung thu).",
+    "Đáp án Nghe Phần 2 (Câu 11–15): 11-×, 12-✓, 13-×, 14-✓, 15-✓."
+  ]
+}

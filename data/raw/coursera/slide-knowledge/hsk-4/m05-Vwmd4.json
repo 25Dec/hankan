@@ -1,0 +1,149 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 5,
+  "moduleTitle": "第五周 交往与生活 (WEEK 5 COMMUNICATION AND LIFE)",
+  "itemId": "Vwmd4",
+  "lessonTitle": "第4课 工作和生活(Lesson 4  Work and life)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/Vwmd4/gong-zuo-he-sheng-huo-gongzuo-he-shenghuo",
+  "durationSec": 756,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "加班", "p": "jiābān", "mEn": "v. to work overtime", "mVi": "tăng ca, làm thêm giờ" },
+    { "w": "出差", "p": "chūchāi", "mEn": "v. to be on a business trip", "mVi": "đi công tác" },
+    { "w": "旅行", "p": "lǚxíng", "mEn": "v. to travel", "mVi": "du lịch" },
+    { "w": "条件", "p": "tiáojiàn", "mEn": "n. condition", "mVi": "điều kiện" },
+    { "w": "以为", "p": "yǐwéi", "mEn": "v. think; believe (often mistakenly)", "mVi": "cứ tưởng rằng, cho rằng" },
+    { "w": "从来", "p": "cónglái", "mEn": "adv. at all times; always (with negation)", "mVi": "từ trước tới nay (chưa từng)" },
+    { "w": "任务", "p": "rènwu", "mEn": "n. mission; task", "mVi": "nhiệm vụ" },
+    { "w": "原因", "p": "yuányīn", "mEn": "n. cause; reason", "mVi": "nguyên nhân" },
+    { "w": "巧克力", "p": "qiǎokèlì", "mEn": "n. chocolate", "mVi": "sô-cô-la" },
+    { "w": "然而", "p": "rán'ér", "mEn": "conj. however", "mVi": "tuy nhiên, nhưng mà" },
+    { "w": "答案", "p": "dá'àn", "mEn": "n. answer", "mVi": "đáp án, câu trả lời" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "把 A 当作 B (coi A như là B)",
+      "structure": "S + 把 + A + 当作(是) + B",
+      "useVi": "Cấu trúc chữ 把 diễn đạt cách nhìn nhận hoặc đối xử với A như là B.",
+      "timeLabel": "01:07",
+      "examples": [
+        {
+          "zh": "我把出差当作是一种特别的旅行。",
+          "p": "Wǒ bǎ chūchāi dàngzuò shì yì zhǒng tèbié de lǚxíng.",
+          "en": "I treat business trips as a special kind of travel.",
+          "vi": "Tôi coi việc đi công tác như một chuyến du lịch đặc biệt."
+        }
+      ]
+    },
+    {
+      "t": "以为 (cứ tưởng rằng — suy nghĩ sai/khác thực tế)",
+      "structure": "S + 以为 + Sự việc tưởng lầm，其实 + Sự thật",
+      "useVi": "Động từ biểu thị nhận định hoặc dự đoán thường không đúng với thực tế (phân biệt với 认为 là nêu quan điểm trung lập).",
+      "timeLabel": "02:43",
+      "examples": [
+        {
+          "zh": "他以为这是个梦，其实这是真的。",
+          "p": "Tā yǐwéi zhè shì ge mèng, qíshí zhè shì zhēn de.",
+          "en": "He thought this was a dream, when in fact it was real.",
+          "vi": "Anh ấy cứ tưởng đây là giấc mơ, thực ra là sự thật."
+        },
+        {
+          "zh": "他们以为结果更重要，其实他们错了。",
+          "p": "Tāmen yǐwéi jiéguǒ gèng zhòngyào, qíshí tāmen cuò le.",
+          "en": "They thought the results were more important, but actually they were wrong.",
+          "vi": "Họ cứ tưởng kết quả quan trọng hơn, thực ra họ đã sai."
+        }
+      ]
+    },
+    {
+      "t": "从来 + 不 / 没 (từ trước tới nay chưa từng…)",
+      "structure": "S + 从来 + (都)不 / 没 + V",
+      "useVi": "Phó từ thời gian thường dùng trong câu phủ định để nhấn mạnh một trạng thái/thói quen kéo dài từ quá khứ đến hiện tại không đổi.",
+      "timeLabel": "03:31",
+      "examples": [
+        {
+          "zh": "可是，现在很多人做事情的时候总以为结果更重要，从来都不关心过程。",
+          "p": "Kěshì, xiànzài hěn duō rén zuò shìqing de shíhou zǒng yǐwéi jiéguǒ gèng zhòngyào, cónglái dōu bù guānxīn guòchéng.",
+          "en": "However, many people nowadays think results are more important and never care about the process.",
+          "vi": "Nhưng hiện nay nhiều người làm việc luôn tưởng kết quả quan trọng hơn, từ trước tới nay chẳng hề quan tâm đến quá trình."
+        }
+      ]
+    },
+    {
+      "t": "然而 (tuy nhiên / nhưng mà — văn viết của 但是)",
+      "structure": "Vế 1，然而 + Vế 2 (tương phản)",
+      "useVi": "Liên từ chuyển ngoặt trang trọng tương đương 但是/可是, thường xuất hiện trong văn viết hoặc bài phát biểu.",
+      "timeLabel": "09:56",
+      "examples": [
+        {
+          "zh": "圆面包中间的那部分最好吃，然而不是每个人都能吃到。",
+          "p": "Yuán miànbāo zhōngjiān de nà bùfen zuì hǎochī, rán'ér búshì měi ge rén dōu néng chīdào.",
+          "en": "The middle part of a round loaf of bread is the tastiest, yet not everyone gets to eat it.",
+          "vi": "Phần giữa chiếc bánh mì tròn là ngon nhất, tuy nhiên không phải ai cũng được ăn."
+        },
+        {
+          "zh": "我经常加班，然而我却很快乐。",
+          "p": "Wǒ jīngcháng jiābān, rán'ér wǒ què hěn kuàilè.",
+          "en": "I often work overtime, yet I feel very happy.",
+          "vi": "Tôi thường xuyên tăng ca, tuy nhiên tôi lại rất vui vẻ."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41001-69)",
+      "timeLabel": "01:07",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "虽然我的工作会经常加班或者出差，但我喜欢我的工作，我把出差当作是一种特别的旅行。我相信，根据自己的条件，把一份工作坚持做到最好才是正确的选择。",
+          "p": "Suīrán wǒ de gōngzuò huì jīngcháng jiābān huòzhě chūchāi, dàn wǒ xǐhuan wǒ de gōngzuò, wǒ bǎ chūchāi dàngzuò shì yì zhǒng tèbié de lǚxíng. Wǒ xiāngxìn, gēnjù zìjǐ de tiáojiàn, bǎ yí fèn gōngzuò jiānchí zuòdào zuì hǎo cái shì zhèngquè de xuǎnzé.",
+          "vi": "Tuy công việc thường phải tăng ca hoặc đi công tác nhưng tôi thích công việc của mình và coi đi công tác như một chuyến du lịch đặc biệt. Tôi tin rằng dựa vào điều kiện bản thân, kiên trì làm tốt nhất một công việc mới là lựa chọn đúng đắn."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41004-75)",
+      "timeLabel": "03:31",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "做任何事情都有一个过程，如果把过程做好了，结果一般都会很好。可是，现在很多人做事情的时候总以为结果更重要，从来都不关心过程。",
+          "p": "Zuò rènhé shìqing dōu yǒu yí ge guòchéng, rúguǒ bǎ guòchéng zuòhǎo le, jiéguǒ yìbān dōu huì hěn hǎo. Kěshì, xiànzài hěn duō rén zuò shìqing de shíhou zǒng yǐwéi jiéguǒ gèng zhòngyào, cónglái dōu bù guānxīn guòchéng.",
+          "vi": "Làm bất cứ việc gì đều có một quá trình, nếu làm tốt quá trình thì kết quả nhìn chung sẽ rất tốt. Thế nhưng nhiều người hiện nay cứ tưởng kết quả quan trọng hơn mà chưa bao giờ quan tâm đến quá trình."
+        }
+      ]
+    },
+    {
+      "title": "听力短文 1 (Listening 1 · H41002-44,45)",
+      "timeLabel": "06:28",
+      "lines": [
+        {
+          "speaker": "听力",
+          "zh": "我们的任务已经按计划全部完成了。这一段时间，尽管工作压力很大，中间也遇到了许多困难，但是因为有大家的支持，我们能够快速、积极地找到问题的原因，及时解决问题，保质保量地完成任务。非常感谢大家对我的支持！",
+          "p": "Wǒmen de rènwu yǐjīng àn jìhuà quánbù wánchéng le. Zhè yí duàn shíjiān, jǐnguǎn gōngzuò yālì hěn dà, zhōngjiān yě yùdàole xǔduō kùnnan, dànshì yīnwèi yǒu dàjiā de zhīchí, wǒmen nénggòu kuàisù, jījí de zhǎodào wèntí de yuányīn, jíshí jiějué wèntí, bǎozhì bǎoliàng de wánchéng rènwu. Fēicháng gǎnxiè dàjiā duì wǒ de zhīchí!",
+          "vi": "Nhiệm vụ của chúng ta đã hoàn thành toàn bộ theo kế hoạch. Thời gian qua mặc dù áp lực công việc rất lớn và gặp nhiều khó khăn, nhưng nhờ sự ủng hộ của mọi người, chúng ta đã nhanh chóng tích cực tìm ra nguyên nhân, giải quyết kịp thời và hoàn thành đảm bảo chất lượng lẫn số lượng. Rất cảm ơn sự ủng hộ của mọi người!"
+        }
+      ]
+    },
+    {
+      "title": "听力短文 2 (Listening 2)",
+      "timeLabel": "10:12",
+      "lines": [
+        {
+          "speaker": "听力",
+          "zh": "生活是什么？不同的人有不同的看法。有人说，生活是一杯酒，辣中带香；有人说，生活是一块巧克力，甜中带些苦；也有人说，生活是一个圆面包，最中间那部分是最好吃的，然而不是每个人都能吃到。生活究竟是什么？可能我们每个人都有自己的答案。",
+          "p": "Shēnghuó shì shénme? Bùtóng de rén yǒu bùtóng de kànfǎ. Yǒu rén shuō, shēnghuó shì yì bēi jiǔ, là zhōng dài xiāng; yǒu rén shuō, shēnghuó shì yí kuài qiǎokèlì, tián zhōng dài xiē kǔ; yě yǒu rén shuō, shēnghuó shì yí ge yuán miànbāo, zuì zhōngjiān nà bùfen shì zuì hǎochī de, rán'ér búshì měi ge rén dōu néng chīdào. Shēnghuó jiūjìng shì shénme? Kěnéng wǒmen měi ge rén dōu yǒu zìjǐ de dá'àn.",
+          "vi": "Cuộc sống là gì? Mỗi người có cách nhìn khác nhau. Có người bảo cuộc sống như ly rượu cay mà thơm; có người bảo như thanh sô-cô-la ngọt xen chút đắng; có người lại bảo như chiếc bánh mì tròn ngon nhất phần lõi giữa nhưng không phải ai cũng ăn được. Cuộc sống rốt cuộc là gì? Có lẽ mỗi người đều có đáp án riêng."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 2 (04:36): 根据这段话，做事情的过程：→ C. 值得重视 (Đáng coi trọng).",
+    "Câu hỏi Nghe hiểu 1 (08:04): ① 关于这个任务，下列哪个正确？→ B. 已按时完成; ② 说话人正在做什么？→ B. 感谢同事.",
+    "Câu hỏi Nghe hiểu 2 (11:31): ① 这段话谈的是什么？→ B. 生活; ② 圆面包有什么特点？→ A. 中间最好吃."
+  ]
+}

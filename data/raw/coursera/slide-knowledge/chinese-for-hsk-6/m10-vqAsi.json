@@ -1,0 +1,43 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 10,
+  "moduleTitle": "考试指导 二 阅读考试指导篇（一）",
+  "itemId": "vqAsi",
+  "lessonTitle": "第9课 阅读二题型介绍、考点与难点（一） (Đọc Phần 2 — Điền từ 选词填空 1: Phân biệt 3 nhóm thực từ 实词)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/vqAsi/kao-shi-zhi-dao-di-9ke",
+  "durationSec": 547,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "实词", "p": "shící", "mEn": "n. content word (名词、动词、形容词、数词、量词、代词、拟声词)", "mVi": "thực từ (danh, động, tính, số, lượng, đại, tượng thanh)" },
+    { "w": "忽略", "p": "hūlüè", "mEn": "v. to overlook; to neglect unintentionally (vs 忽视: deliberately disregard)", "mVi": "bỏ sót, lơ đãng bỏ qua (vô tình)" },
+    { "w": "忽视", "p": "hūshì", "mEn": "v. to ignore; to attach no importance to (vs 忽略)", "mVi": "coi nhẹ, phớt lờ (thiếu coi trọng)" },
+    { "w": "吝啬", "p": "lìnsè", "mEn": "adj. stingy; miserly (formal — near-synonym of 小气)", "mVi": "keo kiệt, bủn xỉn (văn viết)" },
+    { "w": "预计", "p": "yùjì", "mEn": "v. to estimate; to anticipate (预计行动的各种可能后果)", "mVi": "dự tính, dự kiến" },
+    { "w": "预见", "p": "yùjiàn", "mEn": "v. to foresee; to predict beforehand", "mVi": "nhìn trước, tiên liệu" },
+    { "w": "净化", "p": "jìnghuà", "mEn": "v. to purify (植物对室内环境的净化效果)", "mVi": "thanh lọc, làm sạch" },
+    { "w": "平庸", "p": "píngyōng", "mEn": "adj. mediocre; ordinary (并非由于才智平庸)", "mVi": "tầm thường, bình thường" },
+    { "w": "失利", "p": "shīlì", "mEn": "v. to suffer a setback/defeat (在竞争中失利)", "mVi": "thất lợi, thua thiệt" },
+    { "w": "心态", "p": "xīntài", "mEn": "n. mindset; mentality (保持健康的心态)", "mVi": "tâm thế, tâm trạng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc Phần 2 (Câu 61–70: Điền từ 选词填空) — Phân biệt 3 nhóm thực từ (实词: Danh · Động · Tính)",
+      "structure": "① Dạng bài: 10 đoạn ~100+ chữ, mỗi đoạn 3–5 chỗ trống, 4 bộ đáp án A/B/C/D · ② 3 kiểu bẫy thực từ hay gặp: [Nhóm 1] Gần hình + gần nghĩa gốc nhưng khác kết hợp/sắc thái (忽略 vs 忽视; 考察/考虑/考验/思考; 预料/预计/预见/预测); [Nhóm 2] Khác hình + khác nghĩa (本质 / 构造 / 特点); [Nhóm 3] Khác hình nhưng gần nghĩa (吝啬 văn viết vs 小气 khẩu ngữ) · ③ Chiến lược: Hệ thống hóa các từ dễ nhầm trong 2.500 từ mới HSK 6 + xét đồng thời 3 tiêu chí ngữ cảnh: 搭配 (kết hợp từ) · 结构要求 (cấu trúc) · 感情色彩 (sắc thái tình cảm)",
+      "useVi": "Điền từ HSK 6 không cần đoán cả 4 chỗ trống cùng lúc: chỉ cần chốt chắc 1–2 chỗ trống có kết hợp rõ ràng nhất (ví dụ '直接关系' + '净化效果' + '比较合适' → chốt ngay A; hoặc '健康的心态' + '成功的终点线' → chốt ngay B) rồi kiểm tra chéo các vị trí còn lại để loại trừ nhanh.",
+      "timeLabel": "08:36",
+      "examples": [
+        {
+          "zh": "【例题1–3 实词锁定】① 考虑各种事实 + 预计可能后果 + 迅速见诸行动 → B；② 直接关系 + 净化效果 + 放两盆比较合适 → A；③ 运气不好 + 健康的心态 + 成功的终点线 + 与其…不如… → B。",
+          "p": "① kǎolǜ / yùjì / xùnsù (B); ② zhíjiē / xiàoguǒ / héshì (A); ③ yùnqì / jiànkāng / chénggōng / bùrú (B).",
+          "en": "Lock high-confidence collocations (直接关系, 净化效果, 健康心态) to eliminate distractors rapidly.",
+          "vi": "Chốt các cụm kết hợp quen thuộc (考虑事实, 直接关系, 净化效果, 健康心态) giúp loại nhanh 3 đáp án nhiễu."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Ví dụ mở đầu (thiết kế ghế): 人体结构的特征 + 忽略了人体的结构 + 不顾蛋的形状 → Đáp án A."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 3,
+  "moduleTitle": "汉语知识与技能·三 阅读理解篇（一）",
+  "itemId": "iEzXk",
+  "lessonTitle": "第12课 人生感悟 (Đọc hiểu — Chiêm nghiệm cuộc sống: hạnh phúc & hôn nhân)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/iEzXk/zhi-shi-yu-ji-neng-di-12ke",
+  "durationSec": 988,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "追求", "p": "zhuīqiú", "mEn": "v. to seek; to pursue", "mVi": "theo đuổi" },
+    { "w": "财富", "p": "cáifù", "mEn": "n. wealth; riches", "mVi": "của cải, tài sản" },
+    { "w": "迷失", "p": "míshī", "mEn": "v. to lose (one's way, direction)", "mVi": "lạc mất (phương hướng)" },
+    { "w": "必然", "p": "bìrán", "mEn": "adj./adv. inevitable; certain", "mVi": "tất nhiên, tất yếu" },
+    { "w": "比比皆是", "p": "bǐbǐ jiēshì", "mEn": "idiom: can be seen everywhere", "mVi": "đâu đâu cũng có, nhan nhản khắp nơi" },
+    { "w": "衡量", "p": "héngliáng", "mEn": "v. to measure; to weigh", "mVi": "đo lường, cân nhắc" },
+    { "w": "江山易改，本性难移", "p": "jiāngshān yì gǎi, běnxìng nán yí", "mEn": "proverb: a leopard cannot change its spots", "mVi": "giang sơn dễ đổi, bản tính khó dời" },
+    { "w": "彼此", "p": "bǐcǐ", "mEn": "pron. each other; one another", "mVi": "lẫn nhau, đôi bên" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc bài đọc nghị luận Nhân sinh: 在……的过程中, 事实上……, 不能只以……来衡量, 正如……所说",
+      "structure": "在 + V/N + 的过程中 | 事实上，…… (lật ngược quan điểm sai lầm) | 不能只以 + A + 来 + V | 正如中国古话所说",
+      "useVi": "Bài đọc 人生感悟 thường theo mạch: nêu quan niệm sai phổ biến (常常错误地认为……) → dùng 事实上…… phản bác và đưa kết luận lạc quan. Cụm 不能只以金钱来衡量 dùng giới từ văn viết 以……来…… (lấy… để…); trích tục ngữ dùng 正如……所说.",
+      "timeLabel": "04:52",
+      "examples": [
+        {
+          "zh": "人们在追求财富的过程中，很容易迷失生活的方向。",
+          "p": "Rénmen zài zhuīqiú cáifù de guòchéng zhōng, hěn róngyì míshī shēnghuó de fāngxiàng.",
+          "en": "In the process of pursuing wealth, people easily lose their direction in life.",
+          "vi": "Trong quá trình theo đuổi của cải, con người rất dễ lạc mất phương hướng cuộc sống."
+        },
+        {
+          "zh": "事实上，快乐跟财富没有必然的关系，幸福是不能只以金钱来衡量的。",
+          "p": "Shìshí shàng, kuàilè gēn cáifù méiyǒu bìrán de guānxì, xìngfú shì bù néng zhǐ yǐ jīnqián lái héngliáng de.",
+          "en": "In fact, happiness has no inevitable link to wealth, and cannot be measured by money alone.",
+          "vi": "Thực tế thì niềm vui không có quan hệ tất yếu với của cải, hạnh phúc không thể chỉ đo lường bằng tiền bạc."
+        },
+        {
+          "zh": "正如中国古话所说“江山易改，本性难移”，你要做的应该是适应对方。",
+          "p": "Zhèngrú Zhōngguó gǔhuà suǒ shuō 'jiāngshān yì gǎi, běnxìng nán yí', nǐ yào zuò de yīnggāi shì shìyìng duìfāng.",
+          "en": "As the Chinese proverb says, 'rivers and mountains are easy to change, but one's nature is hard to alter'; what you should do is adapt to your partner.",
+          "vi": "Đúng như cổ ngữ Trung Quốc nói “giang sơn dễ đổi, bản tính khó dời”, việc bạn nên làm là thích nghi với đối phương."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "文章一 — 快乐与财富 (Tiền nhiều chưa chắc đã hạnh phúc)",
+      "timeLabel": "04:52",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "人们在追求财富的过程中，很容易迷失生活的方向，常常错误地认为更多的财富会带来更多的快乐。事实上，快乐跟财富没有必然的关系，生活中不幸的富翁比比皆是。幸福是不能只以金钱来衡量的。",
+          "p": "Rénmen zài zhuīqiú cáifù de guòchéng zhōng...",
+          "vi": "Trong quá trình theo đuổi giàu có, người ta dễ lầm tưởng nhiều tiền sẽ hạnh phúc hơn. Thực tế, phú ông bất hạnh đâu đâu cũng có; hạnh phúc không thể chỉ đo bằng tiền."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 过程比结果更重要 B 命运是可以改变的 C 钱多不一定就幸福 D 社会地位高的人更快乐 → Đáp án: C）",
+          "p": "C qián duō bù yídìng jiù xìngfú",
+          "vi": "Đáp án C: Nhiều tiền chưa chắc đã hạnh phúc."
+        }
+      ]
+    },
+    {
+      "title": "文章二 — 适应夫妻生活习惯 (Tôn trọng & thích nghi thói quen vợ chồng)",
+      "timeLabel": "11:15",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "不要试着改变丈夫或妻子的生活习惯，因为他们已经这样生活二三十年了。正如中国古话所说“江山易改，本性难移”，要他们改变自己，按照你的要求来生活是非常难做到的，你要做的应该是适应对方。",
+          "p": "Búyào shìzhe gǎibiàn zhàngfu huò qīzi de shēnghuó xíguàn...",
+          "vi": "Đừng cố thay đổi thói quen sinh hoạt 20–30 năm của vợ/chồng. Giang sơn dễ đổi bản tính khó dời, việc bạn cần làm là thích nghi với đối phương."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 性格决定命运 B 夫妻间要相互信任 C 要了解自己的长处 D 要尊重彼此的生活习惯 → Đáp án: D）",
+          "p": "D yào zūnzhòng bǐcǐ de shēnghuó xíguàn",
+          "vi": "Đáp án D: Cần tôn trọng thói quen sinh hoạt của nhau."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "3 nhóm nội dung chủ đề 人生感悟 (01:23): ① 人生的道理; ② 对家庭、感情的感悟; ③ 人际交往的道理.",
+    "3 đặc điểm chủ đề (02:28): ① 议论和分析为主; ② 很少专业词语; ③ 乐观积极的比较多."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Arrangements and Plans",
+  "itemId": "6Jla9",
+  "lessonTitle": "第五课 一直向南走 (Lesson 5 Keep walking towards the south)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/6Jla9/zhi-xiang-nan-zou-yizhi-xiang-nan-zou",
+  "durationSec": 599,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "银行", "p": "yínháng", "mEn": "bank", "mVi": "ngân hàng" },
+    { "w": "关", "p": "guān", "mEn": "to close; to turn off", "mVi": "đóng, tắt" },
+    { "w": "米", "p": "mǐ", "mEn": "meter (measure word)", "mVi": "mét (đơn vị đo độ dài)" },
+    { "w": "街道", "p": "jiēdào", "mEn": "street", "mVi": "đường phố, con phố" },
+    { "w": "西边", "p": "xībian", "mEn": "west; west side", "mVi": "phía tây" },
+    { "w": "换", "p": "huàn", "mEn": "to change; to exchange", "mVi": "đổi, thay đổi" },
+    { "w": "国家", "p": "guójiā", "mEn": "country; nation", "mVi": "quốc gia, đất nước" },
+    { "w": "一直", "p": "yìzhí", "mEn": "straight ahead; all the time", "mVi": "đi thẳng; luôn luôn, suốt" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phó từ「一直 + V./VP」(đi thẳng / liên tục, suốt)",
+      "structure": "Subj. + 一直 (yìzhí) + V./VP",
+      "useVi": "Có 2 nghĩa chính: (1) Chỉ phương hướng không đổi \"đi thẳng\" (一直走); (2) Chỉ trạng thái hoặc hành động duy trì liên tục không gián đoạn \"luôn luôn / suốt\".",
+      "examples": [
+        { "zh": "一直走，前面就是银行。", "p": "Yìzhí zǒu, qiánmian jiù shì yínháng.", "en": "Go straight, and you will see the bank in front of you.", "vi": "Đi thẳng, phía trước chính là ngân hàng." },
+        { "zh": "我想一直学习中文。", "p": "Wǒ xiǎng yìzhí xuéxí zhōngwén.", "en": "I want to learn Chinese all the time.", "vi": "Tôi muốn học tiếng Trung mãi." },
+        { "zh": "你为什么一直不喜欢他？— 因为他一直不喜欢小动物。", "p": "Nǐ wèishénme yìzhí bù xǐhuan tā? — Yīnwèi tā yìzhí bù xǐhuan xiǎo dòngwù.", "en": "Why have you never liked him? — Because he has never liked small animals.", "vi": "Sao bạn luôn không thích anh ấy vậy? — Vì anh ấy chẳng bao giờ thích động vật nhỏ." }
+      ],
+      "timeLabel": "05:07"
+    },
+    {
+      "t": "Chỉ phương hướng di chuyển「向 + Phương vị + V.」(đi về hướng...)",
+      "structure": "Subj. + (一直 / 先) + 向 (xiàng) + [东/西/南/北/前/后/左/右] + 走 / 转",
+      "useVi": "Dùng giới từ「向」kết hợp phương vị từ để chỉ đường: 向东走 (về phía đông), 向西走 (về phía tây), 向南走 (về phía nam), 向北走 (về phía bắc), 向前走 (đi về phía trước), 向后走 (đi lùi), 向左走 (rẽ trái), 向右走 (rẽ phải).",
+      "examples": [
+        { "zh": "你先向东走，然后向北走。", "p": "Nǐ xiān xiàng dōng zǒu, ránhòu xiàng běi zǒu.", "en": "You go towards the east first, and then towards the north.", "vi": "Bạn đi về phía đông trước, sau đó đi về phía bắc." },
+        { "zh": "一直向南走500米，银行在街道的西边。", "p": "Yìzhí xiàng nán zǒu wǔbǎi mǐ, yínháng zài jiēdào de xībian.", "en": "Walk straight south for 500 meters; the bank is on the west side of the street.", "vi": "Đi thẳng về hướng nam 500 mét, ngân hàng ở phía tây của con phố." }
+      ],
+      "timeLabel": "05:56"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Hỏi đường đi ngân hàng đổi tiền",
+      "timeLabel": "03:47",
+      "lines": [
+        { "speaker": "A", "zh": "明天银行开门吗？", "p": "Míngtiān yínháng kāimén ma?", "en": "Is the bank open tomorrow?", "vi": "Ngày mai ngân hàng có mở cửa không?" },
+        { "speaker": "B", "zh": "星期天学校里的银行关门。这附近还有一家银行，你可以去看看。", "p": "Xīngqītiān xuéxiào lǐ de yínháng guānmén. Zhè fùjìn hái yǒu yì jiā yínháng, nǐ kěyǐ qù kànkan.", "en": "The bank inside the university is closed on Sunday. There is another bank nearby; you can go take a look.", "vi": "Chủ Nhật ngân hàng trong trường đóng cửa. Gần đây còn có một ngân hàng nữa, bạn có thể ra xem." },
+        { "speaker": "A", "zh": "那家银行在哪儿？", "p": "Nà jiā yínháng zài nǎr?", "en": "Where is that bank?", "vi": "Ngân hàng đó ở đâu thế?" },
+        { "speaker": "B", "zh": "一直向南走500米，银行在街道的西边。", "p": "Yìzhí xiàng nán zǒu wǔbǎi mǐ, yínháng zài jiēdào de xībian.", "en": "Walk straight south for 500 meters; the bank is on the west side of the street.", "vi": "Đi thẳng về phía nam 500 mét, ngân hàng nằm ở phía tây con phố." },
+        { "speaker": "A", "zh": "我打算去银行换点儿钱，去国外旅游。", "p": "Wǒ dǎsuàn qù yínháng huàn diǎnr qián, qù guówài lǚyóu.", "en": "I plan to go to the bank to exchange some money and travel abroad.", "vi": "Mình định ra ngân hàng đổi ít tiền để đi du lịch nước ngoài." },
+        { "speaker": "B", "zh": "你想去哪个国家？", "p": "Nǐ xiǎng qù nǎ ge guójiā?", "en": "Which country do you want to go to?", "vi": "Bạn muốn đi nước nào?" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Collocation「关」(đóng / tắt): 关门 (đóng cửa), 关灯 (tắt đèn), 关电脑 (tắt máy tính), 关手机 (tắt điện thoại).",
+    "Exercise (08:19): 1. 去银行我们应该怎么走？→ a. 向东走 | 2. 你不能一直打电子游戏 → 我没(b. 一直打) | 3. 在哪个银行可以换钱？→ c. 都可以。"
+  ]
+}

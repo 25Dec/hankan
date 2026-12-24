@@ -1,0 +1,98 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 1,
+  "moduleTitle": "Greetings and numbers",
+  "itemId": "gadGV",
+  "lessonTitle": "Lesson 5 谢谢 Xièxie！Thanks！",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/gadGV/lecture",
+  "durationSec": 380,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "同学们", "p": "tóngxué men", "mEn": "students", "mVi": "các bạn học sinh" },
+    { "w": "老师", "p": "lǎoshī", "mEn": "teacher", "mVi": "thầy/cô giáo" },
+    { "w": "我们", "p": "wǒ men", "mEn": "we/us", "mVi": "chúng tôi, chúng ta" },
+    { "w": "你们", "p": "nǐ men", "mEn": "you (plural)", "mVi": "các bạn" },
+    { "w": "他们", "p": "tā men", "mEn": "they/them (males or mixed)", "mVi": "họ, các anh ấy" },
+    { "w": "她们", "p": "tā men", "mEn": "they/them (females)", "mVi": "họ, các cô ấy" },
+    { "w": "怎么样", "p": "zěnmeyàng", "mEn": "how is...?", "mVi": "thế nào, ra sao" },
+    { "w": "谢谢", "p": "xièxie", "mEn": "thank you", "mVi": "cảm ơn" },
+    { "w": "不客气", "p": "bú kèqi", "mEn": "you are welcome", "mVi": "đừng khách sáo, không có gì" },
+    { "w": "对不起", "p": "duìbuqǐ", "mEn": "sorry", "mVi": "xin lỗi" },
+    { "w": "没关系", "p": "méi guānxi", "mEn": "no problem", "mVi": "không sao đâu" },
+    { "w": "再见", "p": "zàijiàn", "mEn": "see you again / bye bye", "mVi": "tạm biệt, hẹn gặp lại" },
+    { "w": "明天见", "p": "míngtiān jiàn", "mEn": "see you tomorrow", "mVi": "hẹn gặp lại ngày mai" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Hậu tố số nhiều「们」(men) cho đại từ nhân xưng và danh từ chỉ người",
+      "structure": "Đại từ / Danh từ chỉ người + 们 (men)",
+      "useVi": "Thêm「们」sau đại từ nhân xưng (我→我们, 你→你们, 他→他们, 她→她们) hoặc danh từ chỉ người (同学们, 朋友们). Lưu ý: KHÔNG dùng「们」cho đồ vật hoặc động vật (汉字们 ✗, 狗们 ✗).",
+      "examples": [
+        { "zh": "同学们好！", "p": "Tóngxué men hǎo!", "en": "Hello students!", "vi": "Chào các em học sinh!" },
+        { "zh": "朋友们", "p": "péngyou men", "en": "friends", "vi": "các bạn bè" }
+      ],
+      "notes": "Phân biệt: 他们 dùng cho nhóm nam hoặc cả nam lẫn nữ; 她们 chỉ dùng cho nhóm toàn nữ.",
+      "timeLabel": "01:18"
+    },
+    {
+      "t": "Đại từ nghi vấn「怎么样」(zěnmeyàng — thế nào?)",
+      "structure": "Subj. + 怎么样？",
+      "useVi": "Đứng cuối câu để hỏi tình trạng, đánh giá hoặc chất lượng của người, thời tiết, sự vật.",
+      "examples": [
+        { "zh": "你怎么样？", "p": "Nǐ zěnmeyàng?", "en": "How are you?", "vi": "Bạn dạo này thế nào?" },
+        { "zh": "天气怎么样？", "p": "Tiānqì zěnmeyàng?", "en": "How is the weather?", "vi": "Thời tiết thế nào?" },
+        { "zh": "他怎么样？", "p": "Tā zěnmeyàng?", "en": "How is he?", "vi": "Anh ấy thế nào?" },
+        { "zh": "这个怎么样？", "p": "Zhè ge zěnmeyàng?", "en": "How is this?", "vi": "Cái này thế nào?" }
+      ],
+      "timeLabel": "02:34"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue 1",
+      "timeLabel": "00:47",
+      "lines": [
+        { "speaker": "A", "zh": "同学们好！", "p": "Tóngxué men hǎo!", "en": "Hello students!", "vi": "Chào các em học sinh!" },
+        { "speaker": "B", "zh": "老师好！", "p": "Lǎoshī hǎo!", "en": "Hello teacher!", "vi": "Em chào cô/thầy ạ!" }
+      ]
+    },
+    {
+      "title": "Dialogue 2",
+      "timeLabel": "03:05",
+      "lines": [
+        { "speaker": "A", "zh": "你怎么样？", "p": "Nǐ zěnmeyàng?", "en": "How are you?", "vi": "Bạn khỏe không / thế nào?" },
+        { "speaker": "B", "zh": "我很好。你呢？", "p": "Wǒ hěn hǎo. Nǐ ne?", "en": "I am fine. And you?", "vi": "Tôi rất khỏe. Còn bạn thì sao?" },
+        { "speaker": "A", "zh": "我也很好。", "p": "Wǒ yě hěn hǎo.", "en": "I am fine too.", "vi": "Tôi cũng rất khỏe." }
+      ]
+    },
+    {
+      "title": "Dialogue 3",
+      "timeLabel": "04:21",
+      "lines": [
+        { "speaker": "A", "zh": "谢谢！", "p": "Xièxie!", "en": "Thank you!", "vi": "Cảm ơn!" },
+        { "speaker": "B", "zh": "不客气！", "p": "Bú kèqi!", "en": "You are welcome!", "vi": "Đừng khách sáo!" }
+      ]
+    },
+    {
+      "title": "Dialogue 4",
+      "timeLabel": "04:51",
+      "lines": [
+        { "speaker": "A", "zh": "对不起！", "p": "Duìbuqǐ!", "en": "Sorry!", "vi": "Xin lỗi!" },
+        { "speaker": "B", "zh": "没关系！", "p": "Méi guānxi!", "en": "No problem!", "vi": "Không sao đâu!" }
+      ]
+    },
+    {
+      "title": "Dialogue 5",
+      "timeLabel": "05:52",
+      "lines": [
+        { "speaker": "A", "zh": "再见！", "p": "Zàijiàn!", "en": "See you again! / Bye bye.", "vi": "Tạm biệt!" },
+        { "speaker": "B", "zh": "明天见！", "p": "Míngtiān jiàn!", "en": "See you tomorrow!", "vi": "Hẹn gặp lại ngày mai!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise 1 (03:35): Dịch sang tiếng Trung — 1. I am fine (我很好！), 2. Teacher, students (老师，同学们), 3. How are you? (你怎么样？).",
+    "Các cặp câu lịch sự cố định: 谢谢 ↔ 不客气 | 对不起 ↔ 没关系 | 再见 ↔ 明天见."
+  ]
+}

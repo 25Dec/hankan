@@ -1,0 +1,84 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Invitation and Reply",
+  "itemId": "74NZL",
+  "lessonTitle": "Lesson 14 可以请你跳舞吗? Kěyǐ Qǐnɡ Nǐ Tiàowǔ Mɑ ?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/74NZL/di-14ke",
+  "durationSec": 510,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "女", "p": "nǚ", "mEn": "female", "mVi": "nữ, giới nữ" },
+    { "w": "男", "p": "nán", "mEn": "male", "mVi": "nam, giới nam" },
+    { "w": "找", "p": "zhǎo", "mEn": "to look for", "mVi": "tìm, tìm kiếm" },
+    { "w": "铅笔", "p": "qiānbǐ", "mEn": "pencil", "mVi": "bút chì" },
+    { "w": "知道", "p": "zhīdào", "mEn": "to know; to get it", "mVi": "biết" },
+    { "w": "请", "p": "qǐng", "mEn": "to invite", "mVi": "mời" },
+    { "w": "跳舞", "p": "tiàowǔ", "mEn": "to dance", "mVi": "nhảy múa, khiêu vũ" },
+    { "w": "教", "p": "jiāo", "mEn": "to teach", "mVi": "dạy" },
+    { "w": "开始", "p": "kāishǐ", "mEn": "to start; begin", "mVi": "bắt đầu" },
+    { "w": "小白", "p": "Xiǎo Bái", "mEn": "Xiao Bai (proper noun)", "mVi": "Tiểu Bạch (tên riêng)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Bổ ngữ động lượng (Complement of Frequency): V + (了/过) + Số lần + Obj.",
+      "structure": "Verb + (了/过) + Số từ + 次 (cì) + Obj. (danh từ chung)",
+      "useVi": "Số lần hành động đặt ngay sau động từ (và trước tân ngữ chỉ vật/địa điểm như 中国, 电话).",
+      "examples": [
+        { "zh": "他去过一次中国。", "p": "Tā qùguo yí cì Zhōngguó.", "en": "He has been to China once.", "vi": "Anh ấy đã từng đi Trung Quốc một lần." },
+        { "zh": "那个人打了两次电话。", "p": "Nà gè rén dǎle liǎng cì diànhuà.", "en": "That person called twice.", "vi": "Người đó đã gọi điện thoại hai lần." }
+      ],
+      "timeLabel": "05:23"
+    },
+    {
+      "t": "Cấu trúc nhấn mạnh「是……的」(shì ... de): nhấn mạnh chủ thể hành động",
+      "structure": "Subj. + 是 (shì) + [Chủ thể thực hiện] + Verb + 的 (de)",
+      "useVi": "Dùng「是……的」cho hành động đã xảy ra trong quá khứ để nhấn mạnh AI là người thực hiện hành động đó.",
+      "examples": [
+        { "zh": "电话是谁打来的？", "p": "Diànhuà shì shuí dǎlái de?", "en": "Who was the phone call from?", "vi": "Điện thoại là do ai gọi tới vậy?" },
+        { "zh": "晚饭是妈妈做的。", "p": "Wǎnfàn shì māma zuò de.", "en": "Dinner was made by Mom.", "vi": "Bữa tối là do mẹ nấu đấy." }
+      ],
+      "timeLabel": "05:40"
+    },
+    {
+      "t": "Kết cấu chữ「的」(The \"的\" Phrase) tỉnh lược danh từ trung tâm",
+      "structure": "Adj. / Pron. / Clause + 的 (de) (tương đương một cụm danh từ)",
+      "useVi": "Khi danh từ đã rõ ngữ cảnh, có thể tỉnh lược và giữ lại「…的」(男的, 女的, 红的, 大的, 小的, 我的, 他买的).",
+      "examples": [
+        { "zh": "这本书是我的。", "p": "Zhè běn shū shì wǒ de.", "en": "This book is mine.", "vi": "Cuốn sách này là của tôi." },
+        { "zh": "苹果我喜欢红的。", "p": "Píngguǒ wǒ xǐhuan hóng de.", "en": "As for apples, I like the red ones.", "vi": "Táo thì tôi thích loại màu đỏ." },
+        { "zh": "我们都去买书了，他买的最多。", "p": "Wǒmen dōu qù mǎi shū le, tā mǎi de zuì duō.", "en": "We all went to buy books; he bought the most.", "vi": "Chúng tôi đều đi mua sách, số sách anh ấy mua là nhiều nhất." }
+      ],
+      "timeLabel": "06:11"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Có điện thoại tìm Tiểu Bạch",
+      "timeLabel": "01:23",
+      "lines": [
+        { "speaker": "A", "zh": "小白，今天有电话找你。", "p": "Xiǎobái, jīntiān yǒu diànhuà zhǎo nǐ.", "en": "Xiao Bai, someone called for you today.", "vi": "Tiểu Bạch, hôm nay có điện thoại tìm cậu đấy." },
+        { "speaker": "B", "zh": "是谁打来的？", "p": "Shì shuí dǎlái de?", "en": "Who called?", "vi": "Là ai gọi tới vậy?" },
+        { "speaker": "A", "zh": "他说是你的同学，已经打过两次了。", "p": "Tā shuō shì nǐ de tóngxué, yǐjīng dǎguo liǎng cì le.", "en": "He said he's your classmate and has already called twice.", "vi": "Anh ấy bảo là bạn học của cậu, đã gọi hai lần rồi." },
+        { "speaker": "B", "zh": "男的？女的？", "p": "Nán de? Nǚ de?", "en": "Male or female?", "vi": "Con trai hay con gái?" },
+        { "speaker": "A", "zh": "男的，他的手机号在那儿，铅笔写的。", "p": "Nán de, tā de shǒujī hào zài nàr, qiānbǐ xiě de.", "en": "Male, his cell number is over there, written in pencil.", "vi": "Con trai, số di động của anh ấy ở đằng kia, viết bằng bút chì đấy." },
+        { "speaker": "B", "zh": "好，知道了。", "p": "Hǎo, zhīdào le.", "en": "Okay, got it.", "vi": "Ừ, mình biết rồi." }
+      ]
+    },
+    {
+      "title": "Text (二) — Mời khiêu vũ",
+      "timeLabel": "01:40",
+      "lines": [
+        { "speaker": "A", "zh": "可以请你跳舞吗？", "p": "Kěyǐ qǐng nǐ tiàowǔ ma?", "en": "May I ask you to dance?", "vi": "Tôi có thể mời bạn khiêu vũ không?" },
+        { "speaker": "B", "zh": "对不起，我不会。", "p": "Duìbuqǐ, wǒ bú huì.", "en": "Sorry, I don't know how.", "vi": "Xin lỗi, tôi không biết nhảy." },
+        { "speaker": "A", "zh": "没关系，我可以教你。", "p": "Méiguānxi, wǒ kěyǐ jiāo nǐ.", "en": "It's okay, I can teach you.", "vi": "Không sao đâu, tôi có thể dạy bạn." },
+        { "speaker": "B", "zh": "好吧，谢谢你。", "p": "Hǎo ba, xièxie nǐ.", "en": "Alright, thank you.", "vi": "Được thôi, cảm ơn bạn." },
+        { "speaker": "A", "zh": "我们开始吧！", "p": "Wǒmen kāishǐ ba!", "en": "Let's begin!", "vi": "Chúng ta bắt đầu nhé!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cụm từ với「的」tỉnh lược trên slide (06:11): 红的 (cái màu đỏ), 大的 (cái to), 小的 (cái nhỏ), 男的 (người nam), 女的 (người nữ), 长的 (cái dài), 高的 (người/cái cao), 我的 (của tôi), 他的 (của anh ấy)."
+  ]
+}

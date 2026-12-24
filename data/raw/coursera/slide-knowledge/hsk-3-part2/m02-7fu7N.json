@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Practices and Test Strategies",
+  "itemId": "7fu7N",
+  "lessonTitle": "第五课 书写 Writing",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/7fu7N/shu-xie-shu-xie-di-71ti-di-80ti",
+  "durationSec": 439,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "地", "p": "de", "mEn": "adverbial marker before verb (高兴地笑了)", "mVi": "trợ từ trạng ngữ trước động từ (高兴地笑了)" },
+    { "w": "比较", "p": "bǐjiào", "mEn": "relatively; fairly", "mVi": "khá, tương đối" },
+    { "w": "环境", "p": "huánjìng", "mEn": "environment", "mVi": "môi trường" },
+    { "w": "成绩", "p": "chéngjì", "mEn": "grade; score", "mVi": "thành tích, điểm số" },
+    { "w": "提高", "p": "tígāo", "mEn": "to improve; to raise", "mVi": "nâng cao" },
+    { "w": "元", "p": "yuán", "mEn": "yuan (currency unit)", "mVi": "đồng nhân dân tệ" },
+    { "w": "中间", "p": "zhōngjiān", "mEn": "middle; in between", "mVi": "ở giữa" },
+    { "w": "裙子", "p": "qúnzi", "mEn": "skirt", "mVi": "váy" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phân biệt vị trí「地 (de)」vs「得 (de)」trong Viết Phần 1 (H31001 Câu 71–75)",
+      "structure": "Trạng ngữ + 地 + Động từ (他高兴地笑了)  vs.  Động từ + 得 + Bổ ngữ (环境变得越来越好了)",
+      "useVi": "Điểm hay nhầm nhất khi sắp xếp câu HSK 3:「地」đặt TRƯỚC động từ để miêu tả cách thức/thái độ (弟弟高兴地笑了);「得」đặt SAU động từ để dẫn ra bổ ngữ mức độ/kết quả (变得越来越好了).",
+      "examples": [
+        { "zh": "弟弟高兴地笑了。/ 上午的考试比较简单。", "p": "Dìdi gāoxìng de xiào le. / Shàngwǔ de kǎoshì bǐjiào jiǎndān.", "en": "Little brother smiled happily. / This morning's exam was relatively simple.", "vi": "Em trai vui vẻ cười lên. / Bài thi buổi sáng tương đối đơn giản." },
+        { "zh": "这个城市的环境变得越来越好了。/ 那位医生送给他一个礼物。", "p": "Zhège chéngshì de huánjìng biàn de yuè lái yuè hǎo le. / Nà wèi yīshēng sòng gěi tā yí ge lǐwù.", "en": "The environment of this city has become better and better. / That doctor gave him a gift.", "vi": "Môi trường thành phố này trở nên ngày càng tốt hơn. / Vị bác sĩ đó tặng anh ấy một món quà." }
+      ],
+      "timeLabel": "06:44"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "H31001 Writing I & II (Câu 71–80) — Đáp án hoàn chỉnh",
+      "timeLabel": "05:23",
+      "lines": [
+        { "speaker": "71", "zh": "弟弟 / 笑了 / 高兴地 → 弟弟高兴地笑了。", "p": "Dìdi gāoxìng de xiào le.", "en": "Little brother laughed happily.", "vi": "Em trai vui vẻ cười." },
+        { "speaker": "72", "zh": "简单 / 上午的考试 / 比较 → 上午的考试比较简单。", "p": "Shàngwǔ de kǎoshì bǐjiào jiǎndān.", "en": "This morning's exam was relatively easy.", "vi": "Bài thi buổi sáng khá đơn giản." },
+        { "speaker": "73", "zh": "越来越好 / 变得 / 这个城市的环境 / 了 → 这个城市的环境变得越来越好了。", "p": "Zhège chéngshì de huánjìng biàn de yuè lái yuè hǎo le.", "en": "This city's environment has become better and better.", "vi": "Môi trường của thành phố này trở nên ngày càng tốt hơn." },
+        { "speaker": "74", "zh": "送给他 / 那位 / 医生 / 一个礼物 → 那位医生送给他一个礼物。", "p": "Nà wèi yīshēng sòng gěi tā yí ge lǐwù.", "en": "That doctor gave him a gift.", "vi": "Vị bác sĩ đó tặng cho anh ấy một món quà." },
+        { "speaker": "75", "zh": "其他班的成绩 / 有 / 也 / 很大 / 提高 → 其他班的成绩也有很大提高。", "p": "Qítā bān de chéngjì yě yǒu hěn dà tígāo.", "en": "Other classes' grades also improved greatly.", "vi": "Thành tích các lớp khác cũng tiến bộ rất nhiều." },
+        { "speaker": "76–80", "zh": "76. 坐（出 chū）租车 | 77. 一（元 yuán）是10角 | 78. 姓什么、（叫 jiào）什么 | 79. （中 zhōng）间穿红裙子的 | 80. 不想吃（米 mǐ）饭了", "p": "76. chū(出) | 77. yuán(元) | 78. jiào(叫) | 79. zhōng(中) | 80. mǐ(米)", "en": "76. 出 | 77. 元 | 78. 叫 | 79. 中 | 80. 米", "vi": "Điền chữ Hán theo Pinyin: 76-出, 77-元, 78-叫, 79-中, 80-米." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Ôn tập cụm chữ Hán thường ra ở Viết Phần 2: 出租车 (chūzūchē), 元/角/分 (tiền tệ), 中间 (zhōngjiān), 米饭 (mǐfàn).",
+    "Lưu ý ngữ pháp Câu 75: 「有很大提高」dùng「提高」như danh từ làm tân ngữ của「有」."
+  ]
+}

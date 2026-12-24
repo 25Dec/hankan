@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Introduction of HSK Level 3 and Test Strategies",
+  "itemId": "4Y8Ls",
+  "lessonTitle": "第三课 听力第三和第四部分 Listening III and Listening IV",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/4Y8Ls/ting-li-ting-li-di-21-di-40ti",
+  "durationSec": 814,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "耳朵", "p": "ěrduo", "mEn": "ear", "mVi": "tai" },
+    { "w": "鼻子", "p": "bízi", "mEn": "nose", "mVi": "mũi" },
+    { "w": "帽子", "p": "màozi", "mEn": "hat", "mVi": "mũ, nón" },
+    { "w": "久", "p": "jiǔ", "mEn": "long (time)", "mVi": "lâu (让你久等了 = để bạn đợi lâu)" },
+    { "w": "经过", "p": "jīngguò", "mEn": "to pass by", "mVi": "đi qua" },
+    { "w": "图书馆", "p": "túshūguǎn", "mEn": "library", "mVi": "thư viện" },
+    { "w": "蛋糕", "p": "dàngāo", "mEn": "cake", "mVi": "bánh kem, bánh ngọt" },
+    { "w": "比赛", "p": "bǐsài", "mEn": "competition; match", "mVi": "cuộc thi, trận đấu" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Nghe Phần 3 & 4 (Câu 21–40 Trắc nghiệm ABC): 3 bước「读选项 → 抓关键信息 → 选择答案」",
+      "structure": "1. 读选项 (Đọc trước 3 phương án A/B/C đoán câu hỏi về Ai/Ở đâu/Mấy giờ/Làm gì) → 2. 抓关键信息 (Bắt đúng nhân vật hỏi: 男的 vs 女的) → 3. 选择答案",
+      "useVi": "Nghe Phần 3 (10 hội thoại 2 lượt) và Phần 4 (10 hội thoại dài 4–5 lượt) yêu cầu chọn A/B/C. Rất hay bẫy đổi người (Câu 22: Nam từ 银行, Nữ qua 书店 → hỏi 男的 chọn B 银行) và cách đọc giờ kém (差十分十二点 = 11:50).",
+      "examples": [
+        { "zh": "男：对不起，让你久等了，今天银行的人太多了。女：没关系，我刚才经过书店，去看了会儿书。问：男的刚从哪儿来？→ B 银行", "p": "Nán: Duìbuqǐ, ràng nǐ jiǔ děng le, jīntiān yínháng de rén tài duō le. Nǚ: Méi guānxi, wǒ gāngcái jīngguò shūdiàn... → B yínháng", "en": "M: Sorry to keep you waiting, the bank was too crowded. F: No worries, I passed a bookstore and read a bit. Q: Where did the man come from? -> B Bank", "vi": "Nam: Xin lỗi để bạn đợi lâu, hôm nay ngân hàng đông quá. Nữ: Không sao, mình ghé hiệu sách đọc chút sách. Hỏi: Nam vừa từ đâu tới? → B Ngân hàng." },
+        { "zh": "女：现在几点了？男：我看一下，现在差十分十二点。问：现在几点了？→ A 11:50", "p": "Nǚ: Xiànzài jǐ diǎn le? Nán: Wǒ kàn yíxià, xiànzài chà shí fēn shí'èr diǎn. → A 11:50", "en": "F: What time is it? M: Ten to twelve (11:50). -> A 11:50", "vi": "Nữ: Bây giờ mấy giờ rồi? Nam: 12 giờ kém 10 (11:50). → A 11:50." }
+      ],
+      "timeLabel": "11:32"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Sample Paper Listening III & IV (Câu 21–23 & 31–33)",
+      "timeLabel": "03:32",
+      "lines": [
+        { "speaker": "21", "zh": "女：你的耳朵和鼻子都红了。男：是啊，太冷了。我要买个帽子。问：男的怎么了？→ C 觉得很冷", "p": "Nǚ: Nǐ de ěrduo hé bízi dōu hóng le. Nán: Shì a, tài lěng le. Wǒ yào mǎi ge màozi. → C juéde hěn lěng", "en": "Ears and nose are red because it's too cold -> C Feels very cold.", "vi": "Tai và mũi đều đỏ lên vì quá lạnh → C Thấy rất lạnh." },
+        { "speaker": "22", "zh": "男：对不起，让你久等了，今天银行的人太多了。女：没关系，我刚才经过书店，去看了会儿书。问：男的刚从哪儿来？→ B 银行", "p": "Nán: Jīntiān yínháng de rén tài duō le. Nǚ: Wǒ gāngcái jīngguò shūdiàn... → B yínháng", "en": "Man came from the bank (woman passed bookstore) -> B Bank.", "vi": "Nam vừa từ ngân hàng tới (nữ ghé hiệu sách) → B Ngân hàng." },
+        { "speaker": "23", "zh": "女：现在几点了？男：我看一下，现在差十分十二点。问：现在几点了？→ A 11:50", "p": "Nǚ: Xiànzài jǐ diǎn le? Nán: Xiànzài chà shí fēn shí'èr diǎn. → A 11:50", "en": "Ten minutes short of 12 o'clock -> A 11:50.", "vi": "12 giờ kém 10 phút → A 11:50." },
+        { "speaker": "31", "zh": "男：你好，我想借这本书。女：好的。男：我可以借多长时间？女：一个月。问：他们在哪儿？→ C 图书馆", "p": "Nán: Nǐ hǎo, wǒ xiǎng jiè zhè běn shū... Wǒ kěyǐ jiè duō cháng shíjiān? Nǚ: Yí ge yuè. → C túshūguǎn", "en": "Borrowing a book for one month -> C Library.", "vi": "Mượn sách trong thời hạn 1 tháng → C Thư viện." },
+        { "speaker": "32", "zh": "女：我想要一个小一点儿的。男：您看这个可以吗？女：好。你们可以在上面写一句话，是吧？男：对，但不能太长。女：好，就写“祝你生日快乐”。问：女的在买什么？→ A 蛋糕", "p": "Nǚ: Nǐmen kěyǐ zài shàngmian xiě yí jù huà, shì ba?... Jiù xiě 'Zhù nǐ shēngrì kuàilè'. → A dàngāo", "en": "Asking to write 'Happy Birthday' on a smaller one -> A Cake.", "vi": "Yêu cầu viết chữ 'Chúc mừng sinh nhật' lên trên → A Bánh kem." },
+        { "speaker": "33", "zh": "男：周末你一般做什么呢？女：在家休息，看看书，上上网，有时候也去打篮球。男：是吗？你也喜欢打篮球？女：当然了。以前上学的时候我还经常参加学校的比赛呢。问：关于女的，可以知道什么？→ C 喜欢打篮球", "p": "Nǚ: Yǒushíhou yě qù dǎ lánqiú... Dāngrán le. Yǐqián shàngxué de shíhou wǒ hái jīngcháng cānjiā xuéxiào de bǐsài ne. → C xǐhuan dǎ lánqiú", "en": "Woman plays basketball and used to join school competitions -> C Likes playing basketball.", "vi": "Nữ thích chơi bóng rổ và trước đây hay tham gia giải đấu của trường → C Thích chơi bóng rổ." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Ôn cách nói giờ kém:「差 + số phút + số giờ + 点」— 差十分十二点 = 11:50 (chú ý phân biệt với 12:10 = 十二点十分).",
+    "Tổng kết đáp án Mẫu Phần 3 & 4: 21-C, 22-B, 23-A | 31-C, 32-A, 33-C."
+  ]
+}

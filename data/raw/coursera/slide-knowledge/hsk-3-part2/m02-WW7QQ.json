@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Practices and Test Strategies",
+  "itemId": "WW7QQ",
+  "lessonTitle": "第四课 阅读第三部分 Reading III",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/WW7QQ/yue-du-yue-du-di-61ti-di-70ti",
+  "durationSec": 487,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "努力", "p": "nǔlì", "mEn": "hard-working; to work hard", "mVi": "nỗ lực, chăm chỉ" },
+    { "w": "黑板", "p": "hēibǎn", "mEn": "blackboard", "mVi": "bảng đen" },
+    { "w": "故事", "p": "gùshi", "mEn": "story", "mVi": "câu chuyện" },
+    { "w": "满意", "p": "mǎnyì", "mEn": "satisfied", "mVi": "hài lòng" },
+    { "w": "迟到", "p": "chídào", "mEn": "to be late", "mVi": "đến muộn" },
+    { "w": "几乎", "p": "jīhū", "mEn": "almost; hardly (几乎不/没)", "mVi": "hầu như (几乎不/没 = hầu như không)" },
+    { "w": "变化", "p": "biànhuà", "mEn": "change", "mVi": "sự thay đổi" },
+    { "w": "街道", "p": "jiēdào", "mEn": "street", "mVi": "đường phố" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Bẫy Đọc hiểu cực phổ biến:「差点儿 + V.」(suýt nữa = chưa xảy ra) &「几乎 + 不/没 + V.」(hầu như không)",
+      "structure": "差点儿 (chàdiǎnr) + V. (= 没发生, chưa xảy ra)  |  几乎 (jīhū) + 不 / 没 + V. (gần như không)",
+      "useVi": "Điểm hay ra bẫy nhất trong Đọc Phần 3:「差点儿迟到」nghĩa là KHÔNG trễ (没有迟到),「差点儿忘了关门」nghĩa là KHÔNG quên đóng cửa; còn「几乎不/几乎没」biểu thị mức độ phủ định gần như tuyệt đối (我几乎不认识了 / 我昨天晚上几乎没睡).",
+      "examples": [
+        { "zh": "差点儿迟到 = 没有迟到。/ 差点儿结婚 = 没有结婚。", "p": "Chàdiǎnr chídào = méiyǒu chídào. / Chàdiǎnr jiéhūn = méiyǒu jiéhūn.", "en": "Almost late = not late. / Almost got married = did not get married.", "vi": "Suýt nữa đi muộn = không đi muộn. / Suýt nữa kết hôn = chưa kết hôn." },
+        { "zh": "经过那条街道时，我几乎不认识了。/ 我昨天晚上几乎没睡。", "p": "Jīngguò nà tiáo jiēdào shí, wǒ jīhū bú rènshi le. / Wǒ zuótiān wǎnshang jīhū méi shuì.", "en": "Passing that street, I hardly recognized it. / I barely slept last night.", "vi": "Đi qua con phố đó, tôi hầu như không nhận ra nữa. / Tối qua tôi gần như không ngủ." }
+      ],
+      "timeLabel": "07:16"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "H31001 Reading III (6 đoạn văn luyện tập) — Phân tích đáp án",
+      "timeLabel": "03:16",
+      "lines": [
+        { "speaker": "Đoạn 1", "zh": "人们常说，今天工作不努力，明天努力找工作。★ 这句话的意思主要是：→ 要努力工作", "p": "Jīntiān gōngzuò bù nǔlì, míngtiān nǔlì zhǎo gōngzuò. → yào nǔlì gōngzuò", "en": "Work hard today or hunt hard for a job tomorrow -> Need to work hard.", "vi": "Hôm nay không nỗ lực làm việc, ngày mai phải nỗ lực tìm việc → Cần nỗ lực làm việc." },
+        { "speaker": "Đoạn 2", "zh": "请大家把黑板上的这些词写在本子上，回家后用这些词语写一个小故事，别忘了，最少写100字。★ 说话人最可能是做什么的？→ A 老师", "p": "Bǎ hēibǎn shang de zhèxiē cí xiě zài běnzi shang... → A lǎoshī", "en": "Assigning homework from the blackboard -> A Teacher.", "vi": "Giao bài tập về nhà từ trên bảng đen → A Giáo viên." },
+        { "speaker": "Đoạn 3", "zh": "我对这儿很满意，虽然没有花园，但是离河边很近，那里有草地，有大树，还有鸟；虽然冬天天气很冷，但是空气新鲜，而且房间里一点儿也不冷。★ 使他觉得满意的是：→ C 离河很近", "p": "Suīrán méiyǒu huāyuán, dànshì lí hébiān hěn jìn... → C lí hé hěn jìn", "en": "Satisfied because it's close to the river -> C Close to the river.", "vi": "Tuy không có vườn hoa nhưng rất gần bờ sông → C Rất gần sông." },
+        { "speaker": "Đoạn 4", "zh": "昨天晚上睡得太晚，今天起床时已经八点多了……差点儿忘了关门。到了公司，会议已经开始了，没办法，我只能站在外面等休息时间。★ 他今天早上怎么样？→ B 迟到了", "p": "Chàdiǎnr wàng le guānmén... dào le gōngsī, huìyì yǐjīng kāishǐ le. → B chídào le", "en": "Almost forgot to close door (didn't forget), arrived after meeting started -> B Was late.", "vi": "Suýt quên đóng cửa (không quên), tới công ty cuộc họp đã bắt đầu → B Đã đi muộn." },
+        { "speaker": "Đoạn 5", "zh": "下班后，在路上遇到一个老同学，好久没见面，我们就在公司旁边那个咖啡馆里坐了坐，一边喝咖啡一边说了些过去的事，所以回来晚了。★ 根据这段话，可以知道：→ A 他现在回到家了", "p": "Zài gōngsī pángbiān nàge kāfēiguǎn lǐ zuò le zuò... suǒyǐ huílái wǎn le. → A tā xiànzài huídào jiā le", "en": "Came back late after chatting at the cafe -> A He is back home now.", "vi": "Vì ngồi quán cà phê cạnh công ty nên về muộn → A Bây giờ anh ấy đã về tới nhà." },
+        { "speaker": "Đoạn 6", "zh": "我去年春节去过一次上海，今年再去的时候，发现那里的变化非常大。经过那条街道时，我几乎不认识了。★ 根据这段话，可以知道：→ B 上海变化很大", "p": "Fāxiàn nàlǐ de biànhuà fēicháng dà. Jīngguò nà tiáo jiēdào shí, wǒ jīhū bú rènshi le. → B Shànghǎi biànhuà hěn dà", "en": "Shanghai changed so much that the street was barely recognizable -> B Shanghai changed a lot.", "vi": "Đi qua con phố hầu như không nhận ra nữa → B Thượng Hải thay đổi rất lớn." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Tổng kết từ khóa cần cảnh giác (07:16): 「差点儿 + V.」(= 没有 V., suýt nữa thôi chứ chưa xảy ra) và 「几乎不 / 几乎没」(= hầu như không).",
+    "Mẹo loại trừ: Chú ý mốc thời gian「回来晚了」(đã về rồi ≠ đang uống cà phê) và vị trí「公司旁边」(≠ 公园旁边)."
+  ]
+}

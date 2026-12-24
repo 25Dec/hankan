@@ -1,0 +1,120 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 5,
+  "moduleTitle": "汉语知识与技能·五 听力理解篇（二）",
+  "itemId": "piizA",
+  "lessonTitle": "第23课 网络与技术 (Nghe hiểu — Mạng & Công nghệ: ổ cứng di động, lập trình, 病毒 & 下载/上传)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/piizA/zhi-shi-yu-ji-neng-di-23ke",
+  "durationSec": 581,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "移动", "p": "yídòng", "mEn": "v./adj. to move; mobile/portable", "mVi": "di động, di chuyển" },
+    { "w": "硬盘", "p": "yìngpán", "mEn": "n. hard disk / hard drive", "mVi": "ổ cứng" },
+    { "w": "空间", "p": "kōngjiān", "mEn": "n. space; storage capacity", "mVi": "không gian, dung lượng" },
+    { "w": "部", "p": "bù", "mEn": "m.w. (for movies, phones, books)", "mVi": "bộ (lượng từ phim ảnh)" },
+    { "w": "动画片", "p": "dònghuàpiàn", "mEn": "n. cartoon; animated film", "mVi": "phim hoạt hình" },
+    { "w": "删掉", "p": "shāndiào", "mEn": "v. to delete; to erase", "mVi": "xóa bỏ" },
+    { "w": "计算机", "p": "jìsuànjī", "mEn": "n. computer", "mVi": "máy tính, tin học" },
+    { "w": "数据", "p": "shùjù", "mEn": "n. data", "mVi": "dữ liệu" },
+    { "w": "分析", "p": "fēnxī", "mEn": "v./n. to analyze; analysis", "mVi": "phân tích" },
+    { "w": "程序", "p": "chéngxù", "mEn": "n. program; procedure", "mVi": "chương trình, phần mềm" },
+    { "w": "编写", "p": "biānxiě", "mEn": "v. to write; to code/compile", "mVi": "viết mã, biên soạn" },
+    { "w": "病毒", "p": "bìngdú", "mEn": "n. virus (biological or computer)", "mVi": "vi-rút" },
+    { "w": "下载", "p": "xiàzǎi", "mEn": "v. to download (antonym: 上传)", "mVi": "tải xuống (trái nghĩa: 上传 tải lên)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Từ vựng công nghệ HSK 5: 病毒, cặp trái nghĩa 下载 ↔ 上传 & bổ ngữ khả năng 放不下了",
+      "structure": "V + 不下 (放不下了 = không chứa nổi nữa) | 病毒性感冒 / 中病毒了 / 杀病毒 / 防毒软件 | 下载电影/图片 ↔ 上传图片",
+      "useVi": "Lưu ý bổ ngữ khả năng 放不下 (không đủ chỗ chứa) trong tình huống lưu trữ máy tính. Từ 病毒 dùng cả trong y tế (病毒性感冒) và máy tính (中病毒了 = dính virus, 杀病毒 = diệt virus, 防毒软件 = phần mềm diệt virus). Phát âm chuẩn: 下载 đọc xiàzǎi (thanh 3).",
+      "timeLabel": "08:20",
+      "examples": [
+        {
+          "zh": "你的移动硬盘空间不够，这部动画片放不下了。",
+          "p": "Nǐ de yídòng yìngpán kōngjiān bú gòu, zhè bù dònghuàpiàn fàng bú xià le.",
+          "en": "Your portable hard drive doesn't have enough space; this cartoon won't fit.",
+          "vi": "Ổ cứng di động của bạn không đủ dung lượng, bộ phim hoạt hình này không chép vào nổi nữa."
+        },
+        {
+          "zh": "电脑中病毒了，需要用防毒软件杀病毒。",
+          "p": "Diànnǎo zhòng bìngdú le, xūyào yòng fángdú ruǎnjiàn shā bìngdú.",
+          "en": "The computer got a virus and needs antivirus software to remove it.",
+          "vi": "Máy tính bị nhiễm vi-rút rồi, cần dùng phần mềm diệt vi-rút để quét."
+        },
+        {
+          "zh": "下载电影 / 下载图片 ↔ 上传图片。",
+          "p": "Xiàzǎi diànyǐng / xiàzǎi túpiàn ↔ shàngchuán túpiàn.",
+          "en": "Download movies/images ↔ Upload images.",
+          "vi": "Tải phim / tải ảnh xuống ↔ Tải ảnh lên."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听对话 1 — 移动硬盘空间不足 (Ổ cứng di động hết dung lượng)",
+      "timeLabel": "04:04",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "你的移动硬盘空间不够，这部动画片放不下了。",
+          "p": "Nǐ de yídòng yìngpán kōngjiān bú gòu, zhè bù dònghuàpiàn fàng bú xià le.",
+          "vi": "Ổ cứng di động của cậu không đủ chỗ, bộ phim hoạt hình này không chứa nổi nữa."
+        },
+        {
+          "speaker": "女",
+          "zh": "先等一下，我把里面看过的电影都删掉。",
+          "p": "Xiān děng yíxià, wǒ bǎ lǐmiàn kànguo de diànyǐng dōu shāndiào.",
+          "vi": "Đợi chút, để mình xóa hết mấy bộ phim đã xem bên trong đi."
+        },
+        {
+          "speaker": "问",
+          "zh": "移动硬盘怎么了？（A 被偷了 B 空间不足 C 质量不好 D 中病毒了 → Đáp án: B）",
+          "p": "Yídòng yìngpán zěnme le?",
+          "vi": "Ổ cứng di động bị sao? → B. Không đủ dung lượng (空间不够 = 空间不足)."
+        }
+      ]
+    },
+    {
+      "title": "听对话 2 — 数据分析与程序编写 (Nhờ người hỗ trợ lập trình)",
+      "timeLabel": "07:48",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "你认识学计算机专业的人吗？",
+          "p": "Nǐ rènshi xué jìsuànjī zhuānyè de rén ma?",
+          "vi": "Bạn có quen ai học chuyên ngành khoa học máy tính không?"
+        },
+        {
+          "speaker": "女",
+          "zh": "认识几个，有什么事吗？",
+          "p": "Rènshi jǐ ge, yǒu shénme shì ma?",
+          "vi": "Quen vài người, có việc gì thế?"
+        },
+        {
+          "speaker": "男",
+          "zh": "我们最近在做数据分析，有一些程序编写上的问题……",
+          "p": "Wǒmen zuìjìn zài zuò shùjù fēnxī, yǒu yìxiē chéngxù biānxiě shàng de wèntí...",
+          "vi": "Dạo này bọn mình đang làm phân tích dữ liệu, gặp một số vấn đề về viết chương trình..."
+        },
+        {
+          "speaker": "女",
+          "zh": "那我帮你联系一下，我正好有个同学在做程序开发。",
+          "p": "Nà wǒ bāng nǐ liánxì yíxià, wǒ zhènghǎo yǒu ge tóngxué zài zuò chéngxù kāifā.",
+          "vi": "Vậy để mình liên hệ giúp, mình vừa khéo có một bạn học đang làm phát triển phần mềm."
+        },
+        {
+          "speaker": "问",
+          "zh": "男的遇到了哪方面的问题？（A 程序编写 B 网站建设 C 产品开发 D 课程安排 → Đáp án: A）",
+          "p": "Nánde yùdàole nǎ fāngmiàn de wèntí?",
+          "vi": "Người nam gặp vấn đề ở mảng nào? → A. Viết chương trình / lập trình."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cặp từ đồng nghĩa trong Nghe hiểu: 空间不够 ↔ 空间不足.",
+    "Cụm từ chuyên ngành IT hay gặp: 数据分析 (phân tích dữ liệu), 程序编写 (viết mã/lập trình), 程序开发 (phát triển phần mềm)."
+  ]
+}

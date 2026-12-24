@@ -1,0 +1,160 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 6,
+  "moduleTitle": "第六周 教育与成功 (WEEK 6 EDUCATION AND SUCCESS)",
+  "itemId": "Oq7vF",
+  "lessonTitle": "第3课 选择专业 (Lesson 3 To choose a major)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/Oq7vF/xuan-ze-zhuan-ye-xuanze-zhuanye",
+  "durationSec": 490,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "既然", "p": "jìrán", "mEn": "conj. since; now that", "mVi": "đã… (thì), vì đã" },
+    { "w": "国际", "p": "guójì", "mEn": "adj. international", "mVi": "quốc tế" },
+    { "w": "反对", "p": "fǎnduì", "mEn": "v. to oppose", "mVi": "phản đối" },
+    { "w": "将来", "p": "jiānglái", "mEn": "n. future", "mVi": "tương lai" },
+    { "w": "也许", "p": "yěxǔ", "mEn": "adv. maybe; perhaps", "mVi": "có lẽ, biết đâu" },
+    { "w": "主意", "p": "zhǔyi", "mEn": "n. idea", "mVi": "ý định, chủ ý" },
+    { "w": "得", "p": "děi", "mEn": "v. must; have to", "mVi": "phải, cần phải" },
+    { "w": "意见", "p": "yìjiàn", "mEn": "n. opinion", "mVi": "ý kiến" },
+    { "w": "商量", "p": "shāngliang", "mEn": "v. to consult; discuss", "mVi": "thương lượng, bàn bạc" },
+    { "w": "毕业", "p": "bìyè", "mEn": "v. to graduate", "mVi": "tốt nghiệp" },
+    { "w": "硕士", "p": "shuòshì", "mEn": "n. master (degree)", "mVi": "thạc sĩ" },
+    { "w": "老家", "p": "lǎojiā", "mEn": "n. hometown", "mVi": "quê nhà" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "既然……，(那)就…… (đã… thì… — suy luận từ tiền đề sẵn có)",
+      "structure": "既然 + Tiền đề đã xác định，(那)就 + Đề xuất / Kết luận",
+      "useVi": "Cặp liên từ đưa ra một sự thật/tiền đề đã rõ ràng ở vế đầu, từ đó rút ra đề nghị hoặc kết luận ở vế sau ('đã… thì…').",
+      "timeLabel": "01:07",
+      "examples": [
+        {
+          "zh": "既然你不喜欢新闻专业，那就再考虑考虑其他专业吧。",
+          "p": "Jìrán nǐ bù xǐhuan xīnwén zhuānyè, nà jiù zài kǎolǜ kǎolǜ qítā zhuānyè ba.",
+          "en": "Since you don't like journalism, then consider other majors.",
+          "vi": "Đã không thích ngành báo chí thì hãy cân nhắc thêm các ngành khác đi."
+        },
+        {
+          "zh": "既然你不愿意将来后悔，那现在就不要这么快做决定。",
+          "p": "Jìrán nǐ bú yuànyì jiānglái hòuhuǐ, nà xiànzài jiù búyào zhème kuài zuò juédìng.",
+          "en": "Since you don't want to regret later, don't make a hasty decision now.",
+          "vi": "Đã không muốn tương lai hối hận thì bây giờ đừng quyết định vội vàng như thế."
+        }
+      ]
+    },
+    {
+      "t": "也许 (có lẽ — phỏng đoán) & Láy động từ ABAB (商量商量 / 考虑考虑)",
+      "structure": "也许 + S + 会 + V | Động từ ABAB (商量商量, 考虑考虑)",
+      "useVi": "也许 biểu thị phỏng đoán không chắc chắn ('có lẽ'); láy động từ hai âm tiết dạng ABAB làm dịu ngữ khí, chỉ hành động thử/một chút.",
+      "timeLabel": "01:55",
+      "examples": [
+        {
+          "zh": "也许最后你会改变主意的。",
+          "p": "Yěxǔ zuìhòu nǐ huì gǎibiàn zhǔyi de.",
+          "en": "Maybe in the end you will change your mind.",
+          "vi": "Có lẽ cuối cùng con sẽ đổi ý đấy."
+        },
+        {
+          "zh": "那我回去再和他商量商量。",
+          "p": "Nà wǒ huíqù zài hé tā shāngliang shāngliang.",
+          "en": "Then I'll go back and talk it over with him.",
+          "vi": "Vậy tôi về bàn bạc thêm với cháu một chút."
+        }
+      ]
+    },
+    {
+      "t": "得 (děi — phải / cần phải)",
+      "structure": "S + (还)得 + V",
+      "useVi": "Động từ năng nguyện khẩu ngữ đọc là děi biểu thị sự cần thiết hoặc bắt buộc ('phải, cần phải').",
+      "timeLabel": "04:51",
+      "examples": [
+        {
+          "zh": "这主要还得看孩子自己的意见。",
+          "p": "Zhè zhǔyào hái děi kàn háizi zìjǐ de yìjiàn.",
+          "en": "This mainly still depends on the child's own opinion.",
+          "vi": "Việc này chủ yếu vẫn phải xem ý kiến của chính đứa trẻ."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 (Reading · H41003-69)",
+      "timeLabel": "01:55",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "既然你不喜欢新闻专业，那就再考虑考虑其他专业吧，中文、国际关系什么的，妈和你爸都不反对。但是为了将来不后悔，不要这么快做决定，至少应该去了解一下这个专业，也许最后你会改变主意的。",
+          "p": "Jìrán nǐ bù xǐhuan xīnwén zhuānyè, nà jiù zài kǎolǜ kǎolǜ qítā zhuānyè ba, Zhōngwén, guójì guānxì shénme de, mā hé nǐ bà dōu bù fǎnduì. Dànshì wèile jiānglái bú hòuhuǐ, búyào zhème kuài zuò juédìng, zhìshǎo yīnggāi qù liǎojiě yíxià zhège zhuānyè, yěxǔ zuìhòu nǐ huì gǎibiàn zhǔyi de.",
+          "vi": "Đã không thích ngành báo chí thì con cứ cân nhắc các ngành khác đi, tiếng Trung hay quan hệ quốc tế gì đó, mẹ và bố đều không phản đối. Nhưng để sau này không hối hận thì đừng vội quyết định, ít nhất nên đi tìm hiểu qua ngành này, biết đâu cuối cùng con sẽ đổi ý."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 1 (Listening 1)",
+      "timeLabel": "04:51",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "刘师傅，您孩子要上大学了吧？",
+          "p": "Liú shīfu, nín háizi yào shàng dàxué le ba?",
+          "vi": "Bác Lưu, con bác sắp vào đại học rồi phải không?"
+        },
+        {
+          "speaker": "男",
+          "zh": "我正想找你呢，你说让他报个什么专业好呢？国际关系？",
+          "p": "Wǒ zhèng xiǎng zhǎo nǐ ne, nǐ shuō ràng tā bào ge shénme zhuānyè hǎo ne? Guójì guānxì?",
+          "vi": "Tôi đang định tìm cô đây, cô bảo cho cháu đăng ký ngành nào thì tốt? Quan hệ quốc tế nhé?"
+        },
+        {
+          "speaker": "女",
+          "zh": "这主要还得看孩子自己的意见。",
+          "p": "Zhè zhǔyào hái děi kàn háizi zìjǐ de yìjiàn.",
+          "vi": "Cái này chủ yếu vẫn phải xem ý kiến của chính cháu."
+        },
+        {
+          "speaker": "男",
+          "zh": "也对，那我回去再和他商量商量。",
+          "p": "Yě duì, nà wǒ huíqù zài hé tā shāngliang shāngliang.",
+          "vi": "Cũng phải, vậy tôi về bàn bạc lại với cháu xem sao."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 2 (Listening 2)",
+      "timeLabel": "06:43",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "大学毕业后就没联系了，你现在在哪儿工作呢？",
+          "p": "Dàxué bìyè hòu jiù méi liánxì le, nǐ xiànzài zài nǎr gōngzuò ne?",
+          "vi": "Từ lúc tốt nghiệp đại học đến giờ không liên lạc, giờ cậu làm việc ở đâu?"
+        },
+        {
+          "speaker": "男",
+          "zh": "毕业后在老家工作了一年，然后又考上了北京大学，读研究生。",
+          "p": "Bìyè hòu zài lǎojiā gōngzuòle yìnián, ránhòu yòu kǎoshàngle Běijīng Dàxué, dú yánjiūshēng.",
+          "vi": "Sau khi tốt nghiệp mình làm ở quê một năm, rồi thi đỗ Đại học Bắc Kinh học cao học."
+        },
+        {
+          "speaker": "女",
+          "zh": "真厉害！是硕士了。你读什么专业？几年？",
+          "p": "Zhēn lìhai! Shì shuòshì le. Nǐ dú shénme zhuānyè? Jǐ nián?",
+          "vi": "Giỏi quá! Thành thạc sĩ rồi. Cậu học ngành gì? Mấy năm?"
+        },
+        {
+          "speaker": "男",
+          "zh": "教育学，三年。",
+          "p": "Jiàoyùxué, sān nián.",
+          "vi": "Giáo dục học, ba năm."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu (03:15): 根据这段话，可以知道他：→ C. 想换专业 (Muốn đổi ngành).",
+    "Câu hỏi Nghe hiểu 1 (05:23): 女的是什么看法？→ D. 让孩子决定 (Để con tự quyết định).",
+    "Câu hỏi Nghe hiểu 2 (07:16): 女的为什么说男的很厉害？→ C. 他是研究生 (Anh ấy là nghiên cứu sinh)."
+  ]
+}

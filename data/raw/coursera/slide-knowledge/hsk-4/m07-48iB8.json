@@ -1,0 +1,90 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 7,
+  "moduleTitle": "第7周 HSK4级听力-1 (WEEK 7 HSK 4-LEVEL LISTENING COMPREHENSION-1)",
+  "itemId": "48iB8",
+  "lessonTitle": "第4课 听力4  (Lesson 1 Listening comprehension part III)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/48iB8/ting-li-4",
+  "durationSec": 866,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "可怜", "p": "kělián", "mEn": "adj. pitiful; poor", "mVi": "đáng thương" },
+    { "w": "丈夫", "p": "zhàngfu", "mEn": "n. husband", "mVi": "chồng" },
+    { "w": "适应", "p": "shìyìng", "mEn": "v. to adapt to", "mVi": "thích nghi" },
+    { "w": "主动", "p": "zhǔdòng", "mEn": "adj. active; take the initiative", "mVi": "chủ động" },
+    { "w": "无疑", "p": "wúyí", "mEn": "adv. undoubtedly", "mVi": "không nghi ngờ gì nữa" },
+    { "w": "超出", "p": "chāochū", "mEn": "v. to exceed; go beyond", "mVi": "vượt quá" },
+    { "w": "范围", "p": "fànwéi", "mEn": "n. scope; range", "mVi": "phạm vi" },
+    { "w": "丢脸", "p": "diūliǎn", "mEn": "v. lose face", "mVi": "mất mặt" },
+    { "w": "信任", "p": "xìnrèn", "mEn": "v. to trust", "mVi": "tin tưởng" },
+    { "w": "道歉", "p": "dàoqiàn", "mEn": "v. to apologize", "mVi": "xin lỗi" },
+    { "w": "粗心", "p": "cūxīn", "mEn": "adj. careless", "mVi": "bất cẩn, cẩu thả" },
+    { "w": "激动", "p": "jīdòng", "mEn": "adj. excited; agitated", "mVi": "kích động, xúc động" },
+    { "w": "友好", "p": "yǒuhǎo", "mEn": "adj. friendly", "mVi": "thân thiện" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Nghe HSK 4 Phần 3 — Đoạn văn ngắn trả lời 2 câu hỏi liên tiếp (Câu 36–45)",
+      "structure": "Đọc trước cả 2 câu (VD: 36 & 37) → Gạch chân chủ thể/ý chính → Nghe theo thứ tự câu (câu 1 thường ở nửa đầu, câu 2 ở nửa sau/ý tổng kết)",
+      "useVi": "Mỗi đoạn văn ngắn ở cuối Phần 3 đi kèm 2 câu hỏi liên tiếp: câu đầu thường hỏi chi tiết cụ thể trong đoạn, câu sau hỏi kết luận hoặc thông điệp chính ('这段话主要想告诉我们什么').",
+      "timeLabel": "12:04",
+      "examples": [
+        {
+          "zh": "不要总想着去改变你身边的人，要学会去适应别人……如果大家都学会去适应别人，那么生活会更美好。",
+          "p": "Búyào zǒng xiǎngzhe qù gǎibiàn nǐ shēnbiān de rén, yào xuéhuì qù shìyìng biérén... Rúguǒ dàjiā dōu xuéhuì qù shìyìng biérén, nàme shēnghuó huì gèng měihǎo.",
+          "en": "Don't always try to change those around you; learn to adapt to others... Then life will be better.",
+          "vi": "Đừng luôn nghĩ tới việc thay đổi người bên cạnh mà hãy học cách thích nghi với người khác… khi đó cuộc sống sẽ tươi đẹp hơn."
+        },
+        {
+          "zh": "对那些超出自己能力范围的事情，最好还是先考虑考虑。否则，最后事情没办成，不仅自己觉得丢脸，而且别人有可能不再信任你。",
+          "p": "Duì nàxiē chāochū zìjǐ nénglì fànwéi de shìqing, zuìhǎo háishi xiān kǎolǜ kǎolǜ. Fǒuzé, zuìhòu shìqing méi bànchéng, bùjǐn zìjǐ juéde diūliǎn, érqiě biérén yǒu kěnéng bú zài xìnrèn nǐ.",
+          "en": "For matters beyond your capability, it's best to think carefully first. Otherwise you'll lose face and others may stop trusting you.",
+          "vi": "Với những việc vượt quá phạm vi năng lực, tốt nhất nên cân nhắc trước; nếu không làm hỏng sẽ vừa mất mặt vừa mất niềm tin."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Đề mẫu Nghe Phần 3 — Đoạn 36–37 (Chuyện con trai & con gái)",
+      "timeLabel": "05:55",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "两个女人在聊天儿，一个问：“你儿子还好吧？”另一个说：“他很可怜，他妻子太懒，不做饭，不洗衣服，连孩子也不带。”“那女儿呢？”“她生活得很好。”女人笑了：“她找了个好丈夫，家里的事都由她先生做。”",
+          "p": "Liǎng ge nǚrén zài liáotiānr, yí ge wèn: “Nǐ érzi hái hǎo ba?” Lìng yí ge shuō: “Tā hěn kělián, tā qīzi tài lǎn, bú zuòfàn, bù xǐ yīfu, lián háizi yě bú dài.” “Nà nǚ'ér ne?” “Tā shēnghuó de hěn hǎo.” Nǚrén xiàole: “Tā zhǎole ge hǎo zhàngfu, jiāli de shì dōu yóu tā xiānsheng zuò.”",
+          "vi": "Hai người phụ nữ trò chuyện, một người hỏi: 'Con trai chị ổn chứ?' Người kia đáp: 'Nó đáng thương lắm, vợ nó lười quá, chẳng nấu cơm, chẳng giặt đồ, ngay cả con cũng không trông.' 'Thế còn con gái?' 'Nó sống rất tốt, lấy được ông chồng tốt, việc nhà đều do chồng nó làm hết.'"
+        }
+      ]
+    },
+    {
+      "title": "Đề mẫu Nghe Phần 3 — Đoạn 38–39 (Học cách thích nghi)",
+      "timeLabel": "07:32",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "不要总想着去改变你身边的人，要学会去适应别人。要知道，改变一个人很困难，也不容易被人接受。如果别人总是想改变你，你会高兴吗？相反，如果大家都学会去适应别人，那么生活会更美好，人的心情也会愉快。",
+          "p": "Búyào zǒng xiǎngzhe qù gǎibiàn nǐ shēnbiān de rén, yào xuéhuì qù shìyìng biérén. Yào zhīdào, gǎibiàn yí ge rén hěn kùnnan, yě bù róngyì bèi rén jiēshòu. Rúguǒ biérén zǒngshì xiǎng gǎibiàn nǐ, nǐ huì gāoxìng ma? Xiāngfǎn, rúguǒ dàjiā dōu xuéhuì qù shìyìng biérén, nàme shēnghuó huì gèng měihǎo, rén de xīnqíng yě huì yúkuài.",
+          "vi": "Đừng luôn nghĩ đến việc thay đổi người quanh mình mà hãy học cách thích nghi. Thay đổi người khác rất khó và chẳng ai dễ chấp nhận. Nếu người khác cứ muốn đổi bạn, bạn có vui không? Ngược lại, ai cũng biết thích nghi thì cuộc sống sẽ tốt đẹp và vui vẻ hơn."
+        }
+      ]
+    },
+    {
+      "title": "Đề mẫu Nghe Phần 3 — Đoạn 40–41 (Biết nói 'Không')",
+      "timeLabel": "10:27",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "努力把事情做到最好，这无疑是对的。不过，当别人请你帮忙时，对那些超出自己能力范围的事情，最好还是先考虑考虑。否则，最后事情没办成，不仅自己觉得丢脸，而且别人有可能不再信任你。",
+          "p": "Nǔlì bǎ shìqing zuòdào zuì hǎo, zhè wúyí shì duì de. Búguò, dāng biérén qǐng nǐ bāngmáng shí, duì nàxiē chāochū zìjǐ nénglì fànwéi de shìqing, zuìhǎo háishi xiān kǎolǜ kǎolǜ. Fǒuzé, zuìhòu shìqing méi bànchéng, bùjǐn zìjǐ juéde diūliǎn, érqiě biérén yǒu kěnéng bú zài xìnrèn nǐ.",
+          "vi": "Cố gắng làm tốt nhất mọi việc chắc chắn là đúng. Tuy nhiên khi người khác nhờ giúp việc vượt quá năng lực bản thân, tốt nhất nên cân nhắc trước. Nếu không làm hỏng việc vừa mất mặt vừa có thể khiến người khác mất niềm tin."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Đáp án 6 câu mẫu đoạn văn (slide 13:08): 36-D (妻子很懒), 37-A (结婚了 — 找了个好丈夫), 38-C (不高兴), 39-D (主动适应别人), 40-D (要考虑一下), 41-D (要学会说“不”).",
+    "Cụm từ ăn điểm Nghe Phần 3: 无疑 (không nghi ngờ gì), 超出能力范围 (vượt quá phạm vi năng lực), 觉得丢脸 (thấy mất mặt)."
+  ]
+}

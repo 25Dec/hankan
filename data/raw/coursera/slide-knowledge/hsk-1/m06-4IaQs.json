@@ -1,0 +1,69 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 6,
+  "moduleTitle": "Traffic and directions",
+  "itemId": "4IaQs",
+  "lessonTitle": "Lesson 2 我走路回家 Wǒ zǒulù huíjiā I will walk home",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/4IaQs/lecture",
+  "durationSec": 575,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "开车", "p": "kāichē", "mEn": "to drive", "mVi": "lái xe" },
+    { "w": "要", "p": "yào", "mEn": "need, take (time), will", "mVi": "cần, mất (thời gian)" },
+    { "w": "分钟", "p": "fēnzhōng", "mEn": "minute (duration)", "mVi": "phút (thời lượng)" },
+    { "w": "会", "p": "huì", "mEn": "will (likelihood/prediction)", "mVi": "sẽ (dự đoán khả năng xảy ra)" },
+    { "w": "听见", "p": "tīngjiàn", "mEn": "hear", "mVi": "nghe thấy" },
+    { "w": "回家", "p": "huíjiā", "mEn": "go home", "mVi": "về nhà" },
+    { "w": "打车", "p": "dǎchē", "mEn": "take a taxi", "mVi": "bắt taxi" },
+    { "w": "回去", "p": "huíqù", "mEn": "go back", "mVi": "đi về, quay về" },
+    { "w": "走路", "p": "zǒulù", "mEn": "walk", "mVi": "đi bộ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "「会」(huì) dự đoán sự việc tương lai & bổ ngữ kết quả「听见」(nghe thấy)",
+      "structure": "Time + 会 + Verb (今天会下雨吗？) | Subj. + 听见 + 了 + 吗？",
+      "useVi": "Ngoài chỉ kỹ năng học được,「会」còn dự đoán khả năng xảy ra trong tương lai (sẽ);「听见」nhấn mạnh kết quả đã nghe thấy âm thanh.",
+      "examples": [
+        { "zh": "今天会下雨吗？— 会。你听见了吗？现在外面下雨了。", "p": "Jīntiān huì xiàyǔ ma? — Huì. Nǐ tīngjiàn le ma? Xiànzài wàimiàn xiàyǔ le.", "en": "Will it rain today? — Yes. Did you hear? It's raining outside now.", "vi": "Hôm nay trời có mưa không? — Có đấy. Bạn nghe thấy chưa? Ngoài trời đang mưa rồi." }
+      ],
+      "timeLabel": "06:11"
+    },
+    {
+      "t": "Số ước lượng liền kề「四、五十分钟」& cách nói thời lượng với「要」",
+      "structure": "要 + Verb + 多少分钟？ | [Số 1]、[Số 2] + Đơn vị (四、五十分钟)",
+      "useVi": "Đặt hai chữ số liên tiếp cạnh nhau biểu thị ước lượng \"40 đến 50 phút\";「要」diễn tả cần mất bao nhiêu thời gian.",
+      "examples": [
+        { "zh": "要开多少分钟？— 四、五十分钟。", "p": "Yào kāi duōshao fēnzhōng? — Sì, wǔshí fēnzhōng.", "en": "How many minutes does it take to drive? — 40 to 50 minutes.", "vi": "Lái xe mất bao nhiêu phút? — Khoảng 40, 50 phút." },
+        { "zh": "我打车回去。— 雨不大，我走路回家。", "p": "Wǒ dǎchē huíqù. — Yǔ bú dà, wǒ zǒulù huíjiā.", "en": "I'll take a taxi back. — The rain isn't heavy, I'll walk home.", "vi": "Mình bắt taxi về. — Mưa không to, mình đi bộ về nhà." }
+      ],
+      "timeLabel": "01:39"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue 1",
+      "timeLabel": "01:39",
+      "lines": [
+        { "speaker": "A", "zh": "小裴，你今天怎么去学校？", "p": "Xiǎopéi, nǐ jīntiān zěnme qù xuéxiào?", "en": "Xiaopei, how are you going to university today?", "vi": "Tiểu Bùi, hôm nay bạn đi học bằng gì?" },
+        { "speaker": "B", "zh": "我开车去。", "p": "Wǒ kāichē qù.", "en": "I will drive there.", "vi": "Mình lái xe đi." },
+        { "speaker": "A", "zh": "要开多少分钟？", "p": "Yào kāi duōshao fēnzhōng?", "en": "How many minutes will it take?", "vi": "Lái mất bao nhiêu phút?" },
+        { "speaker": "B", "zh": "四、五十分钟。", "p": "Sì, wǔshí fēnzhōng.", "en": "40 to 50 minutes.", "vi": "Khoảng 40 đến 50 phút." }
+      ]
+    },
+    {
+      "title": "Dialogue 2",
+      "timeLabel": "06:11",
+      "lines": [
+        { "speaker": "A", "zh": "今天会下雨吗？", "p": "Jīntiān huì xiàyǔ ma?", "en": "Will it rain today?", "vi": "Hôm nay trời có mưa không?" },
+        { "speaker": "B", "zh": "会。你听见了吗？现在外面下雨了。", "p": "Huì. Nǐ tīngjiàn le ma? Xiànzài wàimiàn xiàyǔ le.", "en": "Yes. Did you hear? It's raining outside now.", "vi": "Có đấy. Bạn nghe thấy chưa? Ngoài trời đang mưa rồi." },
+        { "speaker": "A", "zh": "听见了。你怎么回家？", "p": "Tīngjiàn le. Nǐ zěnme huíjiā?", "en": "Yes I heard. How will you go home?", "vi": "Nghe thấy rồi. Bạn về nhà bằng gì?" },
+        { "speaker": "B", "zh": "我打车回去。你呢？", "p": "Wǒ dǎchē huíqù. Nǐ ne?", "en": "I'll take a taxi back. And you?", "vi": "Mình bắt taxi về. Còn bạn?" },
+        { "speaker": "A", "zh": "雨不大，我走路回家。", "p": "Yǔ bú dà, wǒ zǒulù huíjiā.", "en": "The rain isn't heavy, I'll walk home.", "vi": "Mưa không lớn, mình đi bộ về nhà." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Listening Exercise (06:44): 5 câu nghe chọn A/B/C — 1. 坐出租车/走路/开车 | 2. 15/30/13分钟 | 3. 回家/学校/电影院 | 4. 去看同学/去商店/去看朋友 | 5. 茶/咖啡/热水."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 1,
+  "moduleTitle": "汉语知识与技能一  听力理解篇（一）",
+  "itemId": "o3CS7",
+  "lessonTitle": "第4课 风俗和历史 (Nghe hiểu: Điển cố 高山流水 — 俞伯牙 & 钟子期)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/o3CS7/feng-su-he-li-shi",
+  "durationSec": 700,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "春秋", "p": "Chūnqiū", "mEn": "n. the Spring and Autumn period (770–476 BC)", "mVi": "thời Xuân Thu" },
+    { "w": "精通", "p": "jīngtōng", "mEn": "v. to be skilled in; to master thoroughly", "mVi": "tinh thông, thông thạo (精通音律)" },
+    { "w": "音律", "p": "yīnlǜ", "mEn": "n. musical temperament; rhythm and harmony", "mVi": "âm luật, nhạc lý" },
+    { "w": "琴师", "p": "qínshī", "mEn": "n. stringed-instrument player; lutenist", "mVi": "nghệ nhân gảy đàn cổ cầm" },
+    { "w": "俯视", "p": "fǔshì", "mEn": "v. to look down at; to overlook (formal)", "mVi": "nhìn xuống từ trên cao (văn viết)" },
+    { "w": "感慨", "p": "gǎnkǎi", "mEn": "v./n. to sigh with emotion; feeling", "mVi": "cảm khái, xúc động" },
+    { "w": "波涛汹涌", "p": "bōtāo xiōngyǒng", "mEn": "idiom. the waves run high; roaring billows", "mVi": "sóng lớn cuồn cuộn" },
+    { "w": "兴致勃勃", "p": "xìngzhì bóbó", "mEn": "idiom. in high spirits; full of zest", "mVi": "hào hứng, hứng khởi dạt dào" },
+    { "w": "演奏", "p": "yǎnzòu", "mEn": "v. to give an instrumental performance", "mVi": "biểu diễn (nhạc cụ)" },
+    { "w": "赞美", "p": "zànměi", "mEn": "v. to praise; to admire; to eulogize", "mVi": "ca ngợi, tán dương" },
+    { "w": "曲子", "p": "qǔzi", "mEn": "n. tune; melody; musical piece", "mVi": "bản nhạc, khúc nhạc" },
+    { "w": "雄伟", "p": "xióngwěi", "mEn": "adj. majestic; magnificent; grand", "mVi": "hùng vĩ, tráng lệ" },
+    { "w": "庄重", "p": "zhuāngzhòng", "mEn": "adj. solemn; dignified; serious", "mVi": "trang trọng, uy nghiêm" },
+    { "w": "知音", "p": "zhīyīn", "mEn": "n. bosom friend; soulmate who truly understands one", "mVi": "tri âm, người thấu hiểu lòng mình" },
+    { "w": "相约", "p": "xiāngyuē", "mEn": "v. to make an appointment together (formal)", "mVi": "hẹn ước với nhau (văn viết)" },
+    { "w": "如约", "p": "rúyuē", "mEn": "adv. according to appointment; as promised", "mVi": "đúng hẹn (如约来到江边)" },
+    { "w": "去世", "p": "qùshì", "mEn": "v. to pass away; to die (respectful)", "mVi": "qua đời, tạ thế" },
+    { "w": "比喻", "p": "bǐyù", "mEn": "v./n. to use sth as a metaphor for; analogy", "mVi": "ví von, ẩn dụ (比喻知音难遇)" },
+    { "w": "难遇", "p": "nányù", "mEn": "adj. hard to come by; rarely encountered", "mVi": "khó gặp (知音难遇)" },
+    { "w": "高妙", "p": "gāomiào", "mEn": "adj. wonderful; ingenious; sublime", "mVi": "cao siêu, tuyệt diệu (乐曲高妙)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Ngữ pháp văn viết cổ điển & thành ngữ HSK 6: A 而 B · 从此再也没有… · 用X来比喻Y",
+      "structure": "Tính từ 1 + 而 + Tính từ 2 (雄伟而庄重 / 热情而友好) | 从此 + 再也没有 + V过 | 用 + [điển cố] + 来比喻 + [nghĩa bóng]",
+      "useVi": "Bài nghe điển cố lịch sử HSK 6 thường kết thúc bằng câu giải thích nghĩa thành ngữ hiện đại ('现在我们常用“高山流水”来比喻知音难遇或乐曲高妙'). Chú ý liên từ văn viết '而' nối hai tính từ song song cùng sắc thái và cặp từ văn viết '相约' (hẹn nhau) ↔ '如约' (đúng hẹn). Đáp án Q48–50: Q48-A (精通琴艺), Q49-B (没有知音了), Q50-D (“高山流水”的故事).",
+      "timeLabel": "10:06",
+      "examples": [
+        {
+          "zh": "当伯牙弹起赞美高山的曲子时，这个人又说道：“真好，雄伟而庄重，就好像泰山一样。”",
+          "p": "Dāng Bóyá tánqǐ zànměi gāoshān de qǔzi shí, zhège rén yòu shuōdào: \"Zhēn hǎo, xióngwěi ér zhuāngzhòng, jiù hǎoxiàng Tàishān yīyàng.\"",
+          "en": "When Boya played a tune praising high mountains, he said: 'Splendid—majestic and solemn, just like Mount Tai.'",
+          "vi": "Khi Bá Nha gảy khúc ca ngợi núi cao, người ấy thốt lên: 'Tuyệt quá, hùng vĩ mà trang trọng, tựa như núi Thái Sơn vậy.'"
+        },
+        {
+          "zh": "于是他把琴往地上一摔，从此再也没有弹过。现在我们常用“高山流水”来比喻知音难遇或乐曲高妙。",
+          "p": "Yúshì tā bǎ qín wǎng dìshàng yī shuāi, cóngcǐ zài yě méiyǒu tánguò. Xiànzài wǒmen cháng yòng \"gāoshān liúshuǐ\" lái bǐyù zhīyīn nányù huò yuèqǔ gāomiào.",
+          "en": "He smashed his qin on the ground and never played again. Today 'High Mountains and Flowing Water' symbolizes a rare soulmate or sublime music.",
+          "vi": "Thế là ông đập vỡ cây đàn xuống đất, từ đó không bao giờ gảy nữa. Ngày nay 'Cao sơn lưu thủy' dùng ví tri âm khó gặp hoặc khúc nhạc tuyệt diệu."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听短文：高山流水（俞伯牙与钟子期）(Q48–50)",
+      "lines": [
+        { "speaker": "短文", "zh": "春秋时期，有个叫俞伯牙的人，精通音律，琴弹得特别好，是当时著名的琴师。一天晚上，俞伯牙乘船游览，俯视江水，他非常感慨，于是弹起琴来。忽然，听见一个声音说：“你弹的不正是这波涛汹涌的江水吗？”", "p": "Chūnqiū shíqī, yǒu gè jiào Yú Bóyá de rén, jīngtōng yīnlǜ...", "vi": "Thời Xuân Thu có Du Bá Nha tinh thông âm luật; một đêm du thuyền gảy đàn, bỗng có tiếng nói nhận ra ngay tiếng sóng sông cuồn cuộn trong khúc đàn." },
+        { "speaker": "短文", "zh": "这个人就是钟子期。两人成了非常要好的朋友，并相约第二年的这个时候还在此地见面。结果，第二年，俞伯牙如约来到江边，却发现钟子期已经去世了。伯牙非常伤心，把琴往地上一摔，从此再也没有弹过。", "p": "Zhège rén jiùshì Zhōng Zǐqī... dì èr nián, Yú Bóyá rúyuē láidào jiāngbiān, què fāxiàn Zhōng Zǐqī yǐjīng qùshì le.", "vi": "Người ấy là Chung Tử Kỳ; hai người hẹn năm sau gặp lại nhưng năm sau Tử Kỳ đã mất, Bá Nha đau lòng đập đàn không gảy nữa." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Chủ đề mở rộng Lịch sử – Văn hóa hay thi HSK 6 (slide 10:45): ① 中国的四大发明是什么？有什么作用？ ② 古代的故事（老马认路、李将军射箭……） ③ 中国的传统节日（春节、元宵节、端午节、中秋节） ④ 中国有名的历史人物（孔子、秦始皇、武则天……）.",
+    "Cặp động từ văn viết hay đi chung: 相约 (hẹn ước với nhau) → 如约 (tới đúng hẹn)."
+  ]
+}

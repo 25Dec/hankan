@@ -1,0 +1,80 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 5,
+  "moduleTitle": "Week 5 Ask for opinions, comments and suggestion",
+  "itemId": "OjPNm",
+  "lessonTitle": "Lesson 18 我生病了 Wǒ shēnɡbìnɡ le",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/OjPNm/di-18ke",
+  "durationSec": 522,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "生病", "p": "shēngbìng", "mEn": "to fall ill; to be sick", "mVi": "bị ốm, đổ bệnh" },
+    { "w": "头疼", "p": "tóu téng", "mEn": "have a headache", "mVi": "đau đầu" },
+    { "w": "上课", "p": "shàngkè", "mEn": "to go to class", "mVi": "lên lớp, vào học" },
+    { "w": "早", "p": "zǎo", "mEn": "early", "mVi": "sớm; chào buổi sáng" },
+    { "w": "让", "p": "ràng", "mEn": "to ask; to let", "mVi": "bảo, để, cho phép (ai làm gì)" },
+    { "w": "药", "p": "yào", "mEn": "medicine", "mVi": "thuốc" },
+    { "w": "忘", "p": "wàng", "mEn": "to forget", "mVi": "quên" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu cầu khiến phủ định 2:「不要……了」(bú yào ... le — đừng... nữa)",
+      "structure": "不要 (bú yào) + Verb + (Obj.) + 了 (le)",
+      "useVi": "Tương đương「别……了」nhưng sắc thái khuyên ngăn rõ ràng và trang trọng hơn một chút (đừng nói chuyện nữa, đừng đi ra ngoài nữa).",
+      "examples": [
+        { "zh": "已经十二点了，不要说话了，睡觉吧。", "p": "Yǐjīng shí'èr diǎn le, bú yào shuōhuà le, shuìjiào ba.", "en": "It's already 12 o'clock, stop talking and go to sleep.", "vi": "Đã 12 giờ rồi, đừng nói chuyện nữa, đi ngủ đi." },
+        { "zh": "不要出去了，外面下大雨了。", "p": "Bú yào chūqu le, wàimian xià dàyǔ le.", "en": "Don't go out; it's raining heavily outside.", "vi": "Đừng đi ra ngoài nữa, bên ngoài mưa to rồi." }
+      ],
+      "timeLabel": "05:07"
+    },
+    {
+      "t": "Câu kiêm ngữ với「让」(ràng): S + 让 + Người + Verb...",
+      "structure": "Subj. + 让 (ràng) + Person (O/S) + Verb + Obj.",
+      "useVi": "Dùng động từ「让」để diễn đạt ai đó bảo, yêu cầu hoặc để người khác làm việc gì (tân ngữ của「让」làm chủ ngữ cho động từ tiếp theo).",
+      "examples": [
+        { "zh": "妈妈让我去买点儿水果。", "p": "Māma ràng wǒ qù mǎi diǎnr shuǐguǒ.", "en": "Mom asked me to go buy some fruit.", "vi": "Mẹ bảo tôi đi mua một ít hoa quả." },
+        { "zh": "公司让他去中国工作。", "p": "Gōngsī ràng tā qù Zhōngguó gōngzuò.", "en": "The company sent him to work in China.", "vi": "Công ty cử/bảo anh ấy sang Trung Quốc làm việc." }
+      ],
+      "timeLabel": "05:23"
+    },
+    {
+      "t": "Phó từ bổ sung「还₃」(hái — còn, thêm nữa)",
+      "structure": "Clause 1, + 还 (hái) + Verb + Obj.",
+      "useVi": "Dùng「还」để bổ sung thêm thông tin, sở thích hoặc đồ vật bên cạnh điều đã nêu trước đó (ngoài ra còn...).",
+      "examples": [
+        { "zh": "他喜欢打篮球，还喜欢踢足球。", "p": "Tā xǐhuan dǎ lánqiú, hái xǐhuan tī zúqiú.", "en": "He likes playing basketball, and also likes playing soccer.", "vi": "Anh ấy thích chơi bóng rổ, còn thích đá bóng nữa." },
+        { "zh": "我们买了六个苹果，还买了一个大西瓜。", "p": "Wǒmen mǎile liù gè píngguǒ, hái mǎile yí gè dà xīguā.", "en": "We bought six apples and also bought a big watermelon.", "vi": "Chúng tôi mua 6 quả táo, còn mua thêm một quả dưa hấu to." }
+      ],
+      "timeLabel": "05:56"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Nghỉ học vì đau đầu",
+      "timeLabel": "01:07",
+      "lines": [
+        { "speaker": "A", "zh": "你怎么了？", "p": "Nǐ zěnme le?", "en": "What's wrong with you?", "vi": "Cậu bị làm sao thế?" },
+        { "speaker": "B", "zh": "生病了，头疼。", "p": "Shēngbìng le, tóu téng.", "en": "I'm sick; I have a headache.", "vi": "Bị ốm rồi, đau đầu." },
+        { "speaker": "A", "zh": "你不要去上课了，在家休息吧。", "p": "Nǐ bú yào qù shàngkè le, zài jiā xiūxi ba.", "en": "Don't go to class; rest at home.", "vi": "Cậu đừng đi học nữa, ở nhà nghỉ ngơi đi." },
+        { "speaker": "B", "zh": "好吧。", "p": "Hǎo ba.", "en": "Okay.", "vi": "Ừ, được rồi." }
+      ]
+    },
+    {
+      "title": "Text (二) — Lời dặn của bác sĩ",
+      "timeLabel": "01:23",
+      "lines": [
+        { "speaker": "A", "zh": "你生病了，早点儿睡觉吧。", "p": "Nǐ shēngbìng le, zǎodiǎnr shuìjiào ba.", "en": "You're sick; go to sleep early.", "vi": "Cậu đang ốm đấy, đi ngủ sớm chút đi." },
+        { "speaker": "B", "zh": "没关系，我已经睡了一天了。", "p": "Méiguānxi, wǒ yǐjīng shuìle yì tiān le.", "en": "It's okay, I've already slept all day.", "vi": "Không sao đâu, mình đã ngủ cả ngày rồi." },
+        { "speaker": "A", "zh": "医生怎么说？", "p": "Yīshēng zěnme shuō?", "en": "What did the doctor say?", "vi": "Bác sĩ nói sao?" },
+        { "speaker": "B", "zh": "他让我休息三天，还要我多喝水，多休息，每天吃药。", "p": "Tā ràng wǒ xiūxi sān tiān, hái yào wǒ duō hē shuǐ, duō xiūxi, měitiān chī yào.", "en": "He told me to rest for three days, and also to drink plenty of water, rest more, and take medicine daily.", "vi": "Bác sĩ bảo mình nghỉ ba ngày, còn dặn uống nhiều nước, nghỉ ngơi nhiều, uống thuốc mỗi ngày." },
+        { "speaker": "A", "zh": "这个药一天吃几次？", "p": "Zhège yào yì tiān chī jǐ cì?", "en": "How many times a day do you take this medicine?", "vi": "Thuốc này một ngày uống mấy lần?" },
+        { "speaker": "B", "zh": "三次。啊，我忘了！", "p": "Sān cì. À, wǒ wàng le!", "en": "Three times. Oh, I forgot!", "vi": "Ba lần. Á, mình quên mất!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cặp trái nghĩa & cụm dùng nhiều (02:59–04:03): 上课 ↔ 下课 (上汉语课 / 上了一天课); 吃药 (uống thuốc — dùng động từ 吃 chứ không dùng 喝); 别忘吃药.",
+    "Exercise 2 — Ghép hội thoại (07:32): 1. 老师说什么了？→ D. 她让我告诉你不要去上课了，在家休息 | 2. 你怎么了？→ B. 我头疼 | 3. 医生怎么说？→ A. 他说我好多了，明天可以出院 | 4. 你生病了吗？→ C. 没有，有点儿累。"
+  ]
+}

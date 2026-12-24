@@ -1,0 +1,50 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 9,
+  "moduleTitle": "考试指导  一  听力考试指导篇",
+  "itemId": "7N9Nm",
+  "lessonTitle": "第5课 听力三考点与难点5 (Nghe Phần 3 — Đoạn văn 2: Hỏi đa góc độ 多角度提问 — Phân loại 3 kiểu đáp án & Nghe chuẩn câu hỏi)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/7N9Nm/kao-shi-zhi-dao-wu-ting-duan-wen-2",
+  "durationSec": 1318,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "多角度", "p": "duō jiǎodù", "mEn": "n./adj. multi-angle; from multiple perspectives (多角度提问)", "mVi": "đa góc độ" },
+    { "w": "七尺须眉", "p": "qīchǐ xūméi", "mEn": "phr. (literary) grown man; full-grown male (成年男人)", "mVi": "nam nhi đại trượng phu (đàn ông trưởng thành)" },
+    { "w": "多愁善感", "p": "duōchóu shàngǎn", "mEn": "idiom. sentimental; melancholy (多愁善感的林黛玉)", "mVi": "đa sầu đa cảm" },
+    { "w": "夭折", "p": "yāozhé", "mEn": "v. to die young; to perish prematurely", "mVi": "chết yểu, yểu mệnh" },
+    { "w": "缓解", "p": "huǎnjiě", "mEn": "v. to relieve; to alleviate (缓解痛苦)", "mVi": "làm dịu đi, xoa dịu" },
+    { "w": "压抑", "p": "yāyì", "mEn": "v./adj. to suppress; depressed; stifling", "mVi": "dồn nén, ức chế" },
+    { "w": "体谅", "p": "tǐliàng", "mEn": "v. to show understanding/empathy for", "mVi": "thông cảm, cảm thông" },
+    { "w": "委屈", "p": "wěiqu", "mEn": "adj./n. feeling wronged; grievance", "mVi": "ấm ức, tủi thân" },
+    { "w": "琢磨", "p": "zuómo", "mEn": "v. to ponder; to mull over (一直琢磨着)", "mVi": "nghiền ngẫm, suy tính" },
+    { "w": "责备", "p": "zébèi", "mEn": "v. to blame; to reproach (从来不责备人)", "mVi": "trách móc, quở trách" },
+    { "w": "博学多能", "p": "bóxué duōnéng", "mEn": "idiom. erudite and versatile (学问很广)", "mVi": "học rộng tài cao, uyên bác đa tài" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Nghe Phần 3 — Hỏi đa góc độ (多角度提问): Dự đoán 3 loại đáp án & Bắt buộc nghe chuẩn câu hỏi (听准问题)",
+      "structure": "① 策略1: 先看选项 — nhận diện 3 nhóm câu hỏi trước khi nghe: [Loại 1: Chi tiết cụ thể] từ/cụm ngắn cùng trường nghĩa (丈夫/妻子/母亲/女儿 → hỏi ai; 1个月/1-3个月 → bao lâu; 民族/流行/古典音乐 → loại gì); [Loại 2: Cảm giác/Thái độ] từ chỉ thái độ (体谅/怀疑/信任/委屈) hoặc cụm cảm giác khuyết chủ ngữ (有趣/感激/难以忍受); [Loại 3: Phán đoán sự thật] 4 câu trần thuật đầy đủ (có thể khuyết chủ ngữ → 关于…下列哪项正确 / 可以知道什么) · ② 策略2: 听准问题 (cùng 1 nhóm đáp án như 丈夫/妻子/母亲/女儿 hoặc 太长/太短, đổi câu hỏi là đổi hẳn đáp án!) · ③ 策略3: 8 mẫu câu hỏi đa góc độ: 谁… / 多长时间… / …什么 / 这段话中的…指的是什么 / 为什么 / …是什么感觉 / …什么态度 / 关于…下列哪项正确",
+      "useVi": "Ở Phần 3, đọc đáp án trước giúp đoán hướng hỏi (ai / bao lâu / thái độ / sự thật) nhưng KHÔNG ĐƯỢC chốt đáp án trước khi nghe câu hỏi. Ví dụ bài 'chiếc quần bị cắt 3 lần': nếu hỏi 'ai mua' → 妻子(B), hỏi 'ai cắt trước' → 母亲(C); hỏi 'lúc đầu quần bị sao' → 太长(A), hỏi 'cuối cùng sao không mặc được' → 太短(B). Phải phân biệt rõ cả quan điểm của 'số đông' với quan điểm của 'người nói' (như ví dụ Lâm Đại Ngọc).",
+      "timeLabel": "17:22",
+      "examples": [
+        {
+          "zh": "【例43–45 词义推理与观点区分】“男儿有泪不轻弹……即使是七尺须眉也难免流泪”→ 43选A(男人)；举林黛玉是为了说明大多数人认为“哭有害健康”(44C)，而说话人观点是悲痛眼泪“能缓解痛苦”(45A)。",
+          "p": "Qīchǐ xūméi = chéngnián nánrén (43A); Lín Dàiyù shì duōshù rén guāndiǎn (44C); shuōhuàrén guāndiǎn (45A).",
+          "en": "'Seven-foot bearded man' = adult man (43A); Lin Daiyu illustrates the common view (44C), not the speaker's view (45A).",
+          "vi": "'七尺须眉' = đàn ông trưởng thành (43A); dẫn Lâm Đại Ngọc để minh họa quan điểm số đông (44C), còn quan điểm người nói là 45A."
+        },
+        {
+          "zh": "【例31–34 听准问题决定答案】同组选项(A丈夫/B妻子/C母亲/D女儿)：问“裤子是谁买的”选B(妻子)，若问“谁先剪的”则选C(母亲)；33问“为什么不能穿了”选B(太短)，而非A(太长)。",
+          "p": "Tóng zǔ xuǎnxiàng wèntí bùtóng dá'àn bùtóng: 31B(qīzi), 32D(xiǎng wèi bàba zuò diǎn shì), 33B(tàiduǎn), 34A(yào jīngcháng jiāoliú).",
+          "en": "Identical options yield different answers depending on the exact question: 31B (wife), 32D, 33B (too short), 34A.",
+          "vi": "Cùng 1 bộ đáp án nhưng khác câu hỏi sẽ khác đáp án: 31B (vợ mua), 32D, 33B (quá ngắn), 34A (cần thường xuyên trao đổi)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Đáp án Luyện tập (Thầy Lý dạy vẽ uyên bác đa tài): 1C (图画 — bẫy A/B/D: giỏi tiếng Anh, lịch sử, kịch nói nhưng môn dạy chính là hội họa), 2B (他的学问很广), 3C (学生 — '我就是其中的一个')."
+  ]
+}

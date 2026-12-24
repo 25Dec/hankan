@@ -1,0 +1,72 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Invitation and Reply",
+  "itemId": "jnB2e",
+  "lessonTitle": "Lesson 13 我们出去运动运动 Wǒmen Chūqu Yùndonɡ Yùndonɡ",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/jnB2e/di-13ke",
+  "durationSec": 451,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "眼睛", "p": "yǎnjing", "mEn": "eye", "mVi": "đôi mắt, mắt" },
+    { "w": "红", "p": "hóng", "mEn": "red", "mVi": "đỏ, màu đỏ" },
+    { "w": "别", "p": "bié", "mEn": "don't", "mVi": "đừng (câu cầu khiến phủ định)" },
+    { "w": "出去", "p": "chūqu", "mEn": "to go out", "mVi": "đi ra ngoài" },
+    { "w": "正在", "p": "zhèngzài", "mEn": "in the process of", "mVi": "đang (tiếp diễn)" },
+    { "w": "作业", "p": "zuòyè", "mEn": "homework", "mVi": "bài tập về nhà" },
+    { "w": "完", "p": "wán", "mEn": "to finish", "mVi": "xong, hết (bổ ngữ kết quả)" },
+    { "w": "穿", "p": "chuān", "mEn": "to wear; to put on", "mVi": "mặc (quần áo), đi (giày)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu cầu khiến phủ định「别……」(bié — đừng...)",
+      "structure": "别 (bié) + Verb + (了)",
+      "useVi": "Dùng「别」trước động từ để khuyên ngăn hoặc cấm đoán đừng làm gì (thêm「了」cuối câu khi muốn dừng hành động đang xảy ra).",
+      "examples": [
+        { "zh": "别说了，我不想听。", "p": "Bié shuō le, wǒ bù xiǎng tīng.", "en": "Stop talking; I don't want to listen.", "vi": "Đừng nói nữa, tôi không muốn nghe." },
+        { "zh": "外面下雨了，别出去了。", "p": "Wàimian xiàyǔ le, bié chūqu le.", "en": "It's raining outside; don't go out.", "vi": "Bên ngoài mưa rồi, đừng đi ra ngoài nữa." }
+      ],
+      "timeLabel": "04:04"
+    },
+    {
+      "t": "Lặp lại động từ song âm tiết: ABAB (运动运动 / 学习学习)",
+      "structure": "Verb AB → ABAB (không chèn「一」ở giữa)",
+      "useVi": "Động từ hai âm tiết lặp lại theo dạng ABAB để diễn tả làm một chút cho thư giãn, thử làm hoặc giảm nhẹ sắc thái yêu cầu.",
+      "examples": [
+        { "zh": "今天天气很好，我们出去运动运动吧。", "p": "Jīntiān tiānqì hěn hǎo, wǒmen chūqu yùndòng yùndòng ba.", "en": "The weather is great today; let's go out and get some exercise.", "vi": "Hôm nay thời tiết rất đẹp, chúng ta ra ngoài vận động một chút đi." },
+        { "zh": "这本书怎么样？我想学习学习。", "p": "Zhè běn shū zěnmeyàng? Wǒ xiǎng xuéxí xuéxí.", "en": "How is this book? I'd like to study it a bit.", "vi": "Cuốn sách này thế nào? Tôi muốn học hỏi chút ít." }
+      ],
+      "timeLabel": "04:20"
+    },
+    {
+      "t": "Thể tiếp diễn「在 / 正在 / 正……呢」(đang làm gì)",
+      "structure": "Subj. + 在 / 正在 / 正 + Verb + (Obj.) + 呢 (ne)",
+      "useVi": "Ba dạng「正在…呢」,「在…呢」,「正…呢」đều biểu thị hành động đang diễn ra tại thời điểm nói và có thể thay thế cho nhau.",
+      "examples": [
+        { "zh": "弟弟正在睡觉呢。（弟弟在睡觉呢。/ 弟弟正睡觉呢。）", "p": "Dìdi zhèngzài shuìjiào ne. (Dìdi zài shuìjiào ne. / Dìdi zhèng shuìjiào ne.)", "en": "Little brother is sleeping right now.", "vi": "Em trai đang ngủ đấy." },
+        { "zh": "你看，外面在下雪呢。（外面正在下雪呢。/ 外面正下雪呢。）", "p": "Nǐ kàn, wàimian zài xiàxuě ne.", "en": "Look, it is snowing outside.", "vi": "Bạn nhìn kìa, bên ngoài đang có tuyết rơi đấy." }
+      ],
+      "timeLabel": "04:51"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text — Rủ nhau ra ngoài đi bơi",
+      "timeLabel": "01:24",
+      "lines": [
+        { "speaker": "A", "zh": "你的眼睛怎么红了？", "p": "Nǐ de yǎnjing zěnme hóng le?", "en": "Why are your eyes red?", "vi": "Sao mắt cậu đỏ thế?" },
+        { "speaker": "B", "zh": "我看了一下午书。", "p": "Wǒ kànle yí xiàwǔ shū.", "en": "I read books all afternoon.", "vi": "Mình đọc sách cả buổi chiều." },
+        { "speaker": "A", "zh": "别看了，休息一下吧，我们出去运动运动。", "p": "Bié kàn le, xiūxi yíxià ba, wǒmen chūqu yùndòng yùndòng.", "en": "Stop reading, take a rest, let's go out for a workout.", "vi": "Đừng đọc nữa, nghỉ một chút đi, tụi mình ra ngoài vận động chút nào." },
+        { "speaker": "B", "zh": "好，去游泳吧。", "p": "Hǎo, qù yóuyǒng ba.", "en": "Okay, let's go swimming.", "vi": "Được, đi bơi đi." },
+        { "speaker": "A", "zh": "我们也问问李雪能不能和我们一起去。喂，李雪，我们要去游泳，一起去吧！", "p": "Wǒmen yě wènwen Lǐ Xuě néngbunéng hé wǒmen yìqǐ qù. Wéi, Lǐ Xuě, wǒmen yào qù yóuyǒng, yìqǐ qù ba!", "en": "Let's also ask Li Xue if she can go with us. Hey Li Xue, we're going swimming, come with us!", "vi": "Tụi mình cũng hỏi thử Lý Tuyết xem có đi cùng được không. Alo Lý Tuyết, tụi mình sắp đi bơi, đi cùng nhé!" },
+        { "speaker": "C", "zh": "我正在写作业，写完就去。", "p": "Wǒ zhèngzài xiě zuòyè, xiě wán jiù qù.", "en": "I'm doing homework right now; I'll go as soon as I finish.", "vi": "Mình đang làm bài tập, làm xong là đi ngay." },
+        { "speaker": "A", "zh": "多穿点儿衣服，外面冷。", "p": "Duō chuān diǎnr yīfu, wàimian lěng.", "en": "Put on more clothes; it's cold outside.", "vi": "Mặc thêm chút áo nhé, bên ngoài lạnh đấy." },
+        { "speaker": "C", "zh": "好！", "p": "Hǎo!", "en": "Okay!", "vi": "Ừ!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise 1 — Điền từ (05:55): 1. 这个孩子的(眼睛)真漂亮 | 2. 我喜欢(红)的 | 3. 外面冷，多(穿)点儿衣服 | 4. 我的(作业)很多，还没做完 | 5. 我(正在)吃饭呢，现在不能出去。"
+  ]
+}

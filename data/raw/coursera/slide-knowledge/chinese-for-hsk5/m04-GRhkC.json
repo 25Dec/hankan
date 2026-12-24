@@ -1,0 +1,56 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 4,
+  "moduleTitle": "汉语知识与技能·四 写作篇（一）",
+  "itemId": "GRhkC",
+  "lessonTitle": "第18课 词语的感情色彩 (Viết — Sắc thái biểu cảm của từ: 中性 · 褒义 · 贬义 & mức độ dùng từ)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/GRhkC/zhi-shi-yu-ji-neng-di-18ke",
+  "durationSec": 434,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "感情色彩", "p": "gǎnqíng sècǎi", "mEn": "n. emotional connotation (positive/negative/neutral)", "mVi": "sắc thái biểu cảm của từ" },
+    { "w": "中性词", "p": "zhōngxìngcí", "mEn": "n. neutral word", "mVi": "từ trung tính" },
+    { "w": "褒义词", "p": "bāoyìcí", "mEn": "n. commendatory / positive word", "mVi": "từ mang nghĩa khen / tích cực" },
+    { "w": "贬义词", "p": "biǎnyìcí", "mEn": "n. derogatory / negative word", "mVi": "từ mang nghĩa chê / tiêu cực" },
+    { "w": "得体", "p": "détǐ", "mEn": "adj. appropriate; fitting", "mVi": "phù hợp, đúng mực" },
+    { "w": "天真", "p": "tiānzhēn", "mEn": "adj. innocent; naive", "mVi": "ngây thơ (trẻ em: khen; người lớn: chê khờ khạo)" },
+    { "w": "造成", "p": "zàochéng", "mEn": "v. to cause (negative result)", "mVi": "gây ra (hậu quả xấu)" },
+    { "w": "恐怖", "p": "kǒngbù", "mEn": "adj. terrifying; horrific", "mVi": "kinh hoàng, khủng bố (nặng hơn 可怕)" },
+    { "w": "豪华", "p": "háohuá", "mEn": "adj. luxurious; sumptuous", "mVi": "xa hoa, sang trọng" },
+    { "w": "荣誉", "p": "róngyù", "mEn": "n. honor; glory", "mVi": "vinh dự, danh dự lớn" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "3 loại sắc thái biểu cảm (中性 · 褒义 · 贬义) & bẫy lỗi hay gặp trong Viết HSK 5",
+      "structure": "中性词 (杯子/电脑/活动) | 褒义词 (爱护/成功/凉快) | 贬义词 (病毒/敌人/造成 → chỉ đi với hậu quả xấu)",
+      "useVi": "Chọn sai sắc thái từ vừa bị trừ điểm viết vừa dễ gây hiểu lầm trong giao tiếp. Lưu ý 3 điểm then chốt trên slide: (1) Một số từ thay đổi khen/chê tùy đối tượng và ngữ cảnh (乖, 天真 khen trẻ con nhưng nói người lớn 你太天真了 lại là chê); (2) Từ trung tính tạo sắc thái trong cụm cố định (有水平/绿色食品 = khen; 没文化/黑车 = chê); (3) Độ nặng nhẹ khác nhau dù cùng khen/chê (可怕 vs 恐怖; 豪华 không dùng cho ký túc xá thường; 荣誉 quá nặng so với lời khen làm bài tập chăm chỉ).",
+      "timeLabel": "04:51",
+      "examples": [
+        {
+          "zh": "[Sai → Đúng] 我的爱情造成了她幸福的今天。→ 我的爱情给她带来了幸福。",
+          "p": "Wǒ de àiqíng gěi tā dàiláile xìngfú.",
+          "en": "My love brought her happiness (do not use 造成 for positive outcomes).",
+          "vi": "Tình yêu của tôi đã mang lại hạnh phúc cho cô ấy. (造成 là từ mang nghĩa tiêu cực, không đi với 幸福)"
+        },
+        {
+          "zh": "[Lỗi sắc thái] 元旦这一天天气真凉快啊，我穿的衣服太少了，所以感冒了。",
+          "p": "Yuándàn zhè yì tiān tiānqì zhēn liángkuai a... (sai: 凉快 mang nghĩa mát mẻ dễ chịu, không dùng cho trời đông lạnh gây cảm cúm)",
+          "en": "Incorrect: 凉快 is positive/pleasant cool, unsuitable for freezing New Year's weather causing a cold.",
+          "vi": "Sai: 凉快 mang nghĩa mát mẻ dễ chịu, mâu thuẫn với mùa đông lạnh đến mức bị cảm."
+        },
+        {
+          "zh": "[Lỗi quá mức] 他住在一个豪华的宿舍里…… / 老师夸我做作业很认真，这是一个很高的荣誉。",
+          "p": "Háohuá / róngyù are overly elevated in degree for a regular dorm or homework praise.",
+          "en": "Degree mismatch: 豪华 (luxurious) and 荣誉 (high honor) are too grand for ordinary situations.",
+          "vi": "Lỗi dùng từ quá tầm: ký túc xá có tivi/tủ lạnh không gọi là 豪华; thầy khen làm bài chăm chỉ không gọi là 荣誉."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Khi sửa lỗi bài viết HSK 5, luôn kiểm tra động từ gây kết quả: 造成 + kết quả xấu (造成损失/影响), 带来 + kết quả tốt hoặc trung tính (带来幸福/方便).",
+    "Cặp từ cùng nghĩa tiêu cực khác mức độ trên slide (04:03): 可怕 (đáng sợ, mức vừa) vs 恐怖 (kinh hoàng/khủng bố, mức cực nặng)."
+  ]
+}

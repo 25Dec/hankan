@@ -1,0 +1,85 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 7,
+  "moduleTitle": "汉语知识与技能·七 阅读理解篇（二）",
+  "itemId": "nLCSF",
+  "lessonTitle": "第35课 文化历史 (Đọc hiểu — Văn hóa & Lịch sử: Chữ Giáp cốt & tập quán không đặt dao trên bàn ăn Trung Quốc)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/nLCSF/zhi-shi-yu-ji-neng-di-35ke",
+  "durationSec": 928,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "产生", "p": "chǎnshēng", "mEn": "v. to produce; to come into being", "mVi": "hình thành, sản sinh, ra đời" },
+    { "w": "公元", "p": "gōngyuán", "mEn": "n. A.D. / Common Era (公元前 = B.C.)", "mVi": "Công nguyên (公元前 = trước Công nguyên)" },
+    { "w": "祖先", "p": "zǔxiān", "mEn": "n. ancestor", "mVi": "tổ tiên" },
+    { "w": "成熟", "p": "chéngshú", "mEn": "adj. mature; ripe", "mVi": "trưởng thành, hoàn thiện, chín muồi" },
+    { "w": "年代", "p": "niándài", "mEn": "n. era; age; decade", "mVi": "niên đại, thời đại" },
+    { "w": "极其", "p": "jíqí", "mEn": "adv. extremely; exceedingly", "mVi": "vô cùng, cực kỳ" },
+    { "w": "武器", "p": "wǔqì", "mEn": "n. weapon", "mVi": "vũ khí" },
+    { "w": "传统", "p": "chuántǒng", "mEn": "n./adj. tradition; traditional", "mVi": "truyền thống" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc bài đọc Văn hóa – Lịch sử: 产生于……之际, 在许多人看来, 极其 + Adj, 因而……",
+      "structure": "产生于 + Triều đại + 之际 (vào giao thời…) | 公元前2000多年 (= cách đây >4000 năm, bẫy niên đại!) | 在许多人看来，……使人想到……，因而……",
+      "useVi": "Bài đọc 文化历史 hay gài bẫy mốc thời gian (公元前2000多年 là trước Công nguyên → lịch sử hơn 4.000 năm chứ không phải 2.000 năm; 商周之际 là vào giao thời Thương–Chu chứ không phải 商周之前). Chú ý các cụm nối văn viết: 在……看来 (theo quan điểm của…), 极其少见 (cực kỳ hiếm gặp), 因而 (vì vậy mà…).",
+      "timeLabel": "08:51",
+      "examples": [
+        {
+          "zh": "甲骨文大约产生于商周之际，是目前发现的中国最为古老的文字。",
+          "p": "Jiǎgǔwén dàyuē chǎnshēng yú Shāng-Zhōu zhījì, shì mùqián fāxiàn de Zhōngguó zuì wéi gǔlǎo de wénzì.",
+          "en": "Oracle bone script emerged around the transition from the Shang to Zhou dynasties and is the oldest Chinese script discovered so far.",
+          "vi": "Chữ Giáp cốt hình thành khoảng giao thời Thương–Chu, là văn tự cổ xưa nhất của Trung Quốc được phát hiện cho đến hiện nay."
+        },
+        {
+          "zh": "在许多人看来，刀使人想到敌人或武器，因而不可以出现在友好、温暖的餐桌上。",
+          "p": "Zài xǔduō rén kànlái, dāo shǐ rén xiǎngdào dírén huò wǔqì, yīn'ér bù kěyǐ chūxiàn zài yǒuhǎo, wēnnuǎn de cānzhuō shàng.",
+          "en": "In many people's eyes, knives remind one of enemies or weapons, and thus should not appear on a friendly, warm dining table.",
+          "vi": "Theo nhiều người, con dao gợi nhớ tới kẻ thù hay vũ khí nên không thể xuất hiện trên bàn ăn ấm cúng, thân thiện."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "文章一 — 甲骨文 (Chữ Giáp cốt cổ đại Trung Quốc)",
+      "timeLabel": "03:47",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "甲骨文大约产生于商周之际，是目前发现的中国最为古老的文字，它记录了公元前2000多年以前中国人祖先的活动。但由于甲骨文是比较成熟的文字，所以专家们认为，中国文字产生的年代实际应该要更久远一些。",
+          "p": "Jiǎgǔwén dàyuē chǎnshēng yú Shāng-Zhōu zhījì...",
+          "vi": "Chữ Giáp cốt ra đời vào giao thời Thương–Chu, ghi lại hoạt động tổ tiên người Trung Quốc từ hơn 2000 năm TCN; vì đã khá hoàn thiện nên chuyên gia cho rằng chữ Hán thực tế còn lâu đời hơn nữa."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 中国人创造了甲骨文 B 甲骨文产生于商周之前 C 甲骨文有2000多年的历史 D 甲骨文不是真正意义上的文字 → Đáp án: A）",
+          "p": "A Zhōngguórén chuàngzàole jiǎgǔwén",
+          "vi": "Đáp án A: Người Trung Quốc đã sáng tạo ra chữ Giáp cốt (B sai 商周之际 ≠ 之前; C sai bẫy 公元前2000年 → ~4000 năm)."
+        }
+      ]
+    },
+    {
+      "title": "文章二 — 中国餐桌不放刀的传统 (Tập quán dùng đũa, không đặt dao trên bàn ăn)",
+      "timeLabel": "11:00",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "在中国，餐桌上放一把刀是极其少见的现象。在许多人看来，刀使人想到敌人或武器，因而不可以出现在友好、温暖的餐桌上。根据中国的传统，所有切割过程应该在厨房内进行，这样，几乎所有出现在餐桌上的食物都可以用筷子直接送入口中。",
+          "p": "Zài Zhōngguó, cānzhuō shàng fàng yì bǎ dāo shì jíqí shǎojiàn de xiànxiàng...",
+          "vi": "Ở Trung Quốc hiếm khi đặt dao trên bàn ăn vì gợi liên tưởng vũ khí; theo truyền thống mọi khâu cắt thái làm trong bếp để thức ăn lên bàn đều gắp thẳng bằng đũa."
+        },
+        {
+          "speaker": "题目",
+          "zh": "哪句话和短文内容一致呢？（A 年轻人更喜欢用勺子 B 在中国，刀是装饰品 C 在中国，厨房里没有刀 D 中国餐桌上的食物不需要刀切 → Đáp án: D）",
+          "p": "D Zhōngguó cānzhuō shàng de shíwù bù xūyào dāo qiē",
+          "vi": "Đáp án D: Thức ăn trên bàn ăn Trung Quốc không cần dùng dao cắt (C sai vì dao cắt ngay trong bếp)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "3 đặc điểm chủ đề 文化历史 (02:28): ① 经常有一些历史年代、地理位置的词语; ② 差不多都是关于中国的内容; ③ 主要是介绍说明，也有一些叙述.",
+    "Cảnh giác bẫy tính năm Công nguyên (公元前 = B.C.) và bẫy từ chỉ phạm vi thời gian (之际 = vào lúc giao thời ≠ 之前)."
+  ]
+}

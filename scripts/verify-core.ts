@@ -1,0 +1,290 @@
+import assert from 'node:assert/strict';
+import { Rating, State } from 'ts-fsrs';
+import { kanaToRomaji, stripDiacritics } from '../src/lib/text.ts';
+import { mergeMappings } from '../src/lib/search.ts';
+import { applyGrade, buildAnkiTsv, createSrsRecord, isDue, isMastered, unmappedSrsId } from '../src/lib/srs.ts';
+import { extractHanziChars } from '../src/lib/stroke-order.ts';
+import {
+  computeLessonStats,
+  computeStageStats,
+  countLessonsCompletedToday,
+  generateLessonQuiz,
+  isHskStructureLine,
+  pickNextLesson,
+  previewHskGrammarLines,
+} from '../src/lib/curriculum.ts';
+import type {
+  CourseraSourceRef,
+  CurriculumDataset,
+  CurriculumLesson,
+  HskWord,
+  JlptWord,
+  VocabMapping,
+  YouTubeSourceRef,
+} from '../src/types/vocab.ts';
+import type { LessonProgressRecord, SrsRecord } from '../src/lib/db.ts';
+
+// 1. Text & Romaji search normalization
+assert.equal(stripDiacritics('Điện thoại diànhuà'), 'dien thoai dianhua');
+assert.equal(kanaToRomaji('でんわ'), 'denwa');
+assert.equal(kanaToRomaji('べんきょう'), 'benkyou');
+assert.equal(kanaToRomaji('きっぷ'), 'kippu');
+assert.equal(kanaToRomaji('ノート'), 'nooto');
+assert.equal(kanaToRomaji('ちゃわん'), 'chawan');
+
+// 2. Stroke-order character extraction
+assert.deepEqual(extractHanziChars('图书馆'), ['图', '书', '馆']);
+assert.deepEqual(extractHanziChars('谢谢 (xièxie)'), ['谢']);
+assert.deepEqual(extractHanziChars('abc'), []);
+
+// 3. Mapping merge (auto + custom override - hidden)
+const base: VocabMapping[] = [
+  { id: 'm:1', hskId: 'zh:a', jlptId: 'ja:a', kind: 'cognate', reason: 'hanzi_exact', score: 0.9 },
+  { id: 'm:2', hskId: 'zh:b', jlptId: 'ja:b', kind: 'semantic', reason: 'vi_gloss', score: 0.7 },
+];
+const custom: VocabMapping[] = [
+  { id: 'm:1', hskId: 'zh:a', jlptId: 'ja:a', kind: 'false_friend', reason: 'user', score: 1 },
+  { id: 'm:3', hskId: 'zh:c', jlptId: 'ja:c', kind: 'custom', reason: 'user', score: 1 },
+];
+const merged = mergeMappings(base, custom, new Set(['m:2']));
+assert.equal(merged.length, 2);
+assert.equal(merged.find((m) => m.id === 'm:1')?.kind, 'false_friend');
+assert.equal(merged.find((m) => m.id === 'm:2'), undefined);
+
+// 4. FSRS scheduling + Anki TSV export (mapped + unmapped HSK-only cards)
+const now = new Date('2026-12-23T00:00:00Z');
+const rec = createSrsRecord(custom[0], now);
+assert.equal(rec.card.state, State.New);
+assert.equal(isDue(rec, now), true);
+
+const afterGood = applyGrade(rec, Rating.Good, now);
+assert.ok(afterGood.card.due.getTime() > now.getTime(), 'Good rating must schedule card into the future');
+assert.equal(afterGood.card.reps, 1);
+
+const unmappedRec = createSrsRecord({ id: unmappedSrsId('zh:b'), hskId: 'zh:b', jlptId: '' }, now);
+assert.equal(unmappedRec.mappingId, 'u:zh:b');
+assert.equal(unmappedRec.jlptId, '');
+
+const courseraSrc: CourseraSourceRef = {
+  courseSlug: 'hsk-1',
+  courseName: 'Chinese for HSK 1',
+  hskLevel: 'HSK 1',
+  moduleIndex: 1,
+  moduleTitle: 'Module 1',
+  lessonIndex: 1,
+  lessonTitle: 'Lesson 1',
+  itemId: 'item1',
+  itemUrl: 'https://www.coursera.org/learn/hsk-1/lecture/item1/lesson-1',
+  extractionMethod: 'reading',
+};
+
+const ytSrc: YouTubeSourceRef = {
+  playlistId: 'PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5',
+  playlistTitle: 'Minna Vocab',
+  jlptLevel: 'N5',
+  kind: 'vocab',
+  videoIndex: 1,
+  videoId: 'vid1',
+  videoTitle: 'Minna Bai 1',
+  videoUrl: 'https://www.youtube.com/watch?v=vid1',
+  minnaLesson: 1,
+  extractionMethod: 'captions+normalized',
+};
+
+const hskMap = new Map<string, HskWord>([
+  [
+    'zh:a',
+    {
+      id: 'zh:a',
+      w: '勉强',
+      p: 'miǎnqiǎng',
+      hv: 'miễn cưỡng',
+      m: 'miễn cưỡng',
+      level: 'HSK 5',
+      mappingStatus: 'mapped',
+      sources: [courseraSrc],
+    },
+  ],
+  [
+    'zh:b',
+    {
+      id: 'zh:b',
+      w: '图书馆',
+      p: 'túshūguǎn',
+      hv: 'đồ thư quán',
+      m: 'thư viện',
+      level: 'HSK 2',
+      mappingStatus: 'unmapped',
+      unmappedReason: 'outside_n5_n4_scope',
+      sources: [courseraSrc],
+    },
+  ],
+  [
+    'zh:c',
+    {
+      id: 'zh:c',
+      w: '学习',
+      p: 'xuéxí',
+      hv: 'học tập',
+      m: 'học tập',
+      level: 'HSK 1',
+      mappingStatus: 'unmapped',
+      unmappedReason: 'no_n5_n4_equivalent',
+      sources: [courseraSrc],
+    },
+  ],
+]);
+const jlptMap = new Map<string, JlptWord>([
+  [
+    'ja:a',
+    {
+      id: 'ja:a',
+      w: '勉強',
+      r: 'べんきょう',
+      hv: 'miễn cường',
+      m: 'học tập',
+      level: 'N5',
+      sources: [ytSrc],
+    },
+  ],
+]);
+
+const tsv = buildAnkiTsv([afterGood, unmappedRec], hskMap, jlptMap, new Map(merged.map((m) => [m.id, m])));
+const lines = tsv.split('\n');
+assert.equal(lines.length, 5);
+assert.ok(lines[3].includes('勉强\t\tmiǎnqiǎng\tmiễn cưỡng\tmiễn cưỡng\t勉強\tべんきょう'));
+assert.ok(lines[3].endsWith('HSK_5 N5 false_friend'));
+assert.ok(lines[4].includes('图书馆\t\ttúshūguǎn\tđồ thư quán\tthư viện\t\t\t\t\tunmapped'));
+assert.ok(lines[4].endsWith('HSK_2 unmapped unmapped'));
+
+// 5. Curriculum v2 progress, mastery & quiz generation (mapped + unmapped + empty-vocab)
+const masteredRec: SrsRecord = {
+  ...afterGood,
+  card: { ...afterGood.card, state: State.Review, stability: 12 },
+};
+const masteredUnmappedRec: SrsRecord = {
+  ...unmappedRec,
+  card: { ...unmappedRec.card, state: State.Review, stability: 10 },
+};
+assert.equal(isMastered(rec), false);
+assert.equal(isMastered(masteredRec), true);
+
+const testLesson1: CurriculumLesson = {
+  id: 'hsk1-m01-l01',
+  stage: 1,
+  hskLevel: 'HSK 1',
+  title: 'Test Lesson 1',
+  subtitle: '2 từ (1 map, 1 unmapped)',
+  source: courseraSrc,
+  leadChars: ['勉', '图'],
+  vocabItems: [
+    { hskId: 'zh:a', mappingIds: ['m:1'], mappingStatus: 'mapped' },
+    { hskId: 'zh:b', mappingIds: [], mappingStatus: 'unmapped' },
+  ],
+  grammarItems: [{ hskGrammarId: 'hg:1', grammarMappingIds: ['gm:1'], mappingStatus: 'mapped' }],
+  hanzi: [{ simp: '勉', trad: '勉', jp: '勉', hv: 'miễn' }],
+};
+const testLesson2: CurriculumLesson = {
+  ...testLesson1,
+  id: 'hsk5-m01-l01',
+  stage: 5,
+  hskLevel: 'HSK 5',
+  vocabItems: [{ hskId: 'zh:c', mappingIds: [], mappingStatus: 'unmapped' }],
+  grammarItems: [],
+};
+const testLessonEmptyVocab: CurriculumLesson = {
+  ...testLesson1,
+  id: 'hsk3-m01-l01',
+  stage: 3,
+  hskLevel: 'HSK 3',
+  vocabItems: [],
+};
+
+const testCurr: CurriculumDataset = {
+  version: 2,
+  generatedAt: now.toISOString(),
+  totalLessons: 3,
+  totalVocabItems: 3,
+  totalMappedVocab: 1,
+  totalUnmappedVocab: 2,
+  totalGrammarItems: 1,
+  totalMappedGrammar: 1,
+  totalUnmappedGrammar: 0,
+  stages: [
+    {
+      id: 1,
+      title: 'HSK 1',
+      subtitle: 'Chinese for HSK 1',
+      hskLevel: 'HSK 1',
+      courseSlugs: ['hsk-1'],
+      lessons: [testLesson1],
+    },
+    {
+      id: 3,
+      title: 'HSK 3',
+      subtitle: 'Chinese for HSK 3',
+      hskLevel: 'HSK 3',
+      courseSlugs: ['hsk-3'],
+      lessons: [testLessonEmptyVocab],
+    },
+    {
+      id: 5,
+      title: 'HSK 5',
+      subtitle: 'Chinese for HSK 5',
+      hskLevel: 'HSK 5',
+      courseSlugs: ['chinese-for-hsk5'],
+      lessons: [testLesson2],
+    },
+  ],
+};
+
+const progMap = new Map<string, LessonProgressRecord>([
+  ['hsk1-m01-l01', { lessonId: 'hsk1-m01-l01', completedAt: now.getTime(), quizScore: 2, quizTotal: 2 }],
+]);
+const srsById = new Map<string, SrsRecord>([
+  ['m:1', masteredRec],
+  ['u:zh:b', masteredUnmappedRec],
+]);
+const lStats = computeLessonStats(testLesson1, srsById, progMap);
+assert.equal(lStats.completed, true);
+assert.equal(lStats.totalVocab, 2);
+assert.equal(lStats.mappedVocab, 1);
+assert.equal(lStats.unmappedVocab, 1);
+assert.equal(lStats.inSrsCount, 2);
+assert.equal(lStats.masteredPct, 100);
+assert.equal(computeStageStats(testCurr.stages[0], srsById, progMap).completedLessons, 1);
+assert.equal(countLessonsCompletedToday([...progMap.values()], now.getTime()), 1);
+assert.equal(pickNextLesson(testCurr, progMap)?.id, 'hsk3-m01-l01');
+
+const quiz = generateLessonQuiz(
+  testLesson1,
+  hskMap,
+  jlptMap,
+  new Map(merged.map((m) => [m.id, m])),
+);
+assert.equal(quiz.length, 2);
+const ffQ = quiz.find((q) => q.kind === 'false_friend');
+assert.ok(ffQ, 'Mapped false_friend item must produce false_friend quiz question');
+assert.ok(ffQ.options.some((o) => o.id === 'm:1' && o.label === 'học tập'));
+assert.ok(ffQ.options.some((o) => o.id === 'm:1:trap' && o.label === 'miễn cưỡng'));
+
+const unmappedQuiz = generateLessonQuiz(testLesson2, hskMap, jlptMap, new Map());
+assert.equal(unmappedQuiz.length, 1);
+assert.ok(
+  unmappedQuiz[0].kind === 'hsk_meaning' || unmappedQuiz[0].kind === 'pinyin_to_hanzi',
+  'Unmapped HSK item must produce HSK quiz question',
+);
+
+const emptyQuiz = generateLessonQuiz(testLessonEmptyVocab, hskMap, jlptMap, new Map());
+assert.equal(emptyQuiz.length, 0);
+
+// 6. HSK grammar preview & structure line detection
+assert.deepEqual(
+  previewHskGrammarLines(['Giải thích', 'Cấu trúc: A + 还是 + B', 'Ví dụ:', '你喝茶还是咖啡？'], 3),
+  ['Giải thích', 'Cấu trúc: A + 还是 + B'],
+);
+assert.equal(isHskStructureLine('Cấu trúc: A + 还是 + B'), true);
+assert.equal(isHskStructureLine('Cấu trúc:'), false);
+assert.equal(isHskStructureLine('Cấu trúc dùng để biểu thị hành động đang diễn ra.'), false);
+
+console.log('All core frontend self-checks PASSED.');

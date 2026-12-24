@@ -1,0 +1,61 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Campus Life and Weather",
+  "itemId": "bHZvj",
+  "lessonTitle": "第四课 你能教我吗？(Lesson 4 Could you teach me?)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/bHZvj/ni-neng-jiao-wo-ma-ni-neng-jiao-wo-ma",
+  "durationSec": 461,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "花", "p": "huā", "mEn": "flower", "mVi": "hoa, bông hoa" },
+    { "w": "鸟", "p": "niǎo", "mEn": "bird", "mVi": "chim" },
+    { "w": "马", "p": "mǎ", "mEn": "horse", "mVi": "ngựa" },
+    { "w": "画", "p": "huà", "mEn": "to paint; painting", "mVi": "vẽ (v.); bức tranh (n.)" },
+    { "w": "叔叔", "p": "shūshu", "mEn": "uncle", "mVi": "chú" },
+    { "w": "位", "p": "wèi", "mEn": "measure word for people (polite)", "mVi": "vị (lượng từ trang trọng cho người)" },
+    { "w": "影响", "p": "yǐngxiǎng", "mEn": "to influence; impact", "mVi": "ảnh hưởng (v. & n.)" },
+    { "w": "教", "p": "jiāo", "mEn": "to teach", "mVi": "dạy, giảng dạy" },
+    { "w": "热情", "p": "rèqíng", "mEn": "enthusiastic; warm", "mVi": "nhiệt tình" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "So sánh ví von「A (就)像 B 一样」(A giống hệt như B)",
+      "structure": "A + (就)像 (xiàng) + B + 一样 (yíyàng)",
+      "useVi": "Dùng để ví von, so sánh A giống như B (khác với「A 跟 B 一样」chỉ sự giống nhau khách quan).",
+      "examples": [
+        { "zh": "你画的花、鸟和马就像真的一样！", "p": "Nǐ huà de huā, niǎo hé mǎ jiù xiàng zhēnde yíyàng!", "en": "Your drawings of flowers, birds, and horses look just like real ones!", "vi": "Hoa, chim và ngựa bạn vẽ trông giống hệt như thật vậy!" },
+        { "zh": "她对我很好，像我的妈妈一样！", "p": "Tā duì wǒ hěn hǎo, xiàng wǒ de māma yíyàng!", "en": "She is very nice to me, just like my mother!", "vi": "Cô ấy đối xử với tôi rất tốt, giống như mẹ tôi vậy!" }
+      ],
+      "timeLabel": "05:08"
+    },
+    {
+      "t": "Cấu trúc nêu điều kiện/bối cảnh「在 + (someone 的 V./N.) + 下」(dưới sự... của...)",
+      "structure": "在 + [Ai đó + 的 + 影响 / 帮助 / 关心...] + 下，Clause",
+      "useVi": "Biểu thị điều kiện, sự tác động hoặc hoàn cảnh nền dẫn đến kết quả ở vế sau (\"dưới sự ảnh hưởng / giúp đỡ của...\").",
+      "examples": [
+        { "zh": "在他的影响下，我一直喜欢画画。", "p": "Zài tā de yǐngxiǎng xià, wǒ yìzhí xǐhuan huà huà.", "en": "Under his influence, I have always liked painting.", "vi": "Dưới sự ảnh hưởng của chú ấy, tôi luôn thích vẽ tranh." },
+        { "zh": "在她的帮助下，我的成绩提高了！", "p": "Zài tā de bāngzhù xià, wǒ de chéngjì tígāo le!", "en": "With her help, my score has improved!", "vi": "Nhờ có sự giúp đỡ của cô ấy, thành tích của tôi đã tăng lên!" }
+      ],
+      "timeLabel": "05:24"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Chú của bạn có thể dạy mình vẽ không?",
+      "timeLabel": "03:32",
+      "lines": [
+        { "speaker": "A", "zh": "这些花、鸟和马就像真的一样！是你画的吗？", "p": "Zhèxiē huā, niǎo hé mǎ jiù xiàng zhēnde yíyàng! Shì nǐ huà de ma?", "en": "These flowers, birds, and horses look just like real ones! Did you paint them?", "vi": "Những bông hoa, con chim và con ngựa này giống hệt như thật! Là bạn vẽ đấy à?" },
+        { "speaker": "B", "zh": "是的，我叔叔是一位很有名的画家，在他的影响下，我一直喜欢画画。", "p": "Shì de, wǒ shūshu shì yí wèi hěn yǒumíng de huàjiā, zài tā de yǐngxiǎng xià, wǒ yìzhí xǐhuan huà huà.", "en": "Yes, my uncle is a very famous painter; under his influence, I've always loved painting.", "vi": "Đúng vậy, chú mình là một họa sĩ rất nổi tiếng, dưới sự ảnh hưởng của chú, mình luôn thích vẽ." },
+        { "speaker": "A", "zh": "我一直想学画画，你叔叔可以教我吗？", "p": "Wǒ yìzhí xiǎng xué huà huà, nǐ shūshu kěyǐ jiāo wǒ ma?", "en": "I've always wanted to learn painting; can your uncle teach me?", "vi": "Mình luôn muốn học vẽ, chú của bạn có thể dạy mình không?" },
+        { "speaker": "B", "zh": "我叔叔是一个很热情的人，我可以帮你问问！", "p": "Wǒ shūshu shì yí ge hěn rèqíng de rén, wǒ kěyǐ bāng nǐ wènwen!", "en": "My uncle is a very warm/enthusiastic person; I can ask him for you!", "vi": "Chú mình là người rất nhiệt tình, mình có thể hỏi giúp bạn!" },
+        { "speaker": "A", "zh": "太好了！", "p": "Tài hǎo le!", "en": "That's great!", "vi": "Tuyệt quá!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「画」(v. & n.): 这张画真漂亮 / 我喜欢画画; 「影响」(v. & n.): 妈妈的话影响了我 / 我叔叔对我的影响很大; 「教」(dạy ai làm gì): 你能教我画画吗？/ 老师教我们学习汉语。",
+    "Exercise (06:44): 1. 谁对你的影响很大？→ a. 叔叔 | 2. 你叔叔是一个什么样的人？→ b. 热情 | 3. 你觉得这些画画得怎么样？→ c. 像真的一样。"
+  ]
+}

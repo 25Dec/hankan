@@ -1,0 +1,86 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 2,
+  "moduleTitle": "汉语知识与技能二  语法词汇篇（一）",
+  "itemId": "2RaAo",
+  "lessonTitle": "第8课 语法词汇（三）连词1 (以免/免得 · 以便 · 以至 vs 以致 · 尚且 · 况且)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/2RaAo/zhi-shi-yu-ji-neng-di-8ke",
+  "durationSec": 451,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "以免", "p": "yǐmiǎn", "mEn": "conj. in order to avoid; lest (formal)", "mVi": "để tránh, kẻo (văn viết)" },
+    { "w": "免得", "p": "miǎnde", "mEn": "conj. so as not to; so as to avoid", "mVi": "khỏi phải, để khỏi (thiên khẩu ngữ)" },
+    { "w": "以便", "p": "yǐbiàn", "mEn": "conj. so that; in order to", "mVi": "để tiện, nhằm mục đích" },
+    { "w": "以至", "p": "yǐzhì", "mEn": "conj. down to; to such an extent that (neutral/deep degree)", "mVi": "đến mức mà, tới nỗi (chỉ mức độ sâu)" },
+    { "w": "以致", "p": "yǐzhì", "mEn": "conj. so that; as a result (usually negative outcome)", "mVi": "dẫn đến, đến nỗi (hậu quả xấu)" },
+    { "w": "尚且", "p": "shàngqiě", "mEn": "conj. even; still (paired with 何况)", "mVi": "còn, huống hồ (尚且…何况…)" },
+    { "w": "况且", "p": "kuàngqiě", "mEn": "conj. moreover; besides; in addition", "mVi": "hơn nữa, vả lại (bổ sung lý do)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Liên từ mục đích HSK 6: 以免 / 免得 (tránh điều xấu) vs 以便 (đạt mục đích)",
+      "structure": "建议、劝诫，以免/免得 + 不好的情况 | 建议、要求，以便 + 目的",
+      "useVi": "Đều mở đầu vế sau: '以免' (văn viết) và '免得' (khẩu ngữ hơn) đứng sau lời khuyên/cảnh báo để phòng tránh hậu quả xấu; '以便' đứng sau đề nghị/yêu cầu để mục đích phía sau dễ thực hiện hơn.",
+      "timeLabel": "01:35",
+      "examples": [
+        {
+          "zh": "每个人都要加强安全意识，以免发生事故。| 出发之前查一下地图吧，免得走错了路。",
+          "p": "Měi gè rén dōu yào jiāqiáng ānquán yìshi, yǐmiǎn fāshēng shìgù. | Chūfā zhīqián chá yīxià dìtú ba, miǎnde zǒucuò le lù.",
+          "en": "Everyone must raise safety awareness lest accidents occur. | Check the map before leaving so as not to take the wrong road.",
+          "vi": "Mọi người phải nâng cao ý thức an toàn để tránh xảy ra tai nạn. | Xem bản đồ trước khi đi kẻo đi nhầm đường."
+        },
+        {
+          "zh": "你留个电话给我吧，以便日后联系。| 请你说得慢一些，以便大家能听清楚。",
+          "p": "Nǐ liú gè diànhuà gěi wǒ ba, yǐbiàn rìhòu liánxì. | Qǐng nǐ shuō de màn yīxiē, yǐbiàn dàjiā néng tīng qīngchu.",
+          "en": "Leave me your phone number so we can keep in touch. | Please speak slower so everyone can hear clearly.",
+          "vi": "Để lại số điện thoại cho tôi để tiện liên lạc sau này. | Xin nói chậm một chút để mọi người nghe rõ."
+        }
+      ]
+    },
+    {
+      "t": "Phân biệt cặp đồng âm kinh điển HSK 6: 以至 (mức độ sâu → kết quả) vs 以致 (nguyên nhân → hậu quả xấu)",
+      "structure": "某种动作、情况（程度较深），以至 + 结果（trung tính） | 原因，以致 + 不好的结果（tiêu cực）",
+      "useVi": "Cùng đọc là yǐzhì và cực hay bẫy trong Đọc P1/P2 HSK 6: '以至' nhấn mạnh hành động/trạng thái ở vế trước đạt mức độ rất cao dẫn đến hệ quả (trung tính: xem sách say sưa đến mức không nghe tiếng gõ cửa); '以致' nhấn mạnh nguyên nhân gây ra KẾT QUẢ XẤU/đáng tiếc (không ôn kỹ dẫn đến trượt thi, phạm sai lầm lớn).",
+      "timeLabel": "04:35",
+      "examples": [
+        {
+          "zh": "他看书看得特别认真，以至有人敲门都没听见。| 两个孩子玩儿得很开心，以至过了吃饭时间都不知道。",
+          "p": "Tā kànshū kàn de tèbié rènzhēn, yǐzhì yǒu rén qiāomén dōu méi tīngjiàn.",
+          "en": "He read so intently that he didn't even hear someone knocking. | The kids played so happily they didn't notice mealtime had passed.",
+          "vi": "Anh ấy đọc sách chăm chú đến mức có người gõ cửa cũng không nghe thấy. | Hai đứa trẻ chơi vui tới mức quá giờ cơm không hay."
+        },
+        {
+          "zh": "他没有认真复习，以致没有通过考试。| 我真后悔当初没听你的，以致犯了大错。",
+          "p": "Tā méiyǒu rènzhēn fùxí, yǐzhì méiyǒu tōngguò kǎoshì. | Wǒ zhēn hòuhuǐ dāngchū méi tīng nǐ de, yǐzhì fànle dàcuò.",
+          "en": "He didn't review carefully, resulting in failing the exam. | I regret not listening to you, causing a big mistake.",
+          "vi": "Anh ấy không ôn tập cẩn thận nên dẫn tới trượt kỳ thi. | Tôi hối hận ngày trước không nghe lời bạn đến nỗi phạm sai lầm lớn."
+        }
+      ]
+    },
+    {
+      "t": "Liên từ tăng tiến HSK 6: 尚且…(又)何况…呢 (còn… huống chi…) vs 况且 (hơn nữa, bổ sung lý do)",
+      "structure": "Vế nhẹ/dễ hơn + 尚且 + …，(又)何况 + Vế khó hơn + 呢！ | 理由1，况且 + 理由2，[Đề xuất/Kết luận]",
+      "useVi": "'尚且' đưa ra ví dụ ở mức cao hơn/rõ hơn làm nền rồi luôn hô ứng với '何况' ở vế sau (thường là câu phản vấn); '况且' đứng đầu vế 2 để bổ sung thêm một lý do thuyết phục nữa cho kết luận (trần thuật/đề nghị).",
+      "timeLabel": "06:42",
+      "examples": [
+        {
+          "zh": "现代汉语我尚且还没学好，何况古汉语呢！| 这个道理小孩子尚且知道，又何况大人呢？",
+          "p": "Xiàndài Hànyǔ wǒ shàngqiě hái méi xuéhǎo, hékuàng gǔ Hànyǔ ne! | Zhège dàolǐ xiǎoháizi shàngqiě zhīdào, yòu hékuàng dàrén ne?",
+          "en": "I haven't even mastered modern Chinese, let alone classical Chinese! | Even children know this principle, let alone adults!",
+          "vi": "Tiếng Hán hiện đại tôi còn chưa học tốt, huống chi tiếng Hán cổ! | Đạo lý này trẻ con còn biết, huống hồ người lớn?"
+        },
+        {
+          "zh": "这本书内容不错，况且又不贵，咱们买一本吧！| 他还是个孩子，况且已经向你道歉了，你就原谅他吧。",
+          "p": "Zhè běn shū nèiróng bùcuò, kuàngqiě yòu bù guì, zánmen mǎi yī běn ba!",
+          "en": "This book has great content, and moreover it's inexpensive—let's buy one!",
+          "vi": "Cuốn sách này nội dung hay, vả lại không đắt, ta mua một cuốn đi! | Nó vẫn là trẻ con, hơn nữa đã xin lỗi bạn rồi, tha cho nó đi."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Mẹo phân biệt nhanh 3 cặp dễ nhầm nhất bài 8: ① 以免/免得 (tránh xấu) ↔ 以便 (đạt mục đích); ② 以至 (mức độ sâu, trung tính) ↔ 以致 (nguyên nhân → hậu quả xấu); ③ 尚且…何况 (so sánh tăng bậc, phản vấn) ↔ 况且 (bổ sung lý do 2)."
+  ]
+}

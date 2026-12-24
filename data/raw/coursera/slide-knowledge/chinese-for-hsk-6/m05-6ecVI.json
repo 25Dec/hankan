@@ -1,0 +1,60 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 5,
+  "moduleTitle": "汉语知识与技能  五 听力理解篇（二）",
+  "itemId": "6ecVI",
+  "lessonTitle": "第25课 人与自然 (Nghe hiểu Q43–46: Cá mập, Sóng nhịp tim & Bài học bình tĩnh đối mặt nghịch cảnh)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/6ecVI/ren-yu-zi-ran",
+  "durationSec": 719,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "鲨鱼", "p": "shāyú", "mEn": "n. shark", "mVi": "cá mập" },
+    { "w": "攻击性", "p": "gōngjīxìng", "mEn": "n. aggressiveness", "mVi": "tính công kích, tính hung dữ" },
+    { "w": "逃生", "p": "táoshēng", "mEn": "v. to flee for one's life; to escape disaster", "mVi": "thoát thân, chạy thoát chết" },
+    { "w": "潜水衣", "p": "qiánshuǐyī", "mEn": "n. diving suit; wetsuit", "mVi": "đồ lặn" },
+    { "w": "介意", "p": "jièyì", "mEn": "v. to mind; to take offense; to care", "mVi": "bận tâm, phiền lòng, để ý" },
+    { "w": "心跳", "p": "xīntiào", "mEn": "n. heartbeat", "mVi": "nhịp tim (心跳加速)" },
+    { "w": "加速", "p": "jiāsù", "mEn": "v. to quicken up; to accelerate", "mVi": "tăng tốc, đập nhanh hơn" },
+    { "w": "感应波", "p": "gǎnyìngbō", "mEn": "n. induction wave; sensory wave", "mVi": "sóng cảm ứng" },
+    { "w": "猎物", "p": "lièwù", "mEn": "n. prey; quarry", "mVi": "con mồi" },
+    { "w": "坦然", "p": "tǎnrán", "mEn": "adj. calm; self-possessed; unruffled", "mVi": "bình thản, điềm tĩnh (心情坦然)" },
+    { "w": "毫不惊慌", "p": "háobù jīnghuāng", "mEn": "phr. not to panic at all; completely composed", "mVi": "không hề hoảng loạn" },
+    { "w": "构成威胁", "p": "gòuchéng wēixié", "mEn": "phr. to pose a threat (对…不构成任何威胁)", "mVi": "tạo thành mối đe dọa" },
+    { "w": "触到", "p": "chùdào", "mEn": "v. to touch; to brush against", "mVi": "chạm phải, đụng vào" },
+    { "w": "侵犯", "p": "qīnfàn", "mEn": "v. to violate; to encroach upon; to attack", "mVi": "xâm phạm, tấn công" },
+    { "w": "浑身发抖", "p": "húnshēn fādǒu", "mEn": "phr. trembling all over", "mVi": "run rẩy toàn thân" },
+    { "w": "尖声惊叫", "p": "jiānshēng jīngjiào", "mEn": "phr. to scream shrilly in terror", "mVi": "hét thất thanh vì sợ hãi" },
+    { "w": "逃命", "p": "táomìng", "mEn": "v. to run for one's life", "mVi": "chạy trốn giữ mạng (= 逃生)" },
+    { "w": "注定", "p": "zhùdìng", "mEn": "v. to be doomed; destined to", "mVi": "chắc chắn phải chịu, định sẵn" },
+    { "w": "凶险", "p": "xiōngxiǎn", "mEn": "adj. extremely dangerous; perilous", "mVi": "hung hiểm, hiểm ác" },
+    { "w": "有条有理", "p": "yǒutiáo yǒulǐ", "mEn": "idiom. properly and logically arranged; methodical", "mVi": "rành mạch, có trình tự lớp lang" },
+    { "w": "困住", "p": "kùnzhù", "mEn": "v. to trap; to hold back; to confine", "mVi": "trói buộc, làm mắc kẹt" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc đối lập & rút triết lý HSK 6: X其实并不可怕，可怕的是… · 哪怕…也不会… · 反之，如果…那么注定…",
+      "structure": "X其实并不可怕，可怕的是 + nguyên nhân thật | 如果…那么不构成任何威胁；哪怕…也不会… | 反之，如果一…就…，那么注定会… | 看似凶险的东西，只要坦然面对，最终都可以解决",
+      "useVi": "Bài nghe tiêu biểu dạng 'hiện tượng tự nhiên → triết lý nhân sinh' ở HSK 6: mở bằng đặc điểm cá mập ('攻击性极强' → Q44-C), dẫn lời nhà sinh học ('可怕的是你一见到鲨鱼，自己就先害怕了' → Q43-B 对鲨鱼的恐惧), đối chiếu hai phản ứng bằng '哪怕…也不会…' vs '反之…注定会…' (→ Q45-A 保持平静), và chốt quan điểm ở câu cuối ('要坦然面对困境' → Q46-C).",
+      "timeLabel": "10:29",
+      "examples": [
+        {
+          "zh": "他说：“鲨鱼其实并不可怕，可怕的是你一见到鲨鱼，自己就先害怕了。”……如果在鲨鱼面前，你能够心情坦然，毫不惊慌，那么鲨鱼对你就不构成任何威胁，哪怕它不小心触到了你的身体，也不会做任何侵犯。",
+          "p": "Shāyú qíshí bìng bù kěpà, kěpà de shì nǐ yī jiàndào shāyú, zìjǐ jiù xiān hàipà le...",
+          "en": "Sharks aren't really scary—what's scary is panicking first. Stay calm and they won't attack even if they brush against you.",
+          "vi": "Cá mập không đáng sợ, đáng sợ là chính nỗi sợ của bạn (Q43-B); giữ bình tĩnh (Q45-A) thì dù có chạm vào cũng không bị tấn công."
+        },
+        {
+          "zh": "反之，如果你一见到鲨鱼就吓得浑身发抖、尖声惊叫，只想快点逃命，那么你注定会成为鲨鱼的一顿美餐。看似凶险的东西，只要坦然地面对，有条有理地处理，最终都可以解决。有时，困住我们的只是我们自己。→ Q46: C",
+          "p": "Fǎnzhī, rúguǒ... nàme nǐ zhùdìng huì chéngwéi shāyú de yī dùn měicān... Yǒushí, kùnzhù wǒmen de zhǐshì wǒmen zìjǐ.",
+          "en": "Conversely, panicking dooms you. Face seemingly perilous trials calmly and methodically—sometimes only we trap ourselves → Q46-C.",
+          "vi": "Ngược lại hoảng loạn chạy trốn chắc chắn thành mồi ngon; đôi khi thứ trói buộc ta chỉ là chính bản thân mình → Q46 chọn C 要坦然面对困境."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Chủ đề mở rộng Con người & Tự nhiên HSK 6 (slide 11:18): ① 北极熊怎样生存 · ② 鲸鱼分类 · ③ 植物如何扩大地盘 · ④ 南方毛竹生长冠军 · ⑤ 蘑菇效应启发 · ⑥ 蚂蚁为什么不容易迷路."
+  ]
+}

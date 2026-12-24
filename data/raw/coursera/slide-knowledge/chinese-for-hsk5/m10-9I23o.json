@@ -1,0 +1,71 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 10,
+  "moduleTitle": "考试指导·二 阅读考试指导篇",
+  "itemId": "9I23o",
+  "lessonTitle": "考试指导第7课 阅读第一部分（二）：上下文语义关系 (Đọc P1: Quan hệ ngữ nghĩa ngữ cảnh)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/9I23o/kao-shi-zhi-dao-di-7ke",
+  "durationSec": 524,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "扔", "p": "rēng", "mEn": "v. to throw; to toss away", "mVi": "ném, vứt đi (đối lập: 捡)" },
+    { "w": "捡", "p": "jiǎn", "mEn": "v. to pick up; to collect", "mVi": "nhặt, lượm (đối lập: 扔)" },
+    { "w": "安慰", "p": "ānwèi", "mEn": "v./n. to comfort; to console", "mVi": "an ủi" },
+    { "w": "出乎意料", "p": "chūhū yìliào", "mEn": "idiom. beyond expectations; unexpected", "mVi": "ngoài sức tưởng tượng, bất ngờ" },
+    { "w": "怀念", "p": "huáiniàn", "mEn": "v. to cherish the memory of; to miss", "mVi": "hoài niệm, nhớ nhung" },
+    { "w": "往事", "p": "wǎngshì", "mEn": "n. past events; bygones", "mVi": "chuyện cũ, dĩ vãng" },
+    { "w": "干脆", "p": "gāncuì", "mEn": "adj./adv. straightforward; simply; might as well", "mVi": "dứt khoát, thẳng thắn; thôi thì" },
+    { "w": "痛快", "p": "tòngkuài", "mEn": "adj. straightforward; delighted; to one's heart's content", "mVi": "sảng khoái, dứt khoát" },
+    { "w": "内行", "p": "nèiháng", "mEn": "n./adj. expert; insider; proficient", "mVi": "người trong nghề, sành sỏi" },
+    { "w": "拿手", "p": "náshǒu", "mEn": "adj. adept; good at (a skill/dish)", "mVi": "sở trường, giỏi về (拿手菜)" },
+    { "w": "悲观", "p": "bēiguān", "mEn": "adj. pessimistic", "mVi": "bi quan (đối lập: 乐观)" },
+    { "w": "乐观", "p": "lèguān", "mEn": "adj. optimistic", "mVi": "lạc quan (đối lập: 悲观)" },
+    { "w": "否认", "p": "fǒurèn", "mEn": "v. to deny; to repudiate", "mVi": "phủ nhận (đối lập: 承认)" },
+    { "w": "承认", "p": "chéngrèn", "mEn": "v. to admit; to acknowledge", "mVi": "thừa nhận (đối lập: 否认)" },
+    { "w": "勤劳", "p": "qínláo", "mEn": "adj. hardworking; industrious", "mVi": "cần cù, chăm chỉ (đối lập: 懒惰)" },
+    { "w": "懒惰", "p": "lǎnduò", "mEn": "adj. lazy; idle", "mVi": "lười biếng (đối lập: 勤劳)" },
+    { "w": "推辞", "p": "tuīcí", "mEn": "v. to decline; to turn down", "mVi": "từ chối, thoái thác (đối lập: 接受)" },
+    { "w": "倒霉", "p": "dǎoméi", "mEn": "adj. unlucky; out of luck", "mVi": "xui xẻo (đối lập: 幸运)" },
+    { "w": "虚假", "p": "xūjiǎ", "mEn": "adj. false; fake; phony", "mVi": "giả dối, hư ảo (đối lập: 真实)" },
+    { "w": "灵活", "p": "línghuó", "mEn": "adj. flexible; nimble", "mVi": "linh hoạt (đối lập: 固定)" },
+    { "w": "模糊", "p": "móhu", "mEn": "adj. vague; blurred; indistinct", "mVi": "mơ hồ, mờ nhạt (đối lập: 清晰)" },
+    { "w": "清晰", "p": "qīngxī", "mEn": "adj. clear; distinct", "mVi": "rõ ràng, sắc nét (đối lập: 模糊)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc hiểu Phần 1 (考点二): Quan hệ đồng nghĩa – thuận chiều (近义、顺承关系)",
+      "structure": "Ngữ cảnh trước/sau chỗ trống cùng trường nghĩa hoặc nối tiếp theo trình tự thời gian/nhân quả (太 + [tính từ tiêu cực] + 而失去吸引力)",
+      "useVi": "Khi làm bài điền từ Đọc Phần 1, đọc lướt cả đoạn và tìm từ gợi ý (提示词) ngay trước/sau chỗ trống. Nếu vế trước và vế sau cùng sắc thái cảm xúc hoặc nối tiếp nhân quả (近义、顺承), chọn phương án đồng sắc thái. Ví dụ các cụm cùng trường nghĩa trên slide: 安慰 (别伤心了/没关系/不要紧), 意外 (出乎意料/没想到/怎么会这样), 怀念 (想念/回忆/难忘/往事), 干脆 (就这样吧/痛快/说……就……), 善于 (内行/拿手).",
+      "timeLabel": "01:39",
+      "examples": [
+        {
+          "zh": "如果篮球架太低，普通人伸手就能够到，那么这项运动就会因为太【容易】而失去吸引力。",
+          "p": "Rúguǒ lánqiújià tài dī, pǔtōngrén shēnshǒu jiù néng gòudào, nàme zhè xiàng yùndòng jiù huì yīnwèi tài róngyì ér shīqù xīyǐnlì.",
+          "en": "If the hoop is too low... this sport will lose its appeal because it is too easy.",
+          "vi": "Nếu bảng rổ quá thấp, người thường với tay là chạm được thì môn này sẽ mất sức hút vì quá dễ (chọn C 容易; không chọn 重要/精彩/普遍)."
+        }
+      ]
+    },
+    {
+      "t": "Đọc hiểu Phần 1 (考点二): Quan hệ trái nghĩa – đảo chiều (反义、逆转关系)",
+      "structure": "Từ gợi ý trước/sau chỗ trống trái nghĩa hoặc chuyển ngoặt với đáp án (扔 ↔ 捡, 悲观 ↔ 乐观, 否认 ↔ 承认...)",
+      "useVi": "Nếu ngữ cảnh mô tả hành động/trạng thái đối lập hoặc chuyển ngoặt giữa hai vế (反义、逆转), tìm cặp từ trái nghĩa ăn khớp với từ gợi ý. 10 cặp trái nghĩa trọng tâm HSK 5 trong bài: 扔—捡, 悲观—乐观, 否认—承认, 勤劳—懒惰, 接受—推辞, 幸运—倒霉, 真实—虚假, 固定—灵活, 理想—现实, 模糊—清晰.",
+      "timeLabel": "03:48",
+      "examples": [
+        {
+          "zh": "我把它扔了出去，就有人可能【捡】到一双鞋子，说不定他还可以穿呢。",
+          "p": "Wǒ bǎ tā rēngle chūqù, jiù yǒu rén kěnéng jiǎndào yī shuāng xiézi, shuōbudìng tā hái kěyǐ chuān ne.",
+          "en": "I threw it out, and someone might pick up a pair of shoes—maybe they can still wear them.",
+          "vi": "Tôi ném nó ra ngoài thì có thể có người nhặt được một đôi giày, biết đâu họ còn mang được (từ gợi ý 扔 → chọn A 捡; loại B 选 / C 买 / D 换)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Chiến lược làm bài (slide 05:40): ① 通读短文，注意在选项前或后边寻找有提示作用的词语 (đọc thông đoạn, tìm từ gợi ý trước/sau chỗ trống); ② 平时注意积累近义词、反义词 (tích lũy nhóm đồng nghĩa & cặp trái nghĩa).",
+    "Nhóm từ đồng nghĩa/thuận chiều (slide 06:11–06:44): 安慰(别伤心了/没关系/不要紧) · 意外(出乎意料/没想到/怎么会这样) · 怀念(想念/回忆/难忘/往事) · 干脆(就这样吧/痛快/说…就…) · 善于(内行/拿手).",
+    "10 cặp trái nghĩa hay gặp (slide 07:31): 扔—捡 · 悲观—乐观 · 否认—承认 · 勤劳—懒惰 · 接受—推辞 · 幸运—倒霉 · 真实—虚假 · 固定—灵活 · 理想—现实 · 模糊—清晰."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 5,
+  "moduleTitle": "Shopping and food",
+  "itemId": "Emk6w",
+  "lessonTitle": "Lesson 3 在网上买东西 Zài wǎnɡshànɡ mǎi dōnɡxi Shopping online",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/Emk6w/lecture",
+  "durationSec": 453,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "网上", "p": "wǎngshàng", "mEn": "online, on the internet", "mVi": "trên mạng" },
+    { "w": "茶", "p": "chá", "mEn": "tea", "mVi": "trà" },
+    { "w": "杯子", "p": "bēizi", "mEn": "cup", "mVi": "cốc, ly, tách" },
+    { "w": "学", "p": "xué", "mEn": "study, learn", "mVi": "học" },
+    { "w": "菜", "p": "cài", "mEn": "vegetable; dish", "mVi": "rau; món ăn" },
+    { "w": "可以", "p": "kěyǐ", "mEn": "OK; could; might", "mVi": "có thể, được không" },
+    { "w": "好吧", "p": "hǎo ba", "mEn": "all right; okay", "mVi": "được thôi, thôi được" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Trợ từ động thái「了」ngay sau động từ: Subj. + Verb + 了 (le) + Obj.",
+      "structure": "Subj. + Verb + 了 (le) + [Số lượng / Định ngữ] + Obj.",
+      "useVi": "Đặt「了」ngay sau động từ biểu thị hành động đã hoàn thành (đặc biệt khi tân ngữ có số lượng/định ngữ đi kèm như 一点儿茶, 一年中文, 一个杯子).",
+      "examples": [
+        { "zh": "我买了一点儿茶。", "p": "Wǒ mǎi le yì diǎnr chá.", "en": "I bought a little tea.", "vi": "Tôi đã mua một ít trà." },
+        { "zh": "他去了商店。", "p": "Tā qù le shāngdiàn.", "en": "He went to the shop.", "vi": "Anh ấy đã đi cửa hàng." },
+        { "zh": "妈妈学了一年中文。", "p": "Māma xué le yì nián Zhōngwén.", "en": "Mom studied Chinese for one year.", "vi": "Mẹ đã học tiếng Trung một năm." }
+      ],
+      "timeLabel": "05:40"
+    },
+    {
+      "t": "Xin phép lịch sự với「……可以吗？」và chấp thuận miễn cưỡng「好吧」",
+      "structure": "[Đề nghị] + 可以吗 (kěyǐ ma)? | Đáp: 嗯……好吧 (hǎo ba).",
+      "useVi": "Dùng「可以吗？」cuối câu để xin phép;「好吧」diễn tả sự đồng ý (thường sau một chút cân nhắc).",
+      "examples": [
+        { "zh": "我看一个月可以吗？— 一个月？嗯……好吧。", "p": "Wǒ kàn yí gè yuè kěyǐ ma? — Yí gè yuè? Ǹg...... hǎo ba.", "en": "May I read it for a month? — One month? Well... okay.", "vi": "Mình mượn đọc một tháng có được không? — Một tháng á? Ừm... được thôi." }
+      ],
+      "timeLabel": "04:51"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue",
+      "timeLabel": "04:36",
+      "lines": [
+        { "speaker": "A", "zh": "海亮，你喜欢在网上买东西吗？", "p": "Hǎiliàng, nǐ xǐhuan zài wǎngshàng mǎi dōngxi ma?", "en": "Hailiang, do you like shopping online?", "vi": "Hải Lượng, bạn có thích mua đồ trên mạng không?" },
+        { "speaker": "B", "zh": "喜欢。昨天我在网上买了点儿茶、一个杯子和一本书。", "p": "Xǐhuan. Zuótiān wǒ zài wǎngshàng mǎi le diǎnr chá, yí ge bēizi hé yì běn shū.", "en": "Yes. Yesterday I bought some tea, a cup and a book online.", "vi": "Thích chứ. Hôm qua mình mua trên mạng ít trà, một cái cốc và một quyển sách." },
+        { "speaker": "A", "zh": "你买了什么书？", "p": "Nǐ mǎi le shénme shū?", "en": "What book did you buy?", "vi": "Bạn mua sách gì vậy?" },
+        { "speaker": "B", "zh": "书的名字叫《中国菜》。你想看吗？", "p": "Shū de míngzi jiào 《Zhōngguó Cài》. Nǐ xiǎng kàn ma?", "en": "The book is called Chinese Food. Do you want to read it?", "vi": "Tên sách là \"Món ăn Trung Quốc\". Bạn muốn xem không?" },
+        { "speaker": "A", "zh": "想看！我想学做中国菜。我看一个月可以吗？", "p": "Xiǎng kàn! Wǒ xiǎng xué zuò Zhōngguó cài. Wǒ kàn yí gè yuè kěyǐ ma?", "en": "Yes! I want to learn to cook Chinese food. Can I keep it for a month?", "vi": "Muốn chứ! Mình muốn học nấu món Trung Quốc. Mình mượn đọc 1 tháng được không?" },
+        { "speaker": "B", "zh": "一个月？嗯……好吧。", "p": "Yí gè yuè? Ǹg...... hǎo ba.", "en": "One month? Well... all right.", "vi": "Một tháng á? Ừm... thôi được." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Comprehension Questions (02:43): 1. Hailiang bought tea, a cup, and a book online | 2. Book name: 《中国菜》 | 3. Huanhuan wants to learn to cook Chinese food | 4. For 1 month | 5. Hailiang agreed (好吧)."
+  ]
+}

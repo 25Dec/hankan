@@ -1,0 +1,133 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 1,
+  "moduleTitle": "汉语知识与技能·一 听力理解篇（一）",
+  "itemId": "V9HBX",
+  "lessonTitle": "第4课 购物 (Nghe hiểu — Mua sắm & Thanh toán)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/V9HBX/zhi-shi-yu-ji-neng-di-4ke",
+  "durationSec": 566,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "刷卡", "p": "shuā kǎ", "mEn": "to swipe card; to pay by card", "mVi": "quẹt thẻ" },
+    { "w": "付", "p": "fù", "mEn": "v. to pay", "mVi": "trả (tiền), thanh toán" },
+    { "w": "现金", "p": "xiànjīn", "mEn": "n. cash", "mVi": "tiền mặt" },
+    { "w": "麻烦", "p": "máfan", "mEn": "v. to bother; n. trouble", "mVi": "phiền, làm phiền; rắc rối" },
+    { "w": "发票", "p": "fāpiào", "mEn": "n. invoice; receipt", "mVi": "hóa đơn" },
+    { "w": "抬头", "p": "táitóu", "mEn": "n. (invoice) title / payee name", "mVi": "tên đơn vị trên hóa đơn" },
+    { "w": "摄影", "p": "shèyǐng", "mEn": "v. to take pictures; n. photography", "mVi": "chụp ảnh, nhiếp ảnh" },
+    { "w": "效果", "p": "xiàoguǒ", "mEn": "n. effect; result", "mVi": "hiệu quả, chất lượng ảnh" },
+    { "w": "价钱", "p": "jiàqián", "mEn": "n. price", "mVi": "giá tiền, giá cả" },
+    { "w": "货", "p": "huò", "mEn": "n. goods; merchandise", "mVi": "hàng hóa" },
+    { "w": "推荐", "p": "tuījiàn", "mEn": "v. to recommend", "mVi": "giới thiệu, đề xuất" },
+    { "w": "牌子", "p": "páizi", "mEn": "n. brand", "mVi": "thương hiệu, nhãn hiệu" },
+    { "w": "人民币", "p": "rénmínbì", "mEn": "n. RMB (Chinese yuan)", "mVi": "nhân dân tệ" },
+    { "w": "讨价还价", "p": "tǎojiàhuánjià", "mEn": "idiom: to bargain about price", "mVi": "mặc cả, trả giá" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc thanh toán & mặc cả: 按照 + N + V, 一分价钱一分货, 讨价还价",
+      "structure": "按照 + Danh từ + V (按照名片上的公司名称开) | 一分价钱一分货 | 人民币300元 / 300元人民币 | 和 + Ai + 讨价还价",
+      "useVi": "Mẫu câu mua sắm HSK 5: 按照 + tiêu chuẩn/mẫu + V (làm theo…); thành ngữ khẩu ngữ 一分价钱一分货 (tiền nào của nấy); cách nói mệnh giá 人民币300元 hoặc 300元人民币 (khẩu ngữ 300块人民币); động từ thành ngữ 讨价还价 dùng để chỉ hành động mặc cả giá.",
+      "timeLabel": "08:04",
+      "examples": [
+        {
+          "zh": "你就按照这张名片上的公司名称开。",
+          "p": "Nǐ jiù ànzhào zhè zhāng míngpiàn shàng de gōngsī míngchēng kāi.",
+          "en": "Just issue it under the company name on this business card.",
+          "vi": "Cô cứ xuất hóa đơn theo tên công ty trên danh thiếp này."
+        },
+        {
+          "zh": "那是，一分价钱一分货。",
+          "p": "Nà shì, yì fēn jiàqián yì fēn huò.",
+          "en": "Of course, you get what you pay for.",
+          "vi": "Đương nhiên rồi, tiền nào của nấy."
+        },
+        {
+          "zh": "我和他讨价还价，他说30块，我说25块。",
+          "p": "Wǒ hé tā tǎojiàhuánjià, tā shuō sānshí kuài, wǒ shuō èrshíwǔ kuài.",
+          "en": "I bargained with him: he asked for 30 yuan and I offered 25.",
+          "vi": "Tôi mặc cả với ông ấy, ông ấy đòi 30 tệ, tôi trả 25 tệ."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听对话 1 — 结账开发票 (Thanh toán & xuất hóa đơn)",
+      "timeLabel": "03:31",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "一共四百五，您刷卡还是付现金？",
+          "p": "Yígòng sìbǎi wǔ, nín shuākǎ háishì fù xiànjīn?",
+          "vi": "Tổng cộng 450 tệ, anh quẹt thẻ hay trả tiền mặt ạ?"
+        },
+        {
+          "speaker": "男",
+          "zh": "付现金，麻烦你给我开一张发票。",
+          "p": "Fù xiànjīn, máfan nǐ gěi wǒ kāi yì zhāng fāpiào.",
+          "vi": "Trả tiền mặt, phiền cô xuất giúp tôi một tờ hóa đơn."
+        },
+        {
+          "speaker": "女",
+          "zh": "好的，抬头怎么写？",
+          "p": "Hǎode, táitóu zěnme xiě?",
+          "vi": "Vâng ạ, phần tên đơn vị ghi thế nào ạ?"
+        },
+        {
+          "speaker": "男",
+          "zh": "你就按照这张名片上的公司名称开。",
+          "p": "Nǐ jiù ànzhào zhè zhāng míngpiàn shàng de gōngsī míngchēng kāi.",
+          "vi": "Cô cứ ghi theo tên công ty trên tấm danh thiếp này."
+        },
+        {
+          "speaker": "问",
+          "zh": "男的正在做什么？（A 结账 B 点菜 C 换零钱 D 订房间 → Đáp án: A）",
+          "p": "Nánde zhèngzài zuò shénme?",
+          "vi": "Người nam đang làm gì? → A. Thanh toán (结账)."
+        }
+      ]
+    },
+    {
+      "title": "听对话 2 — 买照相机 (Mua máy ảnh)",
+      "timeLabel": "07:15",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "你的相机看起来挺不错，新买的？",
+          "p": "Nǐ de xiàngjī kàn qǐlái tǐng búcuò, xīn mǎi de?",
+          "vi": "Máy ảnh của cô trông xịn ghê, mới mua à?"
+        },
+        {
+          "speaker": "女",
+          "zh": "是，我喜欢摄影，买个好相机，照出来的效果就是不一样。",
+          "p": "Shì, wǒ xǐhuan shèyǐng, mǎi ge hǎo xiàngjī, zhào chūlái de xiàoguǒ jiùshì bù yíyàng.",
+          "vi": "Đúng vậy, tôi thích chụp ảnh, mua máy ảnh tốt thì chất lượng ảnh chụp ra quả nhiên khác hẳn."
+        },
+        {
+          "speaker": "男",
+          "zh": "那是，一分价钱一分货。",
+          "p": "Nà shì, yì fēn jiàqián yì fēn huò.",
+          "vi": "Đúng rồi, tiền nào của nấy."
+        },
+        {
+          "speaker": "女",
+          "zh": "我看你的也该换换了，推荐你也买这个牌子的吧。",
+          "p": "Wǒ kàn nǐde yě gāi huànhuan le, tuījiàn nǐ yě mǎi zhège páizi de ba.",
+          "vi": "Tôi thấy máy của anh cũng đến lúc đổi rồi đấy, giới thiệu anh mua hãng này luôn đi."
+        },
+        {
+          "speaker": "问",
+          "zh": "他们在谈论什么？（A 摄影展 B 照相机 C 录音笔 D 麦克风 → Đáp án: B）",
+          "p": "Tāmen zài tánlùn shénme?",
+          "vi": "Họ đang bàn luận về cái gì? → B. Máy ảnh (照相机)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Động từ xuất hóa đơn cố định là 开发票 (không dùng 写发票); đơn vị lượng từ là 一张发票.",
+    "Cụm bổ ngữ xu hướng mở rộng trong hội thoại 2: 看起来 (trông có vẻ), 照出来的效果 (hiệu quả ảnh chụp ra)."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 3,
+  "moduleTitle": "汉语知识与技能三 阅读理解篇（一）",
+  "itemId": "NZCN3",
+  "lessonTitle": "第12课 寓言故事 (Đọc hiểu P3 Q71–75 điền câu: Ngụ ngôn '青年与智者' & Liên kết logic)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/NZCN3/zhi-shi-yu-ji-neng-di-12ke",
+  "durationSec": 990,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "千里迢迢", "p": "qiānlǐ tiáotiáo", "mEn": "idiom. from a thousand miles away; from afar", "mVi": "ngàn dặm xa xôi, đường sá xa xôi" },
+    { "w": "孤独", "p": "gūdú", "mEn": "adj. lonely; solitary", "mVi": "cô độc, cô đơn" },
+    { "w": "跋涉", "p": "báshè", "mEn": "v./n. to trek; to trudge over mountains and rivers", "mVi": "lặn lội đường xa" },
+    { "w": "苦不堪言", "p": "kǔ bù kān yán", "mEn": "idiom. suffer unspeakably; misery beyond words", "mVi": "khổ không sao tả xiết" },
+    { "w": "沙哑", "p": "shāyǎ", "mEn": "adj. hoarse; husky (voice)", "mVi": "khàn đặc (giọng nói)" },
+    { "w": "哭泣", "p": "kūqì", "mEn": "v. to weep; to sob", "mVi": "khóc lóc, nức nở" },
+    { "w": "惊讶", "p": "jīngyà", "mEn": "adj. surprised; amazed", "mVi": "kinh ngạc, ngạc nhiên" },
+    { "w": "扛", "p": "káng", "mEn": "v. to carry on the shoulder", "mVi": "vác trên vai (扛着船赶路)" },
+    { "w": "包袱", "p": "bāofu", "mEn": "n. cloth-wrapped bundle; mental burden", "mVi": "tay nải; gánh nặng tinh thần (思想包袱)" },
+    { "w": "灾难", "p": "zāinàn", "mEn": "n. disaster; catastrophe", "mVi": "tai họa, thảm họa" },
+    { "w": "升华", "p": "shēnghuá", "mEn": "v. to sublimate; to elevate spiritually", "mVi": "thăng hoa (使生命得到升华)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc hiểu Phần 3 (Q71–75 điền 5 câu vào đoạn ngụ ngôn): Bám dấu câu, liên từ chuyển ngoặt '但/否则' & câu chốt đạo lý",
+      "structure": "Đặc điểm ngụ ngôn (寓言/人生故事/经管故事): 故事是主体，道理是核心 | 4 manh mối điền câu P3: ① Dấu hỏi (?) → chọn câu nghi vấn (71-E); ② Nối tiếp khẳng định (可重要了 → 72-A); ③ Chuyển ngoặt '但…否则…' (73-C, 74-B); ④ Câu kết rút đạo lý sau '原来，' (75-D)",
+      "useVi": "Bài Đọc P3 HSK 6 yêu cầu điền 5 câu A–E vào 5 chỗ trống. Đọc thông toàn truyện trước để nắm khung 3 phần (thanh niên hỏi → hiền triết giải bằng ẩn dụ qua sông bỏ thuyền → thanh niên ngộ ra), sau đó khóa từng chỗ trống bằng dấu câu và liên từ: '但过了河，[73-C] 否则，它会变成我们的包袱'; '但久久不忘，[74-B] 就成了人生的包袱'; '原来，[75-D] 生命是可以不必如此沉重的'.",
+      "timeLabel": "11:25",
+      "examples": [
+        {
+          "zh": "71→E 为什么我还不能找到心中的阳光？（dấu hỏi + chuỗi liệt kê đau khổ）| 72→A 靠着它，我才能走到您这儿来（giải thích vì sao '它对我可重要了'）",
+          "p": "71-E (dấu ?); 72-A (kàozhe tā, wǒ cái néng zǒudào nín zhèr lái).",
+          "en": "71-E matches the question mark; 72-A explains why the heavy bundle was 'so important'.",
+          "vi": "71 chọn E (câu hỏi duy nhất khớp dấu '?'); 72 chọn A giải thích tầm quan trọng của cái túi."
+        },
+        {
+          "zh": "过河时，船是有用的。但过了河，【73→C 我们就要放下船赶路】。否则，它会变成我们的包袱……但久久不忘，【74→B 就成了人生的包袱】……原来，【75→D 生命是可以不必如此沉重的】。",
+          "p": "73-C (dàn guòle hé, wǒmen jiù yào fàngxià chuán gǎnlù); 74-B (jiù chéngle rénshēng de bāofu); 75-D (shēngmìng shì kěyǐ bùbì rúcǐ chénzhòng de).",
+          "en": "Contrast marker '但' locks 73-C and 74-B; moral summary after '原来' locks 75-D.",
+          "vi": "Liên từ chuyển ngoặt '但' khóa chặt 73-C và 74-B (ẩn dụ 包袱 = gánh nặng tinh thần); câu kết sau '原来' chốt đạo lý 75-D."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "3 thể loại hay gặp của chủ đề Ngụ ngôn HSK 6 (slide 01:46): ① 寓言 (ngụ ngôn dân gian/động vật), ② 人生故事 (truyện triết lý cuộc sống kiểu 青年与智者), ③ 经管故事 (truyện kinh tế – quản trị).",
+    "Mở rộng đề thi thật (slide 15:45): 鹬蚌相争渔翁得利 · 狼叼羊（有对手的好处） · 鲁班发明锯子（向自然学习） · 训练鲸鱼跃出水面（渐进式教育）."
+  ]
+}

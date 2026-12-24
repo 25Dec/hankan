@@ -1,0 +1,92 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Help and ask for help",
+  "itemId": "dofrT",
+  "lessonTitle": "Lesson 11 离这儿远吗 ? Lí Zhèr Yuǎn Mɑ ?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/dofrT/di-11ke",
+  "durationSec": 452,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "离", "p": "lí", "mEn": "to be away from", "mVi": "cách (khoảng cách)" },
+    { "w": "远", "p": "yuǎn", "mEn": "far", "mVi": "xa" },
+    { "w": "近", "p": "jìn", "mEn": "close; near", "mVi": "gần" },
+    { "w": "火车站", "p": "huǒchēzhàn", "mEn": "train station", "mVi": "ga tàu hỏa" },
+    { "w": "往", "p": "wǎng", "mEn": "to; towards (direction)", "mVi": "về phía, hướng về" },
+    { "w": "高", "p": "gāo", "mEn": "tall; high", "mVi": "cao" },
+    { "w": "宾馆", "p": "bīnguǎn", "mEn": "hotel", "mVi": "khách sạn" },
+    { "w": "右边", "p": "yòubian", "mEn": "right hand side", "mVi": "bên phải" },
+    { "w": "路", "p": "lù", "mEn": "road", "mVi": "con đường" },
+    { "w": "左边", "p": "zuǒbian", "mEn": "left hand side", "mVi": "bên trái" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phó từ nhấn mạnh「就₂」(jiù — chính là / ngay ở)",
+      "structure": "Subj. + 就 (jiù) + 是 / 在 / 有 + ...",
+      "useVi": "Đặt「就」trước động từ「是 / 在 / 有」để nhấn mạnh khẳng định chính xác danh tính hoặc vị trí ngay gần đó.",
+      "examples": [
+        { "zh": "A: 请问谁是小王？— B: 我就是。", "p": "A: Qǐngwèn shuí shì Xiǎo Wáng? — B: Wǒ jiù shì.", "en": "A: Excuse me, who is Xiao Wang? — B: That's me.", "vi": "A: Xin hỏi ai là Tiểu Vương? — B: Chính là tôi." },
+        { "zh": "A: 哪儿有医院？— B: 前面就有一个。", "p": "A: Nǎr yǒu yīyuàn? — B: Qiánmian jiù yǒu yí gè.", "en": "A: Where is there a hospital? — B: There's one right ahead.", "vi": "A: Ở đâu có bệnh viện? — B: Ngay phía trước có một cái." }
+      ],
+      "timeLabel": "04:20"
+    },
+    {
+      "t": "Cấu trúc chỉ khoảng cách:「A 离 B + 远 / 近」(lí)",
+      "structure": "Place A + 离 (lí) + Place B + (很)远 / (很)近 / [Khoảng cách]",
+      "useVi": "Dùng giới từ/động từ「离」để nói địa điểm A cách địa điểm B xa hay gần.",
+      "examples": [
+        { "zh": "我家离学校很近。", "p": "Wǒ jiā lí xuéxiào hěn jìn.", "en": "My home is very close to the school.", "vi": "Nhà tôi cách trường học rất gần." },
+        { "zh": "你家离公司远不远？", "p": "Nǐ jiā lí gōngsī yuǎnbuyuǎn?", "en": "Is your home far from the company?", "vi": "Nhà bạn cách công ty có xa không?" }
+      ],
+      "timeLabel": "04:36"
+    },
+    {
+      "t": "Giới từ chỉ phương hướng:「往 + Phương hướng + Động từ」(wǎng)",
+      "structure": "往 (wǎng) + Direction (前/左/右/那儿...) + Verb (走/看...)",
+      "useVi": "Đặt「往 + hướng」TRƯỚC động từ để chỉ đường hoặc hướng di chuyển/nhìn (đi thẳng về phía trước, nhìn sang đằng kia).",
+      "examples": [
+        { "zh": "往前走，你可以看见一个公共汽车站。", "p": "Wǎng qián zǒu, nǐ kěyǐ kànjiàn yí gè gōnggòngqìchē zhàn.", "en": "Walk straight ahead and you'll see a bus stop.", "vi": "Đi thẳng về phía trước, bạn sẽ thấy một bến xe buýt." },
+        { "zh": "你们往那儿看，那个汽车真漂亮。", "p": "Nǐmen wǎng nàr kàn, nà gè qìchē zhēn piàoliang.", "en": "Look over there, that car is really pretty.", "vi": "Các bạn nhìn sang đằng kia kìa, chiếc xe đó đẹp thật." }
+      ],
+      "timeLabel": "04:52"
+    },
+    {
+      "t": "Động từ năng nguyện「会₂」(huì — sẽ, dự đoán tương lai)",
+      "structure": "Subj. + 会 (huì) + Verb + Obj.",
+      "useVi": "Khác với「会₁」(kỹ năng học được),「会₂」biểu thị sự suy đoán hoặc kết quả chắc chắn sẽ xảy ra trong tương lai.",
+      "examples": [
+        { "zh": "明天会下雪吗？", "p": "Míngtiān huì xiàxuě ma?", "en": "Will it snow tomorrow?", "vi": "Ngày mai liệu có tuyết rơi không?" },
+        { "zh": "往前走，你会看到一个大饭店。", "p": "Wǎng qián zǒu, nǐ huì kàndào yí gè dà fàndiàn.", "en": "Walk ahead and you will see a big hotel/restaurant.", "vi": "Đi thẳng về phía trước, bạn sẽ nhìn thấy một nhà hàng lớn." }
+      ],
+      "timeLabel": "05:07"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Hỏi đường tới bệnh viện",
+      "timeLabel": "01:24",
+      "lines": [
+        { "speaker": "A", "zh": "请问，哪儿有医院？", "p": "Qǐngwèn, nǎr yǒu yīyuàn?", "en": "Excuse me, where is a hospital?", "vi": "Xin hỏi, ở đâu có bệnh viện?" },
+        { "speaker": "B", "zh": "前面就有一个。", "p": "Qiánmian jiù yǒu yí gè.", "en": "There is one right ahead.", "vi": "Ngay phía trước có một cái." },
+        { "speaker": "A", "zh": "在哪儿？离这儿远吗？", "p": "Zài nǎr? Lí zhèr yuǎn ma?", "en": "Where is it? Is it far from here?", "vi": "Ở đâu ạ? Cách đây có xa không?" },
+        { "speaker": "B", "zh": "不远，很近，走五分钟就到了。", "p": "Bù yuǎn, hěn jìn, zǒu wǔ fēnzhōng jiù dào le.", "en": "Not far, very close—just a 5-minute walk.", "vi": "Không xa đâu, rất gần, đi bộ 5 phút là tới rồi." },
+        { "speaker": "A", "zh": "太好了，谢谢你。", "p": "Tài hǎo le, xièxie nǐ.", "en": "Great, thank you.", "vi": "Tuyệt quá, cảm ơn bạn." },
+        { "speaker": "B", "zh": "不客气。", "p": "Bú kèqi.", "en": "You're welcome.", "vi": "Không có gì." }
+      ]
+    },
+    {
+      "title": "Text (二) — Hỏi đường tới ga tàu hỏa",
+      "timeLabel": "01:40",
+      "lines": [
+        { "speaker": "A", "zh": "请问，火车站在哪儿？", "p": "Qǐngwèn, huǒchēzhàn zài nǎr?", "en": "Excuse me, where is the train station?", "vi": "Xin hỏi, ga tàu hỏa ở đâu ạ?" },
+        { "speaker": "B", "zh": "就在前面。", "p": "Jiù zài qiánmian.", "en": "Right ahead.", "vi": "Ở ngay phía trước." },
+        { "speaker": "A", "zh": "前面？在哪儿？", "p": "Qiánmian? Zài nǎr?", "en": "Ahead? Where?", "vi": "Phía trước? Ở chỗ nào ạ?" },
+        { "speaker": "B", "zh": "往前走，你会看见路右边有一个很高的宾馆，火车站就在路左边。", "p": "Wǎng qián zǒu, nǐ huì kànjiàn lù yòubian yǒu yí gè hěn gāo de bīnguǎn, huǒchēzhàn jiù zài lù zuǒbian.", "en": "Walk straight ahead; you'll see a very tall hotel on the right side of the road, and the train station is right on the left side.", "vi": "Đi thẳng về phía trước, bạn sẽ thấy bên phải đường có một khách sạn rất cao, ga tàu hỏa nằm ngay bên trái đường." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Exercise 2 — Ghép câu hỏi đáp (06:43): A. 请问谁是小王？→ 2. 我就是 | B. 哪儿有医院？→ 4. 前面就有一个 | C. 你家离公司远不远？→ 1. 不远，很近 | D. 请问，火车站在前面吗？→ 3. 对，往前走。"
+  ]
+}

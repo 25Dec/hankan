@@ -1,0 +1,86 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Talk about your daily life 2",
+  "itemId": "GLwob",
+  "lessonTitle": "Lesson 8 太贵了 Tài Guì Le",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/GLwob/di-8ke",
+  "durationSec": 598,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "问", "p": "wèn", "mEn": "to ask", "mVi": "hỏi" },
+    { "w": "件", "p": "jiàn", "mEn": "measure word for clothing, etc.", "mVi": "chiếc, cái (lượng từ quần áo, sự việc)" },
+    { "w": "百", "p": "bǎi", "mEn": "hundred", "mVi": "trăm" },
+    { "w": "千", "p": "qiān", "mEn": "thousand", "mVi": "nghìn, ngàn" },
+    { "w": "贵", "p": "guì", "mEn": "expensive", "mVi": "đắt, mắc" },
+    { "w": "卖", "p": "mài", "mEn": "to sell", "mVi": "bán" },
+    { "w": "西瓜", "p": "xīguā", "mEn": "watermelon", "mVi": "dưa hấu" },
+    { "w": "便宜", "p": "piányi", "mEn": "cheap", "mVi": "rẻ" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc cảm thán mức độ quá cao:「太……了」(tài ... le)",
+      "structure": "太 (tài) + Adj. + 了 (le)",
+      "useVi": "Diễn tả mức độ vượt quá mong muốn (quá đắt, quá to, quá cao) hoặc cảm thán mạnh (quá tốt).",
+      "examples": [
+        { "zh": "五百？！太贵了！", "p": "Wǔ bǎi?! Tài guì le!", "en": "500?! That's too expensive!", "vi": "500 cơ á?! Đắt quá!" },
+        { "zh": "太大了 / 太高了", "p": "Tài dà le / Tài gāo le", "en": "Too big / Too high", "vi": "To quá / Cao quá" }
+      ],
+      "timeLabel": "05:24"
+    },
+    {
+      "t": "Phó từ mức độ「有点儿」(yǒudiǎnr — hơi... một chút)",
+      "structure": "Subj. + 有点儿 (yǒudiǎnr) + Adj. (mang sắc thái không hài lòng)",
+      "useVi": "Đặt「有点儿」TRƯỚC tính từ để biểu thị mức độ nhẹ nhưng thường mang hàm ý không ưng ý, phàn nàn (hơi đắt, hơi nóng, hơi lạnh, hơi nhỏ, hơi không vui).",
+      "examples": [
+        { "zh": "也有点儿贵。", "p": "Yě yǒudiǎnr guì.", "en": "It's also a bit expensive.", "vi": "Cũng hơi đắt một chút." },
+        { "zh": "有点儿热 / 有点儿冷 / 有点儿不高兴", "p": "Yǒudiǎnr rè / yǒudiǎnr lěng / yǒudiǎnr bù gāoxìng", "en": "A bit hot / cold / unhappy", "vi": "Hơi nóng / hơi lạnh / hơi không vui" },
+        { "zh": "有点儿高 / 有点儿小 / 有点儿大", "p": "Yǒudiǎnr gāo / yǒudiǎnr xiǎo / yǒudiǎnr dà", "en": "A bit high / small / big", "vi": "Hơi cao / hơi nhỏ / hơi to" }
+      ],
+      "timeLabel": "05:55"
+    },
+    {
+      "t": "Cấu trúc tăng mức độ đề nghị:「再₂ + Tính từ + 一点儿」(zài ... yìdiǎnr)",
+      "structure": "再 (zài) + Adj. + 一点儿 (yìdiǎnr)",
+      "useVi": "Dùng「再 + tính từ + 一点儿」để yêu cầu tăng thêm một mức nữa so với hiện tại (rẻ hơn chút nữa, to hơn chút nữa, nhỏ hơn chút nữa).",
+      "examples": [
+        { "zh": "再便宜一点儿，好吗？", "p": "Zài piányi yìdiǎnr, hǎo ma?", "en": "A little cheaper, okay?", "vi": "Rẻ hơn một chút nữa được không?" },
+        { "zh": "再大一点儿 / 再小一点儿 / 再高一点儿", "p": "Zài dà yìdiǎnr / Zài xiǎo yìdiǎnr / Zài gāo yìdiǎnr", "en": "A bit bigger / smaller / higher", "vi": "To hơn chút nữa / nhỏ hơn chút nữa / cao hơn chút nữa" }
+      ],
+      "timeLabel": "07:31"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Mua quần áo",
+      "timeLabel": "01:55",
+      "lines": [
+        { "speaker": "A", "zh": "请问，这件衣服多少钱？", "p": "Qǐngwèn, zhè jiàn yīfu duōshao qián?", "en": "Excuse me, how much is this piece of clothing?", "vi": "Xin hỏi, chiếc áo này bao nhiêu tiền?" },
+        { "speaker": "B", "zh": "五百。", "p": "Wǔ bǎi.", "en": "500.", "vi": "500 tệ." },
+        { "speaker": "A", "zh": "什么？五百？！太贵了！", "p": "Shénme? Wǔ bǎi?! Tài guì le!", "en": "What? 500?! Too expensive!", "vi": "Gì cơ? 500?! Đắt quá!" },
+        { "speaker": "B", "zh": "不贵，不贵，那件一千块。", "p": "Bú guì, bú guì, nà jiàn yì qiān kuài.", "en": "Not expensive at all; that one is 1,000 yuan.", "vi": "Không đắt đâu, chiếc kia tận 1.000 tệ đấy." },
+        { "speaker": "A", "zh": "不买了，不买了。", "p": "Bù mǎi le, bù mǎi le.", "en": "Not buying it, not buying it.", "vi": "Thôi không mua nữa, không mua nữa." }
+      ]
+    },
+    {
+      "title": "Text (二) — Mặc cả mua hoa quả",
+      "timeLabel": "02:11",
+      "lines": [
+        { "speaker": "A", "zh": "请问，苹果怎么卖？", "p": "Qǐngwèn, píngguǒ zěnme mài?", "en": "Excuse me, how are the apples sold?", "vi": "Xin hỏi, táo bán thế nào?" },
+        { "speaker": "B", "zh": "六块。", "p": "Liù kuài.", "en": "Six yuan.", "vi": "6 tệ." },
+        { "speaker": "A", "zh": "太贵了。西瓜呢？", "p": "Tài guì le. Xīguā ne?", "en": "Too expensive. What about watermelon?", "vi": "Đắt quá. Thế dưa hấu thì sao?" },
+        { "speaker": "B", "zh": "四块。", "p": "Sì kuài.", "en": "Four yuan.", "vi": "4 tệ." },
+        { "speaker": "A", "zh": "也有点儿贵。可以便宜一点儿吗？", "p": "Yě yǒudiǎnr guì. Kěyǐ piányi yìdiǎnr ma?", "en": "Also a bit expensive. Can it be a little cheaper?", "vi": "Cũng hơi đắt. Có thể rẻ hơn chút không?" },
+        { "speaker": "B", "zh": "三块五。", "p": "Sān kuài wǔ.", "en": "3.5 yuan.", "vi": "3 tệ rưỡi." },
+        { "speaker": "A", "zh": "再便宜一点儿，好吗？", "p": "Zài piányi yìdiǎnr, hǎo ma?", "en": "A bit cheaper still, okay?", "vi": "Rẻ thêm chút nữa được không?" },
+        { "speaker": "B", "zh": "好，三块。", "p": "Hǎo, sān kuài.", "en": "Okay, 3 yuan.", "vi": "Được rồi, 3 tệ." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Luyện đọc số hàng trăm/nghìn (03:48): 1 yī, 10 shí, 100 yì bǎi, 1000 yì qiān | 1100 (一千一百), 1234 (一千二百三十四), 6800 (六千八百).",
+    "Phân biệt「有点儿 + Adj」(phàn nàn nhẹ, đặt TRƯỚC tính từ) vs「Adj + 一点儿」(yêu cầu/so sánh, đặt SAU tính từ).",
+    "Exercise 1 (09:08): 1. 今天天气怎么样？→ 有点儿(B. 热) | 2. 你喜欢吃西瓜吗？→ A. 喜欢 | 3. 苹果贵不贵？→ A. 很便宜。"
+  ]
+}

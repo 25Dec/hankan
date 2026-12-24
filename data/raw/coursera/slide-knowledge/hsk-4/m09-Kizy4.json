@@ -1,0 +1,85 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 9,
+  "moduleTitle": "第9周 HSK4级听力-2 (WEEK 9 HSK 4-LEVEL LISTENING COMPREHENSION-2)",
+  "itemId": "Kizy4",
+  "lessonTitle": "第1课 听力1  (Lesson 1 Listening comprehension part I)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/Kizy4/ting-li-1",
+  "durationSec": 479,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "电梯", "p": "diàntī", "mEn": "n. elevator; lift", "mVi": "thang máy" },
+    { "w": "楼梯", "p": "lóutī", "mEn": "n. stairs", "mVi": "cầu thang bộ" },
+    { "w": "页", "p": "yè", "mEn": "m. page", "mVi": "trang (sách)" },
+    { "w": "月底", "p": "yuèdǐ", "mEn": "n. end of the month", "mVi": "cuối tháng" },
+    { "w": "黄山", "p": "Huángshān", "mEn": "n. Mount Huangshan", "mVi": "núi Hoàng Sơn" },
+    { "w": "秋季", "p": "qiūjì", "mEn": "n. autumn; fall", "mVi": "mùa thu" },
+    { "w": "车票", "p": "chēpiào", "mEn": "n. train/bus ticket", "mVi": "vé tàu/xe" },
+    { "w": "进站", "p": "jìnzhàn", "mEn": "v. enter the station", "mVi": "vào ga" },
+    { "w": "起飞", "p": "qǐfēi", "mEn": "v. to take off (plane)", "mVi": "cất cánh" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Ôn tập Nghe Phần 1: 只要……，就…… & Adj 是 Adj，但是……",
+      "structure": "只要 + Điều kiện đủ，就 + Kết quả | Adj + 是 + Adj，但是 + Hạn chế/Chuyển ý",
+      "useVi": "Hai cấu trúc cực hay dùng để bẫy Đúng/Sai ở Nghe Phần 1: chú ý vế phủ định sau 只要……就 (不坐电梯 = 愿意走楼梯) và ý trọng tâm luôn nằm sau 但是 ở mẫu 好是好，但是…….",
+      "timeLabel": "06:59",
+      "examples": [
+        {
+          "zh": "只要拿的东西不多，我就不坐电梯。",
+          "p": "Zhǐyào ná de dōngxi bù duō, wǒ jiù bú zuò diàntī.",
+          "en": "As long as I'm not carrying much, I don't take the elevator.",
+          "vi": "Chỉ cần đồ cầm không nhiều thì tôi không đi thang máy."
+        },
+        {
+          "zh": "那家饭店好是好，但是离这儿太远了。",
+          "p": "Nà jiā fàndiàn hǎo shì hǎo, dànshì lí zhèr tài yuǎn le.",
+          "en": "That restaurant is good indeed, yet it's too far from here.",
+          "vi": "Nhà hàng đó ngon thì ngon thật, nhưng cách đây xa quá."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Luyện đề Nghe Phần 1 (Đợt 2) — Câu 1–5",
+      "timeLabel": "05:56",
+      "lines": [
+        {
+          "speaker": "题1 (✗)",
+          "zh": "我家住在七层，只要拿的东西不多我就不坐电梯，因为我觉得走楼梯可以锻炼身体。★他不愿意走楼梯。",
+          "p": "Wǒ jiā zhù zài qī céng, zhǐyào ná de dōngxi bù duō wǒ jiù bú zuò diàntī, yīnwèi wǒ juéde zǒu lóutī kěyǐ duànliàn shēntǐ.",
+          "vi": "Nhà tôi ở tầng 7, chỉ cần mang không nhiều đồ thì tôi không đi thang máy vì đi thang bộ rèn luyện sức khỏe. ★Anh ấy không muốn đi thang bộ. (Sai)"
+        },
+        {
+          "speaker": "题2 (✗)",
+          "zh": "黄老师，对不起，您借我的那本小说，我还剩最后十几页没看完，我月底前还给您，怎么样？★那本小说他读完了。",
+          "p": "Huáng lǎoshī, duìbuqǐ, nín jiè wǒ de nà běn xiǎoshuō, wǒ hái shèng zuìhòu shíjǐ yè méi kànwán, wǒ yuèdǐ qián huán gěi nín, zěnmeyàng?",
+          "vi": "Cô Hoàng xin lỗi, cuốn tiểu thuyết cô cho mượn tôi còn dư hơn chục trang cuối chưa đọc xong, trước cuối tháng tôi trả cô nhé? ★Cuốn tiểu thuyết đó anh ấy đọc xong rồi. (Sai)"
+        },
+        {
+          "speaker": "题3 (✗)",
+          "zh": "我觉得秋天是去黄山旅游的最好季节，因为这时候天气不冷也不热，很凉快，而且山上的树叶有很多种颜色，绿的、黄的、红的，漂亮极了。★秋季不适合去黄山。",
+          "p": "Wǒ juéde qiūtiān shì qù Huángshān lǚyóu de zuì hǎo jìjié, yīnwèi zhè shíhou tiānqì bù lěng yě bú rè, hěn liángkuai, érqiě shānshang de shùyè yǒu hěn duō zhǒng yánsè, lǜ de, huáng de, hóng de, piàoliang jíle.",
+          "vi": "Tôi thấy mùa thu là mùa đẹp nhất đi du lịch Hoàng Sơn vì mát mẻ và lá cây đủ màu xanh, vàng, đỏ đẹp vô cùng. ★Mùa thu không hợp đi Hoàng Sơn. (Sai)"
+        },
+        {
+          "speaker": "题4 (✓)",
+          "zh": "那家饭店好是好，但是离这儿太远了，我们中午就在这附近随便找个地方吃吧。★他不想去那家饭店。",
+          "p": "Nà jiā fàndiàn hǎo shì hǎo, dànshì lí zhèr tài yuǎn le, wǒmen zhōngwǔ jiù zài zhè fùjìn suíbiàn zhǎo ge dìfang chī ba.",
+          "vi": "Nhà hàng đó tốt thì tốt nhưng xa quá, trưa nay ta cứ tìm đại quán nào gần đây ăn đi. ★Anh ấy không muốn đến nhà hàng đó. (Đúng)"
+        },
+        {
+          "speaker": "题5 (✗)",
+          "zh": "各位乘客请注意，请您带好自己的行李，准备好车票，现在开始准备进站。★飞机就要起飞了。",
+          "p": "Gèwèi chéngkè qǐng zhùyì, qǐng nín dàihǎo zìjǐ de xíngli, zhǔnbèihǎo chēpiào, xiànzài kāishǐ zhǔnbèi jìnzhàn.",
+          "vi": "Xin hành khách chú ý mang theo hành lý, chuẩn bị vé xe/tàu, bây giờ bắt đầu vào ga. ★Máy bay sắp cất cánh. (Sai — 车票/进站 là đi tàu/xe, không phải máy bay)"
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Mẹo bắt bẫy từ khóa Nghe Phần 1 (slide 06:59): Gạch sẵn điểm dễ đảo nghĩa trong câu ★ trước khi nghe (不愿意, 读完了, 不适合, 不想去, 飞机就要起飞了) và đối chiếu trực tiếp với ngữ cảnh (车票 + 进站 ≠ 飞机起飞)."
+  ]
+}

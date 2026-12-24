@@ -1,0 +1,65 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 1,
+  "moduleTitle": "汉语知识与技能一  听力理解篇（一）",
+  "itemId": "VZADs",
+  "lessonTitle": "第5课 地理和名胜 (Nghe hiểu: Hương Cách Lý La & Bản đồ lụa cổ Mã Vương Đôi)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/VZADs/di-li-he-ming-sheng",
+  "durationSec": 661,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "位于", "p": "wèiyú", "mEn": "v. to be located at/in", "mVi": "tọa lạc tại, nằm ở (位于三江并流的腹地)" },
+    { "w": "腹地", "p": "fùdì", "mEn": "n. hinterland; heartland; central area", "mVi": "vùng nội địa, vùng lõi trung tâm" },
+    { "w": "服饰", "p": "fúshì", "mEn": "n. dress and personal adornment; attire", "mVi": "trang phục và trang sức" },
+    { "w": "民居", "p": "mínjū", "mEn": "n. folk house; traditional residence", "mVi": "nhà ở dân gian truyền thống" },
+    { "w": "婚俗", "p": "hūnsú", "mEn": "n. marriage custom; wedding traditions", "mVi": "phong tục cưới hỏi" },
+    { "w": "礼仪", "p": "lǐyí", "mEn": "n. etiquette; rites; protocol", "mVi": "lễ nghi" },
+    { "w": "习俗", "p": "xísú", "mEn": "n. custom; convention", "mVi": "tập tục (传统习俗)" },
+    { "w": "独特", "p": "dútè", "mEn": "adj. unique; distinctive", "mVi": "độc đáo, riêng biệt" },
+    { "w": "风情", "p": "fēngqíng", "mEn": "n. local customs and charm; ambiance", "mVi": "phong tình, nét duyên văn hóa địa phương" },
+    { "w": "出土", "p": "chūtǔ", "mEn": "v. to be unearthed; excavated", "mVi": "khai quật được (出土的汉代地图)" },
+    { "w": "绘制", "p": "huìzhì", "mEn": "v. to draw; to map; to draft", "mVi": "vẽ (bản đồ, bản vẽ kỹ thuật)" },
+    { "w": "交界", "p": "jiāojiè", "mEn": "v./n. to border on; boundary; junction", "mVi": "tiếp giáp, vùng giáp ranh" },
+    { "w": "令人", "p": "lìngrén", "mEn": "phr. making people feel... (令人惊奇)", "mVi": "khiến người ta… (văn viết)" },
+    { "w": "河流", "p": "héliú", "mEn": "n. rivers; waterways", "mVi": "sông ngòi" },
+    { "w": "山脉", "p": "shānmài", "mEn": "n. mountain range", "mVi": "dãy núi" },
+    { "w": "城镇", "p": "chéngzhèn", "mEn": "n. cities and towns", "mVi": "thành thị và thị trấn" },
+    { "w": "余", "p": "yú", "mEn": "num./adj. more than; over (formal: 三十余处)", "mVi": "hơn, lẻ (văn viết = 多)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc miêu tả địa lý – di tích văn viết HSK 6: 位于… · 令人 + Adj 的是… · [Số] + 余 + [Lượng từ]",
+      "structure": "Địa danh + 位于 + Vị trí | 令人 + 惊奇/吃惊/高兴 + 的是，… | Số từ + 余 (= 多) + 处/人/个",
+      "useVi": "Hai đoạn nghe thuyết minh địa danh & khảo cổ HSK 6: ① giới thiệu vị trí ('香格里拉位于怒江、金沙江、澜沧江“三江并流”的腹地') và đặc sắc dân tộc (chọn B 香格里拉是民族聚居区); ② dùng '令人惊奇的是' nhấn mạnh điểm đặc biệt và '三十余处' (= 三十多处, lượng từ 处 chỉ địa điểm) (chọn B 那些地图是汉代的).",
+      "timeLabel": "09:46",
+      "examples": [
+        {
+          "zh": "香格里拉位于怒江、金沙江、澜沧江“三江并流”的腹地，生活着汉、藏、白、回等十三个民族。",
+          "p": "Xiānggélǐlā wèiyú Nùjiāng, Jīnshājiāng, Láncāngjiāng \"Sānjiāng bìngliú\" de fùdì, shēnghuózhe Hàn, Zàng, Bái, Huí děng shísān gè mínzú.",
+          "en": "Shangri-La lies in the heartland of the Three Parallel Rivers, home to 13 ethnic groups including Han, Tibetan, Bai, and Hui.",
+          "vi": "Shangri-La nằm ở vùng lõi Tam Giang Tịnh Lưu (Nộ Giang, Kim Sa Giang, Lan Thương Giang), nơi sinh sống của 13 dân tộc Hán, Tạng, Bạch, Hồi..."
+        },
+        {
+          "zh": "令人惊奇的是，图中绘有大小河流、山脉、城镇三十余处，与今天的地图基本相同。",
+          "p": "Lìngrén jīngqí de shì, tú zhōng huìyǒu dàxiǎo héliú, shānmài, chéngzhèn sānshí yú chù, yǔ jīntiān de dìtú jīběn xiāngtóng.",
+          "en": "Remarkably, the map depicts over 30 rivers, mountain ranges, and towns—nearly identical to modern maps.",
+          "vi": "Điều khiến người ta kinh ngạc là trên bản đồ vẽ hơn 30 sông ngòi, dãy núi và thị trấn, cơ bản giống bản đồ ngày nay."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听短文1 & 2：香格里拉 & 马王堆汉代帛绘地图",
+      "lines": [
+        { "speaker": "短文1", "zh": "香格里拉位于怒江、金沙江、澜沧江“三江并流”的腹地，生活着汉、藏、白、回等十三个民族，他们在生活方式、服饰、民居建筑以及婚俗礼仪等传统习俗中，都保持了本民族的特点，形成了各民族的独特风情。→ B 香格里拉是民族聚居区", "p": "Xiānggélǐlā wèiyú... xíngchéngle gè mínzú de dútè fēngqíng.", "vi": "Shangri-La là nơi cư trú tập trung của 13 dân tộc, giữ trọn bản sắc phong tục và tạo nên nét văn hóa độc đáo (Đáp án B)." },
+        { "speaker": "短文2", "zh": "世界上最早的地图是一九七三年在湖南长沙马王堆出土的三幅汉代帛绘地图，图上绘制着今天湖南、广东、广西三省的交界地区。令人惊奇的是，图中绘有大小河流、山脉、城镇三十余处，与今天的地图基本相同。→ B 那些地图是汉代的", "p": "Shìjiè shàng zuìzǎo de dìtú shì 1973 nián zài Húnán Chángshā Mǎwángduī chūtǔ de sānfú Hàndài bóhuì dìtú...", "vi": "3 tấm bản đồ vẽ trên lụa khai quật năm 1973 tại Mã Vương Đôi (Trường Sa, Hồ Nam) thuộc thời Hán, khớp gần như hoàn toàn với địa lý ngày nay (Đáp án B)." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Chủ đề mở rộng Địa lý – Danh thắng HSK 6 (slide 10:06): ① 介绍一个有特色的地方（桂林、平谷、云南、山西、舟山群岛……） ② 介绍一个旅游名胜（天坛、泰山、月牙泉……）.",
+    "Danh từ riêng trọng điểm trên slide: 香格里拉 (Shangri-La), 怒江/金沙江/澜沧江, 汉/藏/白/回族, 湖南长沙马王堆 (Mawangdui), 汉代 (202 BC–220 AD)."
+  ]
+}

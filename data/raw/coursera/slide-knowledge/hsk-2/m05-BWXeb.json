@@ -1,0 +1,83 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 5,
+  "moduleTitle": "Week 5 Ask for opinions, comments and suggestion",
+  "itemId": "BWXeb",
+  "lessonTitle": "Lesson 19 少吃肉，多吃菜 Shǎo Chīròu ,Duō Chī Cài",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/BWXeb/di-19ke",
+  "durationSec": 636,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "进", "p": "jìn", "mEn": "to enter", "mVi": "vào, bước vào" },
+    { "w": "茶馆儿", "p": "cháguǎnr", "mEn": "tea house", "mVi": "quán trà" },
+    { "w": "洗", "p": "xǐ", "mEn": "to clean; to wash", "mVi": "rửa, giặt" },
+    { "w": "对", "p": "duì", "mEn": "prep. for someone or something", "mVi": "đối với (giới từ)" },
+    { "w": "身体", "p": "shēntǐ", "mEn": "body; health", "mVi": "cơ thể, sức khỏe" },
+    { "w": "肉", "p": "ròu", "mEn": "meat", "mVi": "thịt" },
+    { "w": "羊肉", "p": "yángròu", "mEn": "mutton; sheepmeat", "mVi": "thịt cừu, thịt dê" },
+    { "w": "鸡肉", "p": "jīròu", "mEn": "chicken", "mVi": "thịt gà" },
+    { "w": "鱼", "p": "yú", "mEn": "fish", "mVi": "cá" },
+    { "w": "从", "p": "cóng", "mEn": "from", "mVi": "từ (thời gian / nơi chốn)" },
+    { "w": "小高", "p": "Xiǎo Gāo", "mEn": "Xiao Gao (proper noun)", "mVi": "Tiểu Cao (tên riêng)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Trợ từ「着₂」(zhe) nhấn mạnh trạng thái/hành động đang diễn ra ngay lúc nói",
+      "structure": "Subj. + (正) + Verb/Adj. + 着 (zhe) + (Obj.) + 呢 (ne)",
+      "useVi": "Kết hợp「正……着呢」(hoặc V + 着 + 呢) để nhấn mạnh một trạng thái đang duy trì (门开着呢) hoặc hành động đang diễn ra (她正忙着呢 / 妈妈正做着饭呢).",
+      "examples": [
+        { "zh": "有什么事吗？我正忙着呢。", "p": "Yǒu shénme shì ma? Wǒ zhèng mángzhe ne.", "en": "Is there something? I'm busy right now.", "vi": "Có việc gì không? Tôi đang bận lắm đây." },
+        { "zh": "妈妈正做着饭呢，我可以帮你。", "p": "Māma zhèng zuòzhe fàn ne, wǒ kěyǐ bāng nǐ.", "en": "Mom is cooking right now; I can help you.", "vi": "Mẹ đang nấu cơm đấy, để mình giúp bạn." },
+        { "zh": "门开着呢，进来吧。", "p": "Mén kāizhe ne, jìnlai ba.", "en": "The door is open; come on in.", "vi": "Cửa đang mở đấy, vào đi." }
+      ],
+      "timeLabel": "06:11"
+    },
+    {
+      "t": "Giới từ「对」(duì — đối với): A 对 B 好 / 不好",
+      "structure": "[Hành động / Sự việc] + 对 (duì) + [Người / Đối tượng] + 好 / 不好",
+      "useVi": "Dùng giới từ「对」để nêu tác động (tốt hay xấu) của một thói quen/hành động đối với ai đó hoặc sức khỏe.",
+      "examples": [
+        { "zh": "运动对身体好。", "p": "Yùndòng duì shēntǐ hǎo.", "en": "Exercise is good for your health.", "vi": "Vận động tốt cho sức khỏe." },
+        { "zh": "太晚睡觉对身体不好。", "p": "Tài wǎn shuìjiào duì shēntǐ bù hǎo.", "en": "Sleeping too late is bad for your health.", "vi": "Ngủ quá muộn không tốt cho sức khỏe." },
+        { "zh": "多听多说对学汉语好。", "p": "Duō tīng duō shuō duì xué Hànyǔ hǎo.", "en": "Listening and speaking more is good for learning Chinese.", "vi": "Nghe nhiều nói nhiều tốt cho việc học tiếng Hán." }
+      ],
+      "timeLabel": "06:43"
+    },
+    {
+      "t": "Giới từ「从₁」(cóng — từ): 从……开始 / 从……到……",
+      "structure": "从 (cóng) + Mốc thời gian + 开始 | 从 (cóng) + A + 到 (dào) + B + Verb",
+      "useVi": "Chỉ điểm bắt đầu về thời gian (从明天开始 = bắt đầu từ ngày mai) hoặc khoảng thời gian/không gian từ A đến B.",
+      "examples": [
+        { "zh": "从明天开始，我会少吃肉，多吃菜。", "p": "Cóng míngtiān kāishǐ, wǒ huì shǎo chī ròu, duō chī cài.", "en": "Starting from tomorrow, I will eat less meat and more vegetables.", "vi": "Bắt đầu từ ngày mai, tôi sẽ ăn ít thịt, ăn nhiều rau." },
+        { "zh": "我从早上八点到下午五点上班。", "p": "Wǒ cóng zǎoshang bādiǎn dào xiàwǔ wǔdiǎn shàngbān.", "en": "I work from 8 AM to 5 PM.", "vi": "Tôi làm việc từ 8 giờ sáng đến 5 giờ chiều." }
+      ],
+      "timeLabel": "06:59"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Uống trà ở nhà lúc trời mưa",
+      "timeLabel": "01:39",
+      "lines": [
+        { "speaker": "A", "zh": "小高在吗？", "p": "Xiǎo Gāo zài ma?", "en": "Is Xiao Gao in?", "vi": "Tiểu Cao có nhà không?" },
+        { "speaker": "B", "zh": "在。门开着呢，进来吧。", "p": "Zài. Mén kāizhe ne, jìnlai ba.", "en": "Yes. The door is open, come in.", "vi": "Có. Cửa đang mở đấy, vào đi." },
+        { "speaker": "A", "zh": "我想去茶馆儿喝茶，一起去吧！", "p": "Wǒ xiǎng qù cháguǎnr hē chá, yìqǐ qù ba!", "en": "I want to go to a teahouse for tea; let's go together!", "vi": "Mình muốn ra quán trà uống trà, đi cùng đi!" },
+        { "speaker": "B", "zh": "外面下雨呢，在家里喝吧。我这儿有新茶，朋友送的。", "p": "Wàimian xiàyǔ ne, zài jiālǐ hē ba. Wǒ zhèr yǒu xīn chá, péngyou sòng de.", "en": "It's raining outside; let's drink at home. I have new tea here, a gift from a friend.", "vi": "Ngoài trời đang mưa đấy, uống ở nhà đi. Chỗ mình có trà mới bạn tặng." },
+        { "speaker": "A", "zh": "好，我去洗杯子。", "p": "Hǎo, wǒ qù xǐ bēizi.", "en": "Okay, I'll go wash the cups.", "vi": "Ừ, để mình đi rửa tách." },
+        { "speaker": "B", "zh": "要不要让小白也来，我们一起喝？", "p": "Yàobuyào ràng Xiǎo Bái yě lái, wǒmen yìqǐ hē?", "en": "Should we ask Xiao Bai to come drink with us too?", "vi": "Có rủ Tiểu Bạch tới uống cùng luôn không?" },
+        { "speaker": "A", "zh": "她没时间，她正忙着呢。", "p": "Tā méi shíjiān, tā zhèng mángzhe ne.", "en": "She doesn't have time; she's busy right now.", "vi": "Cậu ấy không có thời gian đâu, đang bận lắm." }
+      ]
+    },
+    {
+      "title": "Text (二) — Chế độ ăn ít thịt nhiều rau",
+      "timeLabel": "02:11",
+      "lines": [
+        { "speaker": "Narrator", "zh": "我喜欢吃肉，不喜欢吃菜。我最喜欢吃羊肉、鸡肉和鱼。医生说要多吃菜，少吃肉。我也知道吃太多肉对我的身体不好。从明天开始，我会少吃肉，多吃菜。", "p": "Wǒ xǐhuan chī ròu, bù xǐhuan chī cài. Wǒ zuì xǐhuan chī yángròu, jīròu hé yú. Yīshēng shuō yào duō chī cài, shǎo chī ròu. Wǒ yě zhīdào chī tài duō ròu duì wǒ de shēntǐ bù hǎo. Cóng míngtiān kāishǐ, wǒ huì shǎo chī ròu, duō chī cài.", "en": "I like eating meat and don't like vegetables. My favorites are mutton, chicken, and fish. The doctor said to eat more vegetables and less meat. I also know eating too much meat is bad for my health. Starting tomorrow, I'll eat less meat and more vegetables.", "vi": "Tôi thích ăn thịt, không thích ăn rau. Tôi thích nhất là thịt cừu, thịt gà và cá. Bác sĩ bảo nên ăn nhiều rau, ít thịt. Tôi cũng biết ăn quá nhiều thịt không tốt cho sức khỏe. Bắt đầu từ ngày mai, tôi sẽ ăn ít thịt, ăn nhiều rau." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Hệ thống từ ghép đuôi「馆」(03:31): 宾馆 (khách sạn), 咖啡馆 (quán cà phê), 饭馆儿 (quán ăn), 饺子馆 (quán sủi cảo), 茶馆儿 (quán trà)."
+  ]
+}

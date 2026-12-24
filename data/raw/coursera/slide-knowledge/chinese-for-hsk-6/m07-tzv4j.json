@@ -1,0 +1,50 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 7,
+  "moduleTitle": "汉语知识与技能  七  阅读理解篇（二）",
+  "itemId": "tzv4j",
+  "lessonTitle": "第32课 人体科学 (Đọc hiểu P4: Điểm cảnh giới giấc ngủ '警戒点' & Cách định vị kết luận thí nghiệm)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/tzv4j/zhi-shi-yu-ji-neng-di-32ke",
+  "durationSec": 896,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "警戒", "p": "jǐngjiè", "mEn": "v./n. to be on the alert against; guard (警戒点/警戒线)", "mVi": "cảnh giới, đề phòng (điểm cảnh giới khi ngủ)" },
+    { "w": "神经", "p": "shénjīng", "mEn": "n. nerve (神经细胞 / 神经系统)", "mVi": "thần kinh" },
+    { "w": "抑制", "p": "yìzhì", "mEn": "v. to restrain; to inhibit; to suppress", "mVi": "ức chế, kìm hãm" },
+    { "w": "外界", "p": "wàijiè", "mEn": "n. external world; outside", "mVi": "thế giới bên ngoài (外界信息)" },
+    { "w": "警觉", "p": "jǐngjué", "mEn": "n./adj. vigilance; alertness (提高警觉)", "mVi": "sự cảnh giác, tỉnh táo nhận biết" },
+    { "w": "脑电图", "p": "nǎodiàntú", "mEn": "n. electroencephalogram (EEG)", "mVi": "điện não đồ" },
+    { "w": "灵敏", "p": "língmǐn", "mEn": "adj. sensitive; keen; sharp (警觉灵敏)", "mVi": "nhạy bén, linh hoạt" },
+    { "w": "警惕", "p": "jǐngtì", "mEn": "v./n. to be on guard against; vigilance (提高警惕)", "mVi": "cảnh giác, đề cao cảnh giác" },
+    { "w": "久而久之", "p": "jiǔ'ér jiǔzhī", "mEn": "idiom. as time passes; in the course of time", "mVi": "lâu dần, theo thời gian" },
+    { "w": "清醒", "p": "qīngxǐng", "mEn": "adj./v. clear-headed; sober; awake", "mVi": "tỉnh táo (保持清醒)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc bài Khoa học cơ thể HSK 6: Tìm kết luận thí nghiệm ngay TRƯỚC/SAU ví dụ & Phân biệt 警戒 · 警觉 · 警惕",
+      "structure": "Kết luận khái quát (这种能力与外界信息的某些意义有密切关系) + Ví dụ thí nghiệm (有一个有趣的实验…唯有…才…) → Bẫy suy diễn hẹp từ chi tiết thí nghiệm (D 热恋中的人警觉性更强 = SAI) | 即使…也要… · 久而久之，便…",
+      "useVi": "Khi câu hỏi hỏi '实验想说明什么？', KHÔNG tự suy diễn theo bề nổi chi tiết thí nghiệm (VD: người đang yêu nghe tên người yêu thì EEG đổi → loại bẫy D), mà phải quay ngược câu luận điểm đứng ngay trước hoặc sau thí nghiệm ('这种能力与外界信息的某些意义有密切关系' → chọn C 警觉性与特定信息相关). Phân biệt 3 từ chữ '警': 警戒 (v. cảnh giới phòng vệ), 警觉 (n. độ nhạy cảnh giác), 警惕 (v. đề cao cảnh giác).",
+      "timeLabel": "10:54",
+      "examples": [
+        {
+          "zh": "“警戒点”的神经细胞没有被抑制，对外界保持一定程度的警觉能力，这种能力与外界信息的某些意义有密切关系。……睡者唯有听到正与他热恋的少女的名字时，脑电图才发生变化。→ Q1: C 警觉性与特定信息相关",
+          "p": "Zhè zhǒng nénglì yǔ wàijiè xìnxī de mǒuxiē yìyì yǒu mìqiè guānxì... wéiyǒu tīngdào... nǎodiàntú cái fāshēng biànhuà.",
+          "en": "The thesis right before the experiment gives Q1-C (alertness links to meaningful specific cues), avoiding narrow distractor D.",
+          "vi": "Câu luận điểm ngay trước thí nghiệm ('liên quan mật thiết tới ý nghĩa thông tin bên ngoài') chốt đáp án C, tránh bẫy hẹp D."
+        },
+        {
+          "zh": "“警戒点”是人类在长期进化过程中形成的一种自我保护能力。在古代，人们常受到野兽的威胁，即使睡觉时也要保持高度的警惕性。久而久之，人的大脑中便保留了一个奇妙的“警戒点”。→ Q2: A 人类进化的结果",
+          "p": "\"Jǐngjièdiǎn\" shì rénlèi zài chángqī jìnhuà guòchéng zhōng xíngchéng de yī zhǒng zìwǒ bǎohù nénglì. → Q2: A.",
+          "en": "The 'sentinel point' evolved as a self-protection mechanism over long human evolution → Q2-A.",
+          "vi": "'Điểm cảnh giới' hình thành trong quá trình tiến hóa lâu dài của loài người → Q2 chọn A."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "3 đặc điểm bài Khoa học cơ thể HSK 6 (slide 02:06): ① 其现象常常是人们熟知的 (dẫn nhập); ② 新信息一般是其原理和作用 (trọng tâm ra đề); ③ 常有与健康有关的建议.",
+    "Chủ đề mở rộng hay thi (slide 14:05): 人类左脑和右脑的区别 · 无糖饮料对身体的危害 · 人体是如何吸收钙的 · 人体的自愈能力."
+  ]
+}

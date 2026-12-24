@@ -1,0 +1,91 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 8,
+  "moduleTitle": "第8周  HSK4级阅读和写作-1 (WEEK 8 HSK 4-LEVEL READING AND WRITING-1)",
+  "itemId": "dKUjk",
+  "lessonTitle": "第1课  HSK4级阅读1 (Lesson1 Reading part I)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/dKUjk/yue-du-1",
+  "durationSec": 459,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "成熟", "p": "chéngshú", "mEn": "adj. mature", "mVi": "chín chắn, trưởng thành" },
+    { "w": "镜子", "p": "jìngzi", "mEn": "n. mirror", "mVi": "chiếc gương" },
+    { "w": "密码", "p": "mìmǎ", "mEn": "n. password", "mVi": "mật khẩu" },
+    { "w": "篇", "p": "piān", "mEn": "m. measure word for articles/novels", "mVi": "bài, thiên (lượng từ cho bài viết, tiểu thuyết)" },
+    { "w": "陪", "p": "péi", "mEn": "v. to accompany", "mVi": "đi cùng, bầu bạn" },
+    { "w": "质量", "p": "zhìliàng", "mEn": "n. quality", "mVi": "chất lượng" },
+    { "w": "温度", "p": "wēndù", "mEn": "n. temperature", "mVi": "nhiệt độ" },
+    { "w": "逛", "p": "guàng", "mEn": "v. to stroll; shop around", "mVi": "đi dạo, lượn phố" },
+    { "w": "干", "p": "gàn", "mEn": "v. to do", "mVi": "làm" },
+    { "w": "厉害", "p": "lìhai", "mEn": "adj. fierce; awesome", "mVi": "lợi hại, dữ dội" },
+    { "w": "老虎", "p": "lǎohǔ", "mEn": "n. tiger", "mVi": "con hổ" },
+    { "w": "狮子", "p": "shīzi", "mEn": "n. lion", "mVi": "sư tử" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Đọc HSK 4 Phần 1 (Điền từ vào chỗ trống · Đề H41221 Q46–55)",
+      "structure": "1. Xác định từ loại chỗ trống (lượng từ 篇, V+着 陪着, 更+Adj 成熟/厉害) → 2. Bắt cặp kết hợp cố định (照镜子, 忘记密码, 逛街, 干什么)",
+      "useVi": "Đọc Phần 1 gồm 10 câu (5–8 phút): luôn làm trước các chỗ trống có dấu hiệu ngữ pháp cứng (lượng từ sau 这/一, động từ trước 着, tính từ sau 更), rồi đối chiếu collocation cố định.",
+      "timeLabel": "07:16",
+      "examples": [
+        {
+          "zh": "这（篇）小说的作者，现在读大学三年级。",
+          "p": "Zhè (piān) xiǎoshuō de zuòzhě, xiànzài dú dàxué sān niánjí.",
+          "en": "The author of this novel is currently a college junior.",
+          "vi": "Tác giả cuốn tiểu thuyết này hiện đang học năm ba đại học."
+        },
+        {
+          "zh": "有时候，吃完晚饭，爸爸会（陪）着爷爷奶奶去附近的公园走走。",
+          "p": "Yǒushíhou, chīwán wǎnfàn, bàba huì (péi)zhe yéye nǎinai qù fùjìn de gōngyuán zǒuzou.",
+          "en": "Sometimes after dinner, Dad accompanies Grandpa and Grandma for a walk in the nearby park.",
+          "vi": "Có lúc ăn tối xong, bố sẽ đi cùng ông bà ra công viên gần nhà đi dạo."
+        }
+      ]
+    },
+    {
+      "t": "Ôn tập 最好 (tốt nhất nên — đưa ra lời khuyên trong hội thoại)",
+      "structure": "Tình huống rủi ro (可能会堵车 / 很忙) → 最好 + V",
+      "useVi": "Trong câu 54 dạng hội thoại ngắn, khi vế trước nêu khả năng bất lợi (可能会堵车), vế sau đưa lời khuyên tối ưu điền 最好.",
+      "timeLabel": "05:56",
+      "examples": [
+        {
+          "zh": "是，今天正好是周末，可能会堵车，（最好）早点儿出发。",
+          "p": "Shì, jīntiān zhènghǎo shì zhōumò, kěnéng huì dǔchē, (zuìhǎo) zǎodiǎnr chūfā.",
+          "en": "Yes, today happens to be the weekend and there may be traffic jams; better leave earlier.",
+          "vi": "Đúng vậy, hôm nay vừa hay cuối tuần, có thể tắc đường, tốt nhất nên xuất phát sớm hơn chút."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Giải đề Đọc Phần 1 — H41221 Câu 46–50 (Điền câu đơn)",
+      "timeLabel": "01:23",
+      "lines": [
+        {
+          "speaker": "46–50",
+          "zh": "46. 他看上去更(F 成熟)一些。 | 47. 这(C 篇)小说的作者，现在读大学三年级。 | 48. 怎么办？我忘记这张银行卡的(B 密码)了，你们俩什么办法？ | 49. 真正的朋友应该像(A 镜子)，能够帮你照见自己的缺点。 | 50. 有时候，吃完晚饭，爸爸会(E 陪)着爷爷奶奶去附近的公园走走。",
+          "p": "46-F chéngshú | 47-C piān | 48-B mìmǎ | 49-A jìngzi | 50-E péi",
+          "vi": "Đáp án H41221 Q46–50: 46-F (更+tính từ 成熟), 47-C (lượng từ 一篇小说), 48-B (忘记密码), 49-A (照镜子), 50-E (陪着+người)."
+        }
+      ]
+    },
+    {
+      "title": "Giải đề Đọc Phần 1 — H41221 Câu 51–55 (Điền hội thoại ngắn)",
+      "timeLabel": "06:12",
+      "lines": [
+        {
+          "speaker": "51–55",
+          "zh": "51. 你这双鞋在哪儿买的？看上去(A 质量)不错。 | 52. 妈，你觉得老虎和狮子哪个更(F 厉害)？— 可能是老虎吧。 | 53. 喂，你现在在哪儿呢？— 我和同事在外面(E 逛)街呢，马上就回去。 | 54. 我们下午5点出发去首都机场来不及吧？— 是，今天正好是周末，可能会堵车，(B 最好)早点儿出发。 | 55. 你在(D 干)什么呢？— 我上网看看，我想换个新的笔记本电脑。",
+          "p": "51-A zhìliàng | 52-F lìhai | 53-E guàng | 54-B zuìhǎo | 55-D gàn",
+          "vi": "Đáp án H41221 Q51–55: 51-A (质量不错), 52-F (更厉害), 53-E (逛街), 54-B (最好早点儿出发), 55-D (干什么呢)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Mẹo làm nhanh Đọc Phần 1 (slide 07:16): ① Bắt đầu từ lượng từ (一篇小说 / 一篇文章); ② Nắm chắc cặp collocation cố định (照镜子, 忘记密码, 逛街, 干什么); ③ Dùng dấu hiệu ngữ pháp (更 + tính từ, động từ + 着).",
+    "Phân bổ thời gian chuẩn trên slide (00:20): Reading Part I gồm 10 câu (Q46–55), nên hoàn thành trong 5–8 phút."
+  ]
+}

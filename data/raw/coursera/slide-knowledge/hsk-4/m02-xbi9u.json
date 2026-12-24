@@ -1,0 +1,174 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 2,
+  "moduleTitle": "第2周  工作与经济 (WEEK 2 JOB AND ECONOMICS)",
+  "itemId": "xbi9u",
+  "lessonTitle": "第3课 工资还挺高 (Lesson 3 The salary is quite high)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/xbi9u/gong-zi-huan-ting-gao-gongzi-hai-ting-gao",
+  "durationSec": 646,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "葡萄酒", "p": "pútaojiǔ", "mEn": "n. wine", "mVi": "rượu vang" },
+    { "w": "味道", "p": "wèidào", "mEn": "n. taste; flavor", "mVi": "hương vị, mùi vị" },
+    { "w": "艺术品", "p": "yìshùpǐn", "mEn": "n. work of art", "mVi": "tác phẩm nghệ thuật" },
+    { "w": "吸引", "p": "xīyǐn", "mEn": "v. to attract", "mVi": "thu hút, hấp dẫn" },
+    { "w": "富", "p": "fù", "mEn": "adj. rich", "mVi": "giàu có" },
+    { "w": "穷", "p": "qióng", "mEn": "adj. poor", "mVi": "nghèo khó" },
+    { "w": "作者", "p": "zuòzhě", "mEn": "n. author", "mVi": "tác giả" },
+    { "w": "父亲", "p": "fùqīn", "mEn": "n. father", "mVi": "cha, bố" },
+    { "w": "看法", "p": "kànfǎ", "mEn": "n. view; opinion", "mVi": "quan điểm, cách nhìn" },
+    { "w": "完全", "p": "wánquán", "mEn": "adv. completely", "mVi": "hoàn toàn" },
+    { "w": "使", "p": "shǐ", "mEn": "v. make; cause; enable", "mVi": "khiến, làm cho" },
+    { "w": "接受", "p": "jiēshòu", "mEn": "v. to accept", "mVi": "tiếp nhận, chấp nhận" },
+    { "w": "而", "p": "ér", "mEn": "conj. but; while", "mVi": "nhưng mà, còn" },
+    { "w": "招聘", "p": "zhāopìn", "mEn": "v. to recruit", "mVi": "tuyển dụng" },
+    { "w": "好像", "p": "hǎoxiàng", "mEn": "adv. seem; as if", "mVi": "hình như, có vẻ như" },
+    { "w": "挺", "p": "tǐng", "mEn": "adv. very; quite", "mVi": "khá, rất" },
+    { "w": "适合", "p": "shìhé", "mEn": "v. to fit; suit", "mVi": "thích hợp, phù hợp" },
+    { "w": "工资", "p": "gōngzī", "mEn": "n. wages; salary", "mVi": "tiền lương" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "吸引 (thu hút / hấp dẫn)",
+      "structure": "A + 吸引 + B | B + 被 + A + 吸引了",
+      "useVi": "Động từ chỉ việc lôi cuốn sự chú ý hoặc sở thích của người khác, thường dùng ở cả thể chủ động và bị động với 被.",
+      "timeLabel": "01:40",
+      "examples": [
+        {
+          "zh": "这个电影吸引了很多观众。",
+          "p": "Zhège diànyǐng xīyǐnle hěn duō guānzhòng.",
+          "en": "The film drew in large crowds.",
+          "vi": "Bộ phim này đã thu hút rất nhiều khán giả."
+        },
+        {
+          "zh": "很多时候（人们）是被那些特别的酒瓶吸引了。",
+          "p": "Hěn duō shíhou (rénmen) shì bèi nàxiē tèbié de jiǔpíng xīyǐn le.",
+          "en": "Mostly because people are attracted by those special bottles.",
+          "vi": "Rất nhiều lúc (mọi người) bị thu hút bởi những chiếc chai rượu đặc biệt đó."
+        }
+      ]
+    },
+    {
+      "t": "使 + đối tượng + V/Adj (khiến / làm cho — câu sai khiến)",
+      "structure": "Nguyên nhân/Sự việc + 使 + Người/Vật + V/Adj",
+      "useVi": "Động từ sai khiến mang sắc thái trang trọng/văn viết tương tự 让 ('làm cho, khiến cho').",
+      "timeLabel": "03:47",
+      "examples": [
+        {
+          "zh": "这使他对金钱有了兴趣。",
+          "p": "Zhè shǐ tā duì jīnqián yǒule xìngqù.",
+          "en": "This aroused his interest in money.",
+          "vi": "Điều này khiến anh ấy có hứng thú với tiền bạc."
+        },
+        {
+          "zh": "中国人常常说：“谦虚使人进步。”",
+          "p": "Zhōngguórén chángcháng shuō: “Qiānxū shǐ rén jìnbù.”",
+          "en": "The Chinese often say: 'Modesty helps one to make progress.'",
+          "vi": "Người Trung Quốc thường nói: 'Khiêm tốn làm con người tiến bộ.'"
+        }
+      ]
+    },
+    {
+      "t": "而 (nhưng mà / còn — liên từ đối chiếu)",
+      "structure": "Vế A，而 + Vế B (đối lập hoặc tương phản)",
+      "useVi": "Liên từ nối hai vế câu mang nghĩa tương phản hoặc đối chiếu nhau (cũng dùng trong cặp 不是/不应该……，而是/而要……).",
+      "timeLabel": "04:35",
+      "examples": [
+        {
+          "zh": "人们不应该为钱工作，而要让钱为我们工作。",
+          "p": "Rénmen bù yīnggāi wèi qián gōngzuò, ér yào ràng qián wèi wǒmen gōngzuò.",
+          "en": "People should not work for money, but let money work for people.",
+          "vi": "Con người không nên làm việc vì tiền, mà phải để tiền làm việc cho chúng ta."
+        },
+        {
+          "zh": "年轻人想都没想就拿了最大的一块，而富人自己吃了最小的一块。",
+          "p": "Niánqīngrén xiǎng dōu méi xiǎng jiù nále zuì dà de yí kuài, ér fùrén zìjǐ chīle zuì xiǎo de yí kuài.",
+          "en": "The young man chose the biggest without thinking while the rich man picked the smallest.",
+          "vi": "Người trẻ chẳng nghĩ ngợi gì liền lấy miếng to nhất, còn người giàu tự mình ăn miếng nhỏ nhất."
+        }
+      ]
+    },
+    {
+      "t": "挺……（的） (khá / rất — phó từ mức độ khẩu ngữ)",
+      "structure": "S + (还) + 挺 + Adj/V tâm lý + (的)",
+      "useVi": "Phó từ mức độ phổ biến trong khẩu ngữ tương đương 很 ('khá, rất'), thường đi kèm trợ từ 的 ở cuối câu.",
+      "timeLabel": "08:52",
+      "examples": [
+        {
+          "zh": "好像挺适合你的。",
+          "p": "Hǎoxiàng tǐng shìhé nǐ de.",
+          "en": "It seems pretty suitable for you.",
+          "vi": "Hình như khá phù hợp với bạn đấy."
+        },
+        {
+          "zh": "工资还挺高。",
+          "p": "Gōngzī hái tǐng gāo.",
+          "en": "The salary is quite high.",
+          "vi": "Lương cũng khá cao."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41001-67)",
+      "timeLabel": "02:11",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "这种葡萄酒，不仅味道好，而且每个酒瓶也都像一件高级艺术品。很多人愿意出高价购买它，很多时候是被那些特别的酒瓶吸引了。",
+          "p": "Zhè zhǒng pútaojiǔ, bùjǐn wèidào hǎo, érqiě měi ge jiǔpíng yě dōu xiàng yí jiàn gāojí yìshùpǐn. Hěn duō rén yuànyì chū gāojià gòumǎi tā, hěn duō shíhou shì bèi nàxiē tèbié de jiǔpíng xīyǐn le.",
+          "vi": "Loại rượu vang này không những hương vị ngon mà mỗi chiếc chai cũng đều giống một tác phẩm nghệ thuật cao cấp. Nhiều người sẵn sàng trả giá cao để mua nó, rất nhiều khi là bị thu hút bởi những chiếc chai đặc biệt ấy."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41002-82-83)",
+      "timeLabel": "05:24",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "《富爸爸，穷爸爸》讲了这样一个故事，作者的父亲和朋友的父亲对金钱的看法完全不同，这使他对金钱有了兴趣，最终，他接受了朋友的父亲的看法，也就是书中所说的“富爸爸”的看法：人们不应该为钱工作，而要让钱为我们工作。",
+          "p": "《Fù bàba, qióng bàba》 jiǎngle zhèyàng yí ge gùshi, zuòzhě de fùqīn hé péngyou de fùqīn duì jīnqián de kànfǎ wánquán bùtóng, zhè shǐ tā duì jīnqián yǒule xìngqù, zuìzhōng, tā jiēshòule péngyou de fùqīn de kànfǎ, yě jiùshì shū zhōng suǒ shuō de “fù bàba” de kànfǎ: rénmen bù yīnggāi wèi qián gōngzuò, ér yào ràng qián wèi wǒmen gōngzuò.",
+          "vi": "'Cha giàu, cha nghèo' kể một câu chuyện như vậy: cha của tác giả và cha của người bạn có quan điểm hoàn toàn khác nhau về tiền bạc, điều này khiến anh có hứng thú với tiền bạc; cuối cùng anh đã tiếp nhận quan điểm của cha người bạn, tức là 'người cha giàu' trong sách: con người không nên làm việc vì tiền, mà phải để tiền làm việc cho chúng ta."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening · H41003-33)",
+      "timeLabel": "09:08",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "你看，这个怎么样？图书馆招聘人。",
+          "p": "Nǐ kàn, zhège zěnmeyàng? Túshūguǎn zhāopìn rén.",
+          "vi": "Em xem cái này thế nào? Thư viện đang tuyển người."
+        },
+        {
+          "speaker": "女",
+          "zh": "在哪儿？我看看。",
+          "p": "Zài nǎr? Wǒ kànkan.",
+          "vi": "Ở đâu? Để em xem nào."
+        },
+        {
+          "speaker": "男",
+          "zh": "好像挺适合你的。",
+          "p": "Hǎoxiàng tǐng shìhé nǐ de.",
+          "vi": "Hình như khá hợp với em đấy."
+        },
+        {
+          "speaker": "女",
+          "zh": "三千五？工资还挺高，那我先发个电子邮件吧。",
+          "p": "Sānqiān wǔ? Gōngzī hái tǐng gāo, nà wǒ xiān fā ge diànzǐ yóujiàn ba.",
+          "vi": "3.500 tệ à? Lương cũng khá cao đấy, vậy để em gửi email trước đã."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (03:31): 这种葡萄酒：→ C. 酒瓶很特别 (Chai rượu rất đặc biệt).",
+    "Câu hỏi Đọc hiểu 2 (07:15): ① 什么使作者对金钱有了兴趣？→ 两位父亲对金钱的看法完全不同; ② 富爸爸对金钱的看法是什么？→ 人们不应该为钱工作，而要让钱为我们工作.",
+    "Câu hỏi Nghe hiểu (09:39): 这个工作的工资是多少？→ D. 3500."
+  ]
+}

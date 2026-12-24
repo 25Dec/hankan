@@ -1,0 +1,53 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 4,
+  "moduleTitle": "汉语知识与技能  四 写作篇（一）",
+  "itemId": "Ngmsw",
+  "lessonTitle": "第16课 文章的主题（1）(Viết tóm tắt Q101: 10p đọc + 35p viết 400 chữ & Xác định Chủ đề bài viết)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/Ngmsw/zhi-shi-yu-ji-neng-di-16ke",
+  "durationSec": 634,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "缩写", "p": "suōxiě", "mEn": "v./n. to abridge; to write a summary/précis (Q101)", "mVi": "viết rút gọn, tóm tắt văn bản (HSK 6 Q101)" },
+    { "w": "统帅", "p": "tǒngshuài", "mEn": "n./v. commander-in-chief; to command/guide", "mVi": "thống soái, linh hồn dẫn dắt bài viết" },
+    { "w": "取舍", "p": "qǔshě", "mEn": "v./n. to accept or reject; to make a choice (材料的取舍)", "mVi": "chọn lọc hay lược bỏ" },
+    { "w": "制约", "p": "zhìyuē", "mEn": "v. to restrict; to condition; to constrain", "mVi": "chi phối, ràng buộc" },
+    { "w": "一落千丈", "p": "yīluò qiānzhàng", "mEn": "idiom. to suffer a disastrous decline; plummet", "mVi": "sa sút thảm hại, rơi xuống vực sâu" },
+    { "w": "不知所措", "p": "bùzhī suǒcuò", "mEn": "idiom. at a loss; not knowing what to do", "mVi": "lúng túng không biết làm sao" },
+    { "w": "自立自强", "p": "zìlì zìqiáng", "mEn": "idiom. self-reliant and constantly striving", "mVi": "tự lập tự cường" },
+    { "w": "有声有色", "p": "yǒushēng yǒusè", "mEn": "idiom. vivid and impressive; flourishing", "mVi": "sôi nổi, rực rỡ, rất thành công" },
+    { "w": "如日中天", "p": "rúrì zhōngtiān", "mEn": "idiom. at the zenith of one's career/power", "mVi": "đang ở đỉnh cao rực rỡ" },
+    { "w": "遗嘱", "p": "yízhǔ", "mEn": "n. will; testament", "mVi": "di chúc" },
+    { "w": "一事无成", "p": "yīshì wúchéng", "mEn": "idiom. accomplish nothing; achieve zero success", "mVi": "chẳng làm nên trò trống gì" },
+    { "w": "患难与共", "p": "huànnàn yǔgòng", "mEn": "idiom. share weal and woe; stick together in hardship", "mVi": "đồng cam cộng khổ" },
+    { "w": "沉溺", "p": "chénnì", "mEn": "v. to indulge in; to wallow in (沉溺于享受)", "mVi": "đắm chìm vào (hưởng thụ)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Viết HSK 6 (第101题 缩写): Thể thức 45 phút (10p đọc + 35p viết 400 chữ) & 3 vai trò của Chủ đề (主题)",
+      "structure": "Q101: 10 phút đọc văn bản ~1.000 chữ (thu bài) → 35 phút tóm tắt ~400 chữ (văn tự sự 叙述性文章 là chính) | 2 tiêu chuẩn chấm: 内容 (chủ đề rõ) & 表达 (phương pháp & ngôn ngữ) | 3 vai trò của Chủ đề: ① 决定材料的取舍 (chọn giữ/bỏ chi tiết) · ② 安排篇章结构 · ③ 制约文章语言",
+      "useVi": "Chủ đề (主题) là 'thống soái' và 'linh hồn' của bài tóm tắt HSK 6: phải nắm ngay tư tưởng cốt lõi trong 10 phút đọc để biết chi tiết nào giữ lại, chi tiết nào lược bỏ. Trong truyện mẫu đề thi 2010 (người cha giàu giả vờ phá sản ép con trai ăn chơi đi làm từ nhân viên nhỏ tới tổng giám đốc), 2 nhánh chủ đề bắt buộc thể hiện trong bản tóm tắt là: ① tình cha sâu nặng mong con thành tài (父爱如山), ② người trẻ chỉ trưởng thành qua lao động gian khổ chứ không phải đắm chìm hưởng thụ.",
+      "timeLabel": "01:18",
+      "examples": [
+        {
+          "zh": "【样卷核心转折】原来父亲并未破产……“现在我用我有价的财产换来了一个无价的能干的儿子，这怎么能不让我高兴！”",
+          "p": "Yuánlái fùqīn bìng wèi pòchǎn... \"Xiànzài wǒ yòng wǒ yǒujià de cáichǎn huànlái le yī gè wújià de nénggàn de érzi, zhè zěnme néng bù ràng wǒ gāoxìng!\"",
+          "en": "The father was never bankrupt: 'I traded my priced wealth for a priceless, capable son—how could I not be overjoyed!'",
+          "vi": "Hóa ra người cha không hề phá sản: 'Cha đổi tài sản hữu giá lấy một người con tài giỏi vô giá, sao lại không vui mừng cho được!'"
+        },
+        {
+          "zh": "【两大主题提炼】① 父爱如山，父亲希望儿子成才；② 年轻人如果沉溺于享受，只会成为一个无能的人，只有在艰苦的工作中才能锻炼成才。",
+          "p": "① Fù'ài rúshān, fùqīn xīwàng érzi chéngcái; ② Niánqīngrén rúguǒ chénnì yú xiǎngshòu... zhǐyǒu zài jiānkǔ de gōngzuò zhōng cái néng duànliàn chéngcái.",
+          "en": "Two core themes: (1) A father's deep love wishing his son to succeed; (2) Youth grow capable through hard work, not indulgence.",
+          "vi": "2 chủ đề cốt lõi cần giữ khi tóm tắt: ① Tình cha như núi mong con thành tài; ② Tuổi trẻ chỉ tôi luyện thành tài qua gian khổ."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Khác biệt lớn HSK 5 → HSK 6 phần Viết (slide 01:18): HSK 5 viết 2 đoạn 80 chữ (tổng 160 chữ); HSK 6 viết 1 bài tóm tắt 缩写 ~400 chữ trong 35 phút sau 10 phút đọc (không được ghi chú khi đọc).",
+    "Mẫu câu văn viết hay trong truyện mẫu: 并非真的… (không phải thật sự…), 与你不相干 (không liên quan tới con), 只有在…中才能… (chỉ có trong… mới có thể…)."
+  ]
+}

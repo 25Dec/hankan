@@ -1,0 +1,80 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 5,
+  "moduleTitle": "汉语知识与技能·五 听力理解篇（二）",
+  "itemId": "5ftwx",
+  "lessonTitle": "第22课 谈论社会 (Nghe hiểu — Vấn đề xã hội: thùng rác thông minh & phân biệt 合法/非法, 后果/结果)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/5ftwx/zhi-shi-yu-ji-neng-di-22ke",
+  "durationSec": 851,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "解决", "p": "jiějué", "mEn": "v. to solve; to resolve", "mVi": "giải quyết" },
+    { "w": "垃圾桶", "p": "lājītǒng", "mEn": "n. garbage can; trash bin", "mVi": "thùng rác" },
+    { "w": "乱", "p": "luàn", "mEn": "adj. messy; adv. carelessly/indiscriminately", "mVi": "bừa bãi, lung tung" },
+    { "w": "扔", "p": "rēng", "mEn": "v. to throw away; to litter", "mVi": "vứt, ném" },
+    { "w": "严重", "p": "yánzhòng", "mEn": "adj. serious; grave", "mVi": "nghiêm trọng" },
+    { "w": "罚金", "p": "fájīn", "mEn": "n. fine; penalty", "mVi": "tiền phạt" },
+    { "w": "实行", "p": "shíxíng", "mEn": "v. to implement; to put into practice", "mVi": "thực thi, thi hành" },
+    { "w": "收效", "p": "shōuxiào", "mEn": "n. effect; yield/results", "mVi": "hiệu quả thu được" },
+    { "w": "巡逻", "p": "xúnluó", "mEn": "v. to patrol", "mVi": "tuần tra" },
+    { "w": "电动", "p": "diàndòng", "mEn": "adj. electric; motorized", "mVi": "chạy điện, tự động" },
+    { "w": "感应器", "p": "gǎnyìngqì", "mEn": "n. sensor", "mVi": "bộ cảm biến" },
+    { "w": "播", "p": "bō", "mEn": "v. to broadcast; to play", "mVi": "phát (âm thanh/truyện)" },
+    { "w": "不论", "p": "búlùn", "mEn": "conj. no matter (what/how)", "mVi": "bất luận, bất kể" },
+    { "w": "合法", "p": "héfǎ", "mEn": "adj. legal; lawful (antonym: 非法)", "mVi": "hợp pháp (trái nghĩa: 非法 phi pháp)" },
+    { "w": "后果", "p": "hòuguǒ", "mEn": "n. consequence (usually negative)", "mVi": "hậu quả (thường tiêu cực)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phân biệt từ vựng chủ đề xã hội: 合法 vs 非法, 后果 vs 结果 & cấu trúc 每当……就…… / 不论……都……",
+      "structure": "合法经营 ↔ 非法经营 | 严重的后果 / 要考虑后果 ↔ 还没有结果 / 新的结果 | 每当 + A，就 + B | 不论 + A/B，都 + V",
+      "useVi": "Từ vựng chủ đề xã hội HSK 5: 后果 chủ yếu mang nghĩa tiêu cực (hậu quả nghiêm trọng), khác với 结果 (kết quả trung tính). Trong bài nghe độc thoại dài, chú ý các từ nối logic quan trọng: 为……而…… (vì mục đích… mà…), 每当……就…… (mỗi khi… thì…), 因而 (vì vậy mà…), 不论远近都…… (bất kể xa gần đều…).",
+      "timeLabel": "12:52",
+      "examples": [
+        {
+          "zh": "这是合法的，合法经营 ↔ 那是非法经营。",
+          "p": "Zhè shì héfǎ de, héfǎ jīngyíng ↔ Nà shì fēifǎ jīngyíng.",
+          "en": "This is legal, legal business ↔ That is illegal business.",
+          "vi": "Việc này là hợp pháp, kinh doanh hợp pháp ↔ Kia là kinh doanh phi pháp."
+        },
+        {
+          "zh": "严重的后果，要考虑后果 ↔ 还没有结果，新的结果。",
+          "p": "Yánzhòng de hòuguǒ, yào kǎolǜ hòuguǒ ↔ Hái méiyǒu jiéguǒ, xīn de jiéguǒ.",
+          "en": "Serious consequences, consider the consequences ↔ No result yet, a new result.",
+          "vi": "Hậu quả nghiêm trọng, phải cân nhắc hậu quả ↔ Vẫn chưa có kết quả, kết quả mới."
+        },
+        {
+          "zh": "结果所有的人不论距离远近，都把垃圾丢进垃圾桶里，城市因而变得干净起来。",
+          "p": "Jiéguǒ suǒyǒu de rén búlùn jùlí yuǎnjìn, dōu bǎ lājī diū jìn lājītǒng lǐ, chéngshì yīn'ér biànde gānjìng qǐlái.",
+          "en": "As a result, regardless of distance, everyone threw trash into the bins, and the city became clean.",
+          "vi": "Kết quả là tất cả mọi người bất kể xa gần đều bỏ rác vào thùng, thành phố nhờ vậy trở nên sạch sẽ."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听讲话（Q43–45）— 电动感应垃圾桶 (Thùng rác cảm ứng phát truyện cười)",
+      "timeLabel": "09:55",
+      "lines": [
+        {
+          "speaker": "短文",
+          "zh": "有个城市为解决垃圾问题而买了许多垃圾桶，但是由于人们不愿意使用垃圾桶，乱扔垃圾的现象仍然十分严重。这个城市为此提出了许多解决办法。第一个办法是：把对乱扔垃圾的人的罚金从二十五元提高到五十元。实行后，收效不大。第二个方法是：增加街道巡逻人员的人数，效果也不明显。后来，有人在垃圾桶上出主意：设计了一个电动垃圾桶，桶上装有一个感应器，每当垃圾丢进桶内，感应器就会有反应而打开录音机，播出一则故事或笑话，其内容每两周换一次。这个设计大受欢迎，结果所有的人不论距离远近，都把垃圾丢进垃圾桶里，城市因而变得干净起来。",
+          "p": "Yǒu ge chéngshì wèi jiějué lājī wèntí ér mǎile xǔduō lājītǒng...",
+          "vi": "Một thành phố từng tăng tiền phạt từ 25 lên 50 tệ và tăng người tuần tra nhưng hiệu quả kém; sau đó thiết kế thùng rác điện cảm ứng phát truyện/truyện cười mỗi khi bỏ rác vào (2 tuần đổi nội dung một lần), rất được yêu thích và thành phố sạch đẹp hơn."
+        },
+        {
+          "speaker": "真题 43-45",
+          "zh": "43. 提高罚金以后，结果怎么样？(B 作用不大) | 44. 当把垃圾丢进电动垃圾桶后，可能会得到什么？(A 一个笑话) | 45. 关于这种电动垃圾桶，可以知道什么？(A 很受欢迎)",
+          "p": "43. B | 44. A | 45. A",
+          "vi": "Đáp án: 43-B (收效不大 = 作用不大); 44-A (một câu chuyện cười); 45-A (大受欢迎 = 很受欢迎)."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cặp đồng nghĩa nghe hiểu Q43 & Q45: 收效不大 ↔ 作用不大; 大受欢迎 ↔ 很受欢迎.",
+    "Cụm hay gặp khi thảo luận giải pháp xã hội: 为此提出了许多解决办法; 在……上出主意 (nảy ra sáng kiến về…)."
+  ]
+}

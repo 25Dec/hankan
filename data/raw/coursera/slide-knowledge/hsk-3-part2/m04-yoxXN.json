@@ -1,0 +1,50 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Practices and Test Strategies",
+  "itemId": "yoxXN",
+  "lessonTitle": "第三课 阅读第一和第二部分 Reading I and Reading II",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/yoxXN/yue-du-yue-du-di-41ti-di-60ti",
+  "durationSec": 595,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "绿", "p": "lǜ", "mEn": "green", "mVi": "màu xanh lá cây (绿树)" },
+    { "w": "年级", "p": "niánjí", "mEn": "grade (in school)", "mVi": "lớp, khối lớp (上一年级)" },
+    { "w": "习惯", "p": "xíguàn", "mEn": "habit", "mVi": "thói quen (学习习惯)" },
+    { "w": "讲", "p": "jiǎng", "mEn": "to speak; to tell", "mVi": "nói, giảng" },
+    { "w": "多么", "p": "duōme", "mEn": "how; such (exclamation)", "mVi": "biết bao (多么好的机会)" },
+    { "w": "河", "p": "hé", "mEn": "river", "mVi": "dòng sông (一条河)" },
+    { "w": "教", "p": "jiāo", "mEn": "to teach", "mVi": "dạy" },
+    { "w": "终于", "p": "zhōngyú", "mEn": "finally", "mVi": "cuối cùng thì" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Đọc Phần 1 & 2 (H31005): Chú ý câu hỏi đối thoại & cụm giới từ「对……很有帮助 / 很感兴趣」",
+      "structure": "1. Bắt đúng câu hỏi trong Reading I (花了多少钱 ↔ 100万; 离这儿远吗 ↔ 很近) → 2. Cụm giới từ cố định: 对(身体/健康)很有帮助 · 对(汉语/画画)很感兴趣 · 一条(河)",
+      "useVi": "Hai quy tắc tốc độ ở Đọc Phần 1 & 2: nhận diện ngay câu hỏi để ghép câu trả lời tương ứng (多少钱 ↔ 100万, 远吗 ↔ 很近), và thuộc lòng cụm giới từ「对 + N + 很有帮助 / 很感兴趣」cũng như lượng từ「条」cho sông (有条河).",
+      "examples": [
+        { "zh": "爸爸，您每天喝杯红葡萄酒，对（健康）很有帮助。", "p": "Bàba, nín měitiān hē bēi hóng pútaojiǔ, duì (jiànkāng) hěn yǒu bāngzhù.", "en": "Dad, drinking a glass of red wine every day is very helpful for your health.", "vi": "Bố ơi, mỗi ngày uống một ly rượu vang đỏ rất tốt cho sức khỏe." },
+        { "zh": "这是一个（多么）好的机会啊！你必须去。/ 地图上这儿有条（河），怎么没看见啊？", "p": "Zhè shì yí ge (duōme) hǎo de jīhuì a! / Dìtú shang zhèr yǒu tiáo (hé), zěnme méi kànjiàn a?", "en": "What a great opportunity! / There's a river here on the map, why don't we see it?", "vi": "Đây là một cơ hội tốt biết bao! / Trên bản đồ chỗ này có con sông, sao không thấy nhỉ?" }
+      ],
+      "timeLabel": "09:08"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "H31005 Reading I (Câu 41–45) — Ghép câu đối đáp",
+      "timeLabel": "00:52",
+      "lines": [
+        { "speaker": "41", "zh": "你相信吗？这把椅子去年春天卖100万。 → B 阿姨，那您买的时候花了多少钱？", "p": "Zhè bǎ yǐzi qùnián chūntiān mài yìbǎi wàn. → B Nà nín mǎi de shíhou huā le duōshao qián?", "en": "Sold for 1 million -> B Auntie, how much did you spend buying it?", "vi": "Chiếc ghế này mùa xuân năm ngoái bán 1 triệu → B Dì ơi, lúc dì mua tốn bao nhiêu tiền?" },
+        { "speaker": "42", "zh": "真的？那我穿裤子好了。 → C 你这条裙子是不是有点儿短？", "p": "Zhēnde? Nà wǒ chuān kùzi hǎo le. → C Nǐ zhè tiáo qúnzi shì bu shì yǒudiǎnr duǎn?", "en": "Then I'll wear pants -> C Isn't this skirt a bit short?", "vi": "Thật à? Vậy mình mặc quần vậy → C Chiếc váy này của bạn chẳng phải hơi ngắn sao?" },
+        { "speaker": "43", "zh": "第一次见面我就喜欢上他了。 → A 你了解他吗？这么快就和他结婚了！", "p": "Dì yī cì jiànmiàn wǒ jiù xǐhuan shàng tā le. → A Nǐ liáojiě tā ma? Zhème kuài jiù hé tā jiéhūn le!", "en": "Fell for him at first sight -> A Do you even know him well, marrying so fast!", "vi": "Lần đầu gặp mặt mình đã thích anh ấy rồi → A Bạn có hiểu anh ấy không? Nhanh thế đã kết hôn rồi!" },
+        { "speaker": "44", "zh": "你累了吧？休息一下，我来做饭。 → D 不用客气了，你一会儿洗碗筷和盘子吧。", "p": "Nǐ lèi le ba? Wǒ lái zuòfàn. → D Búyòng kèqi le, nǐ yíhuìr xǐ wǎnkuài hé pánzi ba.", "en": "I'll cook -> D No need, you can wash the dishes later.", "vi": "Bạn mệt rồi phải không, để mình nấu cơm → D Không cần khách sáo, lát bạn rửa bát đũa đĩa nhé." },
+        { "speaker": "45", "zh": "你们上次去的那个饭馆儿离这儿远吗？ → E 很近，就在这条街的后面。", "p": "Nàge fànguǎnr lí zhèr yuǎn ma? → E Hěn jìn, jiù zài zhè tiáo jiē de hòumian.", "en": "Is that restaurant far? -> E Very close, right behind this street.", "vi": "Nhà hàng lần trước có xa đây không? → E Rất gần, ngay phía sau con phố này." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Đáp án H31005 Đọc Phần 2 (Câu 51–55): 51-B (绿树), 52-F (上一年级), 53-D (学习习惯), 54-C (对健康很有帮助), 55-A (普通话讲得好多了).",
+    "Đáp án H31005 Đọc Phần 2 (Câu 56–60): 56-B (多么好的机会), 57-C (有条河), 58-E (满意吗), 59-F (你终于回来了), 60-A (主要教东西方文化比较)."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 3,
+  "moduleTitle": "Time and weather",
+  "itemId": "4pc30",
+  "lessonTitle": "Lesson 2 今天星期几 Jīntiān xīnɡqī jǐ? What day is today?",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/4pc30/lecture",
+  "durationSec": 463,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "星期", "p": "xīngqī", "mEn": "week", "mVi": "tuần, thứ" },
+    { "w": "去", "p": "qù", "mEn": "to go", "mVi": "đi" },
+    { "w": "号", "p": "hào", "mEn": "date (day of month)", "mVi": "ngày (trong tháng, khẩu ngữ)" },
+    { "w": "生日", "p": "shēngrì", "mEn": "birthday", "mVi": "sinh nhật" },
+    { "w": "月", "p": "yuè", "mEn": "month, moon", "mVi": "tháng, mặt trăng" },
+    { "w": "快乐", "p": "kuàilè", "mEn": "happy", "mVi": "vui vẻ" },
+    { "w": "日", "p": "rì", "mEn": "date, day (written)", "mVi": "ngày (văn viết)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu vị ngữ danh từ: Subject + predicate noun",
+      "structure": "Subject + Predicate Noun (không cần động từ「是」)",
+      "useVi": "Khi nói thứ trong tuần, tuổi tác hoặc giờ giấc, danh từ/cụm số từ làm trực tiếp vị ngữ mà không cần thêm「是」.",
+      "examples": [
+        { "zh": "今天星期五。", "p": "Jīntiān xīngqī wǔ.", "en": "Today is Friday.", "vi": "Hôm nay là thứ Sáu." },
+        { "zh": "我二十七岁。", "p": "Wǒ èrshíqī suì.", "en": "I am 27 years old.", "vi": "Tôi 27 tuổi." },
+        { "zh": "现在几点？", "p": "Xiànzài jǐ diǎn?", "en": "What time is it now?", "vi": "Bây giờ là mấy giờ?" }
+      ],
+      "timeLabel": "04:19"
+    },
+    {
+      "t": "Trật tự ngày tháng năm: 年 (year) + 月 (month) + 日/号 (date)",
+      "structure": "年 (nián, year) + 月 (yuè, month) + 日/号 (rì/hào, date)",
+      "useVi": "Tiếng Trung xếp thời gian từ đơn vị lớn đến nhỏ (Năm → Tháng → Ngày); năm đọc từng chữ số lẻ, khẩu ngữ dùng「号」, văn viết dùng「日」.",
+      "examples": [
+        { "zh": "1989年8月16号", "p": "yī jiǔ bā jiǔ nián bā yuè shíliù hào", "en": "16th August, 1989", "vi": "Ngày 16 tháng 8 năm 1989" },
+        { "zh": "2016年1月1号", "p": "èr líng yī liù nián yī yuè yī hào", "en": "1st January, 2016", "vi": "Ngày 1 tháng 1 năm 2016" }
+      ],
+      "timeLabel": "06:59"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue 1",
+      "timeLabel": "02:59",
+      "lines": [
+        { "speaker": "A", "zh": "今天星期几？", "p": "Jīntiān xīngqī jǐ?", "en": "What day is today?", "vi": "Hôm nay thứ mấy?" },
+        { "speaker": "B", "zh": "今天星期五。", "p": "Jīntiān xīngqī wǔ.", "en": "Today is Friday.", "vi": "Hôm nay thứ Sáu." },
+        { "speaker": "A", "zh": "你去学校吗？", "p": "Nǐ qù xuéxiào ma?", "en": "Are you going to school?", "vi": "Bạn có đến trường không?" },
+        { "speaker": "B", "zh": "去。我十一点二十分去学校。", "p": "Qù. Wǒ shíyī diǎn èrshí fēn qù xuéxiào.", "en": "Yes. I go to school at 11:20.", "vi": "Có. 11 giờ 20 mình đến trường." }
+      ]
+    },
+    {
+      "title": "Dialogue 2",
+      "timeLabel": "05:55",
+      "lines": [
+        { "speaker": "A", "zh": "今天是几号？", "p": "Jīntiān shì jǐ hào?", "en": "What is the date today?", "vi": "Hôm nay ngày mấy?" },
+        { "speaker": "B", "zh": "今天是十九号。", "p": "Jīntiān shì shíjiǔ hào.", "en": "It is 19th today.", "vi": "Hôm nay ngày 19." },
+        { "speaker": "A", "zh": "你的生日是几月几号？", "p": "Nǐ de shēngrì shì jǐ yuè jǐ hào?", "en": "When is your birthday?", "vi": "Sinh nhật của bạn là ngày mấy tháng mấy?" },
+        { "speaker": "B", "zh": "我的生日是八月十九号。", "p": "Wǒ de shēngrì shì bā yuè shíjiǔ hào.", "en": "It is 19th August.", "vi": "Sinh nhật mình là ngày 19 tháng 8." }
+      ]
+    },
+    {
+      "title": "Dialogue 3",
+      "timeLabel": "07:15",
+      "lines": [
+        { "speaker": "A", "zh": "八月十九号？是今天？", "p": "Bā yuè shíjiǔ hào? Shì jīntiān?", "en": "The 19th August? Is it today?", "vi": "Ngày 19 tháng 8? Là hôm nay à?" },
+        { "speaker": "B", "zh": "对！是今天！", "p": "Duì! Shì jīntiān!", "en": "Yes, it is today!", "vi": "Đúng! Là hôm nay đấy!" },
+        { "speaker": "A", "zh": "生日快乐！", "p": "Shēngrì kuàilè!", "en": "Happy birthday!", "vi": "Chúc mừng sinh nhật!" },
+        { "speaker": "B", "zh": "谢谢！", "p": "Xièxie!", "en": "Thank you!", "vi": "Cảm ơn!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách nói thứ: 星期一 (Thứ 2) → 星期六 (Thứ 7), Chủ nhật là 星期日 / 星期天."
+  ]
+}

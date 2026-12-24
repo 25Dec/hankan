@@ -1,0 +1,51 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 6,
+  "moduleTitle": "汉语知识与技能  六 语法词汇篇（二）",
+  "itemId": "mWc1V",
+  "lessonTitle": "第30课 语法词汇（十）副词6 (12 Phó từ thời gian HSK 6: 逐年/日益 · 暂且/预先/及早 · 随即/顿时 · 历来/一向·向来 · 成天 · 一度)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/mWc1V/zhi-shi-yu-ji-neng-di-30ke",
+  "durationSec": 498,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "逐年", "p": "zhúnián", "mEn": "adv. year by year; progressively each year", "mVi": "từng năm một (逐年下降/递增)" },
+    { "w": "暂且", "p": "zànqiě", "mEn": "adv. for the time being; temporarily (= 姑且)", "mVi": "tạm thời (暂且不做/回去)" },
+    { "w": "预先", "p": "yùxiān", "mEn": "adv. in advance; beforehand (预先通知/订好)", "mVi": "từ trước, trước khi xảy ra" },
+    { "w": "随即", "p": "suíjí", "mEn": "adv. immediately afterward; right after", "mVi": "ngay sau đó liền (随即就会有考试)" },
+    { "w": "日益", "p": "rìyì", "mEn": "adv. increasingly; day by day (日益提高/繁荣)", "mVi": "ngày càng (tăng tiến từng ngày)" },
+    { "w": "历来", "p": "lìlái", "mEn": "adv. always; all along; since ancient/past times", "mVi": "từ trước tới nay, xưa nay vẫn thế (历来如此)" },
+    { "w": "一向", "p": "yīxiàng", "mEn": "adv. consistently; always (habits/traits from past to now)", "mVi": "trước giờ vẫn luôn (thói quen/tính cách)" },
+    { "w": "向来", "p": "xiànglái", "mEn": "adv. always; all along (= 一向, habits/climate/rules)", "mVi": "xưa nay vẫn (quy luật/thói quen)" },
+    { "w": "及早", "p": "jízǎo", "mEn": "adv. at an early date; as soon as possible (= 趁早)", "mVi": "sớm chừng nào hay chừng ấy (及早治疗/通知)" },
+    { "w": "顿时", "p": "dùnshí", "mEn": "adv. immediately; at once; suddenly (for past narration)", "mVi": "lập tức, bỗng chốc (dùng kể việc đã xảy ra)" },
+    { "w": "成天", "p": "chéngtiān", "mEn": "adv. all day long; all the time (= 整天)", "mVi": "suốt ngày, cả ngày (成天沉迷于…)" },
+    { "w": "一度", "p": "yīdù", "mEn": "adv. for a time; once (in the past, later changed)", "mVi": "đã từng một thời / một dạo (一度领先/休学)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phân biệt 4 cặp Phó từ thời gian hay thi nhất HSK 6: 逐年 vs 日益 · 随即 vs 顿时 · 历来 vs 一向/向来 · 预先 vs 及早",
+      "structure": "① 逐年 (theo từng năm cụ thể: 出生率逐年下降) vs 日益 (mức độ tăng dần từng ngày: 日益提高/繁荣) | ② 随即 (ngay sau việc A → cả quá khứ lẫn tương lai) vs 顿时 (lập tức thay đổi tâm trạng/trạng thái → CHỈ kể quá khứ) | ③ 历来 (lịch sử/tổ chức lâu dài: 历来如此) vs 一向/向来 (thói quen cá nhân/quy luật khí hậu) | ④ 预先 (làm trước kế hoạch) vs 及早 (tranh thủ càng sớm càng tốt)",
+      "useVi": "Điểm bẫy kinh điển HSK 6: '顿时' chỉ dùng tường thuật sự việc ĐÃ XẢY RA ('看到孩子的笑脸，疲劳就顿时消失了 / 顿时欢呼起来'), không dùng cho kế hoạch tương lai như '随即' ('学习完一课后，随即就会有考试'). '一度' luôn hàm ý trạng thái từng xảy ra trong quá khứ nhưng sau đó đã đổi ('我方一度领先，但最终还是输了').",
+      "timeLabel": "05:48",
+      "examples": [
+        {
+          "zh": "这个国家的人口出生率逐年下降。| 人们的生活水平日益提高。| 学习完一课的内容后，随即就会有考试。| 看到孩子的笑脸，母亲的疲劳就顿时消失了。",
+          "p": "Zhúnián xiàjiàng | rìyì tígāo | suíjí jiù huì yǒu kǎoshì | dùnshí xiāoshī le.",
+          "en": "Declines year by year; rises day by day; exam immediately follows; fatigue vanished instantly.",
+          "vi": "Giảm dần từng năm | Ngày càng nâng cao | Ngay sau đó sẽ thi (随即) | Mệt mỏi tan biến lập tức (顿时 — quá khứ)."
+        },
+        {
+          "zh": "公司每周一都要开早会，历来如此。| 爷爷一向不喜欢热闹。| 你的病最好及早治疗。| 在比赛中，我方一度领先，但最终还是输了。",
+          "p": "Lìlái rúcǐ | yīxiàng bù xǐhuan rènào | jízǎo zhìliáo | yīdù lǐngxiān, dàn zuìzhōng háishì shūle.",
+          "en": "Has always been so; Grandpa never liked crowds; treat early; led for a time before losing.",
+          "vi": "Xưa nay vẫn vậy | Ông nội trước giờ không thích ồn ào | Nên chữa càng sớm càng tốt | Từng có lúc dẫn trước nhưng cuối cùng vẫn thua."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Khép trọn 10 bài Ngữ pháp – Từ vựng HSK 6 (L6–10 & L26–30): Lượng từ (L6), Giới/Đại từ (L7), Liên/Trợ từ (L8–9), và toàn bộ 6 nhóm Phó từ (L10 & L26–30)."
+  ]
+}

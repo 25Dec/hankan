@@ -1,0 +1,64 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Asking for sick leave & Sending one's blessing or comforting others",
+  "itemId": "furlc",
+  "lessonTitle": "第一课 准备礼物 (Lesson 1 Prepare presents)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/furlc/zhun-bei-li-wu-zhunbei-liwu",
+  "durationSec": 690,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "灯", "p": "dēng", "mEn": "light; lamp", "mVi": "đèn" },
+    { "w": "像", "p": "xiàng", "mEn": "to look like; to be similar to", "mVi": "giống như, tựa như" },
+    { "w": "月亮", "p": "yuèliang", "mEn": "moon", "mVi": "mặt trăng" },
+    { "w": "万", "p": "wàn", "mEn": "ten thousand", "mVi": "vạn, mười nghìn (10.000)" },
+    { "w": "元", "p": "yuán", "mEn": "measure word for counting money (yuan; 角 jiǎo, 分 fēn)", "mVi": "đồng, nhân dân tệ (1元 = 10角, 1角 = 10分)" },
+    { "w": "放", "p": "fàng", "mEn": "to place; to put", "mVi": "đặt, để" },
+    { "w": "结婚", "p": "jiéhūn", "mEn": "to get married", "mVi": "kết hôn" },
+    { "w": "为", "p": "wèi", "mEn": "for (preposition)", "mVi": "vì, cho (giới từ)" },
+    { "w": "礼物", "p": "lǐwù", "mEn": "present; gift", "mVi": "quà tặng" },
+    { "w": "又", "p": "yòu", "mEn": "again (past/completed repetition)", "mVi": "lại (lặp lại hành động đã xảy ra)" },
+    { "w": "关系", "p": "guānxi", "mEn": "relationship", "mVi": "mối quan hệ" },
+    { "w": "过", "p": "guò", "mEn": "to spend; to celebrate (festival, birthday, etc.)", "mVi": "đón, tổ chức (sinh nhật, lễ tết, cuối tuần)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Bổ ngữ xu hướng「V. + 下来」(xiàlai — xuống / ghi lại)",
+      "structure": "Subj. + V. + 下来 (xiàlai)",
+      "useVi": "Biểu thị động tác hướng từ trên xuống dưới (坐下来 = ngồi xuống) hoặc cố định/ghi lại một hành động (写下来 = viết xuống).",
+      "examples": [
+        { "zh": "请大家坐下来！", "p": "Qǐng dàjiā zuò xiàlai!", "en": "Please sit down, everyone!", "vi": "Xin mời mọi người ngồi xuống!" },
+        { "zh": "我应该写下来。", "p": "Wǒ yīnggāi xiě xiàlai.", "en": "I should write this down.", "vi": "Tôi nên viết cái này xuống." }
+      ],
+      "timeLabel": "07:15"
+    },
+    {
+      "t": "Phó từ lặp lại「又」(yòu — lại, đối chiếu với「再」zài)",
+      "structure": "Subj. + 又 + V. + (了)  vs.  Subj. + 想/要 + 再 + V.",
+      "useVi": "「又」biểu thị sự lặp lại hoặc tiếp diễn của hành động ĐÃ xảy ra (hoặc mang tính quy luật); phân biệt với「再」dùng cho lặp lại trong TƯƠNG LAI chưa xảy ra.",
+      "examples": [
+        { "zh": "你知道吗？他又结婚了！", "p": "Nǐ zhīdào ma? Tā yòu jiéhūn le!", "en": "Did you know that? He got married again!", "vi": "Bạn biết không? Anh ấy lại kết hôn nữa rồi!" },
+        { "zh": "三年以前我去过上海，去年我又去了一次，明年我想再去一次。", "p": "Sān nián yǐqián wǒ qù guo Shànghǎi, qùnián wǒ yòu qù le yí cì, míngnián wǒ xiǎng zài qù yí cì.", "en": "I went to Shanghai three years ago, went there again last year, and want to go again next year.", "vi": "Ba năm trước tôi từng đi Thượng Hải, năm ngoái tôi lại đi một lần nữa, sang năm tôi muốn đi thêm lần nữa." }
+      ],
+      "timeLabel": "07:48"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Chuẩn bị quà cưới",
+      "timeLabel": "05:39",
+      "lines": [
+        { "speaker": "A", "zh": "快坐下来！你看这个灯漂亮吗？像不像月亮？", "p": "Kuài zuò xiàlai! Nǐ kàn zhège dēng piàoliang ma? Xiàng bu xiàng yuèliang?", "en": "Sit down quickly! Look, is this lamp pretty? Doesn't it look like the moon?", "vi": "Mau ngồi xuống đi! Bạn xem cái đèn này có đẹp không? Có giống mặt trăng không?" },
+        { "speaker": "B", "zh": "一万元？太贵了！而且放在你的房间，是不是太大了？", "p": "Yí wàn yuán? Tài guì le! Érqiě fàng zài nǐ de fángjiān, shì bu shì tài dà le?", "en": "Ten thousand yuan? Too expensive! And placed in your room, isn't it too big?", "vi": "Một vạn tệ á? Đắt quá! Hơn nữa đặt trong phòng bạn chẳng phải quá to sao?" },
+        { "speaker": "A", "zh": "我哥哥下个月结婚，这是我为他准备的礼物。", "p": "Wǒ gēge xià ge yuè jiéhūn, zhè shì wǒ wèi tā zhǔnbèi de lǐwù.", "en": "My older brother is getting married next month; this is the gift I prepared for him.", "vi": "Tháng sau anh trai mình kết hôn, đây là món quà mình chuẩn bị cho anh ấy." },
+        { "speaker": "B", "zh": "又是给你哥哥的礼物？我觉得你和你哥哥的关系真好！", "p": "Yòu shì gěi nǐ gēge de lǐwù? Wǒ juéde nǐ hé nǐ gēge de guānxi zhēn hǎo!", "en": "A gift for your brother again? I think you and your brother have a really good relationship!", "vi": "Lại là quà cho anh trai bạn à? Mình thấy quan hệ giữa bạn và anh trai thật tốt!" },
+        { "speaker": "A", "zh": "是啊，我过生日的时候，他也给我礼物。", "p": "Shì a, wǒ guò shēngrì de shíhou, tā yě gěi wǒ lǐwù.", "en": "Yeah, when I celebrate my birthday, he gives me gifts too.", "vi": "Đúng vậy, lúc mình đón sinh nhật, anh ấy cũng tặng quà cho mình." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Đơn vị tiền tệ Trung Quốc (01:40–03:16): 1元 (块 kuài) = 10角 (jiǎo), 1角 = 10分 (fēn); các mệnh giá luyện đọc: 10元、20元、50元、100元、1000元、10000元 (一万元)、15000元、20000元。",
+    "Cách dùng từ khóa: 「过」(đón/trải qua): 过生日 (đón sinh nhật), 过周末 (nghỉ cuối tuần), 过年 (ăn Tết); 「为」(vì/cho ai làm gì): 妈妈一般怎么为你过生日？她一般为我做我最喜欢吃的菜。"
+  ]
+}

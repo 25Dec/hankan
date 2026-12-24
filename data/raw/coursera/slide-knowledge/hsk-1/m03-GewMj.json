@@ -1,0 +1,90 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 3,
+  "moduleTitle": "Time and weather",
+  "itemId": "GewMj",
+  "lessonTitle": "Lesson 3 下雨了Xià yǔ le! It's raining!",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/GewMj/lecture",
+  "durationSec": 407,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "天气", "p": "tiānqì", "mEn": "weather", "mVi": "thời tiết" },
+    { "w": "雨", "p": "yǔ", "mEn": "rain", "mVi": "mưa" },
+    { "w": "下雨", "p": "xià yǔ", "mEn": "to rain", "mVi": "đổ mưa, trời mưa" },
+    { "w": "电脑", "p": "diànnǎo", "mEn": "computer", "mVi": "máy tính" },
+    { "w": "外面", "p": "wàimiàn", "mEn": "outside", "mVi": "bên ngoài" },
+    { "w": "在", "p": "zài", "mEn": "to be at/in", "mVi": "ở, ở tại" },
+    { "w": "热", "p": "rè", "mEn": "hot", "mVi": "nóng" },
+    { "w": "冷", "p": "lěng", "mEn": "cold", "mVi": "lạnh" },
+    { "w": "有点儿", "p": "yǒu diǎnr", "mEn": "a bit", "mVi": "hơi, có chút" },
+    { "w": "广州", "p": "Guǎngzhōu", "mEn": "Guangzhou", "mVi": "Quảng Châu" },
+    { "w": "哈尔滨", "p": "Hā'ěrbīn", "mEn": "Harbin", "mVi": "Cáp Nhĩ Tân" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Subj. + 在 (zài) + Place",
+      "structure": "Subj. + 在 (zài) + Place",
+      "useVi": "Động từ「在」biểu thị chủ ngữ đang ở tại một địa điểm cụ thể.",
+      "examples": [
+        { "zh": "我的电脑在外面呢！", "p": "Wǒ de diànnǎo zài wàimiàn ne!", "en": "My computer is outside!", "vi": "Máy tính của tôi đang ở bên ngoài kìa!" },
+        { "zh": "我在北京。", "p": "Wǒ zài Běijīng.", "en": "I am in Beijing.", "vi": "Tôi ở Bắc Kinh." },
+        { "zh": "他在上海。", "p": "Tā zài Shànghǎi.", "en": "He is in Shanghai.", "vi": "Anh ấy ở Thượng Hải." }
+      ],
+      "timeLabel": "03:00"
+    },
+    {
+      "t": "有点儿 (yǒu diǎnr) + tính từ / động từ tâm lý",
+      "structure": "有点儿 (yǒu diǎnr) + adjective / psychological verb",
+      "useVi": "Phó từ「有点儿」(hơi, có chút) đứng trước tính từ hoặc động từ tâm lý, thường mang sắc thái không mong muốn hoặc phàn nàn nhẹ.",
+      "examples": [
+        { "zh": "天气有点儿热。", "p": "Tiānqì yǒu diǎnr rè.", "en": "The weather is a bit hot.", "vi": "Thời tiết hơi nóng." },
+        { "zh": "我的朋友有点儿不高兴。", "p": "Wǒ de péngyou yǒu diǎnr bù gāoxìng.", "en": "My friend is a bit unhappy.", "vi": "Bạn tôi hơi không vui." },
+        { "zh": "有点儿冷。", "p": "Yǒu diǎnr lěng.", "en": "It's a bit cold.", "vi": "Hơi lạnh." }
+      ],
+      "timeLabel": "04:50"
+    },
+    {
+      "t": "句尾「了」và「太 + tính từ + 了」",
+      "structure": "V/Adj + 了! / 太 + Adj + 了!",
+      "useVi": "Trợ từ cuối câu「了」biểu thị tình huống mới xuất hiện (trời bắt đầu mưa), và cấu trúc「太...了」biểu thị mức độ quá/rất.",
+      "examples": [
+        { "zh": "下雨了！", "p": "Xià yǔ le!", "en": "It's raining!", "vi": "Trời mưa rồi!" },
+        { "zh": "太热了！", "p": "Tài rè le!", "en": "It is too hot!", "vi": "Nóng quá!" }
+      ],
+      "timeLabel": "02:20"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue 1",
+      "timeLabel": "01:00",
+      "lines": [
+        { "speaker": "A", "zh": "明天天气怎么样？", "p": "Míngtiān tiānqì zěnmeyàng?", "en": "How is the weather tomorrow?", "vi": "Thời tiết ngày mai thế nào?" },
+        { "speaker": "B", "zh": "不太好。明天有雨。", "p": "Bú tài hǎo. Míngtiān yǒu yǔ.", "en": "Not very good. Tomorrow there will be rain.", "vi": "Không tốt lắm. Ngày mai có mưa." }
+      ]
+    },
+    {
+      "title": "Dialogue 2",
+      "timeLabel": "02:20",
+      "lines": [
+        { "speaker": "A", "zh": "下雨了！", "p": "Xià yǔ le!", "en": "It's raining!", "vi": "Trời mưa rồi!" },
+        { "speaker": "B", "zh": "什么？下雨了？我的电脑在外面呢！", "p": "Shénme? Xià yǔ le? Wǒ de diànnǎo zài wàimiàn ne!", "en": "What? Is it raining? My computer is outside!", "vi": "Gì cơ? Mưa rồi à? Máy tính của tôi đang ở bên ngoài kìa!" }
+      ]
+    },
+    {
+      "title": "Dialogue 3",
+      "timeLabel": "05:20",
+      "lines": [
+        { "speaker": "A", "zh": "广州的天气怎么样？", "p": "Guǎngzhōu de tiānqì zěnmeyàng?", "en": "What is the weather like in Guangzhou?", "vi": "Thời tiết Quảng Châu thế nào?" },
+        { "speaker": "B", "zh": "太热了！", "p": "Tài rè le!", "en": "It is too hot!", "vi": "Nóng quá!" },
+        { "speaker": "A", "zh": "哈尔滨呢？", "p": "Hā'ěrbīn ne?", "en": "And Harbin?", "vi": "Còn Cáp Nhĩ Tân thì sao?" },
+        { "speaker": "B", "zh": "有点儿冷。", "p": "Yǒu diǎnr lěng.", "en": "It's a bit cold.", "vi": "Hơi lạnh." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Q&A luyện tập (04:40): What is the weather like in Guangzhou? -> 太热了！(Tài rè le! It is too hot!) | What is the weather like in Harbin? -> 有点儿冷。(Yǒu diǎnr lěng. It's a bit cold.)",
+    "Listening Exercise True/False (05:50–06:30): 1 ✓, 2 ✗, 3 ✓, 4 ✗, 5 ✓."
+  ]
+}

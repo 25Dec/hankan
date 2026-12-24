@@ -1,0 +1,63 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Hobbies and Interests",
+  "itemId": "WZw2V",
+  "lessonTitle": "第五课 你瘦了 (Lesson 5 You lost weight)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/WZw2V/ni-shou-liao-ni-shou-le",
+  "durationSec": 506,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "最近", "p": "zuìjìn", "mEn": "in recent times; recently", "mVi": "gần đây, dạo này" },
+    { "w": "瘦", "p": "shòu", "mEn": "thin; slim", "mVi": "gầy, ốm" },
+    { "w": "锻炼", "p": "duànliàn", "mEn": "to exercise; to work out", "mVi": "tập thể dục, rèn luyện" },
+    { "w": "段", "p": "duàn", "mEn": "measure word (part, segment, period of time)", "mVi": "đoạn, quãng (thời gian)" },
+    { "w": "几乎", "p": "jīhū", "mEn": "almost; nearly", "mVi": "hầu như, gần như" },
+    { "w": "练习", "p": "liànxí", "mEn": "to practice; exercises", "mVi": "luyện tập, bài tập" },
+    { "w": "感兴趣", "p": "gǎnxìngqù", "mEn": "to be interested in something", "mVi": "có hứng thú, quan tâm" },
+    { "w": "特别", "p": "tèbié", "mEn": "especially; special", "mVi": "đặc biệt, vô cùng" },
+    { "w": "比赛", "p": "bǐsài", "mEn": "competition; match", "mVi": "cuộc thi, trận đấu" },
+    { "w": "除了……，还……", "p": "chúle..., hái...", "mEn": "besides... also...", "mVi": "ngoài... ra, còn..." },
+    { "w": "体育", "p": "tǐyù", "mEn": "sports; physical education", "mVi": "thể dục, thể thao" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phủ định giảm nhẹ mức độ「不怎么 + V./Adj.」(không... lắm)",
+      "structure": "Subj. + 不怎么 (bù zěnme) + V. / Adj.",
+      "useVi": "Biểu thị mức độ không cao (\"không... lắm\"), dùng để diễn đạt phủ định một cách nhẹ nhàng, uyển chuyển hơn so với「不」đơn thuần.",
+      "examples": [
+        { "zh": "周末我们一起去爬山怎么样？— 我不怎么喜欢爬山。爬山太累了。", "p": "Zhōumò wǒmen yìqǐ qù páshān zěnmeyàng? — Wǒ bù zěnme xǐhuan páshān. Páshān tài lèi le.", "en": "How about we go mountain climbing on the weekend? — I do not enjoy climbing very much, that's exhausting.", "vi": "Cuối tuần chúng ta đi leo núi cùng nhau nhé? — Tôi không thích leo núi lắm. Leo núi mệt quá." },
+        { "zh": "那个地方的环境好不好？— 我认为不怎么好。", "p": "Nà ge dìfang de huánjìng hǎo bu hǎo? — Wǒ rènwéi bù zěnme hǎo.", "en": "Does it have a good environment? — I do not think the environment there is very good.", "vi": "Môi trường nơi đó có tốt không? — Tôi thấy không tốt lắm." }
+      ],
+      "timeLabel": "05:07"
+    },
+    {
+      "t": "Cấu trúc bổ sung「除了……，还/也……」(ngoài... ra, còn/cũng...)",
+      "structure": "除了 + A (以外)，Subj. + 还 / 也 + B",
+      "useVi": "Biểu thị bao gồm cả A lẫn B (\"ngoài A ra, còn/cũng có B\").",
+      "examples": [
+        { "zh": "除了听音乐，你还有什么爱好？— 我还喜欢旅游。", "p": "Chúle tīng yīnyuè, nǐ hái yǒu shénme àihào? — Wǒ hái xǐhuan lǚyóu.", "en": "Besides listening to music, what other hobbies do you have? — I like to travel as well.", "vi": "Ngoài nghe nhạc ra, bạn còn có sở thích gì nữa? — Tôi còn thích du lịch nữa." },
+        { "zh": "除了英语，我也会说一点儿汉语。", "p": "Chúle Yīngyǔ, wǒ yě huì shuō yìdiǎnr Hànyǔ.", "en": "Besides English, I can speak a little bit of Chinese as well.", "vi": "Ngoài tiếng Anh ra, tôi cũng biết nói một chút tiếng Trung." }
+      ],
+      "timeLabel": "05:56"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Bạn gầy đi rồi!",
+      "timeLabel": "03:31",
+      "lines": [
+        { "speaker": "A", "zh": "你最近瘦了！是不是经常锻炼？", "p": "Nǐ zuìjìn shòu le! Shì bu shì jīngcháng duànliàn?", "en": "You lost weight recently! Have you been exercising often?", "vi": "Dạo này bạn gầy đi rồi! Có phải thường xuyên tập thể dục không?" },
+        { "speaker": "B", "zh": "这段时间我几乎每天都会去练习打篮球。", "p": "Zhè duàn shíjiān wǒ jīhū měitiān dōu huì qù liànxí dǎ lánqiú.", "en": "Lately I go practice playing basketball almost every day.", "vi": "Khoảng thời gian này hầu như ngày nào mình cũng đi tập đánh bóng rổ." },
+        { "speaker": "A", "zh": "我对打篮球不怎么感兴趣，但是我特别喜欢看篮球比赛。", "p": "Wǒ duì dǎ lánqiú bù zěnme gǎnxìngqù, dànshì wǒ tèbié xǐhuan kàn lánqiú bǐsài.", "en": "I'm not very interested in playing basketball, but I especially like watching basketball games.", "vi": "Mình không hứng thú chơi bóng rổ lắm, nhưng lại đặc biệt thích xem thi đấu bóng rổ." },
+        { "speaker": "B", "zh": "除了篮球比赛，你还喜欢看什么比赛？", "p": "Chúle lánqiú bǐsài, nǐ hái xǐhuan kàn shénme bǐsài?", "en": "Besides basketball games, what other matches do you like watching?", "vi": "Ngoài thi đấu bóng rổ ra, bạn còn thích xem giải đấu gì nữa?" },
+        { "speaker": "A", "zh": "体育比赛我都感兴趣。", "p": "Tǐyù bǐsài wǒ dōu gǎnxìngqù.", "en": "I'm interested in all sports competitions.", "vi": "Trận đấu thể thao nào mình cũng đều thích xem." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「对 + [đối tượng] + 感兴趣」(có hứng thú với...): 你对什么体育比赛感兴趣？最近我对足球比赛感兴趣。; 「特别」vừa là phó từ (特别喜欢学中文 = đặc biệt thích) vừa là tính từ (很特别的地方 = nơi rất đặc biệt); 「几乎」(hầu như): 最近我几乎没有时间锻炼。",
+    "Exercise (07:16): 1. 这段时间你忙不忙？→ c. 特别忙 | 2. 除了北京，你还去过什么地方？→ a. 上海 | 3. 你认为这个电影水平高不高？→ a. 不怎么高。"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 4,
+  "moduleTitle": "Work and hobbies",
+  "itemId": "5FC5D",
+  "lessonTitle": "Lesson 3 我喜欢看书 Wǒ xǐhuan kànshū I like reading",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/5FC5D/lecture",
+  "durationSec": 450,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "咖啡厅", "p": "kāfēi tīng", "mEn": "Cafe", "mVi": "quán cà phê" },
+    { "w": "那里", "p": "nàlǐ", "mEn": "there", "mVi": "ở kia, chỗ đó" },
+    { "w": "那儿", "p": "nàr", "mEn": "there", "mVi": "ở kia, chỗ đó (khẩu ngữ)" },
+    { "w": "看书", "p": "kànshū", "mEn": "read a book, reading", "mVi": "đọc sách" },
+    { "w": "读书", "p": "dúshū", "mEn": "read a book, study", "mVi": "đọc sách, đi học" },
+    { "w": "本", "p": "běn", "mEn": "measure word for books", "mVi": "quyển, cuốn (lượng từ cho sách)" },
+    { "w": "中文", "p": "zhōngwén", "mEn": "Chinese language", "mVi": "tiếng Trung" },
+    { "w": "好看", "p": "hǎokàn", "mEn": "good-looking, interesting", "mVi": "hay, đẹp, hấp dẫn" },
+    { "w": "红楼梦", "p": "Hónglóumèng", "mEn": "Dream of the Red Mansions", "mVi": "Hồng Lâu Mộng" },
+    { "w": "打麻将", "p": "dǎ májiàng", "mEn": "to play Mahjong", "mVi": "chơi mạt chược" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Hành động/trạng thái đang diễn ra: 在 (zài) ... 呢 (ne)",
+      "structure": "Subj. + 在 (zài) + [Địa điểm / V + Obj.] + 呢 (ne)",
+      "useVi": "Kết hợp「在」và/hoặc trợ từ cuối câu「呢」để hỏi và trả lời người nào đang ở đâu hoặc đang làm hành động gì.",
+      "examples": [
+        { "zh": "凯莉，你在哪儿呢？— 我在咖啡厅呢。", "p": "Kǎilì, nǐ zài nǎr ne? — Wǒ zài kāfēi tīng ne.", "en": "Kaili, where are you? — I'm at the cafe.", "vi": "Kaili, bạn đang ở đâu thế? — Mình đang ở quán cà phê." },
+        { "zh": "你在那里做什么呢？— 我看书呢！", "p": "Nǐ zài nàlǐ zuò shénme ne? — Wǒ kànshū ne!", "en": "What are you doing there? — I'm reading a book!", "vi": "Bạn đang làm gì ở đó thế? — Mình đang đọc sách!" },
+        { "zh": "你在看什么书？", "p": "Nǐ zài kàn shénme shū?", "en": "What book are you reading?", "vi": "Bạn đang đọc sách gì vậy?" },
+        { "zh": "我教汉语呢！", "p": "Wǒ jiāo hànyǔ ne!", "en": "I'm teaching Chinese!", "vi": "Tôi đang dạy tiếng Hán!" }
+      ],
+      "timeLabel": "05:24"
+    },
+    {
+      "t": "Diễn đạt sở thích với「喜欢 / 不喜欢」(xǐhuan / bù xǐhuan)",
+      "structure": "Subj. + (不)喜欢 (xǐhuan) + V / V + Obj.",
+      "useVi": "Dùng「喜欢 + cụm động từ」để nói thích làm gì và「不喜欢」để phủ định sở thích; nối hai sở thích bằng「和」.",
+      "examples": [
+        { "zh": "我喜欢看中文书。", "p": "Wǒ xǐhuan kàn zhōngwén shū.", "en": "I like reading Chinese books.", "vi": "Tôi thích đọc sách tiếng Trung." },
+        { "zh": "我不喜欢看书，我喜欢睡觉和看电视。", "p": "Wǒ bù xǐhuan kànshū, wǒ xǐhuan shuìjiào hé kàn diànshì.", "en": "I don't like reading; I like sleeping and watching TV.", "vi": "Tôi không thích đọc sách, tôi thích ngủ và xem ti vi." },
+        { "zh": "我喜欢看电影。", "p": "Wǒ xǐhuan kàn diànyǐng.", "en": "I like watching movies.", "vi": "Tôi thích xem phim." },
+        { "zh": "我不喜欢打麻将。", "p": "Wǒ bù xǐhuan dǎ májiàng.", "en": "I don't like playing Mahjong.", "vi": "Tôi không thích chơi mạt chược." }
+      ],
+      "timeLabel": "05:56"
+    },
+    {
+      "t": "Lượng từ cho sách vở: Số từ + 本 (běn) + Danh từ",
+      "structure": "Number + 本 (běn) + Book Noun (书 / 中文书)",
+      "useVi": "Dùng lượng từ「本」trước các danh từ chỉ sách, vở, tạp chí.",
+      "examples": [
+        { "zh": "一本中文书，叫《红楼梦》。", "p": "Yì běn zhōngwén shū, jiào Hónglóumèng.", "en": "A Chinese book called Dream of the Red Mansions.", "vi": "Một cuốn sách tiếng Trung tên là Hồng Lâu Mộng." }
+      ],
+      "timeLabel": "05:24"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue",
+      "timeLabel": "05:24",
+      "lines": [
+        { "speaker": "A", "zh": "凯莉，你在哪儿呢？", "p": "Kǎilì, nǐ zài nǎr ne?", "en": "Kaili, where are you?", "vi": "Kaili, bạn đang ở đâu thế?" },
+        { "speaker": "B", "zh": "我在咖啡厅呢。", "p": "Wǒ zài kāfēi tīng ne.", "en": "I'm at the cafe.", "vi": "Mình đang ở quán cà phê." },
+        { "speaker": "A", "zh": "你在那里做什么呢？", "p": "Nǐ zài nàlǐ zuò shénme ne?", "en": "What are you doing there?", "vi": "Bạn đang làm gì ở đó vậy?" },
+        { "speaker": "B", "zh": "我看书呢！", "p": "Wǒ kànshū ne!", "en": "I'm reading a book!", "vi": "Mình đang đọc sách!" },
+        { "speaker": "A", "zh": "哦，什么书？", "p": "Ò, shénme shū?", "en": "Oh, what book?", "vi": "Ồ, sách gì thế?" },
+        { "speaker": "B", "zh": "一本中文书，叫《红楼梦》。", "p": "Yì běn zhōngwén shū, jiào Hónglóumèng.", "en": "A Chinese book called Dream of the Red Mansions.", "vi": "Một cuốn sách tiếng Trung, tên là Hồng Lâu Mộng." },
+        { "speaker": "A", "zh": "好看吗？", "p": "Hǎokàn ma?", "en": "Is it interesting?", "vi": "Có hay không?" },
+        { "speaker": "B", "zh": "嗯，很好看，我喜欢看中文书。你在看什么书？", "p": "Èn, hěn hǎokàn, wǒ xǐhuan kàn zhōngwén shū. Nǐ zài kàn shénme shū?", "en": "Yes, very interesting. I like reading Chinese books. What book are you reading?", "vi": "Ừ, rất hay, mình thích đọc sách tiếng Trung. Bạn đang đọc sách gì vậy?" },
+        { "speaker": "A", "zh": "我不喜欢看书，我喜欢睡觉和看电视。", "p": "Wǒ bù xǐhuan kànshū, wǒ xǐhuan shuìjiào hé kàn diànshì.", "en": "I don't like reading; I like sleeping and watching TV.", "vi": "Mình không thích đọc sách, mình thích ngủ và xem ti vi." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi nghe hiểu trên slide (04:03): 凯莉在哪儿呢？(咖啡厅) | 凯莉做什么呢？(看书) | 书的名字是什么？(《红楼梦》) | 凯莉喜欢看什么书？(中文书) | 乔治喜欢看书吗？(不喜欢) | 乔治喜欢做什么？(睡觉和看电视).",
+    "Exercise hội thoại (06:44): 你在哪儿呢？(我在北京呢！) | 你做什么呢？(我教汉语呢！) | 你喜欢做什么？(我喜欢看电影。) | 你不喜欢做什么？(我不喜欢打麻将 — dǎ májiàng = to play Mahjong)."
+  ]
+}

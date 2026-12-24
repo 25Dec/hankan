@@ -1,0 +1,92 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Talk about your daily life 2",
+  "itemId": "LSHTu",
+  "lessonTitle": "Lesson 5 今天下午可能下雪 Jīntiān Xiàwǔ Kěnéng Xiàxuě",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/LSHTu/di-5ke",
+  "durationSec": 469,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "星期日", "p": "xīngqīrì", "mEn": "Sunday", "mVi": "Chủ Nhật" },
+    { "w": "一起", "p": "yìqǐ", "mEn": "together", "mVi": "cùng nhau" },
+    { "w": "可以", "p": "kěyǐ", "mEn": "may; can (permission)", "mVi": "có thể (xin phép / cho phép)" },
+    { "w": "吧", "p": "ba", "mEn": "modal particle (suggestion, decision, command)", "mVi": "nhé, đi, thôi (đề nghị / quyết định)" },
+    { "w": "晴", "p": "qíng", "mEn": "sunny; clear", "mVi": "nắng, quang đãng" },
+    { "w": "阴", "p": "yīn", "mEn": "cloudy; overcast", "mVi": "râm, nhiều mây" },
+    { "w": "可能", "p": "kěnéng", "mEn": "probably; maybe", "mVi": "có thể, có lẽ" },
+    { "w": "外面", "p": "wàimian", "mEn": "outside", "mVi": "bên ngoài" },
+    { "w": "雪", "p": "xuě", "mEn": "snow", "mVi": "tuyết" },
+    { "w": "下雪", "p": "xiàxuě", "mEn": "snowfall; to snow", "mVi": "tuyết rơi" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Câu đề nghị hỏi ý kiến:「……好吗？」(hǎo ma?)",
+      "structure": "Clause + 好吗 (hǎo ma)?",
+      "useVi": "Đặt「好吗？」ở cuối câu đề nghị để hỏi xem đối phương có đồng ý hay không (\"... được không?\").",
+      "examples": [
+        { "zh": "我们去外面看雪，好吗？", "p": "Wǒmen qù wàimian kàn xuě, hǎo ma?", "en": "Shall we go outside to see the snow?", "vi": "Chúng ta ra ngoài ngắm tuyết nhé, được không?" },
+        { "zh": "我们明天去好吗？", "p": "Wǒmen míngtiān qù hǎo ma?", "en": "How about going tomorrow?", "vi": "Ngày mai chúng ta đi được không?" }
+      ],
+      "timeLabel": "04:30"
+    },
+    {
+      "t": "Động từ năng nguyện「可以₁」(kěyǐ): xin phép「可以……吗？」",
+      "structure": "Subj. + 可以 (kěyǐ) + V + 吗？ | Clause + 可以吗？",
+      "useVi": "Dùng「可以」trong câu hỏi để xin phép hoặc hỏi sự cho phép một cách lịch sự.",
+      "examples": [
+        { "zh": "我可以和你们一起去吗？", "p": "Wǒ kěyǐ hé nǐmen yìqǐ qù ma?", "en": "May I go with you guys?", "vi": "Tôi có thể đi cùng các bạn không?" },
+        { "zh": "我们明天去游泳，可以吗？", "p": "Wǒmen míngtiān qù yóuyǒng, kěyǐ ma?", "en": "Can we go swimming tomorrow?", "vi": "Ngày mai chúng ta đi bơi có được không?" }
+      ],
+      "timeLabel": "04:52"
+    },
+    {
+      "t": "Trợ từ ngữ khí「了₃」(le): biểu thị sự thay đổi tình huống",
+      "structure": "Clause + 了 (le) (change of situation)",
+      "useVi": "Đặt「了」ở cuối câu để biểu thị trạng thái mới xuất hiện hoặc sự thay đổi so với trước đó (trời bắt đầu mưa, âm u rồi, mệt rồi nên không muốn chạy nữa).",
+      "examples": [
+        { "zh": "下雨了。", "p": "Xiàyǔ le.", "en": "It started raining.", "vi": "Trời mưa rồi." },
+        { "zh": "天阴了。", "p": "Tiān yīn le.", "en": "The sky turned cloudy.", "vi": "Trời âm u rồi." },
+        { "zh": "我累了，不想跑步了。", "p": "Wǒ lèi le, bù xiǎng pǎobù le.", "en": "I'm tired now; I don't want to jog anymore.", "vi": "Tôi mệt rồi, không muốn chạy bộ nữa." }
+      ],
+      "timeLabel": "05:07"
+    },
+    {
+      "t": "Trợ từ ngữ khí「吧₂」(ba): đề nghị, quyết định hoặc thúc giục",
+      "structure": "Clause + 吧 (ba).",
+      "useVi": "Đặt「吧」cuối câu trần thuật/cầu khiến để đưa ra lời đề nghị, quyết định dứt khoát hoặc rủ rê nhẹ nhàng.",
+      "examples": [
+        { "zh": "今天太忙，明天去吧。", "p": "Jīntiān tài máng, míngtiān qù ba.", "en": "Too busy today, let's go tomorrow.", "vi": "Hôm nay bận quá, ngày mai đi nhé." },
+        { "zh": "下雪了！我们去看雪吧。", "p": "Xiàxuě le! Wǒmen qù kàn xuě ba.", "en": "It's snowing! Let's go see the snow.", "vi": "Tuyết rơi rồi! Chúng ta đi ngắm tuyết đi." }
+      ],
+      "timeLabel": "05:24"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Rủ nhau đi xem phim Chủ Nhật",
+      "timeLabel": "01:40",
+      "lines": [
+        { "speaker": "A", "zh": "这个星期日我们一起去看电影，好吗？", "p": "Zhège xīngqīrì wǒmen yìqǐ qù kàn diànyǐng, hǎo ma?", "en": "Shall we go to a movie together this Sunday?", "vi": "Chủ Nhật tuần này chúng ta cùng đi xem phim nhé?" },
+        { "speaker": "B", "zh": "好，现在去可以吗？", "p": "Hǎo, xiànzài qù kěyǐ ma?", "en": "Okay, can we go now?", "vi": "Được, bây giờ đi luôn có được không?" },
+        { "speaker": "A", "zh": "外面下雨了，我不喜欢下雨的时候去外面。", "p": "Wàimian xiàyǔ le, wǒ bù xǐhuan xiàyǔ de shíhou qù wàimian.", "en": "It's raining outside; I don't like going out when it rains.", "vi": "Bên ngoài trời mưa rồi, mình không thích ra ngoài lúc trời mưa." },
+        { "speaker": "B", "zh": "好，星期日去吧。", "p": "Hǎo, xīngqīrì qù ba.", "en": "Okay, let's go on Sunday then.", "vi": "Được, vậy Chủ Nhật đi nhé." }
+      ]
+    },
+    {
+      "title": "Text (二) — Dự báo tuyết rơi buổi chiều",
+      "timeLabel": "01:55",
+      "lines": [
+        { "speaker": "A", "zh": "天晴了一个小时，现在阴了。", "p": "Tiān qíng le yí gè xiǎoshí, xiànzài yīn le.", "en": "It was sunny for an hour, now it's cloudy.", "vi": "Trời nắng được một tiếng, giờ lại âm u rồi." },
+        { "speaker": "B", "zh": "今天下午可能下雪。", "p": "Jīntiān xiàwǔ kěnéng xiàxuě.", "en": "It might snow this afternoon.", "vi": "Chiều nay có thể sẽ có tuyết rơi." },
+        { "speaker": "A", "zh": "真的吗？太好了。我喜欢雪，下雪的时候外面很漂亮。", "p": "Zhēnde ma? Tài hǎo le. Wǒ xǐhuan xuě, xiàxuě de shíhou wàimian hěn piàoliang.", "en": "Really? That's great! I like snow; outside is very pretty when it snows.", "vi": "Thật sao? Tuyệt quá. Mình thích tuyết, lúc tuyết rơi bên ngoài rất đẹp." },
+        { "speaker": "B", "zh": "我不喜欢下雪，下雪的时候不能踢足球。", "p": "Wǒ bù xǐhuan xiàxuě, xiàxuě de shíhou bùnéng tī zúqiú.", "en": "I don't like snowing; you can't play soccer when it snows.", "vi": "Mình không thích tuyết rơi, lúc có tuyết không đá bóng được." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cặp từ trái nghĩa & cụm ví dụ (03:31–03:48): 里面 ↔ 外面 (外面很冷 / 外面有一个人); 晴天 ↔ 阴天; 我喜欢下雪天 / 外面雪很大.",
+    "Exercise 2 — Nối câu với hình (07:15): 1. 阴天的时候我喜欢在家睡觉 (D) | 2. 下雪了，我们去看雪吧！(E) | 3. 外面真冷 | 4. 我们一起去学校 (B) | 5. 她可能不来了。"
+  ]
+}

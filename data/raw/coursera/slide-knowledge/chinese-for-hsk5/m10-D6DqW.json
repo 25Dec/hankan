@@ -1,0 +1,62 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 10,
+  "moduleTitle": "考试指导·二 阅读考试指导篇",
+  "itemId": "D6DqW",
+  "lessonTitle": "考试指导第9课 阅读二·题目分析 (Đọc P2 Q61–70: Cấu trúc & 3 dạng câu hỏi)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/D6DqW/kao-shi-zhi-dao-di-9ke",
+  "durationSec": 726,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "把握", "p": "bǎwò", "mEn": "n./v. assurance; certainty; to grasp", "mVi": "nắm chắc, tự tin (非常有把握)" },
+    { "w": "发挥", "p": "fāhuī", "mEn": "v. to bring into play; to perform to one's level", "mVi": "phát huy (发挥出最好水平)" },
+    { "w": "一致", "p": "yīzhì", "mEn": "adj. consistent; in agreement with", "mVi": "nhất quán, khớp với (与试题内容一致)" },
+    { "w": "说明文", "p": "shuōmíngwén", "mEn": "n. expository essay", "mVi": "văn thuyết minh" },
+    { "w": "议论文", "p": "yìlùnwén", "mEn": "n. argumentative essay", "mVi": "văn nghị luận" },
+    { "w": "鼓起勇气", "p": "gǔqǐ yǒngqì", "mEn": "phr. to muster up one's courage", "mVi": "lấy hết can đảm" },
+    { "w": "犹豫不决", "p": "yóuyù bùjué", "mEn": "idiom. hesitant; indecisive", "mVi": "do dự không quyết đoán" },
+    { "w": "敢于", "p": "gǎnyú", "mEn": "v. to dare to; to have the courage to", "mVi": "dám (要敢于行动)" },
+    { "w": "樱桃", "p": "yīngtáo", "mEn": "n. cherry", "mVi": "quả anh đào (cherry)" },
+    { "w": "季节性", "p": "jìjiéxìng", "mEn": "adj./n. seasonal", "mVi": "có tính mùa vụ" },
+    { "w": "前者", "p": "qiánzhě", "mEn": "pron. the former", "mVi": "cái/người trước (đối lập: 后者)" },
+    { "w": "后者", "p": "hòuzhě", "mEn": "pron. the latter", "mVi": "cái/người sau (đối lập: 前者)" },
+    { "w": "加工", "p": "jiāgōng", "mEn": "v. to process (food/goods)", "mVi": "chế biến, gia công (食品加工)" },
+    { "w": "保存", "p": "bǎocún", "mEn": "v. to preserve; to keep", "mVi": "bảo quản (难于保存)" },
+    { "w": "毫不犹豫", "p": "háo bù yóuyù", "mEn": "idiom. without the slightest hesitation", "mVi": "không chút do dự" },
+    { "w": "双人床", "p": "shuāngrénchuáng", "mEn": "n. double bed", "mVi": "giường đôi" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc hiểu Phần 2 (Q61–70): Đặc điểm đề & 3 trọng tâm khảo sát (寻找主题 · 细节辨析 · 理解推测)",
+      "structure": "Đoạn 3–4 dòng (70–130 chữ) + 4 phương án A/B/C/D (≤ 15 chữ) → Chọn phương án KHỚP (一致) với bài, không chọn câu đúng theo kiến thức ngoài bài | Tốc độ mục tiêu: 1–1.5 phút/câu",
+      "useVi": "Đọc Phần 2 chủ yếu là văn thuyết minh (说明文) và nghị luận (议论文), mỗi đoạn có duy nhất 1 chủ đề, xoay quanh 3 dạng câu hỏi: ① 寻找主题 (tìm ý chính/tổng kết toàn đoạn); ② 细节辨析 (đối chiếu từng chi tiết A/B/C/D với câu gốc); ③ 理解推测 (hiểu truyện/truyện cười và suy luận ẩn ý).",
+      "timeLabel": "05:55",
+      "examples": [
+        {
+          "zh": "【寻找主题】机会之门开启之前，你无法判断它背后是成功还是失败。你所要做的就是鼓起勇气敲开它，如果你只是站在门前犹豫不决，不去行动，那么你将一直被关在成功的门外。→ A 要敢于行动",
+          "p": "Jīhuì zhī mén kāiqǐ zhīqián... gǔqǐ yǒngqì qiāokāi tā... A: Yào gǎnyú xíngdòng.",
+          "en": "Before the door of opportunity opens, you cannot tell success from failure—just dare to act (A).",
+          "vi": "Trước khi mở cánh cửa cơ hội không biết thành hay bại, chỉ cần can đảm hành động → Đáp án A 要敢于行动."
+        },
+        {
+          "zh": "【细节辨析】樱桃是一种季节性水果，它主要分为酸樱桃和甜樱桃两种，前者主要用于食品加工，而后者则常常是即食水果……新鲜的樱桃难于保存，因而其市场价格也比较高。→ A 樱桃不易保存",
+          "p": "Yīngtáo shì yī zhǒng jìjiéxìng shuǐguǒ... xīnxiān de yīngtáo nányú bǎocún... A: Yīngtáo bù yì bǎocún.",
+          "en": "Fresh cherries are hard to preserve (难于保存 = 不易保存) → A.",
+          "vi": "Anh đào tươi khó bảo quản (难于保存 = 不易保存) → Đáp án A."
+        },
+        {
+          "zh": "【理解推测】奶奶问：\"广字底下一个木是什么字？\"小孙子答：\"床。\"奶奶又问：\"广字底下两个木呢？\"小孙子答：\"一个木是床，两个木当然是双人床了。\" → D 小孙子认识的字不多",
+          "p": "Guǎng zì dǐxià yī gè mù shì chuáng; liǎng gè mù dāngrán shì shuāngrénchuáng le → D.",
+          "en": "Grandson mistakes 麻 (two 木 under 广) for 'double bed' → D: He doesn't know many characters.",
+          "vi": "Cháu trai không biết chữ 麻 (một 木 là 床, hai 木 đoán là giường đôi 双人床) → Suy luận D 小孙子认识的字不多."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Nguyên tắc vàng Đọc Phần 2 (slide 02:43): '选择与试题内容一致的一项' — chỉ chọn phương án KHỚP với văn bản; câu dù đúng ngoài đời nhưng bài không đề cập vẫn là SAI.",
+    "Phân bổ thời gian chuẩn: tổng 100–200 chữ (đoạn văn + 4 đáp án) nên hoàn thành trong 1–1.5 phút mỗi câu."
+  ]
+}

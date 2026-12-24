@@ -1,0 +1,57 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 11,
+  "moduleTitle": "考试指导  三  阅读考试指导篇（二）",
+  "itemId": "fmV0w",
+  "lessonTitle": "第15课 阅读四解题技巧2 (Đọc Phần 4 — Kỹ thuật Đoán nghĩa 猜测 · Quy nạp & Đặt tiêu đề 归纳 · 5 bước Đọc nhanh)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/fmV0w/kao-shi-zhi-dao-di-15ke",
+  "durationSec": 1399,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "鳞次栉比", "p": "líncì zhìbǐ", "mEn": "idiom. row upon row (of buildings closely packed like fish scales/comb teeth ≈ 密密麻麻)", "mVi": "san sát nối tiếp nhau (nhà cửa dày đặc)" },
+    { "w": "杂乱无章", "p": "záluàn wúzhāng", "mEn": "idiom. disorderly and unsystematic (derogatory)", "mVi": "lộn xộn không ra trật tự (nghĩa xấu)" },
+    { "w": "高耸入云", "p": "gāosǒng rùyún", "mEn": "idiom. towering into the clouds", "mVi": "cao chọc trời" },
+    { "w": "寥寥无几", "p": "liáoliáo wújǐ", "mEn": "idiom. very few; few and far between", "mVi": "lèo tèo vài ba cái" },
+    { "w": "摩肩接踵", "p": "mójiān jiēzhǒng", "mEn": "idiom. shoulder to shoulder; packed with crowds", "mVi": "chen chúc vai kề vai" },
+    { "w": "川流不息", "p": "chuānliú bùxī", "mEn": "idiom. flowing continuously in an endless stream", "mVi": "nườm nượp không ngớt" },
+    { "w": "倾诉", "p": "qīngsù", "mEn": "v. to pour out one's heart/troubles (向朋友倾诉并不能减压)", "mVi": "giãi bày, trút bầu tâm sự" },
+    { "w": "正中下怀", "p": "zhèngzhòng xiàhuái", "mEn": "idiom. fit in with one's wishes exactly", "mVi": "đúng trúng ý muốn trong lòng" },
+    { "w": "众生相", "p": "zhòngshēngxiàng", "mEn": "n. kaleidoscope of human types/characters (茶馆里的众生相)", "mVi": "muôn hình vạn trạng nhân sinh" },
+    { "w": "利与弊", "p": "lì yǔ bì", "mEn": "n. pros and cons; advantages and disadvantages (太空育种的利与弊)", "mVi": "lợi và hại, ưu và nhược điểm" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đọc Phần 4 — Kỹ thuật Đoán nghĩa từ lạ (猜测) & Quy nạp chủ chỉ / Đặt tiêu đề (归纳)",
+      "structure": "① 猜测 (Đoán từ gạch chân): (1) Nhảy qua để hiểu khung câu trước → (2) Xác định quan hệ ngữ cảnh: ĐỒNG NHẤT/SẮC THÁI (鳞次栉比 trong cảnh phố xá phồn hoa → loại 杂乱无章 nghĩa xấu & 寥寥无几 trái nghĩa, loại 高耸入云 vì lấy 高大城楼 làm trung tâm → chọn 密密麻麻) hoặc ĐỐI LẬP (thiếu ngủ 睡眠不足 gây giảm chú ý ↔ để lấy lại chú ý cần 睡到自然醒 = 睡眠充足) → (3) Thế thử A/B/C/D vào câu kiểm tra · ② 归纳1·总结主旨: Bám Đầu & Cuối bài (议论文) + Từ báo hiệu kết luận (总之 / 所以 / 其实 / 原来 / 事实上 / 如此看来 / …告诉我们) + Câu chủ đề giữa đoạn (植物间相互交流的重要目的就是…) · ③ 归纳2·起标题: Tách từ trung tâm của 4 tiêu đề về khái niệm cốt lõi để so (A: 人 / B: 用途 / C: 人生 / D: 习俗; hoặc A: 方法 / B: 利弊 / C: 未解之谜 / D: 科技对农业的影响)",
+      "useVi": "Gặp thành ngữ/từ lạ gạch chân, đừng dịch từng chữ Hán rời rạc mà hãy xét sắc thái khen–chê và quan hệ đồng nhất/đối lập với câu liền kề rồi thế thử đáp án. Gặp câu chọn tiêu đề, hãy rút gọn mỗi phương án xuống 1 danh từ hạt nhân (người / công dụng / phong tục / lợi–hại / tác động) rồi đối chiếu thẳng với chủ đề cả bài.",
+      "timeLabel": "15:06",
+      "examples": [
+        {
+          "zh": "【猜测词义双例】① 繁华街市“以高大城楼为中心，两边的屋宇鳞次栉比”→ 选C(密密麻麻)；② 前文“睡眠不足导致注意力减退”对比后文“赢回注意力需睡到自然醒”→ 选B(睡眠充足)。",
+          "p": "① Líncì zhìbǐ = mìmì mámǎ (C); ② Shuì dào zìránxǐng = shuìmián chōngzú (B).",
+          "en": "Harmonious context maps 鳞次栉比 to 密密麻麻 (C); contrastive context maps 睡到自然醒 to 睡眠充足 (B).",
+          "vi": "Ngữ cảnh đồng nhất chốt 鳞次栉比 = 密密麻麻 (C); ngữ cảnh đối lập chốt 睡到自然醒 = 睡眠充足 (B)."
+        }
+      ]
+    },
+    {
+      "t": "5 bước Đọc nhanh (快速阅读) làm chủ 20 câu Đọc Phần 4 không bị thiếu giờ",
+      "structure": "① 先看问题再读文章 (đọc câu hỏi trước — đặc biệt câu Tìm chi tiết & Chỉ đại, khoan đọc 4 đáp án) · ② 概括段落大意 (tóm 1 cụm ý chính cho từng đoạn để tra ngược cực nhanh) · ③ 按段落顺序答题 (4 câu hỏi thường phân bố đều theo thứ tự từ đoạn 1 đến đoạn cuối như bài 全聚德: Q89 đoạn 1 → Q90 đoạn 2 → Q91 đoạn 4 → Q92 đoạn cuối) · ④ 跳过障碍 (bỏ qua tên riêng khoa học/lịch sử không liên quan câu hỏi) · ⑤ 关注重要信息点 (đánh dấu ngay kết quả, kết luận nghiên cứu, câu tóm cuối bài)",
+      "useVi": "Đọc Phần 4 dài 5 bài (tới ~3.500–4.000 chữ) nên tuyệt đối không đọc kỹ từng câu từ đầu đến cuối. Hãy đọc trước câu hỏi, đánh số ý chính từng đoạn, làm cuốn chiếu theo thứ tự đoạn văn và bỏ qua từ chuyên ngành không dính câu hỏi.",
+      "timeLabel": "22:06",
+      "examples": [
+        {
+          "zh": "【全聚德5段分布规律】89(风水先生建议→第1段) → 90(“正中下怀”→第2段) → 91(孙师傅改进烤鸭→第4段) → 92(周总理解释“全聚德”→第5段)：题序与段序基本一致。",
+          "p": "89(d1) → 90(d2) → 91(d4) → 92(d5): tíxù yǔ duànxù jīběn yízhì.",
+          "en": "Questions 89–92 map sequentially onto paragraphs 1, 2, 4, and 5.",
+          "vi": "4 câu 89–92 phân bố đúng tuần tự đoạn 1 → 2 → 4 → 5, giúp làm cuốn chiếu không phải đọc lại nhiều lần."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Tính đa dạng 4 câu trong 1 bài Đọc 4 (ví dụ bài 海葵和小丑鱼 Q93–96): Q93 Tìm chi tiết, Q94 Phán đoán thông tin, Q95 Hỏi chỉ đại ('房东' trỏ 海葵), Q96 Tóm tắt chủ chỉ."
+  ]
+}

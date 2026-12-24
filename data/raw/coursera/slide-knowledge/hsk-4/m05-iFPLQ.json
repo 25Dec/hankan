@@ -1,0 +1,128 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 5,
+  "moduleTitle": "第五周 交往与生活 (WEEK 5 COMMUNICATION AND LIFE)",
+  "itemId": "iFPLQ",
+  "lessonTitle": "第2课 年龄和理想 (Lesson 2  The age and ideal )",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/iFPLQ/nian-ling-he-li-xiang-nianling-he-lixiang",
+  "durationSec": 600,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "熟悉", "p": "shúxī", "mEn": "v. to be familiar with", "mVi": "quen thuộc, am hiểu" },
+    { "w": "地点", "p": "dìdiǎn", "mEn": "n. place; site", "mVi": "địa điểm" },
+    { "w": "景色", "p": "jǐngsè", "mEn": "n. scenery; view", "mVi": "phong cảnh, cảnh sắc" },
+    { "w": "美丽", "p": "měilì", "mEn": "adj. beautiful", "mVi": "xinh đẹp, tươi đẹp" },
+    { "w": "缺少", "p": "quēshǎo", "mEn": "v. lack; be short of", "mVi": "thiếu, thiếu hụt" },
+    { "w": "十分", "p": "shífēn", "mEn": "adv. completely; very", "mVi": "vô cùng, hết sức" },
+    { "w": "理想", "p": "lǐxiǎng", "mEn": "n. ideal", "mVi": "lý tưởng" },
+    { "w": "对于", "p": "duìyú", "mEn": "prep. for; about; regarding", "mVi": "đối với, về việc" },
+    { "w": "减少", "p": "jiǎnshǎo", "mEn": "v. to reduce; decrease", "mVi": "giảm bớt, giảm đi" },
+    { "w": "梦", "p": "mèng", "mEn": "n. dream", "mVi": "giấc mơ, ước mơ" },
+    { "w": "随便", "p": "suíbiàn", "mEn": "adj. casual; as one pleases", "mVi": "tùy tiện, thoải mái, giản dị" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "越……越…… (càng… càng…) & 不是 A，而是 B (không phải A mà là B)",
+      "structure": "越 + A，越 + B | 不是 + A，而是 + B",
+      "useVi": "越……越…… diễn đạt sự biến đổi tỉ lệ thuận; 不是……而是…… bác bỏ vế A và khẳng định vế B.",
+      "timeLabel": "02:12",
+      "examples": [
+        {
+          "zh": "对自己越熟悉的东西，往往越没有新鲜感。",
+          "p": "Duì zìjǐ yuè shúxī de dōngxi, wǎngwǎng yuè méiyǒu xīnxiāngǎn.",
+          "en": "The more familiar you are with something, the less freshness you find in it.",
+          "vi": "Thứ mình càng quen thuộc thường càng mất đi cảm giác mới mẻ."
+        },
+        {
+          "zh": "所以生活中不是缺少美，而是缺少发现美的眼睛。",
+          "p": "Suǒyǐ shēnghuó zhōng búshì quēshǎo měi, érshì quēshǎo fāxiàn měi de yǎnjing.",
+          "en": "So life does not lack beauty, rather it lacks eyes to discover beauty.",
+          "vi": "Cho nên trong cuộc sống không phải thiếu cái đẹp, mà là thiếu đôi mắt biết phát hiện cái đẹp."
+        }
+      ]
+    },
+    {
+      "t": "十分 (hết sức / vô cùng) & 对于……来说 (đối với… mà nói)",
+      "structure": "十分 + Adj/V tâm lý | 对于 + Đối tượng + 来说，……",
+      "useVi": "十分 là phó từ mức độ cao mang sắc thái trang trọng tương đương 非常; 对于……来说 giới thiệu góc nhìn hoặc phạm vi áp dụng.",
+      "timeLabel": "04:35",
+      "examples": [
+        {
+          "zh": "小时候，我们往往有许多十分浪漫的理想。",
+          "p": "Xiǎoshíhou, wǒmen wǎngwǎng yǒu xǔduō shífēn làngmàn de lǐxiǎng.",
+          "en": "When we were young, we often had many very romantic ideals.",
+          "vi": "Lúc nhỏ chúng ta thường có rất nhiều lý tưởng vô cùng lãng mạn."
+        },
+        {
+          "zh": "但是对于大多数人来说，随着年龄的增加，我们的理想却在减少。",
+          "p": "Dànshì duìyú dàduōshù rén láishuō, suízhe niánlíng de zēngjiā, wǒmen de lǐxiǎng què zài jiǎnshǎo.",
+          "en": "However, for most people, as age increases, our ideals decrease.",
+          "vi": "Nhưng đối với đại đa số mọi người mà nói, cùng với tuổi tác tăng lên, lý tưởng của chúng ta lại giảm đi."
+        }
+      ]
+    },
+    {
+      "t": "随便 (thoải mái / giản dị) & 即使……，同样……",
+      "structure": "穿得很随便 | 即使 + Giả thiết，同样也会 + V",
+      "useVi": "随便 trong ngữ cảnh ăn mặc nghĩa là 'đơn giản, không cầu kỳ'; 同样 nhấn mạnh kết quả hoàn toàn không khác biệt.",
+      "timeLabel": "07:32",
+      "examples": [
+        {
+          "zh": "有个人出名之前，穿得很随便。",
+          "p": "Yǒu ge rén chūmíng zhīqián, chuān de hěn suíbiàn.",
+          "en": "Before becoming famous, a man dressed very casually.",
+          "vi": "Có người trước khi nổi tiếng ăn mặc rất giản dị."
+        },
+        {
+          "zh": "现在即使穿得更随便些，同样也会有人认识我。",
+          "p": "Xiànzài jíshǐ chuān de gèng suíbiàn xiē, tóngyàng yě huì yǒu rén rènshi wǒ.",
+          "en": "Now even if I dress even more casually, people will still recognize me all the same.",
+          "vi": "Bây giờ cho dù có ăn mặc xuề xòa hơn nữa thì cũng vẫn có người nhận ra tôi."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41005-79)",
+      "timeLabel": "01:08",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "有人说，很难在自己熟悉的地点发现美丽的景色。这说明对自己越熟悉的东西，往往越没有新鲜感，也就很难发现它的美丽之处。所以生活中不是缺少美，而是缺少发现美的眼睛。",
+          "p": "Yǒu rén shuō, hěn nán zài zìjǐ shúxī de dìdiǎn fāxiàn měilì de jǐngsè. Zhè shuōmíng duì zìjǐ yuè shúxī de dōngxi, wǎngwǎng yuè méiyǒu xīnxiāngǎn, yě jiù hěn nán fāxiàn tā de měilì zhī chù. Suǒyǐ shēnghuó zhōng búshì quēshǎo měi, érshì quēshǎo fāxiàn měi de yǎnjing.",
+          "vi": "Có người nói rất khó phát hiện cảnh đẹp ở nơi mình đã quen thuộc. Điều đó cho thấy thứ càng quen thuộc thường càng thiếu cảm giác mới mẻ nên khó nhận ra vẻ đẹp của nó. Vì vậy cuộc sống không thiếu cái đẹp mà chỉ thiếu đôi mắt phát hiện cái đẹp."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41004-72)",
+      "timeLabel": "03:31",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "小时候，我们往往有许多十分浪漫的理想。但是对于大多数人来说，随着年龄的增加，我们的理想却在减少。我们每天忙着工作和生活，那些梦和我们的距离越来越远。",
+          "p": "Xiǎoshíhou, wǒmen wǎngwǎng yǒu xǔduō shífēn làngmàn de lǐxiǎng. Dànshì duìyú dàduōshù rén láishuō, suízhe niánlíng de zēngjiā, wǒmen de lǐxiǎng què zài jiǎnshǎo. Wǒmen měitiān mángzhe gōngzuò hé shēnghuó, nàxiē mèng hé wǒmen de jùlí yuèláiyuè yuǎn.",
+          "vi": "Thuở nhỏ chúng ta thường có nhiều lý tưởng vô cùng lãng mạn. Nhưng đối với đa số mọi người, khi tuổi tác tăng lên lý tưởng lại ít dần đi. Hằng ngày ta bận rộn với công việc và cuộc sống, khoảng cách với những giấc mơ ấy ngày càng xa."
+        }
+      ]
+    },
+    {
+      "title": "听力短文 (Listening)",
+      "timeLabel": "07:32",
+      "lines": [
+        {
+          "speaker": "听力",
+          "zh": "有个人出名之前，穿得很随便。朋友对他说，应该买件漂亮的大衣。他笑着回答：“我本来就没有名，穿得再漂亮也没有人会认识。”几年后，出了名的他穿得仍然很随便。朋友又提醒他，快去做件漂亮的大衣。他还是笑着回答：“现在即使穿得更随便些，同样也会有人认识我。”",
+          "p": "Yǒu ge rén chūmíng zhīqián, chuān de hěn suíbiàn. Péngyou duì tā shuō, yīnggāi mǎi jiàn piàoliang de dàyī. Tā xiàozhe huídá: “Wǒ běnlái jiù méiyǒu míng, chuān de zài piàoliang yě méiyǒu rén huì rènshi.” Jǐ nián hòu, chūle míng de tā chuān de réngrán hěn suíbiàn. Péngyou yòu tíxǐng tā, kuài qù zuò jiàn piàoliang de dàyī. Tā háishi xiàozhe huídá: “Xiànzài jíshǐ chuān de gèng suíbiàn xiē, tóngyàng yě huì yǒu rén rènshi wǒ.”",
+          "vi": "Có người trước khi nổi tiếng ăn mặc rất xuề xòa. Bạn bảo anh nên mua chiếc áo khoác đẹp. Anh cười đáp: 'Tôi vốn không nổi tiếng, mặc đẹp đến mấy cũng chẳng ai biết.' Vài năm sau khi đã nổi tiếng anh vẫn ăn mặc giản dị. Bạn lại nhắc may chiếc áo khoác đẹp. Anh vẫn cười đáp: 'Giờ dù mặc xuề xòa hơn nữa thì vẫn có người nhận ra tôi.'"
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 2 (05:24): 根据这段话，当我们长大时：→ D. 忘了过去的理想 (Quên mất lý tưởng thuở xưa).",
+    "Câu hỏi Nghe hiểu (08:51): ① 朋友对他说什么了？→ B. 买件大衣; ② 关于那个人，可以知道什么？→ D. 成为了名人."
+  ]
+}

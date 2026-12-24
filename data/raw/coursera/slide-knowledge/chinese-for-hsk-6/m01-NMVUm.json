@@ -1,0 +1,71 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 1,
+  "moduleTitle": "汉语知识与技能一  听力理解篇（一）",
+  "itemId": "NMVUm",
+  "lessonTitle": "第2课 教育中的问题 (Nghe hiểu: Hiện tượng đọc lướt 浅阅读 vs đọc sâu 深阅读)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/NMVUm/jiao-yu-zhong-de-wen-ti",
+  "durationSec": 745,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "现象", "p": "xiànxiàng", "mEn": "n. phenomenon", "mVi": "hiện tượng (浅阅读现象)" },
+    { "w": "引起", "p": "yǐnqǐ", "mEn": "v. to attract; to arouse; to cause", "mVi": "gây ra, thu hút (引起人们的关注)" },
+    { "w": "关注", "p": "guānzhù", "mEn": "n./v. attention and concern; to follow closely", "mVi": "quan tâm, chú ý" },
+    { "w": "所谓", "p": "suǒwèi", "mEn": "adj. so-called; what is called", "mVi": "cái gọi là (所谓浅阅读)" },
+    { "w": "竞争", "p": "jìngzhēng", "mEn": "v./n. to compete; competition", "mVi": "cạnh tranh (社会竞争加剧)" },
+    { "w": "加剧", "p": "jiājù", "mEn": "v. to intensify; to aggravate", "mVi": "làm gay gắt thêm, trầm trọng thêm" },
+    { "w": "节奏", "p": "jiézòu", "mEn": "n. rhythm; tempo; pace", "mVi": "nhịp điệu (工作、学习节奏加快)" },
+    { "w": "爆炸", "p": "bàozhà", "mEn": "v./n. to explode; explosion", "mVi": "bùng nổ, nổ tung (信息爆炸)" },
+    { "w": "多元化", "p": "duōyuánhuà", "mEn": "adj./n. pluralistic; diversified", "mVi": "đa nguyên hóa, đa dạng hóa" },
+    { "w": "拓展", "p": "tuòzhǎn", "mEn": "v. to expand; to broaden", "mVi": "mở rộng (拓展知识面)" },
+    { "w": "碎片化", "p": "suìpiànhuà", "mEn": "v./n. fragmented; fragmentation", "mVi": "phân mảnh (碎片化阅读)" },
+    { "w": "特征", "p": "tèzhēng", "mEn": "n. feature; characteristic", "mVi": "đặc trưng" },
+    { "w": "视同", "p": "shìtóng", "mEn": "v. to treat as; to view as (formal)", "mVi": "xem như, coi như (văn viết)" },
+    { "w": "洪水猛兽", "p": "hóngshuǐ měngshòu", "mEn": "idiom. great scourge; fierce floods and savage beasts", "mVi": "hồng thủy mãnh thú, tai họa khủng khiếp" },
+    { "w": "呈现", "p": "chéngxiàn", "mEn": "v. to present; to unfold; to display", "mVi": "thể hiện ra, hiện lên (呈现出多样性)" },
+    { "w": "负面", "p": "fùmiàn", "mEn": "n./adj. negative; adverse", "mVi": "tiêu cực, mặt trái (负面影响)" },
+    { "w": "忽视", "p": "hūshì", "mEn": "v. to ignore; to overlook", "mVi": "xem nhẹ, phớt lờ (不可忽视)" },
+    { "w": "浮躁", "p": "fúzào", "mEn": "adj. fickle; impetuous; restless", "mVi": "nóng vội, phù phiếm, xốc nổi" },
+    { "w": "激发", "p": "jīfā", "mEn": "v. to inspire; to awaken; to stimulate", "mVi": "khơi dậy, kích thích (激发感悟和思考)" },
+    { "w": "感悟", "p": "gǎnwù", "mEn": "n./v. understanding / insight (of life)", "mVi": "cảm ngộ, chiêm nghiệm" },
+    { "w": "放弃", "p": "fàngqì", "mEn": "v. to give up; to abandon", "mVi": "từ bỏ" },
+    { "w": "积累", "p": "jīlěi", "mEn": "v./n. to accumulate; accumulation", "mVi": "tích lũy (积累知识/经验)" },
+    { "w": "强调", "p": "qiángdiào", "mEn": "v. to emphasize; to stress", "mVi": "nhấn mạnh" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Khung lập luận hai chiều HSK 6: 所谓… · 在…的同时，也使得… · 然而…不可忽视",
+      "structure": "所谓X，是… (định nghĩa) | 在 + V1 + 的同时，也使得 + X + V2 (vừa A vừa dẫn tới B) | 一些专家认为不必…，然而 + mặt trái + 也不可忽视",
+      "useVi": "Bài nghị luận giáo dục/xã hội HSK 6 rất hay trình bày cả hai mặt lợi–hại (有利也有弊): định nghĩa khái niệm ('所谓浅阅读'), nêu nguyên nhân & đặc trưng ('以快餐式、跳跃性、碎片化为特征'), dẫn ý kiến ủng hộ, rồi chuyển ngoặt bằng '然而…也不可忽视' để chốt thái độ cân bằng. Đáp án Q34–37: Q34-B (社会竞争激烈), Q35-B (快餐式), Q36-D (能激发读者思考), Q37-B (浅阅读有利也有弊).",
+      "timeLabel": "10:18",
+      "examples": [
+        {
+          "zh": "近年来，网络、手机等多元化阅读方式在拓展人们知识面的同时，也使得以快餐式、跳跃性、碎片化为特征的“浅阅读”迅速流行起来。",
+          "p": "Jìnnián lái, wǎngluò, shǒujī děng duōyuánhuà yuèdú fāngshì zài tuòzhǎn rénmen zhīshimiàn de tóngshí, yě shǐde yǐ kuàicānshì, tiàoyuèxìng, suìpiànhuà wéi tèzhēng de qiǎnyuèdú xùnsù liúxíng qǐlái.",
+          "en": "Diversified reading via web and phones broadens knowledge while making fast-food, fragmented 'shallow reading' rapidly popular.",
+          "vi": "Các phương thức đọc đa dạng qua mạng, điện thoại vừa mở rộng kiến thức vừa khiến kiểu 'đọc lướt' mì ăn liền, nhảy cóc, phân mảnh nhanh chóng phổ biến."
+        },
+        {
+          "zh": "然而，“浅阅读”的负面影响也不可忽视……不能仅仅因为“浅阅读”的轻松、愉快，而放弃学习、积累的机会。",
+          "p": "Rán'ér, qiǎnyuèdú de fùmiàn yǐngxiǎng yě bùkě hūshì... bù néng jǐnjǐn yīnwèi qiǎnyuèdú de qīngsōng, yúkuài, ér fàngqì xuéxí, jīlěi de jīhuì.",
+          "en": "However, the negative impact of shallow reading cannot be ignored—one must not abandon deep learning merely for ease.",
+          "vi": "Tuy nhiên, ảnh hưởng tiêu cực của đọc lướt cũng không thể xem nhẹ — không thể chỉ vì nhẹ nhàng, giải trí mà bỏ cơ hội học tập, tích lũy."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "听短文：浅阅读与深阅读 (Q34–37)",
+      "lines": [
+        { "speaker": "短文", "zh": "近年来，“浅阅读”现象越来越引起人们的关注。所谓“浅阅读”，是种以轻松、实用甚至娱乐为最高追求的阅读形式。“浅阅读”的出现与社会竞争加剧、工作学习节奏加快以及信息爆炸带来的多样选择有关。", "p": "Jìnnián lái, qiǎnyuèdú xiànxiàng yuèláiyuè yǐnqǐ rénmen de guānzhù...", "vi": "Những năm gần đây, hiện tượng 'đọc lướt' ngày càng được chú ý — xuất hiện do cạnh tranh gay gắt, nhịp sống nhanh và bùng nổ thông tin." },
+        { "speaker": "短文", "zh": "对于这一现象，一些专家认为不必视同洪水猛兽。著名文化批评家王晓渔说，“浅阅读”时代最大的进步，就是选择的自由……然而，“浅阅读”的负面影响也不可忽视，一些学者认为加深了整个社会的浮躁，因此强调传统式“深阅读”，反对阅读“快餐化”。", "p": "Duìyú zhè yī xiànxiàng, yīxiē zhuānjiā rènwéi bùbì shìtóng hóngshuǐ měngshòu... Rán'ér fùmiàn yǐngxiǎng yě bùkě hūshì...", "vi": "Một số chuyên gia nói không cần coi là tai họa vì tăng tự do lựa chọn, nhưng học giả khác cảnh báo sự nóng vội xã hội và nhấn mạnh đọc sâu truyền thống." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Chủ đề mở rộng Giáo dục hay gặp HSK 6 (slide 11:30): ① 婴儿吃手应该怎么办？ ② 智商和情商是什么关系？ ③ 为什么说“字是人的第二张脸”？ ④ 为什么说智力开发的关键期是把双刃剑？ ⑤ 哪种管教方法对孩子终身都有效？",
+    "Lưu ý cụm cố định: 视同洪水猛兽 (coi như tai họa khủng khiếp), 双刃剑 (con dao hai lưỡi = 有利也有弊), 以…为特征 (lấy … làm đặc trưng)."
+  ]
+}

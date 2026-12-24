@@ -1,0 +1,42 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 12,
+  "moduleTitle": "考试指导  四  写作考试指导篇 ",
+  "itemId": "Dmyhs",
+  "lessonTitle": "第19课 快速阅读试卷文章 (Viết Phần 3 — 6 chiến lược Đọc nhanh 1.000 chữ/10 phút: Đọc theo cụm ý · Đọc thầm · Bỏ đọc lại)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/Dmyhs/kao-shi-zhi-dao-di-19ke",
+  "durationSec": 792,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "序幕", "p": "xùmù", "mEn": "n. prologue; opening stage (快速阅读只是一个序幕，读完还需输出)", "mVi": "màn mở đầu, bước khởi đầu" },
+    { "w": "不得要领", "p": "bùdé yàolǐng", "mEn": "idiom. fail to grasp the main points / essentials", "mVi": "không nắm được trọng điểm cốt lõi" },
+    { "w": "意群", "p": "yìqún", "mEn": "n. sense group / meaning chunk (以意群或块为单位整体阅读)", "mVi": "cụm ý (đọc theo khối thay vì từng chữ)" },
+    { "w": "默读", "p": "mòdú", "mEn": "v. to read silently (默读最快可达800字/分 vs 朗读约200字/分)", "mVi": "đọc thầm (không phát âm thành tiếng)" },
+    { "w": "大忌", "p": "dàjì", "mEn": "n. major taboo; serious pitfall (发声阅读是快速阅读的大忌)", "mVi": "điều tối kỵ" },
+    { "w": "造化弄人", "p": "zàohuà nòngrén", "mEn": "idiom. fate plays tricks on people", "mVi": "tạo hóa trêu ngươi" },
+    { "w": "一落千丈", "p": "yīluò qiānzhàng", "mEn": "idiom. suffer a disastrous decline; plummet (生活一落千丈)", "mVi": "tụt dốc không phanh" },
+    { "w": "熟能生巧", "p": "shúnéng shēngqiǎo", "mEn": "idiom. practice makes perfect", "mVi": "trăm hay không bằng tay quen" },
+    { "w": "游刃有余", "p": "yóurèn yǒuyú", "mEn": "idiom. handle a task with ease and skill", "mVi": "thong dong thành thạo, dư sức xử lý" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "6 chiến lược Đọc nhanh 1.000 chữ trong 10 phút cho Câu 101 (快速阅读六大策略)",
+      "structure": "① Đo tốc độ đọc chuẩn: mục tiêu tối thiểu 100 chữ/phút (thí sinh vững có thể đọc hết 2 lượt trong 10 phút; bấm đồng hồ đo sẵn khi luyện) · ② Đọc lướt theo cụm ý (整体阅读 / 意群): lướt hư từ & tính từ trang trí, tập trung Động từ + Danh từ cốt lõi (câu màu xanh nghiêng trên slide chỉ lướt; câu gạch chân cốt truyện mới nhớ kỹ) · ③ Bắt buộc ĐỌC THẦM (默读 ~800 chữ/phút) — cấm đọc thành tiếng/lẩm bẩm (朗读 chỉ ~200 chữ/phút vì phải qua vòng thính giác) · ④ Dùng ngón tay dẫn dòng (手指辅助) để tập trung và không nhảy nhầm dòng · ⑤ Cấm đọc lùi lặp lại (避免重复阅读): đọc 1 mạch hết bài, còn dư giờ mới đọc lượt 2 từ đầu · ⑥ Xử lý từ mới theo 2 bước: (a) Đoán theo ngữ cảnh (vd: '如日中天' đoán qua '有声有色·步步提升·美满充实' = mọi thứ đang rất tốt đẹp); (b) Bỏ qua đi tiếp nếu không ảnh hưởng mạch chính",
+      "useVi": "Đọc ở Câu 101 khác hẳn Đọc Phần 4 vì sau 10 phút giấy đề bị thu lại — giữa Đầu vào (输入) và Đầu ra (输出) có khâu Ghi nhớ (记忆). Muốn đủ giờ đọc 2 lượt mà vẫn nhớ rõ cốt truyện, phải bỏ ngay 2 thói quen kìm tốc độ lớn nhất: đọc lẩm bẩm thành tiếng và đảo mắt đọc lại từng dòng.",
+      "timeLabel": "07:46",
+      "examples": [
+        {
+          "zh": "【意群扫读示范】绿字略读（“父亲一笔生意能赚上百万……儿子的生活一落千丈，曾经的好朋友都消失了”）vs 划线重点（父亲赚钱/儿子花钱高手 → 父亲真的破产 → 儿子准备自杀 → 父亲破门给耳光骂醒）。",
+          "p": "Lǜzì lüèdú, huàxiàn guānjiàn dòngcí míngcí zhòngdiǎn jìyì.",
+          "en": "Skim illustrative modifiers in green; anchor on underlined core actions and plot turns.",
+          "vi": "Lướt nhanh câu minh họa phụ; khóa chặt chuỗi động–danh từ cốt lõi (cha phá sản → con định tự tử → cha tát tỉnh)."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Khác biệt cốt lõi (02:33–03:46): Đọc Phần 4 cho phép lật lại tìm đáp án, còn Đọc ở Câu 101 chỉ là 'màn mở đầu (序幕)' dài 10 phút không được nhìn lại đề — phải luyện bấm giờ thực chiến để hình thành thói quen đọc–nhớ."
+  ]
+}

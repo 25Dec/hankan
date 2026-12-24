@@ -1,0 +1,70 @@
+{
+  "courseSlug": "chinese-for-hsk-6",
+  "hskLevel": "HSK 6",
+  "moduleIndex": 6,
+  "moduleTitle": "汉语知识与技能  六 语法词汇篇（二）",
+  "itemId": "6NC18",
+  "lessonTitle": "第29课 语法词汇（九）副词5 (11 Phó từ ngữ khí HSK 6: 无非/索性/偏偏/姑且/大不了/终究/未免 vs 不免/不愧/不妨/大致)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk-6/lecture/6NC18/zhi-shi-yu-ji-neng-di-29ke",
+  "durationSec": 514,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "无非", "p": "wúfēi", "mEn": "adv. nothing but; no more than; merely (无非是…罢了)", "mVi": "chẳng qua chỉ là… mà thôi" },
+    { "w": "索性", "p": "suǒxìng", "mEn": "adv. simply; just; might as well (decisive)", "mVi": "thôi thì dứt khoát, chẳng thà cứ…" },
+    { "w": "偏偏", "p": "piānpiān", "mEn": "adv. willfully contrary to; just when (contrary to expectation)", "mVi": "cứ cố tình ngược lại; oái oăm thay đúng lúc" },
+    { "w": "姑且", "p": "gūqiě", "mEn": "adv. for the time being; tentatively", "mVi": "tạm thời cứ (姑且先骑着吧)" },
+    { "w": "大不了", "p": "dàbuliǎo", "mEn": "adv. at the worst; it's no big deal if...", "mVi": "cùng lắm thì, chẳng có gì to tát" },
+    { "w": "终究", "p": "zhōngjiū", "mEn": "adv. after all; in the end; eventually", "mVi": "rốt cuộc vẫn, suy cho cùng" },
+    { "w": "未免", "p": "wèimiǎn", "mEn": "adv. rather too; truly a bit (mild disapproval: 未免太过分)", "mVi": "hơi bị, khó tránh khỏi (chê/không đồng tình)" },
+    { "w": "不免", "p": "bùmiǎn", "mEn": "adv. inevitably; unavoidably; cannot help (不免紧张/感慨)", "mVi": "khó tránh khỏi (phản ứng cảm xúc khách quan)" },
+    { "w": "不愧", "p": "bùkuì", "mEn": "adv. worthy of; truly deserve the name (不愧为/是…)", "mVi": "xứng danh là, không hổ danh là" },
+    { "w": "不妨", "p": "bùfáng", "mEn": "adv. might as well; there is no harm in (gentle suggestion)", "mVi": "chẳng hại gì nếu, cứ thử… xem" },
+    { "w": "大致", "p": "dàzhì", "mEn": "adv. roughly; approximately; probably (= 大概)", "mVi": "đại khái, khoảng chừng" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cặp Phó từ kinh điển hay bẫy nhất HSK 6: 未免 (chê trách không phù hợp) vs 不免 (phản ứng tất yếu) · 不愧(为/是) · 不妨",
+      "structure": "未免 + 太/不太/有点儿 + Adj (chê trách nhẹ) vs 不免 + V/cảm xúc (khó tránh khỏi một cách tự nhiên) | 不愧 + 为/是 + danh hiệu cao quý | 不妨 + V (đề nghị uyển chuyển)",
+      "useVi": "Phân biệt chuẩn cặp '未免 ↔ 不免': ① '未免' bày tỏ thái độ KHÔNG đồng tình, cho là quá mức/thiếu thích hợp (hay đi với 太/不太: 你这么做未免太过分了 / 直接去找他未免不太礼貌吧); ② '不免' mô tả tâm lý/kết quả khách quan tất yếu xảy ra (故地重游，大家不免感慨万千 / 一进入考场就不免紧张起来). '不愧' luôn đi với '为/是' khen xứng danh; '不妨' đưa lời khuyên nhẹ nhàng.",
+      "timeLabel": "06:42",
+      "examples": [
+        {
+          "zh": "你这么做未免太过分了。| 直接去找他未免不太礼貌吧？| 故地重游，大家不免感慨万千。| 一进入考场，学生们就不免紧张起来。",
+          "p": "Wèimiǎn tài guòfèn le | wèimiǎn bù tài lǐmào | bùmiǎn gǎnkǎi wànqiān | bùmiǎn jǐnzhāng qǐlái.",
+          "en": "Rather too excessive / impolite (未免) vs inevitably moved / nervous (不免).",
+          "vi": "Làm vậy hơi quá đáng / thiếu lịch sự (未免) vs khó tránh khỏi xúc động / hồi hộp (不免)."
+        },
+        {
+          "zh": "他不愧是一位民族英雄。| 花木兰不愧为女中豪杰。| 在决定以前，你不妨征求一下父母的意见。",
+          "p": "Tā bùkuì shì yī wèi mínzú yīngxióng. | Huā Mùlán bùkuì wéi nǚzhōng háojié. | Nǐ bùfáng zhēngqiú yīxià fùmǔ de yìjiàn.",
+          "en": "Truly worthy of being a national hero / heroine; you might as well ask your parents' advice.",
+          "vi": "Xứng danh anh hùng dân tộc / nữ hào kiệt | Bạn cứ thử hỏi ý kiến bố mẹ xem."
+        }
+      ]
+    },
+    {
+      "t": "7 Phó từ ngữ khí biểu thái độ HSK 6: 无非 · 索性 · 偏偏 (2 nghĩa) · 姑且 · 大不了 · 终究 · 大致",
+      "structure": "无非(是…罢了) · 索性(dứt khoát) · 偏偏(cố tình ngược lại / oái oăm trái ý) · 姑且(tạm thời) · 大不了(cùng lắm thì…) · 终究(rốt cuộc vẫn / bản chất vẫn là) · 大致(đại khái)",
+      "useVi": "Lưu ý 2 nghĩa của '偏偏': ① cố ý làm ngược lại (家里人都反对，可他偏偏不听); ② sự việc xảy ra oái oăm trái mong đợi (刚要出门，偏偏下起大雨来). '索性' thường đi sau 既然/反正 để chốt quyết định dứt khoát; '大不了' tỏ thái độ chấp nhận kịch bản xấu nhất một cách thản nhiên ('大不了明年再考一次').",
+      "timeLabel": "04:36",
+      "examples": [
+        {
+          "zh": "我无非是想给他提个醒罢了。| 既然天气不好，我们索性就在这里住一晚吧。| 我们刚要出门，偏偏下起大雨来。",
+          "p": "Wúfēi shì xiǎng gěi tā tí gè xǐng bàle | suǒxìng jiù zài zhèlǐ zhù yī wǎn ba | piānpiān xiàqǐ dàyǔ lái.",
+          "en": "Merely wanted to remind him; might as well stay the night; of all times it poured right as we left.",
+          "vi": "Chẳng qua chỉ muốn nhắc anh ấy thôi | Thôi thì dứt khoát ở lại đây một đêm | Vừa định ra cửa thì oái oăm trời lại đổ mưa to."
+        },
+        {
+          "zh": "我有一辆自行车，你姑且先骑着吧！| 这次考不上没关系，大不了明年再考一次。| 他们谈了三年恋爱，终究还是分手了。| 大致十点多了，我们该走了。",
+          "p": "Nǐ gūqiě xiān qízhe ba | dàbuliǎo míngnián zài kǎo yīcì | zhōngjiū háishì fēnshǒu le | dàzhì shí diǎn duō le.",
+          "en": "Ride my bike for now; at worst retake next year; eventually broke up; roughly past ten.",
+          "vi": "Bạn cứ tạm đi xe đạp của tôi trước | Cùng lắm năm sau thi lại | Rốt cuộc vẫn chia tay | Khoảng hơn 10 giờ rồi."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Cặp dễ bẫy nhất đề HSK 6: 未免 (chê trách chủ quan, hay kèm 太/不太) ↔ 不免 (phản ứng tự nhiên khó tránh, hay kèm 紧张/感慨/担心)."
+  ]
+}

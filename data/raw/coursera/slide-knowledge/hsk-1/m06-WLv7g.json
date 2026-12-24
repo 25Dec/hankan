@@ -1,0 +1,69 @@
+{
+  "courseSlug": "hsk-1",
+  "hskLevel": "HSK 1",
+  "moduleIndex": 6,
+  "moduleTitle": "Traffic and directions",
+  "itemId": "WLv7g",
+  "lessonTitle": "Lesson 3 他们是坐飞机来的 Tā men shì zuò fēijī lái de They came by air",
+  "itemUrl": "https://www.coursera.org/learn/hsk-1/lecture/WLv7g/lecture",
+  "durationSec": 510,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "这儿", "p": "zhèr", "mEn": "here", "mVi": "ở đây" },
+    { "w": "飞机", "p": "fēijī", "mEn": "plane, airplane", "mVi": "máy bay" },
+    { "w": "很少", "p": "hěn shǎo", "mEn": "very few/little, rarely", "mVi": "rất ít, hiếm khi" },
+    { "w": "烤鸭", "p": "kǎoyā", "mEn": "roast duck", "mVi": "vịt quay" },
+    { "w": "没", "p": "méi", "mEn": "no; not; never", "mVi": "chưa, không (phủ định quá khứ)" },
+    { "w": "饭店", "p": "fàndiàn", "mEn": "restaurant, hotel", "mVi": "nhà hàng, quán ăn, khách sạn" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc nhấn mạnh quá khứ「是……的」: Subj. + 是 + Thông tin nhấn mạnh + Verb + 的",
+      "structure": "Subj. + 是 (shì) + information to be emphasized (thời gian / cách thức / địa điểm) + Verb + 的 (de)",
+      "useVi": "Dùng cho sự việc ĐÃ xảy ra nhằm nhấn mạnh thời gian (上星期), phương thức (坐出租车 / 坐飞机) hoặc địa điểm (在北京大学). Nếu có tân ngữ danh từ,「的」có thể đặt trước tân ngữ (学的中文).",
+      "examples": [
+        { "zh": "你是什么时候来的？— 我是上星期来的。", "p": "Nǐ shì shénme shíhou lái de? — Wǒ shì shàng xīngqī lái de.", "en": "When did you come? — I came last week.", "vi": "Bạn đến khi nào vậy? — Tôi đến tuần trước." },
+        { "zh": "你是怎么来的？— 我是坐出租车来的。", "p": "Nǐ shì zěnme lái de? — Wǒ shì zuò chūzū chē lái de.", "en": "How did you come? — I came by taxi.", "vi": "Bạn đến bằng gì vậy? — Tôi đi taxi tới." },
+        { "zh": "你是在哪儿学的中文？— 我是在北京大学学的中文。", "p": "Nǐ shì zài nǎr xué de zhōngwén? — Wǒ shì zài Běijīng dàxué xué de zhōngwén.", "en": "Where did you study Chinese? — I studied Chinese at Peking University.", "vi": "Bạn học tiếng Trung ở đâu vậy? — Tôi học ở Đại học Bắc Kinh." }
+      ],
+      "timeLabel": "07:00"
+    },
+    {
+      "t": "Phủ định hành động quá khứ với「没」(méi) — bỏ「了」",
+      "structure": "Subj. + 没 (méi) + Verb (KHÔNG thêm 了)",
+      "useVi": "Phủ định hành động đã xảy ra trong quá khứ dùng「没」(没去), tuyệt đối không dùng「了」trong câu phủ định với「没」.",
+      "examples": [
+        { "zh": "你们昨天去吃北京烤鸭了吗？— 没去。我们明天去饭店吃烤鸭。", "p": "Nǐmen zuótiān qù chī Běijīng kǎoyā le ma? — Méi qù. Wǒmen míngtiān qù fàndiàn chī kǎoyā.", "en": "Did you go eat Beijing roast duck yesterday? — No. We'll go tomorrow.", "vi": "Hôm qua các bạn có đi ăn vịt quay Bắc Kinh không? — Chưa đi. Ngày mai bọn mình mới đi." }
+      ],
+      "timeLabel": "05:55"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue Part 1",
+      "timeLabel": "05:07",
+      "lines": [
+        { "speaker": "A", "zh": "我爸爸、妈妈来北京了。", "p": "Wǒ bàba, māma lái Běijīng le.", "en": "My dad and mom came to Beijing.", "vi": "Bố mẹ mình sang Bắc Kinh rồi." },
+        { "speaker": "B", "zh": "他们都好吗？", "p": "Tāmen dōu hǎo ma?", "en": "Are they both well?", "vi": "Hai bác đều khỏe chứ?" },
+        { "speaker": "A", "zh": "都好。他们在这儿很高兴。", "p": "Dōu hǎo. Tāmen zài zhèr hěn gāoxìng.", "en": "Both are well. They are very happy here.", "vi": "Đều khỏe. Bố mẹ mình ở đây rất vui." },
+        { "speaker": "B", "zh": "他们是哪天来的？", "p": "Tāmen shì nǎ tiān lái de?", "en": "Which day did they arrive?", "vi": "Hai bác đến hôm nào vậy?" },
+        { "speaker": "A", "zh": "上星期三。", "p": "Shàng xīngqī sān.", "en": "Last Wednesday.", "vi": "Thứ Tư tuần trước." },
+        { "speaker": "B", "zh": "他们是怎么来的？", "p": "Tāmen shì zěnme lái de?", "en": "How did they come?", "vi": "Hai bác đến bằng gì vậy?" },
+        { "speaker": "A", "zh": "坐飞机来的。", "p": "Zuò fēijī lái de.", "en": "By plane.", "vi": "Đi máy bay sang." }
+      ]
+    },
+    {
+      "title": "Dialogue Part 2",
+      "timeLabel": "05:55",
+      "lines": [
+        { "speaker": "B", "zh": "他们喜欢北京的天气吗？", "p": "Tāmen xǐhuan Běijīng de tiānqì ma?", "en": "Do they like Beijing's weather?", "vi": "Hai bác có thích thời tiết Bắc Kinh không?" },
+        { "speaker": "A", "zh": "喜欢。北京很少下雨，他们很高兴。", "p": "Xǐhuan. Běijīng hěn shǎo xiàyǔ, tāmen hěn gāoxìng.", "en": "Yes. It rarely rains in Beijing, so they are very happy.", "vi": "Thích chứ. Bắc Kinh rất ít mưa nên bố mẹ rất vui." },
+        { "speaker": "B", "zh": "你们昨天去吃北京烤鸭了吗？", "p": "Nǐmen zuótiān qù chī Běijīng kǎoyā le ma?", "en": "Did you go eat Beijing roast duck yesterday?", "vi": "Hôm qua các bạn có đi ăn vịt quay Bắc Kinh không?" },
+        { "speaker": "A", "zh": "没去。我们明天去饭店吃烤鸭。", "p": "Méi qù. Wǒmen míngtiān qù fàndiàn chī kǎoyā.", "en": "No. We'll go to a restaurant to eat roast duck tomorrow.", "vi": "Chưa đi. Ngày mai bọn mình mới ra nhà hàng ăn vịt quay." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Comprehension Questions (03:31): Bố mẹ Kaili đến thứ Tư tuần trước bằng máy bay, thích thời tiết Bắc Kinh vì ít mưa, chưa ăn vịt quay mà ngày mai sẽ đi nhà hàng ăn."
+  ]
+}

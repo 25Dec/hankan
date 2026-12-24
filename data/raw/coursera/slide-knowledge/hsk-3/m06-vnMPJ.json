@@ -1,0 +1,58 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 6,
+  "moduleTitle": "Week 6 Commonly used sentence structures learning",
+  "itemId": "vnMPJ",
+  "lessonTitle": "第三课 把手机借给我? (Lesson 3 Could you lend me your cellphone?)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/vnMPJ/ba-shou-ji-jie-gei-wo-ba-shouji-jie-gei-wo",
+  "durationSec": 679,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "奇怪", "p": "qíguài", "mEn": "weird; strange", "mVi": "kỳ lạ, kỳ quái" },
+    { "w": "清楚", "p": "qīngchu", "mEn": "clear; to understand clearly", "mVi": "rõ ràng (adj.); hiểu rõ (v.)" },
+    { "w": "词典", "p": "cídiǎn", "mEn": "dictionary", "mVi": "từ điển" },
+    { "w": "借", "p": "jiè", "mEn": "to borrow; to lend (借给)", "mVi": "mượn; cho mượn (借给)" },
+    { "w": "马上", "p": "mǎshàng", "mEn": "immediately; at once; right away", "mVi": "lập tức, sắp sửa, ngay bây giờ" },
+    { "w": "还", "p": "huán", "mEn": "to return; to give back (还给)", "mVi": "trả lại (chú ý đọc huán, khác với hái = vẫn/còn)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Đại từ phiếm chỉ toàn bộ「什么 + (N.) + 都……」(cái gì cũng...)",
+      "structure": "(Subj.) + 什么 + (N.) + 都 (dōu) + V./Adj.",
+      "useVi": "Dùng đại từ nghi vấn「什么」kết hợp「都」để biểu thị bao quát toàn bộ trong phạm vi nêu ra (\"cái gì cũng / mọi thứ đều...\").",
+      "examples": [
+        { "zh": "用手机词典什么都能查到。", "p": "Yòng shǒujī cídiǎn shénme dōu néng chá dào.", "en": "You can look up anything on a cellphone dictionary.", "vi": "Dùng từ điển trên điện thoại thì từ gì cũng có thể tra được." },
+        { "zh": "我吃什么都可以，你决定吧。", "p": "Wǒ chī shénme dōu kěyǐ, nǐ juédìng ba.", "en": "I can eat anything, you decide.", "vi": "Tôi ăn gì cũng được, bạn quyết định đi." }
+      ],
+      "timeLabel": "07:16"
+    },
+    {
+      "t": "Phó từ chỉ sự việc sắp xảy ra ngay lập tức「马上」(mǎshàng — ngay lập tức / sắp sửa)",
+      "structure": "Subj. + 马上 (mǎshàng) + (要) + V. + (了)",
+      "useVi": "Biểu thị hành động hoặc sự việc sẽ xảy ra trong thời gian cực ngắn (\"ngay lập tức / sắp...\"). Thường đi kèm「了」hoặc「要……了」.",
+      "examples": [
+        { "zh": "我的手机马上没电了。", "p": "Wǒ de shǒujī mǎshàng méi diàn le.", "en": "My cellphone will be out of battery soon.", "vi": "Điện thoại của tôi sắp hết pin rồi." },
+        { "zh": "快坐好，电影马上开始了。", "p": "Kuài zuò hǎo, diànyǐng mǎshàng kāishǐ le.", "en": "Sit down quickly, the movie is about to start.", "vi": "Mau ngồi ngay ngắn đi, phim sắp bắt đầu rồi." }
+      ],
+      "timeLabel": "08:03"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Mượn điện thoại tra từ điển",
+      "timeLabel": "05:07",
+      "lines": [
+        { "speaker": "A", "zh": "这个句子真奇怪，你知道是什么意思吗？", "p": "Zhège jùzi zhēn qíguài, nǐ zhīdào shì shénme yìsi ma?", "en": "This sentence is really strange; do you know what it means?", "vi": "Câu này thật kỳ lạ, bạn có biết nghĩa là gì không?" },
+        { "speaker": "B", "zh": "我也不清楚，你查查手机词典吧，什么词都能查到。", "p": "Wǒ yě bù qīngchu, nǐ chácha shǒujī cídiǎn ba, shénme cí dōu néng chá dào.", "en": "I'm not clear either; look it up in a phone dictionary—you can find any word.", "vi": "Mình cũng không rõ, bạn tra thử từ điển điện thoại xem, từ nào cũng tra được." },
+        { "speaker": "A", "zh": "我的手机里没有词典，能把你的手机借给我吗？", "p": "Wǒ de shǒujī lǐ méiyǒu cídiǎn, néng bǎ nǐ de shǒujī jiè gěi wǒ ma?", "en": "My phone doesn't have a dictionary; could you lend me yours?", "vi": "Điện thoại mình không có từ điển, bạn cho mình mượn điện thoại được không?" },
+        { "speaker": "B", "zh": "可以，但是我的手机马上没电了，你要快点儿！", "p": "Kěyǐ, dànshì wǒ de shǒujī mǎshàng méi diàn le, nǐ yào kuài diǎnr!", "en": "Sure, but my phone is about to run out of battery, so hurry up!", "vi": "Được chứ, nhưng điện thoại mình sắp hết pin rồi, bạn nhanh lên nhé!" },
+        { "speaker": "A", "zh": "没问题，我一查完就马上还给你。", "p": "Méi wèntí, wǒ yì chá wán jiù mǎshàng huán gěi nǐ.", "en": "No problem, I'll return it to you as soon as I finish looking it up.", "vi": "Không vấn đề gì, mình tra xong là trả lại bạn ngay lập tức." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「清楚」(v. hiểu rõ: 这个句子的意思我不清楚 vs adj. rõ ràng: 他说得很清楚 / 你说话声音太小，我听不清楚); cặp động từ「借 (jiè) — 还 (huán)」trong câu chữ 把: 能把你的手机借给我吗？/ 我一查完就马上还给你.",
+    "Exercise (09:39): 1. 你知道这句话的意思吗？→ c. 我不清楚 | 2. 能把你的手机借给我吗？→ b. 没问题 | 3. 词典里能查到这个词吗？→ a. 我查查。"
+  ]
+}

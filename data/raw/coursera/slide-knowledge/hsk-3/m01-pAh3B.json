@@ -1,0 +1,75 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 1,
+  "moduleTitle": "Week 1 Hobbies and Interests",
+  "itemId": "pAh3B",
+  "lessonTitle": "第一课 最大的爱好 (Lesson 1 Favorite hobby)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/pAh3B/zui-da-de-ai-hao-zui-da-de-aihao",
+  "durationSec": 670,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "一边", "p": "yìbiān", "mEn": "at the same time; simultaneously", "mVi": "vừa... vừa..." },
+    { "w": "作业", "p": "zuòyè", "mEn": "homework", "mVi": "bài tập về nhà" },
+    { "w": "音乐", "p": "yīnyuè", "mEn": "music", "mVi": "âm nhạc" },
+    { "w": "中文", "p": "zhōngwén", "mEn": "Chinese (language)", "mVi": "tiếng Trung" },
+    { "w": "认真", "p": "rènzhēn", "mEn": "conscientious; serious", "mVi": "nghiêm túc, chăm chỉ" },
+    { "w": "啊", "p": "a", "mEn": "modal particle (admiration / exclamation)", "mVi": "à, quá, thế (trợ từ cảm thán)" },
+    { "w": "当然", "p": "dāngrán", "mEn": "of course; doubtless", "mVi": "đương nhiên, dĩ nhiên" },
+    { "w": "记得", "p": "jìde", "mEn": "to remember", "mVi": "nhớ" },
+    { "w": "以前", "p": "yǐqián", "mEn": "in the past; before", "mVi": "trước đây, trước khi" },
+    { "w": "爱好", "p": "àihào", "mEn": "hobby; be keen on", "mVi": "sở thích (lưu ý: 好 đọc thanh 4 hào)" },
+    { "w": "游戏", "p": "yóuxì", "mEn": "game", "mVi": "trò chơi, game" },
+    { "w": "跟", "p": "gēn", "mEn": "with", "mVi": "cùng với, so với" },
+    { "w": "一样", "p": "yíyàng", "mEn": "same", "mVi": "giống nhau" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Hành động diễn ra song song:「(一)边 + V1，(一)边 + V2」",
+      "structure": "Subj. + (一)边 + V1/VP1 + (一)边 + V2/VP2",
+      "useVi": "Biểu thị cùng một chủ ngữ làm đồng thời 2 hành động; chữ「一」có thể lược bỏ (边走边说). Hành động nền thường đứng trước, hành động chính đứng sau.",
+      "examples": [
+        { "zh": "我们(一)边走(一)边说吧。", "p": "Wǒmen (yì)biān zǒu (yì)biān shuō ba.", "en": "Let's talk about this while walking.", "vi": "Chúng ta vừa đi vừa nói chuyện nhé." },
+        { "zh": "他(一)边吃饭(一)边听音乐。", "p": "Tā (yì)biān chīfàn (yì)biān tīng yīnyuè.", "en": "He is listening to music while eating.", "vi": "Anh ấy vừa ăn cơm vừa nghe nhạc." }
+      ],
+      "timeLabel": "06:12"
+    },
+    {
+      "t": "Danh từ thời gian「以前」(yǐqián — trước đây / trước mốc thời gian)",
+      "structure": "以前 + Clause (trước đây) | [Mốc thời gian / Động từ] + 以前 (trước khi...)",
+      "useVi": "Đứng độc lập đầu câu mang nghĩa \"trước đây\" (đối lập với 现在); đặt SAU một mốc thời gian hoặc hành động mang nghĩa \"trước lúc...\".",
+      "examples": [
+        { "zh": "以前他喜欢打游戏，现在他喜欢学习。", "p": "Yǐqián tā xǐhuan dǎ yóuxì, xiànzài tā xǐhuan xuéxí.", "en": "He used to love playing computer games; now he loves to study.", "vi": "Trước đây anh ấy thích chơi game, bây giờ anh ấy thích học." },
+        { "zh": "明天下午三点以前你有时间吗？", "p": "Míngtiān xiàwǔ sān diǎn yǐqián nǐ yǒu shíjiān ma?", "en": "Do you have time tomorrow before 3pm?", "vi": "Trước 3 giờ chiều mai bạn có thời gian không?" }
+      ],
+      "timeLabel": "07:16"
+    },
+    {
+      "t": "So sánh ngang bằng:「A 跟 B (不) 一样」",
+      "structure": "A + 跟 (gēn) + B + (不)一样 (yíyàng)",
+      "useVi": "Diễn tả A giống (一样) hoặc không giống (不一样) với B về một đặc điểm hay sở thích nào đó.",
+      "examples": [
+        { "zh": "我的爱好跟你一样，我也喜欢打游戏。", "p": "Wǒ de àihào gēn nǐ yíyàng, wǒ yě xǐhuan dǎ yóuxì.", "en": "My hobby is the same as yours; I like playing computer games as well.", "vi": "Sở thích của tôi giống bạn, tôi cũng thích chơi game." },
+        { "zh": "她的爱好跟我不一样，她不喜欢打游戏。", "p": "Tā de àihào gēn wǒ bù yíyàng, tā bù xǐhuan dǎ yóuxì.", "en": "Her hobby is not the same as mine; she does not like playing computer games.", "vi": "Sở thích của cô ấy không giống tôi, cô ấy không thích chơi game." }
+      ],
+      "timeLabel": "08:03"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Sở thích lớn nhất",
+      "timeLabel": "04:04",
+      "lines": [
+        { "speaker": "A", "zh": "你在一边做作业一边听音乐吗？", "p": "Nǐ zài yìbiān zuò zuòyè yìbiān tīng yīnyuè ma?", "en": "Are you listening to music while doing homework?", "vi": "Bạn đang vừa làm bài tập vừa nghe nhạc à?" },
+        { "speaker": "B", "zh": "不是，我在听中文课的MP3。", "p": "Bú shì, wǒ zài tīng zhōngwén kè de MP3.", "en": "No, I'm listening to the Chinese class MP3.", "vi": "Không phải, mình đang nghe file MP3 bài học tiếng Trung." },
+        { "speaker": "A", "zh": "你真是一个认真的好学生啊！", "p": "Nǐ zhēn shì yí gè rènzhēn de hǎo xuésheng a!", "en": "You really are a hardworking good student!", "vi": "Bạn đúng là một học sinh chăm chỉ ngoan ngoãn quá!" },
+        { "speaker": "B", "zh": "当然！我记得你很喜欢听音乐。", "p": "Dāngrán! Wǒ jìde nǐ hěn xǐhuan tīng yīnyuè.", "en": "Of course! I remember you really like listening to music.", "vi": "Đương nhiên rồi! Mình nhớ bạn rất thích nghe nhạc." },
+        { "speaker": "A", "zh": "那是以前。我现在最大的爱好是打游戏……不是！我最大的爱好跟你一样，也是听中文课的MP3。", "p": "Nà shì yǐqián. Wǒ xiànzài zuì dà de àihào shì dǎ yóuxì... Bú shì! Wǒ zuì dà de àihào gēn nǐ yíyàng, yě shì tīng zhōngwén kè de MP3.", "en": "That was before. My biggest hobby now is playing games... No! My biggest hobby is the same as yours—listening to Chinese class MP3s too.", "vi": "Đó là trước đây thôi. Sở thích lớn nhất của mình bây giờ là chơi game... Không phải! Sở thích lớn nhất của mình giống bạn, cũng là nghe MP3 tiếng Trung." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Phân biệt phát âm「好」: hǎo (thanh 3 = tốt) vs àihào 爱好 (thanh 4 = sở thích); mở rộng ngôn ngữ: 中文 (tiếng Trung), 英文 (tiếng Anh), 法文 (tiếng Pháp).",
+    "Exercise 1 (09:56): 1. 你喜欢吃妈妈做的饭吗？→ b. 当然 | 2. 你最大的爱好是什么？→ a. 听音乐 | 3. 你们的作业跟我们的作业一样吗？→ c. 不一样。"
+  ]
+}

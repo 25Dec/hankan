@@ -1,0 +1,130 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 4,
+  "moduleTitle": "第四周 健康与娱乐 (WEEK 4 HEALTH AND ENTERTAINMENT)",
+  "itemId": "Gk3ML",
+  "lessonTitle": "第4课 演员的表演 (Lesson 4 The performances of actors/actresses)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/Gk3ML/yan-yuan-de-biao-yan-yanyuan-de-biaoyan",
+  "durationSec": 592,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "动作", "p": "dòngzuò", "mEn": "n. movement; action", "mVi": "động tác" },
+    { "w": "演员", "p": "yǎnyuán", "mEn": "n. actor; actress", "mVi": "diễn viên" },
+    { "w": "演出", "p": "yǎnchū", "mEn": "v./n. to perform; performance", "mVi": "biểu diễn, diễn xuất" },
+    { "w": "拉", "p": "lā", "mEn": "v. to pull", "mVi": "kéo" },
+    { "w": "进行", "p": "jìnxíng", "mEn": "v. to proceed; carry out", "mVi": "tiến hành" },
+    { "w": "对话", "p": "duìhuà", "mEn": "v./n. to have a dialogue", "mVi": "đối thoại, hội thoại" },
+    { "w": "数字", "p": "shùzì", "mEn": "n. figure; number", "mVi": "con số, chữ số" },
+    { "w": "目的", "p": "mùdì", "mEn": "n. goal; purpose", "mVi": "mục đích" },
+    { "w": "准确", "p": "zhǔnquè", "mEn": "adj. exact; accurate", "mVi": "chính xác" },
+    { "w": "调查", "p": "diàochá", "mEn": "v./n. to investigate; survey", "mVi": "điều tra, khảo sát" },
+    { "w": "错误", "p": "cuòwù", "mEn": "n./adj. mistake; error; wrong", "mVi": "sai lầm, lỗi" },
+    { "w": "合格", "p": "hégé", "mEn": "adj. qualified", "mVi": "đạt chuẩn, hợp lệ" },
+    { "w": "负责", "p": "fùzé", "mEn": "v. be responsible for; be in charge of", "mVi": "chịu trách nhiệm, phụ trách" },
+    { "w": "比如", "p": "bǐrú", "mEn": "v. for example; such as", "mVi": "ví dụ như" },
+    { "w": "牙膏", "p": "yágāo", "mEn": "n. toothpaste", "mVi": "kem đánh răng" },
+    { "w": "毛巾", "p": "máojīn", "mEn": "n. towel", "mVi": "khăn mặt" },
+    { "w": "皮肤", "p": "pífū", "mEn": "n. skin", "mVi": "làn da" },
+    { "w": "方式", "p": "fāngshì", "mEn": "n. way; pattern", "mVi": "phương thức, cách thức" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "进行 (tiến hành — động từ trang trọng)",
+      "structure": "进行 + Động từ hai âm tiết (进行交流, 进行对话, 进行调查)",
+      "useVi": "Động từ hình thức đứng trước động từ song âm tiết chỉ hoạt động nghiêm túc, trang trọng hoặc kéo dài.",
+      "timeLabel": "01:23",
+      "examples": [
+        {
+          "zh": "好的演员会用感情和观众进行交流。",
+          "p": "Hǎo de yǎnyuán huì yòng gǎnqíng hé guānzhòng jìnxíng jiāoliú.",
+          "en": "Good actors and actresses communicate with the audience via emotions.",
+          "vi": "Diễn viên giỏi sẽ dùng tình cảm để giao lưu với khán giả."
+        }
+      ]
+    },
+    {
+      "t": "负责 — 对……负责 / 由……负责 (chịu trách nhiệm)",
+      "structure": "S + 对 + Đối tượng + 负责 | Sự việc + 由 + Người + 负责",
+      "useVi": "对……负责 nhấn mạnh trách nhiệm đối với ai/cái gì; 由……负责 chỉ người trực tiếp đảm nhận phụ trách công việc.",
+      "timeLabel": "04:04",
+      "examples": [
+        {
+          "zh": "我们的新闻报道要对读者负责。",
+          "p": "Wǒmen de xīnwén bàodào yào duì dúzhě fùzé.",
+          "en": "Our news reports should be responsible to the readers.",
+          "vi": "Bản tin của chúng ta phải chịu trách nhiệm với độc giả."
+        },
+        {
+          "zh": "这件事情由我负责。",
+          "p": "Zhè jiàn shìqing yóu wǒ fùzé.",
+          "en": "I am in charge of this matter.",
+          "vi": "Việc này do tôi phụ trách."
+        }
+      ]
+    },
+    {
+      "t": "比如 / 例如……等等 / 什么的 (ví dụ như… vân vân)",
+      "structure": "Tổng thể，比如 / 例如 + A、B、C + 等等 / 什么的",
+      "useVi": "Cấu trúc đưa ví dụ minh họa; 等等 trang trọng hơn, 什么的 mang sắc thái khẩu ngữ tự nhiên.",
+      "timeLabel": "07:32",
+      "examples": [
+        {
+          "zh": "我喜欢运动，比如骑自行车、打篮球、跑步等等。",
+          "p": "Wǒ xǐhuan yùndòng, bǐrú qí zìxíngchē, dǎ lánqiú, pǎobù děngděng.",
+          "en": "I like sports, such as cycling, playing basketball, running, and so on.",
+          "vi": "Tôi thích thể thao, ví dụ như đạp xe, chơi bóng rổ, chạy bộ vân vân."
+        },
+        {
+          "zh": "我喜欢运动，比如骑自行车、打篮球、跑步什么的。",
+          "p": "Wǒ xǐhuan yùndòng, bǐrú qí zìxíngchē, dǎ lánqiú, pǎobù shénme de.",
+          "en": "I like sports, like cycling, playing basketball, running, and stuff.",
+          "vi": "Tôi thích vận động, kiểu như đạp xe, bóng rổ, chạy bộ các thứ."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41002-71)",
+      "timeLabel": "02:12",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "只有动作没有感情的表演是没有生命力的，一个好的演员，想在演出中要拉近和观众的距离，就要学会用感情和观众进行对话与交流。",
+          "p": "Zhǐyǒu dòngzuò méiyǒu gǎnqíng de biǎoyǎn shì méiyǒu shēngmìnglì de, yí ge hǎo de yǎnyuán, xiǎng zài yǎnchū zhōng yào lājìn hé guānzhòng de jùlí, jiù yào xuéhuì yòng gǎnqíng hé guānzhòng jìnxíng duìhuà yǔ jiāoliú.",
+          "vi": "Màn biểu diễn chỉ có động tác mà không có tình cảm thì không có sức sống; một diễn viên giỏi muốn kéo gần khoảng cách với khán giả khi diễn xuất thì phải học cách dùng tình cảm để đối thoại và giao lưu với khán giả."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41005-78)",
+      "timeLabel": "04:35",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "新闻报道中使用数字的目的是，通过它们来说明问题。所以这些数字必须是准确的、经过调查的，不能出现错误。只有做到了这几点，才是一篇合格的新闻报道，才是对读者负责。",
+          "p": "Xīnwén bàodào zhōng shǐyòng shùzì de mùdì shì, tōngguò tāmen lái shuōmíng wèntí. Suǒyǐ zhèxiē shùzì bìxū shì zhǔnquè de, jīngguò diàochá de, bù néng chūxiàn cuòwù. Zhǐyǒu zuòdàole zhè jǐ diǎn, cái shì yì piān hégé de xīnwén bàodào, cái shì duì dúzhě fùzé.",
+          "vi": "Mục đích dùng con số trong bản tin là để làm rõ vấn đề. Vì vậy các con số này bắt buộc phải chính xác, qua điều tra và không được sai sót. Chỉ khi đạt những điểm này mới là một bài báo đạt chuẩn và có trách nhiệm với độc giả."
+        }
+      ]
+    },
+    {
+      "title": "听力短文 (Listening)",
+      "timeLabel": "07:48",
+      "lines": [
+        {
+          "speaker": "听力",
+          "zh": "这个节目我一直在看，它介绍了很多生活中的小知识，比如怎样选择牙膏，擦脸应该用什么毛巾，怎样远离皮肤病，什么是更健康的生活方式等等。很多以前我没有注意到的，现在通过它了解了不少。",
+          "p": "Zhège jiémù wǒ yìzhí zài kàn, tā jièshàole hěn duō shēnghuó zhōng de xiǎo zhīshi, bǐrú zěnyàng xuǎnzé yágāo, cā liǎn yīnggāi yòng shénme máojīn, zěnyàng yuǎnlí pífūbìng, shénme shì gèng jiànkāng de shēnghuó fāngshì děngděng. Hěn duō yǐqián wǒ méiyǒu zhùyìdào de, xiànzài tōngguò tā liǎojiěle bùshǎo.",
+          "vi": "Chương trình này tôi vẫn luôn theo dõi, nó giới thiệu rất nhiều mẹo vặt đời sống như cách chọn kem đánh răng, lau mặt nên dùng khăn nào, cách phòng bệnh ngoài da, lối sống lành mạnh hơn là gì… Nhiều điều trước đây tôi không để ý nay nhờ nó đã biết thêm không ít."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (03:32): 表演要具有生命力，应该重视什么？→ B. 感情 (Tình cảm).",
+    "Câu hỏi Đọc hiểu 2 (05:24): 新闻报道中的数字：→ D. 不能出错 (Không được sai sót).",
+    "Câu hỏi Nghe hiểu (08:35): ① 说话人在介绍什么？→ D. 一个电视节目; ② 说话人了解了哪方面的知识？→ B. 生活."
+  ]
+}

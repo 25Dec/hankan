@@ -1,0 +1,73 @@
+{
+  "courseSlug": "hsk-2",
+  "hskLevel": "HSK 2",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Invitation and Reply",
+  "itemId": "0rYNz",
+  "lessonTitle": "Lesson 16 考完试我们一起去旅游吧 Kǎo Wán Shì Wǒmen Yìqǐ Qù Lǚyóu Bɑ",
+  "itemUrl": "https://www.coursera.org/learn/hsk-2/lecture/0rYNz/di-16ke",
+  "durationSec": 530,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "票", "p": "piào", "mEn": "ticket", "mVi": "vé (xem phim, tàu, máy bay)" },
+    { "w": "张", "p": "zhāng", "mEn": "measure word for sheets/tickets", "mVi": "tờ, tấm (lượng từ cho vé, giấy, bàn)" },
+    { "w": "长", "p": "cháng", "mEn": "long", "mVi": "dài" },
+    { "w": "电影院", "p": "diànyǐngyuàn", "mEn": "movie theatre; cinema", "mVi": "rạp chiếu phim" },
+    { "w": "旅游", "p": "lǚyóu", "mEn": "to travel", "mVi": "du lịch" },
+    { "w": "听说", "p": "tīngshuō", "mEn": "to hear of; to hear about", "mVi": "nghe nói" },
+    { "w": "介绍", "p": "jièshào", "mEn": "to introduce", "mVi": "giới thiệu" },
+    { "w": "去年", "p": "qùnián", "mEn": "last year", "mVi": "năm ngoái" },
+    { "w": "西安", "p": "Xī'ān", "mEn": "Xi'an (capital of Shaanxi)", "mVi": "Tây An (tên thành phố)" },
+    { "w": "天津", "p": "Tiānjīn", "mEn": "Tianjin (city)", "mVi": "Thiên Tân (tên thành phố)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phó từ「还₂」(hái — lại, vẫn còn muốn làm thêm lần nữa)",
+      "structure": "Subj. + 还 (hái) + (想) + Verb",
+      "useVi": "Biểu thị sự lặp lại hoặc mong muốn tiếp tục thực hiện lại một hành động trong tương lai (đã xem rồi vẫn muốn xem nữa, hôm nay đến mai lại đến).",
+      "examples": [
+        { "zh": "这个电影很好，我看过，还想看。", "p": "Zhège diànyǐng hěn hǎo, wǒ kànguo, hái xiǎng kàn.", "en": "This movie is great; I've seen it and still want to watch it again.", "vi": "Bộ phim này rất hay, tôi đã xem rồi nhưng vẫn muốn xem nữa." },
+        { "zh": "他今天来了，明天还来。", "p": "Tā jīntiān lái le, míngtiān hái lái.", "en": "He came today, and will come again tomorrow.", "vi": "Hôm nay anh ấy đến rồi, ngày mai lại đến nữa." }
+      ],
+      "timeLabel": "05:07"
+    },
+    {
+      "t": "So sánh mức độ chênh lệch lớn:「A 比 B + Tính từ + 多了」(duō le)",
+      "structure": "A + 比 (bǐ) + B + Adj. + 多了 (duō le)",
+      "useVi": "Thêm「多了」(nhiều lắm) vào sau tính từ trong câu chữ「比」để nhấn mạnh sự chênh lệch rất lớn giữa A và B.",
+      "examples": [
+        { "zh": "这件衣服比那件贵多了。", "p": "Zhè jiàn yīfu bǐ nà jiàn guì duō le.", "en": "This piece of clothing is much more expensive than that one.", "vi": "Chiếc áo này đắt hơn chiếc kia nhiều lắm." },
+        { "zh": "那儿比北京冷多了。", "p": "Nàr bǐ Běijīng lěng duō le.", "en": "It is much colder there than in Beijing.", "vi": "Ở đằng đó lạnh hơn Bắc Kinh nhiều lắm." },
+        { "zh": "天津比西安近多了。", "p": "Tiānjīn bǐ Xī'ān jìn duō le.", "en": "Tianjin is much closer than Xi'an.", "vi": "Thiên Tân gần hơn Tây An nhiều lắm." }
+      ],
+      "timeLabel": "05:24"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Text (一) — Rủ đi xem phim",
+      "timeLabel": "01:07",
+      "lines": [
+        { "speaker": "A", "zh": "我有两张电影票，要不要一起去看？", "p": "Wǒ yǒu liǎng zhāng diànyǐng piào, yàobuyào yìqǐ qù kàn?", "en": "I have two movie tickets; do you want to go watch together?", "vi": "Mình có hai vé xem phim, có muốn đi xem cùng không?" },
+        { "speaker": "B", "zh": "好啊，我很长时间没看电影了。", "p": "Hǎo a, wǒ hěn cháng shíjiān méi kàn diànyǐng le.", "en": "Sure! I haven't watched a movie in a long time.", "vi": "Được chứ, lâu lắm rồi mình chưa đi xem phim." },
+        { "speaker": "A", "zh": "电影是七点的，我六点五十在电影院等你吧。", "p": "Diànyǐng shì qī diǎn de, wǒ liù diǎn wǔshí zài diànyǐngyuàn děng nǐ ba.", "en": "The movie is at 7:00; I'll wait for you at the cinema at 6:50.", "vi": "Phim chiếu lúc 7 giờ, mình đợi cậu ở rạp lúc 6 giờ 50 nhé." },
+        { "speaker": "B", "zh": "好！", "p": "Hǎo!", "en": "Okay!", "vi": "Ừ!" }
+      ]
+    },
+    {
+      "title": "Text (二) — Lên kế hoạch du lịch sau kỳ thi",
+      "timeLabel": "01:40",
+      "lines": [
+        { "speaker": "A", "zh": "考完试我们一起去旅游吧！", "p": "Kǎo wán shì wǒmen yìqǐ qù lǚyóu ba!", "en": "Let's travel together after the exams!", "vi": "Thi xong tụi mình cùng đi du lịch nhé!" },
+        { "speaker": "B", "zh": "去哪儿好？", "p": "Qù nǎr hǎo?", "en": "Where is a good place to go?", "vi": "Đi đâu thì hay?" },
+        { "speaker": "A", "zh": "听朋友介绍说，西安不错。他去年去过，今年还想去。", "p": "Tīng péngyou jièshào shuō, Xī'ān bú cuò. Tā qùnián qùguo, jīnnián hái xiǎng qù.", "en": "A friend recommended Xi'an; he went last year and wants to go again this year.", "vi": "Nghe bạn giới thiệu bảo Tây An rất ổn. Năm ngoái bạn ấy đi rồi mà năm nay vẫn muốn đi tiếp." },
+        { "speaker": "B", "zh": "我时间不多，可以去天津吗？天津比西安近多了，还有很多好吃的。", "p": "Wǒ shíjiān bù duō, kěyǐ qù Tiānjīn ma? Tiānjīn bǐ Xī'ān jìn duō le, hái yǒu hěn duō hǎochī de.", "en": "I don't have much time—how about Tianjin? Tianjin is much closer than Xi'an and has lots of delicious food.", "vi": "Mình không có nhiều thời gian, đi Thiên Tân được không? Thiên Tân gần hơn Tây An nhiều, lại còn có rất nhiều món ngon." },
+        { "speaker": "A", "zh": "好，我们去天津！", "p": "Hǎo, wǒmen qù Tiānjīn!", "en": "Okay, let's go to Tianjin!", "vi": "Được, tụi mình đi Thiên Tân!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Chuỗi năm trên slide (03:47): 去年 (năm ngoái) — 今年 (năm nay) — 明年 (năm sau); các loại vé: 电影票 / 火车票 / 飞机票.",
+    "Exercise 1 — Điền từ (06:28): 1. 我有两张电影(票) | 2. 请(介绍)一下你的朋友 | 3. (去年)我去过那里，今年还想去 | 4. 这件衣服太(长)了，我不喜欢 | 5. 我最喜欢和爸爸妈妈一起去(旅游)。"
+  ]
+}

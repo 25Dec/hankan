@@ -1,0 +1,149 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 4,
+  "moduleTitle": "第四周 健康与娱乐 (WEEK 4 HEALTH AND ENTERTAINMENT)",
+  "itemId": "G4cdw",
+  "lessonTitle": "第三课 电影和电视节目 (Lesson 3 Films and teleplays)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/G4cdw/dian-ying-he-dian-shi-jie-mu-dianying-he-dianshi-jiemu",
+  "durationSec": 576,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "无", "p": "wú", "mEn": "v. not have; without", "mVi": "không có, vô-" },
+    { "w": "出现", "p": "chūxiàn", "mEn": "v. to appear", "mVi": "xuất hiện" },
+    { "w": "观众", "p": "guānzhòng", "mEn": "n. audience", "mVi": "khán giả" },
+    { "w": "当时", "p": "dāngshí", "mEn": "n. at that time", "mVi": "lúc bấy giờ, khi đó" },
+    { "w": "准时", "p": "zhǔnshí", "mEn": "adj. on time; punctual", "mVi": "đúng giờ" },
+    { "w": "收", "p": "shōu", "mEn": "v. to receive", "mVi": "nhận, thu" },
+    { "w": "自然", "p": "zìrán", "mEn": "n./adv. nature; naturally", "mVi": "tự nhiên" },
+    { "w": "亚洲", "p": "Yàzhōu", "mEn": "n. Asia", "mVi": "châu Á" },
+    { "w": "内", "p": "nèi", "mEn": "n. inside; within", "mVi": "bên trong, nội-" },
+    { "w": "著名", "p": "zhùmíng", "mEn": "adj. famous", "mVi": "nổi tiếng" },
+    { "w": "教授", "p": "jiàoshòu", "mEn": "n. professor", "mVi": "giáo sư" },
+    { "w": "假", "p": "jiǎ", "mEn": "adj. fake; false", "mVi": "giả" },
+    { "w": "开玩笑", "p": "kāi wánxiào", "mEn": "vp. to make fun of; joke", "mVi": "nói đùa, trêu đùa" },
+    { "w": "骗", "p": "piàn", "mEn": "v. to deceive; cheat", "mVi": "lừa gạt" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "无 (= 没有 — tiền tố/động từ phủ định)",
+      "structure": "无 + Danh từ (无声, 无声电影, 无聊)",
+      "useVi": "Từ ngữ Hán cổ mang nghĩa 'không có' (tương đương 没有), hay dùng ghép từ cố định hoặc trong văn viết.",
+      "timeLabel": "01:23",
+      "examples": [
+        {
+          "zh": "无声 = 没有声音；无声电影",
+          "p": "wúshēng = méiyǒu shēngyīn; wúshēng diànyǐng",
+          "en": "silent (no sound); silent film",
+          "vi": "không tiếng; phim câm"
+        }
+      ]
+    },
+    {
+      "t": "准时 (đúng giờ)",
+      "structure": "S + 准时 + V | S + 很准时",
+      "useVi": "Tính từ/phó từ chỉ việc đến hoặc làm việc đúng thời điểm quy định, không sớm không muộn.",
+      "timeLabel": "04:19",
+      "examples": [
+        {
+          "zh": "我每天都会准时收看这个节目。",
+          "p": "Wǒ měitiān dōu huì zhǔnshí shōukàn zhège jiémù.",
+          "en": "I watch this program on time every day.",
+          "vi": "Mỗi ngày tôi đều đón xem chương trình này đúng giờ."
+        },
+        {
+          "zh": "她上学从不迟到，总是很准时。",
+          "p": "Tā shàngxué cóng bù chídào, zǒngshì hěn zhǔnshí.",
+          "en": "She is never late for school; she is always on time.",
+          "vi": "Cô ấy đi học chưa từng trễ, lúc nào cũng rất đúng giờ."
+        }
+      ]
+    },
+    {
+      "t": "收看 (đón xem chương trình) & 真的假的？",
+      "structure": "收看 + 电视节目 | 真的假的？",
+      "useVi": "收看 chuyên dùng cho hành động xem chương trình truyền hình; 真的假的？ là câu khẩu ngữ bày tỏ sự ngạc nhiên/nghi ngờ ('Thật hay đùa đấy?').",
+      "timeLabel": "05:55",
+      "examples": [
+        {
+          "zh": "欢迎大家在星期六晚上，准时收看我们的《人与自然》节目。",
+          "p": "Huānyíng dàjiā zài xīngqīliù wǎnshang, zhǔnshí shōukàn wǒmen de 《Rén yǔ Zìrán》 jiémù.",
+          "en": "Welcome everyone to tune in on time on Saturday evening to our 'Man and Nature' program.",
+          "vi": "Chào mừng quý vị đón xem chương trình 'Con người và Tự nhiên' đúng giờ vào tối thứ Bảy."
+        },
+        {
+          "zh": "真的假的？你是在开玩笑骗我吧？",
+          "p": "Zhēnde jiǎde? Nǐ shì zài kāi wánxiào piàn wǒ ba?",
+          "en": "Really? Are you joking and fooling me?",
+          "vi": "Thật hay giả đấy? Cậu đang nói đùa lừa mình đúng không?"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41001-80)",
+      "timeLabel": "02:12",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "世界上第一部无声电影出现的时候，吸引了成千上万的观众。有个女观众看到电影中有一辆马车向自己跑过来，害怕得离开了座位，跑得远远的。现在我们都觉得挺好笑的，但是看电影在当时确实是个新鲜事儿。",
+          "p": "Shìjiè shang dì-yī bù wúshēng diànyǐng chūxiàn de shíhou, xīyǐnle chéngqiānshàngwàn de guānzhòng. Yǒu ge nǚ guānzhòng kàndào diànyǐng zhōng yǒu yí liàng mǎchē xiàng zìjǐ pǎo guòlái, hàipà de líkāile zuòwèi, pǎo de yuǎnyuǎn de. Xiànzài wǒmen dōu juéde tǐng hǎoxiào de, dànshì kàn diànyǐng zài dāngshí quèshí shì ge xīnxiān shìr.",
+          "vi": "Khi bộ phim câm đầu tiên trên thế giới ra đời đã thu hút hàng vạn khán giả. Có một nữ khán giả thấy trong phim có chiếc xe ngựa lao về phía mình, sợ đến mức rời khỏi chỗ ngồi chạy ra thật xa. Bây giờ ta thấy khá buồn cười nhưng xem phim lúc bấy giờ quả thực là chuyện mới mẻ."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41003-38)",
+      "timeLabel": "04:36",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "各位观众，大家晚上好。欢迎大家在星期六晚上，准时收看我们的《人与自然》节目。在今天的节目里，我们主要向大家介绍亚洲虎。今天我们还请来了国内著名的动物学教授，王教授，来给我们介绍这方面的知识。",
+          "p": "Gèwèi guānzhòng, dàjiā wǎnshang hǎo. Huānyíng dàjiā zài xīngqīliù wǎnshang, zhǔnshí shōukàn wǒmen de 《Rén yǔ Zìrán》 jiémù. Zài jīntiān de jiémù li, wǒmen zhǔyào xiàng dàjiā jièshào Yàzhōuhǔ. Jīntiān wǒmen hái qǐngláile guónèi zhùmíng de dòngwùxué jiàoshòu, Wáng jiàoshòu, lái gěi wǒmen jièshào zhè fāngmiàn de zhīshi.",
+          "vi": "Kính chào quý vị khán giả. Chào mừng quý vị đón xem chương trình 'Con người và Tự nhiên' đúng giờ vào tối thứ Bảy. Trong chương trình hôm nay chúng tôi chủ yếu giới thiệu về hổ châu Á và mời tới giáo sư động vật học nổi tiếng trong nước — Giáo sư Vương — chia sẻ kiến thức về lĩnh vực này."
+        }
+      ]
+    },
+    {
+      "title": "听力对话 (Listening)",
+      "timeLabel": "07:48",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "明天的演唱会你要不要看？",
+          "p": "Míngtiān de yǎnchànghuì nǐ yào bú yào kàn?",
+          "vi": "Buổi hòa nhạc ngày mai cậu có muốn xem không?"
+        },
+        {
+          "speaker": "男",
+          "zh": "我当然想去，可惜票早就卖光了。",
+          "p": "Wǒ dāngrán xiǎng qù, kěxī piào zǎo jiù màiguāng le.",
+          "vi": "Tất nhiên mình muốn đi, tiếc là vé bán sạch từ lâu rồi."
+        },
+        {
+          "speaker": "女",
+          "zh": "正好我朋友多给了我一张，那到时候一起去吧。",
+          "p": "Zhènghǎo wǒ péngyou duō gěile wǒ yì zhāng, nà dàoshíhou yìqǐ qù ba.",
+          "vi": "Vừa hay bạn mình cho dư một vé, vậy tới lúc đó đi cùng nhé."
+        },
+        {
+          "speaker": "男",
+          "zh": "真的假的？你是在开玩笑骗我吧？",
+          "p": "Zhēnde jiǎde? Nǐ shì zài kāi wánxiào piàn wǒ ba?",
+          "vi": "Thật hay giả đấy? Cậu đang nói đùa lừa mình đúng không?"
+        },
+        {
+          "speaker": "女",
+          "zh": "怎么会呢？明晚七点南门见。",
+          "p": "Zěnme huì ne? Míngwǎn qī diǎn nánmén jiàn.",
+          "vi": "Làm sao thế được? 7 giờ tối mai gặp ở cổng Nam nhé."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (03:31): 世界上第一部无声电影：→ C. 观众很多 (Khán giả rất đông).",
+    "Câu hỏi Nghe hiểu (08:35): 明天晚上他们在哪儿见面？→ A. 南门 (Cổng Nam)."
+  ]
+}

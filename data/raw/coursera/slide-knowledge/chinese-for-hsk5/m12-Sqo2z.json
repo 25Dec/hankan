@@ -1,0 +1,55 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 12,
+  "moduleTitle": "考试指导·四 写作考试指导篇",
+  "itemId": "Sqo2z",
+  "lessonTitle": "考试指导第20课 以图片为中心点进行联想和扩展 (Viết P2 Q100: 3 khung triển khai đoạn văn & Tổng kết)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/Sqo2z/kao-shi-zhi-dao-di-20ke",
+  "durationSec": 553,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "思路", "p": "sīlù", "mEn": "n. train of thought; line of thinking (打开思路)", "mVi": "mạch tư duy, hướng viết" },
+    { "w": "烧烤", "p": "shāokǎo", "mEn": "n./v. barbecue; BBQ", "mVi": "đồ nướng, nướng BBQ" },
+    { "w": "告示牌", "p": "gàoshìpái", "mEn": "n. notice board; signboard", "mVi": "biển thông báo" },
+    { "w": "观赏", "p": "guānshǎng", "mEn": "v. to view and admire; ornamental", "mVi": "ngắm cảnh, thưởng ngoạn (供人们观赏)" },
+    { "w": "生态平衡", "p": "shēngtài pínghéng", "mEn": "n. ecological balance", "mVi": "cân bằng sinh thái (保持生态平衡)" },
+    { "w": "垂钓", "p": "chuídiào", "mEn": "v. to angle; to fish with a rod", "mVi": "câu cá (văn viết: 禁止垂钓)" },
+    { "w": "饮水机", "p": "yǐnshuǐjī", "mEn": "n. water dispenser", "mVi": "máy lọc/rót nước uống" },
+    { "w": "生硬", "p": "shēngyìng", "mEn": "adj. stiff; rigid; unnatural (in expression)", "mVi": "cứng nhắc, thiếu tự nhiên" },
+    { "w": "兴高采烈", "p": "xìnggāo cǎiliè", "mEn": "idiom. in high spirits; jubilant", "mVi": "hớn hở, phấn khởi" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Viết Q100: 3 khuôn mẫu triển khai đoạn 80 chữ từ 1 bức tranh (故事叙述 · 简述+议论 · 客观说明)",
+      "structure": "① 构思小故事 (Tự sự): Bối cảnh (cuối tuần/cùng ai) → Dự định → Thấy dấu hiệu trong tranh → Kết quả/quyết định | ② 简述 + 议论 (Mô tả ngắn + Nghị luận): Giới thiệu tranh → '我认为……很有必要' + 2 lý do | ③ 客观说明 (Thuyết minh khách quan): Hình dáng → Chi tiết hình vẽ → Ý nghĩa thực sự ('其实正好相反……它表示的意思是……')",
+      "useVi": "Lấy bức tranh làm tâm điểm và chọn 1 trong 3 khung có sẵn tùy sở trường: ① kể chuyện nhỏ hợp logic đời sống; ② miêu tả nhanh 1–2 câu rồi nêu quan điểm cá nhân (我认为…很有必要 + bảo vệ cảnh quan/cân bằng sinh thái); ③ thuyết minh khách quan từ ngoài vào trong, từ hình ảnh tới hàm ý (cực an toàn khi cạn ý tưởng). Cả 3 bài mẫu đều xoay quanh đúng 1 bức tranh '禁止钓鱼'.",
+      "timeLabel": "01:06",
+      "examples": [
+        {
+          "zh": "【法1·小故事】一个晴朗的周末，我跟家人开车来到湖边。我们打算先钓几条鱼，然后来一顿烧烤午餐。忽然我发现湖边立着一块牌子，上面有一个圆圈，中间画着一条小鱼，旁边还有一个鱼钩，上面又画了一条斜线。这是禁止钓鱼的标志，所以我们放弃了原来的计划。",
+          "p": "Yī gè qínglǎng de zhōumò, wǒ gēn jiārén kāichē láidào húbiān... Zhè shì jìnzhǐ diàoyú de biāozhì, suǒyǐ wǒmen fàngqì le yuánlái de jìhuà.",
+          "en": "Method 1 (Short story): Weekend lake BBQ plan canceled upon seeing the No Fishing sign.",
+          "vi": "Cách 1 (Kể chuyện): Cuối tuần lái xe ra hồ định câu cá nướng BBQ, thấy biển cấm câu cá nên hủy kế hoạch."
+        },
+        {
+          "zh": "【法2·描述+议论】这是一个禁止钓鱼的告示牌。上面画着小鱼和鱼钩，中间有一道粗粗的斜杠。我认为在不适合钓鱼的区域设置这样的牌子是很有必要的。在有些风景区，水池中的鱼是供人们观赏的；而在一些野外的水域中，一定数量的鱼有利于保持生态平衡。",
+          "p": "Zhè shì yī gè jìnzhǐ diàoyú de gàoshìpái... Wǒ rènwéi... shì hěn yǒu bìyào de... yǒulìyú bǎochí shēngtài pínghéng.",
+          "en": "Method 2 (Description + Opinion): Argues why No Fishing signs matter for scenic viewing and ecological balance.",
+          "vi": "Cách 2 (Mô tả + Bình luận): Nêu lý do biển cấm câu cần thiết để giữ cá cảnh khu du lịch và bảo vệ cân bằng sinh thái."
+        },
+        {
+          "zh": "【法3·客观说明】这是一个告示牌。牌子呈正方形，上面画了一个大大的圆圈，圆圈中间有一条小鱼，它的前方垂下一个鱼钩。说到这里，你大概会以为这是表示可以钓鱼的意思吧？但其实正好相反，因为在圆圈中间还有一道粗粗的斜线，它表示的意思是：这里禁止垂钓。",
+          "p": "Zhè shì yī gè gàoshìpái. Páizi chéng zhèngfāngxíng... Dàn qíshí zhènghǎo xiāngfǎn... zhèlǐ jìnzhǐ chuídiào.",
+          "en": "Method 3 (Objective explanation): Describes shape, visual symbols, and twists into the real 'No Fishing' meaning.",
+          "vi": "Cách 3 (Thuyết minh): Mô tả biển vuông, vòng tròn, cá và lưỡi câu rồi chuyển ý sang nét gạch chéo biểu thị cấm câu."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "Nhận xét 2 bài thí sinh thật (slide 04:45–07:45): ① Có thể viết Q100 dạng hội thoại A/B (hai đồng nghiệp cạnh máy lọc nước), nhưng cần căn giờ viết đủ chữ và tránh sai chữ HSK 1 cơ bản (同事 → 同作, 喝水 → 和水); ② Cần bám thẳng hình ảnh từ đầu, tránh lan man dẫn dắt dài khiến hết giờ khi mới chạm tới tranh (và tránh sai chữ 旅/希).",
+    "Tổng kết 3 nguyên nhân mất điểm Q99–100 (slide 08:26): ① Thiếu kinh nghiệm & không nắm rõ yêu cầu đề; ② Quản lý thời gian kém, không kịp viết đủ chữ; ③ Nền tảng ngữ pháp và chữ Hán chưa chắc → giải pháp: 打好语言基础 + 多多练习."
+  ]
+}

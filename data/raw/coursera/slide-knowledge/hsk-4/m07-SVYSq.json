@@ -1,0 +1,87 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 7,
+  "moduleTitle": "第7周 HSK4级听力-1 (WEEK 7 HSK 4-LEVEL LISTENING COMPREHENSION-1)",
+  "itemId": "SVYSq",
+  "lessonTitle": "第2课 听力2  (Lesson 2 Listening comprehension part II)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/SVYSq/ting-li-2",
+  "durationSec": 713,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "借", "p": "jiè", "mEn": "v. to borrow; to lend", "mVi": "mượn, cho vay" },
+    { "w": "还", "p": "huán", "mEn": "v. to return (money/item)", "mVi": "trả lại" },
+    { "w": "咸", "p": "xián", "mEn": "adj. salty", "mVi": "mặn" },
+    { "w": "盐", "p": "yán", "mEn": "n. salt", "mVi": "muối" },
+    { "w": "尝", "p": "cháng", "mEn": "v. to taste", "mVi": "nếm thử" },
+    { "w": "钢琴", "p": "gāngqín", "mEn": "n. piano", "mVi": "đàn piano" },
+    { "w": "请假", "p": "qǐngjià", "mEn": "v. to ask for leave", "mVi": "xin nghỉ phép" },
+    { "w": "乒乓球", "p": "pīngpāngqiú", "mEn": "n. table tennis; ping-pong", "mVi": "bóng bàn" },
+    { "w": "饼干", "p": "bǐnggān", "mEn": "n. biscuit; cookie", "mVi": "bánh quy" },
+    { "w": "打印", "p": "dǎyìn", "mEn": "v. to print", "mVi": "in ấn" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Chiến lược Nghe HSK 4 Phần 2 (Hội thoại ngắn 2 lượt — Quy trình 3 bước)",
+      "structure": "1. 读选项 (Đọc trước 4 đáp án A–D) → 2. 抓关键信息 (Bắt từ khóa trọng tâm) → 3. 选答案 (Chọn đáp án)",
+      "useVi": "Nghe Phần 2 gồm 15 câu hội thoại 2 lượt + 1 câu hỏi (nghe 1 lần). Khi nhìn trước 4 đáp án cùng nhóm (đồ ăn uống: 汤/咖啡/葡萄酒/牛奶糖; hoạt động: 游泳/画画儿/上钢琴课/打羽毛球), ta dự đoán sẵn câu hỏi và tập trung bắt đúng từ khóa trọng tâm.",
+      "timeLabel": "09:40",
+      "examples": [
+        {
+          "zh": "男：我带的钱不够，你能不能先借我一点儿，我明天还你。→ 问：男的在做什么？(A 借钱)",
+          "p": "Wǒ dài de qián bú gòu, nǐ néng bu néng xiān jiè wǒ yìdiǎnr, wǒ míngtiān huán nǐ.",
+          "en": "I didn't bring enough money, could you lend me a little first? I'll pay you back tomorrow. (Borrowing money)",
+          "vi": "Tiền tôi mang không đủ, bạn có thể cho tôi mượn trước một ít không, ngày mai tôi trả. (Đang mượn tiền)"
+        },
+        {
+          "zh": "男：你乒乓球打得真不错，有时间能教教我吗？女：没问题。我每周六都会来体育馆，到时候你来找我就行了。→ 问：女的是什么意思？(B 可以教他)",
+          "p": "Nǐ pīngpāngqiú dǎ de zhēn búcuò, yǒu shíjiān néng jiāojiao wǒ ma? — Méi wèntí...",
+          "en": "You play ping-pong really well, could you teach me when you have time? — No problem... (She can teach him)",
+          "vi": "Bạn đánh bóng bàn cừ thật đấy, rảnh chỉ mình với nhé? — Không vấn đề gì... (Có thể dạy anh ấy)"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Đề mẫu Nghe Phần 2 — Câu 11–15 (H4 Sample Paper)",
+      "timeLabel": "06:44",
+      "lines": [
+        {
+          "speaker": "题11 (A 借钱)",
+          "zh": "男：我带的钱不够，你能不能先借我一点儿，我明天还你。女：没问题。高老师，您要多少？问：男的在做什么？",
+          "p": "Nán: Wǒ dài de qián bú gòu, nǐ néng bu néng xiān jiè wǒ yìdiǎnr, wǒ míngtiān huán nǐ. Nǚ: Méi wèntí. Gāo lǎoshī, nín yào duōshao?",
+          "vi": "Nam: Tiền tôi mang không đủ, cô cho tôi mượn trước ít nhé, mai tôi trả. Nữ: Không vấn đề, thầy Cao cần bao nhiêu? → Đáp án: A 借钱."
+        },
+        {
+          "speaker": "题12 (A 汤)",
+          "zh": "女：这个鸡蛋汤味道怎么样？你尝一下？男：我尝了，稍微有点咸，是盐放多了吧？问：他们在谈什么？",
+          "p": "Nǚ: Zhège jīdàntāng wèidào zěnmeyàng? Nǐ cháng yíxià? Nán: Wǒ chángle, shāowēi yǒudiǎn xián, shì yán fàng duō le ba?",
+          "vi": "Nữ: Canh trứng này vị thế nào? Anh nếm thử xem? Nam: Anh nếm rồi, hơi mặn chút, có phải cho nhiều muối không? → Đáp án: A 汤."
+        },
+        {
+          "speaker": "题13 (C 上钢琴课)",
+          "zh": "男：我不想去上钢琴课了。女：为什么？你不是很喜欢弹钢琴吗？而且还弹得那么好。问：男的不想做什么？",
+          "p": "Nán: Wǒ bù xiǎng qù shàng gāngqínkè le. Nǚ: Wèishénme? Nǐ búshì hěn xǐhuan tán gāngqín ma? Érqiě hái tán de nàme hǎo.",
+          "vi": "Nam: Con không muốn đi học piano nữa. Nữ: Tại sao? Chẳng phải con rất thích đánh đàn và đánh rất giỏi sao? → Đáp án: C 上钢琴课."
+        },
+        {
+          "speaker": "题14 (C 去医院)",
+          "zh": "女：经理，打扰您一下，我明天要去趟医院，我想请一天假可以吗？男：当然可以，怎么了？身体不舒服？问：女的请假要做什么？",
+          "p": "Nǚ: Jīnglǐ, dǎrǎo nín yíxià, wǒ míngtiān yào qù tàng yīyuàn, wǒ xiǎng qǐng yì tiān jià kěyǐ ma? Nán: Dāngrán kěyǐ, zěnme le? Shēntǐ bù shūfu?",
+          "vi": "Nữ: Thưa giám đốc, xin phép làm phiền một chút, mai tôi cần đi bệnh viện, cho tôi nghỉ một ngày được không? → Đáp án: C 去医院."
+        },
+        {
+          "speaker": "题15 (B 可以教他)",
+          "zh": "男：你乒乓球打得真不错，有时间能教教我吗？女：没问题。我每周六都会来体育馆，到时候你来找我就行了。问：女的是什么意思？",
+          "p": "Nán: Nǐ pīngpāngqiú dǎ de zhēn búcuò, yǒu shíjiān néng jiāojiao wǒ ma? Nǚ: Méi wèntí. Wǒ měi zhōuliù dōu huì lái tǐyùguǎn, dàoshíhou nǐ lái zhǎo wǒ jiù xíng le.",
+          "vi": "Nam: Bạn đánh bóng bàn giỏi quá, có thời gian dạy mình được không? Nữ: Không vấn đề, thứ Bảy nào mình cũng tới nhà thi đấu, lúc đó cứ đến tìm mình là được. → Đáp án: B 可以教他."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "3 bước làm bài Nghe Phần 2 (Read–Catch–Choose, slide 09:40): ① 读选项 (đọc nhanh 4 phương án để đoán chủ đề); ② 抓关键信息 (bắt từ khóa chính khớp nội dung); ③ 选答案 (chọn phương án chính xác).",
+    "Đáp án nhanh câu 11–15: 11-A (借钱), 12-A (汤), 13-C (上钢琴课), 14-C (去医院), 15-B (可以教他)."
+  ]
+}

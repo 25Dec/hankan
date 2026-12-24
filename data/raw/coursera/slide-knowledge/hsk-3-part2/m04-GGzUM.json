@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Practices and Test Strategies",
+  "itemId": "GGzUM",
+  "lessonTitle": "第二课 听力第三部分和第四部分 Listening III and Listening IV",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/GGzUM/ting-li-ting-li-di-21-di-40ti",
+  "durationSec": 804,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "司机", "p": "sījī", "mEn": "driver", "mVi": "tài xế" },
+    { "w": "地铁", "p": "dìtiě", "mEn": "subway", "mVi": "tàu điện ngầm" },
+    { "w": "银行", "p": "yínháng", "mEn": "bank", "mVi": "ngân hàng" },
+    { "w": "衬衫", "p": "chènshān", "mEn": "shirt", "mVi": "áo sơ mi" },
+    { "w": "照相机", "p": "zhàoxiàngjī", "mEn": "camera", "mVi": "máy ảnh" },
+    { "w": "一般", "p": "yìbān", "mEn": "ordinary; so-so; usually", "mVi": "bình thường, nói chung" },
+    { "w": "才", "p": "cái", "mEn": "only (small price: 才三千块)", "mVi": "mới chỉ (giá rẻ)" },
+    { "w": "一定", "p": "yídìng", "mEn": "definitely; certainly", "mVi": "nhất định, chắc chắn" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Tổng kết Nghe Phần 3 & 4 (Week 4): Suy luận ý ngầm「不出去了，今天多睡一会儿」&「才三千块」",
+      "structure": "Ý ngầm:「不出去了，多睡一会儿」= 不锻炼了 | 「打出租车来的」= 打车 | 「贵吗？才三千块，就买那个吧」= muốn mua cái màu xanh (蓝颜色的)",
+      "useVi": "Hoàn tất chuỗi luyện Nghe HSK 3: chú ý câu trả lời gián tiếp không lặp lại từ khóa đáp án (ví dụ: không nói 「不锻炼了」mà nói 「不出去了，今天多睡一会儿」), và bắt chính xác sắc thái反问「贵吗？才三千块」(Đắt á? Mới có 3.000 tệ thôi mà!) để biết người nữ chốt mua máy ảnh màu xanh.",
+      "examples": [
+        { "zh": "女：外面的风刮得特别大，你还出去跑步吗？男：不出去了，今天多睡一会儿。问：男的是什么意思？→ B 不锻炼了", "p": "Nǚ: Nǐ hái chūqù pǎobù ma? Nán: Bù chūqù le, jīntiān duō shuì yíhuìr. → B bú duànliàn le", "en": "Not going out to jog, sleeping longer today -> B Not exercising today.", "vi": "Không ra ngoài chạy nữa, ngủ thêm chút → B Không tập thể dục nữa." },
+        { "zh": "男：那个太贵，我们再看看其他的吧。女：贵吗？才三千块，就买那个吧。问：女的希望买哪种照相机？→ C 蓝颜色的", "p": "Nǚ: Guì ma? Cái sānqiān kuài, jiù mǎi nàge ba. → C lán yánsè de", "en": "Expensive? Only 3,000 yuan, let's buy that blue one -> C Blue one.", "vi": "Đắt á? Mới 3.000 tệ, mua cái màu xanh đó đi → C Màu xanh lam." }
+      ],
+      "timeLabel": "10:11"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Practice Paper 4 Listening III & IV (Câu 21–23 & 31–33)",
+      "timeLabel": "02:44",
+      "lines": [
+        { "speaker": "21", "zh": "女：外面的风刮得特别大，你还出去跑步吗？ / 男：不出去了，今天多睡一会儿。问：男的是什么意思？→ B 不锻炼了", "p": "Nán: Bù chūqù le, jīntiān duō shuì yíhuìr. → B bú duànliàn le", "en": "Skipping jogging to sleep more -> B Not exercising.", "vi": "Không ra ngoài chạy nữa → B Không tập thể dục." },
+        { "speaker": "22", "zh": "男：你要去哪儿？我让司机开车送你去吧。 / 女：不用了，谢谢，我去国家图书馆，坐地铁很方便。问：女的要去哪儿？→ C 图书馆", "p": "Nǚ: Wǒ qù Guójiā Túshūguǎn, zuò dìtiě hěn fāngbiàn. → C túshūguǎn", "en": "Going to the National Library by subway -> C Library.", "vi": "Đi Thư viện Quốc gia bằng tàu điện ngầm → C Thư viện." },
+        { "speaker": "23", "zh": "女：中午我去银行办点儿事，把你的自行车借我用用。 / 男：我今天没骑车，打出租车来的，你再问问小李？问：男的今天是怎么来的？→ A 打车", "p": "Nán: Wǒ jīntiān méi qíchē, dǎ chūzūchē lái de. → A dǎchē", "en": "Took a taxi today -> A By taxi.", "vi": "Hôm nay bắt taxi tới → A Đi taxi." },
+        { "speaker": "31", "zh": "男：真奇怪，你怎么在这里喝咖啡呢？女：在这儿喝咖啡很奇怪吗？男：我刚才看见你在教室里。女：不可能，你一定看错了，我上午一直在这儿。问：男的为什么觉得奇怪？→ C 女的应该在教室", "p": "Nán: Wǒ gāngcái kànjiàn nǐ zài jiàoshì lǐ. → C nǚ de yīnggāi zài jiàoshì", "en": "Man thought he just saw her in the classroom -> C Woman should be in the classroom.", "vi": "Nam tưởng vừa thấy cô ấy trong lớp học → C Nữ đáng lẽ phải ở lớp học." },
+        { "speaker": "32", "zh": "女：今天你穿哪件衬衫？男：白色的。如果公司事情多，我可能要晚一点儿回来。女：知道了。下雪了，路上开车一定要小心。男：别为我担心了，我会开得很慢的。问：关于男的，可以知道什么？→ C 穿白衬衫", "p": "Nán: Báisè de. → C chuān bái chènshān", "en": "Wearing the white shirt -> C Wearing a white shirt.", "vi": "Mặc chiếc áo sơ mi trắng → C Mặc áo sơ mi trắng." },
+        { "speaker": "33", "zh": "男：这个相机可以吗？女：一般。那个蓝色的比较好，你说呢？男：那个太贵，我们再看看其他的吧。女：贵吗？才三千块，就买那个吧。问：女的希望买哪种照相机？→ C 蓝颜色的", "p": "Nǚ: Nàge lánsè de bǐjiào hǎo... Cái sānqiān kuài, jiù mǎi nàge ba. → C lán yánsè de", "en": "Woman prefers the blue camera -> C Blue colored.", "vi": "Nữ muốn mua chiếc máy ảnh màu xanh → C Màu xanh lam." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Tổng kết đáp án Practice 4 (Câu 21–23 & 31–33): 21-B, 22-C, 23-A | 31-C, 32-C, 33-C.",
+    "Hoàn thành toàn bộ phần luyện Nghe HSK 3 Part II (13:07 — 听力课结束了！)."
+  ]
+}

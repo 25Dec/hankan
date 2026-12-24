@@ -1,0 +1,64 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 2,
+  "moduleTitle": "Week 2 Asking for sick leave & Sending one's blessing or comforting others",
+  "itemId": "5zbMS",
+  "lessonTitle": "第四课 腿有点儿疼 (Lesson 4 Legs are a bit hurt)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/5zbMS/tui-you-dian-er-teng-tui-youdianr-teng",
+  "durationSec": 497,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "腿", "p": "tuǐ", "mEn": "leg", "mVi": "chân, đùi" },
+    { "w": "发", "p": "fā", "mEn": "to send", "mVi": "gửi, phát" },
+    { "w": "电子邮件", "p": "diànzǐ yóujiàn", "mEn": "email", "mVi": "thư điện tử, email" },
+    { "w": "向", "p": "xiàng", "mEn": "to; towards (preposition)", "mVi": "hướng về, đối với (giới từ)" },
+    { "w": "经理", "p": "jīnglǐ", "mEn": "manager", "mVi": "giám đốc, quản lý" },
+    { "w": "请假", "p": "qǐngjià", "mEn": "to ask for leave; to take days off", "mVi": "xin nghỉ phép" },
+    { "w": "帮忙", "p": "bāngmáng", "mEn": "to help (separable verb: 帮……忙)", "mVi": "giúp đỡ (động từ ly hợp)" },
+    { "w": "超市", "p": "chāoshì", "mEn": "supermarket", "mVi": "siêu thị" },
+    { "w": "瓶", "p": "píng", "mEn": "bottle (measure word & noun)", "mVi": "chai, bình (lượng từ & danh từ)" },
+    { "w": "饮料", "p": "yǐnliào", "mEn": "soft drink; beverage", "mVi": "đồ uống, nước giải khát" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Giới từ chỉ đối tượng/phương hướng「向」(xiàng — hướng về / đối với)",
+      "structure": "Subj. + 向 + [Đối tượng / Người] + V.",
+      "useVi": "Biểu thị đối tượng tiếp nhận hành động (xin phép, hỏi thăm, học hỏi...): 向经理请假 (xin phép giám đốc), 向家人问好 (gửi lời hỏi thăm gia đình), 向你学习 (học hỏi từ bạn).",
+      "examples": [
+        { "zh": "向你的家人问好！", "p": "Xiàng nǐ de jiārén wènhǎo!", "en": "Give my regards to your family!", "vi": "Cho tôi gửi lời hỏi thăm gia đình bạn nhé!" },
+        { "zh": "我应该向你学习。", "p": "Wǒ yīnggāi xiàng nǐ xuéxí.", "en": "I should learn from you.", "vi": "Tôi nên học hỏi từ bạn." }
+      ],
+      "timeLabel": "04:52"
+    },
+    {
+      "t": "Động từ ly hợp「离合词」(líhécí — 請假、帮忙、睡觉、游泳、结婚...)",
+      "structure": "V + [Bổ ngữ thời lượng / Định ngữ / 了 / 过] + O  |  Lặp lại: AAB (帮帮忙、唱唱歌)",
+      "useVi": "Động từ ly hợp có cấu tạo Động + Tân, KHÔNG mang thêm tân ngữ trực tiếp phía sau (không nói「帮忙朋友」mà nói「帮朋友的忙」). Thời lượng, số lần hoặc định ngữ phải chèn vào giữa.",
+      "examples": [
+        { "zh": "我想请三天假。", "p": "Wǒ xiǎng qǐng sān tiān jià.", "en": "I want to take three days off.", "vi": "Tôi muốn xin nghỉ phép ba ngày." },
+        { "zh": "没有人帮他的忙。", "p": "Méiyǒu rén bāng tā de máng.", "en": "No one helps him.", "vi": "Không có ai giúp đỡ anh ấy." },
+        { "zh": "请帮帮忙！", "p": "Qǐng bāng bang máng!", "en": "Please help!", "vi": "Làm ơn giúp một tay với!" }
+      ],
+      "timeLabel": "05:07"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Chân hơi đau, xin nghỉ phép",
+      "timeLabel": "03:32",
+      "lines": [
+        { "speaker": "A", "zh": "你今天怎么没去上班？", "p": "Nǐ jīntiān zěnme méi qù shàngbān?", "en": "Why didn't you go to work today?", "vi": "Hôm nay sao bạn không đi làm?" },
+        { "speaker": "B", "zh": "我腿有点儿疼，已经发了电子邮件，向经理请了一天假。", "p": "Wǒ tuǐ yǒudiǎnr téng, yǐjīng fā le diànzǐ yóujiàn, xiàng jīnglǐ qǐng le yì tiān jià.", "en": "My leg hurts a bit; I already sent an email to ask the manager for a day off.", "vi": "Chân mình hơi đau, đã gửi email xin giám đốc nghỉ một ngày rồi." },
+        { "speaker": "A", "zh": "如果你需要我帮什么忙，就告诉我。", "p": "Rúguǒ nǐ xūyào wǒ bāng shénme máng, jiù gàosu wǒ.", "en": "If you need me to help with anything, just tell me.", "vi": "Nếu bạn cần mình giúp việc gì thì cứ nói nhé." },
+        { "speaker": "B", "zh": "你能帮我去楼下的超市买几瓶饮料吗？", "p": "Nǐ néng bāng wǒ qù lóuxià de chāoshì mǎi jǐ píng yǐnliào ma?", "en": "Could you help me go to the supermarket downstairs to buy a few bottles of drinks?", "vi": "Bạn có thể giúp mình xuống siêu thị dưới lầu mua mấy chai nước giải khát được không?" },
+        { "speaker": "A", "zh": "好的，没问题！", "p": "Hǎo de, méi wèntí!", "en": "Sure, no problem!", "vi": "Được thôi, không vấn đề gì!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Bảng mở rộng Động từ ly hợp trên slide (05:40): 睡觉 → 睡一会儿觉 (ngủ một lát), 游泳 → 游半个小时泳 (bơi nửa tiếng), 结婚 → 结三次婚 (kết hôn 3 lần), 唱歌 → 唱唱歌 (hát hò), 跳舞 → 跳跳舞 (nhảy múa), 跑步 → 跑跑步 (chạy bộ), 说话 → 说说话 (trò chuyện).",
+    "Collocation「电子邮件」: 写电子邮件 (viết email), 发电子邮件 (gửi email), 回电子邮件 (trả lời email).",
+    "Exercise (07:16): 1. 现在你打算做什么？→ c. 睡一会儿觉 | 2. 向你的爸爸妈妈问好！→ c. 好的！谢谢 | 3. 你给王经理发电子邮件了吗？→ b. 一会儿发。"
+  ]
+}

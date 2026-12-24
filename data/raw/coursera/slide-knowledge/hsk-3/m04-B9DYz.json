@@ -1,0 +1,61 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 4,
+  "moduleTitle": "Week 4 Campus Life and Weather",
+  "itemId": "B9DYz",
+  "lessonTitle": "第二课 数学考试太难了 (Lesson 2 Math exam is so difficult)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/B9DYz/shu-xue-kao-shi-tai-nan-liao-shuxue-kaoshi-tai-nan-le",
+  "durationSec": 414,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "年级", "p": "niánjí", "mEn": "grade (in school)", "mVi": "lớp, khối lớp, năm học" },
+    { "w": "数学", "p": "shùxué", "mEn": "math; mathematics", "mVi": "toán học" },
+    { "w": "黑板", "p": "hēibǎn", "mEn": "blackboard", "mVi": "bảng đen" },
+    { "w": "明白", "p": "míngbai", "mEn": "to understand; clear", "mVi": "hiểu rõ; rõ ràng" },
+    { "w": "班", "p": "bān", "mEn": "class", "mVi": "lớp học" },
+    { "w": "害怕", "p": "hàipà", "mEn": "to be afraid of", "mVi": "sợ hãi, lo sợ" },
+    { "w": "差", "p": "chà", "mEn": "to be short of; poor / bad", "mVi": "thiếu, kém (v.); kém, tệ (adj.)" },
+    { "w": "为了", "p": "wèile", "mEn": "in order to; for the sake of", "mVi": "để, vì mục đích..." },
+    { "w": "地", "p": "de", "mEn": "structural particle forming an adverbial adjunct", "mVi": "trợ từ kết cấu đứng sau trạng ngữ (trước động từ)" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Giới từ chỉ mục đích「为了」(wèile — để / vì...)",
+      "structure": "为了 + [Mục đích / Danh từ / Động từ]，Subj. + [Hành động]",
+      "useVi": "Đứng đầu câu (hoặc trước động từ chính) để nêu mục đích của hành động phía sau (\"để... / vì...\").",
+      "examples": [
+        { "zh": "为了考试，我们一起努力地复习吧！", "p": "Wèile kǎoshì, wǒmen yìqǐ nǔlì de fùxí ba!", "en": "For the sake of the exam, let's study hard together!", "vi": "Vì kỳ thi, chúng ta cùng nhau ôn tập chăm chỉ nhé!" },
+        { "zh": "你为什么来北京大学？— 为了学习中文。", "p": "Nǐ wèishénme lái Běijīng Dàxué? — Wèile xuéxí zhōngwén.", "en": "Why did you come to Peking University? — In order to learn Chinese.", "vi": "Bạn đến Đại học Bắc Kinh để làm gì? — Để học tiếng Trung." }
+      ],
+      "timeLabel": "04:36"
+    },
+    {
+      "t": "Trợ từ kết cấu trạng ngữ「(Adj. / Adv. / V.) + 地 (de) + V.」",
+      "structure": "Subj. + [Tính từ 2 âm tiết / Trạng ngữ] + 地 (de) + V.",
+      "useVi": "Biến tính từ (đặc biệt là tính từ song âm tiết như 努力, 高兴, 认真...) thành trạng ngữ bổ nghĩa cho cách thức/thái độ thực hiện động tác đứng sau.",
+      "examples": [
+        { "zh": "考试以前，我们都努力地复习。", "p": "Kǎoshì yǐqián, wǒmen dōu nǔlì de fùxí.", "en": "We all studied very hard before the test.", "vi": "Trước kỳ thi, chúng tôi đều ôn tập một cách chăm chỉ." },
+        { "zh": "她高兴地说：“谢谢，我很喜欢这件礼物。”", "p": "Tā gāoxìng de shuō: \"Xièxie, wǒ hěn xǐhuan zhè jiàn lǐwù.\"", "en": "She says happily: \"Thanks, I like the gift very much.\"", "vi": "Cô ấy vui vẻ nói: \"Cảm ơn, mình rất thích món quà này.\"" }
+      ],
+      "timeLabel": "04:52"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Đề thi toán khó quá!",
+      "timeLabel": "03:15",
+      "lines": [
+        { "speaker": "A", "zh": "二年级的数学太难了！老师今天在黑板上写的我一点儿都不明白！", "p": "Èr niánjí de shùxué tài nán le! Lǎoshī jīntiān zài hēibǎn shang xiě de wǒ yìdiǎnr dōu bù míngbai!", "en": "Second-grade math is too hard! I didn't understand what the teacher wrote on the blackboard today at all!", "vi": "Toán năm hai khó quá! Những gì thầy viết trên bảng đen hôm nay mình chẳng hiểu chút nào!" },
+        { "speaker": "B", "zh": "我觉得我们班的同学都不明白！", "p": "Wǒ juéde wǒmen bān de tóngxué dōu bù míngbai!", "en": "I think none of our classmates understood!", "vi": "Mình thấy các bạn lớp mình đều không hiểu!" },
+        { "speaker": "A", "zh": "我很害怕明天的数学考试！", "p": "Wǒ hěn hàipà míngtiān de shùxué kǎoshì!", "en": "I'm really afraid of tomorrow's math exam!", "vi": "Mình sợ bài thi toán ngày mai quá!" },
+        { "speaker": "B", "zh": "我的数学比你更差！", "p": "Wǒ de shùxué bǐ nǐ gèng chà!", "en": "My math is even worse than yours!", "vi": "Toán của mình còn kém hơn bạn nữa!" },
+        { "speaker": "A", "zh": "为了考试，我们一起努力地复习吧！", "p": "Wèile kǎoshì, wǒmen yìqǐ nǔlì de fùxí ba!", "en": "For the exam, let's review hard together!", "vi": "Vì kỳ thi, chúng ta cùng nhau ôn tập chăm chỉ thôi!" }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「明白」(v. hiểu: 今天的数学题你明白了吗？ vs adj. rõ ràng: 他说得很明白); 「害怕」(sợ): 我害怕晚上一个人在家; 「差」(v. thiếu: 我们班还差一个同学没来 vs adj. kém: 我的数学比你更差).",
+    "Exercise (05:56): 1. 你觉得数学怎么样？→ b. 太难了 | 2. 今天的课，你听明白了吗？→ a. 没有 | 3. 你为什么努力地复习？→ 为了(b. 明天的考试)."
+  ]
+}

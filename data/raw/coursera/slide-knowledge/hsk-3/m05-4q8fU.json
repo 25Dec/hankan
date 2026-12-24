@@ -1,0 +1,76 @@
+{
+  "courseSlug": "hsk-3",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 5,
+  "moduleTitle": "Week 5 Appearance and Environment",
+  "itemId": "4q8fU",
+  "lessonTitle": "第四课 我忙着搬家 (Lesson 4 I am busy with moving out)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3/lecture/4q8fU/wo-mang-zhao-ban-jia-wo-mangzhe-banjia",
+  "durationSec": 749,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "久", "p": "jiǔ", "mEn": "long (period of time)", "mVi": "lâu (thời gian)" },
+    { "w": "搬", "p": "bān", "mEn": "to move (house / objects)", "mVi": "chuyển (nhà), dọn, khuân" },
+    { "w": "旧", "p": "jiù", "mEn": "old; used (for things)", "mVi": "cũ (đồ vật, nhà cửa)" },
+    { "w": "主要", "p": "zhǔyào", "mEn": "major; main", "mVi": "chủ yếu, chính" },
+    { "w": "洗手间", "p": "xǐshǒujiān", "mEn": "toilet; washroom", "mVi": "nhà vệ sinh, phòng tắm" },
+    { "w": "口", "p": "kǒu", "mEn": "mouth; measure word for family members", "mVi": "miệng; nhân khẩu (lượng từ cho người trong nhà)" },
+    { "w": "刷牙", "p": "shuāyá", "mEn": "to brush teeth", "mVi": "đánh răng" },
+    { "w": "洗澡", "p": "xǐzǎo", "mEn": "to take a shower / bath", "mVi": "tắm rửa" },
+    { "w": "满意", "p": "mǎnyì", "mEn": "satisfied; to be satisfied with", "mVi": "hài lòng" },
+    { "w": "除了", "p": "chúle", "mEn": "except for; besides", "mVi": "ngoài... ra, trừ... ra" },
+    { "w": "电梯", "p": "diàntī", "mEn": "elevator; lift", "mVi": "thang máy" },
+    { "w": "欢迎", "p": "huānyíng", "mEn": "to welcome", "mVi": "hoan nghênh, chào đón" },
+    { "w": "层", "p": "céng", "mEn": "floor; story; layer (measure word)", "mVi": "tầng (lầu), lớp" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Hành động đi kèm phương thức「V1 + 着 + V2」(vừa/đang ở trạng thái V1 để làm V2)",
+      "structure": "Subj. + V1 + 着 (zhe) + V2  (V1 chỉ tư thế/trạng thái kèm theo, V2 là hành động chính)",
+      "useVi": "Biểu thị hai hành động xảy ra đồng thời, trong đó V1+着 miêu tả phương thức/tư thế cho hành động chính V2 (站着看书 = đứng đọc sách, 忙着搬家 = bận rộn chuyển nhà). Ôn tập「V + 着 + O」(带着相机).",
+      "examples": [
+        { "zh": "我喜欢站着看书。", "p": "Wǒ xǐhuan zhànzhe kànshū.", "en": "I like to stand to read a book.", "vi": "Tôi thích đứng đọc sách." },
+        { "zh": "我最近忙着搬家。", "p": "Wǒ zuìjìn mángzhe bānjiā.", "en": "I have been busy moving house lately.", "vi": "Gần đây tôi đang bận chuyển nhà." }
+      ],
+      "timeLabel": "07:15"
+    },
+    {
+      "t": "Câu hỏi tu từ nhấn mạnh khẳng định「不是……吗？」(chẳng phải... sao?)",
+      "structure": "Subj. + 不是 (bú shì) + [Sự thật hiển nhiên] + 吗？",
+      "useVi": "Câu hỏi phản vấn nhằm khẳng định mạnh mẽ một điều mà người nghe đáng lẽ đã biết, hoặc bày tỏ ngạc nhiên/nhắc nhở (\"chẳng phải... sao?\").",
+      "examples": [
+        { "zh": "你的旧房子不是很好吗？", "p": "Nǐ de jiù fángzi bú shì hěn hǎo ma?", "en": "Isn't your old house very good?", "vi": "Ngôi nhà cũ của bạn chẳng phải rất tốt sao?" },
+        { "zh": "他的中文说得很好！— 他不是中国人吗？", "p": "Tā de zhōngwén shuō de hěn hǎo! — Tā bú shì Zhōngguórén ma?", "en": "His Chinese is very good! — Isn't he Chinese?", "vi": "Anh ấy nói tiếng Trung giỏi quá! — Chẳng phải anh ấy là người Trung Quốc sao?" }
+      ],
+      "timeLabel": "08:04"
+    },
+    {
+      "t": "Cấu trúc loại trừ「除了……(以外)，都……」(trừ... ra, tất cả đều...)",
+      "structure": "除了 + A，(其他的) + 都 + B  (loại trừ A khỏi tập hợp chung)  vs.  除了……还…… (bao gồm thêm)",
+      "useVi": "Biểu thị loại trừ A ra khỏi toàn bộ các đối tượng còn lại (\"trừ A ra, tất cả đều...\"). Đối chiếu với「除了……还……」(ngoài A ra còn...) ở bài 1.5.",
+      "examples": [
+        { "zh": "除了他，其他的同学明天都去公园。", "p": "Chúle tā, qítā de tóngxué míngtiān dōu qù gōngyuán.", "en": "Except for him, all the other students are going to the park tomorrow.", "vi": "Trừ anh ấy ra, các bạn học khác ngày mai đều đi công viên." },
+        { "zh": "这个房子除了附近没有超市，其他的我都很满意。", "p": "Zhège fángzi chúle fùjìn méiyǒu chāoshì, qítā de wǒ dōu hěn mǎnyì.", "en": "I am satisfied with everything about this house except that there is no supermarket nearby.", "vi": "Ngôi nhà này trừ việc gần đây không có siêu thị ra, mọi thứ khác tôi đều rất hài lòng." }
+      ],
+      "timeLabel": "09:08"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "Dialogue — Bận rộn chuyển nhà",
+      "timeLabel": "04:51",
+      "lines": [
+        { "speaker": "A", "zh": "好久不见！在忙什么呢？", "p": "Hǎojiǔ bú jiàn! Zài máng shénme ne?", "en": "Long time no see! What are you busy with?", "vi": "Lâu rồi không gặp! Bạn đang bận gì thế?" },
+        { "speaker": "B", "zh": "最近忙着搬家呢。", "p": "Zuìjìn mángzhe bānjiā ne.", "en": "I'm busy moving house lately.", "vi": "Dạo này đang bận chuyển nhà đấy." },
+        { "speaker": "A", "zh": "你的旧房子不是很好吗？为什么要换？", "p": "Nǐ de jiù fángzi bú shì hěn hǎo ma? Wèishénme yào huàn?", "en": "Isn't your old house very good? Why do you want to change?", "vi": "Nhà cũ của bạn chẳng phải rất tốt sao? Sao lại muốn đổi?" },
+        { "speaker": "B", "zh": "主要的问题是洗手间太小，我家有四口人，刷牙洗澡都不方便。", "p": "Zhǔyào de wèntí shì xǐshǒujiān tài xiǎo, wǒ jiā yǒu sì kǒu rén, shuāyá xǐzǎo dōu bù fāngbiàn.", "en": "The main problem is that the bathroom is too small; my family has four people, so brushing teeth and showering are inconvenient.", "vi": "Vấn đề chính là phòng tắm nhỏ quá, nhà mình có 4 người, đánh răng tắm rửa đều bất tiện." },
+        { "speaker": "A", "zh": "那你对你的新房子满意吗？", "p": "Nà nǐ duì nǐ de xīn fángzi mǎnyì ma?", "en": "Then are you satisfied with your new house?", "vi": "Vậy bạn có hài lòng với ngôi nhà mới không?" },
+        { "speaker": "B", "zh": "除了没有电梯，其他的都很满意。欢迎你来我的新家看看！2层201。", "p": "Chúle méiyǒu diàntī, qítā de dōu hěn mǎnyì. Huānyíng nǐ lái wǒ de xīn jiā kànkan! Èr céng èr líng yī.", "en": "Except for not having an elevator, I'm very satisfied with everything else. Welcome to come visit my new home! 2nd floor, room 201.", "vi": "Trừ việc không có thang máy ra, còn lại đều rất hài lòng. Chào đón bạn đến nhà mới mình chơi nhé! Tầng 2 phòng 201." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Cách dùng từ khóa: 「主要」(chủ yếu): 我不明白这段话主要的意思 / 这个房子主要的问题是洗手间太小; 「对……满意」(hài lòng với...): 你对你的新房子满意吗？",
+    "Exercise (11:16): 1. 好久不见！→ a. 好久不见 | 2. 你最近在做什么？→ c. 忙着搬家 | 3. 你对新房子满意吗？→ c. 比较满意。"
+  ]
+}

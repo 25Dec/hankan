@@ -1,0 +1,132 @@
+{
+  "courseSlug": "hsk-4",
+  "hskLevel": "HSK 4",
+  "moduleIndex": 3,
+  "moduleTitle": "第3周 性格与情感 (WEEK 3 PERSONALITY AND EMOTION)",
+  "itemId": "Hz8T3",
+  "lessonTitle": "第4课 颜色影响心情 (Lesson 4 Colors affect people's feelings)",
+  "itemUrl": "https://www.coursera.org/learn/hsk-4/lecture/Hz8T3/yan-se-ying-xiang-xin-qing-yanse-yingxiang-xinqing",
+  "durationSec": 694,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "研究", "p": "yánjiū", "mEn": "v./n. research", "mVi": "nghiên cứu" },
+    { "w": "证明", "p": "zhèngmíng", "mEn": "v. to prove", "mVi": "chứng minh" },
+    { "w": "感情", "p": "gǎnqíng", "mEn": "n. feeling; emotion", "mVi": "tình cảm, cảm xúc" },
+    { "w": "兴奋", "p": "xīngfèn", "mEn": "adj. excited; excitement", "mVi": "hưng phấn, hào hứng" },
+    { "w": "伤心", "p": "shāngxīn", "mEn": "adj. sad", "mVi": "đau lòng, buồn bã" },
+    { "w": "好处", "p": "hǎochu", "mEn": "n. benefit; advantage", "mVi": "lợi ích, điểm tốt" },
+    { "w": "往往", "p": "wǎngwǎng", "mEn": "adv. often; frequently (regularly)", "mVi": "thường thường, hay" },
+    { "w": "阳光", "p": "yángguāng", "mEn": "n./adj. sunshine; cheerful/sunny", "mVi": "ánh nắng; tươi sáng, cởi mở" },
+    { "w": "生活", "p": "shēnghuó", "mEn": "n. life", "mVi": "cuộc sống" },
+    { "w": "积极", "p": "jījí", "mEn": "adj. positive; active", "mVi": "tích cực" },
+    { "w": "共同", "p": "gòngtóng", "mEn": "adj. common; shared", "mVi": "chung, cùng nhau" },
+    { "w": "浪漫", "p": "làngmàn", "mEn": "adj. romantic", "mVi": "lãng mạn" },
+    { "w": "爱情", "p": "àiqíng", "mEn": "n. love", "mVi": "tình yêu" },
+    { "w": "互相", "p": "hùxiāng", "mEn": "adv. each other", "mVi": "lẫn nhau" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "对……（没）有好处 (có lợi / không có lợi cho…)",
+      "structure": "A + 对 + B + (没)有好处",
+      "useVi": "Cấu trúc đánh giá tác động tích cực hoặc vô ích của một việc/yếu tố A lên đối tượng B.",
+      "timeLabel": "01:24",
+      "examples": [
+        {
+          "zh": "绿色会让我们的眼睛得到休息，对我们的身体也有好处。",
+          "p": "Lǜsè huì ràng wǒmen de yǎnjing dédào xiūxi, duì wǒmen de shēntǐ yě yǒu hǎochu.",
+          "en": "Green lets our eyes rest and is good for our bodies as well.",
+          "vi": "Màu xanh lá giúp mắt chúng ta được nghỉ ngơi và cũng có lợi cho cơ thể."
+        },
+        {
+          "zh": "这对任何人都没有好处。",
+          "p": "Zhè duì rènhé rén dōu méiyǒu hǎochu.",
+          "en": "That benefits no one.",
+          "vi": "Điều này không có lợi cho bất kỳ ai cả."
+        }
+      ]
+    },
+    {
+      "t": "往往 (thường thường — quy luật rút ra từ kinh nghiệm)",
+      "structure": "S + 往往 + V (tình huống mang tính quy luật)",
+      "useVi": "Phó từ chỉ sự việc thường xuyên xảy ra theo một quy luật nhất định trong điều kiện quen thuộc (khác 常常 ở sắc thái tổng kết quy luật).",
+      "timeLabel": "05:23",
+      "examples": [
+        {
+          "zh": "颜色往往会影响人的心情。",
+          "p": "Yánsè wǎngwǎng huì yǐngxiǎng rén de xīnqíng.",
+          "en": "Colors often affect people's feelings.",
+          "vi": "Màu sắc thường ảnh hưởng tới tâm trạng con người."
+        },
+        {
+          "zh": "女孩子们对衣服颜色的选择往往与她们的性格有关。",
+          "p": "Nǚháizimen duì yīfu yánsè de xuǎnzé wǎngwǎng yǔ tāmen de xìnggé yǒuguān.",
+          "en": "Girls' choices about the color of clothes tend to be related to their personalities.",
+          "vi": "Sự lựa chọn màu sắc quần áo của các cô gái thường liên quan tới tính cách của họ."
+        }
+      ]
+    },
+    {
+      "t": "互相 (lẫn nhau)",
+      "structure": "Chủ ngữ số nhiều + 互相 + V (互相信任, 互相照顾, 互相帮助)",
+      "useVi": "Phó từ đặt trước động từ song âm tiết biểu thị hành động tác động qua lại giữa hai bên.",
+      "timeLabel": "08:51",
+      "examples": [
+        {
+          "zh": "（狗）会和人产生感情。",
+          "p": "(Gǒu) huì hé rén chǎnshēng gǎnqíng.",
+          "en": "Dogs can gradually develop affection for people.",
+          "vi": "(Chó) sẽ nảy sinh tình cảm với con người."
+        },
+        {
+          "zh": "人们喜欢养狗，是因为在孤单的时候，狗会陪着他们，互相信任，互相照顾。",
+          "p": "Rénmen xǐhuan yǎng gǒu, shì yīnwèi zài gūdān de shíhou, gǒu huì péizhe tāmen, hùxiāng xìnrèn, hùxiāng zhàogù.",
+          "en": "People like keeping dogs because dogs accompany them when they feel lonely, trusting and taking care of each other.",
+          "vi": "Mọi người thích nuôi chó vì lúc cô đơn chó sẽ bầu bạn với họ, tin tưởng lẫn nhau và chăm sóc lẫn nhau."
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "阅读 1 (Reading 1 · H41003-84-85)",
+      "timeLabel": "01:55",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "科学研究证明，颜色会影响人的心情，不同的颜色会给人带来不同的感情变化。红色会让人变得热情，使人兴奋；黄色和白色让人觉得心情愉快，给人带来快乐；黑色却容易让人感到伤心难过；人们在看到蓝色时会觉得很舒服，会变得安静下来；绿色会让我们的眼睛得到休息，对我们的身体也有好处。",
+          "p": "Kēxué yánjiū zhèngmíng, yánsè huì yǐngxiǎng rén de xīnqíng, bùtóng de yánsè huì gěi rén dàilái bùtóng de gǎnqíng biànhuà. Hóngsè huì ràng rén biànde rèqíng, shǐ rén xīngfèn; huángsè hé báisè ràng rén juéde xīnqíng yúkuài, gěi rén dàilái kuàilè; hēisè què róngyì ràng rén gǎndào shāngxīn nánguò; rénmen zài kàndào lánsè shí huì juéde hěn shūfu, huì biànde ānjìng xiàlái; lǜsè huì ràng wǒmen de yǎnjing dédào xiūxi, duì wǒmen de shēntǐ yě yǒu hǎochu.",
+          "vi": "Nghiên cứu khoa học chứng minh màu sắc ảnh hưởng đến tâm trạng con người, các màu khác nhau đem lại biến đổi cảm xúc khác nhau. Màu đỏ làm con người nhiệt tình, hưng phấn; màu vàng và trắng tạo tâm trạng vui vẻ; màu đen lại dễ khiến người ta buồn bã đau lòng; khi thấy màu xanh lam người ta thấy dễ chịu và lắng dịu lại; màu xanh lá giúp mắt nghỉ ngơi và có lợi cho cơ thể."
+        }
+      ]
+    },
+    {
+      "title": "阅读 2 (Reading 2 · H41001-82-83)",
+      "timeLabel": "06:43",
+      "lines": [
+        {
+          "speaker": "课文",
+          "zh": "研究证明，女孩子们对衣服颜色的选择往往与她们的性格有关。喜欢穿白色衣服的女孩子们性格比较阳光，生活态度积极向上是她们的共同特点；而喜欢红色衣服的女孩子们性格比较浪漫，在爱情上也比较主动。",
+          "p": "Yánjiū zhèngmíng, nǚháizimen duì yīfu yánsè de xuǎnzé wǎngwǎng yǔ tāmen de xìnggé yǒuguān. Xǐhuan chuān báisè yīfu de nǚháizimen xìnggé bǐjiào yángguāng, shēnghuó tàidù jījí xiàngshàng shì tāmen de gòngtóng tèdiǎn; ér xǐhuan hóngsè yīfu de nǚháizimen xìnggé bǐjiào làngmàn, zài àiqíng shang yě bǐjiào zhǔdòng.",
+          "vi": "Nghiên cứu chứng minh sự chọn màu quần áo của các cô gái thường liên quan tới tính cách của họ. Cô gái thích mặc đồ trắng tính cách khá tươi sáng, thái độ sống tích cực hướng lên là đặc điểm chung; còn cô gái thích mặc đồ đỏ tính cách khá lãng mạn và cũng chủ động hơn trong tình yêu."
+        }
+      ]
+    },
+    {
+      "title": "听力短文 (Listening · H41001-38)",
+      "timeLabel": "09:40",
+      "lines": [
+        {
+          "speaker": "听力",
+          "zh": "狗是一种聪明的动物，它能听懂人的话，明白人的心情，会和人产生感情。人们喜欢养狗，是因为在孤单的时候，狗会陪着他们，互相信任，互相照顾。",
+          "p": "Gǒu shì yì zhǒng cōngming de dòngwù, tā néng tīngdǒng rén de huà, míngbai rén de xīnqíng, huì hé rén chǎnshēng gǎnqíng. Rénmen xǐhuan yǎng gǒu, shì yīnwèi zài gūdān de shíhou, gǒu huì péizhe tāmen, hùxiāng xìnrèn, hùxiāng zhàogù.",
+          "vi": "Chó là loài động vật thông minh, nó hiểu lời người nói, hiểu tâm trạng con người và nảy sinh tình cảm với con người. Mọi người thích nuôi chó vì lúc cô đơn chó sẽ bầu bạn cùng họ, tin tưởng và chăm sóc lẫn nhau."
+        }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Câu hỏi Đọc hiểu 1 (04:35): 哪种颜色会让人觉得难受？→ 黑色 (Màu đen).",
+    "Câu hỏi Đọc hiểu 2 (07:31): 女孩子们对衣服颜色的选择与什么有关？→ C. 性格 (Tính cách).",
+    "Câu hỏi Nghe hiểu (10:12): 根据这段话，狗有什么特点？→ B. 聪明 (Thông minh)."
+  ]
+}

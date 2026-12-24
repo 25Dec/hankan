@@ -1,0 +1,51 @@
+{
+  "courseSlug": "hsk-3-part2",
+  "hskLevel": "HSK 3",
+  "moduleIndex": 3,
+  "moduleTitle": "Week 3 Practices and Test Strategies",
+  "itemId": "l5G2t",
+  "lessonTitle": "第五课 书写 Writing",
+  "itemUrl": "https://www.coursera.org/learn/hsk-3-part2/lecture/l5G2t/shu-xie-shu-xie-di-71ti-di-80ti",
+  "durationSec": 522,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "决定", "p": "juédìng", "mEn": "to decide", "mVi": "quyết định" },
+    { "w": "见面", "p": "jiànmiàn", "mEn": "to meet (和/跟……见面)", "mVi": "gặp mặt (động từ ly hợp)" },
+    { "w": "花", "p": "huā", "mEn": "to spend (money, time)", "mVi": "tiêu (tiền), tốn (thời gian)" },
+    { "w": "叔叔", "p": "shūshu", "mEn": "uncle", "mVi": "chú" },
+    { "w": "明白", "p": "míngbai", "mEn": "to understand", "mVi": "hiểu rõ" },
+    { "w": "小心", "p": "xiǎoxīn", "mEn": "careful", "mVi": "cẩn thận" },
+    { "w": "健康", "p": "jiànkāng", "mEn": "health; healthy", "mVi": "sức khỏe, khỏe mạnh" },
+    { "w": "城市", "p": "chéngshì", "mEn": "city", "mVi": "thành phố" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Cấu trúc động từ ly hợp「和/跟 + someone + V.」& Câu chữ「把」trong Viết Phần 1 (H31003)",
+      "structure": "和/跟 + someone + 见面 / 聊天儿 / 结婚  |  Subj. + 把 + O + V + 给 + Người  |  V. + 得 + Adj.",
+      "useVi": "3 quy tắc sắp xếp câu hay ra ở HSK 3 Writing I: (1) Động từ ly hợp đối xứng phải đặt「和/跟 + người」TRƯỚC động từ (我和这个学生很久没见面了); (2) Động từ năng nguyện/tâm lý đứng trước「把」(她决定把手机送给弟弟); (3) Bổ ngữ trình độ「V + 得 + Adj」(他的汉字写得很漂亮).",
+      "examples": [
+        { "zh": "我和这个学生很久没见面了。/ 你们经常在哪儿见面？", "p": "Wǒ hé zhège xuésheng hěn jiǔ méi jiànmiàn le. / Nǐmen jīngcháng zài nǎr jiànmiàn?", "en": "This student and I haven't met for a long time. / Where do you usually meet up?", "vi": "Tôi và học sinh này rất lâu rồi chưa gặp mặt. / Các bạn thường gặp nhau ở đâu?" },
+        { "zh": "她决定把手机送给弟弟。/ 他的汉字写得很漂亮。", "p": "Tā juédìng bǎ shǒujī sòng gěi dìdi. / Tā de Hànzì xiě de hěn piàoliang.", "en": "She decided to give the phone to her younger brother. / His Chinese characters are written very nicely.", "vi": "Cô ấy quyết định tặng điện thoại cho em trai. / Chữ Hán của anh ấy viết rất đẹp." }
+      ],
+      "timeLabel": "07:47"
+    }
+  ],
+  "dialoguesFromSlides": [
+    {
+      "title": "H31003 Writing I & II (Câu 71–80) — Đáp án hoàn chỉnh",
+      "timeLabel": "06:28",
+      "lines": [
+        { "speaker": "71", "zh": "送给 / 她决定 / 把手机 / 弟弟 → 她决定把手机送给弟弟。", "p": "Tā juédìng bǎ shǒujī sòng gěi dìdi.", "en": "She decided to give the cellphone to her younger brother.", "vi": "Cô ấy quyết định tặng chiếc điện thoại cho em trai." },
+        { "speaker": "72", "zh": "见面 / 没 / 我和这个学生 / 很久 / 了 → 我和这个学生很久没见面了。", "p": "Wǒ hé zhège xuésheng hěn jiǔ méi jiànmiàn le.", "en": "This student and I haven't met for a long time.", "vi": "Tôi và học sinh này đã lâu rồi không gặp nhau." },
+        { "speaker": "73", "zh": "经常 / 的 / 春天 / 刮风 / 这个城市 → 这个城市的春天经常刮风。", "p": "Zhège chéngshì de chūntiān jīngcháng guāfēng.", "en": "Spring in this city is often windy.", "vi": "Mùa xuân ở thành phố này thường xuyên có gió." },
+        { "speaker": "74", "zh": "他的汉字 / 写 / 很漂亮 / 得 → 他的汉字写得很漂亮。", "p": "Tā de Hànzì xiě de hěn piàoliang.", "en": "His Chinese characters are written beautifully.", "vi": "Chữ Hán của anh ấy viết rất đẹp." },
+        { "speaker": "75", "zh": "花了 / 叔叔的 / 900块钱 / 太阳镜 → 叔叔的太阳镜花了900块钱。", "p": "Shūshu de tàiyángjìng huā le jiǔbǎi kuài qián.", "en": "Uncle's sunglasses cost 900 yuan.", "vi": "Kính râm của chú tốn 900 tệ." },
+        { "speaker": "76–80", "zh": "76. 4（月 yuè）7号 | 77. 明（白 bái）了？ | 78. 一（千 qiān）万年前 | 79. 小（心 xīn）点儿 | 80. （因 yīn）为健康最重要", "p": "76. yuè(月) | 77. bái(白) | 78. qiān(千) | 79. xīn(心) | 80. yīn(因)", "en": "76. 月 | 77. 白 | 78. 千 | 79. 心 | 80. 因", "vi": "Điền chữ Hán theo Pinyin: 76-月, 77-白, 78-千, 79-心, 80-因." }
+      ]
+    }
+  ],
+  "notesFromSlides": [
+    "Ôn tập cấu trúc từ khóa (05:39 & 07:47): 「花钱 / 花时间」(我花了一个小时学中文); 「和/跟 + ai + 见面 / 聊天儿 / 结婚」.",
+    "Từ vựng hay gặp khi xem bản đồ (Câu 77): 上北、下南、左西、右东 (trên Bắc, dưới Nam, trái Tây, phải Đông)."
+  ]
+}

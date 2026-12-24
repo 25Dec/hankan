@@ -1,0 +1,82 @@
+{
+  "courseSlug": "chinese-for-hsk5",
+  "hskLevel": "HSK 5",
+  "moduleIndex": 4,
+  "moduleTitle": "汉语知识与技能·四 写作篇（一）",
+  "itemId": "7BzTK",
+  "lessonTitle": "第16课 汉语中的实词 (Viết — Thực từ: 10 từ loại & chức năng cú pháp của Danh, Động, Tính từ)",
+  "itemUrl": "https://www.coursera.org/learn/chinese-for-hsk5/lecture/7BzTK/zhi-shi-yu-ji-neng-di-16ke",
+  "durationSec": 408,
+  "extractedFromSlides": true,
+  "vocabFromSlides": [
+    { "w": "实词", "p": "shící", "mEn": "n. content word (notional word)", "mVi": "thực từ" },
+    { "w": "虚词", "p": "xūcí", "mEn": "n. function word", "mVi": "hư từ" },
+    { "w": "区别词", "p": "qūbiécí", "mEn": "n. distinguishing word / attribute word", "mVi": "khu biệt từ (từ thuộc tính: 男/女, 中式/西式)" },
+    { "w": "象声词", "p": "xiàngshēngcí", "mEn": "n. onomatopoeia", "mVi": "từ tượng thanh (哗哗)" },
+    { "w": "叹词", "p": "tàncí", "mEn": "n. interjection", "mVi": "thán từ (啊, 唉)" },
+    { "w": "如今", "p": "rújīn", "mEn": "n. nowadays", "mVi": "ngày nay, hiện nay" },
+    { "w": "实习", "p": "shíxí", "mEn": "v. to do an internship", "mVi": "thực tập" },
+    { "w": "晴朗", "p": "qínglǎng", "mEn": "adj. sunny and cloudless", "mVi": "quang đãng, trong xanh" },
+    { "w": "乖巧", "p": "guāiqiǎo", "mEn": "adj. clever and well-behaved", "mVi": "ngoan ngoãn, lanh lợi" },
+    { "w": "谦虚", "p": "qiānxū", "mEn": "adj. modest; humble", "mVi": "khiêm tốn" }
+  ],
+  "grammarFromSlides": [
+    {
+      "t": "Phân loại 10 thực từ trong tiếng Hán & chức năng cú pháp của Danh từ",
+      "structure": "10 loại thực từ: 名词, 动词, 形容词, 数词, 量词, 代词, 区别词, 副词, 象声词, 叹词 | Danh từ làm: 主语/宾语 · 定语/谓语 · 时间/处所词做状语",
+      "useVi": "Thực từ vừa có nghĩa từ vựng vừa có nghĩa ngữ pháp, có thể đứng độc lập làm thành phần câu. Trong đề Viết HSK 5 Q99 (cho 5 từ viết đoạn văn 80 chữ), 5 từ cho sẵn chủ yếu là thực từ (danh, động, tính, phó). Danh từ không chỉ làm chủ/tân ngữ mà còn làm định ngữ (产品质量), vị ngữ trực tiếp (今天星期四; 他北京人), và trạng ngữ thời gian/nơi chốn (下个月我就毕业了; 咱们北京见).",
+      "timeLabel": "03:31",
+      "examples": [
+        {
+          "zh": "产品质量是企业的生命。",
+          "p": "Chǎnpǐn zhìliàng shì qǐyè de shēngmìng.",
+          "en": "Product quality is the lifeblood of an enterprise.",
+          "vi": "Chất lượng sản phẩm là sinh mệnh của doanh nghiệp. (danh từ làm định ngữ)"
+        },
+        {
+          "zh": "今天星期四。/ 他北京人，我上海人。",
+          "p": "Jīntiān xīngqīsì. / Tā Běijīngrén, wǒ Shànghǎirén.",
+          "en": "Today is Thursday. / He is from Beijing, I am from Shanghai.",
+          "vi": "Hôm nay thứ Năm. / Anh ấy người Bắc Kinh, tôi người Thượng Hải. (danh từ làm vị ngữ)"
+        },
+        {
+          "zh": "下个月我就大学毕业了。/ 咱们北京见。",
+          "p": "Xià ge yuè wǒ jiù dàxué bìyè le. / Zánmen Běijīng jiàn.",
+          "en": "Next month I'll graduate from university. / See you in Beijing.",
+          "vi": "Tháng sau tôi tốt nghiệp đại học rồi. / Hẹn gặp nhau ở Bắc Kinh nhé. (thời gian/nơi chốn làm trạng ngữ)"
+        }
+      ]
+    },
+    {
+      "t": "Chức năng cú pháp của Động từ & Tính từ trong viết đoạn HSK 5",
+      "structure": "Động từ: 谓语 (chính) · 主语/宾语 (学习是一件… / 喜欢打球) · 定语 (做饭的人) | Tính từ: 定语 (chính) · 谓语 · 状语 (安静地学习) · 补语 (算得快) · 主/宾语",
+      "useVi": "Nắm đúng vị trí cú pháp của động từ và tính từ giúp tránh lỗi ngữ pháp khi viết đoạn Q99–Q100: động từ có thể danh từ hóa làm chủ ngữ (跑步能给人带来愉快的感受) hoặc định ngữ (打开的电脑); tính từ ngoài làm định ngữ/vị ngữ còn làm trạng ngữ (+地), bổ ngữ (+得), và chủ/tân ngữ (健康是每个人的愿望; 现在大家都喜欢瘦).",
+      "timeLabel": "05:24",
+      "examples": [
+        {
+          "zh": "学习是一件既辛苦又有意义的事情。",
+          "p": "Xuéxí shì yí jiàn jì xīnkǔ yòu yǒu yìyì de shìqing.",
+          "en": "Studying is something both hard and meaningful.",
+          "vi": "Học tập là một việc vừa vất vả vừa có ý nghĩa. (động từ làm chủ ngữ)"
+        },
+        {
+          "zh": "他在图书馆安静地学习。/ 红红算得快，明明算得慢。",
+          "p": "Tā zài túshūguǎn ānjìng de xuéxí. / Hónghong suànde kuài, Míngming suànde màn.",
+          "en": "He studies quietly in the library. / Honghong calculates fast, Mingming calculates slowly.",
+          "vi": "Anh ấy học tập yên tĩnh trong thư viện. / Hồng Hồng tính nhanh, Minh Minh tính chậm. (tính từ làm trạng ngữ & bổ ngữ)"
+        },
+        {
+          "zh": "健康是每个人的愿望。/ 现在大家都喜欢瘦。",
+          "p": "Jiànkāng shì měi ge rén de yuànwàng. / Xiànzài dàjiā dōu xǐhuan shòu.",
+          "en": "Health is everyone's wish. / Nowadays everyone likes being slim.",
+          "vi": "Sức khỏe là nguyện vọng của mỗi người. / Hiện nay ai cũng thích gầy. (tính từ làm chủ ngữ & tân ngữ)"
+        }
+      ]
+    }
+  ],
+  "dialoguesFromSlides": [],
+  "notesFromSlides": [
+    "HSK 5 có tổng cộng 2.500 từ, chia làm hai nhóm lớn: 词 = 实词 + 虚词 (00:36).",
+    "Ví dụ 5 thực từ trong đề mẫu HSK 5 Q99: 名词 (家乡、如今), 动词 (想念、熟悉), 副词 (偶尔)."
+  ]
+}
