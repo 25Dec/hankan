@@ -5,6 +5,7 @@ import type { Grade } from 'ts-fsrs';
 import {
   Archive,
   BookMarked,
+  BookOpen,
   Compass,
   Download,
   Layers,
@@ -39,13 +40,14 @@ import {
 } from '@/components/ui/dialog';
 import { CurriculumView } from '@/components/CurriculumView';
 import { HskCourseView } from '@/components/HskCourseView';
+import { MinnaN5View } from '@/components/MinnaN5View';
 import { LookupView } from '@/components/LookupView';
 import { LibraryView } from '@/components/LibraryView';
 import { SrsView } from '@/components/SrsView';
 
-type Tab = 'curriculum' | 'hsk' | 'lookup' | 'library' | 'srs';
+type Tab = 'curriculum' | 'hsk' | 'n5' | 'lookup' | 'library' | 'srs';
 
-const VALID_TABS = new Set<Tab>(['curriculum', 'hsk', 'lookup', 'library', 'srs']);
+const VALID_TABS = new Set<Tab>(['curriculum', 'hsk', 'n5', 'lookup', 'library', 'srs']);
 
 interface ToastState {
   msg: string;
@@ -93,7 +95,7 @@ function writeUrlState(tab: Tab, lessonId: string | null) {
   const url = new URL(window.location.href);
   if (tab === 'curriculum') url.searchParams.delete('tab');
   else url.searchParams.set('tab', tab);
-  if (lessonId && (tab === 'curriculum' || tab === 'hsk')) url.searchParams.set('lesson', lessonId);
+  if (lessonId && (tab === 'curriculum' || tab === 'hsk' || tab === 'n5')) url.searchParams.set('lesson', lessonId);
   else url.searchParams.delete('lesson');
   window.history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
 }
@@ -102,6 +104,7 @@ export function HankanApp() {
   const [tab, setTab] = useState<Tab>('curriculum');
   const [curriculumLessonId, setCurriculumLessonId] = useState<string | null>(null);
   const [hskLessonId, setHskLessonId] = useState<string | null>(null);
+  const [n5LessonNum, setN5LessonNum] = useState<number | null>(null);
   const [dataset, setDataset] = useState<HankanDataset | null>(null);
   const [curriculum, setCurriculum] = useState<CurriculumDataset | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -149,6 +152,10 @@ export function HankanApp() {
     setTab(initial.tab);
     if (initial.tab === 'curriculum' && initial.lessonId) setCurriculumLessonId(initial.lessonId);
     if (initial.tab === 'hsk' && initial.lessonId) setHskLessonId(initial.lessonId);
+    if (initial.tab === 'n5' && initial.lessonId) {
+      const parsedNum = Number(initial.lessonId);
+      if (Number.isInteger(parsedNum) && parsedNum >= 1 && parsedNum <= 25) setN5LessonNum(parsedNum);
+    }
 
     const mq = window.matchMedia('(prefers-color-scheme: dark)');
     const onMqChange = (e: MediaQueryListEvent) => setSystemDark(e.matches);
@@ -171,9 +178,16 @@ export function HankanApp() {
 
   useEffect(() => {
     if (!mounted) return;
-    const activeLesson = tab === 'curriculum' ? curriculumLessonId : tab === 'hsk' ? hskLessonId : null;
+    const activeLesson =
+      tab === 'curriculum'
+        ? curriculumLessonId
+        : tab === 'hsk'
+          ? hskLessonId
+          : tab === 'n5' && n5LessonNum
+            ? String(n5LessonNum)
+            : null;
     writeUrlState(tab, activeLesson);
-  }, [mounted, tab, curriculumLessonId, hskLessonId]);
+  }, [mounted, tab, curriculumLessonId, hskLessonId, n5LessonNum]);
 
   useEffect(() => {
     let active = true;
@@ -382,6 +396,7 @@ export function HankanApp() {
   }> = [
     { id: 'curriculum', label: 'Lộ trình', mobileLabel: 'Lộ trình', icon: Compass },
     { id: 'hsk', label: 'Học phần HSK', mobileLabel: 'HSK 1–6', icon: Layers },
+    { id: 'n5', label: 'Học phần N5', mobileLabel: 'Minna N5', icon: BookOpen },
     { id: 'lookup', label: 'Tra cứu', mobileLabel: 'Tra cứu', icon: Search },
     { id: 'library', label: 'Thư viện', mobileLabel: 'Thư viện', icon: BookMarked },
     {
@@ -599,6 +614,17 @@ export function HankanApp() {
                 </Button>
               </div>
             )
+          )}
+
+          {dataset && index && tab === 'n5' && (
+            <MinnaN5View
+              index={index}
+              mappings={effectiveMappings}
+              srsIds={srsIds}
+              activeLessonNum={n5LessonNum}
+              onActiveLessonChange={setN5LessonNum}
+              onToggleSrs={(m) => void handleToggleSrs(m)}
+            />
           )}
 
           {dataset && index && tab === 'lookup' && (

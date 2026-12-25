@@ -277,7 +277,8 @@
       "n": 3,
       "t": "Vなければ なりません。",
       "syn": "Phải làm V",
-      "note": "Có trong mục lục slide #2 và Chapter 5 của transcript; không có slide ví dụ riêng trong khung hình trích xuất."
+      "ex": "薬を 飲まなければ なりません。 / 毎日 勉強しなければ なりません。",
+      "note": "Có trong mục lục slide #2 và Chapter 5 của transcript; ví dụ bổ sung theo mẫu chuẩn Minna 17."
     },
     {
       "n": 4,
@@ -289,13 +290,15 @@
       "n": 5,
       "t": "N は ～V",
       "syn": "Đưa danh từ/tân ngữ làm chủ đề câu với trợ từ は",
-      "note": "Có trong Chapter 7 của transcript; không có slide chi tiết trong khung hình trích xuất."
+      "ex": "この 荷物は ここに 置いてください。",
+      "note": "Có trong Chapter 7 của transcript; ví dụ bổ sung theo mẫu chuẩn Minna 17."
     },
     {
       "n": 6,
       "t": "Mốc thời gian + までに",
       "syn": "Hạn chót là... (trước/chậm nhất là mốc thời gian đó)",
-      "note": "Có trong Chapter 8 của transcript; không có slide chi tiết trong khung hình trích xuất."
+      "ex": "金曜日までに レポートを 出してください。",
+      "note": "Có trong Chapter 8 của transcript; ví dụ bổ sung theo mẫu chuẩn Minna 17."
     }
   ]
 }

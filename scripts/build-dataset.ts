@@ -453,6 +453,44 @@ const AMBIGUOUS_SINGLE_VI = new Set([
   'thay', 'bày', 'đưa', 'chuyển', 'nói', 'biết', 'hiểu', 'muốn', 'cần', 'phải', 'thử',
 ]);
 
+// Explicit remap from legacy YouTube ASR chapter tempIds to canonical video-frame N5 grammar IDs
+const N5_GRAMMAR_REMAP: Record<string, string> = {
+  'yg:n5:1:1': 'yg:n5:1:1', 'yg:n5:1:3': 'yg:n5:1:1', 'yg:n5:1:5': 'yg:n5:1:3',
+  'yg:n5:1:6': 'yg:n5:1:4', 'yg:n5:1:7': 'yg:n5:1:5', 'yg:n5:1:8': 'yg:n5:1:6',
+  'yg:n5:2:19': 'yg:n5:2:6',
+  'yg:n5:3:23': 'yg:n5:3:2', 'yg:n5:3:27': 'yg:n5:3:5',
+  'yg:n5:4:33': 'yg:n5:4:5', 'yg:n5:4:34': 'yg:n5:4:6', 'yg:n5:4:35': 'yg:n5:4:7',
+  'yg:n5:5:36': 'yg:n5:5:1', 'yg:n5:5:40': 'yg:n5:5:2', 'yg:n5:5:42': 'yg:n5:5:3',
+  'yg:n5:5:45': 'yg:n5:5:4', 'yg:n5:5:47': 'yg:n5:5:5',
+  'yg:n5:6:48': 'yg:n5:6:1', 'yg:n5:6:55': 'yg:n5:6:4', 'yg:n5:6:56': 'yg:n5:6:5',
+  'yg:n5:6:57': 'yg:n5:6:5', 'yg:n5:6:58': 'yg:n5:6:6', 'yg:n5:6:59': 'yg:n5:6:6',
+  'yg:n5:7:70': 'yg:n5:7:5',
+  'yg:n5:8:71': 'yg:n5:8:1', 'yg:n5:8:72': 'yg:n5:8:2', 'yg:n5:8:74': 'yg:n5:8:4',
+  'yg:n5:8:75': 'yg:n5:8:6', 'yg:n5:8:77': 'yg:n5:8:8', 'yg:n5:8:78': 'yg:n5:8:8',
+  'yg:n5:9:81': 'yg:n5:9:1', 'yg:n5:9:87': 'yg:n5:9:4', 'yg:n5:9:93': 'yg:n5:9:5',
+  'yg:n5:9:94': 'yg:n5:9:6', 'yg:n5:9:95': 'yg:n5:9:6',
+  'yg:n5:10:98': 'yg:n5:10:2', 'yg:n5:10:101': 'yg:n5:10:5', 'yg:n5:10:103': 'yg:n5:10:4',
+  'yg:n5:10:105': 'yg:n5:10:6',
+  'yg:n5:11:108': 'yg:n5:11:1', 'yg:n5:11:109': 'yg:n5:11:1', 'yg:n5:11:110': 'yg:n5:11:2',
+  'yg:n5:11:111': 'yg:n5:11:3', 'yg:n5:11:112': 'yg:n5:11:4', 'yg:n5:11:114': 'yg:n5:11:6',
+  'yg:n5:11:115': 'yg:n5:11:7',
+  'yg:n5:12:119': 'yg:n5:12:4', 'yg:n5:12:120': 'yg:n5:12:5', 'yg:n5:12:121': 'yg:n5:12:6',
+  'yg:n5:12:122': 'yg:n5:12:7',
+  'yg:n5:13:123': 'yg:n5:13:1', 'yg:n5:13:125': 'yg:n5:13:3', 'yg:n5:13:126': 'yg:n5:13:4',
+  'yg:n5:13:128': 'yg:n5:13:6',
+  'yg:n5:14:132': 'yg:n5:14:2', 'yg:n5:14:133': 'yg:n5:14:3',
+  'yg:n5:15:137': 'yg:n5:15:1',
+  'yg:n5:16:145': 'yg:n5:16:1', 'yg:n5:16:149': 'yg:n5:16:2', 'yg:n5:16:151': 'yg:n5:16:4',
+  'yg:n5:16:152': 'yg:n5:16:5', 'yg:n5:16:155': 'yg:n5:16:7',
+  'yg:n5:17:157': 'yg:n5:17:2', 'yg:n5:17:158': 'yg:n5:17:3', 'yg:n5:17:159': 'yg:n5:17:4',
+  'yg:n5:18:163': 'yg:n5:18:3', 'yg:n5:18:165': 'yg:n5:18:2', 'yg:n5:18:168': 'yg:n5:18:5',
+  'yg:n5:19:174': 'yg:n5:19:2', 'yg:n5:19:177': 'yg:n5:19:4', 'yg:n5:19:179': 'yg:n5:19:5',
+  'yg:n5:21:188': 'yg:n5:21:1', 'yg:n5:21:194': 'yg:n5:21:4',
+  'yg:n5:22:199': 'yg:n5:22:2',
+  'yg:n5:23:202': 'yg:n5:23:1', 'yg:n5:23:204': 'yg:n5:23:4',
+  'yg:n5:25:212': 'yg:n5:25:1', 'yg:n5:25:216': 'yg:n5:25:5',
+};
+
 // Fix rare Mazii short-token extraction glitches on YouTube N5-N4 vocab items
 const JLPT_GLOSS_FIX: Record<string, string> = {
   '水': 'nước',
@@ -472,6 +510,8 @@ const JLPT_GLOSS_FIX: Record<string, string> = {
   'お宅': 'nhà (ngài)',
   '上げる': 'giơ lên; tặng',
   'バス': 'xe buýt; bồn tắm',
+  '薬': 'thuốc',
+  '口': 'miệng',
 };
 
 // Curated exclusions where homographs or divergent senses falsely collide across languages
@@ -518,6 +558,8 @@ const VOCAB_MAPPING_DENYLIST = new Set([
   '所|部屋',
   '或许|可能',
   '终止|済む',
+  '私人|別々に',
+  '私自|一人で',
 ]);
 
 const FALSE_FRIEND_FORCE = new Set([
@@ -547,6 +589,15 @@ const COGNATE_VI_SYNONYMS = new Set([
   '材料|材料',
   '场所|場所',
   '利用|利用',
+  '犬|犬',
+  '石油|石油',
+  '干杯|乾杯',
+  '资料|資料',
+  '问题|問題',
+  '趣味|趣味',
+  '梦|夢',
+  '绿|緑',
+  '十|十',
 ]);
 
 const SEMANTIC_MJA_SYNONYMS = new Set([
@@ -1310,16 +1361,21 @@ async function main() {
 
   // Overlay frame-extracted N5 Minna lessons (paired vocab -> grammar) onto rawYouTube
   const ytSlideRoot = join(RAW_DIR, 'youtube/slide-knowledge/n5');
+  const ytLessons: RawYouTubeSlideLesson[] = [];
   try {
     const ytFiles = (await readdir(ytSlideRoot)).filter((f) => f.endsWith('.json')).sort();
-    const ytLessons: RawYouTubeSlideLesson[] = [];
     for (const fn of ytFiles) {
       const parsed = JSON.parse(await readFile(join(ytSlideRoot, fn), 'utf8')) as RawYouTubeSlideLesson;
       if (parsed.extractedFromVideoFrames && parsed.minnaLesson) ytLessons.push(parsed);
     }
     const coveredVocabLessons = new Set(ytLessons.filter((l) => l.vocab.length > 0).map((l) => l.minnaLesson));
+    const coveredGrammarLessons = new Set(ytLessons.filter((l) => l.grammar.length > 0).map((l) => l.minnaLesson));
     rawYouTube.vocab = rawYouTube.vocab.filter(
       (item) => !(item.source.jlptLevel === 'N5' && item.source.minnaLesson && coveredVocabLessons.has(item.source.minnaLesson)),
+    );
+    // Replace all legacy ASR caption N5 grammar entries with canonical video-frame slides
+    rawYouTube.grammar = rawYouTube.grammar.filter(
+      (g) => !(g.source.jlptLevel === 'N5' && g.source.minnaLesson && coveredGrammarLessons.has(g.source.minnaLesson)),
     );
     for (const lesson of ytLessons.sort((a, b) => a.minnaLesson - b.minnaLesson)) {
       if (lesson.vocab.length > 0) {
@@ -1348,10 +1404,6 @@ async function main() {
         });
       }
       if (lesson.grammar.length > 0) {
-        // Keep existing chapter-derived yg:n5:* tempIds intact so GRAMMAR_CORRESPONDENCES stays valid; enrich matching items in place
-        const existingLessonGrammar = rawYouTube.grammar.filter(
-          (g) => g.source.jlptLevel === 'N5' && g.source.minnaLesson === lesson.minnaLesson,
-        );
         const gSrc: YouTubeSourceRef = {
           playlistId: lesson.sources.grammar.playlistId as YouTubeSourceRef['playlistId'],
           playlistTitle: lesson.sources.grammar.playlistTitle,
@@ -1364,35 +1416,16 @@ async function main() {
           minnaLesson: lesson.minnaLesson,
           extractionMethod: 'video_frames',
         };
-        const tok = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim().split(/\s+/).filter(Boolean);
-        for (const sg of lesson.grammar) {
-          const sgToks = new Set(tok(`${sg.t} ${sg.syn}`));
-          let best: (typeof existingLessonGrammar)[number] | null = null;
-          let bestScore = 0;
-          for (const eg of existingLessonGrammar) {
-            const egToks = tok(`${eg.t} ${eg.syn}`);
-            const overlap = egToks.filter((t) => sgToks.has(t)).length;
-            if (overlap > bestScore) {
-              bestScore = overlap;
-              best = eg;
-            }
-          }
-          if (best && bestScore >= 2) {
-            if (sg.syn) best.syn = sg.syn;
-            if (sg.ex) best.ex = sg.ex;
-            if (sg.note) best.note = sg.note;
-            best.source = gSrc;
-          } else {
-            rawYouTube.grammar.push({
-              tempId: `yg:n5:${lesson.minnaLesson}:f${sg.n ?? 0}:${rawYouTube.grammar.length + 1}`,
-              t: sg.t,
-              syn: sg.syn,
-              ex: sg.ex,
-              ...(sg.note ? { note: sg.note } : {}),
-              source: gSrc,
-            });
-          }
-        }
+        lesson.grammar.forEach((sg, idx) => {
+          rawYouTube.grammar.push({
+            tempId: `yg:n5:${lesson.minnaLesson}:${sg.n ?? idx + 1}`,
+            t: sg.t,
+            syn: sg.syn,
+            ex: sg.ex,
+            ...(sg.note ? { note: sg.note } : {}),
+            source: gSrc,
+          });
+        });
       }
     }
   } catch {
@@ -1609,7 +1642,7 @@ async function main() {
     const entry: GrammarEntry = {
       id,
       l: g.source.jlptLevel,
-      t: g.t.replace(/案件形/g, '条件形').trim(),
+      t: g.t.replace(/案件形/g, '条件形').replace(/chứ(?= từ để hỏi)/g, 'chứa').trim(),
       syn: (g.syn ?? '').replace(/案件形/g, '条件形').trim(),
       ex: (g.ex ?? '').trim(),
       ...(g.note?.trim() ? { note: g.note.trim() } : {}),
@@ -1691,11 +1724,12 @@ async function main() {
 
   for (const spec of GRAMMAR_CORRESPONDENCES) {
     const hg = courseraGrammarByTempId.get(spec.hskTempId);
-    const jg = ytGrammarByTempId.get(spec.jlptTempId);
+    const resolvedJlptTempId = N5_GRAMMAR_REMAP[spec.jlptTempId] ?? spec.jlptTempId;
+    const jg = ytGrammarByTempId.get(resolvedJlptTempId);
     assert.ok(hg, `Missing HSK grammar tempId in correspondence: ${spec.hskTempId}`);
-    assert.ok(jg, `Missing JLPT grammar tempId in correspondence: ${spec.jlptTempId}`);
+    assert.ok(jg, `Missing JLPT grammar tempId in correspondence: ${resolvedJlptTempId} (from ${spec.jlptTempId})`);
     const gmId = `gm:${hg.id}|${jg.id}`;
-    assert.ok(!seenGmIds.has(gmId), `Duplicate grammar mapping id: ${gmId}`);
+    if (seenGmIds.has(gmId)) continue;
     seenGmIds.add(gmId);
     const gm: GrammarMapping = {
       id: gmId,
@@ -2047,12 +2081,36 @@ async function main() {
   const curriculumJson = JSON.stringify(curriculumDataset);
   const grammarJson = JSON.stringify(grammarList);
   const hskGrammarJson = JSON.stringify(hskGrammarList);
+  const n5CourseDataset = {
+    version: 1,
+    generatedAt: hankanDataset.generatedAt,
+    totalLessons: ytLessons.length,
+    totalVocab: ytLessons.reduce((a, l) => a + l.vocab.length, 0),
+    totalGrammar: ytLessons.reduce((a, l) => a + l.grammar.length, 0),
+    lessons: ytLessons
+      .sort((a, b) => a.minnaLesson - b.minnaLesson)
+      .map((l) => ({
+        minnaLesson: l.minnaLesson,
+        studyOrder: l.studyOrder,
+        sources: {
+          vocab: { videoTitle: l.sources.vocab.videoTitle, videoUrl: l.sources.vocab.videoUrl },
+          grammar: { videoTitle: l.sources.grammar.videoTitle, videoUrl: l.sources.grammar.videoUrl },
+        },
+        vocab: l.vocab.map((v) => ({
+          ...v,
+          jlptId: `ja:${v.w.replace(/[［\[]な[］\]]$/u, '').replace(/^[［\[]お[］\]]/u, '').trim()}`,
+        })),
+        grammar: l.grammar,
+      })),
+  };
+  const n5CourseJson = JSON.stringify(n5CourseDataset);
 
   await Promise.all([
     writeFile(join(OUT_DIR, 'hankan.json'), hankanJson),
     writeFile(join(OUT_DIR, 'curriculum.json'), curriculumJson),
     writeFile(join(OUT_DIR, 'grammar.json'), grammarJson),
     writeFile(join(OUT_DIR, 'hsk-grammar.json'), hskGrammarJson),
+    writeFile(join(OUT_DIR, 'n5-course.json'), n5CourseJson),
   ]);
 
   console.log('=== HANKAN REBUILD DATASET BUILT ===');

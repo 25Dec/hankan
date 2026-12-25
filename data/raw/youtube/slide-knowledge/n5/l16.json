@@ -418,25 +418,29 @@
       "n": 4,
       "t": "S は N が A です。",
       "syn": "Miêu tả một bộ phận hoặc đặc điểm của đối tượng S",
-      "note": "Có trong mục lục slide #2 (N1 は N2 が A です) và Chapter 8 của transcript; không có slide chi tiết trong khung hình trích xuất."
+      "ex": "マリアさんは 髪が 長いです。 / 象は 鼻が 長いです。",
+      "note": "Có trong mục lục slide #2 và Chapter 8 của transcript; ví dụ bổ sung theo mẫu chuẩn Minna 16."
     },
     {
       "n": 5,
       "t": "V1てから、V2。",
       "syn": "Làm V2 sau khi hành động V1 đã kết thúc (V1 có thể là tiền đề/điều kiện cho V2)",
-      "note": "Thì của câu do động từ cuối biểu thị (slide #14)."
+      "ex": "仕事が 終わってから、飲みに行きます。",
+      "note": "Thì của câu do động từ cuối biểu thị (slide #14); ví dụ bổ sung theo mẫu chuẩn Minna 16."
     },
     {
       "n": 6,
       "t": "N を Vます (ra khỏi địa điểm / xuống phương tiện)",
       "syn": "Ra khỏi một địa điểm hoặc xuống phương tiện (N phương tiện を おります)",
-      "note": "Có trong mục lục slide #2 và Chapter 10–11 của transcript; không có slide chi tiết trong khung hình trích xuất."
+      "ex": "大学を 出ます。 / 京都駅で 電車を 降ります。",
+      "note": "Có trong mục lục slide #2 và Chapter 10–11 của transcript; ví dụ bổ sung theo mẫu chuẩn Minna 16."
     },
     {
       "n": 7,
       "t": "どうやって / どれ・どの",
       "syn": "どうやって: hỏi cách thức; どれ・どの: hỏi lựa chọn cái nào",
-      "note": "Có trong mục lục slide #2 và Chapter 12 của transcript; không có slide chi tiết trong khung hình trích xuất."
+      "ex": "大学まで どうやって 行きますか。 / 田中さんの かばんは どれですか。",
+      "note": "Có trong mục lục slide #2 và Chapter 12 của transcript; ví dụ bổ sung theo mẫu chuẩn Minna 16."
     }
   ]
 }

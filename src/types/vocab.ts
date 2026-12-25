@@ -115,6 +115,45 @@ export interface SlideDialogue {
   lines: SlideDialogueLine[];
 }
 
+export interface N5CourseVocabItem {
+  n?: number;
+  w: string;
+  r: string;
+  m: string;
+  jlptId: string;
+  ex?: string;
+  exVi?: string;
+  note?: string;
+}
+
+export interface N5CourseGrammarItem {
+  n?: number;
+  t: string;
+  syn: string;
+  ex?: string;
+  note?: string;
+}
+
+export interface N5CourseLesson {
+  minnaLesson: number;
+  studyOrder: Array<'vocab' | 'grammar'>;
+  sources: {
+    vocab: { videoTitle: string; videoUrl: string };
+    grammar: { videoTitle: string; videoUrl: string };
+  };
+  vocab: N5CourseVocabItem[];
+  grammar: N5CourseGrammarItem[];
+}
+
+export interface N5CourseDataset {
+  version: 1;
+  generatedAt: string;
+  totalLessons: number;
+  totalVocab: number;
+  totalGrammar: number;
+  lessons: N5CourseLesson[];
+}
+
 export interface HskGrammarEntry {
   id: string;
   l: HskLevel;
