@@ -1,0 +1,376 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 1,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 1,
+      "videoId": "sp03hzSccy8",
+      "videoTitle": "Minna Vocabulary 1 - Lesson 1 - Learning Japanese Minna no Nihongo 1 | Free Basic Japanese N5 Lea...",
+      "videoUrl": "https://www.youtube.com/watch?v=sp03hzSccy8&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=1",
+      "durationSec": 3277.4,
+      "slideCount": 40
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 1,
+      "videoId": "YBI4nM5HC4c",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 1 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=YBI4nM5HC4c&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=1",
+      "durationSec": 6877.4,
+      "slideCount": 55
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "私",
+      "r": "わたし",
+      "m": "tôi",
+      "ex": "わたしは チャーです。",
+      "exVi": "Tôi (mình) là Trà."
+    },
+    {
+      "n": 2,
+      "w": "私たち",
+      "r": "わたしたち",
+      "m": "chúng tôi",
+      "ex": "わたしたちは りゅうがくせいです。",
+      "exVi": "Chúng tôi là du học sinh."
+    },
+    {
+      "n": 3,
+      "w": "あなた",
+      "r": "あなた",
+      "m": "bạn",
+      "ex": "あなたは りゅうがくせいですか？",
+      "exVi": "Bạn là du học sinh phải không?"
+    },
+    {
+      "n": 4,
+      "w": "あの人",
+      "r": "あのひと",
+      "m": "người đó"
+    },
+    {
+      "n": 5,
+      "w": "あの方",
+      "r": "あのかた",
+      "m": "vị kia",
+      "ex": "あのかたは どなたですか？",
+      "exVi": "Vị kia là ai vậy?"
+    },
+    {
+      "n": 6,
+      "w": "皆さん",
+      "r": "みなさん",
+      "m": "mọi người",
+      "ex": "みなさん、こんにちは。チャーです。",
+      "exVi": "Xin chào mọi người. Mình là Trà."
+    },
+    {
+      "n": 7,
+      "w": "～さん",
+      "r": "～さん",
+      "m": "anh, chị, ông, bà,...",
+      "note": "Thêm sau tên người để thể hiện lịch sự",
+      "ex": "チャーさん"
+    },
+    {
+      "n": 8,
+      "w": "～ちゃん",
+      "r": "～ちゃん",
+      "m": "bé, em (hậu tố tên trẻ em)",
+      "note": "Thêm sau tên của trẻ em thay cho ～さん"
+    },
+    {
+      "n": 9,
+      "w": "～くん",
+      "r": "～くん",
+      "m": "cậu, bé (hậu tố tên bé trai)",
+      "note": "Thêm sau tên bé trai"
+    },
+    {
+      "n": 10,
+      "w": "人",
+      "r": "じん",
+      "m": "người (hậu tố quốc tịch)",
+      "ex": "わたしは ベトナムじんです。",
+      "exVi": "Tôi là người Việt Nam."
+    },
+    {
+      "n": 11,
+      "w": "先生",
+      "r": "せんせい",
+      "m": "thầy, cô",
+      "ex": "せんせいは にほんじんです。",
+      "exVi": "(Cô) giáo là người Nhật Bản."
+    },
+    {
+      "n": 12,
+      "w": "教師",
+      "r": "きょうし",
+      "m": "giáo viên",
+      "ex": "キムラさんは きょうしです。"
+    },
+    {
+      "n": 13,
+      "w": "学生",
+      "r": "がくせい",
+      "m": "học sinh"
+    },
+    {
+      "n": 14,
+      "w": "会社員",
+      "r": "かいしゃいん",
+      "m": "nhân viên công ty",
+      "ex": "ヤマダさんは かいしゃいんです。",
+      "exVi": "Anh Yamada là nhân viên công ty."
+    },
+    {
+      "n": 15,
+      "w": "社員",
+      "r": "しゃいん",
+      "m": "nhân viên công ty ～",
+      "ex": "チャーさんは ミナトのしゃいんです。"
+    },
+    {
+      "n": 16,
+      "w": "銀行員",
+      "r": "ぎんこういん",
+      "m": "nhân viên ngân hàng",
+      "ex": "あのひとは ぎんこういんです。"
+    },
+    {
+      "n": 17,
+      "w": "医者",
+      "r": "いしゃ",
+      "m": "bác sĩ",
+      "ex": "あのかたは いしゃです。"
+    },
+    {
+      "n": 18,
+      "w": "研究者",
+      "r": "けんきゅうしゃ",
+      "m": "nhà nghiên cứu",
+      "ex": "ジュンさんは けんきゅうしゃです。",
+      "exVi": "Anh Jun là nhà nghiên cứu."
+    },
+    {
+      "n": 19,
+      "w": "エンジニア",
+      "r": "エンジニア",
+      "m": "kỹ sư",
+      "ex": "ナムさんは エンジニアです。"
+    },
+    {
+      "n": 20,
+      "w": "大学",
+      "r": "だいがく",
+      "m": "trường đại học",
+      "ex": "さくらだいがく"
+    },
+    {
+      "n": 21,
+      "w": "病院",
+      "r": "びょういん",
+      "m": "bệnh viện",
+      "ex": "とうきょう びょういん"
+    },
+    {
+      "n": 22,
+      "w": "～歳",
+      "r": "～さい",
+      "m": "tuổi",
+      "ex": "わたしは じゅうはっさいです。"
+    },
+    {
+      "n": 23,
+      "w": "何歳",
+      "r": "なんさい",
+      "m": "bao nhiêu tuổi"
+    },
+    {
+      "n": 24,
+      "w": "はい",
+      "r": "はい",
+      "m": "vâng, dạ",
+      "ex": "はい。チャーです。",
+      "exVi": "Vâng. Trà đây ạ."
+    },
+    {
+      "n": 25,
+      "w": "いいえ",
+      "r": "いいえ",
+      "m": "không",
+      "ex": "いいえ。わたし じゃありません。",
+      "exVi": "Không. Không phải tôi đâu."
+    },
+    {
+      "n": 26,
+      "w": "はじめまして",
+      "r": "はじめまして",
+      "m": "rất hân hạnh được gặp anh/chị"
+    },
+    {
+      "n": 27,
+      "w": "～から来ました",
+      "r": "～から きました",
+      "m": "tôi đến từ ～",
+      "ex": "わたしは ベトナムから きました。"
+    },
+    {
+      "n": 28,
+      "w": "どうぞ よろしく［お願いします］",
+      "r": "どうぞ よろしく おねがいします",
+      "m": "rất hân hạnh được làm quen với anh/chị"
+    },
+    {
+      "n": 29,
+      "w": "お名前は",
+      "r": "おなまえは",
+      "m": "anh/chị tên là gì"
+    },
+    {
+      "n": 30,
+      "w": "アメリカ",
+      "r": "アメリカ",
+      "m": "Mỹ",
+      "ex": "あなたは アメリカじんですか？",
+      "exVi": "Bạn là người Mỹ phải không?"
+    },
+    {
+      "n": 31,
+      "w": "イギリス",
+      "r": "イギリス",
+      "m": "Anh",
+      "ex": "ランは イギリスじん じゃありません。",
+      "exVi": "Lan không phải là người Anh."
+    },
+    {
+      "n": 32,
+      "w": "インド",
+      "r": "インド",
+      "m": "Ấn Độ",
+      "ex": "あのかたは インドじんですか？",
+      "exVi": "Vị kia có phải là người Ấn Độ không?"
+    },
+    {
+      "n": 33,
+      "w": "インドネシア",
+      "r": "インドネシア",
+      "m": "Indonesia",
+      "ex": "インドネシアじんは だれですか？"
+    },
+    {
+      "n": 34,
+      "w": "韓国",
+      "r": "かんこく",
+      "m": "Hàn Quốc",
+      "ex": "かんこくじんは どなたですか？",
+      "exVi": "Người Hàn Quốc là vị nào vậy?"
+    },
+    {
+      "n": 35,
+      "w": "タイ",
+      "r": "タイ",
+      "m": "Thái",
+      "ex": "あのひとは タイじんじゃありません。"
+    },
+    {
+      "n": 36,
+      "w": "中国",
+      "r": "ちゅうごく",
+      "m": "Trung Quốc",
+      "ex": "ティームさんは ちゅうごくから きました。",
+      "exVi": "Tim đến từ Trung Quốc."
+    },
+    {
+      "n": 37,
+      "w": "ドイツ",
+      "r": "ドイツ",
+      "m": "Đức",
+      "ex": "はい、ドイツじんです。"
+    },
+    {
+      "n": 38,
+      "w": "日本",
+      "r": "にほん",
+      "m": "Nhật Bản",
+      "ex": "いいえ、わたしは にほんじんじゃありません。",
+      "exVi": "Không, tôi không phải là người Nhật."
+    },
+    {
+      "n": 39,
+      "w": "ブラジル",
+      "r": "ブラジル",
+      "m": "Braxin",
+      "ex": "ブラジルじんですか？"
+    },
+    {
+      "n": 40,
+      "w": "ベトナム",
+      "r": "ベトナム",
+      "m": "Việt Nam",
+      "ex": "わたしは チャーです。ベトナム人です。"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 0,
+      "t": "Cách xưng hô trong tiếng Nhật",
+      "syn": "わたし / あなた / Tên + さん・ちゃん・くん・さま",
+      "ex": "たなかさん (Anh Tanaka) / やまださん (Ông Yamada) / さとうさん (Chị Satou)",
+      "note": "わたし dùng thay cho tôi, em, cháu,... あなた dùng cho ngôi thứ 2 (bạn, anh, chị, ông, bà, chú, bác,...). Khi gọi tên người khác thường kèm hậu tố さん, ちゃん, くん, さま; trong quan hệ thân quen hoặc với người nhỏ tuổi có thể dùng ちゃん hoặc くん thay さん."
+    },
+    {
+      "n": 1,
+      "t": "S は N です。",
+      "syn": "Câu khẳng định: S là N",
+      "ex": "わたしは がくせいです。 (Tôi là học sinh.)",
+      "note": "Mẫu câu danh từ khẳng định giới thiệu tên, tuổi, nghề nghiệp, quốc tịch."
+    },
+    {
+      "n": 2,
+      "t": "S は N じゃありません／ではありません。",
+      "syn": "Câu phủ định: S không phải là N",
+      "ex": "わたしは のびたじゃありません。／ ではありません。 (Tôi không phải là Nobita.)",
+      "note": "じゃありません là cách nói lịch sự trong văn nói; trong văn viết trang trọng thay じゃ bằng では (đọc là dewa)."
+    },
+    {
+      "n": 3,
+      "t": "S は N ですか。",
+      "syn": "Câu nghi vấn: S là N phải không / à?",
+      "ex": "さとうさんは ぎんこういんですか。 / たなかさんは いしゃですか。いいえ、たなかさんは けんきゅうしゃです。",
+      "note": "Câu khẳng định + か dùng để xác nhận thông tin đúng/sai; đặt か ở cuối câu và lên cao giọng khi đọc."
+    },
+    {
+      "n": 4,
+      "t": "S は [từ để hỏi] ですか。",
+      "syn": "Câu hỏi có từ để hỏi (だれ？, なんさい？)",
+      "ex": "あのひとは だれですか。 (Người kia là ai nhỉ?)",
+      "note": "Dùng để hỏi thêm thông tin. N trong câu trả lời là thông tin tương ứng với từ để hỏi (tên, tuổi,...)."
+    },
+    {
+      "n": 5,
+      "t": "S も N です。",
+      "syn": "Trợ từ も: Cũng",
+      "ex": "ミラさんは かいしゃいんです。ハロさんも かいしゃいんです。 (Anh Mira là nhân viên công ty. Anh Haro cũng là nhân viên công ty.)",
+      "note": "Nhấn mạnh thông tin đưa ra giống với thông tin trước đó; thay vị trí trợ từ は bằng も."
+    },
+    {
+      "n": 6,
+      "t": "N1 の N2",
+      "syn": "N1 của N2",
+      "ex": "リンさんは ABCかいしゃの しゃいんです。 / ポンさんは コベびょういんの いしゃです。",
+      "note": "N1 bổ nghĩa, xác định phạm vi/nơi trực thuộc cho N2 (có thể rút gọn như ABCの しゃいんです)."
+    }
+  ]
+}

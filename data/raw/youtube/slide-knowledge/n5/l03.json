@@ -1,0 +1,316 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 3,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 3,
+      "videoId": "Ylhdu5RCv8w",
+      "videoTitle": "Minna vocabulary 1 - Lesson 3 - Learn Japanese Minna no nihongo 1 | Learn basic Japanese N5 for free",
+      "videoUrl": "https://www.youtube.com/watch?v=Ylhdu5RCv8w&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=3",
+      "durationSec": 1901.8,
+      "slideCount": 35
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 3,
+      "videoId": "6tn9uUphZx4",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 3 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=6tn9uUphZx4&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=3",
+      "durationSec": 5025.8,
+      "slideCount": 45
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "ここ",
+      "r": "ここ",
+      "m": "chỗ này, đây (phía này)",
+      "note": "Lịch sự: こちら"
+    },
+    {
+      "n": 2,
+      "w": "そこ",
+      "r": "そこ",
+      "m": "chỗ đó, đó (phía đó)",
+      "ex": "そちらは しょくどうです。",
+      "note": "Lịch sự: そちら"
+    },
+    {
+      "n": 3,
+      "w": "あそこ",
+      "r": "あそこ",
+      "m": "chỗ kia, kia (phía kia)",
+      "ex": "あちらは かいぎしつです。",
+      "exVi": "Đằng kia là phòng họp ạ.",
+      "note": "Lịch sự: あちら"
+    },
+    {
+      "n": 4,
+      "w": "どこ",
+      "r": "どこ",
+      "m": "chỗ nào, đâu (phía nào)",
+      "note": "Lịch sự: どちら"
+    },
+    {
+      "n": 5,
+      "w": "教室",
+      "r": "きょうしつ",
+      "m": "phòng học"
+    },
+    {
+      "n": 6,
+      "w": "食堂",
+      "r": "しょくどう",
+      "m": "nhà ăn"
+    },
+    {
+      "n": 7,
+      "w": "事務所",
+      "r": "じむしょ",
+      "m": "văn phòng",
+      "ex": "じむしょは どこですか？"
+    },
+    {
+      "n": 8,
+      "w": "会議室",
+      "r": "かいぎしつ",
+      "m": "phòng họp",
+      "ex": "あちらは かいぎしつです。"
+    },
+    {
+      "n": 9,
+      "w": "受付",
+      "r": "うけつけ",
+      "m": "quầy tiếp tân",
+      "ex": "うけつけは こちらです。",
+      "exVi": "Quầy tiếp tân ở phía này ạ."
+    },
+    {
+      "n": 10,
+      "w": "ロビー",
+      "r": "ロビー",
+      "m": "sảnh, phòng chờ",
+      "ex": "ロビーは どこですか？"
+    },
+    {
+      "n": 11,
+      "w": "部屋",
+      "r": "へや",
+      "m": "căn phòng",
+      "ex": "リンちゃんは へやです。"
+    },
+    {
+      "n": 12,
+      "w": "トイレ",
+      "r": "トイレ",
+      "m": "nhà vệ sinh",
+      "ex": "トイレは あそこです。"
+    },
+    {
+      "n": 13,
+      "w": "階段",
+      "r": "かいだん",
+      "m": "cầu thang",
+      "ex": "かいだんは どこですか？",
+      "exVi": "Cầu thang ở đâu vậy?"
+    },
+    {
+      "n": 14,
+      "w": "エレベーター",
+      "r": "エレベーター",
+      "m": "thang máy",
+      "ex": "エレベーターは どちらですか？"
+    },
+    {
+      "n": 15,
+      "w": "エスカレーター",
+      "r": "エスカレーター",
+      "m": "thang cuốn"
+    },
+    {
+      "n": 16,
+      "w": "［お］国",
+      "r": "［お］くに",
+      "m": "đất nước",
+      "ex": "おくには どちらですか？"
+    },
+    {
+      "n": 17,
+      "w": "会社",
+      "r": "かいしゃ",
+      "m": "công ty",
+      "ex": "かいしゃは どちらですか？"
+    },
+    {
+      "n": 18,
+      "w": "うち",
+      "r": "うち",
+      "m": "nhà"
+    },
+    {
+      "n": 19,
+      "w": "電話",
+      "r": "でんわ",
+      "m": "điện thoại",
+      "ex": "これは にほんの でんわです。"
+    },
+    {
+      "n": 20,
+      "w": "靴",
+      "r": "くつ",
+      "m": "giầy"
+    },
+    {
+      "n": 21,
+      "w": "ネクタイ",
+      "r": "ネクタイ",
+      "m": "cà vạt",
+      "ex": "この ネクタイは いくらですか？"
+    },
+    {
+      "n": 22,
+      "w": "ワイン",
+      "r": "ワイン",
+      "m": "rượu vang",
+      "ex": "どこの ワインですか？"
+    },
+    {
+      "n": 23,
+      "w": "たばこ",
+      "r": "たばこ",
+      "m": "thuốc lá",
+      "ex": "たばこは なんがいですか？",
+      "exVi": "Thuốc lá ở tầng mấy vậy?"
+    },
+    {
+      "n": 24,
+      "w": "売り場",
+      "r": "うりば",
+      "m": "quầy bán",
+      "ex": "くつうりばは さんがいです。"
+    },
+    {
+      "n": 25,
+      "w": "地下",
+      "r": "ちか",
+      "m": "tầng hầm",
+      "ex": "くるまは ちかです。"
+    },
+    {
+      "n": 26,
+      "w": "～階",
+      "r": "～かい",
+      "m": "tầng thứ...",
+      "ex": "かばんうりばは にかいです。",
+      "exVi": "Quầy bán túi ở tầng 2."
+    },
+    {
+      "n": 27,
+      "w": "何階",
+      "r": "なんがい",
+      "m": "tầng mấy",
+      "ex": "でんわは なんがいですか？"
+    },
+    {
+      "n": 28,
+      "w": "いくら",
+      "r": "いくら",
+      "m": "bao nhiêu tiền",
+      "ex": "いくらですか？"
+    },
+    {
+      "n": 29,
+      "w": "百",
+      "r": "ひゃく",
+      "m": "trăm",
+      "ex": "これは ひゃくえんです。",
+      "exVi": "Cái này 100 yên ạ."
+    },
+    {
+      "n": 30,
+      "w": "千",
+      "r": "せん",
+      "m": "nghìn",
+      "ex": "これは せんえんですか？"
+    },
+    {
+      "n": 31,
+      "w": "万",
+      "r": "まん",
+      "m": "mười nghìn, vạn",
+      "ex": "それは いちまんえんです。"
+    },
+    {
+      "n": 32,
+      "w": "すみません",
+      "r": "すみません",
+      "m": "xin lỗi",
+      "ex": "すみません。だれですか？"
+    },
+    {
+      "n": 33,
+      "w": "いらっしゃいませ",
+      "r": "いらっしゃいませ",
+      "m": "xin kính chào quý khách"
+    },
+    {
+      "n": 34,
+      "w": "［～を］見せてください",
+      "r": "［～を］みせてください",
+      "m": "cho tôi xem ～"
+    },
+    {
+      "n": 35,
+      "w": "［～を］ください",
+      "r": "［～を］ください",
+      "m": "cho tôi ～",
+      "ex": "じゃ、これを ください。"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "ここ／そこ／あそこ（こちら／そちら／あちら）は N（địa điểm）です。",
+      "syn": "Đây là / Đó là / Kia là địa điểm N",
+      "ex": "ここは おてあらいです。 / そこは 食堂です。 / ここは ワインうりばです。",
+      "note": "ここ/そこ/あそこ là cách nói thông thường; こちら/そちら/あちら là cách nói lịch sự. Xa/gần tùy thuộc người nói và người nghe ở khác vị trí hay cùng vị trí."
+    },
+    {
+      "n": 2,
+      "t": "N は どこ／どちら ですか。",
+      "syn": "N ở đâu?",
+      "ex": "エレベーターは どこですか。 / 階段は どちらですか。 / でんわは 2かいです。",
+      "note": "Hỏi vị trí, phương hướng của người, vật, địa danh cụ thể (trả lời: N1 は N(địa điểm) です。)."
+    },
+    {
+      "n": 3,
+      "t": "どこの N ですか。",
+      "syn": "N của hãng nào / đất nước nào?",
+      "ex": "それは どこの ネクタイですか。イタリアのです。",
+      "note": "N (xuất xứ) の N (sản phẩm) です. の nối hai danh từ chỉ xuất xứ/thương hiệu/quốc gia."
+    },
+    {
+      "n": 4,
+      "t": "A は どちら／どこ ですか。",
+      "syn": "A tên là gì? (đất nước, công ty, trường học)",
+      "ex": "あなたの 会社は どちらですか。IMC会社です。 / マイさんの お国は ベトナムです。",
+      "note": "Hỏi TÊN (chứ không phải vị trí) của đất nước, cơ quan, trường học. どちら lịch sự, どこ thông thường."
+    },
+    {
+      "n": 5,
+      "t": "N は いくら ですか。",
+      "syn": "N giá bao nhiêu?",
+      "ex": "この時計は 30000円です。 / この服は 5000円です。 / この本は 200円です。",
+      "note": "Dùng để hỏi giá tiền. Khi N đã xác định rõ có thể thay bằng これ/それ/あれ."
+    }
+  ]
+}

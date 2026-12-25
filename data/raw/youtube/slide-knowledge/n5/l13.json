@@ -1,0 +1,300 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 13,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 13,
+      "videoId": "lrCfUPdM7-s",
+      "videoTitle": "Minna vocabulary 1 - Lesson 13 - Learn Japanese Minna no nihongo 1 | Learn basic Japanese N5 for ...",
+      "videoUrl": "https://www.youtube.com/watch?v=lrCfUPdM7-s&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=13",
+      "durationSec": 1834.8,
+      "slideCount": 56
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 13,
+      "videoId": "9No9ipFAe7A",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 13 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=9No9ipFAe7A&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=13",
+      "durationSec": 4695.6,
+      "slideCount": 40
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "遊びます",
+      "r": "あそびます",
+      "m": "chơi",
+      "ex": "ハノイへ あそびに いきたいです。",
+      "exVi": "Tôi muốn đi đến Hà Nội chơi."
+    },
+    {
+      "n": 2,
+      "w": "泳ぎます",
+      "r": "およぎます",
+      "m": "bơi",
+      "ex": "あついですから、およぎたいです。"
+    },
+    {
+      "n": 3,
+      "w": "迎えます",
+      "r": "むかえます",
+      "m": "đón",
+      "ex": "どこに いますか？ なんじに むかえに きますか？"
+    },
+    {
+      "n": 4,
+      "w": "疲れます",
+      "r": "つかれます",
+      "m": "mệt",
+      "ex": "つかれましたから、なにも したくないです。",
+      "exVi": "Vì mệt nên tôi chẳng muốn làm gì cả."
+    },
+    {
+      "n": 5,
+      "w": "結婚します",
+      "r": "けっこんします",
+      "m": "kết hôn",
+      "ex": "わかいですから、けっこんしたくないです。"
+    },
+    {
+      "n": 6,
+      "w": "買い物します",
+      "r": "かいものします",
+      "m": "mua sắm",
+      "ex": "いま、かいものに いきますから、いっしょに いきませんか？",
+      "exVi": "Bây giờ chị sẽ đi mua sắm, em có đi cùng chị không?"
+    },
+    {
+      "n": 7,
+      "w": "食事します",
+      "r": "しょくじします",
+      "m": "dùng bữa",
+      "ex": "だれと しょくじしたいですか？"
+    },
+    {
+      "n": 8,
+      "w": "散歩します",
+      "r": "さんぽします",
+      "m": "đi dạo",
+      "ex": "いい てんきですね。いっしょに さんぽしましょう。"
+    },
+    {
+      "n": 9,
+      "w": "大変",
+      "r": "たいへん",
+      "m": "vất vả",
+      "ex": "しごとは たいへんですか？",
+      "exVi": "Công việc của anh có vất vả không?"
+    },
+    {
+      "n": 10,
+      "w": "欲しい",
+      "r": "ほしい",
+      "m": "muốn có",
+      "ex": "いま、なにが いちばん ほしいですか？"
+    },
+    {
+      "n": 11,
+      "w": "広い",
+      "r": "ひろい",
+      "m": "rộng",
+      "ex": "ひろい へやを かいたいです。"
+    },
+    {
+      "n": 12,
+      "w": "狭い",
+      "r": "せまい",
+      "m": "hẹp",
+      "ex": "ひろい うちが ほしいです。いまの うちは せまいですから。",
+      "exVi": "Em muốn nhà rộng. Vì nhà bây giờ của em hẹp."
+    },
+    {
+      "n": 13,
+      "w": "プール",
+      "r": "プール",
+      "m": "bể bơi",
+      "ex": "あついですね！ プールへ およぎに いきましょう"
+    },
+    {
+      "n": 14,
+      "w": "川",
+      "r": "かわ",
+      "m": "sông",
+      "ex": "かわへ つりに いきます。"
+    },
+    {
+      "n": 15,
+      "w": "美術",
+      "r": "びじゅつ",
+      "m": "mỹ thuật",
+      "ex": "にほんへ びじゅつの べんきょうに きます。"
+    },
+    {
+      "n": 16,
+      "w": "釣り",
+      "r": "つり",
+      "m": "câu cá",
+      "ex": "あした、ちちと つりに いきます。",
+      "exVi": "Ngày mai là tôi sẽ đi câu cá cùng với bố.",
+      "note": "Dòng kanji trên slide ghi: 明日、父と釣りをしに行きます。"
+    },
+    {
+      "n": 17,
+      "w": "スキー",
+      "r": "スキー",
+      "m": "trượt tuyết",
+      "ex": "ふゆやすみは ほっかいどうへ スキーに いきたいです。"
+    },
+    {
+      "n": 18,
+      "w": "週末",
+      "r": "しゅうまつ",
+      "m": "cuối tuần",
+      "ex": "しゅうまつは サパへ あそびに いきます。",
+      "exVi": "Cuối tuần tôi sẽ đi Sapa chơi."
+    },
+    {
+      "n": 19,
+      "w": "お正月",
+      "r": "おしょうがつ",
+      "m": "tết",
+      "ex": "おしょうがつは どこか あそびに いきますか？",
+      "exVi": "Tết cậu có đi đâu đó chơi không?"
+    },
+    {
+      "n": 20,
+      "w": "～ごろ",
+      "r": "～ごろ",
+      "m": "khoảng ～ (thời gian)",
+      "ex": "ようじが ありますから、ごじごろ うちに かえりたいです。",
+      "exVi": "Em có việc bận nên khoảng 5 giờ em muốn về nhà."
+    },
+    {
+      "n": 21,
+      "w": "何か",
+      "r": "なにか",
+      "m": "cái gì đó",
+      "ex": "のどが かわきましたから、なにか のみたいです。"
+    },
+    {
+      "n": 22,
+      "w": "どこか",
+      "r": "どこか",
+      "m": "ở đâu đó",
+      "ex": "やすみの ひ、どこか あそびに いきたいですか？",
+      "exVi": "Ngày nghỉ (em) có muốn đi đâu đó chơi không?"
+    },
+    {
+      "n": 23,
+      "w": "おなかが すきました",
+      "r": "おなかが すきました",
+      "m": "(tôi) đói rồi",
+      "ex": "おなかが すきましたから、レストランへ しょくじに いきます。"
+    },
+    {
+      "n": 24,
+      "w": "おなかが いっぱいです",
+      "r": "おなかが いっぱいです",
+      "m": "(tôi) no rồi"
+    },
+    {
+      "n": 25,
+      "w": "のどが かわきました",
+      "r": "のどが かわきました",
+      "m": "(tôi) khát"
+    },
+    {
+      "n": 26,
+      "w": "そうしましょう",
+      "r": "そうしましょう",
+      "m": "ừ, làm như vậy đi",
+      "ex": "「ちょっと やすみませんか。」「ええ、そうしましょう」",
+      "exVi": "Chúng ta nghỉ một chút được không? Ừ, làm như vậy đi."
+    },
+    {
+      "n": 27,
+      "w": "ご注文は？",
+      "r": "ごちゅうもんは？",
+      "m": "anh/chị gọi món gì ạ?"
+    },
+    {
+      "n": 28,
+      "w": "定食",
+      "r": "ていしょく",
+      "m": "cơm suất",
+      "ex": "「ごちゅうもんは？」「わたしは てんぷらていしょくです」",
+      "exVi": "「Anh, chị dùng gì ạ?」「Tôi ăn cơm suất Tempura.」"
+    },
+    {
+      "n": 29,
+      "w": "牛どん",
+      "r": "ぎゅうどん",
+      "m": "món gyudon",
+      "ex": "こんばん、ぎゅうどんを たべたいです。"
+    },
+    {
+      "n": 30,
+      "w": "少々お待ちください",
+      "r": "しょうしょう おまちください",
+      "m": "xin chờ một chút ạ"
+    },
+    {
+      "n": 31,
+      "w": "別々に",
+      "r": "べつべつに",
+      "m": "riêng, lẻ",
+      "ex": "べつべつに おねがいします。",
+      "exVi": "Xin hãy tính riêng cho tôi ạ"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "N が ほしいです。",
+      "syn": "Muốn có N (ほしい là tính từ đuôi い, phủ định: ほしくないです)",
+      "ex": "この ぼうしが ほしいですか。 / バイクが ほしいですか。いいえ、バイクが ほしくないです。 / ピンクの 車が ほしいですよ。 / いいえ、恋人が ほしくないです。 / アディダスの 靴が ほしいです。 / いいえ、ほしくないです。車が ほしいです。 / はい、とても ほしいです。"
+    },
+    {
+      "n": 2,
+      "t": "[Từ để hỏi] が ほしいですか。",
+      "syn": "Hỏi muốn có cái gì / loại như thế nào",
+      "ex": "誕生日のプレゼントは 何が ほしいですか。 / どんな こいびとが ほしいですか。ハンサムな人が ほしいです。 / 今、何が 一番 ほしいですか。たくさんの お金が ほしいです。"
+    },
+    {
+      "n": 3,
+      "t": "Động từ thể [ます] ＋ たい",
+      "syn": "Cách chia: bỏ ます thêm たい (muốn làm V)",
+      "ex": "たべます → たべたい / のみます → のみたい / きります → きりたい / やすみます → やすみたい / 食べたい / 買いたい"
+    },
+    {
+      "n": 4,
+      "t": "～Vたいです。",
+      "syn": "Muốn làm V (không dùng nói ý muốn của người thứ 3)",
+      "ex": "すしを 食べたいです。 / この 本を 読みたいです。 / 漢字を 書きたいですか。はい、漢字が とても すきですから。 / あした、父に 手紙を おくりたいです。",
+      "note": "Vì Vたい biểu thị trạng thái mong muốn nên có thể chuyển trợ từ を → が; câu dùng が sẽ nhấn mạnh hơn."
+    },
+    {
+      "n": 5,
+      "t": "[Từ để hỏi] + Vたいですか。",
+      "syn": "Hỏi muốn làm gì, mua gì, đi đâu...",
+      "ex": "日本で 何を 買いたいですか。 / 週末、どこへ 行きたいですか。 / あした、どこへ 行きたいですか。病気ですから、どこも 行きたくないです。 / 今、何を したいですか。映画を 見たいです。 / ミラーさんは 何を 習いたいですか。ベトナム語を 習いたいです。"
+    },
+    {
+      "n": 6,
+      "t": "ĐĐ へ [Vます／N] に V di chuyển (行きます／きます／かえります)",
+      "syn": "Đi (đến) địa điểm để làm gì (mục đích di chuyển)",
+      "ex": "Tôi đi tới cửa hàng để mua giấy. / Tài đã đi thư viện để mượn sách. / Hoa sẽ đi bưu điện để gửi thư.",
+      "note": "Bao gồm Chapter 7 & 8 (mục đích di chuyển và câu hỏi có từ để hỏi)."
+    }
+  ]
+}

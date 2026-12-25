@@ -112,6 +112,19 @@ interface RawCourseraData {
   }>;
 }
 
+interface RawYouTubeSlideLesson {
+  jlptLevel: JlptLevel;
+  minnaLesson: number;
+  studyOrder: Array<'vocab' | 'grammar'>;
+  extractedFromVideoFrames: boolean;
+  sources: {
+    vocab: Omit<YouTubeSourceRef, 'jlptLevel' | 'kind' | 'minnaLesson' | 'extractionMethod'>;
+    grammar: Omit<YouTubeSourceRef, 'jlptLevel' | 'kind' | 'minnaLesson' | 'extractionMethod'>;
+  };
+  vocab: Array<{ n?: number; w: string; r: string; m: string; ex?: string; exVi?: string; note?: string }>;
+  grammar: Array<{ n?: number; t: string; syn: string; ex: string; note?: string }>;
+}
+
 interface RawYouTubeData {
   extractedAt: string;
   playlists: Array<{
@@ -1293,6 +1306,97 @@ async function main() {
       }
       slideVocabAttachments.push({ source: slideSource, hskId: `zh:${w}` });
     }
+  }
+
+  // Overlay frame-extracted N5 Minna lessons (paired vocab -> grammar) onto rawYouTube
+  const ytSlideRoot = join(RAW_DIR, 'youtube/slide-knowledge/n5');
+  try {
+    const ytFiles = (await readdir(ytSlideRoot)).filter((f) => f.endsWith('.json')).sort();
+    const ytLessons: RawYouTubeSlideLesson[] = [];
+    for (const fn of ytFiles) {
+      const parsed = JSON.parse(await readFile(join(ytSlideRoot, fn), 'utf8')) as RawYouTubeSlideLesson;
+      if (parsed.extractedFromVideoFrames && parsed.minnaLesson) ytLessons.push(parsed);
+    }
+    const coveredVocabLessons = new Set(ytLessons.filter((l) => l.vocab.length > 0).map((l) => l.minnaLesson));
+    rawYouTube.vocab = rawYouTube.vocab.filter(
+      (item) => !(item.source.jlptLevel === 'N5' && item.source.minnaLesson && coveredVocabLessons.has(item.source.minnaLesson)),
+    );
+    for (const lesson of ytLessons.sort((a, b) => a.minnaLesson - b.minnaLesson)) {
+      if (lesson.vocab.length > 0) {
+        const vSrc: YouTubeSourceRef = {
+          playlistId: lesson.sources.vocab.playlistId as YouTubeSourceRef['playlistId'],
+          playlistTitle: lesson.sources.vocab.playlistTitle,
+          jlptLevel: 'N5',
+          kind: 'vocab',
+          videoIndex: lesson.sources.vocab.videoIndex,
+          videoId: lesson.sources.vocab.videoId,
+          videoTitle: lesson.sources.vocab.videoTitle,
+          videoUrl: lesson.sources.vocab.videoUrl,
+          minnaLesson: lesson.minnaLesson,
+          extractionMethod: 'video_frames',
+        };
+        lesson.vocab.forEach((v, idx) => {
+          const cleanW = v.w.replace(/[［\[]な[］\]]$/u, '').replace(/^[［\[]お[］\]]/u, '').trim();
+          const cleanR = v.r.replace(/[［\[]な[］\]]$/u, '').replace(/^[［\[]お[］\]]/u, '').trim();
+          rawYouTube.vocab.push({
+            tempId: `yv:n5:${lesson.minnaLesson}:${v.n ?? idx + 1}:${idx + 1}`,
+            w: cleanW,
+            r: cleanR,
+            m: v.m,
+            source: vSrc,
+          });
+        });
+      }
+      if (lesson.grammar.length > 0) {
+        // Keep existing chapter-derived yg:n5:* tempIds intact so GRAMMAR_CORRESPONDENCES stays valid; enrich matching items in place
+        const existingLessonGrammar = rawYouTube.grammar.filter(
+          (g) => g.source.jlptLevel === 'N5' && g.source.minnaLesson === lesson.minnaLesson,
+        );
+        const gSrc: YouTubeSourceRef = {
+          playlistId: lesson.sources.grammar.playlistId as YouTubeSourceRef['playlistId'],
+          playlistTitle: lesson.sources.grammar.playlistTitle,
+          jlptLevel: 'N5',
+          kind: 'grammar',
+          videoIndex: lesson.sources.grammar.videoIndex,
+          videoId: lesson.sources.grammar.videoId,
+          videoTitle: lesson.sources.grammar.videoTitle,
+          videoUrl: lesson.sources.grammar.videoUrl,
+          minnaLesson: lesson.minnaLesson,
+          extractionMethod: 'video_frames',
+        };
+        const tok = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim().split(/\s+/).filter(Boolean);
+        for (const sg of lesson.grammar) {
+          const sgToks = new Set(tok(`${sg.t} ${sg.syn}`));
+          let best: (typeof existingLessonGrammar)[number] | null = null;
+          let bestScore = 0;
+          for (const eg of existingLessonGrammar) {
+            const egToks = tok(`${eg.t} ${eg.syn}`);
+            const overlap = egToks.filter((t) => sgToks.has(t)).length;
+            if (overlap > bestScore) {
+              bestScore = overlap;
+              best = eg;
+            }
+          }
+          if (best && bestScore >= 2) {
+            if (sg.syn) best.syn = sg.syn;
+            if (sg.ex) best.ex = sg.ex;
+            if (sg.note) best.note = sg.note;
+            best.source = gSrc;
+          } else {
+            rawYouTube.grammar.push({
+              tempId: `yg:n5:${lesson.minnaLesson}:f${sg.n ?? 0}:${rawYouTube.grammar.length + 1}`,
+              t: sg.t,
+              syn: sg.syn,
+              ex: sg.ex,
+              ...(sg.note ? { note: sg.note } : {}),
+              source: gSrc,
+            });
+          }
+        }
+      }
+    }
+  } catch {
+    // youtube/slide-knowledge/n5 is optional when no N5 video frames have been extracted yet
   }
 
   // 2. Build deduplicated JlptWord[] from YouTube N5-N4 ONLY

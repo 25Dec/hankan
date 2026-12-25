@@ -1,0 +1,243 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 23,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 23,
+      "videoId": "h_ZUFoEunX4",
+      "videoTitle": "Minna vocabulary 1 - Lesson 23 - Learn Japanese Minna no nihongo 1 | Learn basic Japanese N5 for ...",
+      "videoUrl": "https://www.youtube.com/watch?v=h_ZUFoEunX4&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=23",
+      "durationSec": 1412.7,
+      "slideCount": 33
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 23,
+      "videoId": "IWwTaqu1pfc",
+      "videoTitle": "Minna Grammar 1 - Lesson 23 - Learn Japanese Minna No Nihongo 1 | Learn basic Japanese N5 for free",
+      "videoUrl": "https://www.youtube.com/watch?v=IWwTaqu1pfc&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=23",
+      "durationSec": 3349.1,
+      "slideCount": 24
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "聞きます",
+      "r": "ききます",
+      "m": "hỏi",
+      "ex": "わからない とき、せんせいに きいてください。"
+    },
+    {
+      "n": 2,
+      "w": "回します",
+      "r": "まわします",
+      "m": "vặn",
+      "ex": "この つまみを ひだりへ まわすと、おとが ちいさくなります。"
+    },
+    {
+      "n": 3,
+      "w": "引きます",
+      "r": "ひきます",
+      "m": "kéo",
+      "ex": "この ひもを ひくと、あかるくなります。",
+      "exVi": "Khi kéo cái dây này thì đèn sẽ sáng.",
+      "note": "Dòng kana trên slide viết nhầm あかるくなにます (dòng kanji ghi đúng 明るくなります)."
+    },
+    {
+      "n": 4,
+      "w": "変えます",
+      "r": "かえます",
+      "m": "đổi",
+      "ex": "えんを ドンに かえます。"
+    },
+    {
+      "n": 5,
+      "w": "触ります",
+      "r": "さわります",
+      "m": "sờ, chạm",
+      "ex": "ここに さわると みずが でます。"
+    },
+    {
+      "n": 6,
+      "w": "出ます",
+      "r": "でます",
+      "m": "ra, chạy ra",
+      "ex": "この ボタンを おすと、おかねが でます。",
+      "note": "Dòng kanji trên slide thiếu trợ từ が (ghi お金出ます)."
+    },
+    {
+      "n": 7,
+      "w": "歩きます",
+      "r": "あるきます",
+      "m": "đi bộ",
+      "ex": "にほんで みちの ひだりがわを あるきます。"
+    },
+    {
+      "n": 8,
+      "w": "渡ります",
+      "r": "わたります",
+      "m": "qua, đi qua",
+      "ex": "はしを わたります。",
+      "exVi": "Đi qua cầu"
+    },
+    {
+      "n": 9,
+      "w": "曲がります",
+      "r": "まがります",
+      "m": "rẽ, quẹo",
+      "ex": "あの しんごうを みぎへ まがってください。",
+      "exVi": "Hãy rẽ phải ở đèn tín hiệu kia nhé."
+    },
+    {
+      "n": 10,
+      "w": "寂しい",
+      "r": "さびしい",
+      "m": "buồn, cô đơn",
+      "ex": "さびしい とき、おんがくを ききます。"
+    },
+    {
+      "n": 11,
+      "w": "お湯",
+      "r": "おゆ",
+      "m": "nước nóng",
+      "ex": "コーヒーに おゆを いれてください。",
+      "exVi": "Hãy đổ nước nóng vào cafe."
+    },
+    {
+      "n": 12,
+      "w": "音",
+      "r": "おと",
+      "m": "âm thanh",
+      "ex": "この スピーカーは おとが ちいさいですね。",
+      "exVi": "Cái loa này âm thanh nhỏ nhỉ."
+    },
+    {
+      "n": 13,
+      "w": "サイズ",
+      "r": "サイズ",
+      "m": "cỡ, kích cỡ",
+      "ex": "この くつは おおきい サイズが ありますか？",
+      "exVi": "Đôi giày này có size to không ạ?"
+    },
+    {
+      "n": 14,
+      "w": "故障",
+      "r": "こしょう",
+      "m": "hỏng",
+      "ex": "テレビが こしょうした とき、でんきやに もっていきます。"
+    },
+    {
+      "n": 15,
+      "w": "道",
+      "r": "みち",
+      "m": "đường",
+      "ex": "みちを わたる とき、くるまに きを つけてください。",
+      "exVi": "Khi qua đường hãy chú ý ô tô nhé."
+    },
+    {
+      "n": 16,
+      "w": "交差点",
+      "r": "こうさてん",
+      "m": "ngã tư",
+      "ex": "こうさてんを ひだりへ まがると、みぎに ぎんこうが あります。"
+    },
+    {
+      "n": 17,
+      "w": "信号",
+      "r": "しんごう",
+      "m": "đèn tín hiệu",
+      "ex": "しんごうが あかくなりました。"
+    },
+    {
+      "n": 18,
+      "w": "角",
+      "r": "かど",
+      "m": "góc",
+      "ex": "あの かどを まがってください。"
+    },
+    {
+      "n": 19,
+      "w": "橋",
+      "r": "はし",
+      "m": "cầu",
+      "ex": "はしを わたると、こうえんが あります。"
+    },
+    {
+      "n": 20,
+      "w": "駐車場",
+      "r": "ちゅうしゃじょう",
+      "m": "bãi đỗ xe",
+      "ex": "えきの ちかくに ちゅうしゃじょうが あります。",
+      "exVi": "Ở gần nhà ga có bãi đỗ xe."
+    },
+    {
+      "n": 21,
+      "w": "何回も",
+      "r": "なんかいも",
+      "m": "nhiều lần",
+      "ex": "いっしゅうかんに なんかいも かぞくに でんわします",
+      "exVi": "Một tuần tôi gọi cho gia đình rất nhiều lần.",
+      "note": "Tiêu đề trên slide viết nhầm なんがいも。(đúng là なんかいも)."
+    },
+    {
+      "n": 22,
+      "w": "～目",
+      "r": "～め",
+      "m": "thứ ～, số ～",
+      "ex": "ほんだなの したから にだんめに おいてください。"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "～とき、～",
+      "syn": "Vる／Vない／Aい／Aなな／Nの + とき、Vế 2 (Khi ... thì ...)",
+      "ex": "ひまなとき、私の家に来てくださいね。 / 疲れたとき、故郷へ帰りたいです。 / 病院へ行くとき、保険証を忘れないでください。",
+      "note": "Diễn tả thời điểm xảy ra hành động/trạng thái ở vế 2."
+    },
+    {
+      "n": 2,
+      "t": "～とき、どうしますか。",
+      "syn": "Mệnh đề + とき、どうしますか。 (Khi ... thì làm như thế nào?)",
+      "ex": "図書館で本を借りるとき、どうしますか。カードが要ります。 / キャッシュカードをなくしたとき、ぎんこうへ行ってください。 / 風邪を引いたとき、どうしますか。薬を飲んでゆっくり休んでください。",
+      "note": "Dùng để hỏi cách xử lý khi một tình huống xảy ra."
+    },
+    {
+      "n": 3,
+      "t": "Phân biệt Vるとき và Vたとき",
+      "syn": "Vる とき (hành động V chưa hoàn thành) vs Vた とき (đã hoàn thành)",
+      "ex": "寝るとき、電気を消してください。 / 国へ帰るとき、かばんを買いました。 / 食べるとき「いただきます」と言います。",
+      "note": "Vる とき: hành động ở vế 2 xảy ra trước hoặc ngay khi bắt đầu V. Vた とき: hành động ở vế 2 xảy ra sau khi V đã hoàn thành."
+    },
+    {
+      "n": 4,
+      "t": "Vると、Vế 2",
+      "syn": "Vる + と、Vế 2 (Hễ mà ... thì ...)",
+      "ex": "このレバーを引くと、椅子が動きます。 / 勉強すると、眠くなります。 / ここから、まっすぐ行って、橋をわたって、みちをみぎへまがると、ひだりにあります。",
+      "note": "Diễn tả kết quả tất yếu, tự nhiên xảy ra sau hành động ở vế 1 (cơ chế máy móc, chỉ đường, thói quen)."
+    },
+    {
+      "n": 5,
+      "t": "N が A",
+      "syn": "N が + Tính từ (mô tả trạng thái/đặc điểm)",
+      "ex": "ミラーが遅いです。 / 今日は寒いです。",
+      "note": "Theo chương trình và slide #18 luyện tập câu miêu tả trạng thái/đặc điểm."
+    },
+    {
+      "n": 6,
+      "t": "N を Vdc（động từ di chuyển）",
+      "syn": "Địa điểm を + 歩きます／渡ります／曲がります",
+      "ex": "道を右へ曲がると、左にあります。 / 橋を渡ります。",
+      "note": "Trợ từ を đi kèm động từ di chuyển chỉ không gian đi qua hoặc điểm rẽ (slide #19 giới thiệu mẫu NをVdc, slide #22 áp dụng chỉ đường)."
+    }
+  ]
+}

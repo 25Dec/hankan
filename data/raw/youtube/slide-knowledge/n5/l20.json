@@ -1,0 +1,238 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 20,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 20,
+      "videoId": "IFrePLT76Qk",
+      "videoTitle": "Minna vocabulary 1 - Lesson 20 - Learn Japanese Minna no nihongo 1 | Learn basic Japanese N5 for ...",
+      "videoUrl": "https://www.youtube.com/watch?v=IFrePLT76Qk&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=20",
+      "durationSec": 1283,
+      "slideCount": 35
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 20,
+      "videoId": "SFZrTvsadRY",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 20 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=SFZrTvsadRY&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=20",
+      "durationSec": 7212.6,
+      "slideCount": 51
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "要ります",
+      "r": "いります",
+      "m": "cần (thị thực/visa)",
+      "ex": "タイへ いきたい。 ビザが いるの？",
+      "exVi": "Tớ muốn đi Thái Lan. Có cần visa không cậu nhỉ?",
+      "note": "Slide ghi cụm mẫu 「ビザが」要ります."
+    },
+    {
+      "n": 2,
+      "w": "調べます",
+      "r": "しらべます",
+      "m": "tìm hiểu, kiểm tra",
+      "ex": "あしたの かいぎの しりょうを しらべて。"
+    },
+    {
+      "n": 3,
+      "w": "修理します",
+      "r": "しゅうりします",
+      "m": "sửa chữa",
+      "ex": "じぶんで じてんしゃを しゅうりすることが できる。"
+    },
+    {
+      "n": 4,
+      "w": "僕",
+      "r": "ぼく",
+      "m": "tôi, tớ (cách xưng thân mật dùng bởi nam giới)",
+      "ex": "ぼくの ことが すき？",
+      "note": "Slide ghi nhầm Hán-Việt là Phó (đúng là Bộc)."
+    },
+    {
+      "n": 5,
+      "w": "君",
+      "r": "きみ",
+      "m": "cậu, bạn",
+      "ex": "きみが だいすきだよ。",
+      "exVi": "Anh rất thích em."
+    },
+    {
+      "n": 6,
+      "w": "～くん",
+      "r": "～くん",
+      "m": "anh～, cậu～",
+      "note": "Slide ghi kèm chữ Hán （君）."
+    },
+    {
+      "n": 7,
+      "w": "うん",
+      "r": "うん",
+      "m": "ừ (cách nói thân mật của はい)",
+      "ex": "うん、しゅうまつは えいがを みに いきましょう。"
+    },
+    {
+      "n": 8,
+      "w": "ううん",
+      "r": "ううん",
+      "m": "không (cách nói thân mật của いいえ)",
+      "ex": "ううん、いやだ。",
+      "exVi": "Không, em không thích đâu."
+    },
+    {
+      "n": 9,
+      "w": "ことば",
+      "r": "ことば",
+      "m": "từ, tiếng",
+      "ex": "あしたの ことばを おぼえて。",
+      "exVi": "Hãy học thuộc từ vựng của ngày mai nhé."
+    },
+    {
+      "n": 10,
+      "w": "着物",
+      "r": "きもの",
+      "m": "kimono",
+      "ex": "いちど きものを きたい。"
+    },
+    {
+      "n": 11,
+      "w": "ビザ",
+      "r": "ビザ",
+      "m": "visa",
+      "ex": "ビザを もっているの？"
+    },
+    {
+      "n": 12,
+      "w": "初め",
+      "r": "はじめ",
+      "m": "ban đầu, đầu tiên",
+      "ex": "はじめに あいさつしましょう。",
+      "exVi": "Đầu tiên cùng nhau chào hỏi nhé."
+    },
+    {
+      "n": 13,
+      "w": "終わり",
+      "r": "おわり",
+      "m": "kết thúc, hết",
+      "ex": "はじめから おわりまで ずっと ねた。",
+      "exVi": "Tôi đã ngủ từ lúc bắt đầu cho đến khi kết thúc.",
+      "note": "Dòng kanji trên slide viết 始めから (mục 12 dùng 初め)."
+    },
+    {
+      "n": 14,
+      "w": "こっち",
+      "r": "こっち",
+      "m": "phía này, chỗ này (cách nói thân mật của こちら)",
+      "ex": "こっちに きて。"
+    },
+    {
+      "n": 15,
+      "w": "そっち",
+      "r": "そっち",
+      "m": "phía đó, chỗ đó (cách nói thân mật của そちら)",
+      "ex": "そっちは なにが いるの？",
+      "exVi": "Đằng đó có con gì vậy.",
+      "note": "Slide ghi dòng hiragana là そっちは nhưng dòng kanji là そっちに 何がいるの？."
+    },
+    {
+      "n": 16,
+      "w": "あっち",
+      "r": "あっち",
+      "m": "phía kia, chỗ kia (cách nói thân mật của あちら)",
+      "ex": "あっちへ もっていって。"
+    },
+    {
+      "n": 17,
+      "w": "どっち",
+      "r": "どっち",
+      "m": "cái nào (giữa hai cái), phía nào, đâu (cách nói thân mật của どちら)",
+      "ex": "ぶたにくと さかなと どっちが すき？",
+      "exVi": "Thịt lợn và cá bạn thích cái nào hơn?"
+    },
+    {
+      "n": 18,
+      "w": "みんなで",
+      "r": "みんなで",
+      "m": "mọi người cùng",
+      "ex": "みんなで うたいましょう。"
+    },
+    {
+      "n": 19,
+      "w": "～けど",
+      "r": "～けど",
+      "m": "～, nhưng (cách nói thân mật của が)",
+      "ex": "にほんの りょうりは たかい けど、おいしい。",
+      "exVi": "Đồ ăn của Nhật đắt nhưng mà ngon."
+    },
+    {
+      "n": 20,
+      "w": "おなかが いっぱいです。",
+      "r": "おなかが いっぱいです。",
+      "m": "(tôi) no quá rồi",
+      "ex": "おなかが いっぱいです。おいしかった。"
+    },
+    {
+      "n": 21,
+      "w": "よかったら",
+      "r": "よかったら",
+      "m": "nếu anh/chị thích thì",
+      "ex": "よかったら、いっしょに コーヒーを のまない？"
+    },
+    {
+      "n": 22,
+      "w": "いろいろ",
+      "r": "いろいろ",
+      "m": "nhiều thứ",
+      "ex": "いろいろな たべものが あるよ。"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Thể thông thường (普通形 / TTT) và lưu ý sử dụng",
+      "syn": "Dùng với bạn bè thân thiết, người trong gia đình; không dùng với khách hàng, cấp trên",
+      "note": "So sánh với thể lịch sự (丁寧). Khi ký hiệu chung: TTT gồm VTTT, AいTTT, AなTTT, NTTT."
+    },
+    {
+      "n": 2,
+      "t": "TTT của Aい",
+      "syn": "Bỏ です (Aい / Aくない / Aかった / Aくなかった)",
+      "ex": "おいしいです → おいしい / おいしくないです → おいしくない / 寝たい・寝たくない・寝たかった / 今日は さむい。 / きのうのパーティーは 楽しかった。"
+    },
+    {
+      "n": 3,
+      "t": "TTT của Aな và N",
+      "syn": "だ / じゃない / だった / じゃなかった",
+      "ex": "このパソコンは 便利だ。 / 私の問題は たいせつじゃない。 / この歌は ゆうめいだったよ。 / 先週のおまつりは にぎやかじゃなかった。 / あめだ・あめじゃない・あめだった / やすみだ・やすみじゃない・やすみだった・やすみじゃなかった / 昨日は はれだった。"
+    },
+    {
+      "n": 4,
+      "t": "TTT của động từ (VTTT)",
+      "syn": "Vます → Vる / Vません → Vない / Vました → Vた / Vませんでした → Vなかった",
+      "ex": "調べます → 調べる・調べた・調べない・調べなかった / 直します → 直す・直した・直さない / 散歩します → 散歩しない"
+    },
+    {
+      "n": 5,
+      "t": "Chuyển đuôi các mẫu câu (CTNP) sang TTT",
+      "syn": "Dựa trên nguyên tắc chuyển A, N, V để đưa toàn bộ mẫu câu sang TTT",
+      "ex": "Vることができます → Vることができる / Vたことがあります → Vたことがある / Vたり、たりします → Vたり、たりする / Aい・Aな・Nなります → Aい・Aな・Nなる"
+    },
+    {
+      "n": 6,
+      "t": "Hội thoại TTT và lược bỏ trợ từ",
+      "syn": "Hỏi trực tiếp không cần か (lên giọng cuối câu); có thể lược bỏ を, へ, は, が (không lược で, に, から, まで, と)",
+      "ex": "元気？うん、元気。 / マイさんは 家に いる？うん、いる。 / どこに 住んでいる？ハノイに 住んでいる。 / ご飯 [を] たべる？ / 明日、東京 [へ] 行かない？ / エアコンをつけて。"
+    }
+  ]
+}

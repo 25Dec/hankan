@@ -1,0 +1,426 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 12,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 12,
+      "videoId": "XhCUWzyX6A0",
+      "videoTitle": "Từ vựng minna 1 - Bài 12 - Học Tiếng Nhật Minna no nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=XhCUWzyX6A0&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=12",
+      "durationSec": 3120,
+      "slideCount": 48
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 12,
+      "videoId": "K8YBRVsQCyU",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 12 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=K8YBRVsQCyU&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=12",
+      "durationSec": 6450.3,
+      "slideCount": 36
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "簡単",
+      "r": "かんたん",
+      "m": "đơn giản, dễ",
+      "ex": "しけんは かんたんでしたか？"
+    },
+    {
+      "n": 2,
+      "w": "近い",
+      "r": "ちかい",
+      "m": "gần",
+      "ex": "チャンさんの うちは がっこうから ちかいですか？"
+    },
+    {
+      "n": 3,
+      "w": "遠い",
+      "r": "とおい",
+      "m": "xa",
+      "ex": "ちょっと とおいですね。"
+    },
+    {
+      "n": 4,
+      "w": "速い、早い",
+      "r": "はやい",
+      "m": "nhanh, sớm"
+    },
+    {
+      "n": 5,
+      "w": "遅い",
+      "r": "おそい",
+      "m": "chậm, muộn",
+      "ex": "きょうは きのうより おそいですよ。"
+    },
+    {
+      "n": 6,
+      "w": "多い",
+      "r": "おおい",
+      "m": "nhiều",
+      "ex": "スーパーで ひとが おおかったです。",
+      "exVi": "Ở siêu thị đông người lắm."
+    },
+    {
+      "n": 7,
+      "w": "少ない",
+      "r": "すくない",
+      "m": "ít",
+      "ex": "この みせは ベトナムの ものが すくないです。",
+      "exVi": "Cái cửa hàng này có ít đồ Việt Nam."
+    },
+    {
+      "n": 8,
+      "w": "暖かい、温かい",
+      "r": "あたたかい",
+      "m": "ấm"
+    },
+    {
+      "n": 9,
+      "w": "涼しい",
+      "r": "すずしい",
+      "m": "mát",
+      "ex": "ホーチミンと ダラットと どちらが すずしいですか？",
+      "exVi": "Hồ Chí Minh và Đà Lạt thì nơi nào mát hơn?"
+    },
+    {
+      "n": 10,
+      "w": "甘い",
+      "r": "あまい",
+      "m": "ngọt",
+      "ex": "あまい ものの ほうが すきです。",
+      "exVi": "Mình thích đồ ngọt hơn."
+    },
+    {
+      "n": 11,
+      "w": "辛い",
+      "r": "からい",
+      "m": "cay"
+    },
+    {
+      "n": 12,
+      "w": "重い",
+      "r": "おもい",
+      "m": "nặng",
+      "ex": "この かばんは その かばんより おもいです。"
+    },
+    {
+      "n": 13,
+      "w": "軽い",
+      "r": "かるい",
+      "m": "nhẹ",
+      "ex": "この カメラは かるいですか？"
+    },
+    {
+      "n": 14,
+      "w": "いい",
+      "r": "いい",
+      "m": "thích, chọn, dùng",
+      "ex": "コーヒーの ほうが いいです。"
+    },
+    {
+      "n": 15,
+      "w": "季節",
+      "r": "きせつ",
+      "m": "mùa",
+      "ex": "きせつの なかで いつが いちばん すきですか？"
+    },
+    {
+      "n": 16,
+      "w": "春",
+      "r": "はる",
+      "m": "mùa xuân",
+      "ex": "きせつの なかで はるが いちばん すきです。"
+    },
+    {
+      "n": 17,
+      "w": "夏",
+      "r": "なつ",
+      "m": "mùa hè",
+      "note": "Slide đính chính câu dịch đúng không có chữ \"nhất\"",
+      "ex": "なつと ふゆと どちらが すきですか？",
+      "exVi": "Mùa hè và mùa đông em thích mùa nào hơn?"
+    },
+    {
+      "n": 18,
+      "w": "秋",
+      "r": "あき",
+      "m": "mùa thu",
+      "ex": "あきですが、まだ あついですね。"
+    },
+    {
+      "n": 19,
+      "w": "冬",
+      "r": "ふゆ",
+      "m": "mùa đông",
+      "ex": "わたしは いちねんで ふゆが いちばん すきです。"
+    },
+    {
+      "n": 20,
+      "w": "天気",
+      "r": "てんき",
+      "m": "thời tiết"
+    },
+    {
+      "n": 21,
+      "w": "雨",
+      "r": "あめ",
+      "m": "mưa",
+      "ex": "きのうは あめでしたから、いちばん ちかい スーパーへ いきました。"
+    },
+    {
+      "n": 22,
+      "w": "雪",
+      "r": "ゆき",
+      "m": "tuyết",
+      "ex": "ゆきが すきですか？"
+    },
+    {
+      "n": 23,
+      "w": "曇り",
+      "r": "くもり",
+      "m": "có mây",
+      "note": "Dòng kana trên slide ghi サパー, dòng kanji ghi サパ (Sa Pa)",
+      "ex": "せんしゅう、サパへ いきました。てんきは くもりでした。"
+    },
+    {
+      "n": 24,
+      "w": "ホテル",
+      "r": "ホテル",
+      "m": "khách sạn",
+      "ex": "ここの ちかくに ホテルが ありますか？"
+    },
+    {
+      "n": 25,
+      "w": "空港",
+      "r": "くうこう",
+      "m": "sân bay",
+      "ex": "くうこうまで タクシーの ほうが はやいですよ。"
+    },
+    {
+      "n": 26,
+      "w": "海",
+      "r": "うみ",
+      "m": "biển",
+      "ex": "きれいな うみですね。ベトナムで いちばん ゆうめいですね。"
+    },
+    {
+      "n": 27,
+      "w": "世界",
+      "r": "せかい",
+      "m": "thế giới",
+      "ex": "せかいで おかあさんが いちばん すきです。",
+      "exVi": "Trên thế giới này tôi yêu mẹ nhất."
+    },
+    {
+      "n": 28,
+      "w": "パーティー",
+      "r": "パーティー",
+      "m": "tiệc",
+      "ex": "パーティーの りょうりは おいしかったですか？"
+    },
+    {
+      "n": 29,
+      "w": "お祭り",
+      "r": "おまつり",
+      "m": "lễ hội",
+      "ex": "おまつりは たのしかったですか？",
+      "exVi": "Lễ hội có vui không?"
+    },
+    {
+      "n": 30,
+      "w": "すき焼き",
+      "r": "すきやき",
+      "m": "sukiyaki",
+      "ex": "こんばんは すきやきです。にくを たくさん かいました。"
+    },
+    {
+      "n": 31,
+      "w": "刺身",
+      "r": "さしみ",
+      "m": "sasimi"
+    },
+    {
+      "n": 32,
+      "w": "「お」すし",
+      "r": "「お」すし",
+      "m": "sushi",
+      "note": "Món cơm trộn giấm có cá tươi ở trên",
+      "ex": "にほんレストランで たべました。すしが いちばん おいしかったです。"
+    },
+    {
+      "n": 33,
+      "w": "てんぷら",
+      "r": "てんぷら",
+      "m": "tempura",
+      "note": "Món hải sản và rau chiên tẩm bột",
+      "ex": "この みせで てんぷらが いちばん おいしいです。",
+      "exVi": "Nhà hàng này ngon nhất là Tempura."
+    },
+    {
+      "n": 34,
+      "w": "豚肉",
+      "r": "ぶたにく",
+      "m": "thịt lợn",
+      "ex": "ぶたにくの ほうが すきです。"
+    },
+    {
+      "n": 35,
+      "w": "鶏肉",
+      "r": "とりにく",
+      "m": "thịt gà",
+      "note": "Slide ghi (とり肉), chuẩn kanji là 鶏肉",
+      "ex": "とりにくは ぶたにくより たかいです。",
+      "exVi": "Thịt gà đắt hơn thịt lợn."
+    },
+    {
+      "n": 36,
+      "w": "牛肉",
+      "r": "ぎゅうにく",
+      "m": "thịt bò",
+      "ex": "ぎゅうにくは たかいですね。"
+    },
+    {
+      "n": 37,
+      "w": "レモン",
+      "r": "レモン",
+      "m": "chanh",
+      "ex": "レモンを いくつ かいますか？"
+    },
+    {
+      "n": 38,
+      "w": "生け花",
+      "r": "いけばな",
+      "m": "nghệ thuật cắm hoa",
+      "ex": "きのう、いけばなを べんきょうしました。たのしかったです。"
+    },
+    {
+      "n": 39,
+      "w": "紅葉",
+      "r": "もみじ",
+      "m": "cây lá đỏ, lá đỏ",
+      "ex": "きのう、もみじを みました。とても きれいでした。"
+    },
+    {
+      "n": 40,
+      "w": "どちら",
+      "r": "どちら",
+      "m": "cái nào (trong hai cái)",
+      "note": "Dòng kanji ví dụ trên slide ghi nhầm 暑い (nóng thời tiết), chuẩn là 熱い (nóng đồ ăn/uống)",
+      "ex": "あついのと つめたいのと どちらが いいですか？"
+    },
+    {
+      "n": 41,
+      "w": "どちらも",
+      "r": "どちらも",
+      "m": "cả hai",
+      "ex": "どちらも すきですね。",
+      "exVi": "Cái nào em cũng thích"
+    },
+    {
+      "n": 42,
+      "w": "一番",
+      "r": "いちばん",
+      "m": "nhất",
+      "ex": "かぞくで だれが いちばん すきですか？",
+      "exVi": "Trong gia đình thì em thích ai nhất?"
+    },
+    {
+      "n": 43,
+      "w": "ずっと",
+      "r": "ずっと",
+      "m": "suốt, hẳn (hơn)"
+    },
+    {
+      "n": 44,
+      "w": "初めて",
+      "r": "はじめて",
+      "m": "lần đầu tiên",
+      "ex": "はじめて にほんへ いきます。",
+      "exVi": "Lần đầu tiên đến Nhật."
+    },
+    {
+      "n": 45,
+      "w": "ただいま。",
+      "r": "ただいま。",
+      "m": "tôi đã về đây.",
+      "note": "Dùng để nói khi về đến nhà"
+    },
+    {
+      "n": 46,
+      "w": "お帰りなさい",
+      "r": "おかえりなさい",
+      "m": "anh/chị đã về rồi đấy à.",
+      "note": "Dùng để nói với ai đó mới lại về nhé."
+    },
+    {
+      "n": 47,
+      "w": "すごい人ですね。",
+      "r": "すごい ひとですね。",
+      "m": "(người) đông quá nhỉ!"
+    },
+    {
+      "n": 48,
+      "w": "疲れました。",
+      "r": "つかれました。",
+      "m": "tôi mệt rồi/ tôi mệt quá"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Quá khứ của Aな và N (でした／じゃありませんでした)",
+      "syn": "Khẳng định: Aなでした / Nでした; Phủ định: Aなじゃありませんでした / Nじゃありませんでした",
+      "ex": "元気じゃありませんでした。 / 雨じゃありませんでした。 / 雪じゃありませんでした。 / 去年、スーパーの右は 花屋でした。 / 月曜日、トイレは きれいじゃありませんでした。",
+      "note": "Slide #7 ghi thiếu でした ở ví dụ phủ định (暇じゃありません → chuẩn là 暇じゃありませんでした)."
+    },
+    {
+      "n": 2,
+      "t": "Quá khứ của Aい (～かったです)",
+      "syn": "Bỏ い thêm かったです (đặc biệt: いいです → よかったです)",
+      "ex": "易しかったです。 / 甘かったです。 / 涼しかったです。 / 暑かったです。"
+    },
+    {
+      "n": 3,
+      "t": "どうでしたか。",
+      "syn": "Hỏi tính chất, trạng thái của đối tượng trong quá khứ",
+      "note": "Ở bài 8 dùng どうですか (hiện tại); quá khứ dùng từ để hỏi どうでしたか."
+    },
+    {
+      "n": 4,
+      "t": "N1 は N2 より（ずっと）A です。",
+      "syn": "So sánh hơn: N1 thì A hơn (hẳn) N2",
+      "ex": "ホチミンは ハノイより にぎやかです。 / 北海道は 大阪より 涼しいです。 / チーさんの電話は わたしの電話より あたらしいです。 / この本は あの本より おもしろいです。",
+      "note": "Thêm ずっと trước tính từ để nhấn mạnh 'hơn hẳn'."
+    },
+    {
+      "n": 5,
+      "t": "N1 と N2 と どちらが A ですか。",
+      "syn": "So sánh lựa chọn giữa 2 đối tượng N1 và N2",
+      "ex": "ベトナムと 日本と どちらが いいですか。"
+    },
+    {
+      "n": 6,
+      "t": "N1「の中」で [từ để hỏi] いちばん A ですか。",
+      "syn": "So sánh hơn nhất trong phạm vi N1",
+      "ex": "果物の中で なにが いちばん おいしいですか。すいかが いちばん おいしいです。 / 日本で どこが いちばん 寒いですか。 / クラスで だれが いちばん スポツが上手ですか。"
+    },
+    {
+      "n": 7,
+      "t": "Tính từ + の",
+      "syn": "Trợ từ の thay thế cho danh từ đã rõ nghĩa phía trước",
+      "ex": "マイさんの かばんは どれですか。",
+      "note": "Khi danh từ bổ nghĩa đã rõ, có thể thay thế danh từ đó bằng trợ từ の (tương tự cách lược N2 ở bài 2)."
+    }
+  ]
+}

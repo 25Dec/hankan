@@ -7,6 +7,9 @@ data/raw/*
 !data/raw/coursera/
 data/raw/coursera/*
 !data/raw/coursera/slide-knowledge/
+!data/raw/youtube/
+data/raw/youtube/*
+!data/raw/youtube/slide-knowledge/
 public/data/hanzii-premium
 *.har
 .DS_Store

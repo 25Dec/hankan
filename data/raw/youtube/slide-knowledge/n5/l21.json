@@ -1,0 +1,375 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 21,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 21,
+      "videoId": "OZATh-mNQyo",
+      "videoTitle": "Minna Vocabulary 1 - Lesson 21 - Learn Japanese Minna no Nihongo 1 | Free N5 Basic Japanese Lessons",
+      "videoUrl": "https://www.youtube.com/watch?v=OZATh-mNQyo&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=21",
+      "durationSec": 2047.3,
+      "slideCount": 56
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 21,
+      "videoId": "4DrfaWgGAYU",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 21 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=4DrfaWgGAYU&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=21",
+      "durationSec": 5128.8,
+      "slideCount": 32
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "思います",
+      "r": "おもいます",
+      "m": "nghĩ",
+      "ex": "あしたは あめが ふると おもいます。"
+    },
+    {
+      "n": 2,
+      "w": "言います",
+      "r": "いいます",
+      "m": "nói",
+      "ex": "しゃちょうは らいしゅう りょこうに いくと いいました。"
+    },
+    {
+      "n": 3,
+      "w": "勝ちます",
+      "r": "かちます",
+      "m": "thắng",
+      "ex": "あしたの サッカーの しあいは にほんが かつと おもう。"
+    },
+    {
+      "n": 4,
+      "w": "負けます",
+      "r": "まけます",
+      "m": "thua",
+      "ex": "また、マイさんに まけました。",
+      "exVi": "Lại thua bạn Mai rồi."
+    },
+    {
+      "n": 5,
+      "w": "あります",
+      "r": "あります",
+      "m": "(lễ hội) được tổ chức, diễn ra",
+      "ex": "ホアンキエムで さくらまつりが あります。",
+      "note": "Slide ghi cụm mẫu 「おまつりが～」あります."
+    },
+    {
+      "n": 6,
+      "w": "役に立ちます",
+      "r": "やくにたちます",
+      "m": "giúp ích",
+      "ex": "いぬは やくに たつと おもう。"
+    },
+    {
+      "n": 7,
+      "w": "動きます",
+      "r": "うごきます",
+      "m": "chuyển động",
+      "ex": "とけいは うごきません。",
+      "exVi": "Đồng hồ không chạy."
+    },
+    {
+      "n": 8,
+      "w": "辞めます",
+      "r": "やめます",
+      "m": "bỏ, thôi (việc công ty)",
+      "ex": "アンさんは らいげつ かいしゃを やめると いった。",
+      "note": "Slide ghi cụm mẫu 「かいしゃを～」やめます."
+    },
+    {
+      "n": 9,
+      "w": "気をつけます",
+      "r": "きをつけます",
+      "m": "chú ý",
+      "ex": "くるまに きを つけてください。"
+    },
+    {
+      "n": 10,
+      "w": "留学します",
+      "r": "りゅうがくします",
+      "m": "du học"
+    },
+    {
+      "n": 11,
+      "w": "むだ",
+      "r": "むだ",
+      "m": "vô ích, lãng phí",
+      "ex": "むだなことを しないでください。"
+    },
+    {
+      "n": 12,
+      "w": "不便",
+      "r": "ふべん",
+      "m": "bất tiện",
+      "ex": "ベトナムの こうつうは ふべんだと おもう。",
+      "exVi": "Tôi nghĩ là giao thông Việt Nam bất tiện."
+    },
+    {
+      "n": 13,
+      "w": "すごい",
+      "r": "すごい",
+      "m": "ghê quá, giỏi quá",
+      "ex": "ナムさん サッカーが すごいですね。",
+      "exVi": "Nam đá bóng giỏi quá nhỉ."
+    },
+    {
+      "n": 14,
+      "w": "ほんとう",
+      "r": "ほんとう",
+      "m": "sự thật",
+      "ex": "そのはなしは ほんとうの ことですか？",
+      "exVi": "Chuyện đó là thật à?",
+      "note": "Slide ghi dòng hiragana là そのはなし nhưng dòng kanji là この話."
+    },
+    {
+      "n": 15,
+      "w": "うそ",
+      "r": "うそ",
+      "m": "giả dối",
+      "ex": "うそを いわないでください。"
+    },
+    {
+      "n": 16,
+      "w": "自動車",
+      "r": "じどうしゃ",
+      "m": "xe hơi",
+      "ex": "この じどうしゃは たかいと おもう。",
+      "exVi": "Tôi nghĩ là cái xe này đắt đấy."
+    },
+    {
+      "n": 17,
+      "w": "交通",
+      "r": "こうつう",
+      "m": "giao thông",
+      "ex": "にほんの こうつうに ついて べんりだと おもう？",
+      "exVi": "Cậu có nghĩ rằng giao thông ở Nhật tiện lợi không?"
+    },
+    {
+      "n": 18,
+      "w": "物価",
+      "r": "ぶっか",
+      "m": "giá cả, mức giá",
+      "ex": "にほんの ぶっかは たかいですね。",
+      "exVi": "Giá cả của Nhật đắt nhỉ."
+    },
+    {
+      "n": 19,
+      "w": "放送",
+      "r": "ほうそう",
+      "m": "phát thanh",
+      "ex": "やさしい にほんごを つかって、ほうそうを します。"
+    },
+    {
+      "n": 20,
+      "w": "ニュース",
+      "r": "ニュース",
+      "m": "tin tức, bản tin",
+      "ex": "まいにち、ニュースを みている。"
+    },
+    {
+      "n": 21,
+      "w": "アニメ",
+      "r": "アニメ",
+      "m": "phim hoạt hình",
+      "ex": "にほんの アニメは おもしろいでしょう？"
+    },
+    {
+      "n": 22,
+      "w": "マンガ",
+      "r": "マンガ",
+      "m": "truyện tranh",
+      "ex": "コナンの マンガが だいすきだ。"
+    },
+    {
+      "n": 23,
+      "w": "デザイン",
+      "r": "デザイン",
+      "m": "thiết kế",
+      "ex": "この デザインは きれいでしょう？"
+    },
+    {
+      "n": 24,
+      "w": "夢",
+      "r": "ゆめ",
+      "m": "giấc mơ",
+      "ex": "きのう、こわい ゆめを みました。"
+    },
+    {
+      "n": 25,
+      "w": "天才",
+      "r": "てんさい",
+      "m": "thiên tài",
+      "ex": "かれは てんさいだね。"
+    },
+    {
+      "n": 26,
+      "w": "試合",
+      "r": "しあい",
+      "m": "trận đấu",
+      "ex": "しあいの けっかは はやく しりたいです。",
+      "exVi": "Tôi muốn nhanh chóng biết kết quả của trận đấu."
+    },
+    {
+      "n": 27,
+      "w": "意見",
+      "r": "いけん",
+      "m": "ý kiến",
+      "ex": "かいぎで なにか いけんを いいましたか？"
+    },
+    {
+      "n": 28,
+      "w": "話",
+      "r": "はなし",
+      "m": "câu chuyện",
+      "ex": "けさ、せんせいの はなしは おもしろかった。",
+      "exVi": "Câu chuyện sáng nay của cô thú vị thật đấy."
+    },
+    {
+      "n": 29,
+      "w": "地球",
+      "r": "ちきゅう",
+      "m": "trái đất",
+      "ex": "ちきゅうは だんだん あつくなっていますね。",
+      "exVi": "Trái đất đang dần dần trở nên nóng lên nhỉ.",
+      "note": "Slide copy-paste nhầm Hán-Việt là Vật-giá (từ mục 18 物価) thay vì Địa-cầu; dòng kanji dùng 熱く (thay vì 暑く khi nói về nhiệt độ môi trường)."
+    },
+    {
+      "n": 30,
+      "w": "月",
+      "r": "つき",
+      "m": "trăng",
+      "ex": "きょうの つきは すてきでしょう？"
+    },
+    {
+      "n": 31,
+      "w": "さいきん",
+      "r": "さいきん",
+      "m": "gần đây",
+      "ex": "さいきん、いろいろな ことが ありました。"
+    },
+    {
+      "n": 32,
+      "w": "たぶん",
+      "r": "たぶん",
+      "m": "chắc, có thể",
+      "ex": "たぶん、よるは あめが ふるでしょう？",
+      "exVi": "Chắc là tối nay mưa phải không?"
+    },
+    {
+      "n": 33,
+      "w": "きっと",
+      "r": "きっと",
+      "m": "chắc chắn, nhất định",
+      "ex": "かれは きっと だいがくに はいるでしょう？"
+    },
+    {
+      "n": 34,
+      "w": "ほんとうに",
+      "r": "ほんとうに",
+      "m": "thật sự",
+      "ex": "その えいがは ほんとうに おもしろかったね。"
+    },
+    {
+      "n": 35,
+      "w": "そんなに",
+      "r": "そんなに",
+      "m": "(không) ～ lắm",
+      "ex": "そんなに こわくないよ。"
+    },
+    {
+      "n": 36,
+      "w": "～について",
+      "r": "～について",
+      "m": "về ～",
+      "ex": "にほんの マンガについて どう おもいますか？"
+    },
+    {
+      "n": 37,
+      "w": "ひさしぶりですね",
+      "r": "ひさしぶりですね",
+      "m": "đã lâu rồi không gặp anh/chị",
+      "ex": "ひさしぶりですね。おげんきですか？",
+      "exVi": "Lâu rồi không gặp nhỉ. Cậu có khỏe không?"
+    },
+    {
+      "n": 38,
+      "w": "～でも のみませんか",
+      "r": "～でも のみませんか",
+      "m": "anh/chị uống ～ nhé?",
+      "ex": "コーヒーでも のみませんか？",
+      "exVi": "Anh dùng cà phê (hay gì đó) không?"
+    },
+    {
+      "n": 39,
+      "w": "もちろん",
+      "r": "もちろん",
+      "m": "tất nhiên, dĩ nhiên",
+      "ex": "もちろん、いちど にほんへ いきたいです。",
+      "exVi": "Tất nhiên là tôi muốn đi Nhật một lần."
+    },
+    {
+      "n": 40,
+      "w": "もう かえらないと",
+      "r": "もう かえらないと",
+      "m": "tôi phải về bây giờ không thì ..."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "TTT と 思います。／ そう 思います。",
+      "syn": "Tôi nghĩ rằng... (phỏng đoán, bày tỏ ý kiến); そう 思います: tôi cũng nghĩ vậy",
+      "ex": "彼が 有名な人に なると思います。 / 来月 肉が安くなると思うよ。 / 彼女が 医者じゃないと思います。 / 日本は ベトナムよりきれいです。",
+      "note": "Nếu nội dung phỏng đoán là phủ định: 'Tôi nghĩ là không...' dùng TTT phủ định + と思います; 'Tôi không nghĩ là...' dùng TTT + と思いません."
+    },
+    {
+      "n": 2,
+      "t": "「Câu」＋ と 言います／言いました。",
+      "syn": "Nói rằng / đã nói rằng (trích dẫn lời ai đó)",
+      "ex": "アンさんは「12月の JLPT テストが とても 難しかった」と言いました。 / 先生は「来週 月曜日から 水曜日まで 休みます」と言いました。 / 寝る前に「おやすみなさい」と言います。"
+    },
+    {
+      "n": 3,
+      "t": "(S は) なんと 言いますか／言いましたか。",
+      "syn": "Hỏi nói gì / đã nói gì trong hoàn cảnh nào đó",
+      "ex": "昨日、先生は 何と言いましたか。 / 「明日までに レポートをだしてください」と言いました。"
+    },
+    {
+      "n": 4,
+      "t": "TTT でしょう。",
+      "syn": "Có lẽ... / phải không? (phỏng đoán, xác nhận sự đồng tình; N/Aな bỏ だ trước でしょう)",
+      "ex": "ベトナムで 豚肉は 高いでしょう。 / あの人は 山田さんでしょう。"
+    },
+    {
+      "n": 5,
+      "t": "N đđ で N2 が あります。／ N (tình huống) で V",
+      "syn": "Sự kiện N2 diễn ra ở N đđ; dùng trợ từ で với danh từ chỉ tình huống (cuộc họp, lễ hội, bữa tiệc...)",
+      "ex": "私は お祭りで はじめて つまに 会いました。 / 彼は パーティーで お酒を たくさん 飲みました。"
+    },
+    {
+      "n": 6,
+      "t": "N でも V",
+      "syn": "Làm gì đó như N chẳng hạn (dùng để đề nghị, đề xuất, bày tỏ nguyện vọng)",
+      "ex": "公園でも 散歩してください。 / パンでも 食べませんか。"
+    },
+    {
+      "n": 7,
+      "t": "Vないと…",
+      "syn": "Phải làm V (dạng rút gọn của Vない といけない)",
+      "ex": "来年、留学するから、日本語を 勉強しないと… / 約束が あるから、はやく 帰らないと… / 今晩、残業しないと… / 旅行に 行きたいですから、アルバイトをしないと…"
+    }
+  ]
+}

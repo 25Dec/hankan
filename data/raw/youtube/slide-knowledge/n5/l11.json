@@ -1,0 +1,498 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 11,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 11,
+      "videoId": "gCZoLRId57U",
+      "videoTitle": "Từ vựng minna 1 - Bài 11 - Học Tiếng Nhật Minna no nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=gCZoLRId57U&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=11",
+      "durationSec": 3344.4,
+      "slideCount": 59
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 11,
+      "videoId": "v9LKjDu35zI",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 11 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=v9LKjDu35zI&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=11",
+      "durationSec": 5505.9,
+      "slideCount": 27
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "［こどもが～］います",
+      "r": "［こどもが～］います",
+      "m": "có [con]",
+      "ex": "こどもが なんにん いますか？",
+      "exVi": "Bạn có mấy người con?"
+    },
+    {
+      "n": 2,
+      "w": "「にほんに～」います",
+      "r": "「にほんに～」います",
+      "m": "ở [Nhật Bản]"
+    },
+    {
+      "n": 3,
+      "w": "かかります",
+      "r": "かかります",
+      "m": "tốn (thời gian, tiền bạc)",
+      "ex": "ハノイから ホーチミンまで ひこうきで どのぐらい かかりますか？"
+    },
+    {
+      "n": 4,
+      "w": "一つ",
+      "r": "ひとつ",
+      "m": "một cái"
+    },
+    {
+      "n": 4,
+      "w": "二つ",
+      "r": "ふたつ",
+      "m": "hai cái"
+    },
+    {
+      "n": 4,
+      "w": "三つ",
+      "r": "みっつ",
+      "m": "ba cái",
+      "note": "Từ bảng đếm số 4 (khung hình chưa hiện cột nghĩa tiếng Việt cho các số 3–10)"
+    },
+    {
+      "n": 4,
+      "w": "四つ",
+      "r": "よっつ",
+      "m": "bốn cái"
+    },
+    {
+      "n": 4,
+      "w": "五つ",
+      "r": "いつつ",
+      "m": "năm cái"
+    },
+    {
+      "n": 4,
+      "w": "六つ",
+      "r": "むっつ",
+      "m": "sáu cái"
+    },
+    {
+      "n": 4,
+      "w": "七つ",
+      "r": "ななつ",
+      "m": "bảy cái"
+    },
+    {
+      "n": 4,
+      "w": "八つ",
+      "r": "やっつ",
+      "m": "tám cái"
+    },
+    {
+      "n": 4,
+      "w": "九つ",
+      "r": "ここのつ",
+      "m": "chín cái"
+    },
+    {
+      "n": 4,
+      "w": "十",
+      "r": "とお",
+      "m": "mười cái"
+    },
+    {
+      "n": 5,
+      "w": "いくつ",
+      "r": "いくつ",
+      "m": "mấy cái",
+      "ex": "りんごを いくつ かいますか？",
+      "exVi": "Chị mua mấy quả táo ạ?"
+    },
+    {
+      "n": 6,
+      "w": "一人",
+      "r": "ひとり",
+      "m": "một người",
+      "ex": "ベトナムじんの がくせいが ひとり います。"
+    },
+    {
+      "n": 7,
+      "w": "二人",
+      "r": "ふたり",
+      "m": "hai người",
+      "ex": "こどもが ふたり います。",
+      "exVi": "Tôi có 2 người con."
+    },
+    {
+      "n": 8,
+      "w": "～人",
+      "r": "～にん",
+      "m": "～ người"
+    },
+    {
+      "n": 9,
+      "w": "～台",
+      "r": "～だい",
+      "m": "～ chiếc, cái",
+      "ex": "りょうに じてんしゃが ごだい あります。",
+      "exVi": "Ở ký túc xá có 5 cái xe đạp."
+    },
+    {
+      "n": 10,
+      "w": "～枚",
+      "r": "～まい",
+      "m": "～ tờ, tấm",
+      "ex": "シャツが なんまい ありますか？"
+    },
+    {
+      "n": 11,
+      "w": "～回",
+      "r": "～かい",
+      "m": "～ lần",
+      "ex": "いっしゅうかんに にかいぐらい ははに でんわを かけます。"
+    },
+    {
+      "n": 12,
+      "w": "りんご",
+      "r": "りんご",
+      "m": "quả táo",
+      "ex": "れいぞうこに りんごが いくつ ありますか？"
+    },
+    {
+      "n": 13,
+      "w": "みかん",
+      "r": "みかん",
+      "m": "quả quýt",
+      "ex": "みかんを いくつ たべますか？"
+    },
+    {
+      "n": 14,
+      "w": "サンドイッチ",
+      "r": "サンドイッチ",
+      "m": "bánh sandwich",
+      "ex": "サンドイッチを ふたつ ください。",
+      "exVi": "Cho tôi 2 cái bánh sandwich."
+    },
+    {
+      "n": 15,
+      "w": "カレーライス",
+      "r": "カレーライス",
+      "m": "cơm cà ri"
+    },
+    {
+      "n": 16,
+      "w": "アイスクリーム",
+      "r": "アイスクリーム",
+      "m": "kem",
+      "ex": "アイスクリームを いくつ かいますか？"
+    },
+    {
+      "n": 17,
+      "w": "切手",
+      "r": "きって",
+      "m": "tem thư",
+      "ex": "きってが なんまい ありますか？",
+      "exVi": "(Chị) có mấy cái tem thư vậy?"
+    },
+    {
+      "n": 18,
+      "w": "はがき",
+      "r": "はがき",
+      "m": "bưu thiếp",
+      "ex": "はちじゅうよんえんの はがきを ごまい かいました。",
+      "exVi": "Tôi đã mua 5 cái bưu thiếp mệnh giá 84 yên."
+    },
+    {
+      "n": 19,
+      "w": "封筒",
+      "r": "ふうとう",
+      "m": "phong bì",
+      "note": "Slide viết trợ từ が trong ví dụ, chuẩn ngữ pháp là を",
+      "ex": "ふうとうが なんまい かいましたか？"
+    },
+    {
+      "n": 20,
+      "w": "両親",
+      "r": "りょうしん",
+      "m": "bố mẹ",
+      "ex": "りょうしんに プレゼントを あげます。",
+      "exVi": "Tôi tặng quà cho bố mẹ."
+    },
+    {
+      "n": 21,
+      "w": "兄弟",
+      "r": "きょうだい",
+      "m": "anh chị em",
+      "ex": "きょうだいは なんにん いますか？"
+    },
+    {
+      "n": 22,
+      "w": "兄",
+      "r": "あに",
+      "m": "anh trai (mình)",
+      "ex": "いっかげつに いっかい あにに でんわを かけます。"
+    },
+    {
+      "n": 23,
+      "w": "お兄さん",
+      "r": "おにいさん",
+      "m": "anh trai (người khác)",
+      "ex": "アンさんの おにいさんは なんさいですか？",
+      "exVi": "Anh trai của An bao nhiêu tuổi vậy?"
+    },
+    {
+      "n": 24,
+      "w": "姉",
+      "r": "あね",
+      "m": "chị gái (mình)",
+      "ex": "あねは ろくじに おきます。",
+      "exVi": "Chị tôi thức dậy lúc 6 giờ."
+    },
+    {
+      "n": 25,
+      "w": "お姉さん",
+      "r": "おねえさん",
+      "m": "chị gái (người khác)",
+      "ex": "おねえさんの しごとは なんですか？",
+      "exVi": "Công việc của chị cậu là gì vậy?"
+    },
+    {
+      "n": 26,
+      "w": "弟",
+      "r": "おとうと",
+      "m": "em trai (mình)",
+      "ex": "あねが ひとりと おとうとが ひとり います。",
+      "exVi": "Tôi có 1 chị gái và 1 em trai."
+    },
+    {
+      "n": 27,
+      "w": "弟さん",
+      "r": "おとうとさん",
+      "m": "em trai (người khác)",
+      "ex": "ミンさんの おとうとさんは だいがくせいですか？",
+      "exVi": "Em trai Minh là sinh viên Đại Học phải không?"
+    },
+    {
+      "n": 28,
+      "w": "妹",
+      "r": "いもうと",
+      "m": "em gái (mình)",
+      "ex": "いもうとが ひとりと おとうとが ふたり います。",
+      "exVi": "Mình có 1 em gái và 2 em trai"
+    },
+    {
+      "n": 29,
+      "w": "妹さん",
+      "r": "いもうとさん",
+      "m": "em gái (người khác)",
+      "ex": "いもうとさんは ことし なんさいですか？"
+    },
+    {
+      "n": 30,
+      "w": "外国",
+      "r": "がいこく",
+      "m": "nước ngoài",
+      "ex": "わたしの いもうとは がいこくで はたらきます。"
+    },
+    {
+      "n": 31,
+      "w": "留学生",
+      "r": "りゅうがくせい",
+      "m": "du học sinh",
+      "ex": "この クラスに りゅうがくせいが なんにん いますか？"
+    },
+    {
+      "n": 32,
+      "w": "クラス",
+      "r": "クラス",
+      "m": "lớp học",
+      "ex": "この クラスに ベトナムじんが なんにん いますか？"
+    },
+    {
+      "n": 33,
+      "w": "時間",
+      "r": "じかん",
+      "m": "～ tiếng, ～ giờ",
+      "ex": "でんしゃで いちじかん かかります。"
+    },
+    {
+      "n": 34,
+      "w": "週間",
+      "r": "しゅうかん",
+      "m": "～ tuần",
+      "ex": "いっしゅうかんに さんかい かのじょに でんわを かけます。"
+    },
+    {
+      "n": 35,
+      "w": "～か月",
+      "r": "～かげつ",
+      "m": "～ tháng",
+      "ex": "いままで さんかげつ にほんごを べんきょうします。"
+    },
+    {
+      "n": 36,
+      "w": "年",
+      "r": "ねん",
+      "m": "～ năm",
+      "ex": "いちねんに なんかい くにへ かえりますか？",
+      "exVi": "Một năm bạn về nước mấy lần?"
+    },
+    {
+      "n": 37,
+      "w": "ぐらい",
+      "r": "ぐらい",
+      "m": "khoảng ～",
+      "ex": "どのぐらい かみを きりますか？"
+    },
+    {
+      "n": 38,
+      "w": "どのぐらい",
+      "r": "どのぐらい",
+      "m": "khoảng bao lâu",
+      "note": "Slide đánh số trùng 38 với 全部で",
+      "ex": "いままで どのぐらい にほんに いますか？"
+    },
+    {
+      "n": 38,
+      "w": "全部で",
+      "r": "ぜんぶで",
+      "m": "tổng cộng",
+      "note": "Slide đánh số trùng 38 với どのぐらい",
+      "ex": "かぞくは ぜんぶで なんにんですか？"
+    },
+    {
+      "n": 39,
+      "w": "皆",
+      "r": "みんな",
+      "m": "mọi người",
+      "ex": "かぞくは なんにんですか？ みんな ハノイに いますか？"
+    },
+    {
+      "n": 40,
+      "w": "～だけ",
+      "r": "～だけ",
+      "m": "chỉ ～",
+      "ex": "いま、きょうしつに チャンさんと ランさんだけ います。",
+      "exVi": "Bây giờ, trong phòng học chỉ có Trang và Lan."
+    },
+    {
+      "n": 41,
+      "w": "かしこまりました",
+      "r": "かしこまりました",
+      "m": "tôi đã rõ rồi ạ (thưa ông/bà)"
+    },
+    {
+      "n": 42,
+      "w": "いいお天気ですね",
+      "r": "いい おてんきですね",
+      "m": "thời tiết đẹp nhỉ!"
+    },
+    {
+      "n": 43,
+      "w": "お出かけですか",
+      "r": "おでかけですか",
+      "m": "anh/chị đi ra ngoài đấy à?"
+    },
+    {
+      "n": 44,
+      "w": "ちょっと～まで。",
+      "r": "ちょっと～まで。",
+      "m": "tôi đi ～ một chút",
+      "ex": "ええ、ちょっと ゆうびんきょくまで。",
+      "exVi": "Vâng, tôi ra bưu điện một chút."
+    },
+    {
+      "n": 45,
+      "w": "いってらっしゃい。",
+      "r": "いってらっしゃい。",
+      "m": "anh đi nhé!"
+    },
+    {
+      "n": 46,
+      "w": "いってきます",
+      "r": "いってきます",
+      "m": "tôi đi đây!"
+    },
+    {
+      "n": 47,
+      "w": "船便",
+      "r": "ふなびん",
+      "m": "(gửi) bằng đường biển",
+      "ex": "ふなびんで おくりますか？"
+    },
+    {
+      "n": 48,
+      "w": "航空便（エアメール）",
+      "r": "こうくうびん（エアメール）",
+      "m": "(gửi) bằng đường hàng không",
+      "ex": "こうくうびんで どのぐらい かかりますか？",
+      "exVi": "Gửi bằng đường hàng không thì mất khoảng bao lâu ạ?"
+    },
+    {
+      "n": 49,
+      "w": "お願いします",
+      "r": "おねがいします",
+      "m": "nhờ anh/chị",
+      "note": "Câu dịch trên slide ghi thiếu chữ \"không\"",
+      "ex": "じゃ、こうくうびんで おねがいします。",
+      "exVi": "Vậy thì cho tôi gửi bằng đường hàng không ạ."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Lượng từ (助数詞) — N + Trợ từ + Lượng từ + V",
+      "syn": "LT = Số + đơn vị đếm; đứng sau trợ từ và trước động từ",
+      "ex": "私の家から スーパーまで 自転車で 15ふん かかります。",
+      "note": "Mỗi đồ vật có đơn vị đếm riêng (まい, 本, そく, 台, 匹, 人...); đơn vị ～つ có thể đếm chung cho nhiều vật khác nhau."
+    },
+    {
+      "n": 2,
+      "t": "N を Lượng từ + ください。",
+      "syn": "Hãy cho tôi cái N với số lượng ～",
+      "ex": "シャツを 5まい ください。"
+    },
+    {
+      "n": 3,
+      "t": "Câu hỏi có từ để hỏi (いくつ／なん＋LT／どのくらい)",
+      "syn": "Hỏi số lượng hoặc khoảng thời gian mất bao lâu",
+      "ex": "Bố tôi đi làm bằng xe bus chỉ mất 15 phút. / Từ nhà bạn đến trường mất bao lâu? Chỉ mất 5 phút thôi.",
+      "note": "Trên slide #2 còn liệt kê mẫu 〈期間〉 Vます."
+    },
+    {
+      "n": 4,
+      "t": "Khoảng thời gian / Lượng từ + ぐらい",
+      "syn": "Khoảng ～ (thêm sau lượng từ để biểu thị con số đại khái)",
+      "ex": "きのう、りんごを 12ぐらい 買いました。 / 私の会社に 30人ぐらい います。 / 本棚に 15本ぐらい あります。"
+    },
+    {
+      "n": 5,
+      "t": "N1 trợ từ + LT1 と N2 trợ từ + LT2 V。",
+      "syn": "Liệt kê nhiều đối tượng kèm số lượng tương ứng",
+      "ex": "私は 姉が ひとりと 兄が ひとり います。 / ナムさんは マイさんに ふうとうを 3まいと きっぷを 2まい あげました。 / 私の友達は CDを 2まいと はがきを 4まい 送りました。 / ガレージに 車が 2台と バイクが 1台あります。"
+    },
+    {
+      "n": 6,
+      "t": "〈期間〉に 〈～回〉 Vます。",
+      "syn": "Tần suất thực hiện hành động (trong khoảng thời gian ～ làm ～ lần)",
+      "ex": "Tháng này tôi về quê 5 lần. / 1 năm Hoa đi du lịch 3 lần. / 1 tuần tôi gặp người yêu 6 lần."
+    },
+    {
+      "n": 7,
+      "t": "～だけ",
+      "syn": "Chỉ ～",
+      "note": "Có trong mục lục slide #2 và Chapter 9 của transcript; không có slide chi tiết trong các khung hình đã trích xuất."
+    }
+  ]
+}

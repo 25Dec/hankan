@@ -1,0 +1,364 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 7,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 7,
+      "videoId": "Ssbf4CqMi0Y",
+      "videoTitle": "Minna 1 Vocabulary - Lesson 7 - Learn Japanese Minna no Nihongo 1 | Free N5 Basic Japanese Lessons",
+      "videoUrl": "https://www.youtube.com/watch?v=Ssbf4CqMi0Y&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=7",
+      "durationSec": 2819.0,
+      "slideCount": 43
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 7,
+      "videoId": "xpCIReYtPYA",
+      "videoTitle": "Minna Grammar 1 - Lesson 7 - Learn Japanese Minna No Nihongo 1 | Free Basic Japanese N5 Lessons",
+      "videoUrl": "https://www.youtube.com/watch?v=xpCIReYtPYA&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=7"
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "切ります",
+      "r": "きります",
+      "m": "cắt, thái",
+      "ex": "ナイフで きります。"
+    },
+    {
+      "n": 2,
+      "w": "送ります",
+      "r": "おくります",
+      "m": "gửi đi",
+      "ex": "てがみを おくります。"
+    },
+    {
+      "n": 3,
+      "w": "あげます",
+      "r": "あげます",
+      "m": "tặng, cho",
+      "ex": "ナムさんに はなを あげます。"
+    },
+    {
+      "n": 4,
+      "w": "もらいます",
+      "r": "もらいます",
+      "m": "nhận",
+      "ex": "ランさんに プレゼントを もらいました。",
+      "exVi": "Tôi đã nhận quà từ Lan."
+    },
+    {
+      "n": 5,
+      "w": "貸します",
+      "r": "かします",
+      "m": "cho mượn",
+      "ex": "リンさんに ほんを かしました。"
+    },
+    {
+      "n": 6,
+      "w": "借ります",
+      "r": "かります",
+      "m": "mượn, vay"
+    },
+    {
+      "n": 7,
+      "w": "教えます",
+      "r": "おしえます",
+      "m": "dạy cho",
+      "ex": "ミンせんせいは ナムさんに にほんごを おしえます。"
+    },
+    {
+      "n": 8,
+      "w": "習います",
+      "r": "ならいます",
+      "m": "học"
+    },
+    {
+      "n": 9,
+      "w": "電話をかけます",
+      "r": "でんわを かけます",
+      "m": "gọi điện thoại"
+    },
+    {
+      "n": 10,
+      "w": "手",
+      "r": "て",
+      "m": "tay",
+      "ex": "ランちゃんは なんで ごはんを たべますか？",
+      "exVi": "Bé Lan ăn cơm bằng gì?"
+    },
+    {
+      "n": 11,
+      "w": "はし",
+      "r": "はし",
+      "m": "đũa"
+    },
+    {
+      "n": 12,
+      "w": "スプーン",
+      "r": "スプーン",
+      "m": "thìa",
+      "ex": "スプーンで なにを たべますか？",
+      "exVi": "Bạn ăn cái gì bằng thìa vậy?"
+    },
+    {
+      "n": 13,
+      "w": "ナイフ",
+      "r": "ナイフ",
+      "m": "dao"
+    },
+    {
+      "n": 14,
+      "w": "フォーク",
+      "r": "フォーク",
+      "m": "dĩa, nĩa"
+    },
+    {
+      "n": 15,
+      "w": "はさみ",
+      "r": "はさみ",
+      "m": "kéo",
+      "ex": "はさみで かみを きります。",
+      "exVi": "Cắt giấy bằng kéo."
+    },
+    {
+      "n": 16,
+      "w": "パソコン",
+      "r": "パソコン",
+      "m": "máy tính cá nhân",
+      "ex": "パソコンで レポートを おくります。",
+      "exVi": "Gửi báo cáo bằng máy tính cá nhân."
+    },
+    {
+      "n": 17,
+      "w": "パンチ",
+      "r": "パンチ",
+      "m": "cái đục lỗ"
+    },
+    {
+      "n": 18,
+      "w": "ホッチキス",
+      "r": "ホッチキス",
+      "m": "cái dập ghim",
+      "ex": "A: それは にほんごで なんですか？ B: ホッチキスです。",
+      "exVi": "Cái đó tiếng Nhật đọc là gì? ホッチキス"
+    },
+    {
+      "n": 19,
+      "w": "セロテープ",
+      "r": "セロテープ",
+      "m": "băng dính",
+      "ex": "カリナさんに セロテープを かりました。",
+      "exVi": "Tôi đã mượn băng dính từ Karina."
+    },
+    {
+      "n": 20,
+      "w": "消しゴム",
+      "r": "けしゴム",
+      "m": "cục tẩy",
+      "ex": "ヤマダさんに けしゴムを かりました。"
+    },
+    {
+      "n": 21,
+      "w": "紙",
+      "r": "かみ",
+      "m": "giấy",
+      "ex": "かみで てがみを かきます。"
+    },
+    {
+      "n": 22,
+      "w": "花",
+      "r": "はな",
+      "m": "hoa",
+      "ex": "かれしに はなを もらいました。",
+      "exVi": "Tôi đã nhận hoa từ người yêu."
+    },
+    {
+      "n": 23,
+      "w": "シャツ",
+      "r": "シャツ",
+      "m": "áo sơ mi",
+      "ex": "かのじょに シャツを あげました。",
+      "exVi": "Tôi tặng áo sơ mi cho bạn gái."
+    },
+    {
+      "n": 24,
+      "w": "プレゼント",
+      "r": "プレゼント",
+      "m": "quà tặng",
+      "ex": "ちちに プレゼントを あげました。"
+    },
+    {
+      "n": 25,
+      "w": "荷物",
+      "r": "にもつ",
+      "m": "hành lý",
+      "ex": "もう にもつを おくりましたか？",
+      "exVi": "Bạn đã gửi đồ chưa?"
+    },
+    {
+      "n": 26,
+      "w": "お金",
+      "r": "おかね",
+      "m": "tiền",
+      "ex": "ぎんこうから おかねを かりました。"
+    },
+    {
+      "n": 27,
+      "w": "切符",
+      "r": "きっぷ",
+      "m": "vé",
+      "ex": "ともだちから きっぷを もらいました。",
+      "exVi": "Tôi đã nhận vé từ bạn bè."
+    },
+    {
+      "n": 28,
+      "w": "クリスマス",
+      "r": "クリスマス",
+      "m": "lễ giáng sinh"
+    },
+    {
+      "n": 29,
+      "w": "父",
+      "r": "ちち",
+      "m": "bố (của mình)",
+      "ex": "たんじょうびに ちちに ネクタイを もらいました。",
+      "exVi": "Tôi đã nhận cà vạt từ bố vào dịp sinh nhật."
+    },
+    {
+      "n": 30,
+      "w": "母",
+      "r": "はは",
+      "m": "mẹ (của mình)",
+      "ex": "ははに でんわを かけます。"
+    },
+    {
+      "n": 31,
+      "w": "お父さん",
+      "r": "おとうさん",
+      "m": "bố (của người khác)"
+    },
+    {
+      "n": 32,
+      "w": "お母さん",
+      "r": "おかあさん",
+      "m": "mẹ (của người khác)"
+    },
+    {
+      "n": 33,
+      "w": "もう",
+      "r": "もう",
+      "m": "đã, rồi",
+      "ex": "もう ひるごはんを たべましたか？",
+      "exVi": "Anh đã ăn cơm trưa chưa?"
+    },
+    {
+      "n": 34,
+      "w": "まだ",
+      "r": "まだ",
+      "m": "chưa, vẫn chưa",
+      "ex": "いいえ、まだです。"
+    },
+    {
+      "n": 35,
+      "w": "これから",
+      "r": "これから",
+      "m": "từ bây giờ",
+      "ex": "いいえ、まだです。これから たべます。",
+      "exVi": "Chưa, tớ chưa ăn. Giờ tớ ăn đây."
+    },
+    {
+      "n": 36,
+      "w": "すてきですね",
+      "r": "すてきですね",
+      "m": "đẹp nhỉ"
+    },
+    {
+      "n": 37,
+      "w": "ごめんください",
+      "r": "ごめんください",
+      "m": "xin lỗi / có ai ở nhà không ạ?"
+    },
+    {
+      "n": 38,
+      "w": "いらっしゃい",
+      "r": "いらっしゃい",
+      "m": "rất hoan nghênh anh, chị đã đến"
+    },
+    {
+      "n": 39,
+      "w": "どうぞ お上がりください",
+      "r": "どうぞ おあがりください",
+      "m": "xin mời anh, chị vào trong nhà"
+    },
+    {
+      "n": 40,
+      "w": "失礼します",
+      "r": "しつれいします",
+      "m": "xin phép ～"
+    },
+    {
+      "n": 41,
+      "w": "［～は］いかがですか",
+      "r": "［～は］いかがですか",
+      "m": "anh/chị dùng ～ được không?"
+    },
+    {
+      "n": 42,
+      "w": "いただきます",
+      "r": "いただきます",
+      "m": "tôi xin mời anh, chị (trước khi ăn)"
+    },
+    {
+      "n": 43,
+      "w": "ごちそうさま［でした］",
+      "r": "ごちそうさま［でした］",
+      "m": "xin cảm ơn anh/chị đã đãi tôi bữa ăn ngon"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "N（công cụ）で Vます。",
+      "syn": "Làm hành động V bằng công cụ / phương thức N",
+      "ex": "はさみで 紙を 切ります。 / ナイフで やさいを 切ります。 / パソコンで ゲームを します。",
+      "note": "Trợ từ で chỉ công cụ, phương tiện, cách thức (dao, kéo, bút, đũa, máy tính, điện thoại...). Hỏi công cụ dùng なんで／なにで."
+    },
+    {
+      "n": 2,
+      "t": "「Từ / Câu」は [Ngôn ngữ] で 何ですか。",
+      "syn": "Hỏi một từ/câu nói như thế nào bằng ngôn ngữ khác",
+      "ex": "「Cảm ơn」は 日本語で なんですか。…「ありがとう」です。 / 「Rất vui được gặp bạn」は 英語で なんですか。…「Nice to meet you」です。"
+    },
+    {
+      "n": 3,
+      "t": "A は B に N を V(cho)。",
+      "syn": "A cho / tặng / dạy / gửi / viết N cho B",
+      "ex": "田中先生は ナムさんに 日本語を 教えます。 / ナムさんは ランさんに はなを あげます。 / 私は 会社に でんわを かけます。",
+      "note": "V(cho): あげます, おしえます, おくります, かきます, かします, でんわをかけます. Tránh dùng 私 làm người nhận B với あげます (bài 24 học くれます). Nếu B là tổ chức/địa điểm có thể thay に bằng へ."
+    },
+    {
+      "n": 4,
+      "t": "B は A に（から）N を V(nhận)。",
+      "syn": "B nhận / học / mượn N từ A",
+      "ex": "誕生日に 母に 花を もらいました。 / チャンさんは 山田先生に 日本語を 習います。 / 銀行から お金を 借ります。",
+      "note": "V(nhận): もらいます, ならいます, かります. Nếu A là tổ chức (ngân hàng, công ty...) dùng から thay に."
+    },
+    {
+      "n": 5,
+      "t": "もう Vましたか。",
+      "syn": "Đã làm V chưa?",
+      "ex": "もう あの映画を 見ましたか。いいえ、まだです。 / もう 切符を 買いましたか。はい、もう 買いました。",
+      "note": "もう đi với thì quá khứ nghĩa là đã/rồi. Trả lời khẳng định: はい、もう Vました; phủ định: いいえ、まだです."
+    }
+  ]
+}

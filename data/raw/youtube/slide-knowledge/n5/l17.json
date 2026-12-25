@@ -1,0 +1,301 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 17,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 17,
+      "videoId": "hMZmzABVPQk",
+      "videoTitle": "Minna vocabulary 1 - Lesson 17 - Learn Japanese Minna no nihongo 1 | Learn basic Japanese N5 for ...",
+      "videoUrl": "https://www.youtube.com/watch?v=hMZmzABVPQk&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=17",
+      "durationSec": 1604.8,
+      "slideCount": 51
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 17,
+      "videoId": "8q5OEcOL_oo",
+      "videoTitle": "Minna Grammar 1 - Lesson 17 - Learn Japanese Minna No Nihongo 1 | Learn Basic Japanese N5 for Free",
+      "videoUrl": "https://www.youtube.com/watch?v=8q5OEcOL_oo&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=17",
+      "durationSec": 4634.7,
+      "slideCount": 13
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "覚えます",
+      "r": "おぼえます",
+      "m": "nhớ",
+      "ex": "わたしの なまえを おぼえてください。",
+      "exVi": "Hãy nhớ tên tôi."
+    },
+    {
+      "n": 2,
+      "w": "忘れます",
+      "r": "わすれます",
+      "m": "quên",
+      "ex": "わたしを わすれないでください。",
+      "exVi": "Xin đừng quên (em)."
+    },
+    {
+      "n": 3,
+      "w": "なくします",
+      "r": "なくします",
+      "m": "mất, đánh mất",
+      "ex": "マイさんは さいふを なくしました。"
+    },
+    {
+      "n": 4,
+      "w": "払います",
+      "r": "はらいます",
+      "m": "trả tiền",
+      "ex": "カードで はらっても いいですか？"
+    },
+    {
+      "n": 5,
+      "w": "返します",
+      "r": "かえします",
+      "m": "trả lại",
+      "ex": "ハンさんに ほんを かえしました。"
+    },
+    {
+      "n": 6,
+      "w": "出かけます",
+      "r": "でかけます",
+      "m": "ra ngoài",
+      "ex": "ホアさんは もう でかけました。",
+      "exVi": "Chị Hoa đã đi ra ngoài rồi."
+    },
+    {
+      "n": 7,
+      "w": "脱ぎます",
+      "r": "ぬぎます",
+      "m": "cởi",
+      "ex": "くつを ぬがなくても いいです。",
+      "exVi": "Không phải cởi giày cũng được."
+    },
+    {
+      "n": 8,
+      "w": "持って行きます",
+      "r": "もっていきます",
+      "m": "mang theo",
+      "ex": "かさを もっていかなくても いいです。"
+    },
+    {
+      "n": 9,
+      "w": "持って来ます",
+      "r": "もってきます",
+      "m": "mang đến",
+      "ex": "その うわぎを もってきてください。"
+    },
+    {
+      "n": 10,
+      "w": "心配します",
+      "r": "しんぱいします",
+      "m": "lo lắng",
+      "ex": "げんきですから、しんぱいしないでください。",
+      "exVi": "Tôi khỏe, nên đừng lo lắng cho tôi."
+    },
+    {
+      "n": 11,
+      "w": "残業します",
+      "r": "ざんぎょうします",
+      "m": "làm thêm giờ",
+      "ex": "きょうは ざんぎょうしなければなりませんか？",
+      "note": "Dòng kanji trên slide viết nhầm しならなければ (đúng là しなければ)."
+    },
+    {
+      "n": 12,
+      "w": "出張します",
+      "r": "しゅっちょうします",
+      "m": "đi công tác",
+      "ex": "らいしゅうは アメリカへ しゅっちょうします。"
+    },
+    {
+      "n": 13,
+      "w": "飲みます",
+      "r": "のみます",
+      "m": "uống",
+      "ex": "くすりを のまなければなりません。"
+    },
+    {
+      "n": 14,
+      "w": "入ります",
+      "r": "はいります",
+      "m": "tắm bồn",
+      "note": "Slide ghi (「おふろに～」入ります)."
+    },
+    {
+      "n": 15,
+      "w": "大切",
+      "r": "たいせつ",
+      "m": "quan trọng",
+      "ex": "かぞくは いちばん たいせつです。",
+      "exVi": "Gia đình là quan trọng nhất."
+    },
+    {
+      "n": 16,
+      "w": "大丈夫",
+      "r": "だいじょうぶ",
+      "m": "không sao"
+    },
+    {
+      "n": 17,
+      "w": "危ない",
+      "r": "あぶない",
+      "m": "nguy hiểm",
+      "ex": "あぶないですから、はいらないでください。"
+    },
+    {
+      "n": 18,
+      "w": "禁煙",
+      "r": "きんえん",
+      "m": "cấm hút thuốc",
+      "ex": "ここは きんえんです"
+    },
+    {
+      "n": 19,
+      "w": "保険証",
+      "r": "ほけんしょう",
+      "m": "thẻ bảo hiểm (y tế)",
+      "ex": "ほけんしょうを わすれないでください。",
+      "note": "Tiêu đề trong ngoặc trên slide bị lỗi ghi (けんこう); ô kanji phải và từ đọc đúng là 保険証."
+    },
+    {
+      "n": 20,
+      "w": "熱",
+      "r": "ねつ",
+      "m": "sốt",
+      "ex": "きのうから ねつが ありました。"
+    },
+    {
+      "n": 21,
+      "w": "病気",
+      "r": "びょうき",
+      "m": "ốm, bệnh",
+      "ex": "ナムさんは びょうきに なりました。",
+      "exVi": "Bạn Nam bị ốm.",
+      "note": "Dòng kanji trên slide viết nhầm ナンさん (kana và tiếng Việt ghi ナム / Nam)."
+    },
+    {
+      "n": 22,
+      "w": "薬",
+      "r": "くすり",
+      "m": "thuốc",
+      "ex": "この くすりは まいあさ のんでください。"
+    },
+    {
+      "n": 23,
+      "w": "お風呂",
+      "r": "おふろ",
+      "m": "bồn tắm",
+      "ex": "さむいですね。きょうは おふろに はいりません。",
+      "exVi": "Trời lạnh nhỉ. Tôi sẽ không tắm đâu."
+    },
+    {
+      "n": 24,
+      "w": "上着",
+      "r": "うわぎ",
+      "m": "áo khoác",
+      "ex": "きょうは うわぎを きなくても いいです。",
+      "exVi": "Hôm nay không cần mặc áo khoác cũng được."
+    },
+    {
+      "n": 25,
+      "w": "下着",
+      "r": "したぎ",
+      "m": "quần áo lót",
+      "ex": "したぎを ぬがなくても いいです。"
+    },
+    {
+      "n": 26,
+      "w": "2、3日",
+      "r": "にさんにち",
+      "m": "2,3 ngày",
+      "ex": "らいげつは にさんにち やすみたいです。"
+    },
+    {
+      "n": 27,
+      "w": "どう しましたか？",
+      "r": "どう しましたか？",
+      "m": "anh/chị bị làm sao?"
+    },
+    {
+      "n": 28,
+      "w": "のど",
+      "r": "のど",
+      "m": "họng",
+      "ex": "のどが いたいです。"
+    },
+    {
+      "n": 29,
+      "w": "痛いです",
+      "r": "いたいです",
+      "m": "tôi bị đau [～]",
+      "ex": "ランさんは おなかが いたいです。",
+      "exVi": "Bạn Lan bị đau bụng.",
+      "note": "Slide ghi (「～が」痛い)."
+    },
+    {
+      "n": 30,
+      "w": "風邪",
+      "r": "かぜ",
+      "m": "cảm, cúm",
+      "ex": "アンさんは かぜを ひきました。"
+    },
+    {
+      "n": 31,
+      "w": "お大事に",
+      "r": "おだいじに",
+      "m": "anh/chị nhớ giữ gìn sức khỏe"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Vない (Cách chia động từ thể ない)",
+      "syn": "Không làm V — chuyển từ thể Vます sang thể Vない",
+      "ex": "持って来ます / 勉強します / おります / 押します / 手伝います / 降ります",
+      "note": "Slide #5–8 giới thiệu Vない và luyện tập chia thể."
+    },
+    {
+      "n": 2,
+      "t": "Vないで ください。",
+      "syn": "Xin đừng làm V",
+      "ex": "Xin đừng lo lắng.",
+      "note": "Có trong mục lục slide #2 và Chapter 4 của transcript."
+    },
+    {
+      "n": 3,
+      "t": "Vなければ なりません。",
+      "syn": "Phải làm V",
+      "note": "Có trong mục lục slide #2 và Chapter 5 của transcript; không có slide ví dụ riêng trong khung hình trích xuất."
+    },
+    {
+      "n": 4,
+      "t": "Vなくても いいです。",
+      "syn": "Không cần làm V cũng được",
+      "ex": "名前を 書かなくても いいですか。 / 日本語で 話さなくても いいです。"
+    },
+    {
+      "n": 5,
+      "t": "N は ～V",
+      "syn": "Đưa danh từ/tân ngữ làm chủ đề câu với trợ từ は",
+      "note": "Có trong Chapter 7 của transcript; không có slide chi tiết trong khung hình trích xuất."
+    },
+    {
+      "n": 6,
+      "t": "Mốc thời gian + までに",
+      "syn": "Hạn chót là... (trước/chậm nhất là mốc thời gian đó)",
+      "note": "Có trong Chapter 8 của transcript; không có slide chi tiết trong khung hình trích xuất."
+    }
+  ]
+}

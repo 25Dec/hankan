@@ -1,0 +1,442 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 16,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 16,
+      "videoId": "NdnX3aczuFI",
+      "videoTitle": "Minna 1 Vocabulary - Lesson 16 - Learn Japanese Minna no Nihongo 1 | Learn basic Japanese N5 for ...",
+      "videoUrl": "https://www.youtube.com/watch?v=NdnX3aczuFI&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=16",
+      "durationSec": 2731.5,
+      "slideCount": 66
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 16,
+      "videoId": "eY-bkEnUlMs",
+      "videoTitle": "Minna Grammar 1 - Lesson 16 - Learn Japanese Minna No Nihongo 1 | Learn basic Japanese N5 for free",
+      "videoUrl": "https://www.youtube.com/watch?v=eY-bkEnUlMs&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=16",
+      "durationSec": 4974.8,
+      "slideCount": 14
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "乗ります",
+      "r": "のります",
+      "m": "đi, lên (tàu)",
+      "ex": "いえから ごふんぐらい あるいて、じゅうろくばんの バスに のってください。"
+    },
+    {
+      "n": 2,
+      "w": "降ります",
+      "r": "おります",
+      "m": "xuống (tàu)",
+      "ex": "ここで バスを おります。"
+    },
+    {
+      "n": 3,
+      "w": "乗り換えます",
+      "r": "のりかえます",
+      "m": "đổi (tàu)",
+      "ex": "ミーディンバスていで じゅうばんの バスに のりかえてください。"
+    },
+    {
+      "n": 4,
+      "w": "浴びます",
+      "r": "あびます",
+      "m": "tắm",
+      "ex": "シャワーを あびて、かのじょに あいます"
+    },
+    {
+      "n": 5,
+      "w": "入れます",
+      "r": "いれます",
+      "m": "cho vào",
+      "ex": "おかねを いれてから、ボタンを おしてください。"
+    },
+    {
+      "n": 6,
+      "w": "出します",
+      "r": "だします",
+      "m": "lấy ra",
+      "ex": "れいぞうこから アイスクリームを だします。"
+    },
+    {
+      "n": 7,
+      "w": "下ろします",
+      "r": "おろします",
+      "m": "rút (tiền)",
+      "ex": "おかねを おろして、かいものに いきます。"
+    },
+    {
+      "n": 8,
+      "w": "入ります",
+      "r": "はいります",
+      "m": "vào (đại học)",
+      "ex": "らいねん ハノイだいがくに はいります。"
+    },
+    {
+      "n": 9,
+      "w": "出ます",
+      "r": "でます",
+      "m": "ra, tốt nghiệp",
+      "ex": "だいがくを でてから、なにを しますか？"
+    },
+    {
+      "n": 10,
+      "w": "押します",
+      "r": "おします",
+      "m": "bấm, ấn",
+      "ex": "まず この ボタンを おしてください。",
+      "exVi": "Trước tiên thì chị hãy nhấn cái nút này nhé."
+    },
+    {
+      "n": 11,
+      "w": "飲みます",
+      "r": "のみます",
+      "m": "uống",
+      "ex": "しごとを おわってから、ビールを のみます。"
+    },
+    {
+      "n": 12,
+      "w": "始めます",
+      "r": "はじめます",
+      "m": "bắt đầu",
+      "ex": "にほんへ きてから、にほんごの べんきょうを はじめました。"
+    },
+    {
+      "n": 13,
+      "w": "見学します",
+      "r": "けんがくします",
+      "m": "tham quan, kiến tập",
+      "ex": "いまから ハノイだいがくを けんがくしますか"
+    },
+    {
+      "n": 14,
+      "w": "電話します",
+      "r": "でんわします",
+      "m": "gọi điện",
+      "ex": "もう ホンダに でんわしましたか？",
+      "exVi": "Em đã gọi điện cho công ty Honda chưa?"
+    },
+    {
+      "n": 15,
+      "w": "若い",
+      "r": "わかい",
+      "m": "trẻ",
+      "ex": "ニーさんは わかくて、せが たかいです。"
+    },
+    {
+      "n": 16,
+      "w": "短い",
+      "r": "みじかい",
+      "m": "ngắn"
+    },
+    {
+      "n": 17,
+      "w": "明るい",
+      "r": "あかるい",
+      "m": "sáng",
+      "ex": "わたしの へやは ひろくて、あかるくて、きれいです"
+    },
+    {
+      "n": 18,
+      "w": "暗い",
+      "r": "くらい",
+      "m": "tối",
+      "ex": "わたしの へやは せまくて、くらいです。",
+      "exVi": "Phòng của tôi hẹp và tối."
+    },
+    {
+      "n": 19,
+      "w": "体",
+      "r": "からだ",
+      "m": "người, cơ thể",
+      "ex": "ぞうは からだが おおきいです。",
+      "exVi": "Con voi có (thân hình) to.",
+      "note": "Dòng kanji trên slide viết nhầm 像 (đúng là 象: con voi)."
+    },
+    {
+      "n": 20,
+      "w": "体",
+      "r": "からだ",
+      "m": "cơ thể"
+    },
+    {
+      "n": 20,
+      "w": "頭",
+      "r": "あたま",
+      "m": "đầu"
+    },
+    {
+      "n": 20,
+      "w": "髪",
+      "r": "かみ",
+      "m": "tóc"
+    },
+    {
+      "n": 20,
+      "w": "顔",
+      "r": "かお",
+      "m": "mặt"
+    },
+    {
+      "n": 21,
+      "w": "耳",
+      "r": "みみ",
+      "m": "tai"
+    },
+    {
+      "n": 21,
+      "w": "鼻",
+      "r": "はな",
+      "m": "mũi"
+    },
+    {
+      "n": 21,
+      "w": "口",
+      "r": "くち",
+      "m": "miệng"
+    },
+    {
+      "n": 21,
+      "w": "歯",
+      "r": "は",
+      "m": "răng"
+    },
+    {
+      "n": 21,
+      "w": "お腹",
+      "r": "おなか",
+      "m": "bụng",
+      "note": "Slide ghi [お]なか, kanji 腹."
+    },
+    {
+      "n": 21,
+      "w": "目",
+      "r": "め",
+      "m": "mắt",
+      "note": "Từ sơ đồ bộ phận cơ thể trên slide #34."
+    },
+    {
+      "n": 21,
+      "w": "手",
+      "r": "て",
+      "m": "tay",
+      "note": "Từ sơ đồ bộ phận cơ thể trên slide #34."
+    },
+    {
+      "n": 21,
+      "w": "足",
+      "r": "あし",
+      "m": "chân",
+      "note": "Từ sơ đồ bộ phận cơ thể trên slide #34."
+    },
+    {
+      "n": 22,
+      "w": "背",
+      "r": "せ",
+      "m": "chiều cao",
+      "ex": "ハーせんせいは せが たかくて、わかい ひとです。"
+    },
+    {
+      "n": 23,
+      "w": "サービス",
+      "r": "サービス",
+      "m": "dịch vụ",
+      "ex": "この みせの サービスが いいですね。",
+      "exVi": "Dịch vụ của cửa hàng này tốt nhỉ."
+    },
+    {
+      "n": 24,
+      "w": "ジョギング",
+      "r": "ジョギング",
+      "m": "chạy bộ",
+      "ex": "ジョギングしてから、あさごはんを たべます。"
+    },
+    {
+      "n": 25,
+      "w": "シャワー",
+      "r": "シャワー",
+      "m": "vòi hoa sen",
+      "ex": "シャワーを あびてから、ねます。",
+      "exVi": "Sau khi tắm xong thì tôi đi ngủ."
+    },
+    {
+      "n": 26,
+      "w": "緑",
+      "r": "みどり",
+      "m": "màu xanh",
+      "ex": "タイさんの かばんは みどりで、ちいさいです。"
+    },
+    {
+      "n": 27,
+      "w": "お寺",
+      "r": "おてら",
+      "m": "chùa",
+      "ex": "どうやって ハーてらへ いきますか？",
+      "exVi": "Làm cách nào để đi đến chùa Hà vậy?",
+      "note": "Slide ghi [お]寺 / [お]てら."
+    },
+    {
+      "n": 28,
+      "w": "神社",
+      "r": "じんじゃ",
+      "m": "đền thờ đạo thần",
+      "ex": "ともだちに あって、しょくじして、それから じんじゃを みます。"
+    },
+    {
+      "n": 29,
+      "w": "～番",
+      "r": "～ばん",
+      "m": "số ～",
+      "ex": "ごばんの バスに のってくださいね。"
+    },
+    {
+      "n": 30,
+      "w": "どうやって",
+      "r": "どうやって",
+      "m": "làm thế nào～",
+      "ex": "だいがくまで どうやって いきますか？"
+    },
+    {
+      "n": 31,
+      "w": "どの～",
+      "r": "どの～",
+      "m": "～ nào",
+      "ex": "チャーさんは どの ひとですか？",
+      "exVi": "Trà là người nào vậy?"
+    },
+    {
+      "n": 32,
+      "w": "どれ",
+      "r": "どれ",
+      "m": "cái nào",
+      "ex": "ランさんの スマホは どれですか？"
+    },
+    {
+      "n": 33,
+      "w": "すごいですね",
+      "r": "すごいですね",
+      "m": "thật là tuyệt vời/kinh quá nhỉ"
+    },
+    {
+      "n": 34,
+      "w": "［いいえ、］まだまだです",
+      "r": "［いいえ、］まだまだです",
+      "m": "(không,) tôi còn phải cố gắng nhiều lắm"
+    },
+    {
+      "n": 35,
+      "w": "おひきだしですか？",
+      "r": "おひきだしですか？",
+      "m": "anh/chị rút tiền ạ?"
+    },
+    {
+      "n": 36,
+      "w": "キャッシュカード",
+      "r": "キャッシュカード",
+      "m": "thẻ rút tiền mặt, thẻ ATM"
+    },
+    {
+      "n": 37,
+      "w": "まず",
+      "r": "まず",
+      "m": "trước hết, đầu tiên",
+      "ex": "まず ここを おしてください。",
+      "exVi": "Đầu tiên hãy nhấn vào đây."
+    },
+    {
+      "n": 38,
+      "w": "次に",
+      "r": "つぎに",
+      "m": "tiếp theo, sau đó",
+      "ex": "つぎに しろい ボタンを おしてください。"
+    },
+    {
+      "n": 39,
+      "w": "暗証番号",
+      "r": "あんしょうばんごう",
+      "m": "mật khẩu",
+      "ex": "あんしょうばんごうは わたしの たんじょうびです。",
+      "exVi": "Mật khẩu là ngày sinh nhật của tôi.",
+      "note": "Dòng kanji ví dụ trên slide viết nhầm 暗唱番後 (đúng là 暗証番号)."
+    },
+    {
+      "n": 40,
+      "w": "金額",
+      "r": "きんがく",
+      "m": "số tiền",
+      "ex": "きんがくを おしてください。",
+      "exVi": "Chị hãy nhập số tiền vào nhé."
+    },
+    {
+      "n": 41,
+      "w": "確認",
+      "r": "かくにん",
+      "m": "xác nhận",
+      "ex": "この かくにんボタンを おしてください。"
+    },
+    {
+      "n": 42,
+      "w": "ボタン",
+      "r": "ボタン",
+      "m": "nút",
+      "ex": "まず この ボタンを おしてください。おかねを いれてから、のみものを とってください"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "V1て、V2て… Vn",
+      "syn": "Nối câu động từ thể て: làm V1, sau đó làm V2...",
+      "ex": "毎朝、起きて、歯を磨いて、朝ご飯を食べて… / 昨日の晩、家に帰って、シャワーを浴びて、料理を作りました。"
+    },
+    {
+      "n": 2,
+      "t": "Nối câu tính từ (Aい → くて / Aな → で / A1ですが、A2です)",
+      "syn": "Nối tính từ cùng tính chất bằng くて/で; trái ngược dùng ですが",
+      "ex": "この車は やすくて、きれいです。 / かのじょは かわいくて、しんせつな人です。 / おすしは おいしいですが、たかいです。 / この家は 大きくて べんりですが、ねだんが たかいです。"
+    },
+    {
+      "n": 3,
+      "t": "Nối câu danh từ (N1で、N2です)",
+      "syn": "Liệt kê/nối câu danh từ bằng で",
+      "ex": "私は ベトナム人で、りゅうがくせいです。 / チさんは 私の こいびとで、18さいです。"
+    },
+    {
+      "n": 4,
+      "t": "S は N が A です。",
+      "syn": "Miêu tả một bộ phận hoặc đặc điểm của đối tượng S",
+      "note": "Có trong mục lục slide #2 (N1 は N2 が A です) và Chapter 8 của transcript; không có slide chi tiết trong khung hình trích xuất."
+    },
+    {
+      "n": 5,
+      "t": "V1てから、V2。",
+      "syn": "Làm V2 sau khi hành động V1 đã kết thúc (V1 có thể là tiền đề/điều kiện cho V2)",
+      "note": "Thì của câu do động từ cuối biểu thị (slide #14)."
+    },
+    {
+      "n": 6,
+      "t": "N を Vます (ra khỏi địa điểm / xuống phương tiện)",
+      "syn": "Ra khỏi một địa điểm hoặc xuống phương tiện (N phương tiện を おります)",
+      "note": "Có trong mục lục slide #2 và Chapter 10–11 của transcript; không có slide chi tiết trong khung hình trích xuất."
+    },
+    {
+      "n": 7,
+      "t": "どうやって / どれ・どの",
+      "syn": "どうやって: hỏi cách thức; どれ・どの: hỏi lựa chọn cái nào",
+      "note": "Có trong mục lục slide #2 và Chapter 12 của transcript; không có slide chi tiết trong khung hình trích xuất."
+    }
+  ]
+}

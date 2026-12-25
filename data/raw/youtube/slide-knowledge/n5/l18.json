@@ -1,0 +1,264 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 18,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 18,
+      "videoId": "7XPTqxDD59w",
+      "videoTitle": "Từ vựng minna 1 - Bài 18 - Học Tiếng Nhật Minna no nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=7XPTqxDD59w&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=18",
+      "durationSec": 1439.5,
+      "slideCount": 39
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 18,
+      "videoId": "Ud1BsWWi9Jg",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 18 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=Ud1BsWWi9Jg&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=18",
+      "durationSec": 5553.4,
+      "slideCount": 30
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "できます",
+      "r": "できます",
+      "m": "có thể",
+      "ex": "わたしは スキーが できます。",
+      "exVi": "Tôi có thể trượt tuyết."
+    },
+    {
+      "n": 2,
+      "w": "洗います",
+      "r": "あらいます",
+      "m": "rửa"
+    },
+    {
+      "n": 3,
+      "w": "弾きます",
+      "r": "ひきます",
+      "m": "chơi"
+    },
+    {
+      "n": 4,
+      "w": "歌います",
+      "r": "うたいます",
+      "m": "hát",
+      "ex": "にほんごで うたうことが できます。"
+    },
+    {
+      "n": 5,
+      "w": "集めます",
+      "r": "あつめます",
+      "m": "sưu tầm",
+      "ex": "しゅみは きってを あつめることです。"
+    },
+    {
+      "n": 6,
+      "w": "捨てます",
+      "r": "すてます",
+      "m": "vứt, bỏ",
+      "ex": "ゴミを すててください。"
+    },
+    {
+      "n": 7,
+      "w": "換えます",
+      "r": "かえます",
+      "m": "đổi, trao đổi",
+      "ex": "ぎんこうで えんを かえることが できます。",
+      "exVi": "Ở tại ngân hàng có thể đổi tiền yên."
+    },
+    {
+      "n": 8,
+      "w": "運転します",
+      "r": "うんてんします",
+      "m": "lái",
+      "ex": "ははは くるまを うんてんすることが できます。"
+    },
+    {
+      "n": 9,
+      "w": "予約します",
+      "r": "よやくします",
+      "m": "đặt trước",
+      "ex": "でんわで ホテルを よやくしました。"
+    },
+    {
+      "n": 10,
+      "w": "ピアノ",
+      "r": "ピアノ",
+      "m": "piano",
+      "ex": "ピアノが できます"
+    },
+    {
+      "n": 11,
+      "w": "～メートル",
+      "r": "～メートル",
+      "m": "～mét",
+      "ex": "ごじゅうメートルぐらい およぐことが できます。"
+    },
+    {
+      "n": 12,
+      "w": "現金",
+      "r": "げんきん",
+      "m": "tiền mặt",
+      "ex": "げんきんで はらってください。"
+    },
+    {
+      "n": 13,
+      "w": "趣味",
+      "r": "しゅみ",
+      "m": "sở thích",
+      "ex": "しゅみは つりを することです。"
+    },
+    {
+      "n": 14,
+      "w": "日記",
+      "r": "にっき",
+      "m": "nhật ký",
+      "ex": "まいばん、にっきを かきます。"
+    },
+    {
+      "n": 15,
+      "w": "お祈り",
+      "r": "おいのり",
+      "m": "cầu nguyện",
+      "ex": "にほんじんは しょくじの まえに おいのりしますか？",
+      "exVi": "Người Nhật trước khi ăn có cầu nguyện không?"
+    },
+    {
+      "n": 16,
+      "w": "課長",
+      "r": "かちょう",
+      "m": "tổ trưởng",
+      "ex": "きょう、かちょうは きません。"
+    },
+    {
+      "n": 17,
+      "w": "部長",
+      "r": "ぶちょう",
+      "m": "trưởng phòng",
+      "ex": "ぶちょう、あしたは やすんでも いいですか"
+    },
+    {
+      "n": 18,
+      "w": "社長",
+      "r": "しゃちょう",
+      "m": "giám đốc",
+      "ex": "らいしゅう、しゃちょうは しゅっちょうします。"
+    },
+    {
+      "n": 19,
+      "w": "動物",
+      "r": "どうぶつ",
+      "m": "động vật",
+      "ex": "どうぶつえんへ どうぶつを みに いきたいです。"
+    },
+    {
+      "n": 20,
+      "w": "馬",
+      "r": "うま",
+      "m": "ngựa",
+      "ex": "うまに のることが できます。",
+      "exVi": "Tôi có thể cưỡi ngựa."
+    },
+    {
+      "n": 21,
+      "w": "インターネット",
+      "r": "インターネット",
+      "m": "internet",
+      "ex": "インターネットで かいものすることが できます",
+      "exVi": "Có thể mua sắm qua mạng."
+    },
+    {
+      "n": 22,
+      "w": "特に",
+      "r": "とくに",
+      "m": "đặc biệt là",
+      "ex": "とくに はるが いちばん すきです。"
+    },
+    {
+      "n": 23,
+      "w": "へえ",
+      "r": "へえ",
+      "m": "thế á!",
+      "note": "Dùng để biểu thị sự ngạc nhiên",
+      "ex": "へえ、がっこうは あした やすみですか？"
+    },
+    {
+      "n": 24,
+      "w": "それは おもしろいですね。",
+      "r": "それは おもしろいですね。",
+      "m": "điều đấy/cái đấy hay thật nhỉ"
+    },
+    {
+      "n": 25,
+      "w": "なかなか",
+      "r": "なかなか",
+      "m": "khó mà, mãi mà",
+      "note": "Dùng với thể phủ định",
+      "ex": "バスは なかなか きませんね。",
+      "exVi": "Xe buýt mãi mà không thấy đến nhỉ."
+    },
+    {
+      "n": 26,
+      "w": "ほんとうですか。",
+      "r": "ほんとうですか。",
+      "m": "thật không ạ?"
+    },
+    {
+      "n": 27,
+      "w": "ぜひ",
+      "r": "ぜひ",
+      "m": "nhất định",
+      "ex": "ぜひ わたしの うちに きてくださいね。"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Động từ nguyên dạng Vる (thể từ điển)",
+      "syn": "Vます (thể lịch sự) ↔ Vる (thể thông thường / thể từ điển)"
+    },
+    {
+      "n": 2,
+      "t": "S は N が できます。",
+      "syn": "S có thể làm N (N là danh từ chỉ động tác/hành vi hoặc kỹ năng: ngôn ngữ, nhạc cụ...)",
+      "ex": "ギターが できますか。"
+    },
+    {
+      "n": 3,
+      "t": "S は Vる ことが できます。",
+      "syn": "Diễn tả năng lực/khả năng có thể làm V, hoặc việc được phép xảy ra theo quy định",
+      "ex": "タイさんは 泳ぐことが できます。 / 日本の料理を 作ることができますか。いいえ、できません。 / 何メートルぐらい 泳ぐことが できますか。"
+    },
+    {
+      "n": 4,
+      "t": "しゅみは N / Vる ことです。",
+      "syn": "Nói về sở thích (câu hỏi: しゅみは 何ですか。)",
+      "ex": "私のしゅみは 料理です。 / 私のしゅみは 音楽を きくことと 本を 読むことです。 / 私のしゅみは 映画を 見ることです。"
+    },
+    {
+      "n": 5,
+      "t": "V1る / N の / N ktg まえに V2。",
+      "syn": "Trước khi làm V1 / N / khoảng thời gian thì làm V2",
+      "ex": "薬を飲むまえに ご飯を たべなければなりません。 / 食事の まえに 手を 洗わなければなりません。 / かいぎのまえに 資料を 準備しました。 / 旅行のまえに 何を しますか。お金と 荷物を じゅんびします。",
+      "note": "N là danh từ chỉ hành động/sự kiện như しょくじ, かいぎ, かいもの..."
+    },
+    {
+      "n": 6,
+      "t": "なかなか Vません / Vることが できません。",
+      "syn": "Mãi mà không V / khó có thể làm V",
+      "ex": "恋人に なかなか 会うことが できません。"
+    }
+  ]
+}

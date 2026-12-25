@@ -1,0 +1,227 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 15,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 15,
+      "videoId": "iuj52R2rZZ0",
+      "videoTitle": "Từ vựng minna 1 - Bài 15 - Học Tiếng Nhật Minna no nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=iuj52R2rZZ0&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=15",
+      "durationSec": 1303.9,
+      "slideCount": 43
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 15,
+      "videoId": "TeLwIYPaKiA",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 15 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=TeLwIYPaKiA&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=15",
+      "durationSec": 4152.6,
+      "slideCount": 33
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "置きます",
+      "r": "おきます",
+      "m": "đặt, để",
+      "ex": "ここで おいても いいですか。",
+      "exVi": "Tôi để ở đây được không?"
+    },
+    {
+      "n": 2,
+      "w": "作ります",
+      "r": "つくります",
+      "m": "làm, chế tạo",
+      "ex": "ばんごはんを つくってくださいね。",
+      "exVi": "Con nấu (làm) cơm tối nhé."
+    },
+    {
+      "n": 3,
+      "w": "売ります",
+      "r": "うります",
+      "m": "bán",
+      "ex": "ここの ちかくに おいしい ブンチャを うっていますか。"
+    },
+    {
+      "n": 4,
+      "w": "知ります",
+      "r": "しります",
+      "m": "biết",
+      "ex": "ナムさんの でんわばんごを しっていますか？",
+      "note": "Slide viết nhầm でんわばんご / 電話番語 (đúng là でんわばんごう / 電話番号)."
+    },
+    {
+      "n": 5,
+      "w": "住みます",
+      "r": "すみます",
+      "m": "sống, ở",
+      "ex": "かぞくと ハノイに すんでいます。",
+      "exVi": "Mình sống ở Hà Nội cùng với gia đình."
+    },
+    {
+      "n": 6,
+      "w": "研究します",
+      "r": "けんきゅうします",
+      "m": "nghiên cứu",
+      "ex": "リンさんは なにを けんしゅうしていますか？",
+      "exVi": "Linh đang nghiên cứu gì vậy?",
+      "note": "Slide viết nhầm けんしゅう / 研修 trong ví dụ (đúng là けんきゅう / 研究)."
+    },
+    {
+      "n": 7,
+      "w": "資料",
+      "r": "しりょう",
+      "m": "tài liệu",
+      "ex": "しりょうを もっていますか？"
+    },
+    {
+      "n": 8,
+      "w": "カタログ",
+      "r": "カタログ",
+      "m": "cuốn catalog",
+      "ex": "この カタログを もらっても いいですか？"
+    },
+    {
+      "n": 9,
+      "w": "時刻表",
+      "r": "じこくひょう",
+      "m": "bảng giờ tàu chạy",
+      "ex": "じこくひょうは どこで うっていますか？"
+    },
+    {
+      "n": 10,
+      "w": "服",
+      "r": "ふく",
+      "m": "quần áo",
+      "ex": "ふくは ここで おいては いけません。"
+    },
+    {
+      "n": 11,
+      "w": "製品",
+      "r": "せいひん",
+      "m": "sản phẩm",
+      "ex": "ここで やすい でんきせいひんを うっていますか。"
+    },
+    {
+      "n": 12,
+      "w": "ソフト",
+      "r": "ソフト",
+      "m": "phần mềm",
+      "ex": "アイエムシーは コンピューターソフトを つくっています",
+      "note": "Dòng kanji trên slide ghi: IMCはコンピューターソフトを売っています。 (khác động từ với dòng kana つくっています)."
+    },
+    {
+      "n": 13,
+      "w": "電子辞書",
+      "r": "でんしじしょ",
+      "m": "kim từ điển",
+      "ex": "でんしじしょで ことばを しらべてください。"
+    },
+    {
+      "n": 14,
+      "w": "経済",
+      "r": "けいざい",
+      "m": "kinh tế",
+      "ex": "リンさんは けいざいを けんきゅうしています。"
+    },
+    {
+      "n": 15,
+      "w": "市役所",
+      "r": "しやくしょ",
+      "m": "tòa thị chính",
+      "ex": "あした、いっしょに しやくしょへ いきませんか？"
+    },
+    {
+      "n": 16,
+      "w": "高校",
+      "r": "こうこう",
+      "m": "trường thpt",
+      "ex": "らいねんは こうこうに はいります。",
+      "exVi": "Năm sau tôi sẽ vào cấp 3."
+    },
+    {
+      "n": 17,
+      "w": "歯医者",
+      "r": "はいしゃ",
+      "m": "nha sĩ",
+      "ex": "わたしの ははは はいしゃです。"
+    },
+    {
+      "n": 18,
+      "w": "独身",
+      "r": "どくしん",
+      "m": "độc thân",
+      "ex": "まだ どくしんですか？"
+    },
+    {
+      "n": 19,
+      "w": "すみません",
+      "r": "すみません",
+      "m": "xin lỗi",
+      "ex": "すみません、でても いいですか？"
+    },
+    {
+      "n": 20,
+      "w": "思い出します",
+      "r": "おもいだします",
+      "m": "nhớ lại",
+      "ex": "きょねんの りょこうを おもいだしています。"
+    },
+    {
+      "n": 21,
+      "w": "いらっしゃいます",
+      "r": "いらっしゃいます",
+      "m": "kính ngữ của います",
+      "ex": "もしもし、しゃちょうが いらっしゃいますか？"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Vても いいですか。／ Vても いいです。",
+      "syn": "Tôi làm V có được không? (xin phép) / Vâng, được ạ.",
+      "ex": "お腹が 痛いですから、休んでも いいですか。 / エアコンは 使っても いいですか。ええ、いいですよ。どうぞ。 / この 本を 借りても いいですか。 / すみません、出ても いいですか。ええ、いいですよ。どうぞ。 / 電話を 使っても いいですか。すみません、ちょっと…"
+    },
+    {
+      "n": 2,
+      "t": "Vては いけません。",
+      "syn": "Không được làm V (cấm đoán)",
+      "ex": "図書館で 音楽を 聞いても いいですか。 / 日本で、道の みぎがわを うんてんしては いけません。"
+    },
+    {
+      "n": 3,
+      "t": "Vて います (kết quả trạng thái còn tồn tại ở hiện tại)",
+      "syn": "Thể hiện trạng thái của một hành động xảy ra trong quá khứ và kết quả vẫn còn tồn tại ở hiện tại",
+      "ex": "Anh ấy kết hôn rồi. / Nam có cửa hàng sách. / Em trai tôi đang sống ở Mỹ.",
+      "note": "Slide #20 ghi tiêu đề 'Quá khứ tiếp diễn'; khác với bài 14 (đang làm tại thời điểm nói)."
+    },
+    {
+      "n": 4,
+      "t": "Vて います (thói quen, tập quán)",
+      "syn": "Diễn đạt thói quen, tập quán",
+      "note": "Có trong mục lục Chapter 7 của transcript; khung hình trích xuất không có slide riêng."
+    },
+    {
+      "n": 5,
+      "t": "N đđ に 入ります／のります。",
+      "syn": "入ります: 'vào' một địa điểm; のります: 'lên' một phương tiện (tàu, xe, máy bay...)",
+      "ex": "私たちは カラオケに 入ります。 / 会議室に 入っても いいですか。入っては いけません。"
+    },
+    {
+      "n": 6,
+      "t": "N đđ に N を V。",
+      "syn": "Với các vị trí nhỏ, hành động tiếp xúc, tác động trực tiếp vào vị trí đó thì dùng trợ từ に (không dùng で)",
+      "ex": "壁に 書いては いけません。"
+    }
+  ]
+}

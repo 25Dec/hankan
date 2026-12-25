@@ -1,0 +1,200 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 24,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 24,
+      "videoId": "tN-76BEKp_c",
+      "videoTitle": "Minna vocabulary 1 - Lesson 24 - Learn Japanese Minna no nihongo 1 | Learn basic Japanese N5 for ...",
+      "videoUrl": "https://www.youtube.com/watch?v=tN-76BEKp_c&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=24",
+      "durationSec": 1186.0,
+      "slideCount": 28
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 24,
+      "videoId": "jrLHhG4OFW8",
+      "videoTitle": "Minna Grammar 1 - Lesson 24 - Learn Japanese Minna No Nihongo 1 | Learn basic Japanese N5 for free",
+      "videoUrl": "https://www.youtube.com/watch?v=jrLHhG4OFW8&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=24",
+      "durationSec": 3181.0,
+      "slideCount": 10
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "くれます",
+      "r": "くれます",
+      "m": "cho, tặng (tôi)",
+      "ex": "しゃちょうは いもうとに とけいを くれました。",
+      "exVi": "Giám đốc đã cho em gái tôi cái đồng hồ."
+    },
+    {
+      "n": 2,
+      "w": "直します",
+      "r": "なおします",
+      "m": "chữa, sửa"
+    },
+    {
+      "n": 3,
+      "w": "連れて行きます",
+      "r": "つれていきます",
+      "m": "dẫn đi (dẫn ai đó đi)",
+      "ex": "ときどき、かれしは えいがを みに つれていきます。"
+    },
+    {
+      "n": 4,
+      "w": "連れて来ます",
+      "r": "つれてきます",
+      "m": "dẫn đến (dẫn ai đó đến)",
+      "ex": "きのう、ともだちは かいしゃに つれてきました。",
+      "exVi": "Hôm qua bạn tôi dẫn tôi đến công ty."
+    },
+    {
+      "n": 5,
+      "w": "送ります",
+      "r": "おくります",
+      "m": "tiễn (ai đó)",
+      "ex": "こんばん、かのじょを くうこうまで おくってあげます。",
+      "note": "Slide ghi cụm mẫu (人を～)."
+    },
+    {
+      "n": 6,
+      "w": "紹介します",
+      "r": "しょうかいします",
+      "m": "giới thiệu",
+      "ex": "アンさんは ホアさんに こいびとを しょうかいしてあげた。",
+      "exVi": "An đã giới thiệu người yêu cho Hoa."
+    },
+    {
+      "n": 7,
+      "w": "案内します",
+      "r": "あんないします",
+      "m": "hướng dẫn",
+      "ex": "わたしは あなたを そのえきまで あんないする。"
+    },
+    {
+      "n": 8,
+      "w": "説明します",
+      "r": "せつめいします",
+      "m": "giải thích",
+      "ex": "ミラーさんは パソコンの つかいかたを せつめいしてくれました。"
+    },
+    {
+      "n": 9,
+      "w": "おじいさん/おじいちゃん",
+      "r": "おじいさん/おじいちゃん",
+      "m": "ông nội, ông ngoại, ông (cụ/lão)"
+    },
+    {
+      "n": 10,
+      "w": "おばあさん/おばあちゃん",
+      "r": "おばあさん/おばあちゃん",
+      "m": "bà nội, bà ngoại, bà (cụ/lão)",
+      "ex": "おばあさんは うたを うたってくれました。"
+    },
+    {
+      "n": 11,
+      "w": "準備",
+      "r": "じゅんび",
+      "m": "chuẩn bị",
+      "ex": "りょこうの じゅんびを してください。"
+    },
+    {
+      "n": 12,
+      "w": "引っ越し",
+      "r": "ひっこし",
+      "m": "sự chuyển nhà",
+      "ex": "タンさんは ひっこしを てつだってくれました。",
+      "note": "Slide ghi kèm (～をします)."
+    },
+    {
+      "n": 13,
+      "w": "お菓子",
+      "r": "おかし",
+      "m": "bánh kẹo",
+      "ex": "しゃちょうは こどもに おかしを くれました。"
+    },
+    {
+      "n": 14,
+      "w": "ホームステイ",
+      "r": "ホームステイ",
+      "m": "homestay",
+      "ex": "ホームステイに すみたいです。"
+    },
+    {
+      "n": 15,
+      "w": "全部",
+      "r": "ぜんぶ",
+      "m": "toàn bộ, tất cả",
+      "ex": "ぜんぶで たべました。"
+    },
+    {
+      "n": 16,
+      "w": "自分で",
+      "r": "じぶんで",
+      "m": "tự mình",
+      "ex": "まいにち、じぶんで ごはんを つくっています。"
+    },
+    {
+      "n": 17,
+      "w": "ほかに",
+      "r": "ほかに",
+      "m": "ngoài ra, bên cạnh đó",
+      "ex": "ほかに しつもんが ありますか？",
+      "exVi": "Bạn có câu hỏi nào khác không?"
+    },
+    {
+      "n": 18,
+      "w": "母の日",
+      "r": "ははのひ",
+      "m": "ngày của mẹ",
+      "ex": "ははの ひは なにを かってあげるの？"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "A は B に（Nを）Vて あげます。",
+      "syn": "A làm V cho B",
+      "ex": "私は 花ちゃんに 写真を 撮ってあげました。 (Tôi chụp ảnh cho bạn Hoa.) / アンさんは タイさんに 彼女を 紹介してあげました。 (An giới thiệu bạn gái cho Tài.)",
+      "note": "Động từ あげます biểu thị một người nào đó làm một việc tốt cho ai đó. Khi người làm hành động là bản thân mình, không nên dùng cách nói này với người lạ hoặc người bề trên để tránh hiểu lầm là mình đang khoe khoang."
+    },
+    {
+      "n": 2,
+      "t": "B は A に（Nを）Vて もらいます。",
+      "syn": "B được A làm cho hành động V",
+      "ex": "駅で 男の人に 細かいお金を 貸してもらいました。 (Ở ga tôi được người con trai cho mượn tiền lẻ.) / 美術館で ピカソの絵を 紹介してもらいました。 (Ở bảo tàng mỹ thuật bạn đã được giới thiệu tranh Picasso.)",
+      "note": "Người nhận (B) đứng làm chủ ngữ, người thực hiện hành động (A) đứng trước trợ từ に. Diễn tả một chút cảm xúc biết ơn của người được nhận."
+    },
+    {
+      "n": 3,
+      "t": "A は（私に）N を くれます。",
+      "syn": "A cho/tặng tôi (hoặc người trong nhóm của tôi) N",
+      "ex": "母は 私に 新しい電話を くれました。 (Mẹ tặng tôi chiếc điện thoại mới.) / 先生は 辞書を くれました。 (Thầy giáo tặng tôi cuốn từ điển.)",
+      "note": "Trong mẫu あげます không được dùng 私は làm người nhận (B). Khi ai đó cho mình hoặc người trong nhóm (うち側: gia đình, bạn bè, công ty) phải dùng くれます; có thể lược bỏ 私に khi nói cho bản thân."
+    },
+    {
+      "n": 4,
+      "t": "A は（私に）（Nを）Vて くれます。",
+      "syn": "A làm hành động V cho tôi (hoặc người trong nhóm của tôi)",
+      "ex": "ミラーさんは 私に 日本語を 教えてくれました。 (Anh Mira đã dạy tiếng Nhật cho tôi.) / 両親は 空港まで 送ってくれました。 (Bố mẹ đã tiễn tôi tới sân bay.)",
+      "note": "Tương tự くれます nhưng dùng khi chủ thể A thực hiện hành động (V) cho bản thân mình hoặc người trong nhóm (うち側). Có thể lược bỏ 私に nếu người nhận là bản thân."
+    },
+    {
+      "n": 5,
+      "t": "N が V（くれます）",
+      "syn": "N là người cho/tặng/làm cho tôi (cung cấp thông tin mới)",
+      "ex": "素敵な車ですね。— 彼氏が 買ってくれました。／ 彼氏が くれました。 (Chiếc ô tô đẹp nhỉ. — Bạn trai mua/tặng cho tớ đấy.) / おいしいケーキですね。— 母が 作ってくれました。 (Chiếc bánh ngon nhỉ. — Mẹ làm cho tớ đấy.)",
+      "note": "Khi phản hồi một nhận xét/lời khen và muốn bổ sung thông tin mới về người đã tặng hoặc làm cho mình, danh từ chỉ người đó (N) đi với trợ từ が."
+    }
+  ]
+}

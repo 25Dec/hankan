@@ -1,0 +1,247 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 19,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 19,
+      "videoId": "fvd2fMW-vvs",
+      "videoTitle": "Minna vocabulary 1 - Lesson 19 - Learn Japanese Minna no nihongo 1 | Learn basic Japanese N5 for ...",
+      "videoUrl": "https://www.youtube.com/watch?v=fvd2fMW-vvs&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=19",
+      "durationSec": 1386.7,
+      "slideCount": 44
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 19,
+      "videoId": "pnU_-IS8CFM",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 19 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=pnU_-IS8CFM&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=19",
+      "durationSec": 4080.9,
+      "slideCount": 37
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "登ります",
+      "r": "のぼります",
+      "m": "leo",
+      "ex": "ふじさんに のぼったことが あります。"
+    },
+    {
+      "n": 2,
+      "w": "泊まります",
+      "r": "とまります",
+      "m": "trọ lại",
+      "ex": "きのう、ともだちの いえに とまりました。"
+    },
+    {
+      "n": 3,
+      "w": "掃除します",
+      "r": "そうじします",
+      "m": "dọn vệ sinh",
+      "ex": "にちようびは そうじしたり、かいものしたりします。"
+    },
+    {
+      "n": 4,
+      "w": "洗濯します",
+      "r": "せんたくします",
+      "m": "giặt",
+      "ex": "かれしは せんたくしています。"
+    },
+    {
+      "n": 5,
+      "w": "なります",
+      "r": "なります",
+      "m": "trở nên, trở thành"
+    },
+    {
+      "n": 6,
+      "w": "眠い",
+      "r": "ねむい",
+      "m": "buồn ngủ",
+      "ex": "ねむくなりました。",
+      "exVi": "Buồn ngủ quá."
+    },
+    {
+      "n": 7,
+      "w": "強い",
+      "r": "つよい",
+      "m": "mạnh, khỏe",
+      "ex": "かれは つよくて、ハンサムです。"
+    },
+    {
+      "n": 8,
+      "w": "弱い",
+      "r": "よわい",
+      "m": "yếu",
+      "ex": "かれは きが よわいですね。"
+    },
+    {
+      "n": 9,
+      "w": "練習します",
+      "r": "れんしゅうします",
+      "m": "luyện tập",
+      "ex": "こどもは じてんしゃを れんしゅうしています。",
+      "exVi": "Con tôi đang tập đi xe đạp."
+    },
+    {
+      "n": 10,
+      "w": "ゴルフ",
+      "r": "ゴルフ",
+      "m": "gôn",
+      "ex": "ゴルフを したことが ありません。"
+    },
+    {
+      "n": 11,
+      "w": "相撲",
+      "r": "すもう",
+      "m": "vật sumo",
+      "ex": "しゅみは すもうを みることです。"
+    },
+    {
+      "n": 12,
+      "w": "パチンコ",
+      "r": "パチンコ",
+      "m": "trò chơi pachinko",
+      "ex": "パチンコは おもしろいですか？",
+      "exVi": "Trò chơi pachinko có thú vị không?"
+    },
+    {
+      "n": 13,
+      "w": "お茶",
+      "r": "おちゃ",
+      "m": "trà đạo",
+      "ex": "おちゃを ならったことが ありますか？"
+    },
+    {
+      "n": 14,
+      "w": "日",
+      "r": "ひ",
+      "m": "ngày",
+      "ex": "あしたは せんせいの ひです。",
+      "exVi": "Ngày mai là ngày nhà giáo."
+    },
+    {
+      "n": 15,
+      "w": "調子",
+      "r": "ちょうし",
+      "m": "tình trạng (sức khỏe, máy móc)",
+      "ex": "もう ちょうしが わるくなりました。"
+    },
+    {
+      "n": 16,
+      "w": "一度",
+      "r": "いちど",
+      "m": "một lần",
+      "ex": "いちど ダラットへ いったことが あります。"
+    },
+    {
+      "n": 17,
+      "w": "一度も",
+      "r": "いちども",
+      "m": "chưa lần nào",
+      "ex": "すしは いちども たべたことが ありません。"
+    },
+    {
+      "n": 18,
+      "w": "だんだん",
+      "r": "だんだん",
+      "m": "dần dần",
+      "ex": "だんだん さむくなっていますね。"
+    },
+    {
+      "n": 19,
+      "w": "もうすぐ",
+      "r": "もうすぐ",
+      "m": "sắp",
+      "ex": "バスは もうすぐ きますよ。"
+    },
+    {
+      "n": 20,
+      "w": "おかげさまで",
+      "r": "おかげさまで",
+      "m": "cảm ơn anh/chị (bày tỏ sự cảm ơn khi nhận được sự giúp đỡ của ai đó)",
+      "ex": "おかげさまで、げんきです。"
+    },
+    {
+      "n": 21,
+      "w": "でも",
+      "r": "でも",
+      "m": "nhưng",
+      "ex": "でも みちが こみましたから。",
+      "exVi": "Nhưng vì đường tắc,..."
+    },
+    {
+      "n": 22,
+      "w": "乾杯",
+      "r": "かんぱい",
+      "m": "cạn chén",
+      "ex": "いっしょに かんぱいしましょう。"
+    },
+    {
+      "n": 23,
+      "w": "ダイエット",
+      "r": "ダイエット",
+      "m": "ăn kiêng, giảm cân",
+      "ex": "あしたから ダイエットします。",
+      "exVi": "Từ ngày mai tôi sẽ giảm cân."
+    },
+    {
+      "n": 24,
+      "w": "無理",
+      "r": "むり",
+      "m": "không thể",
+      "ex": "むりなことを しないでください。"
+    },
+    {
+      "n": 25,
+      "w": "体にいい",
+      "r": "からだにいい",
+      "m": "tốt cho sức khỏe",
+      "ex": "やさいは からだに いいですよ。",
+      "exVi": "Rau thì tốt cho sức khỏe đấy."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Cách chia động từ thể た (Vた)",
+      "syn": "Chia giống thể て: đổi て→た, で→だ",
+      "ex": "Nhóm I: い・ち・り → った / に・び・み → んだ / き → いた / ぎ → いだ / いきます → いった / し → した; Nhóm II: Vえます → Vえた"
+    },
+    {
+      "n": 2,
+      "t": "Vたことが あります。",
+      "syn": "Đã từng làm V (nói về kinh nghiệm, trải nghiệm bản thân trong quá khứ)",
+      "ex": "Tôi đã từng gặp ngài Obama. / Tôi đã từng leo núi Phú Sĩ. / Tôi đã từng ngắm tuyết ở Sapa."
+    },
+    {
+      "n": 3,
+      "t": "Vたことが ありません / ありますか。",
+      "syn": "Chưa từng làm V / Đã từng làm V bao giờ chưa?",
+      "ex": "日本へ 行ったことが ありません。 / だれとも デートしたことが ありません。 / 車を 運転したことが ありません。 / だれかに キスしたことが ありますか。いいえ、ありません。 / バイクで 旅行に 行ったことが ありますか。いいえ、ありません。",
+      "note": "Slide #20 ghi nhầm chính tả 行ったこあと (chuẩn là 行ったこと)."
+    },
+    {
+      "n": 4,
+      "t": "(S は) V1たり、V2たり します。",
+      "syn": "Liệt kê hành động tiêu biểu (làm V1, làm V2...)",
+      "ex": "テレビを見たり、ミルクを買ったりします。 / 今日、掃除したり、洗濯したり… / 会議の前に、資料をコピーしたり、飲み物を 準備したりしなければなりません。 / タイで、なにをしましたか。"
+    },
+    {
+      "n": 5,
+      "t": "なります",
+      "syn": "Trở thành, trở nên (biểu thị sự thay đổi trạng thái)",
+      "ex": "彼女に会ってから、好きになりました。"
+    }
+  ]
+}

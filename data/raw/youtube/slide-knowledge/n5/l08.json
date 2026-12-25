@@ -1,0 +1,459 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 8,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 8,
+      "videoId": "OALJXFG7OtQ",
+      "videoTitle": "Minna vocabulary 1 - Lesson 8 - Learn Japanese Minna no nihongo 1 | Learn basic Japanese N5 for free",
+      "videoUrl": "https://www.youtube.com/watch?v=OALJXFG7OtQ&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=8",
+      "durationSec": 3427.0,
+      "slideCount": 52
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 8,
+      "videoId": "Vue8Wms6lzM",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 8 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=Vue8Wms6lzM&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=8"
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "ハンサム［な］",
+      "r": "ハンサム［な］",
+      "m": "đẹp trai",
+      "ex": "ナムさんは ハンサムです。"
+    },
+    {
+      "n": 2,
+      "w": "きれい［な］",
+      "r": "きれい［な］",
+      "m": "đẹp, sạch"
+    },
+    {
+      "n": 3,
+      "w": "静か［な］",
+      "r": "しずか［な］",
+      "m": "yên tĩnh",
+      "ex": "よる りょうは とても しずかです。"
+    },
+    {
+      "n": 4,
+      "w": "にぎやか［な］",
+      "r": "にぎやか［な］",
+      "m": "náo nhiệt",
+      "ex": "ハノイは にぎやかですか？",
+      "exVi": "Hà Nội có náo nhiệt không?"
+    },
+    {
+      "n": 5,
+      "w": "有名［な］",
+      "r": "ゆうめい［な］",
+      "m": "nổi tiếng"
+    },
+    {
+      "n": 6,
+      "w": "親切［な］",
+      "r": "しんせつ［な］",
+      "m": "tốt bụng, thân thiện",
+      "ex": "かれは しんせつな ひとです。",
+      "exVi": "Anh ấy là người tốt bụng."
+    },
+    {
+      "n": 7,
+      "w": "元気［な］",
+      "r": "げんき［な］",
+      "m": "khỏe, khỏe khoắn"
+    },
+    {
+      "n": 8,
+      "w": "暇［な］",
+      "r": "ひま［な］",
+      "m": "rảnh rỗi",
+      "ex": "あした、ひまです。",
+      "exVi": "Ngày mai em rảnh."
+    },
+    {
+      "n": 9,
+      "w": "便利［な］",
+      "r": "べんり［な］",
+      "m": "tiện lợi",
+      "ex": "にほんの ちかてつは べんりですか？",
+      "exVi": "Tàu điện ngầm của Nhật có tiện lợi không?"
+    },
+    {
+      "n": 10,
+      "w": "すてき［な］",
+      "r": "すてき［な］",
+      "m": "đẹp, hay",
+      "ex": "さくらは すてきですね。"
+    },
+    {
+      "n": 11,
+      "w": "大きい",
+      "r": "おおきい",
+      "m": "to, lớn",
+      "ex": "この プレゼントは おおきいですね。",
+      "exVi": "Món quà này to nhỉ!"
+    },
+    {
+      "n": 12,
+      "w": "小さい",
+      "r": "ちいさい",
+      "m": "nhỏ, bé",
+      "ex": "わたしの いえは ちいさいです。"
+    },
+    {
+      "n": 13,
+      "w": "新しい",
+      "r": "あたらしい",
+      "m": "mới",
+      "ex": "あたらしい ほんを もらいました。"
+    },
+    {
+      "n": 14,
+      "w": "古い",
+      "r": "ふるい",
+      "m": "cũ",
+      "ex": "あの シャツは ふるいです。"
+    },
+    {
+      "n": 15,
+      "w": "いい（よい）",
+      "r": "いい（よい）",
+      "m": "tốt"
+    },
+    {
+      "n": 16,
+      "w": "悪い",
+      "r": "わるい",
+      "m": "xấu",
+      "ex": "あの ひとは わるいですね。",
+      "exVi": "Người đó xấu nhỉ."
+    },
+    {
+      "n": 17,
+      "w": "暑い",
+      "r": "あつい",
+      "m": "nóng",
+      "ex": "きょう、あついですね。"
+    },
+    {
+      "n": 18,
+      "w": "寒い",
+      "r": "さむい",
+      "m": "lạnh, rét",
+      "ex": "きょうは さむいです。"
+    },
+    {
+      "n": 19,
+      "w": "冷たい",
+      "r": "つめたい",
+      "m": "lạnh, buốt"
+    },
+    {
+      "n": 20,
+      "w": "難しい",
+      "r": "むずかしい",
+      "m": "khó",
+      "ex": "にほんごは むずかしいです。"
+    },
+    {
+      "n": 21,
+      "w": "優しい",
+      "r": "やさしい",
+      "m": "hiền lành, tử tế (dễ tính)",
+      "ex": "ナムさんは やさしい ひとです。",
+      "exVi": "Nam là người dễ tính.",
+      "note": "Slide ghi nghĩa 'Dễ' nhưng kanji (優しい) và câu ví dụ là 'hiền lành/tử tế' (chữ 'dễ' là 易しい)."
+    },
+    {
+      "n": 22,
+      "w": "高い",
+      "r": "たかい",
+      "m": "cao, đắt"
+    },
+    {
+      "n": 23,
+      "w": "安い",
+      "r": "やすい",
+      "m": "rẻ",
+      "ex": "この たべものは やすいですが、おいしいです。"
+    },
+    {
+      "n": 24,
+      "w": "低い",
+      "r": "ひくい",
+      "m": "thấp",
+      "ex": "あの ひとは せが ひくいです。"
+    },
+    {
+      "n": 25,
+      "w": "おもしろい",
+      "r": "おもしろい",
+      "m": "thú vị, hay",
+      "ex": "この しごとは おもしろくないです。",
+      "exVi": "Công việc này không thú vị."
+    },
+    {
+      "n": 26,
+      "w": "おいしい",
+      "r": "おいしい",
+      "m": "ngon",
+      "ex": "にほんの たべものは おいしいですか？",
+      "exVi": "Đồ ăn Nhật có ngon không?"
+    },
+    {
+      "n": 27,
+      "w": "忙しい",
+      "r": "いそがしい",
+      "m": "bận",
+      "ex": "しごとは いそがしいですが、たのしいです。"
+    },
+    {
+      "n": 28,
+      "w": "楽しい",
+      "r": "たのしい",
+      "m": "vui",
+      "ex": "きょうは たのしくないです。",
+      "exVi": "Hôm nay không vui."
+    },
+    {
+      "n": 29,
+      "w": "白い",
+      "r": "しろい",
+      "m": "trắng",
+      "ex": "しろい かみを きります。"
+    },
+    {
+      "n": 30,
+      "w": "黒い",
+      "r": "くろい",
+      "m": "đen"
+    },
+    {
+      "n": 31,
+      "w": "赤い",
+      "r": "あかい",
+      "m": "đỏ",
+      "ex": "きのう あかい カニを たべました。",
+      "exVi": "Hôm qua mình đã ăn cua đỏ."
+    },
+    {
+      "n": 32,
+      "w": "青い",
+      "r": "あおい",
+      "m": "xanh da trời",
+      "ex": "あおい くるまは わたしのです。"
+    },
+    {
+      "n": 33,
+      "w": "桜",
+      "r": "さくら",
+      "m": "hoa (cây) anh đào",
+      "ex": "リンさんに きれいな さくらを あげます。",
+      "exVi": "Tôi tặng bông hoa anh đào đẹp cho Linh."
+    },
+    {
+      "n": 34,
+      "w": "山",
+      "r": "やま",
+      "m": "núi",
+      "ex": "ファンシパンは たかい やまです。"
+    },
+    {
+      "n": 35,
+      "w": "町",
+      "r": "まち",
+      "m": "thị trấn, thành phố",
+      "ex": "ハノイは どんな まちですか？"
+    },
+    {
+      "n": 36,
+      "w": "食べ物",
+      "r": "たべもの",
+      "m": "đồ ăn",
+      "ex": "にほんの たべものは どうですか？"
+    },
+    {
+      "n": 37,
+      "w": "所",
+      "r": "ところ",
+      "m": "nơi, chỗ",
+      "ex": "ホーチミンは どんな ところですか？"
+    },
+    {
+      "n": 38,
+      "w": "寮",
+      "r": "りょう",
+      "m": "kí túc xá",
+      "ex": "かいしゃの りょうは どこですか？"
+    },
+    {
+      "n": 39,
+      "w": "レストラン",
+      "r": "レストラン",
+      "m": "nhà hàng",
+      "ex": "その レストランは おいしいですか？",
+      "exVi": "Cái nhà hàng đó có ngon không?"
+    },
+    {
+      "n": 40,
+      "w": "生活",
+      "r": "せいかつ",
+      "m": "cuộc sống",
+      "ex": "にほんの せいかつは どうですか？",
+      "exVi": "Cuộc sống ở Nhật thế nào?"
+    },
+    {
+      "n": 41,
+      "w": "どう",
+      "r": "どう",
+      "m": "thế nào",
+      "note": "Hỏi cảm nhận về N đã trải nghiệm; không đi kèm N."
+    },
+    {
+      "n": 41,
+      "w": "どんな",
+      "r": "どんな",
+      "m": "như thế nào",
+      "note": "Phải đi kèm N (どんなN); hỏi đặc trưng, tính chất của S."
+    },
+    {
+      "n": 42,
+      "w": "とても",
+      "r": "とても",
+      "m": "rất, lắm",
+      "ex": "この パンは とても おいしいです。",
+      "exVi": "Cái bánh này rất ngon."
+    },
+    {
+      "n": 43,
+      "w": "あまり",
+      "r": "あまり",
+      "m": "không ～ lắm (dùng với phủ định)",
+      "ex": "あまり おいしくないです。",
+      "exVi": "Không ngon lắm."
+    },
+    {
+      "n": 44,
+      "w": "そして",
+      "r": "そして",
+      "m": "và, thêm nữa (nối hai câu)",
+      "ex": "わたしの いえは ちいさいです。そして…"
+    },
+    {
+      "n": 45,
+      "w": "～が、～",
+      "r": "～が、～",
+      "m": "～ nhưng ～",
+      "ex": "この とけいは きれいですが、たかいです。"
+    },
+    {
+      "n": 46,
+      "w": "お元気ですか",
+      "r": "おげんきですか",
+      "m": "anh/chị có khỏe không?"
+    },
+    {
+      "n": 47,
+      "w": "そうですね",
+      "r": "そうですね",
+      "m": "thế à / để tôi xem"
+    },
+    {
+      "n": 48,
+      "w": "［～］もう いっぱい いかがですか",
+      "r": "［～］もう いっぱい いかがですか",
+      "m": "anh/chị dùng thêm một chén nữa nhé"
+    },
+    {
+      "n": 49,
+      "w": "いいえ、結構です",
+      "r": "いいえ、けっこうです",
+      "m": "không, đủ rồi ạ"
+    },
+    {
+      "n": 50,
+      "w": "そろそろ 失礼します",
+      "r": "そろそろ しつれいします",
+      "m": "đã đến lúc tôi phải xin phép"
+    },
+    {
+      "n": 51,
+      "w": "いいえ",
+      "r": "いいえ",
+      "m": "không có gì, không sao cả"
+    },
+    {
+      "n": 52,
+      "w": "また いらっしゃってください",
+      "r": "また いらっしゃってください",
+      "m": "lần sau anh/chị đến chơi nhé"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "S は Aい／Aな です。",
+      "syn": "Câu khẳng định tính từ: S thì A",
+      "ex": "学校は 新しいです。 / ナム君は ハンサムです。 / にぎやかです。 / べんりです。",
+      "note": "Tính từ đuôi い giữ nguyên い; tính từ đuôi な bỏ な trước です. Chú ý ngoại lệ đuôi な có い: きれい(な), ゆうめい(な), きらい(な)."
+    },
+    {
+      "n": 2,
+      "t": "S は Aいくないです ／ Aな じゃありません。",
+      "syn": "Câu phủ định tính từ: S thì không A",
+      "ex": "Dưa hấu của Nhật không rẻ. / Rau không ngon."
+    },
+    {
+      "n": 3,
+      "t": "S は A ですか。",
+      "syn": "Câu nghi vấn tính từ: S có A không?",
+      "ex": "日本の カメラは 高いですか。 / このおちゃは おいしいですか。はい、おいしいです。"
+    },
+    {
+      "n": 4,
+      "t": "Aい／Aな N",
+      "syn": "Tính từ bổ nghĩa cho danh từ",
+      "ex": "しんせつな 人 / きれいな 人 / ハンサムな 人 / いい 人 / ひくい 人",
+      "note": "Tính từ đuôi な giữ nguyên な khi đứng trước danh từ N."
+    },
+    {
+      "n": 5,
+      "t": "とても ／ あまり",
+      "syn": "Phó từ mức độ: rất / không ～ lắm",
+      "ex": "このパンは とても おいしいです。 / あまり おいしくないです。",
+      "note": "とても dùng với khẳng định; あまり đi với thể phủ định."
+    },
+    {
+      "n": 6,
+      "t": "S は どう ですか。",
+      "syn": "S thì như thế nào? (hỏi cảm nhận, ấn tượng)",
+      "ex": "PhuQuocは どうですか。（PhuQuocは）きれいです。",
+      "note": "Dùng hỏi cảm nhận về việc đã làm, người đã gặp, nơi đã đến thăm."
+    },
+    {
+      "n": 7,
+      "t": "S は どんな N ですか。",
+      "syn": "S là N như thế nào? (yêu cầu miêu tả tính chất)",
+      "ex": "東京は どんな まちですか。東京は にぎやかな まちです。 / フォーは どんな 食べ物ですか。"
+    },
+    {
+      "n": 8,
+      "t": "そして ／ ～が、～",
+      "syn": "Và, thêm nữa (cùng chiều) / ～ nhưng ～ (trái chiều)",
+      "ex": "私の 家は 小さいです。そして 古いです。"
+    }
+  ]
+}

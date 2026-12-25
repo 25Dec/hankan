@@ -1,0 +1,415 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 10,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 10,
+      "videoId": "ZarOPA6-qK4",
+      "videoTitle": "Từ vựng minna 1 - Bài 10 - Học Tiếng Nhật Minna no nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=ZarOPA6-qK4&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=10",
+      "durationSec": 2539.8,
+      "slideCount": 45
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 10,
+      "videoId": "Wxypr-m5QhM",
+      "videoTitle": "Minna Grammar 1 - Lesson 10 - Learn Japanese Minna No Nihongo 1 | Free N5 Basic Japanese Lessons",
+      "videoUrl": "https://www.youtube.com/watch?v=Wxypr-m5QhM&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=10",
+      "durationSec": 4616,
+      "slideCount": 19
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "あります",
+      "r": "あります",
+      "m": "ở (tồn tại)",
+      "note": "Dùng cho đồ vật",
+      "ex": "きょうしつに つくえが あります。"
+    },
+    {
+      "n": 2,
+      "w": "います",
+      "r": "います",
+      "m": "ở (tồn tại)",
+      "note": "Dùng cho người và động vật"
+    },
+    {
+      "n": 3,
+      "w": "いろいろ",
+      "r": "いろいろ",
+      "m": "nhiều, đa dạng",
+      "ex": "いろいろな さかなが います。"
+    },
+    {
+      "n": 4,
+      "w": "男の人",
+      "r": "おとこのひと",
+      "m": "người đàn ông",
+      "ex": "こうえんに おとこのひとが います。"
+    },
+    {
+      "n": 5,
+      "w": "女の人",
+      "r": "おんなのひと",
+      "m": "người phụ nữ"
+    },
+    {
+      "n": 7,
+      "w": "男の子",
+      "r": "おとこのこ",
+      "m": "cậu con trai",
+      "note": "Slide bỏ qua số 6, đánh số 7 cho cả 男の子 và 女の子",
+      "ex": "へやに おとこのこが います。",
+      "exVi": "Ở trong phòng có cậu con trai."
+    },
+    {
+      "n": 7,
+      "w": "女の子",
+      "r": "おんなのこ",
+      "m": "cô con gái",
+      "note": "Slide đánh số trùng 7 với 男の子",
+      "ex": "コンビニに おんなのこが います。",
+      "exVi": "Ở cửa hàng tiện lợi có bé gái."
+    },
+    {
+      "n": 8,
+      "w": "犬",
+      "r": "いぬ",
+      "m": "con chó",
+      "ex": "つくえの したに いぬが います。"
+    },
+    {
+      "n": 9,
+      "w": "猫",
+      "r": "ねこ",
+      "m": "con mèo",
+      "ex": "ねこは テーブルの したに います。"
+    },
+    {
+      "n": 10,
+      "w": "パンダ",
+      "r": "パンダ",
+      "m": "gấu trúc",
+      "ex": "パンダは どこに いますか？"
+    },
+    {
+      "n": 11,
+      "w": "象",
+      "r": "ぞう",
+      "m": "con voi",
+      "note": "Slide ghi nhầm kanji 像 (tượng), chuẩn là 象 (con voi)",
+      "ex": "ぞうは どこに いますか？"
+    },
+    {
+      "n": 12,
+      "w": "木",
+      "r": "き",
+      "m": "cây, gỗ",
+      "ex": "こうえんに きが たくさん あります。"
+    },
+    {
+      "n": 13,
+      "w": "物",
+      "r": "もの",
+      "m": "vật, đồ vật",
+      "ex": "つくえの うえに あかい ものが たくさん あります。",
+      "exVi": "Trên bàn có nhiều đồ màu đỏ."
+    },
+    {
+      "n": 14,
+      "w": "箱",
+      "r": "はこ",
+      "m": "hộp",
+      "ex": "はこの なかに なにが ありますか？",
+      "exVi": "Trong cái hộp có cái gì vậy?"
+    },
+    {
+      "n": 15,
+      "w": "スイッチ",
+      "r": "スイッチ",
+      "m": "công tắc"
+    },
+    {
+      "n": 16,
+      "w": "冷蔵庫",
+      "r": "れいぞうこ",
+      "m": "tủ lạnh"
+    },
+    {
+      "n": 17,
+      "w": "テーブル",
+      "r": "テーブル",
+      "m": "bàn",
+      "ex": "テーブルの うえに なにが ありますか？"
+    },
+    {
+      "n": 18,
+      "w": "ベッド",
+      "r": "ベッド",
+      "m": "giường",
+      "ex": "ベッドは へやに あります。"
+    },
+    {
+      "n": 19,
+      "w": "棚",
+      "r": "たな",
+      "m": "giá, kệ sách",
+      "ex": "たなの うえに なにが ありますか？",
+      "exVi": "Ở trên cái kệ sách có cái gì vậy?"
+    },
+    {
+      "n": 20,
+      "w": "ドア",
+      "r": "ドア",
+      "m": "cửa",
+      "ex": "ドアの ひだりに ねこが います。",
+      "exVi": "Ở bên trái cửa có con mèo."
+    },
+    {
+      "n": 21,
+      "w": "窓",
+      "r": "まど",
+      "m": "cửa sổ",
+      "ex": "とけいは まどと まどの あいだに あります。",
+      "exVi": "Đồng hồ ở giữa 2 cái cửa sổ."
+    },
+    {
+      "n": 22,
+      "w": "ポスト",
+      "r": "ポスト",
+      "m": "hộp thư, hòm thư",
+      "ex": "ポストは どこに ありますか？",
+      "exVi": "Hòm thư ở đâu ạ?"
+    },
+    {
+      "n": 23,
+      "w": "ATM",
+      "r": "エーティーエム",
+      "m": "máy rút tiền tự động",
+      "ex": "エーティーエムに おんなのひとが います。",
+      "exVi": "Có người phụ nữ ở cây ATM."
+    },
+    {
+      "n": 24,
+      "w": "コンビニ",
+      "r": "コンビニ",
+      "m": "cửa hàng tiện lợi",
+      "ex": "ここの ちかくに コンビニが ありますか？",
+      "exVi": "Ở gần đây có cửa hàng tiện lợi không?"
+    },
+    {
+      "n": 25,
+      "w": "公園",
+      "r": "こうえん",
+      "m": "công viên",
+      "ex": "こうえんに たくさん ひとが います。",
+      "exVi": "Ở công viên có rất nhiều người."
+    },
+    {
+      "n": 26,
+      "w": "喫茶店",
+      "r": "きっさてん",
+      "m": "quán cà-phê",
+      "ex": "がっこうの となりに きっさてんが あります。"
+    },
+    {
+      "n": 27,
+      "w": "～屋",
+      "r": "～や",
+      "m": "hiệu ～, cửa hàng ～",
+      "note": "Dòng kanji ví dụ trên slide viết 花や, chuẩn là 花屋",
+      "ex": "ほんやは はなやと スーパーの あいだに あります。",
+      "exVi": "Hiệu sách ở giữa cửa hàng hoa và siêu thị."
+    },
+    {
+      "n": 28,
+      "w": "乗り場",
+      "r": "のりば",
+      "m": "điểm đón taxi, tàu...",
+      "ex": "ここの ちかくに タクシーのりばが ありますか？",
+      "exVi": "Gần đây có điểm đón taxi không?"
+    },
+    {
+      "n": 29,
+      "w": "県",
+      "r": "けん",
+      "m": "tỉnh",
+      "ex": "とうきょうディズニーランドは ちばけんに あります。"
+    },
+    {
+      "n": 30,
+      "w": "上",
+      "r": "うえ",
+      "m": "trên",
+      "ex": "つくえの うえに ほんが あります。"
+    },
+    {
+      "n": 31,
+      "w": "下",
+      "r": "した",
+      "m": "dưới"
+    },
+    {
+      "n": 32,
+      "w": "前",
+      "r": "まえ",
+      "m": "trước",
+      "ex": "おとこのひとの まえに なにが ありますか？",
+      "exVi": "Phía trước người đàn ông có cái gì vậy?"
+    },
+    {
+      "n": 33,
+      "w": "後ろ",
+      "r": "うしろ",
+      "m": "sau",
+      "ex": "おとこのひとの うしろに おんなのひとが います。"
+    },
+    {
+      "n": 34,
+      "w": "右",
+      "r": "みぎ",
+      "m": "(bên) phải",
+      "ex": "れいぞうこの みぎに ねこが います。",
+      "exVi": "Bên phải tủ lạnh có con mèo."
+    },
+    {
+      "n": 35,
+      "w": "左",
+      "r": "ひだり",
+      "m": "(bên) trái",
+      "ex": "いぬは れいぞうこの ひだりに います。",
+      "exVi": "Con chó ở bên trái tủ lạnh."
+    },
+    {
+      "n": 36,
+      "w": "中",
+      "r": "なか",
+      "m": "trong, giữa",
+      "ex": "へやの なかに ベッドや テレビなどが あります。"
+    },
+    {
+      "n": 37,
+      "w": "外",
+      "r": "そと",
+      "m": "ngoài",
+      "ex": "うちの そとに くるまが あります。"
+    },
+    {
+      "n": 38,
+      "w": "隣",
+      "r": "となり",
+      "m": "bên cạnh",
+      "ex": "ほんやの となりに コンビニが あります。",
+      "exVi": "Bên cạnh hiệu sách có cửa hàng tiện lợi."
+    },
+    {
+      "n": 39,
+      "w": "近く",
+      "r": "ちかく",
+      "m": "gần",
+      "ex": "うちの ちかくに スーパーが あります。"
+    },
+    {
+      "n": 40,
+      "w": "間",
+      "r": "あいだ",
+      "m": "giữa, ở giữa",
+      "ex": "きっさてんは ほんやと はなやの あいだに あります。",
+      "exVi": "Quán giải khát ở giữa hiệu sách và cửa hàng hoa."
+    },
+    {
+      "n": 41,
+      "w": "～や～［など］",
+      "r": "～や～［など］",
+      "m": "～ và ～ [v.v.]",
+      "note": "Khung hình trích xuất chưa hiện nghĩa tiếng Việt"
+    },
+    {
+      "n": 42,
+      "w": "［どうも］すみません",
+      "r": "［どうも］すみません",
+      "m": "cảm ơn"
+    },
+    {
+      "n": 43,
+      "w": "ナンプラー",
+      "r": "ナンプラー",
+      "m": "nước mắm",
+      "ex": "あのう、ナンプラー、ありますか？",
+      "exVi": "(chị ơi) ở đây có nước mắm không ạ?"
+    },
+    {
+      "n": 44,
+      "w": "コーナー",
+      "r": "コーナー",
+      "m": "góc, khu vực",
+      "ex": "あちらに タイりょうりの コーナーが あります。",
+      "exVi": "Ở đằng kia có góc bán đồ ăn Thái Lan."
+    },
+    {
+      "n": 45,
+      "w": "一番下",
+      "r": "いちばんした",
+      "m": "ở dưới cùng"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "N が あります／います。",
+      "syn": "Có N (tồn tại): あります dùng cho đồ vật, います dùng cho người và động vật",
+      "ex": "おんなの ひとが います。",
+      "note": "Ở bài 9 あります mang nghĩa sở hữu; bài 10 tìm hiểu nghĩa tồn tại của あります cùng います."
+    },
+    {
+      "n": 2,
+      "t": "N đđ に N1 が あります／います。",
+      "syn": "Ở địa điểm N đđ có N1 (nhấn mạnh địa điểm)",
+      "ex": "教室に 先生が います。",
+      "note": "Câu hỏi có từ để hỏi: なに (hỏi cho vật), だれ (hỏi cho người)."
+    },
+    {
+      "n": 3,
+      "t": "N đđ に だれも いません／なにも ありません。",
+      "syn": "Ở địa điểm N đđ không có ai / không có gì cả",
+      "ex": "教室に だれも いません。 / 部屋に 何も ありません。"
+    },
+    {
+      "n": 4,
+      "t": "N1 は N đđ に あります／います。",
+      "syn": "N1 ở địa điểm N đđ (nhấn mạnh đối tượng N1)",
+      "ex": "教室に 先生が います。 → 先生は 教室に います。",
+      "note": "Dùng khi muốn nhấn mạnh đối tượng N đang ở một địa điểm nào đó."
+    },
+    {
+      "n": 5,
+      "t": "N1 は どこに ありますか／いますか。",
+      "syn": "Câu hỏi địa điểm: N1 ở đâu?",
+      "ex": "鳥は どこに いますか。 / HoGuom は どこに ありますか。"
+    },
+    {
+      "n": 6,
+      "t": "N1 (vật/người/đđ) の N2 (vị trí, phương hướng)",
+      "syn": "Cụm danh từ chỉ vị trí, dùng như một N đđ trong câu N đđ に N が あります／います。",
+      "ex": "N đđ に N が あります／います。",
+      "note": "Kết hợp với 上, 下, 中, 隣, 間... để làm câu văn rõ nghĩa và chi tiết hơn."
+    },
+    {
+      "n": 7,
+      "t": "N1 や N2（など）",
+      "syn": "Nào là N1 nào là N2 (liệt kê tiêu biểu)",
+      "note": "Khác với と (liệt kê tất cả danh từ), や chỉ liệt kê 1 vài danh từ tiêu biểu và ngụ ý vẫn còn các N khác nữa. Chapter 13 còn nhắc mẫu câu xác nhận Nですか。"
+    }
+  ]
+}

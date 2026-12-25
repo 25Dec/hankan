@@ -1,0 +1,350 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 2,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 2,
+      "videoId": "8Yl7lBFPhF4",
+      "videoTitle": "Từ vựng minna 1 - Bài 2 - Học Tiếng Nhật Minna no nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=8Yl7lBFPhF4&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=2",
+      "durationSec": 2155.2,
+      "slideCount": 39
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 2,
+      "videoId": "8GaOeIUHvfc",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 2 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=8GaOeIUHvfc&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=2",
+      "durationSec": 6295.1,
+      "slideCount": 48
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "これ",
+      "r": "これ",
+      "m": "cái này, đây (vật ở gần người nói)"
+    },
+    {
+      "n": 2,
+      "w": "それ",
+      "r": "それ",
+      "m": "cái đó, đó (vật ở gần người nghe)",
+      "ex": "それは じしょです。",
+      "exVi": "Đó là quyển từ điển."
+    },
+    {
+      "n": 3,
+      "w": "あれ",
+      "r": "あれ",
+      "m": "cái kia, kia (vật ở xa cả người nói, người nghe)",
+      "ex": "あれは くるまです。"
+    },
+    {
+      "n": 4,
+      "w": "本",
+      "r": "ほん",
+      "m": "sách",
+      "ex": "それは ほんです。"
+    },
+    {
+      "n": 5,
+      "w": "辞書",
+      "r": "じしょ",
+      "m": "từ điển",
+      "ex": "この じしょは チャーさんのです。",
+      "exVi": "Cuốn từ điển này là của Trà."
+    },
+    {
+      "n": 6,
+      "w": "雑誌",
+      "r": "ざっし",
+      "m": "tạp chí",
+      "ex": "それは ざっしですか？"
+    },
+    {
+      "n": 7,
+      "w": "新聞",
+      "r": "しんぶん",
+      "m": "báo"
+    },
+    {
+      "n": 8,
+      "w": "ノート",
+      "r": "ノート",
+      "m": "vở"
+    },
+    {
+      "n": 9,
+      "w": "手帳",
+      "r": "てちょう",
+      "m": "sổ tay",
+      "ex": "なんの てちょうですか？"
+    },
+    {
+      "n": 10,
+      "w": "名刺",
+      "r": "めいし",
+      "m": "danh thiếp",
+      "ex": "それは めいしです。",
+      "note": "Slide ghi nhầm kanji (手帳) của từ trước; kanji chuẩn là 名刺."
+    },
+    {
+      "n": 11,
+      "w": "カード",
+      "r": "カード",
+      "m": "thẻ"
+    },
+    {
+      "n": 12,
+      "w": "鉛筆",
+      "r": "えんぴつ",
+      "m": "bút chì",
+      "ex": "あれは だれの えんぴつですか？",
+      "exVi": "Kia là bút chì của ai vậy?"
+    },
+    {
+      "n": 13,
+      "w": "ボールペン",
+      "r": "ボールペン",
+      "m": "bút bi",
+      "ex": "この ボールペンは ナムさんのですか？"
+    },
+    {
+      "n": 14,
+      "w": "シャープペンシル",
+      "r": "シャープペンシル",
+      "m": "bút chì kim",
+      "ex": "その シャープペンシルは わたしのじゃありません。"
+    },
+    {
+      "n": 15,
+      "w": "かぎ",
+      "r": "かぎ",
+      "m": "chìa khóa"
+    },
+    {
+      "n": 16,
+      "w": "時計",
+      "r": "とけい",
+      "m": "đồng hồ",
+      "ex": "それは キムラさんの とけいです。",
+      "exVi": "Cái đó là đồng hồ của anh Kimura."
+    },
+    {
+      "n": 17,
+      "w": "かさ",
+      "r": "かさ",
+      "m": "ô, dù",
+      "ex": "だれの かさですか？"
+    },
+    {
+      "n": 18,
+      "w": "かばん",
+      "r": "かばん",
+      "m": "cặp sách",
+      "ex": "その かばんは チャーさんのです。",
+      "exVi": "Cái cặp đó là của Trà."
+    },
+    {
+      "n": 19,
+      "w": "テレビ",
+      "r": "テレビ",
+      "m": "tivi",
+      "ex": "それは テレビですか？",
+      "exVi": "Đó có phải là tivi không?"
+    },
+    {
+      "n": 20,
+      "w": "ラジオ",
+      "r": "ラジオ",
+      "m": "đài",
+      "ex": "いいえ、ちがいます。ラジオです。",
+      "exVi": "Không, nhầm rồi. Là cái đài."
+    },
+    {
+      "n": 21,
+      "w": "カメラ",
+      "r": "カメラ",
+      "m": "máy ảnh",
+      "ex": "この カメラは ジュンさんのじゃありません。"
+    },
+    {
+      "n": 22,
+      "w": "コンピューター",
+      "r": "コンピューター",
+      "m": "máy vi tính",
+      "ex": "あの コンピューターは だれのですか？"
+    },
+    {
+      "n": 23,
+      "w": "車",
+      "r": "くるま",
+      "m": "ô tô, xe hơi",
+      "ex": "この くるまは わたしのじゃありません。"
+    },
+    {
+      "n": 24,
+      "w": "机",
+      "r": "つくえ",
+      "m": "bàn",
+      "ex": "それは いすですか？つくえですか？",
+      "exVi": "Đó là cái bàn hay cái ghế?"
+    },
+    {
+      "n": 25,
+      "w": "いす",
+      "r": "いす",
+      "m": "ghế",
+      "ex": "これは いすです。"
+    },
+    {
+      "n": 26,
+      "w": "チョコレート",
+      "r": "チョコレート",
+      "m": "sô cô la",
+      "ex": "この チョコレートは だれのですか？"
+    },
+    {
+      "n": 27,
+      "w": "コーヒー",
+      "r": "コーヒー",
+      "m": "cà phê",
+      "ex": "これは コーヒーです。ランさんのです。",
+      "exVi": "Đây là cà phê. Của Lan."
+    },
+    {
+      "n": 28,
+      "w": "［お］土産",
+      "r": "［お］みやげ",
+      "m": "quà",
+      "ex": "これは ミンさんの おみやげです。"
+    },
+    {
+      "n": 29,
+      "w": "英語",
+      "r": "えいご",
+      "m": "tiếng Anh",
+      "ex": "えいごの ほんです。"
+    },
+    {
+      "n": 30,
+      "w": "日本語",
+      "r": "にほんご",
+      "m": "tiếng Nhật"
+    },
+    {
+      "n": 31,
+      "w": "～語",
+      "r": "～ご",
+      "m": "tiếng ～"
+    },
+    {
+      "n": 32,
+      "w": "何",
+      "r": "なん",
+      "m": "cái gì, gì",
+      "ex": "これは なんの ほんですか？"
+    },
+    {
+      "n": 33,
+      "w": "えっ",
+      "r": "えっ",
+      "m": "hả? (biểu thị ngạc nhiên)"
+    },
+    {
+      "n": 34,
+      "w": "どうぞ",
+      "r": "どうぞ",
+      "m": "xin mời"
+    },
+    {
+      "n": 35,
+      "w": "［どうも］ありがとう［ございます］",
+      "r": "［どうも］ありがとう［ございます］",
+      "m": "xin chân thành cảm ơn"
+    },
+    {
+      "n": 36,
+      "w": "そうですか",
+      "r": "そうですか",
+      "m": "thế à"
+    },
+    {
+      "n": 37,
+      "w": "違います",
+      "r": "ちがいます",
+      "m": "không phải"
+    },
+    {
+      "n": 38,
+      "w": "これから お世話になります",
+      "r": "これから おせわに なります",
+      "m": "từ nay tôi rất mong nhận được sự giúp đỡ của anh/chị"
+    },
+    {
+      "n": 39,
+      "w": "こちらこそ どうぞ よろしくお願いします",
+      "r": "こちらこそ どうぞ よろしくおねがいします",
+      "m": "chính tôi mới là người mong được giúp đỡ"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "これ／それ／あれ は N です。",
+      "syn": "Cái này, cái đó, cái kia là N",
+      "ex": "これは てちょうです。 / それは チョコレートです。 / あれは じどうしゃです。",
+      "note": "これ (gần người nói), それ (gần người nghe), あれ (xa cả hai). Phủ định: ～は N じゃありません. Nghi vấn: ～は N ですか (trả lời はい、そうです／いいえ、そうじゃありません／ちがいます)."
+    },
+    {
+      "n": 2,
+      "t": "これ／それ／あれ は 何（なん）ですか。",
+      "syn": "Câu hỏi cái này/đó/kia là cái gì?",
+      "ex": "これは なんですか。"
+    },
+    {
+      "n": 3,
+      "t": "この N ／ その N ／ あの N",
+      "syn": "Cái N này / Cái N đó / Cái N kia",
+      "ex": "この カメラ",
+      "note": "Luôn kết hợp trực tiếp với danh từ N để chỉ định vị trí của N (khác với これ・それ・あれ đứng độc lập)."
+    },
+    {
+      "n": 4,
+      "t": "N1 の N2",
+      "syn": "N2 về N1 / N2 của N1",
+      "ex": "じどうしゃの 本 (Quyển sách về ô tô) / コンピューターの ざっし (Tạp chí về máy tính) / これは Nhungさんの じしょです。",
+      "note": "Biểu thị nội dung/chủ đề của N2 hoặc người sở hữu N2."
+    },
+    {
+      "n": 5,
+      "t": "（S は）だれ／何 の N2 ですか。",
+      "syn": "N2 là của ai? / N2 nói về cái gì?",
+      "ex": "この かばんは だれの（かばん）ですか。 / これは 何の カタログですか。日本のりょうりの カタログです。"
+    },
+    {
+      "n": 6,
+      "t": "N1 ですか、N2 ですか。",
+      "syn": "Câu hỏi lựa chọn: N1 hay N2?",
+      "ex": "これは 日本語の本ですか、ベトナムの本ですか。"
+    },
+    {
+      "n": 7,
+      "t": "そうですか。",
+      "syn": "Thế à.",
+      "ex": "そうですか。",
+      "note": "Từ cảm thán khi tiếp nhận một thông tin mới, tỏ thái độ có phần ngạc nhiên hoặc đã hiểu."
+    }
+  ]
+}

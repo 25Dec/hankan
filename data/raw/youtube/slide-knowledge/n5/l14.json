@@ -1,0 +1,408 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 14,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 14,
+      "videoId": "0QWvd8aHA4s",
+      "videoTitle": "Minna 1 Vocabulary - Lesson 14 - Learn Japanese Minna no Nihongo 1 | Free Basic Japanese N5 Lessons",
+      "videoUrl": "https://www.youtube.com/watch?v=0QWvd8aHA4s&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=14",
+      "durationSec": 2541.4,
+      "slideCount": 70
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 14,
+      "videoId": "Aagd7lfJCVg",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 14 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=Aagd7lfJCVg&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=14",
+      "durationSec": 6062.8,
+      "slideCount": 29
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "つけます",
+      "r": "つけます",
+      "m": "bật",
+      "ex": "テレビを つけましょうか？",
+      "exVi": "Em bật ti vi nhé?"
+    },
+    {
+      "n": 2,
+      "w": "消します",
+      "r": "けします",
+      "m": "tắt",
+      "ex": "ちょっと さむいですね。エアコンを けしましょうか？"
+    },
+    {
+      "n": 3,
+      "w": "開けます",
+      "r": "あけます",
+      "m": "mở",
+      "ex": "まどを あけてください。"
+    },
+    {
+      "n": 4,
+      "w": "閉めます",
+      "r": "しめます",
+      "m": "đóng",
+      "ex": "さむいですね。まどを しめましょうか？"
+    },
+    {
+      "n": 5,
+      "w": "急ぎます",
+      "r": "いそぎます",
+      "m": "vội, gấp",
+      "ex": "じかんが ありませんから、いそいでください。",
+      "exVi": "Vì không có thời gian đâu, hãy nhanh lên đi."
+    },
+    {
+      "n": 6,
+      "w": "待ちます",
+      "r": "まちます",
+      "m": "đợi, chờ"
+    },
+    {
+      "n": 7,
+      "w": "持ちます",
+      "r": "もちます",
+      "m": "mang, cầm",
+      "ex": "にもつが おおいですね。ひとつを もちましょうか？"
+    },
+    {
+      "n": 8,
+      "w": "取ります",
+      "r": "とります",
+      "m": "lấy, chuyển",
+      "ex": "すみませんが、しおを とってください",
+      "note": "Ô kanji bên phải trên slide bị lỗi copy-paste ghi 持 (Thủ) từ thẻ số 7; tiêu đề và Minna đúng là 取 (Thủ)."
+    },
+    {
+      "n": 9,
+      "w": "手伝います",
+      "r": "てつだいます",
+      "m": "giúp",
+      "ex": "ママ、いそがしいですね。てつだいましょうか"
+    },
+    {
+      "n": 10,
+      "w": "呼びます",
+      "r": "よびます",
+      "m": "gọi",
+      "ex": "すみませんが、ちょっと タクシーを よんでください。"
+    },
+    {
+      "n": 11,
+      "w": "話します",
+      "r": "はなします",
+      "m": "nói chuyện",
+      "ex": "すみませんが、もうすこし ゆっくり はなしてください。"
+    },
+    {
+      "n": 12,
+      "w": "使います",
+      "r": "つかいます",
+      "m": "sử dụng, dùng",
+      "ex": "ナムさんは スマホを つかっています。",
+      "exVi": "Nam đang dùng điện thoại."
+    },
+    {
+      "n": 13,
+      "w": "止めます",
+      "r": "とめます",
+      "m": "dừng, đỗ",
+      "ex": "ここで くるまを とめてください。"
+    },
+    {
+      "n": 14,
+      "w": "見せます",
+      "r": "みせます",
+      "m": "cho xem",
+      "ex": "しゃしんを みせてください。"
+    },
+    {
+      "n": 15,
+      "w": "教えます",
+      "r": "おしえます",
+      "m": "nói, cho biết",
+      "ex": "でんわばんごを おしえてください。",
+      "exVi": "Hãy cho tôi biết số điện thoại của bạn đi.",
+      "note": "Slide viết nhầm でんわばんご (đúng là でんわばんごう)."
+    },
+    {
+      "n": 16,
+      "w": "座ります",
+      "r": "すわります",
+      "m": "ngồi",
+      "ex": "どうぞ すわってください。",
+      "exVi": "Mời (anh) ngồi."
+    },
+    {
+      "n": 17,
+      "w": "立ちます",
+      "r": "たちます",
+      "m": "đứng",
+      "ex": "マイさんは あそこに たっています。",
+      "exVi": "Mai đang đứng ở đằng kia."
+    },
+    {
+      "n": 18,
+      "w": "入ります",
+      "r": "はいります",
+      "m": "vào",
+      "ex": "いっしょに はいりましょう。"
+    },
+    {
+      "n": 19,
+      "w": "出ます",
+      "r": "でます",
+      "m": "ra, ra khỏi",
+      "ex": "けさ、ろくじ さんじゅっぷんに いえを でました。"
+    },
+    {
+      "n": 20,
+      "w": "降ります",
+      "r": "ふります",
+      "m": "mưa",
+      "ex": "あめが ふっていますか？",
+      "exVi": "Đang mưa à?",
+      "note": "Tiêu đề trên slide ghi (雨が降ります)."
+    },
+    {
+      "n": 21,
+      "w": "コピーします",
+      "r": "コピーします",
+      "m": "copy, phô-tô",
+      "ex": "これを ごまい コピーしてください。"
+    },
+    {
+      "n": 22,
+      "w": "電気",
+      "r": "でんき",
+      "m": "điện, đèn điện",
+      "ex": "でんきが つけていますよ。けしましょうか？",
+      "note": "Slide ghi でんきが つけていますよ (đúng ngữ pháp: でんきが ついていますよ)."
+    },
+    {
+      "n": 23,
+      "w": "エアコン",
+      "r": "エアコン",
+      "m": "điều hòa",
+      "ex": "あつくないですか？ エアコンを つけましょうか？",
+      "exVi": "Anh không nóng à? Em bật điều hòa lên nhé?"
+    },
+    {
+      "n": 24,
+      "w": "パスポート",
+      "r": "パスポート",
+      "m": "hộ chiếu",
+      "ex": "パスポートを みせてください。",
+      "note": "Dòng nghĩa tiếng Việt bị tay giáo viên che khuất một phần trên frame."
+    },
+    {
+      "n": 25,
+      "w": "名前",
+      "r": "なまえ",
+      "m": "tên",
+      "ex": "ここに なまえと じゅうしょを かいてください。"
+    },
+    {
+      "n": 26,
+      "w": "住所",
+      "r": "じゅうしょ",
+      "m": "địa chỉ",
+      "ex": "なまえと じゅうしょを おしえてください。"
+    },
+    {
+      "n": 27,
+      "w": "地図",
+      "r": "ちず",
+      "m": "bản đồ",
+      "ex": "リンさんは ちずを みています。"
+    },
+    {
+      "n": 28,
+      "w": "塩",
+      "r": "しお",
+      "m": "muối",
+      "ex": "パパ、しおが ありません。とってください。"
+    },
+    {
+      "n": 29,
+      "w": "砂糖",
+      "r": "さとう",
+      "m": "đường",
+      "ex": "さとうが ありません。スーパーで かってください。"
+    },
+    {
+      "n": 30,
+      "w": "問題",
+      "r": "もんだい",
+      "m": "vấn đề, câu hỏi",
+      "ex": "なにか もんだいが ありますか？",
+      "exVi": "Bạn có câu hỏi nào không?"
+    },
+    {
+      "n": 31,
+      "w": "答え",
+      "r": "こたえ",
+      "m": "câu trả lời",
+      "ex": "もう こたえを かきましたか？"
+    },
+    {
+      "n": 32,
+      "w": "読み方",
+      "r": "よみかた",
+      "m": "cách đọc",
+      "ex": "この かんじの よみかたを おしえてください。"
+    },
+    {
+      "n": 33,
+      "w": "～方",
+      "r": "～かた",
+      "m": "cách～",
+      "ex": "この りょうりの たべかたが しりません。",
+      "note": "Slide ghi trợ từ が しりません (tự nhiên hơn là を しりません)."
+    },
+    {
+      "n": 34,
+      "w": "まっすぐ",
+      "r": "まっすぐ",
+      "m": "thẳng, đi thẳng",
+      "note": "Frame đã trích xuất chỉ có từ vựng, thiếu phần nghĩa và ví dụ; bổ sung nghĩa theo Minna no Nihongo."
+    },
+    {
+      "n": 35,
+      "w": "ゆっくり",
+      "r": "ゆっくり",
+      "m": "chậm, thong thả, thoải mái",
+      "ex": "あした、やすみですから、ゆっくり やすんでくださいね。"
+    },
+    {
+      "n": 36,
+      "w": "すぐ",
+      "r": "すぐ",
+      "m": "ngay, lập tức",
+      "ex": "いま、すぐ じむしょに きてください。",
+      "exVi": "Bây giờ, cậu đến nhà ăn ngay đi nhé",
+      "note": "Slide dịch nhầm 事務所 (văn phòng) thành nhà ăn."
+    },
+    {
+      "n": 37,
+      "w": "また",
+      "r": "また",
+      "m": "lại",
+      "ex": "また しゅくだいを しませんでしたか？",
+      "exVi": "Con lại không làm bài tập về nhà đấy à?"
+    },
+    {
+      "n": 38,
+      "w": "あとで",
+      "r": "あとで",
+      "m": "sau",
+      "ex": "いま、いそがしいですから、あとで たべます。"
+    },
+    {
+      "n": 39,
+      "w": "もう少し",
+      "r": "もうすこし",
+      "m": "thêm một chút",
+      "ex": "もうすこし さとうを いれてください。",
+      "exVi": "Cho thêm một chút đường nữa giúp tôi nhé."
+    },
+    {
+      "n": 40,
+      "w": "もう",
+      "r": "もう",
+      "m": "thêm ～",
+      "ex": "コーヒーは もう いっぱい おねがいします。"
+    },
+    {
+      "n": 41,
+      "w": "さあ",
+      "r": "さあ",
+      "m": "thôi/nào",
+      "note": "Dùng để thúc giục hoặc khuyến khích",
+      "ex": "さあ、いまから いきましょう。"
+    },
+    {
+      "n": 42,
+      "w": "あれ",
+      "r": "あれ",
+      "m": "ô!",
+      "note": "Câu cảm thán khi phát hiện hoặc thấy cái gì đó lạ hoặc bất ngờ",
+      "ex": "あれ、わたしの でんわは どこですか？",
+      "exVi": "Ô, điện thoại của (tôi) đâu rồi?"
+    },
+    {
+      "n": 43,
+      "w": "信号を右へ曲がってください",
+      "r": "しんごうを みぎへ まがってください",
+      "m": "anh/chị hãy rẽ phải chỗ đèn tín hiệu",
+      "ex": "しんごを みぎへ まがってください。",
+      "exVi": "Anh/ chị hãy rẽ phải chỗ đèn tín hiệu.",
+      "note": "Slide không có tiêu đề riêng và viết thiếu trường âm しんご (đúng là しんごう)."
+    },
+    {
+      "n": 44,
+      "w": "これで お願いします",
+      "r": "これで おねがいします",
+      "m": "gửi anh tiền này",
+      "note": "Slide chỉ hiển thị câu mẫu và nghĩa tiếng Việt."
+    },
+    {
+      "n": 45,
+      "w": "お釣り",
+      "r": "おつり",
+      "m": "tiền lẻ",
+      "ex": "おつりは ひゃくごじゅうえんで ございます。",
+      "exVi": "Tiền thừa là 150 yên ạ.",
+      "note": "Slide ghi nghĩa 'Tiền lẻ' (thường dịch là tiền thừa)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Cách chia động từ thể て (Vて)",
+      "syn": "Biến đổi động từ sang thể て để ghép mẫu câu (hãy làm, đang làm...)",
+      "ex": "食べます → 食べてください / 飲みます → お茶を 飲んで / 待ちます → 待って / 読みます → 読んで / 書きます → 書いて",
+      "note": "Mục lục slide #2 liệt kê Vて, cách chia động từ thể て, Vてください."
+    },
+    {
+      "n": 2,
+      "t": "Vて ください。",
+      "syn": "Hãy làm V (yêu cầu, nhờ vả lịch sự)",
+      "ex": "食べてください。 / ダンスを してください。 / ここに 住所と 名前を 書いてください。 / この 問題を 読んでください。 / 野菜を たくさん 食べてくださいね。はい、わかりました。",
+      "note": "Có thể mở đầu bằng すみませんが để nhờ vả lịch sự (slide #9)."
+    },
+    {
+      "n": 3,
+      "t": "(S は) Vて います。",
+      "syn": "S đang làm V (diễn đạt một hành động đang diễn ra)",
+      "ex": "バスを 待っています。 / お茶を 飲んでいます。 / あなたは 英語を 勉強していますか。 / 仕事を はたらいています。",
+      "note": "Thêm か ở cuối câu để hỏi xác nhận chủ thể có đang làm hành động V hay không."
+    },
+    {
+      "n": 4,
+      "t": "何を していますか。／ [Từ để hỏi] Vていますか。",
+      "syn": "Hỏi người khác đang làm gì (khác với 何を しますか ở bài 6)",
+      "ex": "先生は 何を していますか。 / 母は 何を していますか。 / ミラーさんは 何を していますか。 / ワンさんは 何の 本を 読んでいます。 / ミラーさんは だれと 話しています。"
+    },
+    {
+      "n": 5,
+      "t": "Vましょうか。",
+      "syn": "Tôi làm V cho bạn nhé (đề nghị giúp đỡ)",
+      "note": "Slide #3 còn liệt kê N が Vます và すみませんが; video trích xuất dừng ở slide tiêu đề Vましょうか (#29) và transcript không có chapters."
+    }
+  ]
+}

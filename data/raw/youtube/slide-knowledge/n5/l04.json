@@ -1,0 +1,402 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 4,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 4,
+      "videoId": "1u0cCQT0npU",
+      "videoTitle": "Minna Vocabulary 1 - Lesson 4 - Learn Japanese Minna no Nihongo 1 | Free Basic Japanese N5 Learning",
+      "videoUrl": "https://www.youtube.com/watch?v=1u0cCQT0npU&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=4",
+      "durationSec": 3320.6,
+      "slideCount": 38
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 4,
+      "videoId": "eUlvDkLF78I",
+      "videoTitle": "Minna 1 Grammar - Lesson 4 - Learn Japanese with Minna No Nihongo 1 | Free N5 Basic Japanese Lear...",
+      "videoUrl": "https://www.youtube.com/watch?v=eUlvDkLF78I&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=4"
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "起きます",
+      "r": "おきます",
+      "m": "thức dậy"
+    },
+    {
+      "n": 2,
+      "w": "寝ます",
+      "r": "ねます",
+      "m": "ngủ",
+      "ex": "まいにち なんじに ねますか？"
+    },
+    {
+      "n": 3,
+      "w": "働きます",
+      "r": "はたらきます",
+      "m": "làm việc",
+      "ex": "まいにち はちじから はたらきます。"
+    },
+    {
+      "n": 3,
+      "w": "勉強します",
+      "r": "べんきょうします",
+      "m": "học",
+      "ex": "きのう べんきょうしましたか？",
+      "exVi": "Hôm qua bạn có học bài không?",
+      "note": "Slide đánh số trùng #3 với 働きます."
+    },
+    {
+      "n": 4,
+      "w": "休みます",
+      "r": "やすみます",
+      "m": "nghỉ, nghỉ ngơi",
+      "ex": "あした わたしは やすみます。"
+    },
+    {
+      "n": 5,
+      "w": "終わります",
+      "r": "おわります",
+      "m": "kết thúc",
+      "ex": "だいがくは ごじ じゅうごふんに おわります。",
+      "exVi": "Trường Đại học kết thúc vào lúc 5h15p."
+    },
+    {
+      "n": 6,
+      "w": "デパート",
+      "r": "デパート",
+      "m": "bách hóa"
+    },
+    {
+      "n": 7,
+      "w": "銀行",
+      "r": "ぎんこう",
+      "m": "ngân hàng"
+    },
+    {
+      "n": 8,
+      "w": "図書館",
+      "r": "としょかん",
+      "m": "thư viện",
+      "ex": "としょかんは くじからです。"
+    },
+    {
+      "n": 9,
+      "w": "美術館",
+      "r": "びじゅつかん",
+      "m": "bảo tàng mỹ thuật"
+    },
+    {
+      "n": 10,
+      "w": "今",
+      "r": "いま",
+      "m": "bây giờ",
+      "ex": "いま なんじですか？"
+    },
+    {
+      "n": 11,
+      "w": "～分",
+      "r": "～ふん（ぷん）",
+      "m": "～ phút"
+    },
+    {
+      "n": 12,
+      "w": "～半",
+      "r": "～はん",
+      "m": "～ rưỡi, nửa",
+      "ex": "いま しちじはんです。"
+    },
+    {
+      "n": 13,
+      "w": "何時",
+      "r": "なんじ",
+      "m": "mấy giờ",
+      "ex": "まいにち なんじまで べんきょうしますか？",
+      "exVi": "Hàng ngày bạn học đến mấy giờ?"
+    },
+    {
+      "n": 14,
+      "w": "何分",
+      "r": "なんぷん",
+      "m": "mấy phút",
+      "ex": "いま なんじ なんぷんですか？"
+    },
+    {
+      "n": 15,
+      "w": "午前",
+      "r": "ごぜん",
+      "m": "buổi sáng",
+      "ex": "ごぜん はちじから ごご ごじはんまで はたらきます。"
+    },
+    {
+      "n": 16,
+      "w": "午後",
+      "r": "ごご",
+      "m": "buổi chiều",
+      "ex": "ごご なんじに おわりますか？",
+      "exVi": "Buổi chiều mấy giờ thì kết thúc (xong).",
+      "note": "Slide ghi nhầm kanji (午前); kanji chuẩn là 午後."
+    },
+    {
+      "n": 17,
+      "w": "昼",
+      "r": "ひる",
+      "m": "buổi trưa",
+      "ex": "ひるやすみは じゅういちじはんからです。",
+      "exVi": "Giờ nghỉ trưa bắt đầu từ 11 giờ rưỡi."
+    },
+    {
+      "n": 18,
+      "w": "おととい",
+      "r": "おととい",
+      "m": "hôm kia",
+      "ex": "おととい ろくじに おきました。"
+    },
+    {
+      "n": 19,
+      "w": "きのう",
+      "r": "きのう",
+      "m": "hôm qua",
+      "ex": "きのう なんじに ねましたか？"
+    },
+    {
+      "n": 20,
+      "w": "きょう",
+      "r": "きょう",
+      "m": "hôm nay",
+      "ex": "きょうは なんようびですか？"
+    },
+    {
+      "n": 21,
+      "w": "あした",
+      "r": "あした",
+      "m": "ngày mai",
+      "ex": "あしたは なんようびですか？",
+      "exVi": "Ngày mai là thứ mấy?"
+    },
+    {
+      "n": 22,
+      "w": "あさって",
+      "r": "あさって",
+      "m": "ngày kia",
+      "ex": "あさっては やすみですか？",
+      "exVi": "Ngày kia bạn nghỉ (nghỉ làm) à?"
+    },
+    {
+      "n": 23,
+      "w": "けさ",
+      "r": "けさ",
+      "m": "sáng nay",
+      "ex": "けさ しちじはんに おきました。",
+      "exVi": "Sáng nay tôi đã thức dậy lúc 7h30."
+    },
+    {
+      "n": 24,
+      "w": "今晩",
+      "r": "こんばん",
+      "m": "tối nay",
+      "ex": "こんばん なんじから べんきょうしますか？"
+    },
+    {
+      "n": 25,
+      "w": "休み",
+      "r": "やすみ",
+      "m": "nghỉ",
+      "ex": "やすみは なんようびですか？",
+      "exVi": "Ngày nghỉ vào thứ mấy?"
+    },
+    {
+      "n": 26,
+      "w": "昼休み",
+      "r": "ひるやすみ",
+      "m": "nghỉ trưa",
+      "ex": "ひるやすみは なんじまでですか？",
+      "exVi": "Cậu nghỉ trưa đến mấy giờ vậy?"
+    },
+    {
+      "n": 27,
+      "w": "試験",
+      "r": "しけん",
+      "m": "thi, kỳ thi"
+    },
+    {
+      "n": 28,
+      "w": "映画",
+      "r": "えいが",
+      "m": "phim",
+      "ex": "えいがは じゅうじまでですか？"
+    },
+    {
+      "n": 29,
+      "w": "毎晩",
+      "r": "まいばん",
+      "m": "mỗi tối",
+      "ex": "まいばん べんきょうしますか？",
+      "exVi": "Mỗi tối bạn có học bài không?"
+    },
+    {
+      "n": 30,
+      "w": "月曜日",
+      "r": "げつようび",
+      "m": "thứ hai"
+    },
+    {
+      "n": 30,
+      "w": "火曜日",
+      "r": "かようび",
+      "m": "thứ ba"
+    },
+    {
+      "n": 30,
+      "w": "水曜日",
+      "r": "すいようび",
+      "m": "thứ tư"
+    },
+    {
+      "n": 30,
+      "w": "木曜日",
+      "r": "もくようび",
+      "m": "thứ năm"
+    },
+    {
+      "n": 30,
+      "w": "金曜日",
+      "r": "きんようび",
+      "m": "thứ sáu"
+    },
+    {
+      "n": 30,
+      "w": "土曜日",
+      "r": "どようび",
+      "m": "thứ bảy"
+    },
+    {
+      "n": 30,
+      "w": "日曜日",
+      "r": "にちようび",
+      "m": "chủ nhật"
+    },
+    {
+      "n": 31,
+      "w": "何曜日",
+      "r": "なんようび",
+      "m": "thứ mấy",
+      "ex": "がっこうの やすみは なんようびですか？"
+    },
+    {
+      "n": 32,
+      "w": "～から",
+      "r": "～から",
+      "m": "từ",
+      "ex": "びじゅつかんは なんじからですか？"
+    },
+    {
+      "n": 33,
+      "w": "～まで",
+      "r": "～まで",
+      "m": "đến",
+      "note": "Thẻ #33 bị fade khi chuyển slide; bổ sung từ bài học Minna 4."
+    },
+    {
+      "n": 34,
+      "w": "～と",
+      "r": "～と",
+      "m": "～ và",
+      "ex": "ぎんこうの やすみは どようびと にちようびです。"
+    },
+    {
+      "n": 35,
+      "w": "大変ですね",
+      "r": "たいへんですね",
+      "m": "anh/chị vất vả quá"
+    },
+    {
+      "n": 36,
+      "w": "番号",
+      "r": "ばんごう",
+      "m": "số",
+      "ex": "アンさんの でんわばんごうは なんばんですか？"
+    },
+    {
+      "n": 37,
+      "w": "何番",
+      "r": "なんばん",
+      "m": "số mấy",
+      "ex": "ミンせんせいの でんわばんごうは なんばんですか？"
+    },
+    {
+      "n": 38,
+      "w": "そちら",
+      "r": "そちら",
+      "m": "phía ông/bà",
+      "ex": "そちらは なんじまでですか？"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "いま ～時 ～分 です。",
+      "syn": "Cách đếm giờ, phút & hỏi giờ",
+      "ex": "ベトナムは いま 何時ですか。ごご いちじ にじゅうにふんです。 / ロンドンは いま 何時ですか。",
+      "note": "Giờ đặc biệt: 0時 れいじ, 4時 よじ, 7時 しちじ, 9時 くじ. Phút: 1 いっぷん, 3 さんぷん, 4 よんぷん, 6 ろっぷん, 8 はっぷん, 10 じゅっぷん/じっぷん; 30分 = はん."
+    },
+    {
+      "n": 2,
+      "t": "Vます／Vません／Vました／Vませんでした",
+      "syn": "Chia động từ thể lịch sự theo thì (HT/TL và QK)",
+      "ex": "木村さんは やすみました。 / たろくんは べんきょうします。 / カリナさんは 勉強しませんでした。 / 田中さんは 働きません。",
+      "note": "Hiện tại + tương lai: (+) Vます, (-) Vません. Quá khứ: (+) Vました, (-) Vませんでした."
+    },
+    {
+      "n": 3,
+      "t": "S は Vますか／Vましたか。",
+      "syn": "Câu nghi vấn động từ (hiện tại & quá khứ)",
+      "ex": "たろくんは 勉強しましたか。 / 起きましたか。起きましたよ。",
+      "note": "Trả lời: はい、Vます／Vました; いいえ、Vません／Vませんでした."
+    },
+    {
+      "n": 4,
+      "t": "N（thời gian）に V。",
+      "syn": "Làm hành động V vào mốc thời gian cụ thể",
+      "ex": "やまださんは 7時に 起きます。 / 田中さんは 明日 休みます。 / たろくんは 昨日の晩 寝ませんでした。",
+      "note": "Dùng に với thời gian có số cụ thể (giờ, ngày, tháng). Không dùng に với 明日, 昨日, 毎日..."
+    },
+    {
+      "n": 5,
+      "t": "S は 何時に Vますか。",
+      "syn": "S làm V lúc mấy giờ?",
+      "ex": "あした、授業は なんじに 終わりますか。"
+    },
+    {
+      "n": 6,
+      "t": "N1 から N2 まで",
+      "syn": "Từ N1 đến N2",
+      "ex": "私は くじから はたらきます。 / ごぜん しち時から...",
+      "note": "N1, N2 là danh từ chỉ thời gian, khoảng cách địa điểm, phạm vi. から và まで không nhất thiết phải đi cùng nhau."
+    },
+    {
+      "n": 7,
+      "t": "N1 と N2",
+      "syn": "N1 và N2",
+      "ex": "学校の 休みは 土曜日と 日曜日ですね。",
+      "note": "Dùng để nối các danh từ với nhau."
+    },
+    {
+      "n": 8,
+      "t": "～ね",
+      "syn": "Từ cảm thán cuối câu: ... nhỉ?",
+      "ex": "学校の 休みは 土曜日と 日曜日ですね。",
+      "note": "Thêm vào cuối câu để thể hiện sự đồng tình hoặc xác nhận nhẹ nhàng."
+    }
+  ]
+}

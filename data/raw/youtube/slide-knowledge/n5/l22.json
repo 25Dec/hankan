@@ -1,0 +1,274 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 22,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 22,
+      "videoId": "8Ir7il998uQ",
+      "videoTitle": "Minna vocabulary 1 - Lesson 22 - Learn Japanese Minna no nihongo 1 | Learn basic Japanese N5 for ...",
+      "videoUrl": "https://www.youtube.com/watch?v=8Ir7il998uQ&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=22",
+      "durationSec": 1842.2,
+      "slideCount": 44
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 22,
+      "videoId": "dteyn-jIypY",
+      "videoTitle": "Ngữ pháp Minna 1 - Bài 22 - Học Tiếng Nhật Minna No Nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=dteyn-jIypY&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=22",
+      "durationSec": 5728.2,
+      "slideCount": 32
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "着ます",
+      "r": "きます",
+      "m": "mặc (áo sơ mi,...)",
+      "ex": "あおい シャツを きている ひとは ナムさんです。"
+    },
+    {
+      "n": 2,
+      "w": "はきます",
+      "r": "はきます",
+      "m": "đi, mặc (giày, quần âu...)",
+      "ex": "はいている くつは にほんで かった くつです",
+      "exVi": "Đôi giày tôi đang đi là đôi giày tôi mua ở Nhật."
+    },
+    {
+      "n": 3,
+      "w": "かぶります",
+      "r": "かぶります",
+      "m": "đội (mũ...)",
+      "ex": "ランさんが かぶっている ぼうしが ほしいです。"
+    },
+    {
+      "n": 4,
+      "w": "かけます",
+      "r": "かけます",
+      "m": "đeo (kính...)",
+      "ex": "めがねを かけている ひとは だれですか？"
+    },
+    {
+      "n": 5,
+      "w": "します",
+      "r": "します",
+      "m": "đeo (cà vạt...)",
+      "ex": "あおい ネクタイを している ひとは かっこいいです",
+      "note": "Dòng kanji trên slide ghi: 青いネクタイをしている人はハンサムですね。"
+    },
+    {
+      "n": 6,
+      "w": "生まれます",
+      "r": "うまれます",
+      "m": "sinh ra",
+      "ex": "うまれた ところに かえりたいです。",
+      "exVi": "Tôi muốn trở về nơi mà tôi đã sinh ra."
+    },
+    {
+      "n": 7,
+      "w": "私たち",
+      "r": "わたしたち",
+      "m": "chúng tôi",
+      "ex": "わたしたちは ミナトセンターで はたらいています。"
+    },
+    {
+      "n": 8,
+      "w": "コート",
+      "r": "コート",
+      "m": "áo khoác",
+      "ex": "わたしの かのじょは きいろい コートを きている ひとです。",
+      "exVi": "Bạn gái tôi là người đang mặc áo khoác màu vàng."
+    },
+    {
+      "n": 9,
+      "w": "セーター",
+      "r": "セーター",
+      "m": "áo len",
+      "ex": "マイさんが パーティーで きた セーターが だいすきです",
+      "exVi": "Tớ rất thích cái áo len mà Mai đã mặc ở bữa tiệc."
+    },
+    {
+      "n": 10,
+      "w": "スーツ",
+      "r": "スーツ",
+      "m": "com-lê, vét",
+      "ex": "これは いもうとが つくった スーツです"
+    },
+    {
+      "n": 11,
+      "w": "帽子",
+      "r": "ぼうし",
+      "m": "mũ",
+      "ex": "ミーさんは あかい ぼうしを かぶっている ひとです。"
+    },
+    {
+      "n": 12,
+      "w": "眼鏡",
+      "r": "めがね",
+      "m": "kính",
+      "ex": "アンせんせいは めがねを かけている ひとです。"
+    },
+    {
+      "n": 13,
+      "w": "ケーキ",
+      "r": "ケーキ",
+      "m": "bánh ngọt",
+      "ex": "きのう、れいぞうこに おいた ケーキは どこですか？"
+    },
+    {
+      "n": 14,
+      "w": "お弁当",
+      "r": "おべんとう",
+      "m": "cơm hộp",
+      "ex": "これは じぶんで つくった おべんとです。",
+      "exVi": "Đây là hộp cơm tớ tự (làm) đấy.",
+      "note": "Slide ghi おべんと trong dòng kana ví dụ (chuẩn là おべんとう); tiêu đề ghi (お弁当) 「お」べんとう."
+    },
+    {
+      "n": 15,
+      "w": "ロボット",
+      "r": "ロボット",
+      "m": "rô bốt",
+      "ex": "この ロボットは そうじする ロボットです。"
+    },
+    {
+      "n": 16,
+      "w": "ユーモア",
+      "r": "ユーモア",
+      "m": "hài hước",
+      "ex": "ユーモアが ある ひとが だいすきです。"
+    },
+    {
+      "n": 17,
+      "w": "都合",
+      "r": "つごう",
+      "m": "sự (thích hợp)",
+      "ex": "あなたの つごうの いい ひを おしえてください。"
+    },
+    {
+      "n": 18,
+      "w": "よく",
+      "r": "よく",
+      "m": "thường, hay",
+      "ex": "ここは よく かいものする スーパーです"
+    },
+    {
+      "n": 19,
+      "w": "えーと",
+      "r": "えーと",
+      "m": "ừ, à"
+    },
+    {
+      "n": 20,
+      "w": "おめでとうございます。",
+      "r": "おめでとうございます。",
+      "m": "chúc mừng",
+      "note": "Dùng để nói trong dịp sinh nhật, lễ cưới, năm cưới...",
+      "ex": "おたんじょうび、おめでとうございます。"
+    },
+    {
+      "n": 21,
+      "w": "おさがしですか。",
+      "r": "おさがしですか。",
+      "m": "anh/chị tìm ～ à?"
+    },
+    {
+      "n": 22,
+      "w": "では",
+      "r": "では",
+      "m": "thế/vậy (nhé)",
+      "ex": "では、はじめましょう"
+    },
+    {
+      "n": 23,
+      "w": "こちら",
+      "r": "こちら",
+      "m": "đây, cái này",
+      "note": "Cách nói lịch sự của これ",
+      "ex": "こちらは にほんの パソコンです。"
+    },
+    {
+      "n": 24,
+      "w": "家賃",
+      "r": "やちん",
+      "m": "tiền thuê nhà",
+      "ex": "この へやの やちんは いくらですか。",
+      "note": "Ô kanji trên slide ghi âm Hán-Việt là Gia - nhẫn."
+    },
+    {
+      "n": 25,
+      "w": "ダイニングキッチン",
+      "r": "ダイニングキッチン",
+      "m": "bếp kèm phòng ăn",
+      "ex": "ダイニングキッチンが ある いえが ほしいです。"
+    },
+    {
+      "n": 26,
+      "w": "和室",
+      "r": "わしつ",
+      "m": "phòng kiểu nhật",
+      "ex": "わしつの そうじの しかたを おしえてください。"
+    },
+    {
+      "n": 27,
+      "w": "押し入れ",
+      "r": "おしいれ",
+      "m": "chỗ để chăn gối",
+      "ex": "ここは おしいれです。"
+    },
+    {
+      "n": 28,
+      "w": "布団",
+      "r": "ふとん",
+      "m": "chăn, đệm kiểu nhật",
+      "ex": "ふとんの なかから でたくない。"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Bổ nghĩa cho danh từ",
+      "syn": "Aい / Aな / Nの / VTTT + N",
+      "ex": "母が作った料理。 / クリスマスに彼にあげたシャツ。",
+      "note": "Thành phần bổ nghĩa đứng trước danh từ chính N để làm rõ nghĩa hơn cho N."
+    },
+    {
+      "n": 2,
+      "t": "Mệnh đề bổ nghĩa (VTTT + N)",
+      "syn": "Mệnh đề động từ thể thông thường + N",
+      "ex": "私が日本語を勉強したセンター。 / 私はタワポンさんに借りました雑誌（→ タワポンさんに借りた雑誌）。",
+      "note": "MĐBN cho N chỉ là một thành phần của câu, chưa phải là một câu hoàn chỉnh. Chủ ngữ trong MĐBN đi với trợ từ が (vì là chủ ngữ phụ)."
+    },
+    {
+      "n": 3,
+      "t": "Đưa mệnh đề bổ nghĩa vào câu (chủ ngữ & vị ngữ)",
+      "syn": "［MĐBN + N］は ... / ... は ［MĐBN + N］です。",
+      "ex": "それは かれしに 買ってあげる服です。 / 働きたい会社は サンコです。 / 勉強している学校は ミナトです。 / お酒を飲むことが出来る歳は 20歳です。",
+      "note": "Cụm MĐBN + N có thể làm chủ ngữ, vị ngữ hoặc tân ngữ trong câu."
+    },
+    {
+      "n": 4,
+      "t": "MĐBN với danh từ 時間・約束・用事",
+      "syn": "VTTT + 時間／約束／用事 が あります／ありません。",
+      "ex": "新聞を読む時間がありません。 (Tôi không có thời gian đọc báo.) / 今晩、社長と食事する約束があります。 / 借りた本を返さなければなりません。",
+      "note": "Thường kết hợp với 時間 (thời gian), 約束 (lời hẹn), 用事 (việc bận)."
+    },
+    {
+      "n": 5,
+      "t": "Luyện tập mệnh đề bổ nghĩa",
+      "syn": "Vている N / Vた N / Vる N",
+      "ex": "靴をはいている人はだれですか。 / ミラーがかぶっているぼうしはすてきですね。 / そばにいる時間を思い出しています。",
+      "note": "Tổng hợp các mẫu câu luyện tập trên slide cuối bài."
+    }
+  ]
+}

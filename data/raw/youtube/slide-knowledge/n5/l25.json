@@ -1,0 +1,182 @@
+{
+  "jlptLevel": "N5",
+  "minnaLesson": 25,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 25,
+      "videoId": "rdN5eyvOq0U",
+      "videoTitle": "Từ vựng minna 1 - Bài 25 - Học Tiếng Nhật Minna no nihongo 1 | Học tiếng nhật cơ bản N5 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=rdN5eyvOq0U&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=25",
+      "durationSec": 892.2,
+      "slideCount": 21
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 25 bài ngữ pháp",
+      "videoIndex": 25,
+      "videoId": "co07Xjavkfo",
+      "videoTitle": "Minna Grammar 1 - Lesson 25 - Learn Japanese Minna No Nihongo 1 | Learn basic Japanese N5 for free",
+      "videoUrl": "https://www.youtube.com/watch?v=co07Xjavkfo&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=25",
+      "durationSec": 2660.7,
+      "slideCount": 13
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "考えます",
+      "r": "かんがえます",
+      "m": "suy nghĩ",
+      "ex": "いくら かんがえても、わかりません。"
+    },
+    {
+      "n": 2,
+      "w": "着きます",
+      "r": "つきます",
+      "m": "đến",
+      "ex": "えきに ついたら、れんらくしてください。"
+    },
+    {
+      "n": 3,
+      "w": "取ります",
+      "r": "とります",
+      "m": "có tuổi",
+      "ex": "としを とったら、せかいじゅうを りょこうしたいです。",
+      "exVi": "Khi về già tôi muốn đi du lịch khắp thế giới.",
+      "note": "Slide ghi cụm mẫu (年を～)."
+    },
+    {
+      "n": 4,
+      "w": "足ります",
+      "r": "たります",
+      "m": "đủ",
+      "ex": "カードの おかねが たりないだと おもいますよ。",
+      "note": "Slide viết nhầm たりないだと / 足りないだと思いますよ (đúng ngữ pháp là たりないと / 足りないと思いますよ)."
+    },
+    {
+      "n": 5,
+      "w": "田舎",
+      "r": "いなか",
+      "m": "quê, nông thôn",
+      "ex": "もし、おかねもちに なったら、いなかに すみたいです。",
+      "exVi": "Nếu trở nên giàu có, tôi muốn sống ở nông thôn."
+    },
+    {
+      "n": 6,
+      "w": "チャンス",
+      "r": "チャンス",
+      "m": "cơ hội",
+      "ex": "チャンスが あったら、ぜひ にほんに いきたいです。"
+    },
+    {
+      "n": 7,
+      "w": "億",
+      "r": "おく",
+      "m": "một trăm triệu",
+      "ex": "おくえんが あったら、いえを かいます。",
+      "exVi": "Nếu có 100 triệu yên, tôi sẽ mua nhà."
+    },
+    {
+      "n": 8,
+      "w": "もし",
+      "r": "もし",
+      "m": "nếu",
+      "ex": "もし、いい てんきだったら、かのじょと うみへ いきます。",
+      "exVi": "Nếu thời tiết đẹp, tôi sẽ đi biển với người yêu."
+    },
+    {
+      "n": 9,
+      "w": "意味",
+      "r": "いみ",
+      "m": "ý nghĩa",
+      "ex": "この かんじの いみは なんですか？"
+    },
+    {
+      "n": 10,
+      "w": "もしもし",
+      "r": "もしもし",
+      "m": "a lô"
+    },
+    {
+      "n": 11,
+      "w": "転勤",
+      "r": "てんきん",
+      "m": "chuyển địa điểm làm việc"
+    },
+    {
+      "n": 12,
+      "w": "暇",
+      "r": "ひま",
+      "m": "rảnh rỗi",
+      "ex": "ひまだったら、わたしの いえに きてください。"
+    },
+    {
+      "n": 13,
+      "w": "いろいろ おせわになりました",
+      "r": "いろいろ おせわになりました",
+      "m": "cảm ơn chị đã giúp đỡ tôi",
+      "ex": "いろいろ おせわになりました。",
+      "exVi": "Cảm ơn chị đã giúp đỡ tôi.",
+      "note": "Slide chỉ hiển thị câu mẫu kèm hình minh họa お世話になりました。"
+    },
+    {
+      "n": 14,
+      "w": "頑張ります",
+      "r": "がんばります",
+      "m": "cố gắng",
+      "ex": "いくら たいへんでも、がんばります。"
+    },
+    {
+      "n": 15,
+      "w": "どうぞ おげんきで",
+      "r": "どうぞ おげんきで",
+      "m": "anh/chị hãy bảo trọng",
+      "ex": "マイさん、どうぞ おげんきで。",
+      "exVi": "Mai hãy bảo trọng sức khỏe nhé."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "MĐ1（Quá khứ thể thông thường）ら、MĐ2。",
+      "syn": "Nếu MĐ1 thì MĐ2",
+      "ex": "日本語を 勉強する時、なにが わからなかったら、先生に 聞いてください。 (Khi học tiếng Nhật, nếu không hiểu hãy hỏi thầy cô giáo.) / 薬を 飲んだら、調子が よくなるよ。 (Nếu uống thuốc thì tình trạng sẽ khá lên.) / 暇なら、部屋を 掃除してください。 (Nếu rảnh thì hãy dọn dẹp phòng đi.)",
+      "note": "Bảng chia quá khứ thể thông thường + ら trên slide: Aい → かったら, Aな → だったら (ví dụ 4 dùng なら), N → だったら, Vた → たら, Vなかった → なかったら. Dùng đưa ra tình huống giả định (có thể thêm もし ở đầu câu)."
+    },
+    {
+      "n": 2,
+      "t": "Vたら、MĐ2。",
+      "syn": "Sau khi V thì MĐ2",
+      "ex": "駅に 着いたら、電話してください。 (Sau khi đến nhà ga thì hãy gọi điện cho tôi.) / 10時に なったら、行きましょう。 (Đến 10 giờ chúng ta đi nhé.)",
+      "note": "Diễn tả MĐ2 xảy ra sau khi hành động/trạng thái ở vế 1 được xác định hình thành; MĐ2 là hành động xác định từ trước và không dùng ở thời quá khứ."
+    },
+    {
+      "n": 3,
+      "t": "Phân biệt: Vてから và Vたら",
+      "syn": "Cả hai đều dịch là sau khi, khác sắc thái và điều kiện chủ thể",
+      "ex": "レポートを 書いてから、食べます。 (Phải viết xong báo cáo rồi mới ăn.) / 7時に なったら、食べます。 (Khi đến 7 giờ thì tôi ăn cơm.)",
+      "note": "Vてから nhấn mạnh phải hoàn tất xong hẳn V1 mới làm V2, cả hai vế đều có chủ ý và cùng một chủ thể. Vたら chỉ mang tính thời điểm/điều kiện để MĐ2 xảy ra, vế 1 có thể không có chủ ý (tự nhiên diễn ra) và hai vế có thể khác chủ thể."
+    },
+    {
+      "n": 4,
+      "t": "MĐ1（～たら）、どうしますか。",
+      "syn": "Nếu MĐ1 thì bạn sẽ làm gì?",
+      "ex": "もし 地震が あったら、どうしますか。 (Nếu có động đất thì bạn sẽ làm gì? — Tôi sẽ chui xuống bàn.) / 旅行する時、パスポートを なくしたら、どうしますか。 (Khi đi du lịch, nếu mất hộ chiếu thì bạn sẽ làm gì?)",
+      "note": "Dạng câu hỏi của mẫu giả định ～たら để hỏi người nghe sẽ làm gì nếu tình huống giả định MĐ1 xảy ra."
+    },
+    {
+      "n": 5,
+      "t": "～も、MĐ2（Vても／Vなくても／Aくても／Aなでも／Nでも、MĐ2）。",
+      "syn": "Cho dù ～ thì (cũng) MĐ2",
+      "ex": "雨が 降っても、友達と 遊びに行きます。 (Dù trời mưa tôi vẫn đi chơi với bạn bè.) / 眠くても、勉強しなければなりません。 (Dù buồn ngủ nhưng tôi vẫn phải học bài.) / 彼は 有名な人に なっても、彼と 結婚しません。 (Dù anh ấy trở thành người nổi tiếng thì tôi cũng không kết hôn với anh ấy.)",
+      "note": "Biểu thị một kết quả trái với nhận định thông thường của mọi người, hoặc một việc đáng lẽ phải xảy ra nhưng lại không xảy ra. Slide luyện tập câu 3 viết nhầm 彼らは và に なくても (thầy giáo đính chính đọc là 彼は và なっても)."
+    }
+  ]
+}
