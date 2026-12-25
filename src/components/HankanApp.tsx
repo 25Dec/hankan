@@ -2,15 +2,25 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Grade } from 'ts-fsrs';
-import { Download, Moon, Plus, Sun, Upload } from 'lucide-react';
+import {
+  Archive,
+  BookMarked,
+  Compass,
+  Download,
+  Layers,
+  Moon,
+  Repeat,
+  Search,
+  Sun,
+  Upload,
+  X,
+} from 'lucide-react';
 import type { CurriculumDataset, CurriculumLesson, HankanDataset, VocabMapping } from '@/types/vocab';
 import {
-  deleteOrHideMapping,
   deleteSrsCard,
   exportBackup,
   importBackup,
   loadUserState,
-  putCustomMapping,
   putLessonProgress,
   putSrsCard,
   putSrsCardsBatch,
@@ -20,7 +30,6 @@ import {
 import { buildSearchIndex, mergeMappings } from '@/lib/search';
 import { applyGrade, createSrsRecord, isDue } from '@/lib/srs';
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
 import {
   Dialog,
   DialogContent,
@@ -29,12 +38,27 @@ import {
   DialogTitle,
 } from '@/components/ui/dialog';
 import { CurriculumView } from '@/components/CurriculumView';
+import { HskCourseView } from '@/components/HskCourseView';
 import { LookupView } from '@/components/LookupView';
 import { LibraryView } from '@/components/LibraryView';
 import { SrsView } from '@/components/SrsView';
-import { MappingModal } from '@/components/MappingModal';
 
-type Tab = 'curriculum' | 'lookup' | 'library' | 'srs';
+type Tab = 'curriculum' | 'hsk' | 'lookup' | 'library' | 'srs';
+
+const VALID_TABS = new Set<Tab>(['curriculum', 'hsk', 'lookup', 'library', 'srs']);
+
+interface ToastState {
+  msg: string;
+  tone?: 'default' | 'error';
+  undo?: () => Promise<void> | void;
+}
+
+interface PendingImport {
+  raw: unknown;
+  srsCount: number;
+  lessonCount: number;
+  customCount: number;
+}
 
 function getSystemDark(): boolean {
   return typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -55,8 +79,29 @@ function applySchemeMeta(scheme: 'light' | 'dark' | null) {
   if (meta) meta.content = scheme ?? 'light dark';
 }
 
+function parseUrlState(): { tab: Tab; lessonId: string | null } {
+  if (typeof window === 'undefined') return { tab: 'curriculum', lessonId: null };
+  const params = new URLSearchParams(window.location.search);
+  const rawTab = params.get('tab') as Tab | null;
+  const tab = rawTab && VALID_TABS.has(rawTab) ? rawTab : 'curriculum';
+  const lessonId = params.get('lesson') || null;
+  return { tab, lessonId };
+}
+
+function writeUrlState(tab: Tab, lessonId: string | null) {
+  if (typeof window === 'undefined') return;
+  const url = new URL(window.location.href);
+  if (tab === 'curriculum') url.searchParams.delete('tab');
+  else url.searchParams.set('tab', tab);
+  if (lessonId && (tab === 'curriculum' || tab === 'hsk')) url.searchParams.set('lesson', lessonId);
+  else url.searchParams.delete('lesson');
+  window.history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+}
+
 export function HankanApp() {
   const [tab, setTab] = useState<Tab>('curriculum');
+  const [curriculumLessonId, setCurriculumLessonId] = useState<string | null>(null);
+  const [hskLessonId, setHskLessonId] = useState<string | null>(null);
   const [dataset, setDataset] = useState<HankanDataset | null>(null);
   const [curriculum, setCurriculum] = useState<CurriculumDataset | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -66,30 +111,49 @@ export function HankanApp() {
   const [hiddenMappings, setHiddenMappings] = useState<Set<string>>(new Set());
   const [lessonProgress, setLessonProgress] = useState<LessonProgressRecord[]>([]);
 
-  const [toast, setToast] = useState<string | null>(null);
-  const [modalOpen, setModalOpen] = useState(false);
+  const [toast, setToast] = useState<ToastState | null>(null);
   const [backupOpen, setBackupOpen] = useState(false);
-  const [editingMapping, setEditingMapping] = useState<VocabMapping | null>(null);
-  const [pairSeed, setPairSeed] = useState<{ hskId?: string; jlptId?: string }>({});
+  const [pendingImport, setPendingImport] = useState<PendingImport | null>(null);
   const [lookupJumpQuery, setLookupJumpQuery] = useState<string | undefined>(undefined);
 
   const [mounted, setMounted] = useState(false);
   const [storedScheme, setStoredScheme] = useState<'light' | 'dark' | null>(null);
+  const [systemDark, setSystemDark] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const toastTimerRef = useRef<number | null>(null);
 
-  const showToast = (msg: string) => {
-    setToast(msg);
+  const dismissToast = () => {
+    setToast(null);
+    if (toastTimerRef.current !== null) {
+      window.clearTimeout(toastTimerRef.current);
+      toastTimerRef.current = null;
+    }
+  };
+
+  const showToast = (msg: string, opts?: { tone?: 'default' | 'error'; undo?: () => Promise<void> | void }) => {
+    setToast({ msg, tone: opts?.tone, undo: opts?.undo });
     if (toastTimerRef.current !== null) window.clearTimeout(toastTimerRef.current);
+    const delay = opts?.tone === 'error' ? 7000 : opts?.undo ? 6000 : 3200;
     toastTimerRef.current = window.setTimeout(() => {
       setToast(null);
       toastTimerRef.current = null;
-    }, 2800);
+    }, delay);
   };
 
   useEffect(() => {
     setMounted(true);
     setStoredScheme(getStoredScheme());
+    setSystemDark(getSystemDark());
+
+    const initial = parseUrlState();
+    setTab(initial.tab);
+    if (initial.tab === 'curriculum' && initial.lessonId) setCurriculumLessonId(initial.lessonId);
+    if (initial.tab === 'hsk' && initial.lessonId) setHskLessonId(initial.lessonId);
+
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    const onMqChange = (e: MediaQueryListEvent) => setSystemDark(e.matches);
+    mq.addEventListener('change', onMqChange);
+
     const onStorage = (e: StorageEvent) => {
       if (e.key === 'color-scheme') {
         const next = e.newValue === 'light' || e.newValue === 'dark' ? e.newValue : null;
@@ -98,8 +162,18 @@ export function HankanApp() {
       }
     };
     window.addEventListener('storage', onStorage);
-    return () => window.removeEventListener('storage', onStorage);
+    return () => {
+      mq.removeEventListener('change', onMqChange);
+      window.removeEventListener('storage', onStorage);
+      if (toastTimerRef.current !== null) window.clearTimeout(toastTimerRef.current);
+    };
   }, []);
+
+  useEffect(() => {
+    if (!mounted) return;
+    const activeLesson = tab === 'curriculum' ? curriculumLessonId : tab === 'hsk' ? hskLessonId : null;
+    writeUrlState(tab, activeLesson);
+  }, [mounted, tab, curriculumLessonId, hskLessonId]);
 
   useEffect(() => {
     let active = true;
@@ -167,10 +241,16 @@ export function HankanApp() {
   }
 
   async function handleToggleSrs(mapping: Pick<VocabMapping, 'id' | 'hskId' | 'jlptId'>) {
-    if (srsIds.has(mapping.id)) {
+    const existing = srsCards.find((c) => c.mappingId === mapping.id);
+    if (existing) {
       await deleteSrsCard(mapping.id);
       setSrsCards((prev) => prev.filter((c) => c.mappingId !== mapping.id));
-      showToast('Đã gỡ khỏi kho SRS');
+      showToast('Đã gỡ khỏi kho SRS', {
+        undo: async () => {
+          await putSrsCard(existing);
+          setSrsCards((prev) => [...prev.filter((c) => c.mappingId !== existing.mappingId), existing]);
+        },
+      });
     } else {
       const rec = createSrsRecord(mapping);
       await putSrsCard(rec);
@@ -184,7 +264,13 @@ export function HankanApp() {
     if (fresh.length === 0) return;
     await putSrsCardsBatch(fresh);
     setSrsCards((prev) => [...prev, ...fresh]);
-    showToast(`Đã thêm ${fresh.length} thẻ vào SRS`);
+    const addedIds = new Set(fresh.map((r) => r.mappingId));
+    showToast(`Đã thêm ${fresh.length} thẻ vào SRS`, {
+      undo: async () => {
+        for (const id of addedIds) await deleteSrsCard(id);
+        setSrsCards((prev) => prev.filter((c) => !addedIds.has(c.mappingId)));
+      },
+    });
   }
 
   async function handleCompleteLesson(
@@ -220,36 +306,16 @@ export function HankanApp() {
   }
 
   async function handleRemoveSrs(mappingId: string) {
+    const existing = srsCards.find((c) => c.mappingId === mappingId);
+    if (!existing) return;
     await deleteSrsCard(mappingId);
     setSrsCards((prev) => prev.filter((c) => c.mappingId !== mappingId));
-    showToast('Đã xóa thẻ SRS');
-  }
-
-  async function handleSaveMapping(mapping: VocabMapping, alsoAddToSrs: boolean) {
-    await putCustomMapping(mapping);
-    setCustomMappings((prev) => [...prev.filter((m) => m.id !== mapping.id), mapping]);
-    setHiddenMappings((prev) => {
-      if (!prev.has(mapping.id)) return prev;
-      const next = new Set(prev);
-      next.delete(mapping.id);
-      return next;
+    showToast('Đã xóa thẻ SRS', {
+      undo: async () => {
+        await putSrsCard(existing);
+        setSrsCards((prev) => [...prev.filter((c) => c.mappingId !== existing.mappingId), existing]);
+      },
     });
-    if (alsoAddToSrs && !srsIds.has(mapping.id)) {
-      const rec = createSrsRecord(mapping);
-      await putSrsCard(rec);
-      setSrsCards((prev) => [...prev, rec]);
-    }
-    showToast(alsoAddToSrs ? 'Đã lưu cặp mapping & thêm vào SRS' : 'Đã lưu cặp mapping');
-  }
-
-  async function handleDeleteMapping(id: string) {
-    const isAuto = index?.autoMappingIds.has(id) ?? false;
-    await deleteOrHideMapping(id, isAuto);
-    setCustomMappings((prev) => prev.filter((m) => m.id !== id));
-    if (isAuto) {
-      setHiddenMappings((prev) => new Set(prev).add(id));
-    }
-    showToast(isAuto ? 'Đã ẩn cặp mapping tự động' : 'Đã xóa cặp mapping tùy chỉnh');
   }
 
   async function handleExportJson() {
@@ -261,7 +327,7 @@ export function HankanApp() {
     a.download = `hankan-backup-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
-    showToast('Đã tải xuống file backup JSON');
+    showToast('Đã tải xuống file sao lưu JSON');
   }
 
   async function handleImportFile(e: React.ChangeEvent<HTMLInputElement>) {
@@ -269,236 +335,405 @@ export function HankanApp() {
     if (!file) return;
     try {
       const parsed = JSON.parse(await file.text()) as unknown;
-      const res = await importBackup(parsed);
-      const state = await loadUserState();
-      setSrsCards(state.srsCards);
-      setCustomMappings(state.customMappings);
-      setHiddenMappings(state.hiddenMappings);
-      setLessonProgress(state.lessonProgress);
-      setBackupOpen(false);
-      showToast(
-        `Đã khôi phục ${res.srsCount} thẻ SRS, ${res.customCount} mapping & ${res.lessonCount} bài học`,
-      );
+      if (!parsed || typeof parsed !== 'object') {
+        throw new Error('File sao lưu không đúng định dạng JSON.');
+      }
+      const p = parsed as Record<string, unknown>;
+      const srsCount = Array.isArray(p.srsCards) ? p.srsCards.length : 0;
+      const lessonCount = Array.isArray(p.lessonProgress) ? p.lessonProgress.length : 0;
+      const customCount = Array.isArray(p.customMappings) ? p.customMappings.length : 0;
+      if (!Array.isArray(p.srsCards) && !Array.isArray(p.lessonProgress) && !Array.isArray(p.customMappings)) {
+        throw new Error('File không chứa dữ liệu sao lưu Hankan hợp lệ.');
+      }
+      setPendingImport({ raw: parsed, srsCount, lessonCount, customCount });
     } catch (err) {
-      showToast(err instanceof Error ? err.message : 'Lỗi đọc file backup');
+      showToast(err instanceof Error ? err.message : 'Lỗi đọc file sao lưu', { tone: 'error' });
     } finally {
       e.target.value = '';
     }
   }
 
-  const isDarkRendered = mounted ? (storedScheme ? storedScheme === 'dark' : getSystemDark()) : false;
+  async function handleConfirmImport() {
+    if (!pendingImport) return;
+    try {
+      const res = await importBackup(pendingImport.raw);
+      const state = await loadUserState();
+      setSrsCards(state.srsCards);
+      setCustomMappings(state.customMappings);
+      setHiddenMappings(state.hiddenMappings);
+      setLessonProgress(state.lessonProgress);
+      setPendingImport(null);
+      setBackupOpen(false);
+      showToast(`Đã khôi phục ${res.srsCount} thẻ SRS & ${res.lessonCount} bài học`);
+    } catch (err) {
+      setPendingImport(null);
+      showToast(err instanceof Error ? err.message : 'Không thể khôi phục file sao lưu', { tone: 'error' });
+    }
+  }
+
+  const isDarkRendered = mounted ? (storedScheme ? storedScheme === 'dark' : systemDark) : false;
+
+  const navItems: Array<{
+    id: Tab;
+    label: string;
+    mobileLabel: string;
+    icon: React.ComponentType<{ className?: string }>;
+    badge?: string;
+  }> = [
+    { id: 'curriculum', label: 'Lộ trình', mobileLabel: 'Lộ trình', icon: Compass },
+    { id: 'hsk', label: 'Học phần HSK', mobileLabel: 'HSK 1–6', icon: Layers },
+    { id: 'lookup', label: 'Tra cứu', mobileLabel: 'Tra cứu', icon: Search },
+    { id: 'library', label: 'Thư viện', mobileLabel: 'Thư viện', icon: BookMarked },
+    {
+      id: 'srs',
+      label: 'Ôn tập SRS',
+      mobileLabel: 'SRS',
+      icon: Repeat,
+      badge: dueCount > 0 ? String(dueCount) : undefined,
+    },
+  ];
 
   return (
-    <div className="min-h-screen pb-16">
-      <header className="sticky top-0 z-20 border-b border-border bg-card/90 backdrop-blur">
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-4 py-3">
-          <div className="flex items-center gap-3">
-            <span className="text-lg font-bold tracking-tight">漢缶 Hankan</span>
-            <nav className="flex items-center gap-1" aria-label="Điều hướng chính">
-              <Button
-                type="button"
-                size="sm"
-                variant={tab === 'curriculum' ? 'default' : 'ghost'}
-                onClick={() => setTab('curriculum')}
-              >
-                Lộ trình
-              </Button>
-              <Button
-                type="button"
-                size="sm"
-                variant={tab === 'lookup' ? 'default' : 'ghost'}
-                onClick={() => setTab('lookup')}
-              >
-                Tra cứu
-              </Button>
-              <Button
-                type="button"
-                size="sm"
-                variant={tab === 'library' ? 'default' : 'ghost'}
-                onClick={() => setTab('library')}
-              >
-                Thư viện
-              </Button>
-              <Button
-                type="button"
-                size="sm"
-                variant={tab === 'srs' ? 'default' : 'ghost'}
-                onClick={() => setTab('srs')}
-              >
-                <span>Ôn tập SRS</span>
-                {dueCount > 0 && (
-                  <Badge className="rounded-full bg-emerald-500 px-1.5 text-white">{dueCount}</Badge>
-                )}
-              </Button>
-            </nav>
-          </div>
+    <div className="min-h-screen lg:grid lg:grid-cols-[240px_minmax(0,1fr)]">
+      {/* Persistent Desktop / Landscape-Tablet Ink-Navy Rail */}
+      <aside className="hidden lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:border-r lg:border-rail-border lg:bg-rail lg:py-6 lg:pr-4 lg:pl-[max(1rem,env(safe-area-inset-left))] lg:pb-[max(1.5rem,env(safe-area-inset-bottom))] lg:text-rail-fg">
+        <div className="border-b border-rail-border px-2 pb-4">
+          <div className="text-xl font-extrabold tracking-tight text-white">漢缶 Hankan</div>
+          <div className="mt-0.5 whitespace-nowrap text-xs text-rail-muted">HSK 1–6 ↔ JLPT N5–N4</div>
+        </div>
 
-          <div className="flex items-center gap-1.5">
-            <Button
+        <nav aria-label="Điều hướng chính" className="mt-5 flex flex-col gap-1">
+          {navItems.map((item) => {
+            const Icon = item.icon;
+            const active = tab === item.id;
+            return (
+              <button
+                key={item.id}
+                type="button"
+                aria-current={active ? 'page' : undefined}
+                onClick={() => setTab(item.id)}
+                className={`flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2.5 text-left text-[13px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 ${
+                  active
+                    ? 'bg-rail-elevated text-white'
+                    : 'text-rail-muted hover:bg-rail-elevated/60 hover:text-white'
+                }`}
+              >
+                <span className="flex items-center gap-2.5">
+                  <Icon className="size-4 shrink-0" />
+                  <span>{item.label}</span>
+                </span>
+                {item.badge && (
+                  <span className="rounded-full bg-zh px-2 py-0.5 text-[11px] font-bold tabular-nums text-white">
+                    {item.badge}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </nav>
+
+        {/* Utility actions */}
+        <div className="mt-auto flex items-center gap-1.5 border-t border-rail-border pt-4">
+          <button
+            type="button"
+            onClick={() => {
+              setPendingImport(null);
+              setBackupOpen(true);
+            }}
+            className="flex h-9 flex-1 items-center justify-center gap-1.5 rounded-md border border-rail-border px-2.5 text-xs font-medium text-rail-muted transition-colors hover:bg-rail-elevated hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
+          >
+            <Archive className="size-3.5" />
+            Sao lưu
+          </button>
+          <button
+            type="button"
+            onClick={handleToggleTheme}
+            aria-label={isDarkRendered ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối'}
+            className="flex size-9 items-center justify-center rounded-md border border-rail-border text-rail-muted transition-colors hover:bg-rail-elevated hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
+          >
+            {isDarkRendered ? <Sun className="size-4" /> : <Moon className="size-4" />}
+          </button>
+        </div>
+      </aside>
+
+      {/* Mobile & Portrait-Tablet Sticky Ink-Navy Header */}
+      <header className="sticky top-0 z-20 border-b border-rail-border bg-rail pt-[env(safe-area-inset-top)] text-rail-fg lg:hidden">
+        <div className="flex items-center justify-between gap-3 px-4 py-2.5 pl-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))] md:py-3">
+          <span className="shrink-0 text-base font-extrabold tracking-tight text-white">漢缶 Hankan</span>
+
+          {/* Inline single-bar nav on portrait tablets (768px–1023px) */}
+          <nav aria-label="Điều hướng máy tính bảng" className="hidden items-center gap-1 md:flex">
+            {navItems.map((item) => {
+              const Icon = item.icon;
+              const active = tab === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  aria-current={active ? 'page' : undefined}
+                  onClick={() => setTab(item.id)}
+                  className={`flex min-h-10 shrink-0 items-center gap-1.5 rounded-md px-3 text-xs font-semibold whitespace-nowrap transition-colors ${
+                    active ? 'bg-rail-elevated text-white' : 'text-rail-muted hover:bg-rail-elevated/60 hover:text-white'
+                  }`}
+                >
+                  <Icon className="size-3.5 shrink-0" />
+                  <span>{item.label}</span>
+                  {item.badge && (
+                    <span className="rounded-full bg-zh px-1.5 py-0.5 text-[10px] font-bold text-white tabular-nums">
+                      {item.badge}
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </nav>
+
+          <div className="flex shrink-0 items-center gap-1.5">
+            <button
               type="button"
-              size="sm"
-              variant="outline"
-              disabled={!dataset}
               onClick={() => {
-                setEditingMapping(null);
-                setPairSeed({});
-                setModalOpen(true);
+                setPendingImport(null);
+                setBackupOpen(true);
               }}
+              aria-label="Sao lưu"
+              className="inline-flex size-9 items-center justify-center rounded-md border border-rail-border text-rail-muted hover:bg-rail-elevated hover:text-white md:size-10"
             >
-              <Plus className="size-3.5" />
-              Ghép cặp
-            </Button>
-            <Button type="button" size="sm" variant="outline" onClick={() => setBackupOpen(true)}>
-              Sao lưu
-            </Button>
-            <Button
+              <Archive className="size-4" />
+            </button>
+            <button
               type="button"
-              size="icon"
-              variant="outline"
               onClick={handleToggleTheme}
               aria-label={isDarkRendered ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối'}
+              className="inline-flex size-9 items-center justify-center rounded-md border border-rail-border text-rail-muted hover:bg-rail-elevated hover:text-white md:size-10"
             >
               {isDarkRendered ? <Sun className="size-4" /> : <Moon className="size-4" />}
-            </Button>
+            </button>
           </div>
+        </div>
+
+        {/* Stacked compact nav strip on phones (< 768px) */}
+        <div className="border-t border-rail-border md:hidden">
+          <nav aria-label="Điều hướng chính di động" className="hsk-tablist gap-1 px-3 py-1.5">
+            {navItems.map((item) => {
+              const active = tab === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  aria-current={active ? 'page' : undefined}
+                  onClick={() => setTab(item.id)}
+                  className={`flex min-h-9 shrink-0 items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold whitespace-nowrap transition-colors ${
+                    active ? 'bg-rail-elevated text-white' : 'text-rail-muted hover:text-white'
+                  }`}
+                >
+                  <span>{item.mobileLabel}</span>
+                  {item.badge && (
+                    <span className="rounded-full bg-zh px-1.5 text-[10px] font-bold text-white tabular-nums">
+                      {item.badge}
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </nav>
         </div>
       </header>
 
-      <main className="mx-auto max-w-5xl px-4 pt-6">
-        {loadError && (
-          <div className="rounded-2xl border border-rose-300 bg-rose-50 p-4 text-sm text-rose-800 dark:border-rose-900 dark:bg-rose-950/50 dark:text-rose-200">
-            Lỗi tải dữ liệu: {loadError}
-          </div>
-        )}
+      {/* Main Uncoated Paper Workspace */}
+      <main className="min-w-0 py-6 pr-[max(1rem,env(safe-area-inset-right))] pb-[max(5rem,env(safe-area-inset-bottom))] pl-[max(1rem,env(safe-area-inset-left))] sm:px-6 lg:px-10">
+        <div className="mx-auto max-w-6xl">
+          {loadError && (
+            <div role="alert" className="rounded-xl border border-zh-border bg-zh-soft p-4 text-sm text-zh">
+              Lỗi tải dữ liệu: {loadError}
+            </div>
+          )}
 
-        {!dataset && !loadError && (
-          <div className="py-20 text-center text-sm text-muted-foreground">
-            Đang nạp dữ liệu Coursera HSK 1–6 &amp; YouTube JLPT N5–N4...
-          </div>
-        )}
+          {!dataset && !loadError && (
+            <div role="status" aria-live="polite" className="py-20 text-center text-sm text-muted-foreground">
+              Đang nạp dữ liệu HSK 1–6 &amp; JLPT N5–N4...
+            </div>
+          )}
 
-        {dataset && index && tab === 'curriculum' && (
-          curriculum ? (
-            <CurriculumView
-              curriculum={curriculum}
+          {dataset && index && tab === 'curriculum' && (
+            curriculum ? (
+              <CurriculumView
+                curriculum={curriculum}
+                index={index}
+                mappingMap={mappingMap}
+                grammarMappingMap={grammarMappingMap}
+                srsCards={srsCards}
+                dueCount={dueCount}
+                lessonProgress={lessonProgress}
+                activeLessonId={curriculumLessonId}
+                onActiveLessonChange={setCurriculumLessonId}
+                onToggleSrs={(m) => void handleToggleSrs(m)}
+                onCompleteLesson={handleCompleteLesson}
+                onGoSrs={() => setTab('srs')}
+              />
+            ) : (
+              <div className="rounded-xl border border-dashed border-border bg-card p-10 text-center text-sm text-muted-foreground">
+                <p>Không tải được dữ liệu Lộ trình (`public/data/curriculum.json`). Hãy chạy <code>pnpm data:build</code>.</p>
+                <Button type="button" variant="outline" size="sm" className="mt-3" onClick={() => setTab('lookup')}>
+                  Chuyển sang Tra cứu
+                </Button>
+              </div>
+            )
+          )}
+
+          {dataset && index && tab === 'hsk' && (
+            curriculum ? (
+              <HskCourseView
+                curriculum={curriculum}
+                index={index}
+                lessonProgress={lessonProgress}
+                srsIds={srsIds}
+                activeLessonId={hskLessonId}
+                onActiveLessonChange={setHskLessonId}
+                onToggleSrs={(m) => void handleToggleSrs(m)}
+              />
+            ) : (
+              <div className="rounded-xl border border-dashed border-border bg-card p-10 text-center text-sm text-muted-foreground">
+                <p>Không tải được dữ liệu Học phần HSK (`public/data/curriculum.json`). Hãy chạy <code>pnpm data:build</code>.</p>
+                <Button type="button" variant="outline" size="sm" className="mt-3" onClick={() => setTab('lookup')}>
+                  Chuyển sang Tra cứu
+                </Button>
+              </div>
+            )
+          )}
+
+          {dataset && index && tab === 'lookup' && (
+            <LookupView
+              index={index}
+              hskList={dataset.hsk}
+              jlptList={dataset.jlpt}
+              mappings={effectiveMappings}
+              srsIds={srsIds}
+              customCount={customMappings.length}
+              externalQuery={lookupJumpQuery}
+              onToggleSrs={(m) => void handleToggleSrs(m)}
+              onBulkAddSrs={(list) => void handleBulkAddSrs(list)}
+            />
+          )}
+
+          {tab === 'library' && (
+            <LibraryView
+              onLookupWord={(w) => {
+                setLookupJumpQuery(w);
+                setTab('lookup');
+              }}
+            />
+          )}
+
+          {dataset && index && tab === 'srs' && (
+            <SrsView
               index={index}
               mappingMap={mappingMap}
-              grammarMappingMap={grammarMappingMap}
               srsCards={srsCards}
-              dueCount={dueCount}
-              lessonProgress={lessonProgress}
-              onCompleteLesson={handleCompleteLesson}
-              onGoSrs={() => setTab('srs')}
+              customCount={customMappings.length}
+              onGrade={handleGrade}
+              onRemoveCard={handleRemoveSrs}
+              onGoLookup={() => setTab('lookup')}
+              onGoCurriculum={() => setTab('curriculum')}
             />
-          ) : (
-            <div className="rounded-2xl border border-dashed border-border p-10 text-center text-sm text-muted-foreground">
-              <p>Không tải được dữ liệu Lộ trình (`public/data/curriculum.json`). Hãy chạy <code>pnpm data:build</code>.</p>
-              <Button type="button" variant="outline" size="sm" className="mt-3" onClick={() => setTab('lookup')}>
-                Chuyển sang Tra cứu
-              </Button>
-            </div>
-          )
-        )}
-
-        {dataset && index && tab === 'lookup' && (
-          <LookupView
-            index={index}
-            hskList={dataset.hsk}
-            jlptList={dataset.jlpt}
-            mappings={effectiveMappings}
-            srsIds={srsIds}
-            externalQuery={lookupJumpQuery}
-            onToggleSrs={(m) => void handleToggleSrs(m)}
-            onBulkAddSrs={(list) => void handleBulkAddSrs(list)}
-            onEditMapping={(m) => {
-              setEditingMapping(m);
-              setPairSeed({});
-              setModalOpen(true);
-            }}
-            onPairWord={(seed) => {
-              setEditingMapping(null);
-              setPairSeed(seed);
-              setModalOpen(true);
-            }}
-          />
-        )}
-
-        {tab === 'library' && (
-          <LibraryView
-            onLookupWord={(w) => {
-              setLookupJumpQuery(w);
-              setTab('lookup');
-            }}
-          />
-        )}
-
-        {dataset && index && tab === 'srs' && (
-          <SrsView
-            index={index}
-            mappingMap={mappingMap}
-            srsCards={srsCards}
-            onGrade={handleGrade}
-            onRemoveCard={handleRemoveSrs}
-            onGoLookup={() => setTab('lookup')}
-          />
-        )}
+          )}
+        </div>
       </main>
 
-      {dataset && index && (
-        <MappingModal
-          open={modalOpen}
-          onClose={() => setModalOpen(false)}
-          index={index}
-          hskList={dataset.hsk}
-          jlptList={dataset.jlpt}
-          initialHskId={pairSeed.hskId}
-          initialJlptId={pairSeed.jlptId}
-          editingMapping={editingMapping}
-          onSave={handleSaveMapping}
-          onDelete={handleDeleteMapping}
-        />
-      )}
-
-      <Dialog open={backupOpen} onOpenChange={setBackupOpen}>
+      <Dialog
+        open={backupOpen}
+        onOpenChange={(open) => {
+          setBackupOpen(open);
+          if (!open) setPendingImport(null);
+        }}
+      >
         <DialogContent className="w-[min(92vw,26rem)]">
           <DialogHeader>
-            <DialogTitle>Sao lưu &amp; Khôi phục (Local-first)</DialogTitle>
+            <DialogTitle>Sao lưu &amp; Khôi phục</DialogTitle>
             <DialogDescription>
-              Toàn bộ tiến độ Lộ trình ({lessonProgress.length} bài), SRS ({srsCards.length} thẻ) và mapping tùy chỉnh ({customMappings.length} cặp) được lưu cục bộ trong IndexedDB trình duyệt.
+              Tiến độ ({lessonProgress.length} bài) và kho SRS ({srsCards.length} thẻ)
+              {customMappings.length > 0 ? ` cùng ${customMappings.length} cặp tùy chỉnh` : ''} được lưu trên trình duyệt này.
             </DialogDescription>
           </DialogHeader>
-          <div className="flex flex-col gap-2.5">
-            <Button type="button" className="w-full" onClick={() => void handleExportJson()}>
-              <Download className="size-4" />
-              Xuất file Backup JSON
-            </Button>
-            <Button
-              type="button"
-              variant="outline"
-              className="w-full"
-              onClick={() => fileInputRef.current?.click()}
-            >
-              <Upload className="size-4" />
-              Nhập file Backup JSON (ghi đè hiện tại)
-            </Button>
-            <input
-              ref={fileInputRef}
-              type="file"
-              accept="application/json,.json"
-              onChange={(e) => void handleImportFile(e)}
-              className="hidden"
-            />
-          </div>
+
+          {pendingImport ? (
+            <div className="space-y-4">
+              <div className="rounded-lg border border-warn-border bg-warn-soft p-3 text-xs leading-relaxed text-warn">
+                <strong>Xác nhận ghi đè dữ liệu hiện tại?</strong>
+                <div className="mt-1 tabular-nums">
+                  Hiện tại: {srsCards.length} thẻ SRS · {lessonProgress.length} bài học
+                  <br />
+                  File nhập: {pendingImport.srsCount} thẻ SRS · {pendingImport.lessonCount} bài học
+                  {pendingImport.customCount > 0 ? ` · ${pendingImport.customCount} cặp tùy chỉnh` : ''}
+                </div>
+              </div>
+              <div className="flex items-center justify-end gap-2">
+                <Button type="button" variant="outline" size="sm" onClick={() => setPendingImport(null)}>
+                  Hủy
+                </Button>
+                <Button type="button" variant="destructive" size="sm" onClick={() => void handleConfirmImport()}>
+                  Ghi đè &amp; Khôi phục
+                </Button>
+              </div>
+            </div>
+          ) : (
+            <div className="flex flex-col gap-2.5">
+              <Button type="button" className="w-full" onClick={() => void handleExportJson()}>
+                <Download className="size-4" />
+                Xuất file sao lưu JSON
+              </Button>
+              <Button
+                type="button"
+                variant="outline"
+                className="w-full"
+                onClick={() => fileInputRef.current?.click()}
+              >
+                <Upload className="size-4" />
+                Nhập file sao lưu JSON...
+              </Button>
+              <input
+                ref={fileInputRef}
+                type="file"
+                accept="application/json,.json"
+                onChange={(e) => void handleImportFile(e)}
+                className="hidden"
+              />
+            </div>
+          )}
         </DialogContent>
       </Dialog>
 
       {toast && (
         <div
-          role="status"
-          aria-live="polite"
-          className="fixed bottom-5 right-5 z-50 rounded-xl bg-primary px-4 py-2.5 text-xs font-medium text-primary-foreground shadow-lg"
+          role={toast.tone === 'error' ? 'alert' : 'status'}
+          aria-live={toast.tone === 'error' ? 'assertive' : 'polite'}
+          className={`fixed right-5 bottom-[max(1.25rem,env(safe-area-inset-bottom))] z-50 flex max-w-[min(90vw,28rem)] items-center gap-3 rounded-lg border px-4 py-2.5 text-xs font-semibold ${
+            toast.tone === 'error'
+              ? 'border-zh-border bg-zh-soft text-zh'
+              : 'border-rail-border bg-rail text-white'
+          }`}
         >
-          {toast}
+          <span className="min-w-0 flex-1">{toast.msg}</span>
+          {toast.undo && (
+            <button
+              type="button"
+              onClick={() => {
+                const fn = toast.undo;
+                dismissToast();
+                if (fn) void fn();
+              }}
+              className="shrink-0 underline underline-offset-2 hover:opacity-80"
+            >
+              Hoàn tác
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={dismissToast}
+            aria-label="Đóng thông báo"
+            className="shrink-0 opacity-75 hover:opacity-100"
+          >
+            <X className="size-3.5" />
+          </button>
         </div>
       )}
     </div>

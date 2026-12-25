@@ -47,13 +47,11 @@ async function main() {
   const sampleOutPath =
     outArgIdx >= 0 && process.argv[outArgIdx + 1] ? process.argv[outArgIdx + 1] : DEFAULT_SAMPLE_OUT;
 
-  const [hankan, curriculum, jlptGrammar, hskGrammar, strokeOrder, strokeStat] = await Promise.all([
+  const [hankan, curriculum, jlptGrammar, hskGrammar] = await Promise.all([
     readJson<any>(join(OUT_DIR, 'hankan.json')),
     readJson<any>(join(OUT_DIR, 'curriculum.json')),
     readJson<any[]>(join(OUT_DIR, 'grammar.json')),
     readJson<any[]>(join(OUT_DIR, 'hsk-grammar.json')),
-    readJson<any>(join(OUT_DIR, 'stroke-order.json')),
-    stat(join(OUT_DIR, 'stroke-order.json')),
   ]);
 
   // Verify preserved LibraryView static assets remain untouched
@@ -62,15 +60,10 @@ async function main() {
     assert.ok(st.size > 0, `Preserved asset missing or empty: ${preserved}`);
   }
 
-  // 1. Validate top-level dataset versions & sizes
+  // 1. Validate top-level dataset versions
   assert.equal(hankan.version, 3, 'hankan.json must be version 3');
   assert.equal(curriculum.version, 2, 'curriculum.json must be version 2');
   assert.equal(curriculum.stages.length, 6, 'curriculum.json must have 6 HSK stages');
-  assert.equal(strokeOrder.version, 1, 'stroke-order.json must be version 1');
-  assert.ok(
-    strokeStat.size <= 10 * 1024 * 1024,
-    `stroke-order.json exceeds 10 MB (${strokeStat.size} bytes)`,
-  );
 
   // 2. Validate Coursera slugs & YouTube N5-N4 scope
   const hskMap = new Map<string, any>(hankan.hsk.map((h: any) => [h.id, h]));
@@ -214,27 +207,7 @@ async function main() {
   assert.equal(curriculum.totalGrammarItems, currGrammarCount);
   assert.equal(curriculum.totalMappedGrammar, currMappedG);
 
-  // 5. Stroke-order 100% Hanzi coverage / explicit missingChars check
-  const vocabHanzi = new Set<string>();
-  for (const h of hankan.hsk) {
-    for (const ch of h.w) if (CJK_RE.test(ch)) vocabHanzi.add(ch);
-    if (h.trad) for (const ch of h.trad) if (CJK_RE.test(ch)) vocabHanzi.add(ch);
-  }
-  const missingSet = new Set<string>(strokeOrder.missingChars.map((m: any) => m.char));
-  assert.equal(strokeOrder.totalVocabHanzi, vocabHanzi.size);
-  assert.equal(strokeOrder.coveredCount, Object.keys(strokeOrder.chars).length);
-  assert.equal(strokeOrder.coveredCount + strokeOrder.missingChars.length, vocabHanzi.size);
-  for (const ch of vocabHanzi) {
-    const entry = strokeOrder.chars[ch];
-    if (entry) {
-      const vb = entry.vb ?? strokeOrder.defaultVb;
-      assert.ok(vb && Array.isArray(entry.s) && entry.s.length > 0, `Invalid stroke entry for ${ch}`);
-    } else {
-      assert.ok(missingSet.has(ch), `Uncovered Hanzi ${ch} missing from missingChars`);
-    }
-  }
-
-  // 6. Deterministic random sample (35 mapped grammar items, 60 mapped vocab items)
+  // 5. Deterministic random sample (35 mapped grammar items, 60 mapped vocab items)
   assert.ok(hankan.grammarMappings.length >= 35, 'Need >= 35 mapped grammar items for audit sample');
   assert.ok(hankan.mappings.length >= 60, 'Need >= 60 mapped vocab items for audit sample');
 
@@ -318,9 +291,6 @@ async function main() {
 
   console.log('=== MAPPING REFERENTIAL & AUDIT VERIFICATION PASSED ===');
   console.log('Hankan stats:', hankan.stats);
-  console.log(
-    `Stroke order: ${strokeOrder.coveredCount}/${strokeOrder.totalVocabHanzi} Hanzi covered (${strokeOrder.missingChars.length} missing), ${(strokeStat.size / 1024 / 1024).toFixed(2)} MB`,
-  );
   console.log(`Sample saved (${grammarSample.length} grammar, ${vocabSample.length} vocab): ${sampleOutPath}`);
 }
 

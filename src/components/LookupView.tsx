@@ -1,14 +1,21 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { Check, ExternalLink, Pencil, PenTool, Plus, Volume2 } from 'lucide-react';
+import {
+  AlertTriangle,
+  Check,
+  ExternalLink,
+  Plus,
+  Search,
+  Volume2,
+  X,
+} from 'lucide-react';
 import type {
   HskLevel,
   HskWord,
   JlptLevel,
   JlptWord,
   MappingKind,
-  StrokeOrderDataset,
   VocabMapping,
 } from '@/types/vocab';
 import {
@@ -20,10 +27,9 @@ import {
   SELECT_CLS,
   type SearchIndex,
 } from '@/lib/search';
-import { loadStrokeOrderData } from '@/lib/stroke-order';
 import { unmappedSrsId } from '@/lib/srs';
 import { speakText } from '@/lib/text';
-import { StrokeOrderViewer } from '@/components/StrokeOrderViewer';
+import { HanziStrokeLink } from '@/components/HanziStrokeLink';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
@@ -39,11 +45,10 @@ export interface LookupViewProps {
   jlptList: JlptWord[];
   mappings: VocabMapping[];
   srsIds: Set<string>;
+  customCount: number;
   externalQuery?: string;
   onToggleSrs: (mapping: Pick<VocabMapping, 'id' | 'hskId' | 'jlptId'>) => void;
   onBulkAddSrs: (mappings: Array<Pick<VocabMapping, 'id' | 'hskId' | 'jlptId'>>) => void;
-  onEditMapping: (mapping: VocabMapping) => void;
-  onPairWord: (opts: { hskId?: string; jlptId?: string }) => void;
 }
 
 export function LookupView({
@@ -52,19 +57,16 @@ export function LookupView({
   jlptList,
   mappings,
   srsIds,
+  customCount,
   externalQuery,
   onToggleSrs,
   onBulkAddSrs,
-  onEditMapping,
-  onPairWord,
 }: LookupViewProps) {
   const [query, setQuery] = useState(externalQuery ?? '');
   const [hskFilter, setHskFilter] = useState<HskLevel | 'all'>('all');
   const [jlptFilter, setJlptFilter] = useState<JlptLevel | 'all'>('all');
   const [kindFilter, setKindFilter] = useState<KindFilter>('all');
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
-  const [openStrokeId, setOpenStrokeId] = useState<string | null>(null);
-  const [strokeData, setStrokeData] = useState<StrokeOrderDataset | null>(null);
 
   useEffect(() => {
     if (externalQuery !== undefined) {
@@ -75,19 +77,6 @@ export function LookupView({
       setVisibleCount(PAGE_SIZE);
     }
   }, [externalQuery]);
-
-  useEffect(() => {
-    if (!openStrokeId || strokeData) return;
-    let active = true;
-    loadStrokeOrderData()
-      .then((sd) => {
-        if (active) setStrokeData(sd);
-      })
-      .catch(() => {});
-    return () => {
-      active = false;
-    };
-  }, [openStrokeId, strokeData]);
 
   const tokens = useMemo(() => normalizeQueryTokens(query), [query]);
 
@@ -148,6 +137,7 @@ export function LookupView({
 
   const resetPaging = () => setVisibleCount(PAGE_SIZE);
 
+  const hasFilters = Boolean(query || hskFilter !== 'all' || jlptFilter !== 'all' || kindFilter !== 'all');
   const totalShown =
     kindFilter === 'unmapped_hsk'
       ? filteredUnmappedHsk.length
@@ -157,18 +147,29 @@ export function LookupView({
 
   return (
     <section className="flex flex-col gap-4">
-      <Card className="flex flex-col gap-3 p-4">
-        <Input
-          type="search"
-          value={query}
-          onChange={(e) => {
-            setQuery(e.target.value);
-            resetPaging();
-          }}
-          placeholder="Tra Hán tự (学习/學習), Pinyin (xuexi), Kana/Romaji (benkyou), nghĩa Việt, Hán Việt..."
-          aria-label="Tìm kiếm từ vựng song song"
-          className="h-10"
-        />
+      {/* Header & unified dictionary search sheet */}
+      <header className="flex flex-col gap-1">
+        <h1 className="text-xl font-bold tracking-tight sm:text-2xl">Tra cứu từ điển song ngữ</h1>
+      </header>
+
+      <div className="flex flex-col gap-2.5">
+        <div className="relative">
+          <Search
+            className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground"
+            aria-hidden="true"
+          />
+          <Input
+            type="search"
+            value={query}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              resetPaging();
+            }}
+            placeholder="Tra Hán tự (热/熱, 学习), Pinyin (re, xuexi), Kana/Romaji (netsu, gakkou), nghĩa Việt..."
+            aria-label="Tìm kiếm từ vựng song song"
+            className="h-11 pl-9 text-sm"
+          />
+        </div>
 
         <div className="flex flex-wrap items-center gap-2">
           <select
@@ -216,14 +217,14 @@ export function LookupView({
           >
             <option value="all">Tất cả loại cặp</option>
             <option value="cognate">Đồng gốc (Cognate)</option>
-            <option value="false_friend">⚠ False Friend</option>
+            <option value="false_friend">Bẫy chữ (False Friend)</option>
             <option value="semantic">Cùng nghĩa (Semantic)</option>
-            <option value="custom">Tùy chỉnh</option>
-            <option value="unmapped_hsk">Chưa map — HSK (chỉ Coursera)</option>
+            {customCount > 0 && <option value="custom">Tùy chỉnh</option>}
+            <option value="unmapped_hsk">Chưa map — HSK</option>
             <option value="unmapped_jlpt">Chưa map — JLPT N5–N4</option>
           </select>
 
-          {(query || hskFilter !== 'all' || jlptFilter !== 'all' || kindFilter !== 'all') && (
+          {hasFilters && (
             <Button
               type="button"
               size="sm"
@@ -236,16 +237,20 @@ export function LookupView({
                 resetPaging();
               }}
             >
+              <X className="size-3.5" />
               Xóa lọc
             </Button>
           )}
 
           <div className="ml-auto flex flex-wrap items-center gap-2">
-            <span className="text-xs text-muted-foreground">{totalShown.toLocaleString('vi-VN')} kết quả</span>
+            <span className="text-xs font-medium text-muted-foreground tabular-nums">
+              {totalShown.toLocaleString('vi-VN')} mục
+            </span>
             {kindFilter !== 'unmapped_hsk' && kindFilter !== 'unmapped_jlpt' && unaddedMappings.length > 0 && (
               <>
                 <Button type="button" size="sm" onClick={() => onBulkAddSrs(unaddedMappings.slice(0, 20))}>
-                  + Thêm {Math.min(20, unaddedMappings.length)} vào SRS
+                  <Plus className="size-3.5" />
+                  Thêm {Math.min(20, unaddedMappings.length)} SRS
                 </Button>
                 {unaddedMappings.length > 20 && (
                   <Button
@@ -261,251 +266,256 @@ export function LookupView({
             )}
           </div>
         </div>
-      </Card>
+      </div>
 
-      {kindFilter !== 'unmapped_hsk' && kindFilter !== 'unmapped_jlpt' && (
-        <div className="flex flex-col gap-2.5">
-          {filteredMappings.slice(0, visibleCount).map((m, idx) => {
-            const h = index.hskMap.get(m.hskId)!;
-            const j = index.jlptMap.get(m.jlptId)!;
-            const inSrs = srsIds.has(m.id);
-            const meta = KIND_META[m.kind];
-            const isFF = m.kind === 'false_friend';
-            const showStroke = openStrokeId === m.id;
+      {/* Mapped bilingual dictionary sheet */}
+      {kindFilter !== 'unmapped_hsk' && kindFilter !== 'unmapped_jlpt' && filteredMappings.length > 0 && (
+        <div className="overflow-hidden rounded-xl border border-border bg-card">
+          <div className="hidden grid-cols-[minmax(0,1fr)_minmax(0,1fr)_168px] border-b border-border bg-muted/60 text-[11px] font-semibold uppercase tracking-wide lg:grid">
+            <div className="px-4 py-2.5 text-zh">Tiếng Trung · HSK</div>
+            <div className="border-l border-border-subtle px-4 py-2.5 text-ja">Tiếng Nhật · JLPT N5–N4</div>
+            <div className="border-l border-border-subtle px-4 py-2.5 text-right text-muted-foreground">
+              Quan hệ &amp; SRS
+            </div>
+          </div>
 
-            return (
-              <article
-                key={m.id}
-                className={`rounded-2xl border bg-card p-4 text-card-foreground shadow-xs transition ${
-                  idx >= 10 ? 'deferred-card' : ''
-                } ${
-                  isFF
-                    ? 'border-amber-300/80 border-l-4 border-l-amber-500 dark:border-amber-800/70 dark:border-l-amber-500'
-                    : 'border-border'
-                }`}
-              >
-                <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex flex-wrap items-center gap-1.5">
-                    <Badge variant="outline" className="text-[11px] font-medium text-muted-foreground">
-                      {h.level} ↔ JLPT {j.level}
-                    </Badge>
-                    <Badge variant="secondary" className={`rounded-full px-2.5 ${meta.badgeClass}`}>
-                      {meta.label}
-                    </Badge>
-                  </div>
+          <div className="divide-y divide-border-subtle">
+            {filteredMappings.slice(0, visibleCount).map((m, idx) => {
+              const h = index.hskMap.get(m.hskId)!;
+              const j = index.jlptMap.get(m.jlptId)!;
+              const inSrs = srsIds.has(m.id);
+              const meta = KIND_META[m.kind];
+              const isFF = m.kind === 'false_friend';
 
-                  <div className="flex items-center gap-1">
-                    <Button
-                      type="button"
-                      size="sm"
-                      variant={showStroke ? 'secondary' : 'ghost'}
-                      aria-expanded={showStroke}
-                      onClick={() => setOpenStrokeId(showStroke ? null : m.id)}
-                    >
-                      <PenTool className="size-3" />
-                      Nét chữ
-                    </Button>
-                    <Button type="button" size="sm" variant="ghost" onClick={() => onEditMapping(m)}>
-                      <Pencil className="size-3" />
-                      Sửa
-                    </Button>
-                    <Button
-                      type="button"
-                      size="sm"
-                      variant={inSrs ? 'secondary' : 'outline'}
-                      className={
-                        inSrs
-                          ? 'bg-emerald-100 text-emerald-800 hover:bg-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300'
-                          : ''
-                      }
-                      onClick={() => onToggleSrs(m)}
-                    >
-                      {inSrs ? (
-                        <>
-                          <Check className="size-3.5" />
-                          Đã có SRS
-                        </>
-                      ) : (
-                        <>
-                          <Plus className="size-3.5" />
-                          SRS
-                        </>
+              return (
+                <article
+                  key={m.id}
+                  className={idx >= 12 ? 'deferred-card' : undefined}
+                >
+                  <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_168px]">
+                    {/* Chinese column */}
+                    <div className="flex min-w-0 flex-col gap-1 px-4 py-3.5">
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="min-w-0">
+                          <div className="flex flex-wrap items-baseline gap-2">
+                            <HanziStrokeLink text={h.w} className="text-[24px] font-bold leading-none tracking-tight text-zh" />
+                            {h.trad && h.trad !== h.w && (
+                              <span className="text-xs text-muted-foreground">({h.trad})</span>
+                            )}
+                            <span className="text-xs font-medium text-foreground/80">{h.p}</span>
+                          </div>
+                          <div className="mt-1 flex flex-wrap items-center gap-1.5">
+                            <Badge variant="zh" className="text-[10px]">
+                              {h.level}
+                            </Badge>
+                          </div>
+                        </div>
+                        <Button
+                          type="button"
+                          size="icon"
+                          variant="ghost"
+                          onClick={() => speakText(h.w, 'zh-CN')}
+                          aria-label={`Phát âm tiếng Trung ${h.w}`}
+                          className="size-7 shrink-0 text-zh hover:bg-zh-soft"
+                        >
+                          <Volume2 className="size-3.5" />
+                        </Button>
+                      </div>
+                      <p className="mt-0.5 text-sm leading-snug text-foreground">{h.m}</p>
+                      {h.sources[0] && (
+                        <p className="truncate text-[11px] text-muted-foreground">
+                          {h.sources[0].courseName} · {h.sources[0].moduleTitle}
+                        </p>
                       )}
-                    </Button>
-                  </div>
-                </div>
-
-                <div className="grid gap-3 sm:grid-cols-2 sm:divide-x sm:divide-border">
-                  <div className="flex flex-col gap-1 pr-1">
-                    <div className="flex items-baseline gap-2">
-                      <span className="text-xl font-semibold tracking-tight">{h.w}</span>
-                      {h.trad && <span className="text-sm text-muted-foreground">({h.trad})</span>}
-                      <span className="text-sm text-muted-foreground">{h.p}</span>
-                      <Button
-                        type="button"
-                        size="icon"
-                        variant="ghost"
-                        onClick={() => speakText(h.w, 'zh-CN')}
-                        aria-label={`Phát âm tiếng Trung ${h.w}`}
-                        className="ml-auto size-7"
-                      >
-                        <Volume2 className="size-3.5" />
-                      </Button>
                     </div>
-                    {h.hv && (
-                      <div className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                        [{h.hv}]
-                      </div>
-                    )}
-                    <p className="text-sm text-foreground/90">{h.m}</p>
-                    {h.sources[0] && (
-                      <p className="truncate text-[11px] text-muted-foreground">
-                        Coursera: {h.sources[0].courseName} · {h.sources[0].moduleTitle}
-                      </p>
-                    )}
-                  </div>
 
-                  <div className="flex flex-col gap-1 sm:pl-4">
-                    <div className="flex items-baseline gap-2">
-                      <span className="text-xl font-semibold tracking-tight">{j.w}</span>
-                      <span className="truncate text-sm text-muted-foreground" title={j.r}>
-                        {j.r.split(' ').slice(0, 3).join(' · ')}
-                      </span>
-                      <Button
-                        type="button"
-                        size="icon"
-                        variant="ghost"
-                        onClick={() => speakText(j.w, 'ja-JP')}
-                        aria-label={`Phát âm tiếng Nhật ${j.w}`}
-                        className="ml-auto size-7"
-                      >
-                        <Volume2 className="size-3.5" />
-                      </Button>
+                    {/* Japanese column */}
+                    <div className="flex min-w-0 flex-col gap-1 border-t border-border-subtle px-4 py-3.5 lg:border-l lg:border-t-0">
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="min-w-0">
+                          <div className="flex flex-wrap items-baseline gap-2">
+                            <span className="text-[24px] font-bold leading-none tracking-tight text-ja">
+                              {j.w}
+                            </span>
+                            <span className="truncate text-xs font-medium text-foreground/80" title={j.r}>
+                              {j.r.split(' ').slice(0, 3).join(' · ')}
+                            </span>
+                          </div>
+                          <div className="mt-1 flex flex-wrap items-center gap-1.5">
+                            <Badge variant="ja" className="text-[10px]">
+                              JLPT {j.level}
+                            </Badge>
+                          </div>
+                        </div>
+                        <Button
+                          type="button"
+                          size="icon"
+                          variant="ghost"
+                          onClick={() => speakText(j.w, 'ja-JP')}
+                          aria-label={`Phát âm tiếng Nhật ${j.w}`}
+                          className="size-7 shrink-0 text-ja hover:bg-ja-soft"
+                        >
+                          <Volume2 className="size-3.5" />
+                        </Button>
+                      </div>
+                      <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-foreground">{j.m}</p>
+                      {j.sources[0] && (
+                        <a
+                          href={j.sources[0].videoUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex max-w-full min-w-0 items-center gap-1 text-[11px] text-ja hover:underline"
+                        >
+                          <ExternalLink className="size-3 shrink-0" />
+                          <span className="min-w-0 truncate">{j.sources[0].videoTitle}</span>
+                        </a>
+                      )}
                     </div>
-                    {j.hv && (
-                      <div className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                        [{j.hv}]
-                      </div>
-                    )}
-                    <p className="line-clamp-2 text-sm text-foreground/90">{j.m}</p>
-                    {m.note && (
-                      <p className="text-xs font-medium text-amber-700 dark:text-amber-300">{m.note}</p>
-                    )}
-                    {j.sources[0] && (
-                      <a
-                        href={j.sources[0].videoUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 truncate text-[11px] text-primary hover:underline"
-                      >
-                        <ExternalLink className="size-3 shrink-0" />
-                        <span className="truncate">{j.sources[0].videoTitle}</span>
-                      </a>
-                    )}
-                  </div>
-                </div>
 
-                {showStroke && (
-                  <div className="mt-3">
-                    <StrokeOrderViewer word={h.w} strokeData={strokeData} compact />
+                    {/* Relation & actions */}
+                    <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border-subtle px-4 py-3 lg:flex-col lg:items-end lg:justify-between lg:border-l lg:border-t-0">
+                      <Badge variant="outline" className={meta.badgeClass}>
+                        {isFF && <AlertTriangle className="size-3" />}
+                        {meta.label}
+                      </Badge>
+
+                      <div className="flex items-center gap-1 lg:flex-col lg:items-end lg:gap-1.5">
+                        <Button
+                          type="button"
+                          size="sm"
+                          variant={inSrs ? 'secondary' : 'outline'}
+                          className={
+                            inSrs
+                              ? 'border border-ok-border bg-ok-soft text-ok hover:bg-ok-soft/80'
+                              : ''
+                          }
+                          onClick={() => onToggleSrs(m)}
+                        >
+                          {inSrs ? (
+                            <>
+                              <Check className="size-3.5" />
+                              Đã SRS
+                            </>
+                          ) : (
+                            <>
+                              <Plus className="size-3.5" />
+                              SRS
+                            </>
+                          )}
+                        </Button>
+                      </div>
+                    </div>
                   </div>
-                )}
-              </article>
-            );
-          })}
+
+                  {/* Full-border false-friend warning note */}
+                  {(isFF || m.note) && (
+                    <div className="px-4 pb-3">
+                      <div
+                        className={`flex items-start gap-2 rounded-lg border px-3 py-2 text-xs ${
+                          isFF
+                            ? 'border-warn-border bg-warn-soft text-warn'
+                            : 'border-border-subtle bg-muted/40 text-muted-foreground'
+                        }`}
+                      >
+                        {isFF && <AlertTriangle className="mt-0.5 size-3.5 shrink-0" />}
+                        <span className="leading-relaxed">
+                          {m.note ||
+                            'Cẩn thận bẫy chữ: cùng viết chữ Hán giống nhau nhưng nghĩa tiếng Trung và tiếng Nhật khác biệt.'}
+                        </span>
+                      </div>
+                    </div>
+                  )}
+                </article>
+              );
+            })}
+          </div>
         </div>
       )}
 
-      {kindFilter === 'unmapped_hsk' && (
+      {/* Unmapped HSK ledger */}
+      {kindFilter === 'unmapped_hsk' && filteredUnmappedHsk.length > 0 && (
         <div className="grid gap-2.5 sm:grid-cols-2">
           {filteredUnmappedHsk.slice(0, visibleCount).map((h, idx) => {
             const uid = unmappedSrsId(h.id);
             const inSrs = srsIds.has(uid);
-            const showStroke = openStrokeId === h.id;
             return (
               <Card
                 key={h.id}
-                className={`flex flex-col gap-2.5 p-3.5 ${idx >= 10 ? 'deferred-card' : ''}`}
+                className={`flex flex-col gap-2.5 p-4 ${idx >= 12 ? 'deferred-card' : ''}`}
               >
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-baseline gap-2">
-                      <Badge variant="secondary" className="bg-red-50 text-red-700 dark:bg-red-950/60 dark:text-red-300">
+                      <HanziStrokeLink text={h.w} className="text-[22px] font-bold leading-none text-zh" />
+                      {h.trad && h.trad !== h.w && <span className="text-xs text-muted-foreground">({h.trad})</span>}
+                      <span className="text-xs text-foreground/80">{h.p}</span>
+                    </div>
+                    <div className="mt-1 flex flex-wrap items-center gap-1.5">
+                      <Badge variant="zh" className="text-[10px]">
                         {h.level}
                       </Badge>
                       <Badge variant="outline" className="text-[10px]">
                         Chưa map JLPT
                       </Badge>
-                      <span className="text-lg font-semibold">{h.w}</span>
-                      <span className="text-xs text-muted-foreground">{h.p}</span>
-                      {h.hv && <span className="text-[11px] uppercase text-muted-foreground">[{h.hv}]</span>}
                     </div>
-                    <p className="mt-1 text-xs text-foreground/90">{h.m}</p>
+                    <p className="mt-1.5 text-sm text-foreground">{h.m}</p>
                     {h.sources[0] && (
                       <p className="mt-0.5 truncate text-[11px] text-muted-foreground">
                         {h.sources[0].courseName} · {h.sources[0].lessonTitle}
                       </p>
                     )}
                   </div>
-                  <div className="flex shrink-0 items-center gap-1">
-                    <Button
-                      type="button"
-                      size="icon"
-                      variant="ghost"
-                      className="size-7"
-                      onClick={() => speakText(h.w, 'zh-CN')}
-                      aria-label={`Phát âm ${h.w}`}
-                    >
-                      <Volume2 className="size-3.5" />
-                    </Button>
-                    <Button
-                      type="button"
-                      size="icon"
-                      variant={showStroke ? 'secondary' : 'ghost'}
-                      className="size-7"
-                      aria-expanded={showStroke}
-                      aria-label={`Thứ tự nét ${h.w}`}
-                      onClick={() => setOpenStrokeId(showStroke ? null : h.id)}
-                    >
-                      <PenTool className="size-3.5" />
-                    </Button>
-                    <Button
-                      type="button"
-                      size="sm"
-                      variant={inSrs ? 'secondary' : 'outline'}
-                      onClick={() => onToggleSrs({ id: uid, hskId: h.id, jlptId: '' })}
-                    >
-                      {inSrs ? 'Đã SRS' : '+ SRS'}
-                    </Button>
-                    <Button type="button" size="sm" variant="outline" onClick={() => onPairWord({ hskId: h.id })}>
-                      + Ghép
-                    </Button>
+                  <div className="flex shrink-0 flex-col items-end gap-1.5">
+                    <div className="flex items-center gap-1">
+                      <Button
+                        type="button"
+                        size="icon"
+                        variant="ghost"
+                        className="size-7 text-zh hover:bg-zh-soft"
+                        onClick={() => speakText(h.w, 'zh-CN')}
+                        aria-label={`Phát âm ${h.w}`}
+                      >
+                        <Volume2 className="size-3.5" />
+                      </Button>
+                    </div>
+                    <div className="flex items-center gap-1">
+                      <Button
+                        type="button"
+                        size="sm"
+                        variant={inSrs ? 'secondary' : 'outline'}
+                        className={inSrs ? 'border border-ok-border bg-ok-soft text-ok' : ''}
+                        onClick={() => onToggleSrs({ id: uid, hskId: h.id, jlptId: '' })}
+                      >
+                        {inSrs ? 'Đã SRS' : '+ SRS'}
+                      </Button>
+                    </div>
                   </div>
                 </div>
-                {showStroke && <StrokeOrderViewer word={h.w} strokeData={strokeData} compact />}
               </Card>
             );
           })}
         </div>
       )}
 
-      {kindFilter === 'unmapped_jlpt' && (
+      {/* Unmapped JLPT ledger */}
+      {kindFilter === 'unmapped_jlpt' && filteredUnmappedJlpt.length > 0 && (
         <div className="grid gap-2.5 sm:grid-cols-2">
           {filteredUnmappedJlpt.slice(0, visibleCount).map((j, idx) => (
             <Card
               key={j.id}
-              className={`flex items-start justify-between gap-3 p-3.5 ${idx >= 10 ? 'deferred-card' : ''}`}
+              className={`flex items-start justify-between gap-3 p-4 ${idx >= 12 ? 'deferred-card' : ''}`}
             >
               <div className="min-w-0">
                 <div className="flex flex-wrap items-baseline gap-2">
-                  <Badge variant="secondary" className="bg-indigo-50 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300">
+                  <span className="text-[22px] font-bold leading-none text-ja">{j.w}</span>
+                  <span className="text-xs text-foreground/80">{j.r.split(' ')[0]}</span>
+                </div>
+                <div className="mt-1 flex flex-wrap items-center gap-1.5">
+                  <Badge variant="ja" className="text-[10px]">
                     JLPT {j.level}
                   </Badge>
-                  <span className="text-lg font-semibold">{j.w}</span>
-                  <span className="text-xs text-muted-foreground">{j.r.split(' ')[0]}</span>
-                  {j.hv && <span className="text-[11px] uppercase text-muted-foreground">[{j.hv}]</span>}
                 </div>
-                <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">{j.m}</p>
+                <p className="mt-1.5 line-clamp-2 text-sm text-foreground">{j.m}</p>
                 {j.sources[0] && (
                   <p className="mt-0.5 truncate text-[11px] text-muted-foreground">
                     {j.sources[0].videoTitle}
@@ -517,14 +527,11 @@ export function LookupView({
                   type="button"
                   size="icon"
                   variant="ghost"
-                  className="size-7"
+                  className="size-7 text-ja hover:bg-ja-soft"
                   onClick={() => speakText(j.w, 'ja-JP')}
                   aria-label={`Phát âm ${j.w}`}
                 >
                   <Volume2 className="size-3.5" />
-                </Button>
-                <Button type="button" size="sm" variant="outline" onClick={() => onPairWord({ jlptId: j.id })}>
-                  + Ghép
                 </Button>
               </div>
             </Card>
@@ -533,15 +540,16 @@ export function LookupView({
       )}
 
       {totalShown === 0 && (
-        <div className="rounded-2xl border border-dashed border-border p-10 text-center text-sm text-muted-foreground">
-          Không tìm thấy kết quả nào khớp bộ lọc hiện tại.
+        <div className="rounded-xl border border-dashed border-border bg-card p-10 text-center text-sm text-muted-foreground">
+          Không tìm thấy mục nào khớp bộ lọc hiện tại.
         </div>
       )}
 
       {visibleCount < totalShown && (
-        <div className="flex justify-center pt-2">
+        <div className="flex justify-center pt-1">
           <Button type="button" variant="outline" onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}>
-            Xem thêm ({Math.min(PAGE_SIZE, totalShown - visibleCount)} / còn {totalShown - visibleCount})
+            Xem thêm ({Math.min(PAGE_SIZE, totalShown - visibleCount)} / còn{' '}
+            {(totalShown - visibleCount).toLocaleString('vi-VN')})
           </Button>
         </div>
       )}

@@ -34,6 +34,78 @@ export interface StageStats {
   masteredPct: number;
 }
 
+export interface CurriculumModuleGroup {
+  key: string;
+  courseSlug: string;
+  moduleIndex: number;
+  partLabel?: string;
+  title: string;
+  lessons: CurriculumLesson[];
+  slideCount: number;
+  vocabCount: number;
+  grammarCount: number;
+}
+
+/** Strip redundant leading "Lesson N" / "第N课" prefixes and tidy spacing. */
+export function stripLessonPrefix(title: string): string {
+  return title
+    .replace(/^Lesson\s+\d+\s*/i, '')
+    .replace(/^第[一二三四五六七八九十\d]+课\s*/, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/** Tidy raw Coursera module titles (e.g. "Week1 Hobbies" -> "Week 1 Hobbies"). */
+export function normalizeModuleTitle(title: string, moduleIndex: number): string {
+  return (title || `Module ${moduleIndex}`)
+    .trim()
+    .replace(/\s+/g, ' ')
+    .replace(/^Week(\d+)\s*/i, 'Week $1 ')
+    .replace(/\.+$/, '');
+}
+
+/** Shorten verbose YouTube video titles for compact dictionary citations. */
+export function compactVideoLabel(title: string, minnaLesson?: number): string {
+  if (minnaLesson) return `Minna Bài ${minnaLesson}`;
+  const first = title.split(/[|｜–—]/)[0]?.trim() || title;
+  return first.length > 42 ? `${first.slice(0, 41)}…` : first;
+}
+
+/** Group lessons of an HSK stage into normalized modules (merges duplicate whitespace titles). */
+export function groupStageByModules(stage: CurriculumStage): CurriculumModuleGroup[] {
+  const multiPart = stage.courseSlugs.length > 1;
+  const partIndexBySlug = new Map(stage.courseSlugs.map((slug, idx) => [slug, idx + 1]));
+  const map = new Map<string, CurriculumModuleGroup>();
+
+  for (const lesson of stage.lessons) {
+    const slug = lesson.source.courseSlug;
+    const modIdx = lesson.source.moduleIndex;
+    const key = `${slug}::${modIdx}`;
+    let group = map.get(key);
+    if (!group) {
+      const partNum = partIndexBySlug.get(slug);
+      group = {
+        key,
+        courseSlug: slug,
+        moduleIndex: modIdx,
+        ...(multiPart && partNum ? { partLabel: `Phần ${partNum}` } : {}),
+        title: normalizeModuleTitle(lesson.source.moduleTitle, modIdx),
+        lessons: [],
+        slideCount: 0,
+        vocabCount: 0,
+        grammarCount: 0,
+      };
+      map.set(key, group);
+    }
+    group.lessons.push(lesson);
+    if (lesson.extractedFromSlides) group.slideCount++;
+    group.vocabCount += lesson.vocabItems.length;
+    group.grammarCount += lesson.grammarItems.length;
+  }
+
+  return [...map.values()];
+}
+
 export interface QuizQuestion {
   id: string;
   kind: 'meaning' | 'zh_to_ja' | 'false_friend' | 'hsk_meaning' | 'pinyin_to_hanzi';
@@ -279,9 +351,9 @@ export function generateLessonQuiz(
         return {
           id: `q:${idx}:${m.id}`,
           kind: 'false_friend',
-          promptLabel: '⚠ Bẫy chữ — Chọn nghĩa TIẾNG NHẬT đúng',
+          promptLabel: 'Bẫy chữ — Chọn nghĩa TIẾNG NHẬT đúng',
           promptMain: j.w,
-          promptSub: `${j.r}${j.hv ? ` · HV: ${j.hv}` : ''}`,
+          promptSub: j.r,
           speakText: j.w,
           speakLang: 'ja-JP',
           options: seededShuffle(opts, `${qSeed}:opt`),
@@ -306,7 +378,7 @@ export function generateLessonQuiz(
           kind: 'zh_to_ja',
           promptLabel: 'Bắc cầu Trung → Nhật: Chọn từ JLPT tương ứng',
           promptMain: h.w,
-          promptSub: `${h.p}${h.hv ? ` · HV: ${h.hv}` : ''} · ${shortMeaning(h.m)}`,
+          promptSub: `${h.p} · ${shortMeaning(h.m)}`,
           speakText: h.w,
           speakLang: 'zh-CN',
           options: seededShuffle(opts, `${qSeed}:opt`),
@@ -344,13 +416,13 @@ export function generateLessonQuiz(
     const h = entry.h;
     if (idx % 2 === 1) {
       const opts: Array<{ id: string; label: string; sub?: string }> = [
-        { id: h.id, label: h.w, sub: h.hv ? `[${h.hv}]` : undefined },
+        { id: h.id, label: h.w },
       ];
       const usedHanzi = new Set([h.w]);
       for (const d of seededShuffle(hskDistractorPool, `${qSeed}:d`)) {
         if (opts.length >= 4) break;
         if (usedHanzi.has(d.w)) continue;
-        opts.push({ id: d.id, label: d.w, sub: d.hv ? `[${d.hv}]` : undefined });
+        opts.push({ id: d.id, label: d.w });
         usedHanzi.add(d.w);
       }
       return {
@@ -363,7 +435,7 @@ export function generateLessonQuiz(
         speakLang: 'zh-CN',
         options: seededShuffle(opts, `${qSeed}:opt`),
         correctId: h.id,
-        explanation: `${h.w} (${h.p}${h.hv ? `, HV: ${h.hv}` : ''}) = ${h.m}.`,
+        explanation: `${h.w} (${h.p}) = ${h.m}.`,
       };
     }
 
@@ -384,12 +456,12 @@ export function generateLessonQuiz(
       kind: 'hsk_meaning',
       promptLabel: `${h.level} — Chọn nghĩa tiếng Việt đúng`,
       promptMain: h.w,
-      promptSub: `${h.p}${h.hv ? ` · HV: ${h.hv}` : ''}`,
+      promptSub: h.p,
       speakText: h.w,
       speakLang: 'zh-CN',
       options: seededShuffle(opts, `${qSeed}:opt`),
       correctId: h.id,
-      explanation: `${h.w} (${h.p}${h.hv ? `, HV: ${h.hv}` : ''}) = ${h.m}.`,
+      explanation: `${h.w} (${h.p}) = ${h.m}.`,
     };
   });
 }

@@ -141,27 +141,6 @@ interface RawYouTubeData {
   }>;
 }
 
-interface RawStrokeOrderManifest {
-  generatedAt: string;
-  source: string;
-  reaEvidenceRef: string;
-  totalChars: number;
-  coveredCount: number;
-  missingCount: number;
-  missingChars: Array<{ char: string; codepoint: string; url: string; reason: string }>;
-  charFiles: Record<string, string>;
-}
-
-interface RawStrokeOrderChar {
-  char: string;
-  codepoint: string;
-  status: string;
-  url: string;
-  vb: string;
-  tf: string;
-  s: Array<{ o: string; m: string }>;
-}
-
 interface RawHanziiWord {
   w?: string;
   p?: string;
@@ -335,19 +314,6 @@ interface CurriculumDataset {
   totalMappedGrammar: number;
   totalUnmappedGrammar: number;
   stages: CurriculumStage[];
-}
-
-interface StrokeOrderDataset {
-  version: 1;
-  generatedAt: string;
-  source: 'https://www.strokeorder.com';
-  reaEvidenceRef: 'ev_ba6ee42425813c79cab473cc7be1328e33b4f1a2a77c79dd9e96dc0aee08fd73';
-  defaultVb: string;
-  defaultTf: string;
-  totalVocabHanzi: number;
-  coveredCount: number;
-  missingChars: Array<{ char: string; url: string; reason: string }>;
-  chars: Record<string, { vb?: string; tf?: string; s: Array<{ o: string; m: string }> }>;
 }
 
 const RAW_DIR = resolve('data/raw');
@@ -797,10 +763,6 @@ function extractCjkChars(text: string): string[] {
   return out;
 }
 
-function compactSvgPath(d: string): string {
-  return d.replace(/\s*([MLQCZmlqcz])\s*/g, '$1').replace(/\s+/g, ' ').trim();
-}
-
 interface GrammarCorrespondenceSpec {
   hskTempId: string;
   jlptTempId: string;
@@ -1123,7 +1085,6 @@ async function main() {
   const [
     rawCoursera,
     rawYouTube,
-    rawSoManifest,
     rawHanzii,
     rawKanjiMini,
     rawHanzi,
@@ -1133,7 +1094,6 @@ async function main() {
   ] = await Promise.all([
     readFile(join(RAW_DIR, 'coursera/hsk-extracted.json'), 'utf8').then((s) => JSON.parse(s) as RawCourseraData),
     readFile(join(RAW_DIR, 'youtube/jlpt-extracted.json'), 'utf8').then((s) => JSON.parse(s) as RawYouTubeData),
-    readFile(join(RAW_DIR, 'strokeorder/manifest.json'), 'utf8').then((s) => JSON.parse(s) as RawStrokeOrderManifest),
     readJsonIfExists<RawHanziiWord[]>(join(RAW_DIR, 'hanzii-hsk.json')),
     readFile(join(RAW_DIR, 'kanjimini.json'), 'utf8').then((s) => JSON.parse(s) as Array<{ w: string; h: string }>),
     readFile(join(RAW_DIR, 'hanzi.json'), 'utf8').then(
@@ -1947,80 +1907,7 @@ async function main() {
     stages,
   };
 
-  // 7. Build StrokeOrderDataset (<= 10 MB compact bundle covering all unique Hanzi in hsk vocabulary)
-  const vocabHanziSet = new Set<string>();
-  for (const h of hskList) {
-    for (const ch of h.w) if (CJK_RE.test(ch)) vocabHanziSet.add(ch);
-    if (h.trad) for (const ch of h.trad) if (CJK_RE.test(ch)) vocabHanziSet.add(ch);
-  }
-
-  const soMissingMap = new Map(rawSoManifest.missingChars.map((m) => [m.char, m]));
-  const loadedRawChars: Array<{ ch: string; vb: string; tf: string; s: Array<{ o: string; m: string }> }> = [];
-  const tfCounts = new Map<string, number>();
-  const missingCharsOut: StrokeOrderDataset['missingChars'] = [];
-
-  for (const ch of [...vocabHanziSet].sort()) {
-    const fn = rawSoManifest.charFiles[ch];
-    if (fn) {
-      const rawChar = JSON.parse(await readFile(join(RAW_DIR, 'strokeorder', fn), 'utf8')) as RawStrokeOrderChar;
-      if (rawChar.status === 'ok' && rawChar.s?.length > 0) {
-        const vb = rawChar.vb || '0 0 1024 1024';
-        const tf = rawChar.tf || '';
-        tfCounts.set(tf, (tfCounts.get(tf) ?? 0) + 1);
-        loadedRawChars.push({
-          ch,
-          vb,
-          tf,
-          s: rawChar.s.map((st) => ({
-            o: compactSvgPath(st.o),
-            m: compactSvgPath(st.m),
-          })),
-        });
-        continue;
-      }
-    }
-    const meta = soMissingMap.get(ch);
-    missingCharsOut.push({
-      char: ch,
-      url: meta?.url ?? `https://www.strokeorder.com/chinese/${encodeURIComponent(ch)}`,
-      reason: meta?.reason ?? 'characterJson_absent',
-    });
-  }
-
-  const defaultVb = '0 0 1024 1024';
-  let defaultTf = '';
-  let maxTfCount = 0;
-  for (const [tf, count] of tfCounts) {
-    if (count > maxTfCount) {
-      maxTfCount = count;
-      defaultTf = tf;
-    }
-  }
-
-  // Hoist repeated vb/tf defaults to dataset root to keep stroke-order.json well under 10 MB
-  const charsOut: StrokeOrderDataset['chars'] = {};
-  for (const item of loadedRawChars) {
-    charsOut[item.ch] = {
-      ...(item.vb !== defaultVb ? { vb: item.vb } : {}),
-      ...(item.tf !== defaultTf ? { tf: item.tf } : {}),
-      s: item.s,
-    };
-  }
-
-  const strokeOrderDataset: StrokeOrderDataset = {
-    version: 1,
-    generatedAt,
-    source: 'https://www.strokeorder.com',
-    reaEvidenceRef: 'ev_ba6ee42425813c79cab473cc7be1328e33b4f1a2a77c79dd9e96dc0aee08fd73',
-    defaultVb,
-    defaultTf,
-    totalVocabHanzi: vocabHanziSet.size,
-    coveredCount: Object.keys(charsOut).length,
-    missingChars: missingCharsOut,
-    chars: charsOut,
-  };
-
-  // 8. Integrity assertions before writing
+  // 7. Integrity assertions before writing
   assert.equal(hankanDataset.version, 3);
   assert.equal(curriculumDataset.version, 2);
   assert.equal(curriculumDataset.stages.length, 6);
@@ -2028,11 +1915,6 @@ async function main() {
   assert.equal(mappedHskGrammarCount + unmappedHskGrammarCount, hskGrammarList.length);
   assert.ok(grammarMappings.length >= 30, `Expected >= 30 grammar mappings, got ${grammarMappings.length}`);
   assert.ok(mappings.length >= 50, `Expected >= 50 vocab mappings, got ${mappings.length}`);
-  assert.equal(
-    strokeOrderDataset.coveredCount + strokeOrderDataset.missingChars.length,
-    strokeOrderDataset.totalVocabHanzi,
-    'Every vocab Hanzi must be either covered or explicitly listed in missingChars',
-  );
   const attachedSlideLessons = curriculumDataset.stages
     .flatMap((s) => s.lessons)
     .filter((l) => l.extractedFromSlides);
@@ -2061,20 +1943,12 @@ async function main() {
   const curriculumJson = JSON.stringify(curriculumDataset);
   const grammarJson = JSON.stringify(grammarList);
   const hskGrammarJson = JSON.stringify(hskGrammarList);
-  const strokeOrderJson = JSON.stringify(strokeOrderDataset);
-
-  const strokeOrderBytes = Buffer.byteLength(strokeOrderJson);
-  assert.ok(
-    strokeOrderBytes <= 10 * 1024 * 1024,
-    `stroke-order.json size ${(strokeOrderBytes / 1024 / 1024).toFixed(2)} MB exceeds 10 MB limit`,
-  );
 
   await Promise.all([
     writeFile(join(OUT_DIR, 'hankan.json'), hankanJson),
     writeFile(join(OUT_DIR, 'curriculum.json'), curriculumJson),
     writeFile(join(OUT_DIR, 'grammar.json'), grammarJson),
     writeFile(join(OUT_DIR, 'hsk-grammar.json'), hskGrammarJson),
-    writeFile(join(OUT_DIR, 'stroke-order.json'), strokeOrderJson),
   ]);
 
   console.log('=== HANKAN REBUILD DATASET BUILT ===');
@@ -2085,9 +1959,6 @@ async function main() {
   );
   console.log(`grammar.json: ${grammarList.length} N5-N4 entries — ${(Buffer.byteLength(grammarJson) / 1024).toFixed(0)} KB`);
   console.log(`hsk-grammar.json: ${hskGrammarList.length} HSK 1-6 entries — ${(Buffer.byteLength(hskGrammarJson) / 1024).toFixed(0)} KB`);
-  console.log(
-    `stroke-order.json: ${strokeOrderDataset.coveredCount}/${strokeOrderDataset.totalVocabHanzi} covered (${strokeOrderDataset.missingChars.length} missing) — ${(strokeOrderBytes / 1024 / 1024).toFixed(2)} MB`,
-  );
 }
 
 main().catch((err) => {

@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-25T03:23:00+07:00",
+  "title": "Design System: Hankan",
+  "extensions": {
+    "colorMeta": {
+      "rail-navy": {
+        "role": "primary",
+        "displayName": "Ink Navy",
+        "canonical": "#162236",
+        "tonalRamp": [
+          "#0a0f19",
+          "#101827",
+          "#162236",
+          "#22324d",
+          "#334768",
+          "#506587",
+          "#8ea3c2",
+          "#e7edf5"
+        ]
+      },
+      "cinnabar-zh": {
+        "role": "secondary",
+        "displayName": "Cinnabar Vermilion (HSK)",
+        "canonical": "#ad2c20",
+        "tonalRamp": [
+          "#3d0d08",
+          "#611710",
+          "#8a2218",
+          "#ad2c20",
+          "#cc4c40",
+          "#e37e74",
+          "#eac4be",
+          "#fcf1ef"
+        ]
+      },
+      "indigo-teal-ja": {
+        "role": "tertiary",
+        "displayName": "Indigo Teal (JLPT)",
+        "canonical": "#145670",
+        "tonalRamp": [
+          "#08212b",
+          "#0d3545",
+          "#145670",
+          "#1c7394",
+          "#3b92b3",
+          "#6cc0df",
+          "#b8d6e3",
+          "#edf5f8"
+        ]
+      },
+      "ochre-warn": {
+        "role": "warning",
+        "displayName": "Ochre Amber (False Friend)",
+        "canonical": "#8f4604",
+        "tonalRamp": [
+          "#301601",
+          "#522802",
+          "#703703",
+          "#8f4604",
+          "#b86314",
+          "#dc943c",
+          "#e6c27a",
+          "#fef5e3"
+        ]
+      },
+      "pine-ok": {
+        "role": "success",
+        "displayName": "Pine Green (Cognate / Done)",
+        "canonical": "#135e42",
+        "tonalRamp": [
+          "#072419",
+          "#0c3d2a",
+          "#135e42",
+          "#1b8059",
+          "#35a377",
+          "#61cb9d",
+          "#b1dbc8",
+          "#ebf6f1"
+        ]
+      },
+      "paper-bg": {
+        "role": "neutral",
+        "displayName": "Uncoated Cool Paper",
+        "canonical": "#f4f6f9",
+        "tonalRamp": [
+          "#0e1420",
+          "#151e2e",
+          "#27344b",
+          "#506078",
+          "#96a8c3",
+          "#c6d0de",
+          "#e4eaf2",
+          "#f4f6f9"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "page-title": {
+        "displayName": "Page Title",
+        "purpose": "Top-level view headings (H1)."
+      },
+      "section-heading": {
+        "displayName": "Section Heading",
+        "purpose": "Stage titles and major subsection headings."
+      },
+      "headword-cjk": {
+        "displayName": "Dictionary Headword",
+        "purpose": "Baseline-locked Chinese Hanzi and Japanese Kanji in two-column sheets."
+      },
+      "headword-flashcard": {
+        "displayName": "Flashcard Prompt",
+        "purpose": "Large single-word recall target on SRS front face."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Vietnamese meanings, descriptions, and lesson notes."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase column headers and compact semantic badges."
+      }
+    },
+    "shadows": [
+      {
+        "name": "dialog-float",
+        "value": "0 10px 15px -3px rgba(0, 0, 0, 0.1)",
+        "purpose": "Modal dialogs only; cards and dictionary sheets stay flat with 1px borders."
+      }
+    ],
+    "motion": [
+      {
+        "name": "accordion-details",
+        "value": "0.22s ease-out",
+        "purpose": "Native <details class=\"hsk-module\"> expand/collapse with interpolate-size."
+      },
+      {
+        "name": "chevron-rotate",
+        "value": "0.18s ease-out",
+        "purpose": "Module summary disclosure chevron rotation."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-contrast ink-navy primary action button.",
+      "html": "<button class=\"ds-btn-primary\">Học tiếp: HSK 1 · Bài 1</button>",
+      "css": ".ds-btn-primary { background: var(--primary, #162236); color: var(--primary-foreground, #f8fafc); border: none; border-radius: 8px; padding: 8px 14px; font-weight: 600; font-size: 14px; cursor: pointer; } .ds-btn-primary:hover { opacity: 0.92; } .ds-btn-primary:focus-visible { outline: 2px solid var(--ring, #165a75); outline-offset: 2px; }"
+    },
+    {
+      "name": "Chinese Track Badge",
+      "kind": "chip",
+      "refersTo": "badge-zh",
+      "description": "Identifies HSK levels and Chinese-side markers.",
+      "html": "<span class=\"ds-badge-zh\">HSK 1</span>",
+      "css": ".ds-badge-zh { display: inline-flex; align-items: center; border-radius: 6px; border: 1px solid var(--zh-border, #eac4be); background: var(--zh-soft, #fcf1ef); color: var(--zh, #ad2c20); padding: 2px 8px; font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Japanese Track Badge",
+      "kind": "chip",
+      "refersTo": "badge-ja",
+      "description": "Identifies JLPT levels and Japanese-side markers.",
+      "html": "<span class=\"ds-badge-ja\">JLPT N5</span>",
+      "css": ".ds-badge-ja { display: inline-flex; align-items: center; border-radius: 6px; border: 1px solid var(--ja-border, #b8d6e3); background: var(--ja-soft, #edf5f8); color: var(--ja, #145670); padding: 2px 8px; font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "False Friend Alert",
+      "kind": "custom",
+      "refersTo": "badge-warn",
+      "description": "Full-border warning banner highlighting divergent Chinese vs Japanese meanings.",
+      "html": "<div class=\"ds-warn-box\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/></svg><span>TQ (rè): Nóng ≠ Nhật (ねつ): sốt</span></div>",
+      "css": ".ds-warn-box { display: flex; align-items: center; gap: 8px; border-radius: 8px; border: 1px solid var(--warn-border, #e6c27a); background: var(--warn-soft, #fef5e3); color: var(--warn, #8f4604); padding: 8px 12px; font-size: 12px; font-weight: 500; }"
+    },
+    {
+      "name": "Search Input",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Unified dictionary search bar without theme-toggle transition flicker.",
+      "html": "<input class=\"ds-input\" type=\"search\" placeholder=\"Tra Hán tự (热/熱, 学习), Pinyin, Kana...\" />",
+      "css": ".ds-input { width: 100%; height: 44px; border-radius: 8px; border: 1px solid var(--input, #c6d0de); background: var(--card, #ffffff); color: var(--foreground, #141c2b); padding: 8px 12px; font-size: 14px; } .ds-input:focus-visible { outline: 2px solid var(--ring, #165a75); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Song ngữ Ấn phẩm — The Two-Color Bilingual Print Dictionary",
+    "overview": "Hankan is styled as a disciplined, flat-printed reference tool where Chinese (HSK 1–6) and Japanese (JLPT N5–N4) never blur into undifferentiated prose. A deep ink-navy navigation rail anchors the workspace like a cloth spine, while cool uncoated paper hosts flat white ruled sheets divided by crisp 1px hairlines. Every color carries linguistic or semantic meaning so a learner scanning a lesson, lookup table, or FSRS flashcard can immediately distinguish Mandarin, Japanese, true cognates, and false-friend traps in milliseconds.",
+    "keyCharacteristics": [
+      "Persistent ink-navy navigation rail (#162236) on desktop paired with a compact single-line mobile top bar.",
+      "Uncoated cool-paper workspace (#f4f6f9 light, #0e1420 dark) with flat ruled sheets (1px #d4dce6 / #27344b).",
+      "Strict two-color language coding: cinnabar-vermilion (#ad2c20) for Chinese HSK, indigo-teal (#145670) for Japanese JLPT.",
+      "Full-border tinted alert boxes with vector AlertTriangle icons for false-friend traps (#8f4604 on #fef5e3).",
+      "Be Vietnam Pro UI typography with CJK system fallbacks and tabular-nums across all counts, lesson numbers, and SRS intervals."
+    ],
+    "rules": [
+      {
+        "name": "The One Ink Per Language Rule",
+        "body": "Never swap or blend Chinese and Japanese track colors: HSK headwords and tags always read in cinnabar-vermilion (--zh), while JLPT headwords, kana/kanji tiles, and linked video references always read in indigo-teal (--ja).",
+        "section": "colors"
+      },
+      {
+        "name": "The Full-Border Warning Rule",
+        "body": "False-friend traps (Bẫy chữ) and caution notes always use a full 1px border (--warn-border), soft ochre tint (--warn-soft), and a leading AlertTriangle vector icon — never a thick one-sided left border stripe or emoji.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do use var(--zh) for Chinese HSK elements, var(--ja) for Japanese JLPT elements, var(--ok) for cognates/completion, and var(--warn) with AlertTriangle for false friends across both light and dark modes.",
+      "Do declare elevation once using flat 1px borders (border-border / border-border-subtle) and keep cards shadow-free.",
+      "Do apply tabular-nums to all numeric badges, progress counts, stroke counters, and SRS intervals.",
+      "Do omit transition-colors on form inputs and badges so light/dark theme switching renders instantaneously without mid-fade gray states.",
+      "Do keep Học phần HSK free of Coursera links and labels while preserving provenance inside Lộ trình and Thư viện."
+    ],
+    "donts": [
+      "Don't add thick one-sided border stripes (border-l-4) to rounded cards or warning boxes.",
+      "Don't use Unicode emoji or symbol glyphs in place of lucide-react vector icons.",
+      "Don't display arbitrary sliced Hanzi pairs (leadChars.slice(0, 2).join('')) as word chips — they create meaningless or misleading bigrams.",
+      "Don't stack drop shadows under 1px borders or nest bordered cards inside bordered cards without clear dictionary-row rules.",
+      "Don't place kicker/eyebrow labels above page or section headings."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "42b20b2fcc062e5ce72a737c012f163986a31fe37722ad68af019583b2723a86"
+  }
+}

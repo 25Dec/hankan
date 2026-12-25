@@ -35,7 +35,7 @@
       "useVi": "「请」đứng trước động từ tạo lời mời lịch sự; kết hợp tên cấp học +「同学」chỉ bạn học cùng cấp.",
       "examples": [
         { "zh": "请坐！", "p": "Qǐng zuò!", "en": "Sit down please!", "vi": "Mời ngồi!" },
-        { "zh": "他和哥哥是大学同学吗？— 不是，他们是小学同学。", "p": "Tā hé nǐ gēge shì dàxué tóngxué ma? — Bú shì, tāmen shì xiǎoxué tóngxué.", "en": "Were he and your elder brother classmates in university? — No, in primary school.", "vi": "Anh ấy và anh trai bạn là bạn đại học à? — Không, họ là bạn tiểu học." }
+        { "zh": "他和你哥哥是大学同学吗？— 不是，他们是小学同学。", "p": "Tā hé nǐ gēge shì dàxué tóngxué ma? — Bú shì, tāmen shì xiǎoxué tóngxué.", "en": "Were he and your elder brother classmates in university? — No, in primary school.", "vi": "Anh ấy và anh trai bạn là bạn đại học à? — Không, họ là bạn tiểu học." }
       ],
       "timeLabel": "05:39"
     }
@@ -57,7 +57,7 @@
       "timeLabel": "05:39",
       "lines": [
         { "speaker": "B", "zh": "认识。他叫谢亮，他是我哥哥的同学。他在书店工作，对吧？", "p": "Rènshi. Tā jiào Xiè Liàng, tā shì wǒ gēge de tóngxué. Tā zài shūdiàn gōngzuò, duì ba?", "en": "Yes, I do. His name is Xie Liang. He was my elder brother's classmate. He is working in a bookshop. Right?", "vi": "Quen chứ. Anh ấy tên Tạ Lượng, là bạn học của anh trai mình. Anh ấy làm ở hiệu sách đúng không?" },
-        { "speaker": "A", "zh": "对。他和你的哥哥是大学同学吗？", "p": "Duì. Tā hé nǐ gēge shì dàxué tóngxué ma?", "en": "Yes. Were he and your elder brother classmates in university?", "vi": "Đúng. Anh ấy và anh trai bạn là bạn đại học à?" },
+        { "speaker": "A", "zh": "对。他和你哥哥是大学同学吗？", "p": "Duì. Tā hé nǐ gēge shì dàxué tóngxué ma?", "en": "Yes. Were he and your elder brother classmates in university?", "vi": "Đúng. Anh ấy và anh trai bạn là bạn đại học à?" },
         { "speaker": "B", "zh": "不是，他们是小学同学。", "p": "Bú shì, tāmen shì xiǎoxué tóngxué.", "en": "No, they were classmates in primary school.", "vi": "Không, họ là bạn học tiểu học." }
       ]
     }

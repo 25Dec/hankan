@@ -9,6 +9,7 @@ import {
   computeStageStats,
   countLessonsCompletedToday,
   generateLessonQuiz,
+  groupStageByModules,
   isHskStructureLine,
   pickNextLesson,
   previewHskGrammarLines,
@@ -286,5 +287,39 @@ assert.deepEqual(
 assert.equal(isHskStructureLine('Cấu trúc: A + 还是 + B'), true);
 assert.equal(isHskStructureLine('Cấu trúc:'), false);
 assert.equal(isHskStructureLine('Cấu trúc dùng để biểu thị hành động đang diễn ra.'), false);
+
+// 7. HSK module grouping merges duplicate whitespace titles and labels multi-part courses
+const hsk3MultiStage = {
+  id: 3 as const,
+  title: 'HSK 3',
+  subtitle: 'HSK 3',
+  hskLevel: 'HSK 3' as const,
+  courseSlugs: ['hsk-3', 'hsk-3-part2'],
+  lessons: [
+    {
+      ...testLesson1,
+      id: 'h3-a',
+      source: { ...courseraSrc, courseSlug: 'hsk-3' as const, moduleIndex: 3, moduleTitle: 'Week 3  Arrangements' },
+    },
+    {
+      ...testLesson1,
+      id: 'h3-b',
+      source: { ...courseraSrc, courseSlug: 'hsk-3' as const, moduleIndex: 3, moduleTitle: 'Week 3 Arrangements ' },
+    },
+    {
+      ...testLesson2,
+      id: 'h3-c',
+      source: { ...courseraSrc, courseSlug: 'hsk-3-part2' as const, moduleIndex: 1, moduleTitle: 'Week 1 Strategies' },
+    },
+  ],
+};
+const groupedHsk3 = groupStageByModules(hsk3MultiStage);
+assert.equal(groupedHsk3.length, 2);
+assert.equal(groupedHsk3[0].partLabel, 'Phần 1');
+assert.equal(groupedHsk3[0].title, 'Week 3 Arrangements');
+assert.equal(groupedHsk3[0].lessons.length, 2);
+assert.equal(groupedHsk3[0].vocabCount, 4);
+assert.equal(groupedHsk3[1].partLabel, 'Phần 2');
+assert.equal(groupedHsk3[1].lessons.length, 1);
 
 console.log('All core frontend self-checks PASSED.');

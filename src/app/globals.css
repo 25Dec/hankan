@@ -1,51 +1,99 @@
 @import "tailwindcss";
 
-/* Reflect <meta name="color-scheme"> override in both CSS color-scheme and Tailwind dark: variant */
+/* ── Song ngữ Ấn phẩm — Two-color Bilingual Print Dictionary Tokens ── */
 :root {
   color-scheme: light dark;
-  --background: oklch(0.985 0 0);
-  --foreground: oklch(0.141 0.005 285.823);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.141 0.005 285.823);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.141 0.005 285.823);
-  --primary: oklch(0.21 0.006 285.885);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.967 0.001 286.375);
-  --secondary-foreground: oklch(0.21 0.006 285.885);
-  --muted: oklch(0.967 0.001 286.375);
-  --muted-foreground: oklch(0.552 0.016 285.938);
-  --accent: oklch(0.967 0.001 286.375);
-  --accent-foreground: oklch(0.21 0.006 285.885);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.92 0.004 286.32);
-  --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.705 0.015 286.067);
-  --radius: 0.75rem;
+  --background: #f4f6f9;
+  --foreground: #141c2b;
+  --card: #ffffff;
+  --card-foreground: #141c2b;
+  --popover: #ffffff;
+  --popover-foreground: #141c2b;
+  --primary: #162236;
+  --primary-foreground: #f8fafc;
+  --secondary: #edf1f6;
+  --secondary-foreground: #1e293b;
+  --muted: #eef2f6;
+  --muted-foreground: #506078;
+  --accent: #e7ecf3;
+  --accent-foreground: #141c2b;
+  --destructive: #b42318;
+  --destructive-foreground: #ffffff;
+  --border: #d4dce6;
+  --border-subtle: #e4eaf2;
+  --input: #c6d0de;
+  --ring: #165a75;
+  --radius: 0.625rem;
+
+  /* Persistent ink-navy navigation rail */
+  --rail: #162236;
+  --rail-elevated: #22324d;
+  --rail-border: rgba(255, 255, 255, 0.12);
+  --rail-fg: #e7edf5;
+  --rail-muted: #9eb1cc;
+
+  /* Bilingual ink tracks (light mode — WCAG AA >= 4.5:1) */
+  --zh: #ad2c20;
+  --zh-soft: #fcf1ef;
+  --zh-border: #eac4be;
+  --ja: #145670;
+  --ja-soft: #edf5f8;
+  --ja-border: #b8d6e3;
+  --warn: #8f4604;
+  --warn-soft: #fef5e3;
+  --warn-border: #e6c27a;
+  --ok: #135e42;
+  --ok-soft: #ebf6f1;
+  --ok-border: #b1dbc8;
+  --custom: #563291;
+  --custom-soft: #f4effb;
+  --custom-border: #d4c3ed;
 }
 
 :root:has(> head > meta[name="color-scheme"][content="dark"]) {
   color-scheme: dark;
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.21 0.006 285.885);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.21 0.006 285.885);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.21 0.006 285.885);
-  --secondary: oklch(0.274 0.006 286.033);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.274 0.006 286.033);
-  --muted-foreground: oklch(0.705 0.015 286.067);
-  --accent: oklch(0.274 0.006 286.033);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(1 0 0 / 12%);
-  --input: oklch(1 0 0 / 16%);
-  --ring: oklch(0.552 0.016 285.938);
+  --background: #0e1420;
+  --foreground: #e8eef6;
+  --card: #151e2e;
+  --card-foreground: #e8eef6;
+  --popover: #182234;
+  --popover-foreground: #e8eef6;
+  --primary: #e8eef6;
+  --primary-foreground: #121a28;
+  --secondary: #1e2a40;
+  --secondary-foreground: #e2e9f3;
+  --muted: #1b263a;
+  --muted-foreground: #96a8c3;
+  --accent: #223048;
+  --accent-foreground: #e8eef6;
+  --destructive: #e5534b;
+  --destructive-foreground: #ffffff;
+  --border: #27344b;
+  --border-subtle: #1f2b3f;
+  --input: #32415d;
+  --ring: #66bbd9;
+
+  --rail: #0a0f19;
+  --rail-elevated: #172338;
+  --rail-border: rgba(255, 255, 255, 0.1);
+  --rail-fg: #e7edf5;
+  --rail-muted: #8ea3c2;
+
+  --zh: #f28479;
+  --zh-soft: #2a1718;
+  --zh-border: #5e2d2d;
+  --ja: #6cc0df;
+  --ja-soft: #102532;
+  --ja-border: #214c61;
+  --warn: #f0b657;
+  --warn-soft: #2a2010;
+  --warn-border: #63491b;
+  --ok: #61cb9d;
+  --ok-soft: #10271e;
+  --ok-border: #20523d;
+  --custom: #be9df2;
+  --custom-soft: #221936;
+  --custom-border: #493374;
 }
 
 :root:has(> head > meta[name="color-scheme"][content="light"]) {
@@ -54,25 +102,48 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not(:has(> head > meta[name="color-scheme"][content="light"])) {
-    --background: oklch(0.141 0.005 285.823);
-    --foreground: oklch(0.985 0 0);
-    --card: oklch(0.21 0.006 285.885);
-    --card-foreground: oklch(0.985 0 0);
-    --popover: oklch(0.21 0.006 285.885);
-    --popover-foreground: oklch(0.985 0 0);
-    --primary: oklch(0.985 0 0);
-    --primary-foreground: oklch(0.21 0.006 285.885);
-    --secondary: oklch(0.274 0.006 286.033);
-    --secondary-foreground: oklch(0.985 0 0);
-    --muted: oklch(0.274 0.006 286.033);
-    --muted-foreground: oklch(0.705 0.015 286.067);
-    --accent: oklch(0.274 0.006 286.033);
-    --accent-foreground: oklch(0.985 0 0);
-    --destructive: oklch(0.704 0.191 22.216);
-    --destructive-foreground: oklch(0.985 0 0);
-    --border: oklch(1 0 0 / 12%);
-    --input: oklch(1 0 0 / 16%);
-    --ring: oklch(0.552 0.016 285.938);
+    --background: #0e1420;
+    --foreground: #e8eef6;
+    --card: #151e2e;
+    --card-foreground: #e8eef6;
+    --popover: #182234;
+    --popover-foreground: #e8eef6;
+    --primary: #e8eef6;
+    --primary-foreground: #121a28;
+    --secondary: #1e2a40;
+    --secondary-foreground: #e2e9f3;
+    --muted: #1b263a;
+    --muted-foreground: #96a8c3;
+    --accent: #223048;
+    --accent-foreground: #e8eef6;
+    --destructive: #e5534b;
+    --destructive-foreground: #ffffff;
+    --border: #27344b;
+    --border-subtle: #1f2b3f;
+    --input: #32415d;
+    --ring: #66bbd9;
+
+    --rail: #0a0f19;
+    --rail-elevated: #172338;
+    --rail-border: rgba(255, 255, 255, 0.1);
+    --rail-fg: #e7edf5;
+    --rail-muted: #8ea3c2;
+
+    --zh: #f28479;
+    --zh-soft: #2a1718;
+    --zh-border: #5e2d2d;
+    --ja: #6cc0df;
+    --ja-soft: #102532;
+    --ja-border: #214c61;
+    --warn: #f0b657;
+    --warn-soft: #2a2010;
+    --warn-border: #63491b;
+    --ok: #61cb9d;
+    --ok-soft: #10271e;
+    --ok-border: #20523d;
+    --custom: #be9df2;
+    --custom-soft: #221936;
+    --custom-border: #493374;
   }
 }
 
@@ -88,6 +159,7 @@
 }
 
 @theme inline {
+  --font-sans: var(--font-ui), "PingFang SC", "Microsoft YaHei", "Hiragino Sans", "Yu Gothic", "Noto Sans CJK SC", "Noto Sans CJK JP", system-ui, sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -105,8 +177,29 @@
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
+  --color-border-subtle: var(--border-subtle);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-rail: var(--rail);
+  --color-rail-elevated: var(--rail-elevated);
+  --color-rail-border: var(--rail-border);
+  --color-rail-fg: var(--rail-fg);
+  --color-rail-muted: var(--rail-muted);
+  --color-zh: var(--zh);
+  --color-zh-soft: var(--zh-soft);
+  --color-zh-border: var(--zh-border);
+  --color-ja: var(--ja);
+  --color-ja-soft: var(--ja-soft);
+  --color-ja-border: var(--ja-border);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-warn-border: var(--warn-border);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-ok-border: var(--ok-border);
+  --color-custom: var(--custom);
+  --color-custom-soft: var(--custom-soft);
+  --color-custom-border: var(--custom-border);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -115,10 +208,31 @@
 
 @layer base {
   * {
-    @apply border-border outline-ring/50;
+    @apply border-border outline-ring/60;
+  }
+  html {
+    scrollbar-color: var(--input) transparent;
+    scroll-padding-top: 6rem;
+    overscroll-behavior-y: contain;
   }
   body {
     @apply bg-background text-foreground antialiased;
+    caret-color: var(--ja);
+  }
+  button,
+  a,
+  summary,
+  select,
+  input {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection {
+    background: var(--ja-soft);
+    color: var(--ja);
+  }
+  a {
+    text-underline-offset: 3px;
   }
 }
 
@@ -126,4 +240,169 @@
 .deferred-card {
   content-visibility: auto;
   contain-intrinsic-size: auto none auto 112px;
+}
+
+/* Registered custom properties for smooth scroll-edge fade masks */
+@property --fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+.hsk-tablist {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-snap-type: inline proximity;
+  --fade-size: 2.5rem;
+  scroll-padding-inline: var(--fade-size);
+  --fade-dir: right;
+  --fade-start-pos: 0;
+  --fade-end-pos: 100%;
+  mask:
+    linear-gradient(black, black) no-clip subtract,
+    linear-gradient(to var(--fade-dir), black, transparent) var(--fade-start-pos) 0 / var(--fade-start) 100% no-repeat no-clip,
+    linear-gradient(to var(--fade-dir), transparent, black) var(--fade-end-pos) 0 / var(--fade-end) 100% no-repeat no-clip;
+}
+
+.hsk-tablist::-webkit-scrollbar {
+  display: none;
+}
+
+@supports (animation-timeline: scroll()) {
+  .hsk-tablist {
+    animation: hsk-reveal-fade-start linear both, hsk-hide-fade-end linear both;
+    animation-timeline: scroll(self inline);
+    animation-range: 0 var(--fade-size), calc(100% - var(--fade-size)) 100%;
+  }
+}
+
+@supports not (animation-timeline: scroll()) {
+  .hsk-tablist {
+    transition: --fade-start 0.2s, --fade-end 0.2s;
+  }
+  .hsk-tablist.more-start {
+    --fade-start: var(--fade-size);
+  }
+  .hsk-tablist.more-end {
+    --fade-end: var(--fade-size);
+  }
+}
+
+@keyframes hsk-reveal-fade-start {
+  to {
+    --fade-start: var(--fade-size);
+  }
+}
+
+@keyframes hsk-hide-fade-end {
+  from {
+    --fade-end: var(--fade-size);
+  }
+}
+
+.hsk-tab {
+  position: relative;
+  flex: none;
+  scroll-snap-align: start;
+}
+
+.hsk-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 2.5px solid var(--zh);
+}
+
+/* Native <details> module accordion with progressive-enhancement animation */
+.hsk-module > summary {
+  list-style: none;
+}
+
+.hsk-module > summary::-webkit-details-marker {
+  display: none;
+}
+
+.hsk-module > summary::before {
+  content: "";
+  inline-size: 0.9rem;
+  block-size: 0.9rem;
+  flex-shrink: 0;
+  background-color: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat center / contain;
+  rotate: -90deg;
+}
+
+.hsk-module[open] > summary::before {
+  rotate: 0deg;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hsk-module > summary::before {
+    transition: rotate 0.18s ease-out;
+  }
+  .hsk-module::details-content {
+    transition: block-size, content-visibility, display;
+    transition-duration: 0.22s;
+    transition-timing-function: ease-out;
+    transition-behavior: allow-discrete;
+  }
+}
+
+.hsk-module::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+.hsk-module:not([open])::details-content {
+  block-size: 0;
+}
+
+/* Tablet / touch ergonomics (e.g. Samsung Galaxy Tab S11 Ultra finger & S-Pen) */
+@media (pointer: coarse) {
+  [data-slot="button"],
+  select {
+    min-block-size: 2.5rem;
+  }
+  [data-slot="button"] {
+    min-inline-size: 2.5rem;
+  }
+  .hsk-tab,
+  [data-slot="tabs-trigger"],
+  [data-touch-target] {
+    min-block-size: 2.75rem;
+  }
+  .hsk-module > summary {
+    min-block-size: 3rem;
+  }
+  .hanzi-stroke-link {
+    padding-inline: 0.06em;
+  }
+}
+
+/* Subtle persistent dotted underline so external strokeorder.com links are obvious on desktop & touch */
+.hanzi-stroke-link {
+  text-decoration: underline dotted;
+  text-decoration-color: color-mix(in srgb, currentColor 32%, transparent);
+  text-underline-offset: 4px;
+}
+
+.hanzi-stroke-link:hover {
+  text-decoration-style: solid;
+  text-decoration-color: currentColor;
+}
+
+/* Hide keyboard-only hints on touch-only devices */
+@media (hover: none) and (pointer: coarse) {
+  .touch-hide {
+    display: none;
+  }
 }

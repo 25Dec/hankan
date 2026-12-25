@@ -307,81 +307,19 @@ async function main() {
     assert.ok(lessonSummary.hasUnmappedBadge, 'Missing explicit unmapped badge in Lesson 1');
     assert.ok(lessonSummary.hasGrammarHeading && lessonSummary.hasGrammarMapping, 'Missing mapped grammar in Lesson 1');
 
-    // Interactive StrokeOrderViewer check on multi-char word "你好"
-    const initialStroke = await waitFor<{
-      char: string;
-      tabs: string[];
-      pathCount: number;
-      counterText: string;
-    }>(
+    // External strokeorder.com link check on multi-char word "你好"
+    const strokeLinks = await waitFor<string[]>(
       session,
       `(() => {
-        const viewer = document.querySelector('[data-stroke-viewer]');
-        if (!viewer) return null;
-        const svg = viewer.querySelector('svg[role="img"]');
-        if (!svg) return null;
-        const paths = svg.querySelectorAll('path');
-        if (paths.length === 0) return null;
-        const tabs = Array.from(viewer.querySelectorAll('[role="tab"]')).map((t) => (t.textContent || '').trim());
-        const counter = Array.from(viewer.querySelectorAll('span')).find((s) => /\\d+\\s*\\/\\s*\\d+\\s*nét/.test(s.textContent || ''));
-        return {
-          char: viewer.getAttribute('data-stroke-viewer') || '',
-          tabs,
-          pathCount: paths.length,
-          counterText: counter ? (counter.textContent || '').trim() : '',
-        };
+        const links = Array.from(document.querySelectorAll('a[href*="strokeorder.com/chinese/"]')).map((a) => a.getAttribute('href') || '');
+        return links.length >= 2 ? links.slice(0, 4) : null;
       })()`,
-      'StrokeOrderViewer SVG render on first vocab word',
+      'strokeorder.com external links on vocab Hanzi',
     );
-    assert.ok(initialStroke.tabs.length >= 2, `Expected multi-char stroke tabs, got ${JSON.stringify(initialStroke.tabs)}`);
-    assert.ok(initialStroke.pathCount > 0, 'StrokeOrderViewer SVG must render <path> elements');
-    assert.ok(/^1\s*\/\s*\d+\s*nét$/.test(initialStroke.counterText), `Unexpected initial stroke counter: ${initialStroke.counterText}`);
-
-    // Switch character tab to second character ('好')
-    const secondChar = initialStroke.tabs[1];
-    await clickElement(session, '[data-stroke-viewer] [role="tab"]', secondChar);
-    const switchedStroke = await waitFor<{ char: string; pathCount: number; counterText: string }>(
-      session,
-      `(() => {
-        const viewer = document.querySelector('[data-stroke-viewer]');
-        if (!viewer || viewer.getAttribute('data-stroke-viewer') !== ${JSON.stringify(secondChar)}) return null;
-        const svg = viewer.querySelector('svg[role="img"]');
-        if (!svg) return null;
-        const counter = Array.from(viewer.querySelectorAll('span')).find((s) => /\\d+\\s*\\/\\s*\\d+\\s*nét/.test(s.textContent || ''));
-        return {
-          char: viewer.getAttribute('data-stroke-viewer') || '',
-          pathCount: svg.querySelectorAll('path').length,
-          counterText: counter ? (counter.textContent || '').trim() : '',
-        };
-      })()`,
-      `Switch StrokeOrderViewer tab to ${secondChar}`,
-    );
-    assert.equal(switchedStroke.char, secondChar);
-    assert.ok(switchedStroke.pathCount > 0);
-
-    // Click "Nét tiếp" button and verify stroke counter updates to 2 / N nét
-    await clickElement(session, '[data-stroke-viewer] button[aria-label="Nét tiếp"]');
-    const steppedStroke = await waitFor<string>(
-      session,
-      `(() => {
-        const viewer = document.querySelector('[data-stroke-viewer]');
-        const counter = viewer && Array.from(viewer.querySelectorAll('span')).find((s) => /^2\\s*\\/\\s*\\d+\\s*nét$/.test((s.textContent || '').trim()));
-        return counter ? (counter.textContent || '').trim() : null;
-      })()`,
-      'Stroke counter advance to 2 / N nét',
-    );
-
-    // Click "Phát" and confirm it enters playing state ("Tạm dừng"), then pause cleanly
-    await clickElement(session, '[data-stroke-viewer] button', 'Phát');
-    await waitFor(
-      session,
-      `Boolean(Array.from(document.querySelectorAll('[data-stroke-viewer] button')).find((b) => (b.textContent || '').includes('Tạm dừng')))`,
-      'StrokeOrderViewer play toggle',
-    );
-    await clickElement(session, '[data-stroke-viewer] button', 'Tạm dừng');
+    assert.ok(strokeLinks.some((u) => u.includes(encodeURIComponent('你'))), 'Missing strokeorder.com link for 你');
 
     console.log(
-      `B. LessonView PASSED: Coursera=${lessonSummary.courseraHref}, YT links=${lessonSummary.youtubeCount}, Stroke=${initialStroke.tabs.join('/')} -> ${secondChar} (${steppedStroke})`,
+      `B. LessonView PASSED: Coursera=${lessonSummary.courseraHref}, YT links=${lessonSummary.youtubeCount}, strokeLinks=${strokeLinks.length}`,
     );
 
     // -------------------------------------------------------------------------
@@ -441,7 +379,7 @@ async function main() {
       'SrsView loaded with due count',
     );
 
-    // 1) Test unmapped SRS card review + reveal + StrokeOrderViewer + grading
+    // 1) Test unmapped SRS card review + reveal + external stroke link + grading
     await selectOption(session, 'select[aria-label="Lọc SRS theo loại"]', 'unmapped');
     await waitFor(
       session,
@@ -452,12 +390,12 @@ async function main() {
     await clickElement(session, 'button', 'Hiện đáp án');
     await waitFor(
       session,
-      `document.body.innerText.includes('Chưa map JLPT (ngoài phạm vi N5–N4)') && Boolean(document.querySelector('[data-stroke-viewer] svg[role="img"] path'))`,
-      'Unmapped SRS reveal + StrokeOrderViewer SVG',
+      `document.body.innerText.includes('Chưa map JLPT (ngoài phạm vi N5–N4)') && Boolean(document.querySelector('a[href*="strokeorder.com/chinese/"]'))`,
+      'Unmapped SRS reveal + strokeorder.com link',
     );
     await clickElement(session, 'button', '3. Tốt');
 
-    // 2) Test mapped SRS card review + reveal + StrokeOrderViewer
+    // 2) Test mapped SRS card review + reveal + external stroke link
     await selectOption(session, 'select[aria-label="Lọc SRS theo loại"]', 'mapped');
     await waitFor(
       session,
@@ -467,8 +405,8 @@ async function main() {
     await clickElement(session, 'button', 'Hiện đáp án');
     await waitFor(
       session,
-      `Boolean(document.querySelector('a[href*="youtube.com"]')) && Boolean(document.querySelector('[data-stroke-viewer] svg[role="img"] path'))`,
-      'Mapped SRS reveal + YouTube link + StrokeOrderViewer SVG',
+      `Boolean(document.querySelector('a[href*="youtube.com"]')) && Boolean(document.querySelector('a[href*="strokeorder.com/chinese/"]'))`,
+      'Mapped SRS reveal + YouTube link + strokeorder.com link',
     );
 
     // 3) Reset filter & inspect manage tab ("Danh sách thẻ")
@@ -491,17 +429,11 @@ async function main() {
     assert.ok(manageSummary.rows >= 8 && manageSummary.hasMappedRow && manageSummary.hasUnmappedRow);
 
     // 4) Lookup tab check
-    await clickElement(session, 'header nav button', 'Tra cứu');
+    await clickElement(session, 'aside nav button', 'Tra cứu');
     await waitFor(
       session,
-      `document.querySelectorAll('article').length > 0 && document.body.innerText.includes('kết quả')`,
-      'LookupView loaded',
-    );
-    await clickElement(session, 'article button', 'Nét chữ');
-    await waitFor(
-      session,
-      `Boolean(document.querySelector('[data-stroke-viewer] svg[role="img"] path'))`,
-      'LookupView StrokeOrderViewer SVG',
+      `document.querySelectorAll('article').length > 0 && document.body.innerText.includes('mục') && Boolean(document.querySelector('a[href*="strokeorder.com/chinese/"]'))`,
+      'LookupView loaded with strokeorder.com links',
     );
 
     // 5) Library tab check (Kanji, JLPT Grammar, HSK Grammar, Kana, Extras)

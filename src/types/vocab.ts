@@ -288,28 +288,3 @@ export interface CurriculumDataset {
   totalUnmappedGrammar: number;
   stages: CurriculumStage[];
 }
-
-export interface StrokeOrderStroke {
-  o: string;
-  m: string;
-}
-
-export interface StrokeOrderChar {
-  c?: string;
-  vb?: string;
-  tf?: string;
-  s: StrokeOrderStroke[];
-}
-
-export interface StrokeOrderDataset {
-  version: 1;
-  generatedAt: string;
-  source: 'https://www.strokeorder.com';
-  reaEvidenceRef: string;
-  defaultVb?: string;
-  defaultTf?: string;
-  totalVocabHanzi: number;
-  coveredCount: number;
-  missingChars: Array<{ char: string; url: string; reason: string }>;
-  chars: Record<string, StrokeOrderChar>;
-}

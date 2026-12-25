@@ -210,7 +210,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
     () =>
       premWords.map((it) => ({
         it,
-        hay: `${it.w} ${it.trad ?? ''} ${stripDiacritics(it.p)} ${stripDiacritics(it.hv)} ${stripDiacritics(it.m)} ${it.mJa ?? ''}`.toLowerCase(),
+        hay: `${it.w} ${it.trad ?? ''} ${stripDiacritics(it.p)} ${stripDiacritics(it.m)} ${it.mJa ?? ''}`.toLowerCase(),
       })),
     [premWords],
   );
@@ -224,7 +224,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
     () =>
       kanjiList.map((k) => ({
         k,
-        hay: `${k.k} ${stripDiacritics(k.hv)} ${k.kun} ${k.on} ${kanaToRomaji(k.kun + ' ' + k.on)} ${stripDiacritics(k.d)}`.toLowerCase(),
+        hay: `${k.k} ${k.kun} ${k.on} ${kanaToRomaji(k.kun + ' ' + k.on)} ${stripDiacritics(k.d)}`.toLowerCase(),
       })),
     [kanjiList],
   );
@@ -274,7 +274,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
     if (!extras) return [];
     return extras[extraKind].map((it) => ({
       it,
-      hay: `${it.w} ${it.r} ${kanaToRomaji(it.r)} ${stripDiacritics(it.hv ?? '')} ${stripDiacritics(it.m)} ${(it.opp ?? []).join(' ')}`.toLowerCase(),
+      hay: `${it.w} ${it.r} ${kanaToRomaji(it.r)} ${stripDiacritics(it.m)} ${(it.opp ?? []).join(' ')}`.toLowerCase(),
     }));
   }, [extras, extraKind]);
   const filteredExtras = useMemo(() => {
@@ -315,10 +315,11 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                     <button
                       key={ci}
                       type="button"
+                      aria-label={`Nghe phát âm ${cell.ch} (${cell.ro})`}
                       onClick={() => speakText(cell.ch, 'ja-JP')}
-                      className="flex flex-col items-center rounded-xl border border-border py-2 hover:bg-accent"
+                      className="flex flex-col items-center rounded-lg border border-border bg-card py-2 transition-colors hover:border-ja-border hover:bg-ja-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                     >
-                      <span className="text-xl font-semibold">{cell.ch}</span>
+                      <span className="text-xl font-bold text-ja">{cell.ch}</span>
                       <span className="text-[11px] text-muted-foreground">{cell.ro}</span>
                     </button>
                   ) : (
@@ -330,6 +331,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                 type="button"
                 size="icon"
                 variant="ghost"
+                className="text-ja hover:bg-ja-soft"
                 onClick={() => speakText(rowText, 'ja-JP')}
                 aria-label={`Phát hàng ${r.label}`}
               >
@@ -344,8 +346,12 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
 
   return (
     <section className="flex flex-col gap-4">
+      <header className="flex flex-col gap-1">
+        <h1 className="text-xl font-bold tracking-tight sm:text-2xl">Thư viện tham khảo</h1>
+      </header>
+
       <Tabs value={subTab} onValueChange={(v) => setSubTab(v as LibrarySubTab)}>
-        <TabsList className="w-full justify-start">
+        <TabsList className="hsk-tablist w-full justify-start flex-nowrap">
           <TabsTrigger value="kana">Bảng chữ cái</TabsTrigger>
           <TabsTrigger value="kanji">Hán tự JLPT</TabsTrigger>
           <TabsTrigger value="grammar">Ngữ pháp JLPT</TabsTrigger>
@@ -357,17 +363,21 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
       </Tabs>
 
       {error && (
-        <div className="rounded-xl border border-rose-300 bg-rose-50 p-3 text-xs text-rose-800 dark:border-rose-900 dark:bg-rose-950/50 dark:text-rose-200">
+        <div className="rounded-lg border border-zh-border bg-zh-soft px-3.5 py-2.5 text-xs font-medium text-zh">
           {error}
         </div>
       )}
 
-      {loading && <div className="py-12 text-center text-sm text-muted-foreground">Đang tải dữ liệu thư viện...</div>}
+      {loading && (
+        <div className="py-12 text-center text-sm text-muted-foreground">
+          Đang tải dữ liệu thư viện...
+        </div>
+      )}
 
       {/* 1. KANA */}
       {subTab === 'kana' && (
         <div className="flex flex-col gap-4">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <Button
               type="button"
               variant={kanaScript === 'hira' ? 'default' : 'outline'}
@@ -396,13 +406,14 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
           <div className="flex flex-wrap items-center gap-2">
             <Input
               type="search"
+              aria-label="Tìm Hán tự JLPT"
               value={kanjiQuery}
               onChange={(e) => {
                 setKanjiQuery(e.target.value);
                 setVisibleCount(PAGE_SIZE);
               }}
-              placeholder="Tìm Hán tự, Hán Việt (NHẬT), Kun/On, nghĩa..."
-              className="flex-1 min-w-56"
+              placeholder="Tìm Hán tự, Kun/On, nghĩa..."
+              className="min-w-56 flex-1"
             />
             <div className="flex flex-wrap gap-1">
               {(['all', ...KANJI_JLPT_LEVELS] as Array<KanjiJlptLevel | 'all'>).map((lvl) => (
@@ -420,7 +431,9 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                 </Button>
               ))}
             </div>
-            <span className="text-xs text-muted-foreground">{filteredKanji.length.toLocaleString('vi-VN')} chữ</span>
+            <span className="text-xs text-muted-foreground tabular-nums">
+              {filteredKanji.length.toLocaleString('vi-VN')} chữ
+            </span>
           </div>
 
           <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
@@ -431,15 +444,17 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                   <div className="flex items-start gap-3">
                     <button
                       type="button"
+                      data-touch-target=""
+                      aria-expanded={isOpen}
+                      aria-label={`${isOpen ? 'Thu gọn' : 'Xem chi tiết'} chữ ${k.k}`}
                       onClick={() => setExpandedKanji(isOpen ? null : k.k)}
-                      className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-muted text-3xl font-bold hover:bg-accent"
+                      className="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg border border-ja-border bg-ja-soft text-3xl font-bold text-ja transition-colors hover:bg-ja-soft/75 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                     >
                       {k.k}
                     </button>
                     <div className="min-w-0 flex-1">
-                      <div className="flex items-center justify-between gap-1">
-                        <span className="font-semibold text-sm">{k.hv}</span>
-                        <Badge variant="secondary" className="bg-indigo-50 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300">
+                      <div className="flex items-center justify-end">
+                        <Badge variant="ja" className="tabular-nums text-[10px]">
                           {k.l} · {k.st} nét
                         </Badge>
                       </div>
@@ -448,17 +463,17 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                     </div>
                   </div>
 
-                  <p className={`whitespace-pre-line text-xs text-foreground/85 ${isOpen ? '' : 'line-clamp-3'}`}>
+                  <p className={`whitespace-pre-line text-xs leading-relaxed text-foreground/90 ${isOpen ? '' : 'line-clamp-3'}`}>
                     {k.d}
                   </p>
 
                   {isOpen && k.ex.length > 0 && (
-                    <div className="mt-1 flex flex-col gap-1 border-t border-border pt-2">
+                    <div className="mt-1 flex flex-col gap-1 border-t border-border-subtle pt-2">
                       <span className="text-[11px] font-semibold text-muted-foreground">Từ ghép ví dụ</span>
                       {k.ex.map((e, ei) => (
                         <div key={ei} className="flex items-baseline justify-between gap-2 text-xs">
-                          <span className="font-medium">
-                            {e.w} <span className="text-muted-foreground">{e.p}</span>
+                          <span className="font-medium text-ja">
+                            {e.w} <span className="font-normal text-muted-foreground">{e.p}</span>
                           </span>
                           <span className="truncate text-muted-foreground">{e.m}</span>
                         </div>
@@ -466,19 +481,21 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                     </div>
                   )}
 
-                  <div className="mt-auto flex items-center justify-between pt-1 text-xs">
+                  <div className="mt-auto flex items-center justify-between border-t border-border-subtle pt-2 text-xs">
                     <button
                       type="button"
+                      data-touch-target=""
+                      aria-expanded={isOpen}
                       onClick={() => setExpandedKanji(isOpen ? null : k.k)}
                       className="text-muted-foreground hover:text-foreground"
                     >
-                      {isOpen ? 'Thu gọn' : 'Xem chi tiết & ví dụ'}
+                      {isOpen ? 'Thu gọn' : 'Chi tiết & ví dụ'}
                     </button>
                     <Button
                       type="button"
                       size="sm"
                       variant="link"
-                      className="h-auto p-0 text-xs text-indigo-600 dark:text-indigo-400"
+                      className="h-auto p-0 text-xs"
                       onClick={() => onLookupWord(k.k)}
                     >
                       Tra song song
@@ -493,7 +510,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
           {visibleCount < filteredKanji.length && (
             <div className="flex justify-center pt-2">
               <Button type="button" variant="outline" onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}>
-                Xem thêm ({filteredKanji.length - visibleCount} chữ còn lại)
+                Xem thêm ({(filteredKanji.length - visibleCount).toLocaleString('vi-VN')} chữ còn lại)
               </Button>
             </div>
           )}
@@ -506,13 +523,14 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
           <div className="flex flex-wrap items-center gap-2">
             <Input
               type="search"
+              aria-label="Tìm mẫu ngữ pháp JLPT"
               value={grammarQuery}
               onChange={(e) => {
                 setGrammarQuery(e.target.value);
                 setVisibleCount(PAGE_SIZE);
               }}
               placeholder="Tìm mẫu ngữ pháp (〜より, ながら, romaji, nghĩa Việt)..."
-              className="flex-1 min-w-56"
+              className="min-w-56 flex-1"
             />
             <div className="flex flex-wrap gap-1">
               {(['all', ...JLPT_LEVELS] as Array<JlptLevel | 'all'>).map((lvl) => (
@@ -530,32 +548,40 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                 </Button>
               ))}
             </div>
-            <span className="text-xs text-muted-foreground">{filteredGrammar.length.toLocaleString('vi-VN')} mẫu</span>
+            <span className="text-xs text-muted-foreground tabular-nums">
+              {filteredGrammar.length.toLocaleString('vi-VN')} mẫu
+            </span>
           </div>
 
           <div className="flex flex-col gap-2.5">
             {filteredGrammar.slice(0, visibleCount).map((g, idx) => (
               <Card key={g.id} className={`p-4 ${idx >= 10 ? 'deferred-card' : ''}`}>
                 <div className="flex items-start justify-between gap-2">
-                  <h3 className="text-base font-semibold">{g.t}</h3>
-                  <Badge variant="secondary" className="bg-indigo-50 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300">
+                  <h3 className="text-base font-bold text-ja">{g.t}</h3>
+                  <Badge variant="ja" className="shrink-0">
                     JLPT {g.l}
                   </Badge>
                 </div>
                 {g.syn && (
-                  <p className="mt-1.5 rounded-lg bg-muted px-3 py-1.5 font-mono text-xs">{g.syn}</p>
+                  <p className="mt-2 rounded-md border border-border-subtle bg-muted/60 px-3 py-1.5 font-mono text-xs text-foreground">
+                    {g.syn}
+                  </p>
                 )}
-                {g.ex && <p className="mt-2 whitespace-pre-line text-sm text-foreground/90">{g.ex}</p>}
-                {g.note && <p className="mt-1.5 text-xs text-amber-700 dark:text-amber-300">Lưu ý: {g.note}</p>}
+                {g.ex && <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-foreground/90">{g.ex}</p>}
+                {g.note && (
+                  <p className="mt-2 rounded-md border border-warn-border bg-warn-soft px-3 py-1.5 text-xs text-warn">
+                    Lưu ý: {g.note}
+                  </p>
+                )}
                 {g.sources[0] && (
                   <a
                     href={g.sources[0].videoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-2 inline-flex items-center gap-1 text-xs text-primary hover:underline"
+                    className="mt-2 inline-flex max-w-full min-w-0 items-center gap-1 text-xs text-ja hover:underline"
                   >
-                    <ExternalLink className="size-3" />
-                    {g.sources[0].videoTitle}
+                    <ExternalLink className="size-3 shrink-0" />
+                    <span className="min-w-0 truncate">{g.sources[0].videoTitle}</span>
                   </a>
                 )}
               </Card>
@@ -565,7 +591,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
           {visibleCount < filteredGrammar.length && (
             <div className="flex justify-center pt-2">
               <Button type="button" variant="outline" onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}>
-                Xem thêm ({filteredGrammar.length - visibleCount} mẫu còn lại)
+                Xem thêm ({(filteredGrammar.length - visibleCount).toLocaleString('vi-VN')} mẫu còn lại)
               </Button>
             </div>
           )}
@@ -579,6 +605,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
             <div className="flex flex-wrap items-center gap-2">
               <Input
                 type="search"
+                aria-label="Tìm mẫu ngữ pháp HSK"
                 value={hskGrammarQuery}
                 onChange={(e) => {
                   setHskGrammarQuery(e.target.value);
@@ -587,7 +614,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                 placeholder="Tìm ngữ pháp HSK (还是, 又, 了, cách dùng...)"
                 className="w-full sm:w-80"
               />
-              <span className="ml-auto text-xs text-muted-foreground">
+              <span className="ml-auto text-xs text-muted-foreground tabular-nums">
                 {filteredHskGrammar.length.toLocaleString('vi-VN')} mẫu
               </span>
             </div>
@@ -618,7 +645,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                 <Card key={g.id} className={`p-4 ${idx >= 10 ? 'deferred-card' : ''}`}>
                   <div className="flex flex-wrap items-start justify-between gap-2">
                     <div className="flex flex-wrap items-baseline gap-2">
-                      <h3 className="text-base font-semibold">{g.t}</h3>
+                      <h3 className="text-base font-bold text-zh">{g.t}</h3>
                       {g.kw && (
                         <Badge variant="outline" className="font-normal">
                           {g.kw}
@@ -626,10 +653,8 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                       )}
                     </div>
                     <div className="flex items-center gap-1.5">
-                      <Badge variant="secondary" className="bg-red-50 text-red-700 dark:bg-red-950/60 dark:text-red-300">
-                        {g.l}
-                      </Badge>
-                      <Badge variant={g.mappingStatus === 'mapped' ? 'default' : 'outline'} className="text-[10px]">
+                      <Badge variant="zh">{g.l}</Badge>
+                      <Badge variant={g.mappingStatus === 'mapped' ? 'ok' : 'outline'} className="text-[10px]">
                         {g.mappingStatus === 'mapped' ? 'Đã map JLPT' : 'Chưa map JLPT'}
                       </Badge>
                       {g.kw && (
@@ -638,7 +663,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                             type="button"
                             size="icon"
                             variant="ghost"
-                            className="size-7"
+                            className="size-7 text-zh hover:bg-zh-soft"
                             onClick={() => speakText(g.kw!, 'zh-CN')}
                             aria-label={`Phát âm ${g.kw}`}
                           >
@@ -647,11 +672,11 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                           <Button
                             type="button"
                             size="sm"
-                            variant="ghost"
-                            className="h-7 px-2 text-xs text-indigo-600 dark:text-indigo-400"
+                            variant="link"
+                            className="h-7 px-2 text-xs"
                             onClick={() => onLookupWord(g.kw!.split(/[,，、/\s]/)[0])}
                           >
-                            Tra →
+                            Tra <ArrowRight className="size-3" />
                           </Button>
                         </>
                       )}
@@ -663,7 +688,14 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                   {previewLines.length > 0 && (
                     <div className="mt-2 flex flex-col gap-1 text-sm text-foreground/90">
                       {previewLines.map((line, li) => (
-                        <p key={li} className={isHskStructureLine(line) ? 'rounded-lg bg-muted px-3 py-1.5 font-mono text-xs' : ''}>
+                        <p
+                          key={li}
+                          className={
+                            isHskStructureLine(line)
+                              ? 'rounded-md border border-border-subtle bg-muted/60 px-3 py-1.5 font-mono text-xs text-foreground'
+                              : 'leading-relaxed'
+                          }
+                        >
                           {line}
                         </p>
                       ))}
@@ -685,10 +717,12 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                         href={g.sources[0].itemUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-[11px] text-primary hover:underline"
+                        className="inline-flex max-w-full min-w-0 items-center gap-1 text-[11px] text-ja hover:underline"
                       >
-                        <ExternalLink className="size-3" />
-                        Coursera: {g.sources[0].courseName} · {g.sources[0].lessonTitle}
+                        <ExternalLink className="size-3 shrink-0" />
+                        <span className="min-w-0 truncate">
+                          Coursera: {g.sources[0].courseName} · {g.sources[0].lessonTitle}
+                        </span>
                       </a>
                     </div>
                   )}
@@ -700,7 +734,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
           {visibleCount < filteredHskGrammar.length && (
             <div className="flex justify-center pt-2">
               <Button type="button" variant="outline" onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}>
-                Xem thêm ({filteredHskGrammar.length - visibleCount} mẫu còn lại)
+                Xem thêm ({(filteredHskGrammar.length - visibleCount).toLocaleString('vi-VN')} mẫu còn lại)
               </Button>
             </div>
           )}
@@ -726,7 +760,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                   Danh mục chuyên ngành
                 </Button>
                 <h2 className="text-base font-semibold">{activeTopic.name}</h2>
-                <span className="text-xs text-muted-foreground">
+                <span className="text-xs text-muted-foreground tabular-nums">
                   ({filteredTopicWords.length.toLocaleString('vi-VN')} từ)
                 </span>
                 <Input
@@ -749,7 +783,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                   >
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-baseline gap-2">
-                        <span className="text-base font-semibold">{w.w}</span>
+                        <span className="text-base font-bold text-ja">{w.w}</span>
                         <span className="text-xs text-muted-foreground">{w.r}</span>
                       </div>
                       <p className="mt-0.5 text-xs text-muted-foreground">{w.m}</p>
@@ -759,7 +793,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                         type="button"
                         size="icon"
                         variant="ghost"
-                        className="size-7"
+                        className="size-7 text-ja hover:bg-ja-soft"
                         onClick={() => speakText(w.w, 'ja-JP')}
                         aria-label={`Phát âm ${w.w}`}
                       >
@@ -768,11 +802,11 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                       <Button
                         type="button"
                         size="sm"
-                        variant="ghost"
-                        className="text-indigo-600 dark:text-indigo-400"
+                        variant="link"
+                        className="h-7 px-2 text-xs"
                         onClick={() => onLookupWord(w.w)}
                       >
-                        Tra →
+                        Tra <ArrowRight className="size-3" />
                       </Button>
                     </div>
                   </Card>
@@ -782,7 +816,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
               {visibleCount < filteredTopicWords.length && (
                 <div className="flex justify-center pt-2">
                   <Button type="button" variant="outline" onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}>
-                    Xem thêm ({filteredTopicWords.length - visibleCount} từ còn lại)
+                    Xem thêm ({(filteredTopicWords.length - visibleCount).toLocaleString('vi-VN')} từ còn lại)
                   </Button>
                 </div>
               )}
@@ -797,7 +831,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                   placeholder="Tìm tên chuyên ngành (IT, Y tế, Kinh tế, Cơ khí, Xe cộ...)"
                   className="w-full sm:w-96"
                 />
-                <span className="text-xs text-muted-foreground">
+                <span className="text-xs text-muted-foreground tabular-nums">
                   {specIndex.groups.length} nhóm + {specIndex.standalone.length} lĩnh vực ·{' '}
                   {specIndex.totalWords.toLocaleString('vi-VN')} từ
                 </span>
@@ -826,23 +860,27 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                             onClick={() => setOpenGroupCode(openGroupCode === g.code ? null : g.code)}
                             className="flex w-full items-center justify-between text-left"
                           >
-                            <span className="flex items-center gap-1.5 font-semibold text-sm">
-                              <Folder className="size-4 text-sky-500" />
+                            <span className="flex items-center gap-1.5 text-sm font-semibold">
+                              <Folder className="size-4 text-ja" />
                               {g.name}
                             </span>
-                            <span className="text-xs text-muted-foreground">{g.items.length} mục</span>
+                            <span className="text-xs text-muted-foreground tabular-nums">
+                              {g.items.length} mục
+                            </span>
                           </button>
                           {expanded && (
-                            <ul className="mt-2.5 flex flex-col gap-1 border-t border-border pt-2">
+                            <ul className="mt-2.5 flex flex-col gap-1 border-t border-border-subtle pt-2">
                               {g.items.map((it) => (
                                 <li key={it.code}>
                                   <button
                                     type="button"
                                     onClick={() => void openSpecializedTopic(it)}
-                                    className="flex w-full items-center justify-between gap-2 rounded-lg px-2 py-1 text-left text-xs hover:bg-accent"
+                                    className="flex w-full items-center justify-between gap-2 rounded-md px-2 py-1 text-left text-xs hover:bg-muted"
                                   >
                                     <span className="truncate">{it.name}</span>
-                                    <span className="shrink-0 text-muted-foreground">{it.count}</span>
+                                    <span className="shrink-0 text-muted-foreground tabular-nums">
+                                      {it.count}
+                                    </span>
                                   </button>
                                 </li>
                               ))}
@@ -869,10 +907,12 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                         key={it.code}
                         type="button"
                         onClick={() => void openSpecializedTopic(it)}
-                        className="flex items-center justify-between gap-2 rounded-xl border border-border bg-card px-3.5 py-2.5 text-left text-xs hover:bg-accent"
+                        className="flex items-center justify-between gap-2 rounded-lg border border-border bg-card px-3.5 py-2.5 text-left text-xs transition-colors hover:border-ja-border hover:bg-ja-soft/50"
                       >
                         <span className="truncate font-medium">{it.name}</span>
-                        <span className="shrink-0 text-muted-foreground">{it.count.toLocaleString('vi-VN')}</span>
+                        <span className="shrink-0 text-muted-foreground tabular-nums">
+                          {it.count.toLocaleString('vi-VN')}
+                        </span>
                       </button>
                     ))}
                 </div>
@@ -887,16 +927,23 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
         <div className="flex flex-col gap-4">
           {premMissing || !premIndex ? (
             <Card className="border-dashed p-6 text-sm">
-              <h2 className="font-semibold">Chưa đồng bộ sổ tay Hanzii VIP cục bộ</h2>
+              <h2 className="font-semibold">Chưa có dữ liệu chuyên đề Hanzii cá nhân</h2>
               <p className="mt-1.5 text-xs text-muted-foreground">
-                Đăng nhập tài khoản VIP trên hanzii.net, mở DevTools → Network → bấm vào một sổ tay Cao cấp để lấy header{' '}
-                <code>Authorization</code>, rồi chạy cục bộ trong terminal PowerShell:
+                Mục này chỉ hiển thị khi bạn tự đồng bộ sổ tay Hanzii VIP về máy cá nhân.
               </p>
-              <pre className="mt-3 overflow-x-auto rounded-xl bg-muted p-3 text-xs">
+              <details className="mt-3 text-xs">
+                <summary className="cursor-pointer font-medium text-ja hover:underline">
+                  Hướng dẫn đồng bộ (dành cho nhà phát triển)
+                </summary>
+                <p className="mt-2 text-muted-foreground">
+                  Lấy header <code>Authorization</code> từ phiên đăng nhập hanzii.net rồi chạy trong PowerShell:
+                </p>
+                <pre className="mt-2 overflow-x-auto rounded-lg border border-border-subtle bg-muted p-3 text-xs">
 {`$env:HANZII_TOKEN = "<header Authorization của bạn>"
 pnpm data:fetch
 pnpm data:build`}
-              </pre>
+                </pre>
+              </details>
             </Card>
           ) : activePremTopic ? (
             <>
@@ -914,7 +961,7 @@ pnpm data:build`}
                   Danh mục chuyên đề Hanzii
                 </Button>
                 <h2 className="text-base font-semibold">{activePremTopic.name}</h2>
-                <span className="text-xs text-muted-foreground">
+                <span className="text-xs text-muted-foreground tabular-nums">
                   ({filteredPremWords.length.toLocaleString('vi-VN')} từ)
                 </span>
                 <Input
@@ -924,7 +971,7 @@ pnpm data:build`}
                     setPremQuery(e.target.value);
                     setVisibleCount(PAGE_SIZE);
                   }}
-                  placeholder="Lọc theo Hán tự, pinyin, Hán Việt, nghĩa..."
+                  placeholder="Lọc theo Hán tự, pinyin, nghĩa..."
                   className="ml-auto w-full sm:w-72"
                 />
               </div>
@@ -937,20 +984,19 @@ pnpm data:build`}
                   >
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-baseline gap-2">
-                        <span className="text-lg font-semibold">{w.w}</span>
-                        {w.trad && <span className="text-xs text-muted-foreground">({w.trad})</span>}
+                        <span className="text-lg font-bold text-zh">{w.w}</span>
+                        {w.trad && w.trad !== w.w && <span className="text-xs text-muted-foreground">({w.trad})</span>}
                         <span className="text-xs text-muted-foreground">{w.p}</span>
-                        {w.hv && <span className="text-[11px] uppercase text-muted-foreground">[{w.hv}]</span>}
                       </div>
-                      <p className="mt-0.5 text-xs text-muted-foreground">{w.m}</p>
-                      {w.mJa && <p className="mt-0.5 text-[11px] text-muted-foreground">Nhật: {w.mJa}</p>}
+                      <p className="mt-0.5 text-xs text-foreground/90">{w.m}</p>
+                      {w.mJa && <p className="mt-0.5 text-[11px] text-ja">Nhật: {w.mJa}</p>}
                     </div>
                     <div className="flex shrink-0 items-center gap-1">
                       <Button
                         type="button"
                         size="icon"
                         variant="ghost"
-                        className="size-7"
+                        className="size-7 text-zh hover:bg-zh-soft"
                         onClick={() => speakText(w.w, 'zh-CN')}
                         aria-label={`Phát âm ${w.w}`}
                       >
@@ -959,11 +1005,11 @@ pnpm data:build`}
                       <Button
                         type="button"
                         size="sm"
-                        variant="ghost"
-                        className="text-indigo-600 dark:text-indigo-400"
+                        variant="link"
+                        className="h-7 px-2 text-xs"
                         onClick={() => onLookupWord(w.w)}
                       >
-                        Tra →
+                        Tra <ArrowRight className="size-3" />
                       </Button>
                     </div>
                   </Card>
@@ -973,7 +1019,7 @@ pnpm data:build`}
               {visibleCount < filteredPremWords.length && (
                 <div className="flex justify-center pt-2">
                   <Button type="button" variant="outline" onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}>
-                    Xem thêm ({filteredPremWords.length - visibleCount} từ còn lại)
+                    Xem thêm ({(filteredPremWords.length - visibleCount).toLocaleString('vi-VN')} từ còn lại)
                   </Button>
                 </div>
               )}
@@ -988,7 +1034,7 @@ pnpm data:build`}
                   placeholder="Tìm chuyên đề Hanzii (Lượng từ, Kinh tế, IT...)"
                   className="w-full sm:w-96"
                 />
-                <span className="text-xs text-muted-foreground">
+                <span className="text-xs text-muted-foreground tabular-nums">
                   {premIndex.topics.length} sổ tay · {premIndex.totalWords.toLocaleString('vi-VN')} từ
                 </span>
               </div>
@@ -1004,12 +1050,14 @@ pnpm data:build`}
                       key={t.slug}
                       type="button"
                       onClick={() => void openPremTopic(t)}
-                      className={`flex items-center justify-between gap-2 rounded-xl border border-border bg-card px-3.5 py-2.5 text-left text-xs hover:bg-accent ${
+                      className={`flex items-center justify-between gap-2 rounded-lg border border-border bg-card px-3.5 py-2.5 text-left text-xs transition-colors hover:border-zh-border hover:bg-zh-soft/45 ${
                         idx >= 30 ? 'deferred-card' : ''
                       }`}
                     >
                       <span className="truncate font-medium">{t.name}</span>
-                      <span className="shrink-0 text-muted-foreground">{t.count.toLocaleString('vi-VN')} từ</span>
+                      <span className="shrink-0 text-muted-foreground tabular-nums">
+                        {t.count.toLocaleString('vi-VN')} từ
+                      </span>
                     </button>
                   ))}
               </div>
@@ -1049,7 +1097,7 @@ pnpm data:build`}
                 setExtraQuery(e.target.value);
                 setVisibleCount(PAGE_SIZE);
               }}
-              placeholder="Tìm từ, kana/romaji, Hán Việt, nghĩa..."
+              placeholder="Tìm từ, kana/romaji, nghĩa..."
               className="ml-auto w-full sm:w-72"
             />
           </div>
@@ -1059,11 +1107,10 @@ pnpm data:build`}
               <Card key={`${it.w}-${idx}`} className={`flex flex-col gap-1.5 p-3.5 ${idx >= 12 ? 'deferred-card' : ''}`}>
                 <div className="flex items-start justify-between gap-2">
                   <div className="flex flex-wrap items-baseline gap-2">
-                    <span className="text-lg font-semibold">{it.w}</span>
+                    <span className="text-lg font-bold text-ja">{it.w}</span>
                     <span className="text-xs text-muted-foreground">{it.r}</span>
-                    {it.hv && <span className="text-[11px] uppercase text-muted-foreground">[{it.hv}]</span>}
                     {it.l && (
-                      <Badge variant="secondary" className="bg-indigo-50 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300">
+                      <Badge variant="ja" className="text-[10px]">
                         {it.l}
                       </Badge>
                     )}
@@ -1073,7 +1120,7 @@ pnpm data:build`}
                       type="button"
                       size="icon"
                       variant="ghost"
-                      className="size-7"
+                      className="size-7 text-ja hover:bg-ja-soft"
                       onClick={() => speakText(it.w, 'ja-JP')}
                       aria-label={`Phát âm ${it.w}`}
                     >
@@ -1082,11 +1129,11 @@ pnpm data:build`}
                     <Button
                       type="button"
                       size="sm"
-                      variant="ghost"
-                      className="text-indigo-600 dark:text-indigo-400"
+                      variant="link"
+                      className="h-7 px-2 text-xs"
                       onClick={() => onLookupWord(it.w)}
                     >
-                      Tra →
+                      Tra <ArrowRight className="size-3" />
                     </Button>
                   </div>
                 </div>
@@ -1099,7 +1146,7 @@ pnpm data:build`}
                         key={o}
                         type="button"
                         onClick={() => speakText(o, 'ja-JP')}
-                        className="rounded-md bg-rose-50 px-2 py-0.5 font-medium text-rose-700 hover:bg-rose-100 dark:bg-rose-950/60 dark:text-rose-300"
+                        className="rounded-md border border-zh-border bg-zh-soft px-2 py-0.5 font-medium text-zh hover:bg-zh-soft/75"
                       >
                         {o}
                       </button>
@@ -1113,7 +1160,7 @@ pnpm data:build`}
           {visibleCount < filteredExtras.length && (
             <div className="flex justify-center pt-2">
               <Button type="button" variant="outline" onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}>
-                Xem thêm ({filteredExtras.length - visibleCount} mục còn lại)
+                Xem thêm ({(filteredExtras.length - visibleCount).toLocaleString('vi-VN')} mục còn lại)
               </Button>
             </div>
           )}
@@ -1121,7 +1168,7 @@ pnpm data:build`}
       )}
 
       <p className="pt-2 text-center text-[11px] text-muted-foreground">
-        Nguồn trục chính: Coursera HSK 1–6 (từ vựng &amp; ngữ pháp) đối chiếu chọn lọc với YouTube JLPT N5–N4 và dữ liệu thứ tự nét.
+        Nguồn trục chính: Coursera HSK 1–6 (từ vựng &amp; ngữ pháp) đối chiếu chọn lọc với YouTube JLPT N5–N4.
       </p>
     </section>
   );
