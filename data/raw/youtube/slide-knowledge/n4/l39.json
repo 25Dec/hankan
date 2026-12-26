@@ -1,0 +1,408 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 39,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 39,
+      "videoId": "nRj6Enko4fc",
+      "videoTitle": "Minna 2 Vocabulary - Lesson 39 - Learn Japanese Minna no Nihongo 2 | Learn Basic Japanese N4 for ...",
+      "videoUrl": "https://www.youtube.com/watch?v=nRj6Enko4fc&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=39",
+      "durationSec": 3366.6,
+      "slideCount": 97
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 14,
+      "videoId": "UMAM5dABAzk",
+      "videoTitle": "Mina Grammar 2 - Lesson 39 [NEW VERSION] - Learn Japanese Minna No Nihongo 2 | Learn Japanese N4 ...",
+      "videoUrl": "https://www.youtube.com/watch?v=UMAM5dABAzk&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=14",
+      "durationSec": 2901.2,
+      "slideCount": 21
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "答えます",
+      "r": "こたえます",
+      "m": "trả lời",
+      "ex": "しつもんが むずかしくて こたえられない。"
+    },
+    {
+      "n": 2,
+      "w": "倒れます",
+      "r": "たおれます",
+      "m": "đổ",
+      "ex": "じしんで ビルが たおれてしまいました。"
+    },
+    {
+      "n": 3,
+      "w": "通ります",
+      "r": "とおります",
+      "m": "đi qua",
+      "ex": "ここは バスが とおりますか？",
+      "exVi": "Ở đây có bus đi qua không ạ?"
+    },
+    {
+      "n": 4,
+      "w": "死にます",
+      "r": "しにます",
+      "m": "chết",
+      "ex": "いぬは しんでしまって さびしいです。",
+      "note": "Phần đầu câu bị cô giáo che trên slide; đối chiếu transcript 7:59 (lộ trợ từ は)."
+    },
+    {
+      "n": 5,
+      "w": "びっくりします",
+      "r": "びっくりします",
+      "m": "giật mình",
+      "ex": "とつぜん ドアが しまって びっくりした。",
+      "note": "Phần đầu câu bị cô giáo che trên slide; đối chiếu transcript 9:30–9:47."
+    },
+    {
+      "n": 6,
+      "w": "がっかりします",
+      "r": "がっかりします",
+      "m": "thất vọng",
+      "ex": "それを きいて がっかりした。"
+    },
+    {
+      "n": 7,
+      "w": "安心します",
+      "r": "あんしんします",
+      "m": "yên tâm",
+      "ex": "わたしは こどもたちが げんきで あんしんした。"
+    },
+    {
+      "n": 8,
+      "w": "けんかします",
+      "r": "けんかします",
+      "m": "cãi nhau",
+      "ex": "きみじかなので かれと けんかした。",
+      "exVi": "Vì thiếu kiên nhẫn nên tôi đã cãi nhau với anh ta."
+    },
+    {
+      "n": 9,
+      "w": "離婚します",
+      "r": "りこんします",
+      "m": "ly hôn",
+      "ex": "かれらは りこんした のを しっていますか？"
+    },
+    {
+      "n": 10,
+      "w": "太ります",
+      "r": "ふとります",
+      "m": "béo ra"
+    },
+    {
+      "n": 11,
+      "w": "やせます",
+      "r": "やせます",
+      "m": "gầy",
+      "ex": "あれ？やせたんじゃない？"
+    },
+    {
+      "n": 12,
+      "w": "複雑",
+      "r": "ふくざつ",
+      "m": "phức tạp",
+      "ex": "やりかたが ふくざつで よく わかりませんでした。",
+      "exVi": "Cách làm phức tạp nên tôi không hiểu lắm."
+    },
+    {
+      "n": 13,
+      "w": "邪魔",
+      "r": "じゃま",
+      "m": "vướng"
+    },
+    {
+      "n": 14,
+      "w": "硬い",
+      "r": "かたい",
+      "m": "cứng",
+      "ex": "にくが かたくて きれない。"
+    },
+    {
+      "n": 15,
+      "w": "軟らかい",
+      "r": "やわらかい",
+      "m": "mềm",
+      "ex": "なべに みずを たくさん いれたので ごはんが やわらかくなりすぎた。"
+    },
+    {
+      "n": 16,
+      "w": "汚い",
+      "r": "きたない",
+      "m": "bẩn"
+    },
+    {
+      "n": 17,
+      "w": "うれしい",
+      "r": "うれしい",
+      "m": "vui",
+      "ex": "かれらが けっこんする のを しって うれしいです。"
+    },
+    {
+      "n": 18,
+      "w": "悲しい",
+      "r": "かなしい",
+      "m": "buồn"
+    },
+    {
+      "n": 19,
+      "w": "恥ずかしい",
+      "r": "はずかしい",
+      "m": "xấu hổ, ngượng",
+      "ex": "かのじょは はずかしくて せきめんした。"
+    },
+    {
+      "n": 20,
+      "w": "首相",
+      "r": "しゅしょう",
+      "m": "thủ tướng"
+    },
+    {
+      "n": 21,
+      "w": "地震",
+      "r": "じしん",
+      "m": "động đất"
+    },
+    {
+      "n": 22,
+      "w": "津波",
+      "r": "つなみ",
+      "m": "sóng thần"
+    },
+    {
+      "n": 23,
+      "w": "台風",
+      "r": "たいふう",
+      "m": "bão",
+      "ex": "こんしゅうは たいふうが くるでしょう。"
+    },
+    {
+      "n": 24,
+      "w": "雷",
+      "r": "かみなり",
+      "m": "sấm",
+      "ex": "かみなりで あかちゃんが おきてしまった。",
+      "note": "Ví dụ trên slide bị mờ; đối chiếu transcript 32:36–32:51."
+    },
+    {
+      "n": 25,
+      "w": "火事",
+      "r": "かじ",
+      "m": "hỏa hoạn",
+      "ex": "きのう きんじょで かじが あったよ。",
+      "note": "Phần đầu câu bị cô giáo che trên slide; đối chiếu transcript 33:28–33:37."
+    },
+    {
+      "n": 26,
+      "w": "事故",
+      "r": "じこ",
+      "m": "sự cố",
+      "ex": "じこが あって でんしゃが おくれてしまった。"
+    },
+    {
+      "n": 27,
+      "w": "ハイキング",
+      "r": "ハイキング",
+      "m": "dã ngoại",
+      "ex": "わたしは ハイキングに いく つもりです。",
+      "exVi": "Tôi dự định sẽ đi dã ngoại.",
+      "note": "Phần đầu câu bị cô giáo che trên slide; đối chiếu transcript 35:37."
+    },
+    {
+      "n": 28,
+      "w": "見合い",
+      "r": "みあい",
+      "m": "xem mặt",
+      "ex": "わたしと おっとは おみあいで しりあいました。",
+      "note": "Slide ghi kèm tiền tố 「お」 (「お」見合い / おみあい)."
+    },
+    {
+      "n": 29,
+      "w": "操作",
+      "r": "そうさ",
+      "m": "thao tác",
+      "ex": "この あたらしい パソコンは そうさが かんたんです。"
+    },
+    {
+      "n": 30,
+      "w": "会場",
+      "r": "かいじょう",
+      "m": "hội trường",
+      "ex": "かいじょうは まだ ひらいていません。",
+      "exVi": "Hội trường vẫn chưa mở cửa."
+    },
+    {
+      "n": 31,
+      "w": "～代",
+      "r": "～だい",
+      "m": "phí～, tiền ～",
+      "ex": "でんきだいって ふつうは どのくらい？",
+      "exVi": "Tiền điện nhà cậu thường khoảng bao nhiêu đấy?"
+    },
+    {
+      "n": 32,
+      "w": "～屋",
+      "r": "～や",
+      "m": "người bán ～",
+      "ex": "さっき パンやに でんわして パンを ちゅうもんしておきました。",
+      "exVi": "Khi nãy con đã gọi cho cô bán bánh mỳ và đặt sẵn bánh rồi mẹ."
+    },
+    {
+      "n": 33,
+      "w": "フロント",
+      "r": "フロント",
+      "m": "lễ tân",
+      "ex": "フロントに たっている かたは やまもとぶちょうです。"
+    },
+    {
+      "n": 34,
+      "w": "～号室",
+      "r": "～ごうしつ",
+      "m": "số phòng ～",
+      "ex": "かれは ごごうしつを かりようと おもっている。"
+    },
+    {
+      "n": 35,
+      "w": "タオル",
+      "r": "タオル",
+      "m": "khăn tắm",
+      "ex": "おふろに はいる まえに、タオルを とっておきました。",
+      "note": "Phần đầu câu bị cô giáo che trên slide; đối chiếu transcript 44:46."
+    },
+    {
+      "n": 36,
+      "w": "せっけん",
+      "r": "せっけん",
+      "m": "xà phòng",
+      "ex": "せっけんが なくなって、いますぐ かいに いかないと。",
+      "note": "Phần giữa câu bị cô giáo che trên slide; đối chiếu transcript 45:43."
+    },
+    {
+      "n": 37,
+      "w": "大勢",
+      "r": "おおぜい",
+      "m": "nhiều (người)",
+      "ex": "とうきょうには かんこうきゃくが おおぜい いる。",
+      "note": "Phần đầu câu bị cô giáo che trên slide; đối chiếu transcript 48:04."
+    },
+    {
+      "n": 38,
+      "w": "お疲れさまでした",
+      "r": "おつかれさまでした",
+      "m": "anh/chị đã vất vả",
+      "ex": "学生：せんせい、ありがとうございました。 先生：おつかれさまでした。",
+      "note": "Phần giữa hội thoại bị cô giáo che trên slide; đối chiếu transcript 48:48–48:58."
+    },
+    {
+      "n": 39,
+      "w": "伺います",
+      "r": "うかがいます",
+      "m": "tôi sẽ đến chỗ anh/chị"
+    },
+    {
+      "n": 40,
+      "w": "途中で",
+      "r": "とちゅうで",
+      "m": "trên đường",
+      "ex": "いえに もどる とちゅうで かれに あいました。",
+      "note": "Slide copy-paste nhầm Hán-Việt là Đại - thế (từ mục 37 大勢) thay vì Đồ - trung."
+    },
+    {
+      "n": 41,
+      "w": "トラック",
+      "r": "トラック",
+      "m": "xe tải"
+    },
+    {
+      "n": 42,
+      "w": "ぶつかります",
+      "r": "ぶつかります",
+      "m": "đâm, va chạm",
+      "ex": "そらが くらくて くるまは かべに ぶつかった。"
+    },
+    {
+      "n": 43,
+      "w": "大人",
+      "r": "おとな",
+      "m": "người lớn"
+    },
+    {
+      "n": 44,
+      "w": "洋服",
+      "r": "ようふく",
+      "m": "quần áo"
+    },
+    {
+      "n": 45,
+      "w": "西洋化します",
+      "r": "せいようかします",
+      "m": "Âu Mỹ hóa"
+    },
+    {
+      "n": 46,
+      "w": "合います",
+      "r": "あいます",
+      "m": "hợp với"
+    },
+    {
+      "n": 47,
+      "w": "今では",
+      "r": "いまでは",
+      "m": "bây giờ"
+    },
+    {
+      "n": 48,
+      "w": "成人式",
+      "r": "せいじんしき",
+      "m": "lễ trưởng thành",
+      "note": "Bổ sung từ transcript 55:39 (không có slide bảng tổng kết)."
+    },
+    {
+      "n": 49,
+      "w": "伝統的",
+      "r": "でんとうてき",
+      "m": "mang tính truyền thống",
+      "note": "Bổ sung từ transcript 55:46 (không có slide bảng tổng kết)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Vて・Vなくて・Aいくて・Aなで (Vì... nên...)",
+      "syn": "Biểu thị nguyên nhân — vế sau thường là cảm giác tâm trạng, động từ thể khả năng/trạng thái, hoặc tình huống trong quá khứ",
+      "ex": "誕生日で たくさん プレゼントを もらって、うれしかったです。 / 母の 元気な こえを 聞いて、安心しました。 / 試験に 合格して、うれしかったです。 / 家族に 会えなくて、さびしいです。 / スピーチが 上手に できなくて、恥ずかしかったです。 / 事故が あって、バスが 遅れてしまいました。 / 車と ぶつかって、大怪我した。",
+      "note": "Chú ý: Không dùng với ý muốn, mệnh lệnh, lời mời, nhờ vả ở vế sau (khi đó dùng から). Trình tự thời gian chặt chẽ: vế trước xảy ra trước."
+    },
+    {
+      "n": 2,
+      "t": "N で (Vì, Do N...)",
+      "syn": "Chỉ nguyên nhân do danh từ chỉ hiện tượng tự nhiên hoặc biến cố (tai nạn, động đất, sóng thần, hỏa hoạn...)",
+      "ex": "火事で 京都の 古いお寺が 焼けて しまいました。",
+      "note": "Slide #13 câu dịch tiếng Việt ghi nhầm 'toukyou', câu tiếng Nhật là 京都 (Kyoto)."
+    },
+    {
+      "n": 3,
+      "t": "V/Aい(TTT)・Aな/N(TTT bỏ だ + な) ので (Bởi vì...)",
+      "syn": "Nêu nguyên nhân khách quan, nhẹ nhàng khiến người nghe không cảm thấy bị ép buộc (thường dùng xin phép)",
+      "note": "Không dùng mệnh lệnh, cấm đoán ở mệnh đề sau. Muốn lịch sự hơn có thể dùng ので với thể lịch sự."
+    },
+    {
+      "n": 4,
+      "t": "N の / Vる + 途中で (Trong lúc, khi đang...)",
+      "syn": "Diễn tả sự gián đoạn 1 sự việc chưa kết thúc thì bị ngăn lại hoặc xảy ra 1 việc khác",
+      "ex": "学校に 来る 途中で 財布を わすれたのに きついた。"
+    }
+  ]
+}

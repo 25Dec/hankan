@@ -1,0 +1,332 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 36,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 36,
+      "videoId": "wKly0uBBXrI",
+      "videoTitle": "Từ vựng minna 2 - Bài 36 - Học Tiếng Nhật Minna no nihongo 2 - Học tiếng nhật cơ bản N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=wKly0uBBXrI&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=36",
+      "durationSec": 2325.7,
+      "slideCount": 46
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 11,
+      "videoId": "KoytJtci5dA",
+      "videoTitle": "Ngữ pháp Mina 2 - Bài 36 [BẢN MỚI] - Học Tiếng Nhật Minna No Nihongo 2 | Học Tiếng Nhật N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=KoytJtci5dA&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=11",
+      "durationSec": 2397.2,
+      "slideCount": 28
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "あいます",
+      "r": "あいます",
+      "m": "gặp (tai nạn)",
+      "ex": "A：なにか しんぱいなことが あるんですか？ B：リさんは まだ きていません。なんか あったかな？"
+    },
+    {
+      "n": 2,
+      "w": "貯金します",
+      "r": "ちょきんします",
+      "m": "tiết kiệm",
+      "ex": "にほんに りゅうがくするために ちょきんしています。"
+    },
+    {
+      "n": 3,
+      "w": "過ぎます",
+      "r": "すぎます",
+      "m": "quá",
+      "ex": "よる くじを すぎたら なにも たべないように しています。"
+    },
+    {
+      "n": 4,
+      "w": "慣れます",
+      "r": "なれます",
+      "m": "quen với",
+      "ex": "にほんの せいかつに なれるように がんばって にほんごを べんきょうしています。",
+      "exVi": "Để quen với cuộc sống ở Nhật, tôi đang cố gắng học tiếng Nhật."
+    },
+    {
+      "n": 5,
+      "w": "腐ります",
+      "r": "くさります",
+      "m": "bị hỏng, thiu",
+      "ex": "くさった ものは たべない ほうが いいですよ。"
+    },
+    {
+      "n": 6,
+      "w": "剣道",
+      "r": "けんどう",
+      "m": "kiếm đạo",
+      "ex": "ベトナムに かえっても けんどうの べんきょうを つづけるつもりです。",
+      "exVi": "Dù về Việt Nam nhưng tôi dự định vẫn tiếp tục học Kiếm đạo."
+    },
+    {
+      "n": 7,
+      "w": "柔道",
+      "r": "じゅうどう",
+      "m": "judo",
+      "ex": "じゅうどうに きょうみが ありますか？"
+    },
+    {
+      "n": 8,
+      "w": "ラッシュ",
+      "r": "ラッシュ",
+      "m": "tắc đường, giờ cao điểm"
+    },
+    {
+      "n": 9,
+      "w": "宇宙",
+      "r": "うちゅう",
+      "m": "vũ trụ",
+      "ex": "かれは 「いつか うちゅうに いってみたい」と いっていました。"
+    },
+    {
+      "n": 10,
+      "w": "曲",
+      "r": "きょく",
+      "m": "ca khúc, bản nhạc"
+    },
+    {
+      "n": 11,
+      "w": "毎週",
+      "r": "まいしゅう",
+      "m": "mỗi tuần",
+      "ex": "まいしゅう れんしゅうすれば およげるように なります。"
+    },
+    {
+      "n": 12,
+      "w": "毎月",
+      "r": "まいつき",
+      "m": "hàng tháng",
+      "note": "Slide đánh trùng số #12 với 毎年."
+    },
+    {
+      "n": 12,
+      "w": "毎年",
+      "r": "まいとし",
+      "m": "mỗi năm",
+      "note": "Slide đánh trùng số #12 với 毎月."
+    },
+    {
+      "n": 13,
+      "w": "このごろ",
+      "r": "このごろ",
+      "m": "dạo này",
+      "ex": "ざんぎょうが おおくて つかれが たまってる。",
+      "exVi": "... việc nhiều nên tôi cảm thấy mệt mỏi."
+    },
+    {
+      "n": 14,
+      "w": "やっと",
+      "r": "やっと",
+      "m": "cuối cùng",
+      "ex": "やっと しごとが おわった。"
+    },
+    {
+      "n": 15,
+      "w": "かなり",
+      "r": "かなり",
+      "m": "khá là",
+      "ex": "ぜんかいの しけんは かなり むずかしかった。"
+    },
+    {
+      "n": 16,
+      "w": "必ず",
+      "r": "かならず",
+      "m": "nhất định",
+      "ex": "かならず にほんごを はなせるように なります！"
+    },
+    {
+      "n": 17,
+      "w": "絶対に",
+      "r": "ぜったいに",
+      "m": "nhất định là, tuyệt đối",
+      "ex": "あしたは ぜったい わすれないように します。",
+      "exVi": "Ngày mai cố gắng tuyệt đối không được quên."
+    },
+    {
+      "n": 18,
+      "w": "上手に",
+      "r": "じょうずに",
+      "m": "giỏi",
+      "ex": "はやく にほんごが じょうずに なりたいです。",
+      "exVi": "Tôi muốn nhanh giỏi tiếng Nhật."
+    },
+    {
+      "n": 18,
+      "w": "お客様",
+      "r": "おきゃくさま",
+      "m": "quý khách",
+      "ex": "...を したら、すぐに あやまる ひつようが あります。",
+      "note": "Slide đánh trùng số #18 (sau #20)."
+    },
+    {
+      "n": 19,
+      "w": "できるだけ",
+      "r": "できるだけ",
+      "m": "trong khả năng có thể",
+      "ex": "できるだけ はやく いえに かえるように します。",
+      "exVi": "Tôi cố gắng về nhà sớm nhất có thể."
+    },
+    {
+      "n": 20,
+      "w": "ほとんど",
+      "r": "ほとんど",
+      "m": "hầu hết, phần lớn",
+      "ex": "ほとんどの にほんじんは すしが すきです。",
+      "exVi": "Hầu hết người Nhật Bản đều thích sushi."
+    },
+    {
+      "n": 21,
+      "w": "特別",
+      "r": "とくべつ",
+      "m": "đặc biệt",
+      "note": "Slide ghi (特別な) とくべつな — đã lược bỏ な."
+    },
+    {
+      "n": 22,
+      "w": "水泳",
+      "r": "すいえい",
+      "m": "bơi",
+      "ex": "A：すいえいが すきですか？ B：うん、すきだよ。まいにち べんきょうした あと すいえいしています。",
+      "exVi": "A: cậu có thích bơi không? B: Mình có. Mỗi ngày sau khi học xong mình đều đi bơi cả."
+    },
+    {
+      "n": 23,
+      "w": "違います",
+      "r": "ちがいます",
+      "m": "khác, sai",
+      "note": "Frame đã trích xuất chỉ có (違います) ちがいます, thiếu nghĩa/ví dụ; bổ sung nghĩa theo Minna no Nihongo."
+    },
+    {
+      "n": 24,
+      "w": "していらっしゃいます",
+      "r": "していらっしゃいます",
+      "m": "đang làm",
+      "note": "Slide đánh số #24 trước #22 (trùng số với チャレンジします)."
+    },
+    {
+      "n": 24,
+      "w": "チャレンジします",
+      "r": "チャレンジします",
+      "m": "thử sức",
+      "ex": "チャレンジしましょう。"
+    },
+    {
+      "n": 25,
+      "w": "気持ち",
+      "r": "きもち",
+      "m": "tâm thế, cảm xúc",
+      "ex": "じぶんの きもちを つたえれば いいですね。"
+    },
+    {
+      "n": 26,
+      "w": "乗り物",
+      "r": "のりもの",
+      "m": "phương tiện đi lại"
+    },
+    {
+      "n": 27,
+      "w": "～世紀",
+      "r": "～せいき",
+      "m": "thế kỉ",
+      "note": "Từ bảng tổng hợp #45; số thứ tự bị che."
+    },
+    {
+      "n": 28,
+      "w": "遠く",
+      "r": "とおく",
+      "m": "nơi xa",
+      "note": "Từ bảng tổng hợp #45; số thứ tự bị che."
+    },
+    {
+      "n": 29,
+      "w": "珍しい",
+      "r": "めずらしい",
+      "m": "hiếm",
+      "note": "Từ bảng tổng hợp #45; số thứ tự bị che."
+    },
+    {
+      "n": 30,
+      "w": "汽車",
+      "r": "きしゃ",
+      "m": "tàu lửa"
+    },
+    {
+      "n": 31,
+      "w": "汽船",
+      "r": "きせん",
+      "m": "tàu thủy"
+    },
+    {
+      "n": 32,
+      "w": "大勢の～",
+      "r": "おおぜい",
+      "m": "nhiều ～"
+    },
+    {
+      "n": 33,
+      "w": "運びます",
+      "r": "はこびます",
+      "m": "vận chuyển"
+    },
+    {
+      "n": 34,
+      "w": "利用します",
+      "r": "りようします",
+      "m": "sử dụng"
+    },
+    {
+      "n": 35,
+      "w": "自由に",
+      "r": "じゆうに",
+      "m": "thoải mái"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Vる / Vない + ～ように～ (Để...)",
+      "syn": "Mệnh đề 1 chỉ mục đích; mệnh đề 2 là hành động có chủ ý để đạt mục đích đó",
+      "ex": "日本語の 新聞が 読めるように、漢字を 勉強します。 / おいしい 料理が 作れるように、料理 教室に 通っています。 / 試合に 出られるように、毎日 練習しています。 / よく 見えるように、前の 方に 座りましょう。"
+    },
+    {
+      "n": 2,
+      "t": "Vる + ようになります",
+      "syn": "Trở nên, trở thành (biến đổi trạng thái từ không thể thành có thể; thường dùng động từ khả năng)",
+      "ex": "やっと、自転車に 乗れるようになりました。"
+    },
+    {
+      "n": 3,
+      "t": "Vなく + なります",
+      "syn": "Trở nên không thể... (biến đổi sang trạng thái không thực hiện được)",
+      "ex": "太りましたから、好きな服が 着られなくなりました。 / 狭い部屋に 引っ越ししましたから、大きい家具が 置けなくなりました。"
+    },
+    {
+      "n": 4,
+      "t": "Vる / Vない + ～ようにします",
+      "syn": "Cố gắng, nỗ lực làm/không làm gì đó (ようにしています: duy trì thành thói quen đều đặn)",
+      "ex": "健康の ために 野菜を 食べるようにしています。 / できるだけ 毎日、歩くようにしています。"
+    },
+    {
+      "n": 5,
+      "t": "Vる / Vない + ようにしてください",
+      "syn": "Hãy cố gắng làm / không làm gì đó (sai khiến gián tiếp, nhẹ nhàng và lịch sự hơn てください)",
+      "ex": "体の 調子が 悪いときは、あまり 無理を しないようにしてください。",
+      "note": "Không dùng ようにしてください khi sai khiến, nhờ vả việc thực hiện ngay tại chỗ."
+    }
+  ]
+}

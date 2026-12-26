@@ -1,0 +1,302 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 31,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 31,
+      "videoId": "7fxCKPrGPi0",
+      "videoTitle": "Minna 2 Vocabulary - Lesson 31 - Learn Japanese Minna no Nihongo 2 | Learn basic Japanese N4 for ...",
+      "videoUrl": "https://www.youtube.com/watch?v=7fxCKPrGPi0&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=31",
+      "durationSec": 2140.2,
+      "slideCount": 40
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 6,
+      "videoId": "x2Fcv1NnUPY",
+      "videoTitle": "Mina Grammar 2 - Lesson 31 [NEW VERSION] - Learn Japanese Minna No Nihongo 2 | Learn Japanese N4 ...",
+      "videoUrl": "https://www.youtube.com/watch?v=x2Fcv1NnUPY&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=6",
+      "durationSec": 3113.0,
+      "slideCount": 21
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "続けます",
+      "r": "つづけます",
+      "m": "tiếp tục"
+    },
+    {
+      "n": 2,
+      "w": "見つけます",
+      "r": "みつけます",
+      "m": "tìm",
+      "ex": "よかった。なくした コップを みつけました。"
+    },
+    {
+      "n": 3,
+      "w": "受けます",
+      "r": "うけます",
+      "m": "dự [thi]",
+      "ex": "にほんごの しけんを うけようと おもっていますから、いっしょうけんめい べんきょうしています。",
+      "exVi": "Vì dự định sẽ dự thi kỳ thi tiếng Nhật nên hiện tại tôi đang rất nỗ lực học"
+    },
+    {
+      "n": 4,
+      "w": "申し込みます",
+      "r": "もうしこみます",
+      "m": "đăng ký",
+      "ex": "にほんごのうりょくしけんの エヌよんを もうしこむつもりです。"
+    },
+    {
+      "n": 5,
+      "w": "休憩します",
+      "r": "きゅうけいします",
+      "m": "nghỉ giải lao",
+      "ex": "つかれましたから、ちょっと きゅうけいしましょう。"
+    },
+    {
+      "n": 6,
+      "w": "連休",
+      "r": "れんきゅう",
+      "m": "kỳ nghỉ dài",
+      "ex": "つぎの れんきゅうに じっかに かえるつもりです。"
+    },
+    {
+      "n": 7,
+      "w": "作文",
+      "r": "さくぶん",
+      "m": "bài làm văn",
+      "ex": "子供：さくぶんは もう かきましたか。母：いいえ、まだ かいていません。",
+      "note": "Ô âm Hán-Việt trên slide bị lỗi copy-paste ghi Liên - hưu từ thẻ #6 (đúng là Tác - văn)."
+    },
+    {
+      "n": 8,
+      "w": "発表",
+      "r": "はっぴょう",
+      "m": "phát biểu",
+      "ex": "あした、がっこうで はっぴょうを するよていです。"
+    },
+    {
+      "n": 9,
+      "w": "展覧会",
+      "r": "てんらんかい",
+      "m": "cuộc triển lãm",
+      "ex": "らいしゅう てんらんかいが ありますけど、いっしょに いこうか。"
+    },
+    {
+      "n": 10,
+      "w": "結婚式",
+      "r": "けっこんしき",
+      "m": "lễ cưới",
+      "ex": "ごがつに タイへ いって ともだちの けっこんしきに さんかする よていです。"
+    },
+    {
+      "n": 11,
+      "w": "取ります",
+      "r": "とります",
+      "m": "xin [nghỉ]",
+      "ex": "らいしゅうは ふつかかん やすみを とるつもりです。"
+    },
+    {
+      "n": 12,
+      "w": "お葬式",
+      "r": "おそうしき",
+      "m": "đám tang",
+      "ex": "いまから、しりあいの おそうしきへ いこうと おもいます。",
+      "note": "Slide ghi 「お」そうしき."
+    },
+    {
+      "n": 13,
+      "w": "本社",
+      "r": "ほんしゃ",
+      "m": "trụ sở chính",
+      "note": "Frame đã trích xuất chỉ có từ vựng (本社) ほんしゃ, thiếu phần nghĩa và ví dụ; bổ sung theo Minna no Nihongo."
+    },
+    {
+      "n": 14,
+      "w": "支店",
+      "r": "してん",
+      "m": "chi nhánh",
+      "ex": "ちちは トヨタかいしゃの してんに つとめています。"
+    },
+    {
+      "n": 15,
+      "w": "教会",
+      "r": "きょうかい",
+      "m": "nhà thờ",
+      "ex": "A：しゅうまつは なにを するつもりですか。B：かぞくと きょうかいに いくつもりです。"
+    },
+    {
+      "n": 16,
+      "w": "大学院",
+      "r": "だいがくいん",
+      "m": "viện đào tạo sau đh, cao học",
+      "ex": "だいがくを そつぎょうしてから、だいがくいんで べんきょうするつもりです。"
+    },
+    {
+      "n": 17,
+      "w": "動物園",
+      "r": "どうぶつえん",
+      "m": "sở thú",
+      "ex": "... どうぶつえんに いこうと おもっています。"
+    },
+    {
+      "n": 18,
+      "w": "温泉",
+      "r": "おんせん",
+      "m": "suối nước nóng",
+      "ex": "A：あの おんせんに はいりませんか。B：はい、そうしよう"
+    },
+    {
+      "n": 19,
+      "w": "帰り",
+      "r": "かえり",
+      "m": "chiều về"
+    },
+    {
+      "n": 20,
+      "w": "お子さん",
+      "r": "おこさん",
+      "m": "con (người khác)",
+      "ex": "おこさんの なまえは もう きめてありますか？"
+    },
+    {
+      "n": 21,
+      "w": "～号",
+      "r": "～ごう",
+      "m": "số (hiệu)",
+      "ex": "たいふう きゅうごうは まだ ほんどに ちかづいていません。"
+    },
+    {
+      "n": 22,
+      "w": "ずっと",
+      "r": "ずっと",
+      "m": "suốt",
+      "ex": "ランさんが くるのを、あさから ずっと まっていました"
+    },
+    {
+      "n": 23,
+      "w": "残ります",
+      "r": "のこります",
+      "m": "còn",
+      "ex": "...を つくりすぎて、たくさん のこってしまいました。"
+    },
+    {
+      "n": 24,
+      "w": "入学試験",
+      "r": "にゅうがくしけん",
+      "m": "kì thi đầu vào",
+      "ex": "にゅうがくしけんを うけるつもりですか。"
+    },
+    {
+      "n": 25,
+      "w": "月に",
+      "r": "つきに",
+      "m": "(trong) một tháng",
+      "ex": "がいしょくは つきに なんかい いきますか？"
+    },
+    {
+      "n": 26,
+      "w": "村",
+      "r": "むら",
+      "m": "làng"
+    },
+    {
+      "n": 27,
+      "w": "卒業します",
+      "r": "そつぎょうします",
+      "m": "tốt nghiệp"
+    },
+    {
+      "n": 28,
+      "w": "映画館",
+      "r": "えいがかん",
+      "m": "rạp chiếu phim"
+    },
+    {
+      "n": 29,
+      "w": "嫌",
+      "r": "いや",
+      "m": "chán",
+      "note": "Slide ghi (嫌な) いやな — đã lược bỏ な."
+    },
+    {
+      "n": 30,
+      "w": "空",
+      "r": "そら",
+      "m": "bầu trời"
+    },
+    {
+      "n": 31,
+      "w": "閉じます",
+      "r": "とじます",
+      "m": "nhắm"
+    },
+    {
+      "n": 32,
+      "w": "都会",
+      "r": "とかい",
+      "m": "thành phố"
+    },
+    {
+      "n": 33,
+      "w": "子供たち",
+      "r": "こどもたち",
+      "m": "trẻ con, tụi nhỏ"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "意向形（Thể ý chí）",
+      "syn": "Nhóm 1: い → お+う / Nhóm 2: ます → よう / Nhóm 3: します → しよう・きます → こよう",
+      "ex": "飲みます → 飲もう / 食べます → 食べよう / します → しよう / 来ます → 来よう",
+      "note": "Slide #3 hiển thị quy tắc nhóm 1 (い → お+う); nhóm 2 & 3 bổ sung theo chapter 4–5."
+    },
+    {
+      "n": 2,
+      "t": "Vよう",
+      "syn": "Thể thông thường của Vましょう (rủ rê, đề nghị, tự nhủ)",
+      "ex": "おいしいワインをもらったから、一緒に飲もう。",
+      "note": "Dùng để mời/rủ ai đó làm gì, đưa ra đề nghị tôi sẽ làm gì, hoặc tự nhủ làm gì."
+    },
+    {
+      "n": 3,
+      "t": "Vよう ＋ と思っています。",
+      "syn": "Định làm gì đó",
+      "ex": "旅行にいくので、かばんを買おうと思っています。 / 今日は帰る時、図書館によろうと思っています。",
+      "note": "Chủ ngữ là ngôi thứ nhất. ～ようと思います: ý định xuất hiện ngay tại thời điểm nói. ～ようと思っています: ý định xuất hiện từ trước và kéo dài đến hiện tại."
+    },
+    {
+      "n": 4,
+      "t": "Vる／Vない ＋ つもりです。",
+      "syn": "Dự định làm / không làm gì",
+      "ex": "今日は品物を見るだけで、何も買わないつもりです。 (Hôm nay tôi chỉ đi ngắm đồ thôi, dự định là sẽ không mua gì cả.)",
+      "note": "Dùng cho sự việc đã quyết định chắc chắn từ trước; ý chí mạnh hơn ～ようと思っています. Không dùng cho ý định hằng ngày (寝ます, 食べます, 遊びます,...)."
+    },
+    {
+      "n": 5,
+      "t": "Vる／Nの ＋ 予定です。",
+      "syn": "Dự định / kế hoạch làm gì đó",
+      "ex": "会議は 11時までの予定です。 (Theo kế hoạch cuộc họp sẽ kéo dài đến 11 giờ.)",
+      "note": "Dùng cho quyết định mang tính chắc chắn cao của bản thân hoặc kế hoạch đã được lên sẵn của công ty, tổ chức."
+    },
+    {
+      "n": 6,
+      "t": "Vます → N",
+      "syn": "Động từ bỏ ます thành danh từ",
+      "ex": "帰ります → 帰り (trở về / chiều về)",
+      "note": "Slide #20 giới thiệu cách danh từ hóa động từ."
+    }
+  ]
+}

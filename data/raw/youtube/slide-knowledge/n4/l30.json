@@ -1,0 +1,419 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 30,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 30,
+      "videoId": "mGhlfGXPr0s",
+      "videoTitle": "Minna 2 Vocabulary - Lesson 30 - Learning Japanese Minna no Nihongo 2 | Learn Basic Japanese N4 f...",
+      "videoUrl": "https://www.youtube.com/watch?v=mGhlfGXPr0s&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=30",
+      "durationSec": 2923.7,
+      "slideCount": 56
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 5,
+      "videoId": "WswI2TCwC6U",
+      "videoTitle": "Mina Grammar 2 - Lesson 30 [NEW VERSION] - Learn Japanese Minna No Nihongo 2 | Learn Japanese N4 ...",
+      "videoUrl": "https://www.youtube.com/watch?v=WswI2TCwC6U&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=5",
+      "durationSec": 3592.6,
+      "slideCount": 34
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "貼ります",
+      "r": "はります",
+      "m": "dán",
+      "ex": "みて、この ポスターに ソン・トゥン かしゅの しゃしんが はってあります。"
+    },
+    {
+      "n": 2,
+      "w": "掛けます",
+      "r": "かけます",
+      "m": "treo",
+      "ex": "クラスの かべに ちずが かけてあります。"
+    },
+    {
+      "n": 3,
+      "w": "飾ります",
+      "r": "かざります",
+      "m": "trang trí",
+      "ex": "テーブルに はなびんが かざってあります。"
+    },
+    {
+      "n": 4,
+      "w": "並べます",
+      "r": "ならべます",
+      "m": "sắp xếp",
+      "ex": "いすは きょうしつに ならべておきます。"
+    },
+    {
+      "n": 5,
+      "w": "植えます",
+      "r": "うえます",
+      "m": "trồng",
+      "ex": "にわ ... くさん うえてあります。",
+      "note": "Phần giữa ví dụ bị giáo viên che khuất trên slide."
+    },
+    {
+      "n": 6,
+      "w": "戻します",
+      "r": "もどします",
+      "m": "để lại",
+      "ex": "この ほんを よんだら、もとのところに もどしておいてください。"
+    },
+    {
+      "n": 7,
+      "w": "まとめます",
+      "r": "まとめます",
+      "m": "thu dọn",
+      "ex": "にもつは まだ まとめてないよ。"
+    },
+    {
+      "n": 8,
+      "w": "しまいます",
+      "r": "しまいます",
+      "m": "cất",
+      "ex": "はさみは ひきだしに しまってあります。"
+    },
+    {
+      "n": 9,
+      "w": "決めます",
+      "r": "きめます",
+      "m": "quyết định",
+      "ex": "わたしたちは けっこんしきの ひどりを きめておきます。"
+    },
+    {
+      "n": 10,
+      "w": "予習します",
+      "r": "よしゅうします",
+      "m": "chuẩn bị bài",
+      "ex": "がっこうへ いく まえに よしゅうしておきます。"
+    },
+    {
+      "n": 11,
+      "w": "復習します",
+      "r": "ふくしゅうします",
+      "m": "ôn tập",
+      "ex": "いままで べんきょうしたことを ふくしゅうしましょう。"
+    },
+    {
+      "n": 12,
+      "w": "そのままにします",
+      "r": "そのままにします",
+      "m": "để nguyên như thế",
+      "ex": "まだ つかっていますから、もとのところに もどさないで、そのままにしても いいです。"
+    },
+    {
+      "n": 13,
+      "w": "授業",
+      "r": "じゅぎょう",
+      "m": "giờ học",
+      "ex": "あした れきしの じゅぎょうが ありますから、こんばん べんきょうしておきます。",
+      "note": "Slide viết nhầm じゅうぎょう (đúng là じゅぎょう)."
+    },
+    {
+      "n": 14,
+      "w": "講義",
+      "r": "こうぎ",
+      "m": "bài giảng",
+      "ex": "せんせいは こうぎを じゅんびしておきます。"
+    },
+    {
+      "n": 15,
+      "w": "ミーティング",
+      "r": "ミーティング",
+      "m": "cuộc họp",
+      "ex": "ミーティングが ありますから、しりょうを コピーしておきます。"
+    },
+    {
+      "n": 16,
+      "w": "予定",
+      "r": "よてい",
+      "m": "kế hoạch",
+      "ex": "なつやすみの よていが ありますか。"
+    },
+    {
+      "n": 17,
+      "w": "知らせます",
+      "r": "しらせます",
+      "m": "thông báo",
+      "ex": "あさっての かいぎの じかんは Bさんに しらせておいてください"
+    },
+    {
+      "n": 18,
+      "w": "ガイドブック",
+      "r": "ガイドブック",
+      "m": "sách hướng dẫn du lịch",
+      "ex": "りょこうに いく まえに、ガイドブックを かっておきます。"
+    },
+    {
+      "n": 19,
+      "w": "カレンダー",
+      "r": "カレンダー",
+      "m": "lịch",
+      "ex": "うちの かべに カレンダーが かけてあります。"
+    },
+    {
+      "n": 20,
+      "w": "ポスター",
+      "r": "ポスター",
+      "m": "poster, tờ quảng cáo",
+      "ex": "...の ちかくに ポスターが たくさん かけてあります。"
+    },
+    {
+      "n": 21,
+      "w": "予定表",
+      "r": "よていひょう",
+      "m": "lịch làm việc",
+      "ex": "かいぎしつに かけてある よていひょうを とってくれませんか。"
+    },
+    {
+      "n": 22,
+      "w": "ごみ箱",
+      "r": "ごみばこ",
+      "m": "thùng rác",
+      "ex": "この ゴミばこには ナイフが ありましたよ。"
+    },
+    {
+      "n": 23,
+      "w": "人形",
+      "r": "にんぎょう",
+      "m": "búp bê",
+      "ex": "つくえの うえに にんぎょうが きちんと ならべてあります。"
+    },
+    {
+      "n": 24,
+      "w": "花瓶",
+      "r": "かびん",
+      "m": "lọ hoa",
+      "ex": "かびんは どこに おいたら いいかな。"
+    },
+    {
+      "n": 25,
+      "w": "鏡",
+      "r": "かがみ",
+      "m": "cái gương",
+      "ex": "かがみを みると かわいくなる。"
+    },
+    {
+      "n": 26,
+      "w": "引き出し",
+      "r": "ひきだし",
+      "m": "ngăn kéo",
+      "ex": "おかねは ひきだしに しまってあります。"
+    },
+    {
+      "n": 27,
+      "w": "玄関",
+      "r": "げんかん",
+      "m": "lối vào nhà",
+      "ex": "げんかんに しゃしんが たくさん かざってあります。"
+    },
+    {
+      "n": 28,
+      "w": "廊下",
+      "r": "ろうか",
+      "m": "hành lang",
+      "ex": "この マンションの ろうかが きれいだね。",
+      "exVi": "Hành lang của cái chung cư này đẹp thật đấy."
+    },
+    {
+      "n": 29,
+      "w": "壁",
+      "r": "かべ",
+      "m": "tường",
+      "ex": "かべに とけいが かけてあります。"
+    },
+    {
+      "n": 30,
+      "w": "池",
+      "r": "いけ",
+      "m": "ao, hồ",
+      "ex": "いけの まわりに はなが うえてあります。"
+    },
+    {
+      "n": 31,
+      "w": "元の所",
+      "r": "もとのところ",
+      "m": "chỗ cũ",
+      "ex": "コップを つかったら、もとのところに もどしておいてください。"
+    },
+    {
+      "n": 32,
+      "w": "周り",
+      "r": "まわり",
+      "m": "xung quanh",
+      "ex": "きょうしつの まわりに えらい ひとの しゃしんが かけてあります。"
+    },
+    {
+      "n": 33,
+      "w": "真ん中",
+      "r": "まんなか",
+      "m": "chính giữa",
+      "ex": "かみのけを まんなかから わけています。"
+    },
+    {
+      "n": 34,
+      "w": "隅",
+      "r": "すみ",
+      "m": "góc",
+      "ex": "クラスの すみに ゴミばこや ほうきが おいてあります。"
+    },
+    {
+      "n": 35,
+      "w": "リュック",
+      "r": "リュック",
+      "m": "balo",
+      "ex": "がっこうに いく まえに、ははは リュックの なかに ミルクを いれておきます。"
+    },
+    {
+      "n": 36,
+      "w": "非常袋",
+      "r": "ひじょうぶくろ",
+      "m": "túi khẩn cấp",
+      "ex": "ひじょうじに ひじょうぶくろを よういしておいてください。"
+    },
+    {
+      "n": 37,
+      "w": "非常時",
+      "r": "ひじょうじ",
+      "m": "lúc khẩn cấp",
+      "ex": "ひじょうじに この かいだんが つかえます。"
+    },
+    {
+      "n": 38,
+      "w": "生活",
+      "r": "せいかつ",
+      "m": "sống, sinh hoạt",
+      "ex": "どんな せいかつを おくりたいですか？",
+      "exVi": "Bạn muốn sống cuộc sống như thế nào?"
+    },
+    {
+      "n": 39,
+      "w": "懐中電灯",
+      "r": "かいちゅうでんとう",
+      "m": "đèn pin",
+      "ex": "かいちゅうでんとうを つかったら、ひきだしに いれておいてください"
+    },
+    {
+      "n": 40,
+      "w": "～とか、～とか",
+      "r": "～とか、～とか",
+      "m": "như là ～, như là ～",
+      "ex": "マンションに どうぶつは いぬとか ねことか かえません。"
+    },
+    {
+      "n": 41,
+      "w": "丸い",
+      "r": "まるい",
+      "m": "tròn"
+    },
+    {
+      "n": 42,
+      "w": "ある～",
+      "r": "ある～",
+      "m": "nọ",
+      "note": "Từ bảng tổng hợp cuối video (#55); kanji trong ngoặc bị giáo viên che."
+    },
+    {
+      "n": 43,
+      "w": "夢を見ます",
+      "r": "ゆめをみます",
+      "m": "mơ",
+      "note": "Từ bảng tổng hợp cuối video (#55); kanji trong ngoặc bị che một phần."
+    },
+    {
+      "n": 44,
+      "w": "嬉しい",
+      "r": "うれしい",
+      "m": "vui",
+      "note": "Từ bảng tổng hợp cuối video (#55); kanji trong ngoặc bị che một phần."
+    },
+    {
+      "n": 45,
+      "w": "いや",
+      "r": "いや",
+      "m": "ghét, không thích",
+      "note": "Từ bảng tổng hợp cuối video (#55); số thứ tự bị che."
+    },
+    {
+      "n": 46,
+      "w": "すると",
+      "r": "すると",
+      "m": "khi đó",
+      "note": "Từ bảng tổng hợp cuối video (#55); số thứ tự bị che."
+    },
+    {
+      "n": 47,
+      "w": "目が覚めます",
+      "r": "めがさめます",
+      "m": "thức giấc, tỉnh giấc",
+      "note": "Từ bảng tổng hợp cuối video (#55); số thứ tự bị che."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "N1 に N2 が Vてあります",
+      "syn": "Ở địa điểm N1 có (đặt, để, treo...) vật N2 — trạng thái là kết quả hành động có chủ ý (dùng tha động từ)",
+      "ex": "テーブルの 上に 本が 置いてあります。 / カレンダーに 今月の 予定が 書いてあります。"
+    },
+    {
+      "n": 2,
+      "t": "N2 は N1 に Vてあります",
+      "syn": "Vật N2 thì được (đặt, để, treo, cất...) ở vị trí N1",
+      "ex": "お金は 冷蔵庫の 中に しまってありますよ！"
+    },
+    {
+      "n": 3,
+      "t": "Phân biệt Vています và Vてあります",
+      "syn": "Vています dùng tự động từ (trạng thái tự nhiên); Vてあります dùng tha động từ (có chủ ý của người làm)",
+      "ex": "窓が 閉まっています。 (Cửa sổ đang đóng.) / 窓が 閉めてあります。 (Cửa sổ đang được đóng.)"
+    },
+    {
+      "n": 4,
+      "t": "Vてあります (đã hoàn thành, đã làm xong)",
+      "syn": "Nhấn mạnh việc gì đó đã được chuẩn bị/làm xong rồi"
+    },
+    {
+      "n": 5,
+      "t": "Vて おきます (làm sẵn, làm trước)",
+      "syn": "Diễn tả việc làm trước một động tác/hành vi trước thời điểm nào đó",
+      "ex": "来週の 試験の ため、何を 復習しておいたらいいですか？ / 明日、登る山は 初めて ですから、地図を よく見て おきました。"
+    },
+    {
+      "n": 6,
+      "t": "Vて おきます (cứ để nguyên như thế)",
+      "syn": "Giữ nguyên hoặc duy trì một trạng thái nào đó (đi với động từ ý chí)",
+      "ex": "道具を 片付けましょうか。まだ 使っていますから、そのままに しておいてください。"
+    },
+    {
+      "n": 7,
+      "t": "まだ (vẫn còn...)",
+      "syn": "Thường dùng dưới dạng まだ… Vている để diễn tả một việc/trạng thái kéo dài liên tục"
+    },
+    {
+      "n": 8,
+      "t": "～とか～ (như là)",
+      "syn": "Liệt kê danh từ; có thể đứng sau cả danh từ cuối cùng của câu",
+      "ex": "バス とか 電車 とか の 交通機関 は よく 使い…"
+    },
+    {
+      "n": 9,
+      "t": "Trợ từ cách + も～ (cũng, chẳng, đến mức)",
+      "syn": "Đứng ngay sau các trợ từ khác (で/から/へ/に/など/と...) để nhấn mạnh thông tin đưa ra",
+      "ex": "Sáng nay, đã không có 1 vị khách nào tới."
+    }
+  ]
+}

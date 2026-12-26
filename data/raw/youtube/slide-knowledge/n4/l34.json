@@ -1,0 +1,357 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 34,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 34,
+      "videoId": "dazPxplxyH8",
+      "videoTitle": "Minna 2 Vocabulary - Lesson 34 - Learn Japanese Minna no Nihongo 2 | Free Basic N4 Japanese Learning",
+      "videoUrl": "https://www.youtube.com/watch?v=dazPxplxyH8&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=34",
+      "durationSec": 2539.6,
+      "slideCount": 54
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 9,
+      "videoId": "xoxfsGfj16M",
+      "videoTitle": "Ngữ pháp Mina 2 - Bài 34 [BẢN MỚI] - Học Tiếng Nhật Minna No Nihongo 2 | Học Tiếng Nhật N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=xoxfsGfj16M&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=9",
+      "durationSec": 1937.5,
+      "slideCount": 21
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "磨きます",
+      "r": "みがきます",
+      "m": "đánh (răng)",
+      "ex": "はを みがきなさい！"
+    },
+    {
+      "n": 2,
+      "w": "組み立てます",
+      "r": "くみたてます",
+      "m": "lắp ráp",
+      "ex": "ちちに もらった とおりに くみたてました。",
+      "note": "Phần giữa câu trên slide bị cô giáo che; đối chiếu transcript 2:12."
+    },
+    {
+      "n": 3,
+      "w": "折ります",
+      "r": "おります",
+      "m": "gập, bẻ",
+      "note": "Slide trên sheet chỉ hiện tiêu đề; nghĩa tiếng Việt lấy từ transcript 3:01."
+    },
+    {
+      "n": 4,
+      "w": "気がつきます",
+      "r": "きがつきます",
+      "m": "để ý đến, nhận ra"
+    },
+    {
+      "n": 5,
+      "w": "つけます",
+      "r": "つけます",
+      "m": "chấm (xì dầu)",
+      "ex": "しょうゆを つけて はやく たべろ！"
+    },
+    {
+      "n": 6,
+      "w": "見つかります",
+      "r": "みつかります",
+      "m": "tìm thấy",
+      "ex": "なくした ペンが みつかった。"
+    },
+    {
+      "n": 7,
+      "w": "さします",
+      "r": "さします",
+      "m": "che (ô)",
+      "ex": "かさを さして あまおとを たのしむ ことが すきです。",
+      "exVi": "Tôi thích việc che ô và tận hưởng âm thanh của tiếng mưa."
+    },
+    {
+      "n": 8,
+      "w": "質問します",
+      "r": "しつもんします",
+      "m": "hỏi",
+      "ex": "しつもんが あれば えんりょなく れんらくしてください。"
+    },
+    {
+      "n": 9,
+      "w": "スポーツクラブ",
+      "r": "スポーツクラブ",
+      "m": "câu lạc bộ thể thao",
+      "ex": "スポーツクラブに さんかする かもしれません。",
+      "note": "Slide viết nhầm tiêu đề là スポーツクラグ (câu ví dụ viết đúng スポーツクラブ)."
+    },
+    {
+      "n": 10,
+      "w": "お城",
+      "r": "おしろ",
+      "m": "thành",
+      "ex": "おおさかじょうまでは どうやったら いけますか？"
+    },
+    {
+      "n": 11,
+      "w": "説明書",
+      "r": "せつめいしょ",
+      "m": "sách hướng dẫn",
+      "ex": "せつめいしょに かいてある とおりに くすりを のみました。"
+    },
+    {
+      "n": 12,
+      "w": "図",
+      "r": "ず",
+      "m": "hình vẽ minh họa",
+      "ex": "この まちは わたしの じもとなので、ちずを みなくても まよわない。"
+    },
+    {
+      "n": 13,
+      "w": "線",
+      "r": "せん",
+      "m": "đường kẻ",
+      "ex": "かみに かいてある せんの とおりに きって！"
+    },
+    {
+      "n": 14,
+      "w": "矢印",
+      "r": "やじるし",
+      "m": "mũi tên",
+      "ex": "やじるしの とおりに いってください。"
+    },
+    {
+      "n": 15,
+      "w": "黒",
+      "r": "くろ",
+      "m": "màu đen",
+      "ex": "くろは なんでも あいますね。"
+    },
+    {
+      "n": 16,
+      "w": "白",
+      "r": "しろ",
+      "m": "màu trắng",
+      "ex": "あかワインには にく、しろワインには さかなが あう と いっていました。"
+    },
+    {
+      "n": 17,
+      "w": "青",
+      "r": "あお",
+      "m": "màu xanh",
+      "ex": "ジーンズに あおの スニーカーは あいますか？",
+      "note": "Slide copy-paste nhầm chữ Hán trong ô bên phải là 形 (Thanh) thay vì 青."
+    },
+    {
+      "n": 18,
+      "w": "黄色",
+      "r": "きいろ",
+      "m": "màu vàng"
+    },
+    {
+      "n": 19,
+      "w": "茶色",
+      "r": "ちゃいろ",
+      "m": "màu nâu",
+      "ex": "ちゃいろの シャツを きている ひとは チェンさんでしょう。"
+    },
+    {
+      "n": 20,
+      "w": "しょうゆ",
+      "r": "しょうゆ",
+      "m": "xì dầu",
+      "ex": "A: もう とうふに しょうゆを かけましたか？ B: いいえ、まだ かけていません。",
+      "exVi": "A: Chị đã thêm xì dầu vào đậu phụ chưa? B: Chưa, chị vẫn chưa thêm vào đâu."
+    },
+    {
+      "n": 21,
+      "w": "ソース",
+      "r": "ソース",
+      "m": "nước sốt",
+      "ex": "この りょうりは ソースを つけて たべた ほうが おいしいでしょう。",
+      "exVi": "Món này nên chấm với nước sốt rồi ăn thì sẽ ngon hơn."
+    },
+    {
+      "n": 22,
+      "w": "夕べ",
+      "r": "ゆうべ",
+      "m": "tối qua",
+      "ex": "タンさんは ゆうべ うちに かえらないと いっていました。",
+      "exVi": "Anh Tân bảo rằng tối qua anh ấy không có về nhà.",
+      "note": "Dòng hiragana trên slide viết うちに nhưng dòng kanji viết うちへ."
+    },
+    {
+      "n": 23,
+      "w": "さっき",
+      "r": "さっき",
+      "m": "lúc nãy",
+      "ex": "さっき いった とおりに しろ！",
+      "exVi": "Làm theo những gì tôi bảo khi nãy đi!"
+    },
+    {
+      "n": 24,
+      "w": "茶道",
+      "r": "さどう",
+      "m": "trà đạo",
+      "ex": "にほんへ きた あとで さどうを ならう つもりです。"
+    },
+    {
+      "n": 25,
+      "w": "お茶を点てます",
+      "r": "おちゃをたてます",
+      "m": "khuấy trà",
+      "ex": "おちゃを たてて！"
+    },
+    {
+      "n": 26,
+      "w": "先に",
+      "r": "さきに",
+      "m": "trước",
+      "ex": "さきに あまい おかしを たべて おちゃを のみましょう。",
+      "exVi": "Ăn bánh ngọt trước rồi uống trà thôi."
+    },
+    {
+      "n": 27,
+      "w": "載せます",
+      "r": "のせます",
+      "m": "để lên",
+      "ex": "フェイスブックに しゃしんを のせる。"
+    },
+    {
+      "n": 28,
+      "w": "苦い",
+      "r": "にがい",
+      "m": "đắng",
+      "ex": "こいの あじは にがいと いわれています。"
+    },
+    {
+      "n": 29,
+      "w": "親子どんぶり",
+      "r": "おやこどんぶり",
+      "m": "oyakodonburi (cơm thịt gà và trứng)"
+    },
+    {
+      "n": 30,
+      "w": "材料",
+      "r": "ざいりょう",
+      "m": "nguyên liệu"
+    },
+    {
+      "n": 31,
+      "w": "～分",
+      "r": "～ぶん",
+      "m": "phần"
+    },
+    {
+      "n": 32,
+      "w": "グラム",
+      "r": "グラム",
+      "m": "gram"
+    },
+    {
+      "n": 33,
+      "w": "個",
+      "r": "こ",
+      "m": "cái"
+    },
+    {
+      "n": 34,
+      "w": "たまねぎ",
+      "r": "たまねぎ",
+      "m": "hành tây"
+    },
+    {
+      "n": 35,
+      "w": "適当な大きさ",
+      "r": "てきとうなおおきさ",
+      "m": "độ lớn thích hợp",
+      "note": "Bổ sung từ transcript 40:33 (bảng tổng kết bỏ qua slide #35–#36)."
+    },
+    {
+      "n": 36,
+      "w": "味",
+      "r": "あじ",
+      "m": "vị",
+      "note": "Bổ sung từ transcript 40:50 (bảng tổng kết bỏ qua slide #35–#36)."
+    },
+    {
+      "n": 37,
+      "w": "なべ",
+      "r": "なべ",
+      "m": "nồi"
+    },
+    {
+      "n": 38,
+      "w": "火",
+      "r": "ひ",
+      "m": "lửa"
+    },
+    {
+      "n": 39,
+      "w": "火にかけます",
+      "r": "ひにかけます",
+      "m": "bắc lên bếp"
+    },
+    {
+      "n": 40,
+      "w": "煮ます",
+      "r": "にます",
+      "m": "nấu"
+    },
+    {
+      "n": 41,
+      "w": "煮えます",
+      "r": "にえます",
+      "m": "chín"
+    },
+    {
+      "n": 42,
+      "w": "どんぶり",
+      "r": "どんぶり",
+      "m": "bát tô lớn"
+    },
+    {
+      "n": 43,
+      "w": "～経ちます",
+      "r": "～たちます",
+      "m": "trôi qua (thời gian)",
+      "note": "Bổ sung từ transcript 41:57 (không có slide bảng tổng kết)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Vた / Nの + とおりに、V2",
+      "syn": "Làm V2 theo như V1 / N (chỉ thị, quy tắc, chuẩn mực nào đó)",
+      "ex": "この図の とおりに、いすと 机を 並べてください。 / 太い 線の とおりに、紙を 切ってください。 / 山田さんから 聞いた 話の とおりに、私に 話してください。"
+    },
+    {
+      "n": 2,
+      "t": "V1た / Nの + あとで、V2",
+      "syn": "Sau khi làm V1 / N thì làm V2",
+      "ex": "お城を 見学した あとで、みんなで 写真を 撮りました。 / 映画の あとで、彼女と 海を 見に 行きました。",
+      "note": "Không dùng với câu nhấn mạnh thứ tự trước sau; khi diễn tả sự trôi qua của thời gian nên dùng Vてから."
+    },
+    {
+      "n": 3,
+      "t": "V1て / Vないで + V2",
+      "syn": "Làm / không làm V1 rồi thực hiện V2 (V1 diễn tả động tác hoặc trạng thái đi kèm V2)",
+      "ex": "この手紙は 90円の 切手を はって 出して ください。"
+    },
+    {
+      "n": 4,
+      "t": "Vないで、V2",
+      "syn": "Không làm V1 mà làm V2 (khi 2 việc không thể làm đồng thời nên chọn V2 thay vì V1)",
+      "ex": "高校を 卒業した あとで、ベトナムの 大学に 入らないで、日本の留学へ 行きました。 / もうすぐ 日本語能力試験が あるから、友達と 遊びに 行かないで、家で 日本語を 勉強します。"
+    }
+  ]
+}

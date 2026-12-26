@@ -1,0 +1,240 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 45,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 45,
+      "videoId": "SUcWZlabE3g",
+      "videoTitle": "Minna 2 Vocabulary - Lesson 45 - Learn Japanese Minna no Nihongo 2 | Learn basic N4 Japanese for ...",
+      "videoUrl": "https://www.youtube.com/watch?v=SUcWZlabE3g&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=45",
+      "durationSec": 1610.2,
+      "slideCount": 70
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 20,
+      "videoId": "BQOlppVitQU",
+      "videoTitle": "Minna Grammar 2 - Lesson 45 [NEW VERSION] - Learn Japanese Minna No Nihongo 2 | Learn Japanese N4...",
+      "videoUrl": "https://www.youtube.com/watch?v=BQOlppVitQU&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=20",
+      "durationSec": 1317.2,
+      "slideCount": 13
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "信じます",
+      "r": "しんじます",
+      "m": "tin, tin tưởng",
+      "ex": "かれの やくそくを しんじたのに、わたしを がっかりさせた。",
+      "exVi": "Tôi đã tin vào lời anh ấy hứa, thế nhưng anh ấy lại khiến tôi thất vọng."
+    },
+    {
+      "n": 2,
+      "w": "キャンセルします",
+      "r": "キャンセルします",
+      "m": "hủy, hủy bỏ",
+      "ex": "きゅうに ようじが あったから、レストランの よやくを キャンセルしてくれる？"
+    },
+    {
+      "n": 3,
+      "w": "知らせます",
+      "r": "しらせます",
+      "m": "thông báo",
+      "ex": "キャンプに さんかできない ばあいは、はやく しらせてください。"
+    },
+    {
+      "n": 4,
+      "w": "保証書",
+      "r": "ほしょうしょ",
+      "m": "phiếu bảo hành",
+      "ex": "この ほしょうしょを なくさないように してくださいね。"
+    },
+    {
+      "n": 5,
+      "w": "領収書",
+      "r": "りょうしゅうしょ",
+      "m": "hóa đơn",
+      "ex": "りょうしゅうしょが ひつような ばあいは、いってください。"
+    },
+    {
+      "n": 6,
+      "w": "キャンプ",
+      "r": "キャンプ",
+      "m": "cắm trại",
+      "ex": "... しつもんが ある ばあいは メールで おくってください。"
+    },
+    {
+      "n": 7,
+      "w": "中止",
+      "r": "ちゅうし",
+      "m": "dừng, đình chỉ",
+      "ex": "あめの ために ハイキングは ちゅうしに なった。",
+      "exVi": "Chuyến dã ngoại đã bị hủy do trời mưa."
+    },
+    {
+      "n": 8,
+      "w": "点",
+      "r": "てん",
+      "m": "điểm số",
+      "ex": "この テストで まんてんを とれなくて さびしい。"
+    },
+    {
+      "n": 9,
+      "w": "梅",
+      "r": "うめ",
+      "m": "hoa mơ",
+      "ex": "ながい あいだ にほんに すんでいるのに かれは あまり うめの はなを みに いかない。"
+    },
+    {
+      "n": 10,
+      "w": "110番",
+      "r": "ひゃくとおばん",
+      "m": "số điện thoại báo cảnh sát khẩn cấp",
+      "ex": "きんきゅうの ばあいには ひゃくとおばんに すぐ でんわします。"
+    },
+    {
+      "n": 11,
+      "w": "119番",
+      "r": "ひゃくじゅうきゅうばん",
+      "m": "số điện thoại báo cháy khẩn cấp",
+      "ex": "A：ひゃくじゅうきゅうばんです。かじですか、きゅうきゅうですか？ B：...です。しゅじんが いえで たおれてしまいました。"
+    },
+    {
+      "n": 12,
+      "w": "急に",
+      "r": "きゅうに",
+      "m": "đột nhiên",
+      "ex": "きゅうに ゆうだちが ふって、ふくが ぬれてしまった。"
+    },
+    {
+      "n": 13,
+      "w": "無理に",
+      "r": "むりに",
+      "m": "cố, gắng (làm không hợp lý)",
+      "ex": "のめなかったら、むりに のまなくても いいよ。"
+    },
+    {
+      "n": 14,
+      "w": "楽しみにしています",
+      "r": "たのしみに しています",
+      "m": "tôi rất mong chờ",
+      "ex": "きみに あえるのを たのしみにしてるよ。",
+      "exVi": "Anh rất mong chờ có thể gặp được em!"
+    },
+    {
+      "n": 15,
+      "w": "以上です",
+      "r": "いじょうです",
+      "m": "xin hết",
+      "ex": "わたしの はっぴょうは いじょうです。きいてくれて ありがとうございます。"
+    },
+    {
+      "n": 16,
+      "w": "係員",
+      "r": "かかりいん",
+      "m": "người phụ trách"
+    },
+    {
+      "n": 17,
+      "w": "コース",
+      "r": "コース",
+      "m": "đường chạy ma-ra-tông",
+      "ex": "... ばあいは、どうしたら いいですか？"
+    },
+    {
+      "n": 18,
+      "w": "スタート",
+      "r": "スタート",
+      "m": "xuất phát",
+      "ex": "スタートの じかんなのに、とつぜん おなかが いたくなる。"
+    },
+    {
+      "n": 19,
+      "w": "～位",
+      "r": "～い",
+      "m": "thứ ～",
+      "ex": "マラソンたいかいで しゅいに なれて、うれしかった。"
+    },
+    {
+      "n": 20,
+      "w": "優勝します",
+      "r": "ゆうしょうします",
+      "m": "chiến thắng",
+      "ex": "いっしょうけんめい れんしゅうしたのに、ゆうしょうできなくて ざんねんだ。"
+    },
+    {
+      "n": 21,
+      "w": "それでも",
+      "r": "それでも",
+      "m": "mặc dù như thế"
+    },
+    {
+      "n": 22,
+      "w": "セットします",
+      "r": "セットします",
+      "m": "đặt (giờ)"
+    },
+    {
+      "n": 23,
+      "w": "悩み",
+      "r": "なやみ",
+      "m": "khó tâm, phiền não"
+    },
+    {
+      "n": 24,
+      "w": "目覚まし",
+      "r": "めざまし",
+      "m": "báo thức"
+    },
+    {
+      "n": 25,
+      "w": "大学生",
+      "r": "だいがくせい",
+      "m": "sinh viên đại học"
+    },
+    {
+      "n": 26,
+      "w": "目が覚めます",
+      "r": "めがさめます",
+      "m": "thức giấc"
+    },
+    {
+      "n": 27,
+      "w": "回答",
+      "r": "かいとう",
+      "m": "câu trả lời",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (26:19)."
+    },
+    {
+      "n": 28,
+      "w": "鳴ります",
+      "r": "なります",
+      "m": "kêu (chuông báo thức, chim...)",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (26:26–26:34)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Vる・た・ない / Aい / Aな / Nの + 場合は",
+      "syn": "Trong trường hợp, nếu như... (vế 1 là tình huống giả định, vế 2 là cách xử lý hoặc kết quả)",
+      "ex": "地震の 場合は、すぐ 火を 消してください。 / 途中で コピーを やめたい 場合は、このボタンを 押します。 / 日本に 住む 場合は、外国人 登録を しなければなりません。 / 電車に かばんを 忘れた 場合は、どうしたら いいですか。 / 30日までに お金が 払えない 場合は、私に 相談して ください。"
+    },
+    {
+      "n": 2,
+      "t": "V/Aい(TTT)・Aな/N(TTT bỏ だ + な) + のに",
+      "syn": "Thế mà, vậy mà (thực tế trái ngược điều đương nhiên; thể hiện sự bất ngờ, tiếc nuối, bất mãn hoặc kêu ca)",
+      "ex": "もう 会議が 始める 時間 なのに、林さんは まだ 来ていません。 / 私は 牛乳が 嫌いなのに、母は 飲めと 言います。 / 4月に なったのに、まだ 桜が 咲いていません。 / 雨が 降っているのに、彼は 釣りに 行きます。",
+      "note": "Slide #10 ghi nhầm furigana はしめる cho 始める (chuẩn là はじめる)."
+    }
+  ]
+}

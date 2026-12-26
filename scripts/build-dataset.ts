@@ -489,6 +489,31 @@ const N5_GRAMMAR_REMAP: Record<string, string> = {
   'yg:n5:22:199': 'yg:n5:22:2',
   'yg:n5:23:202': 'yg:n5:23:1', 'yg:n5:23:204': 'yg:n5:23:4',
   'yg:n5:25:212': 'yg:n5:25:1', 'yg:n5:25:216': 'yg:n5:25:5',
+  // Legacy YouTube ASR N4 tempIds -> canonical video-frame N4 grammar IDs
+  'yg:n4:27:220': 'yg:n4:27:1',
+  'yg:n4:28:222': 'yg:n4:28:1', 'yg:n4:28:224': 'yg:n4:28:3', 'yg:n4:28:226': 'yg:n4:28:5',
+  'yg:n4:29:228': 'yg:n4:29:2', 'yg:n4:29:229': 'yg:n4:29:3',
+  'yg:n4:30:234': 'yg:n4:30:1', 'yg:n4:30:238': 'yg:n4:30:5', 'yg:n4:30:240': 'yg:n4:30:7',
+  'yg:n4:30:241': 'yg:n4:30:8', 'yg:n4:30:242': 'yg:n4:30:9',
+  'yg:n4:31:246': 'yg:n4:31:4', 'yg:n4:31:249': 'yg:n4:31:5',
+  'yg:n4:32:250': 'yg:n4:32:1', 'yg:n4:32:251': 'yg:n4:32:2', 'yg:n4:32:252': 'yg:n4:32:3',
+  'yg:n4:33:256': 'yg:n4:33:1', 'yg:n4:33:258': 'yg:n4:33:3', 'yg:n4:33:260': 'yg:n4:33:5',
+  'yg:n4:34:261': 'yg:n4:34:1',
+  'yg:n4:35:268': 'yg:n4:35:1', 'yg:n4:35:269': 'yg:n4:35:2', 'yg:n4:35:271': 'yg:n4:35:4',
+  'yg:n4:35:272': 'yg:n4:35:5',
+  'yg:n4:36:273': 'yg:n4:36:1', 'yg:n4:36:274': 'yg:n4:36:2',
+  'yg:n4:37:279': 'yg:n4:37:1', 'yg:n4:37:281': 'yg:n4:37:2', 'yg:n4:37:284': 'yg:n4:37:5',
+  'yg:n4:38:288': 'yg:n4:38:2', 'yg:n4:38:291': 'yg:n4:38:5',
+  'yg:n4:39:296': 'yg:n4:39:3',
+  'yg:n4:40:299': 'yg:n4:40:2', 'yg:n4:40:300': 'yg:n4:40:3',
+  'yg:n4:42:308': 'yg:n4:42:1', 'yg:n4:42:309': 'yg:n4:42:2', 'yg:n4:42:310': 'yg:n4:42:3',
+  'yg:n4:43:312': 'yg:n4:43:1', 'yg:n4:43:314': 'yg:n4:43:3',
+  'yg:n4:44:316': 'yg:n4:44:1', 'yg:n4:44:318': 'yg:n4:44:3',
+  'yg:n4:45:321': 'yg:n4:45:1', 'yg:n4:45:322': 'yg:n4:45:2',
+  'yg:n4:46:323': 'yg:n4:46:1', 'yg:n4:46:325': 'yg:n4:46:3', 'yg:n4:46:326': 'yg:n4:46:4',
+  'yg:n4:46:327': 'yg:n4:46:5',
+  'yg:n4:47:329': 'yg:n4:47:2',
+  'yg:n4:48:330': 'yg:n4:48:1', 'yg:n4:48:331': 'yg:n4:48:2',
 };
 
 // Fix rare Mazii short-token extraction glitches on YouTube N5-N4 vocab items
@@ -560,6 +585,33 @@ const VOCAB_MAPPING_DENYLIST = new Set([
   '终止|済む',
   '私人|別々に',
   '私自|一人で',
+  '特点|～点',
+  '当时|すると',
+  '究竟|やっと',
+  '毕竟|やっと',
+  '归根到底|やっと',
+  '终究|やっと',
+  '顺便|ところで',
+  '冻|込みます',
+  '影子|ボール',
+  '曾经|～ずつ',
+  '支|チーム',
+  '辞职|あきらめます',
+  '粮食|えさ',
+  '劳驾|迷惑',
+  '保守|守ります',
+  '行列|～製',
+  '遗留|戻します',
+  '销毁|キャンセルします',
+  '揍|磨きます',
+  '支配|並べます',
+  '配备|並べます',
+  '安排|並べます',
+  '部署|並べます',
+  '计较|計算します',
+  '节约|貯金します',
+  '节省|貯金します',
+  '勤俭|貯金します',
 ]);
 
 const FALSE_FRIEND_FORCE = new Set([
@@ -598,6 +650,11 @@ const COGNATE_VI_SYNONYMS = new Set([
   '梦|夢',
   '绿|緑',
   '十|十',
+  '车|車',
+  '样子|様子',
+  '景色|景色',
+  '梅|梅',
+  '嫌|嫌',
 ]);
 
 const SEMANTIC_MJA_SYNONYMS = new Set([
@@ -1359,77 +1416,85 @@ async function main() {
     }
   }
 
-  // Overlay frame-extracted N5 Minna lessons (paired vocab -> grammar) onto rawYouTube
-  const ytSlideRoot = join(RAW_DIR, 'youtube/slide-knowledge/n5');
+  // Overlay frame-extracted N5 & N4 Minna lessons (paired vocab -> grammar) onto rawYouTube
   const ytLessons: RawYouTubeSlideLesson[] = [];
-  try {
-    const ytFiles = (await readdir(ytSlideRoot)).filter((f) => f.endsWith('.json')).sort();
-    for (const fn of ytFiles) {
-      const parsed = JSON.parse(await readFile(join(ytSlideRoot, fn), 'utf8')) as RawYouTubeSlideLesson;
-      if (parsed.extractedFromVideoFrames && parsed.minnaLesson) ytLessons.push(parsed);
-    }
-    const coveredVocabLessons = new Set(ytLessons.filter((l) => l.vocab.length > 0).map((l) => l.minnaLesson));
-    const coveredGrammarLessons = new Set(ytLessons.filter((l) => l.grammar.length > 0).map((l) => l.minnaLesson));
-    rawYouTube.vocab = rawYouTube.vocab.filter(
-      (item) => !(item.source.jlptLevel === 'N5' && item.source.minnaLesson && coveredVocabLessons.has(item.source.minnaLesson)),
-    );
-    // Replace all legacy ASR caption N5 grammar entries with canonical video-frame slides
-    rawYouTube.grammar = rawYouTube.grammar.filter(
-      (g) => !(g.source.jlptLevel === 'N5' && g.source.minnaLesson && coveredGrammarLessons.has(g.source.minnaLesson)),
-    );
-    for (const lesson of ytLessons.sort((a, b) => a.minnaLesson - b.minnaLesson)) {
-      if (lesson.vocab.length > 0) {
-        const vSrc: YouTubeSourceRef = {
-          playlistId: lesson.sources.vocab.playlistId as YouTubeSourceRef['playlistId'],
-          playlistTitle: lesson.sources.vocab.playlistTitle,
-          jlptLevel: 'N5',
-          kind: 'vocab',
-          videoIndex: lesson.sources.vocab.videoIndex,
-          videoId: lesson.sources.vocab.videoId,
-          videoTitle: lesson.sources.vocab.videoTitle,
-          videoUrl: lesson.sources.vocab.videoUrl,
-          minnaLesson: lesson.minnaLesson,
-          extractionMethod: 'video_frames',
-        };
-        lesson.vocab.forEach((v, idx) => {
-          const cleanW = v.w.replace(/[［\[]な[］\]]$/u, '').replace(/^[［\[]お[］\]]/u, '').trim();
-          const cleanR = v.r.replace(/[［\[]な[］\]]$/u, '').replace(/^[［\[]お[］\]]/u, '').trim();
-          rawYouTube.vocab.push({
-            tempId: `yv:n5:${lesson.minnaLesson}:${v.n ?? idx + 1}:${idx + 1}`,
-            w: cleanW,
-            r: cleanR,
-            m: v.m,
-            source: vSrc,
-          });
-        });
+  for (const lvlDir of ['n5', 'n4'] as const) {
+    const ytSlideRoot = join(RAW_DIR, `youtube/slide-knowledge/${lvlDir}`);
+    try {
+      const ytFiles = (await readdir(ytSlideRoot)).filter((f) => f.endsWith('.json')).sort();
+      for (const fn of ytFiles) {
+        const parsed = JSON.parse(await readFile(join(ytSlideRoot, fn), 'utf8')) as RawYouTubeSlideLesson;
+        if (parsed.extractedFromVideoFrames && parsed.minnaLesson) ytLessons.push(parsed);
       }
-      if (lesson.grammar.length > 0) {
-        const gSrc: YouTubeSourceRef = {
-          playlistId: lesson.sources.grammar.playlistId as YouTubeSourceRef['playlistId'],
-          playlistTitle: lesson.sources.grammar.playlistTitle,
-          jlptLevel: 'N5',
-          kind: 'grammar',
-          videoIndex: lesson.sources.grammar.videoIndex,
-          videoId: lesson.sources.grammar.videoId,
-          videoTitle: lesson.sources.grammar.videoTitle,
-          videoUrl: lesson.sources.grammar.videoUrl,
-          minnaLesson: lesson.minnaLesson,
-          extractionMethod: 'video_frames',
-        };
-        lesson.grammar.forEach((sg, idx) => {
-          rawYouTube.grammar.push({
-            tempId: `yg:n5:${lesson.minnaLesson}:${sg.n ?? idx + 1}`,
-            t: sg.t,
-            syn: sg.syn,
-            ex: sg.ex,
-            ...(sg.note ? { note: sg.note } : {}),
-            source: gSrc,
-          });
-        });
-      }
+    } catch {
+      // Optional directory when no frames for this level have been extracted yet
     }
-  } catch {
-    // youtube/slide-knowledge/n5 is optional when no N5 video frames have been extracted yet
+  }
+  const cleanSlideHeadword = (s: string) =>
+    s.replace(/[［\[「]な[］\]」]$/u, '').replace(/^[［\[「]お[］\]」]/u, '').trim();
+  const coveredVocabKeys = new Set(
+    ytLessons.filter((l) => l.vocab.length > 0).map((l) => `${l.jlptLevel}:${l.minnaLesson}`),
+  );
+  const coveredGrammarKeys = new Set(
+    ytLessons.filter((l) => l.grammar.length > 0).map((l) => `${l.jlptLevel}:${l.minnaLesson}`),
+  );
+  rawYouTube.vocab = rawYouTube.vocab.filter(
+    (item) => !(item.source.minnaLesson && coveredVocabKeys.has(`${item.source.jlptLevel}:${item.source.minnaLesson}`)),
+  );
+  // Replace all legacy ASR caption N5/N4 grammar entries with canonical video-frame slides
+  rawYouTube.grammar = rawYouTube.grammar.filter(
+    (g) => !(g.source.minnaLesson && coveredGrammarKeys.has(`${g.source.jlptLevel}:${g.source.minnaLesson}`)),
+  );
+  for (const lesson of ytLessons.sort((a, b) => a.minnaLesson - b.minnaLesson)) {
+    const lvl = lesson.jlptLevel;
+    const lvlTag = lvl.toLowerCase();
+    if (lesson.vocab.length > 0) {
+      const vSrc: YouTubeSourceRef = {
+        playlistId: lesson.sources.vocab.playlistId as YouTubeSourceRef['playlistId'],
+        playlistTitle: lesson.sources.vocab.playlistTitle,
+        jlptLevel: lvl,
+        kind: 'vocab',
+        videoIndex: lesson.sources.vocab.videoIndex,
+        videoId: lesson.sources.vocab.videoId,
+        videoTitle: lesson.sources.vocab.videoTitle,
+        videoUrl: lesson.sources.vocab.videoUrl,
+        minnaLesson: lesson.minnaLesson,
+        extractionMethod: 'video_frames',
+      };
+      lesson.vocab.forEach((v, idx) => {
+        rawYouTube.vocab.push({
+          tempId: `yv:${lvlTag}:${lesson.minnaLesson}:${v.n ?? idx + 1}:${idx + 1}`,
+          w: cleanSlideHeadword(v.w),
+          r: cleanSlideHeadword(v.r),
+          m: v.m,
+          source: vSrc,
+        });
+      });
+    }
+    if (lesson.grammar.length > 0) {
+      const gSrc: YouTubeSourceRef = {
+        playlistId: lesson.sources.grammar.playlistId as YouTubeSourceRef['playlistId'],
+        playlistTitle: lesson.sources.grammar.playlistTitle,
+        jlptLevel: lvl,
+        kind: 'grammar',
+        videoIndex: lesson.sources.grammar.videoIndex,
+        videoId: lesson.sources.grammar.videoId,
+        videoTitle: lesson.sources.grammar.videoTitle,
+        videoUrl: lesson.sources.grammar.videoUrl,
+        minnaLesson: lesson.minnaLesson,
+        extractionMethod: 'video_frames',
+      };
+      lesson.grammar.forEach((sg, idx) => {
+        rawYouTube.grammar.push({
+          tempId: `yg:${lvlTag}:${lesson.minnaLesson}:${sg.n ?? idx + 1}`,
+          t: sg.t,
+          syn: sg.syn,
+          ex: sg.ex,
+          ...(sg.note ? { note: sg.note } : {}),
+          source: gSrc,
+        });
+      });
+    }
   }
 
   // 2. Build deduplicated JlptWord[] from YouTube N5-N4 ONLY
@@ -2081,15 +2146,15 @@ async function main() {
   const curriculumJson = JSON.stringify(curriculumDataset);
   const grammarJson = JSON.stringify(grammarList);
   const hskGrammarJson = JSON.stringify(hskGrammarList);
-  const n5CourseDataset = {
-    version: 1,
-    generatedAt: hankanDataset.generatedAt,
-    totalLessons: ytLessons.length,
-    totalVocab: ytLessons.reduce((a, l) => a + l.vocab.length, 0),
-    totalGrammar: ytLessons.reduce((a, l) => a + l.grammar.length, 0),
-    lessons: ytLessons
-      .sort((a, b) => a.minnaLesson - b.minnaLesson)
-      .map((l) => ({
+  const buildMinnaCourse = (lvl: JlptLevel) => {
+    const list = ytLessons.filter((l) => l.jlptLevel === lvl).sort((a, b) => a.minnaLesson - b.minnaLesson);
+    return {
+      version: 1,
+      generatedAt: hankanDataset.generatedAt,
+      totalLessons: list.length,
+      totalVocab: list.reduce((a, l) => a + l.vocab.length, 0),
+      totalGrammar: list.reduce((a, l) => a + l.grammar.length, 0),
+      lessons: list.map((l) => ({
         minnaLesson: l.minnaLesson,
         studyOrder: l.studyOrder,
         sources: {
@@ -2098,12 +2163,14 @@ async function main() {
         },
         vocab: l.vocab.map((v) => ({
           ...v,
-          jlptId: `ja:${v.w.replace(/[［\[]な[］\]]$/u, '').replace(/^[［\[]お[］\]]/u, '').trim()}`,
+          jlptId: `ja:${cleanSlideHeadword(v.w)}`,
         })),
         grammar: l.grammar,
       })),
+    };
   };
-  const n5CourseJson = JSON.stringify(n5CourseDataset);
+  const n5CourseJson = JSON.stringify(buildMinnaCourse('N5'));
+  const n4CourseJson = JSON.stringify(buildMinnaCourse('N4'));
 
   await Promise.all([
     writeFile(join(OUT_DIR, 'hankan.json'), hankanJson),
@@ -2111,6 +2178,7 @@ async function main() {
     writeFile(join(OUT_DIR, 'grammar.json'), grammarJson),
     writeFile(join(OUT_DIR, 'hsk-grammar.json'), hskGrammarJson),
     writeFile(join(OUT_DIR, 'n5-course.json'), n5CourseJson),
+    writeFile(join(OUT_DIR, 'n4-course.json'), n4CourseJson),
   ]);
 
   console.log('=== HANKAN REBUILD DATASET BUILT ===');

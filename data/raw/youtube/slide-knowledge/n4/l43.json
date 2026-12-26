@@ -1,0 +1,239 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 43,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 43,
+      "videoId": "tZekdJn_kIw",
+      "videoTitle": "Minna Vocabulary 2 - Lesson 43 - Learn Japanese Minna no Nihongo 2 | Free N4 Basic Japanese Learning",
+      "videoUrl": "https://www.youtube.com/watch?v=tZekdJn_kIw&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=43",
+      "durationSec": 1868.4,
+      "slideCount": 86
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 18,
+      "videoId": "6bpiS9vkN6E",
+      "videoTitle": "Mina Grammar 2 - Lesson 43 [NEW VERSION] - Learn Japanese Minna No Nihongo 2 | Learn Japanese N4 ...",
+      "videoUrl": "https://www.youtube.com/watch?v=6bpiS9vkN6E&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=18",
+      "durationSec": 1842.4,
+      "slideCount": 17
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "増えます",
+      "r": "ふえます",
+      "m": "tăng",
+      "ex": "... ふえる ために、アルバイトを するつもりだ。"
+    },
+    {
+      "n": 2,
+      "w": "減ります",
+      "r": "へります",
+      "m": "giảm",
+      "ex": "けいきが わるくて ことしの ボーナスが へる。",
+      "exVi": "Vì tình hình kinh tế xấu nên tiền thưởng năm nay giảm."
+    },
+    {
+      "n": 3,
+      "w": "上がります",
+      "r": "あがります",
+      "m": "tăng",
+      "ex": "... つづいて やさいの ねだんが あがる。"
+    },
+    {
+      "n": 4,
+      "w": "下がります",
+      "r": "さがります",
+      "m": "giảm",
+      "ex": "たろうくんの たいおんは さがって あんしんした。"
+    },
+    {
+      "n": 5,
+      "w": "切れます",
+      "r": "きれます",
+      "m": "bị đứt",
+      "ex": "くつの ひもが きれそうです。"
+    },
+    {
+      "n": 6,
+      "w": "とれます",
+      "r": "とれます",
+      "m": "bị tuột",
+      "ex": "A：いずみさん、うわぎの ボタンが とれそうだよ。B：そうですね、ちょっと べつの うわぎに きがえてきます。",
+      "exVi": "A: Chị Izumi này, cái cúc áo khoác chị sắp tuột rồi đấy. B: Đúng vậy nhỉ, tôi đi thay cái áo khác rồi quay lại ngay."
+    },
+    {
+      "n": 7,
+      "w": "落ちます",
+      "r": "おちます",
+      "m": "bị rơi",
+      "ex": "さいふが おちたのは こうえんの ベンチです。"
+    },
+    {
+      "n": 8,
+      "w": "なくなります",
+      "r": "なくなります",
+      "m": "hết, mất",
+      "ex": "いえに かえる とちゅうで くるまの ガソリンが なくなった。",
+      "exVi": "Giữa đường về nhà thì xe tôi hết xăng."
+    },
+    {
+      "n": 9,
+      "w": "変",
+      "r": "へん",
+      "m": "lạ",
+      "ex": "A：キッチンから へんな おとが あったでしょう。B：ええ。ちょっと みてきますね。",
+      "note": "Slide ghi へん「な」 — đã lược bỏ 「な」."
+    },
+    {
+      "n": 10,
+      "w": "幸せ",
+      "r": "しあわせ",
+      "m": "hạnh phúc",
+      "ex": "かれらは いつも しあわせそうですね。",
+      "exVi": "Trông họ lúc nào cũng hạnh phúc nhỉ."
+    },
+    {
+      "n": 11,
+      "w": "楽",
+      "r": "らく",
+      "m": "nhàn nhã",
+      "ex": "... トラブルを けいけんした あと、かれが らくな せいかつを おくっている。",
+      "note": "Slide ghi らく「な」 — đã lược bỏ 「な」."
+    },
+    {
+      "n": 12,
+      "w": "うまい",
+      "r": "うまい",
+      "m": "ngon",
+      "ex": "この りょうりは うまくなさそうです。"
+    },
+    {
+      "n": 13,
+      "w": "まずい",
+      "r": "まずい",
+      "m": "dở"
+    },
+    {
+      "n": 14,
+      "w": "つまらない",
+      "r": "つまらない",
+      "m": "chán",
+      "ex": "この ビデオは つまらなくて なんか いいものが あるんですか？"
+    },
+    {
+      "n": 15,
+      "w": "優しい",
+      "r": "やさしい",
+      "m": "hiền lành",
+      "ex": "かのじょは やさしくて あたまが よさそうです。",
+      "exVi": "Chị ấy trông có vẻ hiền và thông minh."
+    },
+    {
+      "n": 16,
+      "w": "ガソリン",
+      "r": "ガソリン",
+      "m": "xăng",
+      "ex": "くるまに ガソリンを いれてきますから、ここで まっていてください。",
+      "exVi": "Tôi đi đổ xăng rồi sẽ quay lại nên hãy đợi tôi ở đây nhé."
+    },
+    {
+      "n": 17,
+      "w": "火",
+      "r": "ひ",
+      "m": "lửa",
+      "ex": "みなが ひの まわりに すわって はなすのは とても たのしいです。",
+      "exVi": "Việc mọi người ngồi quanh đống lửa và kể chuyện cho nhau nghe thì rất vui."
+    },
+    {
+      "n": 18,
+      "w": "パンフレット",
+      "r": "パンフレット",
+      "m": "tờ rơi quảng cáo",
+      "ex": "A：コンビニに いってきます。B：じゃ、パンフレットを かってくれる？"
+    },
+    {
+      "n": 19,
+      "w": "今にも",
+      "r": "いまにも",
+      "m": "bất kỳ lúc nào ～",
+      "ex": "いまにも あめが ふりそうです。"
+    },
+    {
+      "n": 20,
+      "w": "わあ",
+      "r": "わあ",
+      "m": "ôi!",
+      "ex": "わお！この ケーキは おいしそうですね。"
+    },
+    {
+      "n": 21,
+      "w": "ばら",
+      "r": "ばら",
+      "m": "hoa hồng"
+    },
+    {
+      "n": 22,
+      "w": "ドライブ",
+      "r": "ドライブ",
+      "m": "lái xe ô tô"
+    },
+    {
+      "n": 23,
+      "w": "理由",
+      "r": "りゆう",
+      "m": "lý do"
+    },
+    {
+      "n": 24,
+      "w": "謝ります",
+      "r": "あやまります",
+      "m": "xin lỗi"
+    },
+    {
+      "n": 25,
+      "w": "知り合い",
+      "r": "しりあい",
+      "m": "người quen, quen biết",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (30:47)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Vます + そうです (Có vẻ sắp...)",
+      "syn": "Suy đoán từ một trạng thái hiện tại rằng sự việc nào đó sắp diễn ra (thường đi với いまにも, もうすぐ, これから...)",
+      "ex": "あみだなの 荷物が 落ちそうです。危ないですね。 / 約束の 時間に 遅れそうですから、少し 急ぎましょう。"
+    },
+    {
+      "n": 2,
+      "t": "Aい (bỏ い) / Aな + そうです (Có vẻ...)",
+      "syn": "Phán đoán trực tiếp khi nhìn thấy sự vật, sự việc",
+      "ex": "駅の 前に できたスーパーは 大きくて、買い物に 便利そうですね。",
+      "note": "Đặc biệt: いいです → よさそうです; ないです → なさそうです. Không áp dụng với tính từ trạng thái quá rõ ràng nhìn thấy ngay bên ngoài (赤い, きれい, 有名...)."
+    },
+    {
+      "n": 3,
+      "t": "Vて + 来ます (Làm gì đó rồi về)",
+      "syn": "Biểu thị 3 hành động: đi đâu đó → làm gì đó → quay trở lại",
+      "ex": "かぎを かけたかどうか、見て来ます。"
+    },
+    {
+      "n": 4,
+      "t": "Vて + くれませんか (Làm ơn...)",
+      "syn": "Nhờ vả ai đó; lịch sự hơn ～てください, nhưng không lịch sự bằng ～ていただけませんか / ～てくださいませんか",
+      "ex": "窓を 開けてくれませんか。… ええ、いいですよ。"
+    }
+  ]
+}

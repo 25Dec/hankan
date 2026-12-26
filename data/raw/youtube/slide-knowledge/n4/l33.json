@@ -1,0 +1,369 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 33,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 33,
+      "videoId": "84_NANx4lcI",
+      "videoTitle": "Minna Vocabulary 2 - Lesson 33 - Learn Japanese Minna no Nihongo 2 | Free N4 Basic Japanese Lessons",
+      "videoUrl": "https://www.youtube.com/watch?v=84_NANx4lcI&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=33",
+      "durationSec": 2731.8,
+      "slideCount": 41
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 8,
+      "videoId": "uxcqiuwQ3ds",
+      "videoTitle": "Mina Grammar 2 - Lesson 33 [NEW VERSION] - Learn Minna No Nihongo 2 Japanese | Free N4 Japanese L...",
+      "videoUrl": "https://www.youtube.com/watch?v=uxcqiuwQ3ds&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=8",
+      "durationSec": 3291,
+      "slideCount": 28
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "逃げます",
+      "r": "にげます",
+      "m": "trốn",
+      "ex": "にげろ！"
+    },
+    {
+      "n": 2,
+      "w": "騒ぎます",
+      "r": "さわぎます",
+      "m": "làm ồn",
+      "ex": "こどもが さわいで なかなか ねられません。"
+    },
+    {
+      "n": 3,
+      "w": "あきらめます",
+      "r": "あきらめます",
+      "m": "từ bỏ, bỏ cuộc"
+    },
+    {
+      "n": 4,
+      "w": "投げます",
+      "r": "なげます",
+      "m": "ném",
+      "ex": "ボールを なげるな！あぶないよ！"
+    },
+    {
+      "n": 5,
+      "w": "守ります",
+      "r": "まもります",
+      "m": "giữ, tuân thủ",
+      "ex": "ハイさんは やくそくを かならず まもると いっていました。"
+    },
+    {
+      "n": 6,
+      "w": "始まります",
+      "r": "はじまります",
+      "m": "bắt đầu",
+      "ex": "しきが はじまる まえに いった ほうが いいです。",
+      "note": "Slide ghi nhầm Hán-Việt là Thức (đúng là Thủy/Thỉ; Thức là của chữ 式 trong ví dụ)."
+    },
+    {
+      "n": 7,
+      "w": "出席します",
+      "r": "しゅっせきします",
+      "m": "dự",
+      "ex": "かいぎに しゅっせきしない かもしれません。"
+    },
+    {
+      "n": 8,
+      "w": "伝えます",
+      "r": "つたえます",
+      "m": "nói lại, truyền đạt",
+      "ex": "すみませんが、ミさんに でんごんを つたえて いただけませんか。"
+    },
+    {
+      "n": 9,
+      "w": "注意します",
+      "r": "ちゅういします",
+      "m": "chú ý",
+      "ex": "あぶないよ！くるまに ちゅういしろ。"
+    },
+    {
+      "n": 10,
+      "w": "外します",
+      "r": "はずします",
+      "m": "rời",
+      "ex": "かのじょは せきを はずしています。"
+    },
+    {
+      "n": 11,
+      "w": "戻ります",
+      "r": "もどります",
+      "m": "quay trở lại",
+      "ex": "かれは あした もどると いっていました。"
+    },
+    {
+      "n": 12,
+      "w": "あります",
+      "r": "あります",
+      "m": "có (điện thoại)",
+      "ex": "リンさんに でんわが あると つたえて いただけませんか。",
+      "note": "Slide ghi cụm mẫu 「でんわが～」あります."
+    },
+    {
+      "n": 13,
+      "w": "リサイクルします",
+      "r": "リサイクルします",
+      "m": "tái chế",
+      "ex": "その ボトルが リサイクルできるよ。",
+      "note": "Phần đầu câu trên slide bị cô giáo che; đối chiếu transcript 17:27 là その ボトル."
+    },
+    {
+      "n": 14,
+      "w": "だめ",
+      "r": "だめ",
+      "m": "không được",
+      "ex": "わるいのですが、だめなんですよ。"
+    },
+    {
+      "n": 15,
+      "w": "同じ",
+      "r": "おなじ",
+      "m": "giống",
+      "ex": "この ふたつの ことばは おなじでしょうね。"
+    },
+    {
+      "n": 16,
+      "w": "警察",
+      "r": "けいさつ",
+      "m": "cảnh sát",
+      "ex": "かれは 「はやく けいさつへ きてください」と いっていました。"
+    },
+    {
+      "n": 17,
+      "w": "席",
+      "r": "せき",
+      "m": "ghế, chỗ",
+      "ex": "せんせいは 「せきに もどってください」と いっていました。",
+      "note": "Slide copy-paste nhầm chữ Hán trong ô bên phải là 形 (Tịch) thay vì 席."
+    },
+    {
+      "n": 18,
+      "w": "マーク",
+      "r": "マーク",
+      "m": "ký hiệu",
+      "ex": "A: この マークは どういう いみですか？ B: ここに くるまを とめるな という いみですよ。",
+      "note": "Dòng kanji của câu B trên slide bị thiếu chữ (viết là ここに な という意味ですよ。)."
+    },
+    {
+      "n": 19,
+      "w": "ボール",
+      "r": "ボール",
+      "m": "bóng",
+      "ex": "ボールを こっちに なげて。"
+    },
+    {
+      "n": 20,
+      "w": "締め切り",
+      "r": "しめきり",
+      "m": "hạn chót",
+      "ex": "レポートの しめきりは らいしゅうまでです。",
+      "note": "Phần đầu câu trên slide bị cô giáo che; đối chiếu transcript 25:48 là レポートの しめきりは."
+    },
+    {
+      "n": 21,
+      "w": "規則",
+      "r": "きそく",
+      "m": "quy tắc",
+      "ex": "かいしゃの きそくを まもってくださいね。"
+    },
+    {
+      "n": 22,
+      "w": "危険",
+      "r": "きけん",
+      "m": "nguy hiểm",
+      "ex": "あの ひょうしきに 「きけん」と かいてあります。"
+    },
+    {
+      "n": 23,
+      "w": "使用禁止",
+      "r": "しようきんし",
+      "m": "cấm sử dụng",
+      "ex": "ここは しようするな という いみです。",
+      "note": "Phần đầu câu trên slide bị cô giáo che (chỉ lộ chữ は trước しようするな)."
+    },
+    {
+      "n": 24,
+      "w": "立ち入り禁止",
+      "r": "たちいりきんし",
+      "m": "cấm vào",
+      "ex": "A: たちいりきんしは どういう いみですか？ B: はいるな という いみですよ。"
+    },
+    {
+      "n": 25,
+      "w": "徐行",
+      "r": "じょこう",
+      "m": "đi chậm",
+      "ex": "あそこに 「じょこう」と かいてあります。"
+    },
+    {
+      "n": 26,
+      "w": "入口",
+      "r": "いりぐち",
+      "m": "lối vào",
+      "ex": "ともだちは スーパーの いりぐちで まつと いっていました。"
+    },
+    {
+      "n": 27,
+      "w": "出口",
+      "r": "でぐち",
+      "m": "lối ra",
+      "ex": "でぐちは どちらですか？"
+    },
+    {
+      "n": 28,
+      "w": "非常口",
+      "r": "ひじょうぐち",
+      "m": "cửa thoát hiểm",
+      "ex": "すみませんが、ひじょうぐちは どこに あるか おしえていただけませんか？"
+    },
+    {
+      "n": 29,
+      "w": "無料",
+      "r": "むりょう",
+      "m": "miễn phí",
+      "note": "Slide trên sheet chỉ hiện tiêu đề; nghĩa tiếng Việt lấy từ transcript 36:05."
+    },
+    {
+      "n": 30,
+      "w": "割引",
+      "r": "わりびき",
+      "m": "giảm giá",
+      "ex": "この スーパーでは よる はちじに なると べんとうの わりびきセールが おこなわれます。",
+      "note": "Slide viết thiếu dấu trường âm スーパ thay vì スーパー."
+    },
+    {
+      "n": 31,
+      "w": "飲み放題",
+      "r": "のみほうだい",
+      "m": "uống thoải mái, không giới hạn",
+      "ex": "さんぜんえんで にじかん のみほうだいです。"
+    },
+    {
+      "n": 32,
+      "w": "～中",
+      "r": "～ちゅう",
+      "m": "đang ～",
+      "ex": "かいぎちゅうだから はいるな。"
+    },
+    {
+      "n": 33,
+      "w": "駐車違反",
+      "r": "ちゅうしゃいはん",
+      "m": "đỗ xe sai quy định",
+      "ex": "ちゅうしゃいはんの はんそくきんは いくらですか？"
+    },
+    {
+      "n": 34,
+      "w": "罰金",
+      "r": "ばっきん",
+      "m": "tiền phạt",
+      "ex": "やくそくを やぶったら ばっきんだよ。"
+    },
+    {
+      "n": 35,
+      "w": "地震",
+      "r": "じしん",
+      "m": "động đất"
+    },
+    {
+      "n": 36,
+      "w": "起きます",
+      "r": "おきます",
+      "m": "xảy ra"
+    },
+    {
+      "n": 37,
+      "w": "助け合います",
+      "r": "たすけあいます",
+      "m": "giúp đỡ lẫn nhau"
+    },
+    {
+      "n": 38,
+      "w": "元々",
+      "r": "もともと",
+      "m": "vốn dĩ, nguyên là"
+    },
+    {
+      "n": 39,
+      "w": "悲しい",
+      "r": "かなしい",
+      "m": "buồn"
+    },
+    {
+      "n": 40,
+      "w": "もっと",
+      "r": "もっと",
+      "m": "hơn",
+      "note": "Bổ sung từ transcript 44:38 (không có slide bảng tổng kết)."
+    },
+    {
+      "n": 41,
+      "w": "あいさつ",
+      "r": "あいさつ",
+      "m": "chào hỏi",
+      "note": "Bổ sung từ transcript 44:47 (không có slide bảng tổng kết)."
+    },
+    {
+      "n": 42,
+      "w": "相手",
+      "r": "あいて",
+      "m": "đối phương",
+      "note": "Bổ sung từ transcript 44:54 (không có slide bảng tổng kết)."
+    },
+    {
+      "n": 43,
+      "w": "気持ち",
+      "r": "きもち",
+      "m": "tâm trạng",
+      "note": "Bổ sung từ transcript 45:04 (không có slide bảng tổng kết)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "命令形・禁止形 (Thể mệnh lệnh & Thể cấm chỉ)",
+      "syn": "命令形: bắt buộc ai đó phải thực hiện hành vi; 禁止形: ra lệnh không được thực hiện hành vi",
+      "note": "Mang sắc thái mạnh, áp đặt và đe dọa; phạm vi dùng hạn chế (hầu hết chỉ nam giới dùng với người dưới/bố nói với con). Khi cha mẹ nói với con, thầy giáo nói với học sinh hay nữ giới dùng [Vます + なさい] cho nhẹ nhàng hơn."
+    },
+    {
+      "n": 2,
+      "t": "～と 書いてあります／～と 読みます。",
+      "syn": "Có viết là... / đọc là...",
+      "ex": "そこに 「こしょう」 と 書いてあります。 / あの 漢字は 何と 読むんですか。… 「えいぎょうちゅう」 と 読みます。"
+    },
+    {
+      "n": 3,
+      "t": "A は B という 意味です。",
+      "syn": "Nghĩa là... (giải thích ý nghĩa từ hay cụm từ nào đó)",
+      "ex": "無料は お金を 払わなくても いい という 意味です。 / 本日休業は 今日は 休みだ という 意味です。 / 禁煙は タバコを すっては いけない という 意味です。 / 立ち入り禁止は 入るな という 意味です。 / 使用中は 今使っている という 意味です。"
+    },
+    {
+      "n": 4,
+      "t": "「Câu」TTT + と 伝えていただけませんか。",
+      "syn": "Có thể truyền đạt, nhắn lại... giúp tôi được không? (truyền đạt lời nhắn lịch sự)",
+      "ex": "Lyさんに “Lyさんのことが大好き” と 伝えていただけませんか？ / すみませんが、渡辺さんに 明日の パーティーは 6時からだ と 伝えていただけませんか。 / 田中さんに 15分くらい 遅れる と 伝えていただけませんか。 / ミラーさんに 5時までに 会社に 戻れない と 伝えていただけませんか。 / 山田さんに 次の ミーティングは 来週の 木曜日だ と 伝えていただけませんか。 / サントスさんに みんな 元気だ と 伝えていただけませんか。"
+    },
+    {
+      "n": 5,
+      "t": "「Câu」TTT + と 言っていました。",
+      "syn": "Ai đó đã nói là... (truyền đạt nội dung nghe được từ 1 ai đó cho người khác)",
+      "ex": "Namさんは “Lyさんのことが大好き” と 言っていました。 / 山田さんは 締め切りに 間に合わないと 言っていました。 / みんなは 佐藤さんが いい人だ と 言っていました。",
+      "note": "Slide #26 ghi nhầm furigana しき cho 締め (chuẩn là しめ); hai câu cuối trên slide #27 bị giáo viên che phần cuối câu (社長は 明日のミーティングが… / 天気予報では 明日天気が いいと…)."
+    }
+  ]
+}

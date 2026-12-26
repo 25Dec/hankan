@@ -1,0 +1,303 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 49,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 49,
+      "videoId": "0O-CLskKRQ0",
+      "videoTitle": "Minna No Nihongo 2 Vocabulary - Lesson 49 - Learn Japanese Minna no Nihongo 2 | Learn Basic Japan...",
+      "videoUrl": "https://www.youtube.com/watch?v=0O-CLskKRQ0&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=49",
+      "durationSec": 1382.8,
+      "slideCount": 34
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 24,
+      "videoId": "8ncgbDCSYHg",
+      "videoTitle": "Mina Grammar 2 - Lesson 49 [NEW VERSION] - Learn Japanese Minna No Nihongo 2 | Learn Japanese N4 ...",
+      "videoUrl": "https://www.youtube.com/watch?v=8ncgbDCSYHg&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=24",
+      "durationSec": 1874.1,
+      "slideCount": 15
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "利用します",
+      "r": "りようします",
+      "m": "sử dụng",
+      "ex": "もし よろしければ、ごりようください。",
+      "exVi": "Nếu thích thì anh/chị hãy cứ sử dụng nhé"
+    },
+    {
+      "n": 2,
+      "w": "勤めます",
+      "r": "つとめます",
+      "m": "làm việc ở ～",
+      "ex": "かれは たてものがいしゃに つとめている かいしゃいん である。"
+    },
+    {
+      "n": 3,
+      "w": "掛けます",
+      "r": "かけます",
+      "m": "ngồi (ghế)",
+      "ex": "どうぞ、おかけください。"
+    },
+    {
+      "n": 4,
+      "w": "過ごします",
+      "r": "すごします",
+      "m": "trải qua",
+      "ex": "よい しゅうまつを おすごしください。"
+    },
+    {
+      "n": 5,
+      "w": "いらっしゃいます",
+      "r": "いらっしゃいます",
+      "m": "ở, đi, đến (kính ngữ của います, 行きます, 来ます)"
+    },
+    {
+      "n": 6,
+      "w": "召し上がります",
+      "r": "めしあがります",
+      "m": "ăn, uống (kính ngữ của 食べます, 飲みます)",
+      "ex": "どうぞ、ゆっくり おめしあがってください。",
+      "exVi": "Mời quý khách từ từ thưởng thức ạ."
+    },
+    {
+      "n": 7,
+      "w": "おっしゃいます",
+      "r": "おっしゃいます",
+      "m": "nói, tên là ～ (kính ngữ của いいます)",
+      "ex": "ねえ、しゃちょう さっき なんと おっしゃってましたか？",
+      "exVi": "Này, lúc nãy giám đốc đã nói gì thế?"
+    },
+    {
+      "n": 8,
+      "w": "なさいます",
+      "r": "なさいます",
+      "m": "làm (kính ngữ của します)",
+      "ex": "A: ミラーぶちょう ゴルフを なさいますか？ B: いいえ、なさらないと おもいます。",
+      "exVi": "A: Trưởng phòng Miller có chơi golf không ấy nhỉ? B: Không, tôi nghĩ là không đâu."
+    },
+    {
+      "n": 9,
+      "w": "ご覧になります",
+      "r": "ごらんになります",
+      "m": "xem (kính ngữ của みます)",
+      "ex": "せんせい、その ほん もう ごらんに なりましたか？",
+      "exVi": "Thầy đã xem quyển sách này chưa ạ?"
+    },
+    {
+      "n": 10,
+      "w": "ご存じです",
+      "r": "ごぞんじです",
+      "m": "biết (kính ngữ của 知っています)"
+    },
+    {
+      "n": 11,
+      "w": "あいさつ",
+      "r": "あいさつ",
+      "m": "chào hỏi",
+      "ex": "かいかいに あたり、ひとこと ごあいさつ もうしあげます。"
+    },
+    {
+      "n": 12,
+      "w": "旅館",
+      "r": "りょかん",
+      "m": "nhà trọ kiểu Nhật",
+      "ex": "すみませんが、りょかん どこに あるのを ごぞんじですか？",
+      "exVi": "Xin phép cho cháu hỏi, ông có biết nhà trọ kiểu Nhật ở đâu không ạ?"
+    },
+    {
+      "n": 13,
+      "w": "バス停",
+      "r": "バスてい",
+      "m": "bến xe bus"
+    },
+    {
+      "n": 14,
+      "w": "奥様",
+      "r": "おくさま",
+      "m": "vợ người khác",
+      "ex": "ぶちょうの おくさまも ごいっしょに いかれましょうか？"
+    },
+    {
+      "n": 15,
+      "w": "様",
+      "r": "さま",
+      "m": "ngài (kính ngữ của ～さん)",
+      "ex": "なかむらさまは ごじに こられます。",
+      "exVi": "Ngài Nakamura 5 giờ sẽ đến."
+    },
+    {
+      "n": 16,
+      "w": "たまに",
+      "r": "たまに",
+      "m": "thỉnh thoảng",
+      "ex": "…のは いいことだが、たまには だいたんに してみて！"
+    },
+    {
+      "n": 17,
+      "w": "どなたでも",
+      "r": "どなたでも",
+      "m": "vị nào cũng (kính ngữ của だれでも)",
+      "ex": "どなたでも これは ごしょうちの ことでしょうね。",
+      "exVi": "Chắc hẳn đây là điều mà vị nào cũng biết nhỉ."
+    },
+    {
+      "n": 18,
+      "w": "～といいます",
+      "r": "～といいます",
+      "m": "tên là ～",
+      "ex": "わたくしは はなこと いいます。"
+    },
+    {
+      "n": 19,
+      "w": "～年～組",
+      "r": "～ねん～くみ",
+      "m": "tổ ～ năm thứ ～",
+      "ex": "ごねん にくみの たきの ははですが、やまもとせんせいは いらっしゃいますか？",
+      "exVi": "Tôi là mẹ của Taki ở tổ 2 lớp 5, xin hỏi thầy Yamamoto có ở đó không ạ?"
+    },
+    {
+      "n": 20,
+      "w": "出します",
+      "r": "だします",
+      "m": "bị (sốt)",
+      "note": "Slide #45 ví dụ có lỗi hiển thị/bị che một phần (さがらない được đọc trong transcript nhưng trên bảng mờ như したがない)"
+    },
+    {
+      "n": 21,
+      "w": "よろしくお伝えください。",
+      "r": "よろしく おつたえください。",
+      "m": "cho tôi gửi lời",
+      "ex": "きょうは がっこうを やすませますので、せんせいに よろしく おつたえください。",
+      "exVi": "Hôm nay tôi cho cháu nghỉ học, nhờ anh chuyển lời đến thầy giáo với ạ."
+    },
+    {
+      "n": 22,
+      "w": "失礼いたします。",
+      "r": "しつれいいたします。",
+      "m": "xin phép tôi cúp máy ạ.",
+      "ex": "ありがとうございました。では、しつれいいたします。"
+    },
+    {
+      "n": 23,
+      "w": "マウス",
+      "r": "マウス",
+      "m": "chuột",
+      "note": "Phục hồi từ transcript (21:01); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 24,
+      "w": "経歴",
+      "r": "けいれき",
+      "m": "lý lịch",
+      "note": "Phục hồi từ transcript (21:09); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 25,
+      "w": "医学部",
+      "r": "いがくぶ",
+      "m": "khoa y",
+      "note": "Phục hồi từ transcript (21:15); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 26,
+      "w": "目指します",
+      "r": "めざします",
+      "m": "hướng đến, đặt mục tiêu",
+      "note": "Phục hồi từ transcript (21:15); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 27,
+      "w": "進みます",
+      "r": "すすみます",
+      "m": "học lên, tiến lên",
+      "note": "Phục hồi từ transcript (21:23); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 28,
+      "w": "iPS細胞",
+      "r": "アイピーエスさいぼう",
+      "m": "tế bào iPS",
+      "note": "Phục hồi từ transcript (21:31); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 29,
+      "w": "ヒト",
+      "r": "ヒト",
+      "m": "người"
+    },
+    {
+      "n": 30,
+      "w": "発展します",
+      "r": "はってんします",
+      "m": "phát triển",
+      "note": "Phục hồi từ transcript (21:56); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 31,
+      "w": "受賞します",
+      "r": "じゅしょうします",
+      "m": "nhận giải thưởng",
+      "note": "Phục hồi từ transcript (22:04); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 32,
+      "w": "講演",
+      "r": "こうえん",
+      "m": "buổi nói chuyện",
+      "note": "Phục hồi từ transcript (22:04); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 33,
+      "w": "山中伸弥",
+      "r": "やまなかしんや",
+      "m": "Yamanaka Shinya (nhà nghiên cứu khoa học người Nhật)",
+      "note": "Phục hồi từ transcript (22:15); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 34,
+      "w": "ノーベル賞",
+      "r": "ノーベルしょう",
+      "m": "giải Nobel",
+      "note": "Phục hồi từ transcript (22:31); thiếu khung hình trích xuất"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Tôn kính ngữ (尊敬語)",
+      "syn": "Dùng với người có địa vị/tuổi tác cao hơn hoặc người không thân (lần đầu gặp)",
+      "ex": "働きます → 勤めます / ねます → 休みます / 座ります → 掛けます / 立ちます → 過ごします / います・行きます・来ます → いらっしゃいます",
+      "note": "Bảng slide #4 có lỗi copy-paste ở một số từ (勤めます=làm việc ở công ty, 過ごします=trải qua không phải từ 立ちます); giữ nguyên để đối chiếu video."
+    },
+    {
+      "n": 2,
+      "t": "Khiêm nhường ngữ (謙譲語) và Thể lịch sự (丁寧語)",
+      "syn": "Khiêm nhường ngữ: hạ thấp hành vi bản thân/người trong nhóm; Thể lịch sự: dùng chung trang trọng",
+      "ex": "しります → ぞんじます / 聞きます・いきます → 伺います / あいます → お目にかかります / あります → ございます / です → でございます",
+      "note": "Slide #6 thiếu dấu tenten ở ぞんじます (viết そんじます) và でございます (viết てございます)."
+    },
+    {
+      "n": 3,
+      "t": "Cách dùng Tôn kính ngữ vs Khiêm nhường ngữ",
+      "syn": "Bước 1: Xác định AI là người thực hiện hành động. Bước 2: Người đó địa vị/tuổi cao hơn hay thấp hơn mình → cao hơn dùng tôn kính ngữ, thấp hơn/mình dùng khiêm nhường ngữ"
+    },
+    {
+      "n": 4,
+      "t": "Nhóm trong (内) – Nhóm ngoài (外)",
+      "syn": "Khi nói chuyện với khách/đối tác (nhóm ngoài), bản thân và cả đồng nghiệp/cấp trên trong công ty mình đều thuộc nhóm trong nên dùng khiêm nhường ngữ khi nói về hành động của nhóm mình"
+    }
+  ]
+}

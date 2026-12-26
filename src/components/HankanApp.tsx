@@ -154,7 +154,7 @@ export function HankanApp() {
     if (initial.tab === 'hsk' && initial.lessonId) setHskLessonId(initial.lessonId);
     if (initial.tab === 'n5' && initial.lessonId) {
       const parsedNum = Number(initial.lessonId);
-      if (Number.isInteger(parsedNum) && parsedNum >= 1 && parsedNum <= 25) setN5LessonNum(parsedNum);
+      if (Number.isInteger(parsedNum) && parsedNum >= 1 && parsedNum <= 50) setN5LessonNum(parsedNum);
     }
 
     const mq = window.matchMedia('(prefers-color-scheme: dark)');
@@ -396,7 +396,7 @@ export function HankanApp() {
   }> = [
     { id: 'curriculum', label: 'Lộ trình', mobileLabel: 'Lộ trình', icon: Compass },
     { id: 'hsk', label: 'Học phần HSK', mobileLabel: 'HSK 1–6', icon: Layers },
-    { id: 'n5', label: 'Học phần N5', mobileLabel: 'Minna N5', icon: BookOpen },
+    { id: 'n5', label: 'Học phần N5–N4', mobileLabel: 'N5–N4', icon: BookOpen },
     { id: 'lookup', label: 'Tra cứu', mobileLabel: 'Tra cứu', icon: Search },
     { id: 'library', label: 'Thư viện', mobileLabel: 'Thư viện', icon: BookMarked },
     {
@@ -477,7 +477,7 @@ export function HankanApp() {
           <span className="shrink-0 text-base font-extrabold tracking-tight text-white">漢缶 Hankan</span>
 
           {/* Inline single-bar nav on portrait tablets (768px–1023px) */}
-          <nav aria-label="Điều hướng máy tính bảng" className="hidden items-center gap-1 md:flex">
+          <nav aria-label="Điều hướng máy tính bảng" className="hidden items-center gap-0.5 md:flex">
             {navItems.map((item) => {
               const Icon = item.icon;
               const active = tab === item.id;
@@ -487,12 +487,12 @@ export function HankanApp() {
                   type="button"
                   aria-current={active ? 'page' : undefined}
                   onClick={() => setTab(item.id)}
-                  className={`flex min-h-10 shrink-0 items-center gap-1.5 rounded-md px-3 text-xs font-semibold whitespace-nowrap transition-colors ${
+                  className={`flex min-h-10 shrink-0 items-center gap-1 rounded-md px-2 text-xs font-semibold whitespace-nowrap transition-colors ${
                     active ? 'bg-rail-elevated text-white' : 'text-rail-muted hover:bg-rail-elevated/60 hover:text-white'
                   }`}
                 >
                   <Icon className="size-3.5 shrink-0" />
-                  <span>{item.label}</span>
+                  <span>{item.mobileLabel}</span>
                   {item.badge && (
                     <span className="rounded-full bg-zh px-1.5 py-0.5 text-[10px] font-bold text-white tabular-nums">
                       {item.badge}

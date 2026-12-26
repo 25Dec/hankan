@@ -1,0 +1,363 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 27,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 27,
+      "videoId": "t1W1F5ed6do",
+      "videoTitle": "Từ vựng minna 2 - Bài 27 - Học Tiếng Nhật Minna no nihongo 2 | Học tiếng nhật cơ bản N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=t1W1F5ed6do&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=27",
+      "durationSec": 2236.5,
+      "slideCount": 37
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 2,
+      "videoId": "liZ6SLCEbb4",
+      "videoTitle": "Ngữ pháp Mina 2 - Bài 27 [BẢN MỚI] - Học Tiếng Nhật Minna No Nihongo 2 | Học Tiếng Nhật N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=liZ6SLCEbb4&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=2",
+      "durationSec": 4437.5,
+      "slideCount": 50
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "飼います",
+      "r": "かいます",
+      "m": "nuôi"
+    },
+    {
+      "n": 2,
+      "w": "走ります",
+      "r": "はしります",
+      "m": "chạy",
+      "ex": "かれは としを とっていますが、わたしより はやく はしれます。"
+    },
+    {
+      "n": 3,
+      "w": "見えます",
+      "r": "みえます",
+      "m": "nhìn thấy",
+      "ex": "このホテルの まどから うみが みえます。"
+    },
+    {
+      "n": 4,
+      "w": "聞こえます",
+      "r": "きこえます",
+      "m": "nghe thấy",
+      "note": "Slide #13 chưa hiện nghĩa tiếng Việt và ví dụ"
+    },
+    {
+      "n": 5,
+      "w": "できます",
+      "r": "できます",
+      "m": "được xây dựng lên, được hoàn thành",
+      "ex": "もう りょうりが できました、そろそろ たべましょう。"
+    },
+    {
+      "n": 6,
+      "w": "開きます",
+      "r": "ひらきます",
+      "m": "mở, tổ chức",
+      "ex": "イベントを ひらきます。",
+      "exVi": "Tổ chức sự kiện."
+    },
+    {
+      "n": 7,
+      "w": "心配",
+      "r": "しんぱい",
+      "m": "lo lắng",
+      "ex": "A: そろそろ きこくして かぞくに あえますから、しんぱいしないで、だいじょうぶになるから。 B: はい、わかりました。"
+    },
+    {
+      "n": 8,
+      "w": "ペット",
+      "r": "ペット",
+      "m": "thú cưng",
+      "ex": "ペットが すきだけど、かえません。"
+    },
+    {
+      "n": 9,
+      "w": "鳥",
+      "r": "とり",
+      "m": "chim",
+      "ex": "とりが そらを とんでいる。",
+      "exVi": "Chim đang bay trên trời"
+    },
+    {
+      "n": 10,
+      "w": "声",
+      "r": "こえ",
+      "m": "giọng nói",
+      "ex": "A: あのう、きこえないんですが、もうすこし おおきい こえで いっていただけませんか。 B: あ、ごめんね、いま よく きこえますか。"
+    },
+    {
+      "n": 11,
+      "w": "波",
+      "r": "なみ",
+      "m": "sóng",
+      "ex": "いえは うみの ちかくに あるので、まいにち なみの こえが きこえます。"
+    },
+    {
+      "n": 12,
+      "w": "花火",
+      "r": "はなび",
+      "m": "pháo hoa",
+      "ex": "おくじょうに たつと はなびが みられますよ。"
+    },
+    {
+      "n": 13,
+      "w": "道具",
+      "r": "どうぐ",
+      "m": "dụng cụ",
+      "ex": "その どうぐは どこで かえますか？",
+      "exVi": "Dụng cụ này có thể mua ở đâu ấy nhỉ?"
+    },
+    {
+      "n": 14,
+      "w": "クリーニング",
+      "r": "クリーニング",
+      "m": "giặt ủi",
+      "ex": "クリーニングが できますか。"
+    },
+    {
+      "n": 15,
+      "w": "家",
+      "r": "いえ",
+      "m": "nhà",
+      "ex": "いえの ちかくの こうじょうが できました。"
+    },
+    {
+      "n": 16,
+      "w": "マンション",
+      "r": "マンション",
+      "m": "nhà chung cư",
+      "ex": "A: あのう、この マンションでは ペットを かえますか。 B: はい、もちろん だいじょうぶです。"
+    },
+    {
+      "n": 17,
+      "w": "キッチン",
+      "r": "キッチン",
+      "m": "nhà bếp",
+      "ex": "ははは キッチンで なんじかんも りょうりを つくれます。",
+      "exVi": "Mẹ tôi có thể nấu ăn suốt hàng giờ liền trong bếp"
+    },
+    {
+      "n": 18,
+      "w": "教室",
+      "r": "きょうしつ",
+      "m": "lớp học",
+      "ex": "きょうしつ…ですから、よく べんきょうできます。"
+    },
+    {
+      "n": 19,
+      "w": "パーティールーム",
+      "r": "パーティールーム",
+      "m": "phòng tiệc"
+    },
+    {
+      "n": 20,
+      "w": "方",
+      "r": "かた",
+      "m": "vị, ngài",
+      "ex": "あそこに たっている かたは だれですか？"
+    },
+    {
+      "n": 21,
+      "w": "～後",
+      "r": "～ご",
+      "m": "sau",
+      "ex": "いちじかんごに あいましょう。",
+      "exVi": "Chúng ta gặp nhau sau 1 tiếng nữa nhé!"
+    },
+    {
+      "n": 22,
+      "w": "～しか",
+      "r": "～しか",
+      "m": "chỉ",
+      "ex": "A: いっしゅうかんに なんにち やすめますか。 B: いちにちしか やすめません。",
+      "exVi": "A: Một tuần cậu có thể nghỉ mấy hôm à? B: Chỉ một hôm thôi cậu ạ"
+    },
+    {
+      "n": 23,
+      "w": "ほかの",
+      "r": "ほかの",
+      "m": "khác",
+      "ex": "ほかの いけんを ききたいです。",
+      "exVi": "Tôi muốn nghe những ý kiến khác nữa."
+    },
+    {
+      "n": 24,
+      "w": "はっきり",
+      "r": "はっきり",
+      "m": "rõ, rõ ràng",
+      "ex": "それは はっきり いえません。"
+    },
+    {
+      "n": 25,
+      "w": "家具",
+      "r": "かぐ",
+      "m": "đồ đạc",
+      "ex": "こわれた かぐは どこに すてたら いいですか。"
+    },
+    {
+      "n": 26,
+      "w": "本棚",
+      "r": "ほんだな",
+      "m": "giá sách"
+    },
+    {
+      "n": 27,
+      "w": "建てます",
+      "r": "たてます",
+      "m": "xây",
+      "ex": "いえの となりには おおきい スーパーを たてています。",
+      "exVi": "Họ đang xây cạnh nhà tôi một siêu thị lớn"
+    },
+    {
+      "n": 28,
+      "w": "すばらしい",
+      "r": "すばらしい",
+      "m": "tuyệt vời",
+      "ex": "わおー！この けしきは すばらしい！"
+    },
+    {
+      "n": 29,
+      "w": "子どもたち",
+      "r": "こどもたち",
+      "m": "bọn trẻ",
+      "note": "Từ bảng tổng hợp #45"
+    },
+    {
+      "n": 30,
+      "w": "大好き",
+      "r": "だいすき",
+      "m": "rất thích",
+      "note": "Từ bảng tổng hợp #45 (đã bỏ 「な」)"
+    },
+    {
+      "n": 31,
+      "w": "主人公",
+      "r": "しゅじんこう",
+      "m": "nhân vật chính",
+      "note": "Từ bảng tổng hợp #45"
+    },
+    {
+      "n": 32,
+      "w": "形",
+      "r": "かたち",
+      "m": "hình dạng"
+    },
+    {
+      "n": 33,
+      "w": "不思議",
+      "r": "ふしぎ",
+      "m": "lạ, kỳ lạ",
+      "note": "Slide ghi ふしぎ「な」 — đã lược bỏ 「な」."
+    },
+    {
+      "n": 34,
+      "w": "ポケット",
+      "r": "ポケット",
+      "m": "chiếc túi"
+    },
+    {
+      "n": 35,
+      "w": "例えば",
+      "r": "たとえば",
+      "m": "ví dụ"
+    },
+    {
+      "n": 36,
+      "w": "付けます",
+      "r": "つけます",
+      "m": "gắn",
+      "note": "Từ bảng tổng hợp #46; các thẻ #32–#35 không có trong khung hình trích xuất"
+    },
+    {
+      "n": 37,
+      "w": "自由に",
+      "r": "じゆうに",
+      "m": "một cách tự do",
+      "note": "Từ bảng tổng hợp #46 (kanji bị che một phần bởi giáo viên)"
+    },
+    {
+      "n": 38,
+      "w": "空",
+      "r": "そら",
+      "m": "bầu trời",
+      "note": "Từ bảng tổng hợp #46 (kanji bị che bởi giáo viên)"
+    },
+    {
+      "n": 39,
+      "w": "飛びます",
+      "r": "とびます",
+      "m": "bay",
+      "note": "Từ bảng tổng hợp #46 (kanji bị che một phần bởi giáo viên)"
+    },
+    {
+      "n": 40,
+      "w": "昔",
+      "r": "むかし",
+      "m": "ngày xưa",
+      "note": "Từ bảng tổng hợp #46 (kanji bị che bởi giáo viên)"
+    },
+    {
+      "n": 41,
+      "w": "自分",
+      "r": "じぶん",
+      "m": "tự mình",
+      "note": "Từ bảng tổng hợp #46 (kanji bị che bởi giáo viên)"
+    },
+    {
+      "n": 42,
+      "w": "将来",
+      "r": "しょうらい",
+      "m": "tương lai"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "可能形 (Thể khả năng: có thể)",
+      "syn": "Nhóm 1: cột い → cột え + ます(る) / Nhóm 2: bỏ ます + られます / Nhóm 3: します → できます(できる)",
+      "ex": "飛べるよ！ / 歌が 歌える！ / 食べます → 食べられます (食べられる) / 簡単な 料理だったら、自分で 料理が つくれます。 / また会いたいですね。今度 いつ 会えますか。 / 10時までに 帰れたら、電話ください。",
+      "note": "Trợ từ を đổi thành が; các trợ từ に/で/へ/から giữ nguyên. あります, わかります, 知ります, できます tự thân mang nghĩa khả năng nên không chuyển sang thể khả năng."
+    },
+    {
+      "n": 2,
+      "t": "見えます／聞こえます (phân biệt với 見られます／聞けます)",
+      "syn": "見えます・聞こえます: tự nhiên nhìn/nghe thấy (không chủ ý); 見られます・聞けます: có thể nhìn/nghe (có chủ ý)",
+      "ex": "あの店へ行くと、好きな 音楽を 聞けます。",
+      "note": "Có chủ ý = dùng thời gian, công lực, phương tiện, cách thức để nhìn/nghe; không chủ ý = đối tượng tự lọt vào tầm nhìn/tai."
+    },
+    {
+      "n": 3,
+      "t": "～できます (phát sinh ra, được hoàn thành, được làm ra)",
+      "syn": "Địa điểm hoàn thành/hình thành đánh dấu bằng に",
+      "ex": "ビルの 前に 大きい公園が できます。 / 時計の 修理は いつできますか。… 3日後に できます。 / 大阪に 新しい 空港が できました。 / 先生、急に 用事が できて、先生に 帰ってもいいですか。",
+      "note": "Ví dụ #1 slide #33 viết nhầm 先生に (chuẩn ý nghĩa 'về trước' là 先に)."
+    },
+    {
+      "n": 4,
+      "t": "～しか + V(phủ định) (phân biệt với ～だけ + V(khẳng định))",
+      "syn": "しか: chỉ có cái đó (ngoài ra không có cái khác), luôn đi với phủ định để nhấn mạnh số ít; だけ: chỉ dùng khẳng định",
+      "ex": "冷蔵庫に 卵が いくつ ありますか。… 2つ しかありません。 / どんな料理が 作れますか。… カレー しか作れません。 / そのみかんを 一つだけ わたしください。"
+    },
+    {
+      "n": 5,
+      "t": "N1 は V(kn) + が、N2 は V(knpđ)",
+      "syn": "Có thể V1 nhưng không thể V2 (trợ từ は nhấn mạnh đối sánh)",
+      "ex": "日本語は 話せますが、韓国語は 話せません。"
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 47,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 47,
+      "videoId": "M2ZgfThivt4",
+      "videoTitle": "Từ vựng minna 2 - Bài 47 - Học Tiếng Nhật Minna no nihongo 2 - Học tiếng nhật cơ bản N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=M2ZgfThivt4&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=47",
+      "durationSec": 1963.9,
+      "slideCount": 101
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 22,
+      "videoId": "F0-97_LpojU",
+      "videoTitle": "Ngữ pháp Mina 2 - Bài 47 [BẢN MỚI] - Học Tiếng Nhật Minna No Nihongo 2 | Học Tiếng Nhật N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=F0-97_LpojU&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=22",
+      "durationSec": 1595.7,
+      "slideCount": 13
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "吹きます",
+      "r": "ふきます",
+      "m": "thổi",
+      "ex": "「あしたは あしたの かぜが ふく」から、きっと うまくいくよ。",
+      "exVi": "Vì \"ngày mai sẽ có gió của ngày mai thổi\" (câu thành ngữ của Nhật) nên chắc chắn mọi thứ sẽ ổn thôi."
+    },
+    {
+      "n": 2,
+      "w": "燃えます",
+      "r": "もえます",
+      "m": "cháy",
+      "ex": "もえるごみを かいしゅうする ひは いつですか？",
+      "exVi": "Ngày thu gom rác cháy được là ngày nào ấy nhỉ?"
+    },
+    {
+      "n": 3,
+      "w": "亡くなります",
+      "r": "なくなります",
+      "m": "mất, qua đời",
+      "ex": "... なったと きいて ふかく かなしんだ。"
+    },
+    {
+      "n": 4,
+      "w": "集まります",
+      "r": "あつまります",
+      "m": "tập trung",
+      "ex": "たくさんの ひとが あつまっているね。じこが あったようだね。",
+      "exVi": "Nhiều người đang tập trung nhỉ. Có vẻ như đã có tai nạn."
+    },
+    {
+      "n": 5,
+      "w": "別れます",
+      "r": "わかれます",
+      "m": "chia tay",
+      "ex": "あの ふたりは わかれたそうだ。"
+    },
+    {
+      "n": 6,
+      "w": "します",
+      "r": "します",
+      "m": "có (tiếng, vị, mùi)",
+      "ex": "「いい においするね」って いわれると すごく うれしいですよね。"
+    },
+    {
+      "n": 7,
+      "w": "厳しい",
+      "r": "きびしい",
+      "m": "nghiêm khắc",
+      "ex": "ワットせんせいは きびしい せんせいだそうだよ。"
+    },
+    {
+      "n": 8,
+      "w": "ひどい",
+      "r": "ひどい",
+      "m": "khủng khiếp",
+      "ex": "ことしの なつの あつさは ひどかったわね。"
+    },
+    {
+      "n": 9,
+      "w": "怖い",
+      "r": "こわい",
+      "m": "sợ, đáng sợ",
+      "ex": "かれは こわそうな かおを している。",
+      "exVi": "Mặt ông ấy trông thật đáng sợ."
+    },
+    {
+      "n": 10,
+      "w": "実験",
+      "r": "じっけん",
+      "m": "thực nghiệm",
+      "ex": "... こうかが あるかないか、じっけんしてみて。"
+    },
+    {
+      "n": 11,
+      "w": "データ",
+      "r": "データ",
+      "m": "dữ liệu",
+      "ex": "この データに よると、にほんじんの へいきんじゅみょうは のびているそうです。"
+    },
+    {
+      "n": 12,
+      "w": "人口",
+      "r": "じんこう",
+      "m": "dân số",
+      "ex": "この ほんに よると、メキシコの じんこうは にほんの じんこうの はんぶんだそうです。",
+      "exVi": "Theo như quyển sách này thì dân số Mexico bằng một nửa dân số của Nhật Bản."
+    },
+    {
+      "n": 13,
+      "w": "におい",
+      "r": "におい",
+      "m": "mùi",
+      "ex": "... においが しなかった？ ... におわないよ。きのせいだよ。"
+    },
+    {
+      "n": 14,
+      "w": "科学",
+      "r": "かがく",
+      "m": "khoa học",
+      "ex": "かがくを けんきゅうするのは おもしろいと おもう。",
+      "exVi": "Tôi thấy việc nghiên cứu khoa học rất thú vị."
+    },
+    {
+      "n": 15,
+      "w": "医学",
+      "r": "いがく",
+      "m": "y học",
+      "ex": "... ほんやに いってきます。... いがくの きょうかしょを かってきてくれる？"
+    },
+    {
+      "n": 16,
+      "w": "文学",
+      "r": "ぶんがく",
+      "m": "văn học",
+      "ex": "わたしは ぶんがくを べんきょうするのが すきです。",
+      "exVi": "Tôi thích học văn học."
+    },
+    {
+      "n": 17,
+      "w": "パトカー",
+      "r": "パトカー",
+      "m": "xe tuần tra cảnh sát",
+      "ex": "パトカーも きて、どうも けんかしたようだ。"
+    },
+    {
+      "n": 18,
+      "w": "救急車",
+      "r": "きゅうきゅうしゃ",
+      "m": "xe cấp cứu",
+      "ex": "... とおりすぎたところだ。じこの ようだよ。"
+    },
+    {
+      "n": 19,
+      "w": "賛成",
+      "r": "さんせい",
+      "m": "tán thành",
+      "ex": "きみの きもちが わかるんだけど、この けつだんには さんせいできない。"
+    },
+    {
+      "n": 20,
+      "w": "反対",
+      "r": "はんたい",
+      "m": "phản đối",
+      "ex": "アレルギーなので、いもうとが ペットを かうことに はんたいした。",
+      "exVi": "Vì bị dị ứng nên tôi đã phản đối việc em gái tôi nuôi thú cưng."
+    },
+    {
+      "n": 21,
+      "w": "大統領",
+      "r": "だいとうりょう",
+      "m": "tổng thống",
+      "ex": "クリントさまは だいとうりょうに えらばれた。",
+      "exVi": "Ngài Clinton đã được bầu làm tổng thống.",
+      "note": "Slide viết thiếu ン trong クリント (chuẩn là クリントン)."
+    },
+    {
+      "n": 22,
+      "w": "～によると",
+      "r": "～によると",
+      "m": "theo ～",
+      "ex": "てんきよほうに よると あすは ゆきが ふるそうです。"
+    },
+    {
+      "n": 23,
+      "w": "婚約します",
+      "r": "こんやくします",
+      "m": "đính hôn",
+      "ex": "かのじょは このあいだ こんやくしたそうだよ。"
+    },
+    {
+      "n": 24,
+      "w": "どうも",
+      "r": "どうも",
+      "m": "có vẻ như",
+      "ex": "どうも かのじょは こいびとが できたようですね。"
+    },
+    {
+      "n": 25,
+      "w": "恋人",
+      "r": "こいびと",
+      "m": "người yêu",
+      "ex": "こいびとが いなくても しあわせに くらす。"
+    },
+    {
+      "n": 26,
+      "w": "相手",
+      "r": "あいて",
+      "m": "đối phương",
+      "ex": "A：ねえ、しってる？やまださんが こいびとが できたそうだよ。B：ほんとう？しんじられないね。あいては どんな ひと？"
+    },
+    {
+      "n": 27,
+      "w": "知り合います",
+      "r": "しりあいます",
+      "m": "quen biết",
+      "ex": "かれらは ワットさんの けっこんしきで しりあったそうだよ。",
+      "exVi": "Nghe nói là họ đã quen nhau trong đám cưới của anh Watt đó.",
+      "note": "Ô âm Hán-Việt trên slide ghi Trí - hợp (chuẩn là Tri - hợp)."
+    },
+    {
+      "n": 28,
+      "w": "化粧",
+      "r": "けしょう",
+      "m": "trang điểm"
+    },
+    {
+      "n": 29,
+      "w": "世話",
+      "r": "せわ",
+      "m": "chăm sóc",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (31:43)."
+    },
+    {
+      "n": 30,
+      "w": "女性",
+      "r": "じょせい",
+      "m": "phụ nữ",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (31:43–31:52)."
+    },
+    {
+      "n": 31,
+      "w": "男性",
+      "r": "だんせい",
+      "m": "nam giới, đàn ông",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (31:52–32:01)."
+    },
+    {
+      "n": 32,
+      "w": "長生き",
+      "r": "ながいき",
+      "m": "sống thọ",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (32:01–32:07)."
+    },
+    {
+      "n": 33,
+      "w": "理由",
+      "r": "りゆう",
+      "m": "lý do",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (32:07–32:12)."
+    },
+    {
+      "n": 34,
+      "w": "関係",
+      "r": "かんけい",
+      "m": "quan hệ",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (32:12)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "TTT + そうです (Nghe nói là...)",
+      "syn": "Thông tin nghe qua một nguồn/căn cứ nào đó (không dùng phủ định/quá khứ của そうです)",
+      "ex": "天気 予報に よると、明日 雨が 降るそうです。 / 東京の 人口は 減っているそうです。",
+      "note": "Khác với ～といっていました (nghe trực tiếp từ người nói); ～そうです dùng được cả khi nghe qua nguồn thông tin khác. Slide #8 furigana 人口 ghi thiếu dấu (chuẩn じんこう)."
+    },
+    {
+      "n": 2,
+      "t": "V/Aい(TTT)・Aな(bỏ だ + な)・N(bỏ だ + の) + ようです",
+      "syn": "Hình như... (suy đoán chủ quan dựa trên thông tin từ các giác quan)",
+      "ex": "電話に 出なかったんです、先生は もう 寝ているようです。"
+    },
+    {
+      "n": 3,
+      "t": "声・音・匂い・味が します",
+      "syn": "Có (tiếng nói, âm thanh, mùi, vị...) mà người nói cảm nhận bằng giác quan",
+      "note": "Có trong slide #11–#12 (không có chapter riêng trong transcript)."
+    }
+  ]
+}

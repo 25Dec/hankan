@@ -1,0 +1,288 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 46,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 46,
+      "videoId": "HoId5MMhyTI",
+      "videoTitle": "Minna 2 Vocabulary - Lesson 46 - Learn Japanese Minna no nihongo 2 | Learn basic Japanese N4 for ...",
+      "videoUrl": "https://www.youtube.com/watch?v=HoId5MMhyTI&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=46",
+      "durationSec": 1946.8,
+      "slideCount": 88
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 21,
+      "videoId": "-9QORRkk0mY",
+      "videoTitle": "Ngữ pháp Mina 2 - Bài 46 [BẢN MỚI] - Học Tiếng Nhật Minna No Nihongo 2 | Học Tiếng Nhật N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=-9QORRkk0mY&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=21",
+      "durationSec": 2062.2,
+      "slideCount": 26
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "渡します",
+      "r": "わたします",
+      "m": "đưa, trao",
+      "ex": "わたしたい ものが あるんだよ。"
+    },
+    {
+      "n": 2,
+      "w": "帰って来ます",
+      "r": "かえってきます",
+      "m": "trở về",
+      "ex": "こんばん、できるだけ はやめに かえってきてくださいね。"
+    },
+    {
+      "n": 3,
+      "w": "出ます",
+      "r": "でます",
+      "m": "xuất phát",
+      "ex": "たったいま バスが でたところだ。"
+    },
+    {
+      "n": 4,
+      "w": "届きます",
+      "r": "とどきます",
+      "m": "đến (hành lý)",
+      "ex": "ちゅうもんした しょうひんと ちがう ものが とどいた。"
+    },
+    {
+      "n": 5,
+      "w": "入学します",
+      "r": "にゅうがくします",
+      "m": "nhập học",
+      "ex": "ミラーくんは だいがくに にゅうがくした のを しってる？"
+    },
+    {
+      "n": 6,
+      "w": "卒業します",
+      "r": "そつぎょうします",
+      "m": "tốt nghiệp",
+      "ex": "かれは きょねんに だいがくを そつぎょうしたばかりだ。",
+      "exVi": "Anh ấy vừa mới tốt nghiệp đại học vào năm ngoái."
+    },
+    {
+      "n": 7,
+      "w": "焼きます",
+      "r": "やきます",
+      "m": "nướng",
+      "ex": "A: さかな、もう やきましたか？ B: いや、いまから やくところだ。"
+    },
+    {
+      "n": 8,
+      "w": "焼けます",
+      "r": "やけます",
+      "m": "nướng chín",
+      "ex": "パンを オーブンで やくと、はやく やけるよ。"
+    },
+    {
+      "n": 9,
+      "w": "留守",
+      "r": "るす",
+      "m": "vắng nhà",
+      "ex": "ちょっと つかれたので、だれかが きたら るすだと いってね！"
+    },
+    {
+      "n": 10,
+      "w": "宅配便",
+      "r": "たくはいびん",
+      "m": "dịch vụ chuyển phát tận nhà",
+      "ex": "にもつは たくはいびんで おくったところだから、あした とどくと おもう。",
+      "exVi": "Tôi vừa gửi hành lý bằng dịch vụ chuyển phát tận nhà, tôi nghĩ là mai sẽ đến thôi."
+    },
+    {
+      "n": 11,
+      "w": "原因",
+      "r": "げんいん",
+      "m": "nguyên nhân",
+      "ex": "A: こしょうの げんいんが わかりましたか？ B: いいえ、いま しらべているところです。"
+    },
+    {
+      "n": 12,
+      "w": "こちら",
+      "r": "こちら",
+      "m": "phía tôi, tôi",
+      "ex": "A: いつも おせわになって どうも ありがとうございます。 B: こちらこそ どうも ありがとうございます。"
+    },
+    {
+      "n": 13,
+      "w": "～の所",
+      "r": "～のところ",
+      "m": "chỗ ～",
+      "ex": "わたしの うちは えきの ちかくの ところです。",
+      "note": "Phần đầu câu bị cô giáo che trên slide (lộ trợ từ は); đối chiếu transcript 17:53."
+    },
+    {
+      "n": 14,
+      "w": "半年",
+      "r": "はんとし",
+      "m": "nửa năm",
+      "ex": "にほんに きて はんとしに なりました。",
+      "exVi": "Đã nửa năm rồi kể từ khi tôi sang Nhật Bản."
+    },
+    {
+      "n": 15,
+      "w": "ちょうど",
+      "r": "ちょうど",
+      "m": "vừa đúng, đúng",
+      "ex": "いえから がっこうまで ちょうど いちじかん かかる。"
+    },
+    {
+      "n": 16,
+      "w": "たった今",
+      "r": "たったいま",
+      "m": "vừa mới"
+    },
+    {
+      "n": 17,
+      "w": "いまいいですか。",
+      "r": "いまいいですか。",
+      "m": "bây giờ có nói chuyện được không?",
+      "ex": "A: すみませんが、いま いいですか？ B: まだ、やらなければ いけない ことが あるので。。。"
+    },
+    {
+      "n": 18,
+      "w": "ガスサービスセンター",
+      "r": "ガスサービスセンター",
+      "m": "trung tâm dịch vụ cung ứng ga",
+      "ex": "はい、ガスサービスセンターで ございます。",
+      "exVi": "Vâng, trung tâm dịch vụ gas xin nghe đây ạ."
+    },
+    {
+      "n": 19,
+      "w": "ガスレンジ",
+      "r": "ガスレンジ",
+      "m": "bếp ga",
+      "ex": "あのう、ガスレンジの ちょうしが おかしいんですが。。。"
+    },
+    {
+      "n": 20,
+      "w": "具合",
+      "r": "ぐあい",
+      "m": "tình trạng",
+      "ex": "A: どんな ぐあいですか？ B: なおしてもらったばかりなのに、また ひが きえてしまうんです。"
+    },
+    {
+      "n": 21,
+      "w": "申し訳ありません",
+      "r": "もうしわけありません",
+      "m": "xin lỗi",
+      "ex": "ごめいわくを おかけして もうしわけありません。"
+    },
+    {
+      "n": 22,
+      "w": "どちら様でしょうか",
+      "r": "どちらさまでしょうか",
+      "m": "ai đấy ạ?",
+      "ex": "A: ごじごろに ガスレンジを みに きてくれる はずなんですが、まだですか？ B: もうしわけありません。どちらさまでしょうか？"
+    },
+    {
+      "n": 23,
+      "w": "お待たせしました",
+      "r": "おまたせしました",
+      "m": "xin lỗi đã để chờ lâu"
+    },
+    {
+      "n": 24,
+      "w": "向かいます",
+      "r": "むかいます",
+      "m": "đi đến đấy"
+    },
+    {
+      "n": 25,
+      "w": "ついています",
+      "r": "ついています",
+      "m": "may"
+    },
+    {
+      "n": 26,
+      "w": "ベル",
+      "r": "ベル",
+      "m": "chuông cửa"
+    },
+    {
+      "n": 27,
+      "w": "床",
+      "r": "ゆか",
+      "m": "sàn nhà",
+      "note": "Bổ sung từ transcript 31:33 (không có slide bảng tổng kết)."
+    },
+    {
+      "n": 28,
+      "w": "転びます",
+      "r": "ころびます",
+      "m": "ngã",
+      "note": "Bổ sung từ transcript 31:33 (ASR ghi \"thim kimas\" / ngã; từ Minna 2 bài 46 là 転びます ころびます, nên đối chiếu video)."
+    },
+    {
+      "n": 29,
+      "w": "鳴ります",
+      "r": "なります",
+      "m": "reng, kêu",
+      "note": "Bổ sung từ transcript 31:43 (không có slide bảng tổng kết)."
+    },
+    {
+      "n": 30,
+      "w": "慌てて",
+      "r": "あわてて",
+      "m": "vội vàng",
+      "note": "Bổ sung từ transcript 31:50 (ASR chỉ ghi nghĩa \"vội vàng\"; cần đối chiếu video xem slide ghi 慌てて hay 急いで)."
+    },
+    {
+      "n": 31,
+      "w": "順番に",
+      "r": "じゅんばんに",
+      "m": "theo trình tự",
+      "note": "Bổ sung từ transcript 31:50 (không có slide bảng tổng kết)."
+    },
+    {
+      "n": 32,
+      "w": "出来事",
+      "r": "できごと",
+      "m": "sự việc",
+      "note": "Bổ sung từ transcript 31:59 (không có slide bảng tổng kết)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Vる + ところです",
+      "syn": "Sắp sửa, chuẩn bị làm gì (thường đi với これから, ちょうど, 今から...)",
+      "ex": "あ、試合が 始まる ところですよ。早く、早く。"
+    },
+    {
+      "n": 2,
+      "t": "Vている + ところです",
+      "syn": "Đang, đúng vào lúc đang diễn ra hành động (nhấn mạnh hơn Vています)",
+      "ex": "パンは もう 焼けましたか。今、焼いている ところです。 / 故障の 原因は 分かりましたか。今、調べている ところです。"
+    },
+    {
+      "n": 3,
+      "t": "Vた + ところです",
+      "syn": "Vừa mới làm xong (chỉ đi với trạng từ たった今)",
+      "ex": "たった今 起きたところです。"
+    },
+    {
+      "n": 4,
+      "t": "Vた + ばかりです",
+      "syn": "Mới, vừa mới (hành động kết thúc chưa lâu theo cảm giác chủ quan của người nói — khác Vたところ)"
+    },
+    {
+      "n": 5,
+      "t": "V(る・ない) / Aい / Aな / Nの + はずです",
+      "syn": "Chắc chắn là... (nhận định dựa trên căn cứ khách quan, hợp lý về mặt logic)",
+      "ex": "この犬は 2歳の ときうちに 来たのです。今年12歳の はずです。"
+    }
+  ]
+}

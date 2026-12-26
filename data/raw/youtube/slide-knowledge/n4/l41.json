@@ -1,0 +1,480 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 41,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 41,
+      "videoId": "R6o8c_wJhiQ",
+      "videoTitle": "Từ vựng minna 2 - Bài 41 - Học Tiếng Nhật Minna no nihongo 2 - Học tiếng nhật cơ bản N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=R6o8c_wJhiQ&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=41",
+      "durationSec": 3332.5,
+      "slideCount": 76
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 16,
+      "videoId": "wHDZmyOKG6c",
+      "videoTitle": "Minna Grammar 2 - Lesson 41 [NEW VERSION] - Learn Japanese Minna No Nihongo 2 | Learn Japanese N4...",
+      "videoUrl": "https://www.youtube.com/watch?v=wHDZmyOKG6c&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=16",
+      "durationSec": 3210.7,
+      "slideCount": 32
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "いただきます",
+      "r": "いただきます",
+      "m": "nhận (khiêm nhường ngữ của もらいます)",
+      "ex": "しゃちょうに おみやげを いただきました。",
+      "exVi": "Tôi đã nhận được quà từ giám đốc."
+    },
+    {
+      "n": 2,
+      "w": "くださいます",
+      "r": "くださいます",
+      "m": "cho (tôn kính ngữ của くれます)",
+      "ex": "かのじょが くうこうまで おくってくださいました。"
+    },
+    {
+      "n": 3,
+      "w": "やります",
+      "r": "やります",
+      "m": "cho, tặng",
+      "note": "Dùng với người kém tuổi, động vật..."
+    },
+    {
+      "n": 4,
+      "w": "上げます",
+      "r": "あげます",
+      "m": "tăng",
+      "ex": "いっしょうけんめい はたらいて しゃちょうに きゅうりょうを あげていただきました。",
+      "exVi": "Vì chăm chỉ làm việc nên tôi được giám đốc tăng lương."
+    },
+    {
+      "n": 5,
+      "w": "下げます",
+      "r": "さげます",
+      "m": "giảm",
+      "ex": "うるさいから、おんりょうを さげてください。",
+      "exVi": "Ồn quá nên hãy giảm âm lượng xuống đi!"
+    },
+    {
+      "n": 6,
+      "w": "親切にします",
+      "r": "しんせつにします",
+      "m": "thân thiện",
+      "ex": "しんせつに してくれて ほんとうに ありがとうございました。"
+    },
+    {
+      "n": 7,
+      "w": "かわいい",
+      "r": "かわいい",
+      "m": "dễ thương",
+      "ex": "A：かわいい ぼうしですね。B：ええ、たんじょうびに ははが かってくれたよ。",
+      "exVi": "A: Cái mũ dễ thương thật đó! B: Ừ, mẹ đã mua cho mình dịp sinh nhật đó."
+    },
+    {
+      "n": 8,
+      "w": "珍しい",
+      "r": "めずらしい",
+      "m": "hiếm"
+    },
+    {
+      "n": 9,
+      "w": "お祝い",
+      "r": "おいわい",
+      "m": "chúc mừng",
+      "ex": "きのうは わたしの たんじょうびだったから、ともだちが おいわいしてくれた。",
+      "note": "Slide ghi (お祝い) ～をします."
+    },
+    {
+      "n": 10,
+      "w": "お年玉",
+      "r": "おとしだま",
+      "m": "tiền mừng tuổi",
+      "ex": "... しんせきから おとしだまを いただきます。"
+    },
+    {
+      "n": 11,
+      "w": "お見舞い",
+      "r": "おみまい",
+      "m": "thăm hỏi"
+    },
+    {
+      "n": 12,
+      "w": "興味",
+      "r": "きょうみ",
+      "m": "hứng thú với ～",
+      "ex": "おんせんに いくのに きょうみが あるんですが、どこが いいですか？"
+    },
+    {
+      "n": 13,
+      "w": "情報",
+      "r": "じょうほう",
+      "m": "thông tin",
+      "ex": "その じょうほうは ほんとうかどうか、わかりません。"
+    },
+    {
+      "n": 14,
+      "w": "文法",
+      "r": "ぶんぽう",
+      "m": "ngữ pháp",
+      "ex": "...でいので、もう いちど おしえてくださいませんか？"
+    },
+    {
+      "n": 15,
+      "w": "発音",
+      "r": "はつおん",
+      "m": "phát âm",
+      "ex": "...を はつおんしてみてください。"
+    },
+    {
+      "n": 16,
+      "w": "猿",
+      "r": "さる",
+      "m": "con khỉ",
+      "ex": "さるは バナナを たべるのが だいすきです。",
+      "exVi": "Khỉ rất thích ăn chuối."
+    },
+    {
+      "n": 17,
+      "w": "えさ",
+      "r": "えさ",
+      "m": "thức ăn",
+      "ex": "わたしは ペットに えさを やりました。",
+      "exVi": "Tôi đã cho con cún ăn."
+    },
+    {
+      "n": 18,
+      "w": "おもちゃ",
+      "r": "おもちゃ",
+      "m": "đồ chơi"
+    },
+    {
+      "n": 19,
+      "w": "絵本",
+      "r": "えほん",
+      "m": "truyện tranh",
+      "note": "Frame đã trích xuất chỉ có (絵本) えほん, thiếu nghĩa/ví dụ; bổ sung nghĩa theo Minna no Nihongo."
+    },
+    {
+      "n": 20,
+      "w": "絵はがき",
+      "r": "えはがき",
+      "m": "bưu thiếp",
+      "ex": "えはがきを みたら、もとのところに もどしておいてください。"
+    },
+    {
+      "n": 21,
+      "w": "ドライバー",
+      "r": "ドライバー",
+      "m": "tuốc-nơ-vít",
+      "ex": "A：ねえ、ドライバーは どこ？ B：つくえの うえに おいてあるよ。"
+    },
+    {
+      "n": 22,
+      "w": "ハンカチ",
+      "r": "ハンカチ",
+      "m": "khăn tay",
+      "ex": "どこかで ハンカチを おとしてしまった。"
+    },
+    {
+      "n": 23,
+      "w": "靴下",
+      "r": "くつした",
+      "m": "tất",
+      "ex": "さむいなら くつしたを はいた ほうが いいです。"
+    },
+    {
+      "n": 24,
+      "w": "手袋",
+      "r": "てぶくろ",
+      "m": "găng tay",
+      "ex": "... せんたくしてくださいました。"
+    },
+    {
+      "n": 25,
+      "w": "幼稚園",
+      "r": "ようちえん",
+      "m": "trường mầm non",
+      "ex": "えきの まえに ようちえんが できました。"
+    },
+    {
+      "n": 26,
+      "w": "暖房",
+      "r": "だんぼう",
+      "m": "máy sưởi",
+      "ex": "だんぼうを けすのを わすれました。",
+      "exVi": "Tôi quên tắt máy sưởi rồi."
+    },
+    {
+      "n": 28,
+      "w": "温度",
+      "r": "おんど",
+      "m": "nhiệt độ",
+      "ex": "きょうは はれなので おんどが あがる。"
+    },
+    {
+      "n": 29,
+      "w": "祖父",
+      "r": "そふ",
+      "m": "ông (của mình)",
+      "ex": "こどもの とき、そふが よく むかしばなしを してくださいました。"
+    },
+    {
+      "n": 30,
+      "w": "祖母",
+      "r": "そぼ",
+      "m": "bà (của mình)",
+      "ex": "そぼが けっこんいわいに この ゆびわを くださいました。"
+    },
+    {
+      "n": 31,
+      "w": "孫",
+      "r": "まご",
+      "m": "cháu (của mình)",
+      "ex": "A：あの、なんを しているか？ B：まごに かみひこうきを つくってるよ。",
+      "exVi": "A: Này, cậu đang làm gì vậy? B: Mình đang làm máy bay giấy cho cháu của mình.",
+      "note": "Slide viết nhầm なんを (đúng là なにを)."
+    },
+    {
+      "n": 32,
+      "w": "お孫さん",
+      "r": "おまごさん",
+      "m": "cháu (người khác)",
+      "ex": "...の おまごさんは いぬを さんぽに つれていってやります。"
+    },
+    {
+      "n": 33,
+      "w": "おじ",
+      "r": "おじ",
+      "m": "chú, bác (của mình)",
+      "ex": "おじに かいものを たのまれました。",
+      "exVi": "Tôi được chú nhờ đi mua đồ."
+    },
+    {
+      "n": 34,
+      "w": "おじさん",
+      "r": "おじさん",
+      "m": "chú, bác (người khác)",
+      "ex": "おじさんは かれに くつを かってあげました。",
+      "exVi": "Người chú đã mua đôi giày cho cậu bé."
+    },
+    {
+      "n": 35,
+      "w": "おば",
+      "r": "おば",
+      "m": "cô, dì, bác (của mình)",
+      "ex": "むすめは おばに にんぎょうを いただきました。"
+    },
+    {
+      "n": 36,
+      "w": "おばさん",
+      "r": "おばさん",
+      "m": "cô, dì, bác (người khác)",
+      "ex": "... しゅくだいの やりかたを おしえてくださいました。"
+    },
+    {
+      "n": 37,
+      "w": "管理人",
+      "r": "かんりにん",
+      "m": "người quản lý",
+      "ex": "...は かいぎが はちじからだと いっていました。"
+    },
+    {
+      "n": 38,
+      "w": "この間",
+      "r": "このあいだ",
+      "m": "vừa rồi",
+      "ex": "... おおさかで てんらんかいが ひらかれました。"
+    },
+    {
+      "n": 39,
+      "w": "ひとこと",
+      "r": "ひとこと",
+      "m": "đôi lời",
+      "ex": "かれは ひとことも いわず、はたらいていた。"
+    },
+    {
+      "n": 40,
+      "w": "～ずつ",
+      "r": "～ずつ",
+      "m": "từng～",
+      "ex": "つぎに、こちらの みなさんに ひとことずつ おねがいします。"
+    },
+    {
+      "n": 41,
+      "w": "二人",
+      "r": "ふたり",
+      "m": "cặp đôi",
+      "ex": "せんせいは せいりするのが じょうずで、おふたりの おたくは すてきだと おもいます。"
+    },
+    {
+      "n": 42,
+      "w": "お宅",
+      "r": "おたく",
+      "m": "nhà",
+      "ex": "かようびは つごうが わるくて、リさんの おたくに いけません。"
+    },
+    {
+      "n": 43,
+      "w": "どうぞ おしあわせに",
+      "r": "どうぞ おしあわせに",
+      "m": "chúc hai người hạnh phúc",
+      "ex": "かれらに 「どうぞおしあわせに」と つたえていただけませんか？"
+    },
+    {
+      "n": 44,
+      "w": "昔話",
+      "r": "むかしばなし",
+      "m": "truyện cổ tích"
+    },
+    {
+      "n": 45,
+      "w": "男",
+      "r": "おとこ",
+      "m": "người con trai"
+    },
+    {
+      "n": 46,
+      "w": "子供たち",
+      "r": "こどもたち",
+      "m": "bọn trẻ"
+    },
+    {
+      "n": 47,
+      "w": "助けます",
+      "r": "たすけます",
+      "m": "giúp đỡ",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (54:09)."
+    },
+    {
+      "n": 48,
+      "w": "優しい",
+      "r": "やさしい",
+      "m": "hiền lành, dịu dàng",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (54:09–54:17)."
+    },
+    {
+      "n": 49,
+      "w": "お姫様",
+      "r": "おひめさま",
+      "m": "công chúa",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (54:17–54:23)."
+    },
+    {
+      "n": 50,
+      "w": "暮らします",
+      "r": "くらします",
+      "m": "sinh sống",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (54:23–54:31)."
+    },
+    {
+      "n": 51,
+      "w": "ある～",
+      "r": "ある～",
+      "m": "một ～ nọ"
+    },
+    {
+      "n": 52,
+      "w": "すると",
+      "r": "すると",
+      "m": "khi đó"
+    },
+    {
+      "n": 53,
+      "w": "陸",
+      "r": "りく",
+      "m": "đất liền"
+    },
+    {
+      "n": 54,
+      "w": "煙",
+      "r": "けむり",
+      "m": "khói"
+    },
+    {
+      "n": 55,
+      "w": "真っ白",
+      "r": "まっしろ",
+      "m": "trắng xóa",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (54:53–55:01)."
+    },
+    {
+      "n": 56,
+      "w": "いじめます",
+      "r": "いじめます",
+      "m": "bắt nạt",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (55:01–55:10)."
+    },
+    {
+      "n": 57,
+      "w": "亀",
+      "r": "かめ",
+      "m": "con rùa",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (55:10)."
+    },
+    {
+      "n": 58,
+      "w": "中身",
+      "r": "なかみ",
+      "m": "đồ ở trong",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (55:10–55:19)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "～に N を いただきます",
+      "syn": "Mình nhận từ ai đó cái gì (khiêm nhường ngữ của もらいます)",
+      "ex": "誕生日に 娘に 花を もらいました。",
+      "note": "Dùng khi nhận từ người có tuổi tác/địa vị cao hơn (trừ người trong gia đình), người không thân quen, hoặc khi muốn tôn trọng người cho."
+    },
+    {
+      "n": 2,
+      "t": "～に N を くださいます",
+      "syn": "Ai đó cho mình cái gì (tôn kính ngữ của くれます)",
+      "note": "Chủ thể luôn là ngôi 2 hoặc ngôi 3 (không bao giờ là わたし). Thể thông thường: くださる; thể て: くださって."
+    },
+    {
+      "n": 3,
+      "t": "～に N を やります",
+      "syn": "Dùng thay cho あげます khi đối tượng nhận có địa vị thấp hơn, ít tuổi hơn (em trai/gái, con cái) hoặc động thực vật",
+      "note": "Khi muốn thể hiện thái độ tôn kính với người trên thì dùng さしあげます."
+    },
+    {
+      "n": 4,
+      "t": "Vて いただきます",
+      "syn": "Được ai đó làm giúp việc gì (lịch sự, khiêm nhường hơn て もらいます)",
+      "ex": "私は 小林 先生に 文法を 説明していただきました。"
+    },
+    {
+      "n": 5,
+      "t": "Vて くださいます",
+      "syn": "Ai đó (người trên) làm giúp mình việc gì",
+      "ex": "田中 部長が 駅まで 迎えに 来てくださいました。 / 中村 課長が 傘を 貸してくださいました。 / 小林 先生が 空港まで 送ってくださいました。"
+    },
+    {
+      "n": 6,
+      "t": "Vて やります",
+      "syn": "Làm việc gì đó cho người dưới (em, con cháu) hoặc động thực vật",
+      "ex": "私は 犬に 散歩に 連れて行ってやりました。 / 私は 弟に 作文を 直してやりました。 / 私は 孫を 幼稚園まで 迎えに 行ってやりました。 / 私は 弟に 誕生日の パーティーを 準備してやりました。",
+      "note": "Tránh dùng てあげます / てさしあげます nói trực tiếp với người trên vì dễ gây ấn tượng 'ra vẻ, khoe khoang'."
+    },
+    {
+      "n": 7,
+      "t": "Vて くださいませんか",
+      "syn": "Xin hãy giúp tôi... (lịch sự hơn てください nhưng kém lịch sự hơn ていただけませんか)",
+      "ex": "エアコンの 調子が おかしいんです。ちょっと 見てくださいませんか。"
+    }
+  ]
+}

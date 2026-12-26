@@ -1,0 +1,456 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 38,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 38,
+      "videoId": "5fjQVVvB1hM",
+      "videoTitle": "Từ vựng minna 2 - Bài 38 - Học Tiếng Nhật Minna no nihongo 2 | Học tiếng nhật cơ bản N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=5fjQVVvB1hM&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=38",
+      "durationSec": 3228.2,
+      "slideCount": 57
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 13,
+      "videoId": "IvfIdBvL0Ho",
+      "videoTitle": "Ngữ pháp Mina 2 - Bài 38 [BẢN MỚI] - Học Tiếng Nhật Minna No Nihongo 2 | Học Tiếng Nhật N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=IvfIdBvL0Ho&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=13",
+      "durationSec": 2971.7,
+      "slideCount": 34
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "参加します",
+      "r": "さんかします",
+      "m": "tham gia"
+    },
+    {
+      "n": 2,
+      "w": "育てます",
+      "r": "そだてます",
+      "m": "chăm sóc",
+      "ex": "はなを そだてるのが すきです。"
+    },
+    {
+      "n": 3,
+      "w": "運びます",
+      "r": "はこびます",
+      "m": "vận chuyển",
+      "note": "Ô kanji bên phải trên slide #13 ghi nhầm 誘 (dụ), kanji chuẩn là 運 (vận)",
+      "ex": "かった ものは いつ はこばれますか？"
+    },
+    {
+      "n": 4,
+      "w": "入院します",
+      "r": "にゅういんします",
+      "m": "nhập viện",
+      "ex": "A: かれが にゅういんしたのは いつからですか？ B: みっかまえからかな。"
+    },
+    {
+      "n": 5,
+      "w": "退院します",
+      "r": "たいいんします",
+      "m": "ra viện"
+    },
+    {
+      "n": 6,
+      "w": "入れます",
+      "r": "いれます",
+      "m": "bật",
+      "ex": "どうやって この パソコンの でんげんを いれるのですか？"
+    },
+    {
+      "n": 7,
+      "w": "切ります",
+      "r": "きります",
+      "m": "tắt"
+    },
+    {
+      "n": 8,
+      "w": "掛けます",
+      "r": "かけます",
+      "m": "khóa",
+      "ex": "かぎを かけるのを わすれてしまった。"
+    },
+    {
+      "n": 9,
+      "w": "つきます",
+      "r": "つきます",
+      "m": "nói dối",
+      "ex": "うそを つくな！"
+    },
+    {
+      "n": 10,
+      "w": "気持ちがいい",
+      "r": "きもちがいい",
+      "m": "sảng khoái",
+      "ex": "きょうは はれていて きもちが いいですね。"
+    },
+    {
+      "n": 11,
+      "w": "気持ちが悪い",
+      "r": "きもちがわるい",
+      "m": "tâm trạng không tốt",
+      "ex": "えいがを みてから きもちが わるい。"
+    },
+    {
+      "n": 12,
+      "w": "大きな",
+      "r": "おおきな",
+      "m": "～ to, ～ lớn",
+      "ex": "この けんは おおきな もんだいに なるかもしれない。"
+    },
+    {
+      "n": 13,
+      "w": "小さな",
+      "r": "ちいさな",
+      "m": "～ bé, ～ nhỏ",
+      "ex": "いもうとが かったのは ちいさな かばんです。",
+      "exVi": "Cái mà em gái tôi đã mua là một chiếc cặp nhỏ"
+    },
+    {
+      "n": 14,
+      "w": "赤ちゃん",
+      "r": "あかちゃん",
+      "m": "em bé",
+      "ex": "かのじょに あかちゃんが うまれたのを しっていますか？"
+    },
+    {
+      "n": 15,
+      "w": "小学校",
+      "r": "しょうがっこう",
+      "m": "trường tiểu học",
+      "note": "Slide #41 chưa hiện nghĩa tiếng Việt (bổ sung theo từ điển Minna chuẩn)"
+    },
+    {
+      "n": 16,
+      "w": "中学校",
+      "r": "ちゅうがっこう",
+      "m": "trung học cơ sở",
+      "ex": "ちゅうがっこうの せんせいに なりたいです。"
+    },
+    {
+      "n": 17,
+      "w": "駅前",
+      "r": "えきまえ",
+      "m": "trước ga",
+      "ex": "えきまえに カフェが たくさん あるのを しっていますか？"
+    },
+    {
+      "n": 18,
+      "w": "海岸",
+      "r": "かいがん",
+      "m": "bờ biển",
+      "ex": "わたしは かいがんを さんぽするのが すきだ。",
+      "exVi": "Tôi thích dạo bộ bên bờ biển."
+    },
+    {
+      "n": 19,
+      "w": "工場",
+      "r": "こうじょう",
+      "m": "nhà máy",
+      "ex": "まいにち こうじょうに あるいていくことに なれた。"
+    },
+    {
+      "n": 20,
+      "w": "村",
+      "r": "むら",
+      "m": "làng",
+      "ex": "ははが うまれたのは ドン・ホむらです。",
+      "exVi": "Nơi mà mẹ tôi được sinh ra là làng Đông Hồ"
+    },
+    {
+      "n": 21,
+      "w": "かな",
+      "r": "かな",
+      "m": "chữ Kana",
+      "ex": "かなで なまえを かくようにします。"
+    },
+    {
+      "n": 22,
+      "w": "指輪",
+      "r": "ゆびわ",
+      "m": "nhẫn",
+      "ex": "ゆびわを どこかに おいたのを わすれた。"
+    },
+    {
+      "n": 23,
+      "w": "電源",
+      "r": "でんげん",
+      "m": "nguồn điện",
+      "ex": "けいたいの でんげんが きれてしまいました。"
+    },
+    {
+      "n": 24,
+      "w": "習慣",
+      "r": "しゅうかん",
+      "m": "thói quen",
+      "ex": "いんしゅの しゅうかんを やめようと おもいます。"
+    },
+    {
+      "n": 25,
+      "w": "健康",
+      "r": "けんこう",
+      "m": "sức khỏe",
+      "ex": "けんこうに きを つけてください！"
+    },
+    {
+      "n": 26,
+      "w": "～製",
+      "r": "～せい",
+      "m": "hàng ～",
+      "note": "Slide #66–#67 ghi nhầm (～制), kanji chuẩn nghĩa 'sản xuất tại' là ～製"
+    },
+    {
+      "n": 27,
+      "w": "おととし",
+      "r": "おととし",
+      "m": "năm kia"
+    },
+    {
+      "n": 28,
+      "w": "［あ、］いけません",
+      "r": "［あ、］いけません",
+      "m": "[a,] không được rồi",
+      "ex": "あ、いけない。まちがえた。"
+    },
+    {
+      "n": 29,
+      "w": "お先に",
+      "r": "おさきに",
+      "m": "tôi về trước"
+    },
+    {
+      "n": 30,
+      "w": "回覧",
+      "r": "かいらん",
+      "m": "tài liệu thông báo",
+      "ex": "つくえの うえに かいらんを おいておきます。",
+      "exVi": "Tôi đặt sẵn tài liệu thông báo trên bàn."
+    },
+    {
+      "n": 31,
+      "w": "研究室",
+      "r": "けんきゅうしつ",
+      "m": "phòng nghiên cứu",
+      "ex": "けんきゅうしつの まどを しめるのを わすれた。"
+    },
+    {
+      "n": 32,
+      "w": "きちんと",
+      "r": "きちんと",
+      "m": "ngay ngắn",
+      "ex": "ほんに この ぶんぽうは きちんと かいせつされています。"
+    },
+    {
+      "n": 33,
+      "w": "整理します",
+      "r": "せいりします",
+      "m": "sắp xếp",
+      "ex": "しょるいを せいりして おきますか？"
+    },
+    {
+      "n": 34,
+      "w": "方法",
+      "r": "ほうほう",
+      "m": "phương pháp",
+      "ex": "べんきょうに しゅうちゅうする ほうほうを おしえてください。"
+    },
+    {
+      "n": 35,
+      "w": "～という",
+      "r": "～という",
+      "m": "có tên gọi là"
+    },
+    {
+      "n": 36,
+      "w": "～冊",
+      "r": "～さつ",
+      "m": "quyển, cuốn",
+      "ex": "いっしゅうかんに いっさつ ほんを よむのは むずかしいですね。"
+    },
+    {
+      "n": 37,
+      "w": "はんこ",
+      "r": "はんこ",
+      "m": "con dấu",
+      "ex": "わたしの なまえが はんこに ほられています。"
+    },
+    {
+      "n": 38,
+      "w": "押します",
+      "r": "おします",
+      "m": "đóng (dấu)"
+    },
+    {
+      "n": 39,
+      "w": "チェンマイ",
+      "r": "チェンマイ",
+      "m": "Chiềng Mai (Thái Lan)"
+    },
+    {
+      "n": 40,
+      "w": "原爆ドーム",
+      "r": "げんばくドーム",
+      "m": "nhà vòm tưởng niệm vụ ném bom nguyên tử ở Hiroshima"
+    },
+    {
+      "n": 41,
+      "w": "出雲大社",
+      "r": "いずもたいしゃ",
+      "m": "đền thờ Izumo",
+      "note": "Phục hồi từ transcript (50:39); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 42,
+      "w": "双子",
+      "r": "ふたご",
+      "m": "sinh đôi",
+      "note": "Phục hồi từ transcript (50:46); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 43,
+      "w": "姉妹",
+      "r": "しまい",
+      "m": "chị em",
+      "note": "Phục hồi từ transcript (50:52); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 44,
+      "w": "五年生",
+      "r": "ごねんせい",
+      "m": "năm thứ năm",
+      "note": "Phục hồi từ transcript (50:57); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 45,
+      "w": "似ています",
+      "r": "にています",
+      "m": "giống",
+      "note": "Phục hồi từ transcript (51:13); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 46,
+      "w": "仕方",
+      "r": "しかた",
+      "m": "cách làm"
+    },
+    {
+      "n": 47,
+      "w": "性格",
+      "r": "せいかく",
+      "m": "tính cách"
+    },
+    {
+      "n": 48,
+      "w": "おとなしい",
+      "r": "おとなしい",
+      "m": "ngoan ngoãn",
+      "note": "Phục hồi từ transcript (52:08); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 49,
+      "w": "優しい",
+      "r": "やさしい",
+      "m": "hiền lành",
+      "note": "Phục hồi từ transcript (52:18); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 50,
+      "w": "世話をします",
+      "r": "せわをします",
+      "m": "chăm sóc",
+      "note": "Phục hồi từ transcript (52:25); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 51,
+      "w": "時間がたちます",
+      "r": "じかんがたちます",
+      "m": "thời gian trôi qua",
+      "note": "Phục hồi từ transcript (52:43); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 52,
+      "w": "大好き",
+      "r": "だいすき",
+      "m": "rất thích",
+      "note": "Phục hồi từ transcript (52:52); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 53,
+      "w": "けんかします",
+      "r": "けんかします",
+      "m": "cãi nhau"
+    },
+    {
+      "n": 54,
+      "w": "～点",
+      "r": "～てん",
+      "m": "～ điểm"
+    },
+    {
+      "n": 55,
+      "w": "気が強い",
+      "r": "きがつよい",
+      "m": "tính cách mạnh mẽ",
+      "note": "Slide #100 ghi nhầm \"Tích cách mạnh mẽ\""
+    },
+    {
+      "n": 56,
+      "w": "不思議",
+      "r": "ふしぎ",
+      "m": "kỳ lạ",
+      "note": "Phục hồi từ transcript (53:21); thiếu khung hình trích xuất"
+    },
+    {
+      "n": 57,
+      "w": "年齢",
+      "r": "ねんれい",
+      "m": "tuổi tác",
+      "note": "Phục hồi từ transcript (53:29); thiếu khung hình trích xuất"
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Vるのは A です",
+      "syn": "Cái việc làm V thì A (diễn đạt cảm tưởng, đánh giá và nhấn mạnh vấn đề muốn nói)",
+      "ex": "近くに 大きいスーパーが あるのは 便利ですね。"
+    },
+    {
+      "n": 2,
+      "t": "Vるのが A です",
+      "syn": "Cái việc làm V thì A (thường dùng với tính từ biểu thị năng lực, yêu ghét, khả giỏi, nhanh chậm: 好きな, 嫌いな, 上手な, 下手な, 早い, 遅い...)"
+    },
+    {
+      "n": 3,
+      "t": "Vるのを 忘れました。",
+      "syn": "Quên làm V / quên mất thực hiện một việc gì đó",
+      "ex": "ミーティングの 時間を 決めましたが、渡辺さんに 連絡するのを 忘れました。"
+    },
+    {
+      "n": 4,
+      "t": "VTTT のを 知っていますか。",
+      "syn": "Biết... không? (hỏi xem người nghe đã biết 1 chuyện gì đó hay chưa; chú ý phân biệt 知りませんでした vs 知りません)",
+      "ex": "小川さんの 息子さんが 大学に 合格したのを 知りませんでした。 / 駅前に 大きな レストランが できるのを 知っていますか。 / 高橋さんが ドイツ製の 車を 買ったのを 知っていますか。いいえ、ぜんぜん 知りませんでした。 / あさって、木村さんが 退院するのを 知っていますか。",
+      "note": "Slide #21 ghi nhầm furigana たいかく cho 大学 (chuẩn là だいがく)."
+    },
+    {
+      "n": 5,
+      "t": "V/Aい(TTT)・Aな/N(TTT bỏ だ + な) のは N2 です",
+      "syn": "Cái... (việc, nơi...) là N2 — nhấn mạnh danh từ đứng làm chủ đề câu (ưu tiên dùng trong văn viết)",
+      "ex": "私が 生まれたのは Thai Binh の 小さい村です。 / 息子が 生まれたのは 北海道の 小さい町です。 / 毎日、料理を 作るのは 夫ですが、食事の あとで、片付けるのは 私です。"
+    }
+  ]
+}

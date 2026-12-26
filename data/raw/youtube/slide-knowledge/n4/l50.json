@@ -1,0 +1,306 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 50,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 50,
+      "videoId": "fDwLol2EEZQ",
+      "videoTitle": "Minna 2 Vocabulary - Lesson 50 - Learn Japanese Minna no Nihongo 2 | Learn basic Japanese N4 for ...",
+      "videoUrl": "https://www.youtube.com/watch?v=fDwLol2EEZQ&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=50",
+      "durationSec": 1826.1,
+      "slideCount": 59
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 25,
+      "videoId": "rQ8VKSF9Qng",
+      "videoTitle": "Ngữ pháp Mina 2 - Bài 50 [BẢN MỚI] - Học Tiếng Nhật Minna No Nihongo 2 | Học Tiếng Nhật N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=rQ8VKSF9Qng&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=25",
+      "durationSec": 2423.6,
+      "slideCount": 15
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "参ります",
+      "r": "まいります",
+      "m": "đi, đến",
+      "ex": "A: どこから いらっしゃいましたか？ B: ベトナムから まいりました。",
+      "exVi": "A: Anh/Chị đến từ đâu vậy? B: Tôi đến từ Việt Nam ạ."
+    },
+    {
+      "n": 2,
+      "w": "おります",
+      "r": "おります",
+      "m": "ở (khiêm nhường ngữ của います)",
+      "ex": "いま にほんに すんでおります。"
+    },
+    {
+      "n": 3,
+      "w": "いただきます",
+      "r": "いただきます",
+      "m": "ăn, uống, nhận",
+      "ex": "A: どうぞ、たくさん めしあがってください。 B: それじゃ、えんりょなく いただきます。",
+      "note": "Slide copy-paste nhầm dòng phụ là (khiêm nhường ngữ của いいます); cô giáo đính chính trong video 2:46 là khiêm nhường ngữ của 食べます・飲みます・もらいます."
+    },
+    {
+      "n": 4,
+      "w": "申します",
+      "r": "もうします",
+      "m": "nói, tên là ～",
+      "ex": "わたくしは サクラがいしゃの ミンと もうします。"
+    },
+    {
+      "n": 5,
+      "w": "いたします",
+      "r": "いたします",
+      "m": "làm (khiêm nhường ngữ của します)"
+    },
+    {
+      "n": 6,
+      "w": "拝見します",
+      "r": "はいけんします",
+      "m": "xem",
+      "ex": "せんせいの けっこんしきの しゃしんを はいけんしましたよ。",
+      "exVi": "Em đã thấy ảnh cưới của thầy rồi đấy ạ."
+    },
+    {
+      "n": 7,
+      "w": "存じます",
+      "r": "ぞんじます",
+      "m": "biết",
+      "ex": "すみませんが、たなかせんせいの じゅうしょ、ごぞんじですか？"
+    },
+    {
+      "n": 8,
+      "w": "伺います",
+      "r": "うかがいます",
+      "m": "hỏi, đến thăm",
+      "ex": "A: あした うかがっても よろしいですか？ B: はい、かまいませんよ。",
+      "note": "Phần đầu ví dụ bị cô giáo che trên slide; đối chiếu transcript 8:40–8:48 (あした)."
+    },
+    {
+      "n": 9,
+      "w": "お目にかかります",
+      "r": "おめにかかります",
+      "m": "gặp",
+      "ex": "しゃちょうの おくさまに おめにかかりました。"
+    },
+    {
+      "n": 10,
+      "w": "いれます",
+      "r": "いれます",
+      "m": "pha (cà phê)",
+      "ex": "コーヒーを いれますので、しょうしょう おまちください。"
+    },
+    {
+      "n": 11,
+      "w": "用意します",
+      "r": "よういします",
+      "m": "chuẩn bị sẵn",
+      "ex": "おそく きたくするので、むすめに ゆうしょくを よういさせます。"
+    },
+    {
+      "n": 12,
+      "w": "私",
+      "r": "わたくし",
+      "m": "tôi (khiêm nhường của 私)",
+      "ex": "わたくしは ドイツからの りゅうがくせいです。"
+    },
+    {
+      "n": 13,
+      "w": "ガイド",
+      "r": "ガイド",
+      "m": "hướng dẫn",
+      "ex": "げんちで かんこうガイドを する しごとです。"
+    },
+    {
+      "n": 14,
+      "w": "メールアドレス",
+      "r": "メールアドレス",
+      "m": "địa chỉ email",
+      "ex": "すみません、ミナトセンターの メールアドレスを おねがいします。"
+    },
+    {
+      "n": 15,
+      "w": "スケジュール",
+      "r": "スケジュール",
+      "m": "lịch làm việc",
+      "ex": "らいしゅうの スケジュールを おおくりします。",
+      "note": "Phần đầu ví dụ bị cô giáo che trên slide; đối chiếu transcript 15:17 (らいしゅうの)."
+    },
+    {
+      "n": 16,
+      "w": "再来週",
+      "r": "さらいしゅう",
+      "m": "tuần sau nữa",
+      "ex": "A: たなかさん、さらいしゅうまで、しょるいを つくっておいてくださいね。 B: はい、しょうちしました。"
+    },
+    {
+      "n": 17,
+      "w": "再来月",
+      "r": "さらいげつ",
+      "m": "tháng sau nữa"
+    },
+    {
+      "n": 18,
+      "w": "再来年",
+      "r": "さらいねん",
+      "m": "năm sau nữa",
+      "ex": "さらいねん、けっこんする よていに なりました。"
+    },
+    {
+      "n": 19,
+      "w": "始めに",
+      "r": "はじめに",
+      "m": "trước hết",
+      "ex": "はじめに とうきょうへ いって、それから おおさかに いく つもりです。",
+      "note": "Ô Hán-Việt trên slide ghi chữ 始 kèm âm Sơ (Sơ là của 初; âm Hán-Việt đúng của 始 là Thủy/Thỉ)."
+    },
+    {
+      "n": 20,
+      "w": "緊張します",
+      "r": "きんちょうします",
+      "m": "hồi hộp"
+    },
+    {
+      "n": 21,
+      "w": "賞金",
+      "r": "しょうきん",
+      "m": "tiền thưởng"
+    },
+    {
+      "n": 22,
+      "w": "きりん",
+      "r": "きりん",
+      "m": "hươu cao cổ",
+      "ex": "にほんでも どうぶつえんに いけば、きりんを みることが できる。",
+      "note": "Phần giữa câu bị cô giáo che trên slide; đối chiếu transcript 22:47–22:55."
+    },
+    {
+      "n": 23,
+      "w": "ころ",
+      "r": "ころ",
+      "m": "lúc, thời",
+      "ex": "アフリカへ いくのが こどもの ころの ゆめでした。",
+      "note": "Phần đầu câu bị cô giáo che trên slide (lộ カへ行くのが); đối chiếu transcript 23:41."
+    },
+    {
+      "n": 24,
+      "w": "かないます",
+      "r": "かないます",
+      "m": "thành hiện thực (ước mơ)",
+      "ex": "ながねんの ゆめが かなって、じぶんの じどうしゃを てに いれた。"
+    },
+    {
+      "n": 25,
+      "w": "応援します",
+      "r": "おうえんします",
+      "m": "cổ vũ"
+    },
+    {
+      "n": 26,
+      "w": "心から",
+      "r": "こころから",
+      "m": "từ đáy lòng"
+    },
+    {
+      "n": 27,
+      "w": "感謝します",
+      "r": "かんしゃします",
+      "m": "cảm ơn, biết ơn",
+      "note": "Slide trên sheet chỉ hiện tiêu đề; nghĩa tiếng Việt lấy từ transcript 27:55–28:05."
+    },
+    {
+      "n": 28,
+      "w": "ミュンヘン",
+      "r": "ミュンヘン",
+      "m": "Munchen (Đức)"
+    },
+    {
+      "n": 29,
+      "w": "お礼",
+      "r": "おれい",
+      "m": "cảm ơn",
+      "note": "Bổ sung từ transcript 29:24–29:32 (ASR chỉ ghi nghĩa \"cảm ơn\"; cần đối chiếu video)."
+    },
+    {
+      "n": 30,
+      "w": "迷惑",
+      "r": "めいわく",
+      "m": "làm phiền",
+      "note": "Bổ sung từ transcript 29:32 (ASR ghi \"làm phiền M\"; đối chiếu từ vựng Minna 2 bài 50 là 迷惑 めいわく)."
+    },
+    {
+      "n": 31,
+      "w": "活かします",
+      "r": "いかします",
+      "m": "phát huy",
+      "note": "Bổ sung từ transcript 29:43 (ASR chỉ ghi nghĩa \"phát huy\"; cần đối chiếu video xem đúng 活かします không)."
+    },
+    {
+      "n": 32,
+      "w": "お元気でいらっしゃいますか",
+      "r": "おげんきでいらっしゃいますか",
+      "m": "anh/chị có khỏe không",
+      "note": "Bổ sung từ transcript 29:43–29:53 (không có slide bảng tổng kết)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Tôn kính ngữ — Cách 1: Động từ thể bị động",
+      "syn": "Dùng thể bị động làm tôn kính ngữ (thường áp dụng với động từ nhóm 2)"
+    },
+    {
+      "n": 2,
+      "t": "Tôn kính ngữ — Cách 2: お + V (I, II) ます + になります",
+      "syn": "Mức độ tôn kính cao hơn cách 1 (không dùng với động từ có 1 âm tiết)"
+    },
+    {
+      "n": 3,
+      "t": "Tôn kính ngữ — Cách 3: Tôn kính ngữ đặc biệt",
+      "syn": "いらっしゃいます, なさいます, くださいます, おっしゃいます là động từ nhóm 1 nhưng chia biến đổi theo hàng ら",
+      "ex": "ワット先生は 研究室に いらっしゃいます。 / どうぞ、召し上がってください。 / このことは ご存知でしょうか？ / ワット先生は テニスを なさいますか？いいえ、なさらないと 思います。",
+      "note": "Mức độ tôn kính tương đương cách 2."
+    },
+    {
+      "n": 4,
+      "t": "Tôn kính ngữ — Cách 4: お + Vます + ください",
+      "syn": "Nhờ hoặc mời ai đó làm gì một cách kính trọng (không dùng nhóm 3, nhưng dùng được với めしあがります, ごらんになります)",
+      "ex": "少々 おまちください。"
+    },
+    {
+      "n": 5,
+      "t": "Khiêm nhường ngữ — Cách 1: お + V (I, II) ます + します",
+      "syn": "Phải có đối tượng tiếp nhận hành vi"
+    },
+    {
+      "n": 6,
+      "t": "Khiêm nhường ngữ — Cách 2: ご + V (III)",
+      "syn": "Phải có đối tượng tiếp nhận hành vi; ngoại lệ 「電話します」「約束します」 dùng 「お」 thay vì 「ご」",
+      "ex": "今日は Thai Binh へ ご案内します。 / 今日の予定を ご説明します。 / 時間が 変更すれば お電話します。 / ちょっと ご相談 したいことが あります。"
+    },
+    {
+      "n": 7,
+      "t": "Khiêm nhường ngữ — Cách 3: Động từ khiêm nhường đặc biệt",
+      "syn": "Dùng khi hành vi của người nói liên quan đến người nghe hoặc người được nói tới",
+      "ex": "社長の奥さんに お目にかかりました。 / 先生の 結婚の 写真を 拝見しました。 / このことは 存じました。",
+      "note": "Slide #12 ghi このことは 存じました (chuẩn thông dụng: 存じております / 承知いたしました)."
+    },
+    {
+      "n": 8,
+      "t": "Thể lịch sự (丁寧語)",
+      "syn": "Dùng khi muốn giới thiệu về sự vật, sự việc không liên quan đến hành vi của người nói hoặc người nghe"
+    }
+  ]
+}

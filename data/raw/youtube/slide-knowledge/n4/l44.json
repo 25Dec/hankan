@@ -1,0 +1,381 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 44,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 44,
+      "videoId": "5IArQSovY_0",
+      "videoTitle": "Từ vựng minna 2 - Bài 44 - Học Tiếng Nhật Minna no nihongo 2 | Học tiếng nhật cơ bản N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=5IArQSovY_0&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=44",
+      "durationSec": 2460.3,
+      "slideCount": 110
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 19,
+      "videoId": "YhHTAwn5QnM",
+      "videoTitle": "Mina Grammar 2 - Lesson 44 [NEW VERSION] - Learn Japanese Minna No Nihongo 2 | Learn Japanese N4 ...",
+      "videoUrl": "https://www.youtube.com/watch?v=YhHTAwn5QnM&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=19",
+      "durationSec": 2357.4,
+      "slideCount": 22
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "泣きます",
+      "r": "なきます",
+      "m": "khóc",
+      "ex": "きみを なかせて ごめんね。",
+      "exVi": "Mình xin lỗi vì đã làm bạn khóc."
+    },
+    {
+      "n": 2,
+      "w": "笑います",
+      "r": "わらいます",
+      "m": "cười",
+      "ex": "わらいすぎて おなかが いたいです。"
+    },
+    {
+      "n": 3,
+      "w": "眠ります",
+      "r": "ねむります",
+      "m": "ngủ",
+      "ex": "ねむりすぎると、からだに よくないよ。",
+      "exVi": "Ngủ nhiều quá không tốt cho sức khỏe đâu."
+    },
+    {
+      "n": 4,
+      "w": "乾きます",
+      "r": "かわきます",
+      "m": "khô (áo)",
+      "ex": "くもりの ひは せんたくものが かわきにくいです。"
+    },
+    {
+      "n": 5,
+      "w": "ぬれます",
+      "r": "ぬれます",
+      "m": "ướt (áo)",
+      "ex": "ぬれるのを さけるために、きの したに たった。",
+      "exVi": "Tôi đã đứng dưới tán cây để tránh bị ướt."
+    },
+    {
+      "n": 6,
+      "w": "滑ります",
+      "r": "すべります",
+      "m": "trượt",
+      "ex": "あめの ひは みちが すべりやすくなる。",
+      "exVi": "Vào những ngày mưa đường trở nên dễ trơn trượt."
+    },
+    {
+      "n": 7,
+      "w": "調節します",
+      "r": "ちょうせつします",
+      "m": "điều chỉnh",
+      "ex": "さむければ、エアコンで しつないの おんどを ちょうせつしてください。",
+      "exVi": "Nếu lạnh thì hãy điều chỉnh nhiệt độ phòng bằng điều hòa nhé.",
+      "note": "Phần đầu câu bị cô giáo che trên slide; đối chiếu transcript 11:15."
+    },
+    {
+      "n": 8,
+      "w": "起きます",
+      "r": "おきます",
+      "m": "xảy ra",
+      "ex": "じこが おきて バスが おくれてしまったんです。"
+    },
+    {
+      "n": 9,
+      "w": "安全",
+      "r": "あんぜん",
+      "m": "an toàn",
+      "ex": "この ちゃわんは じょうぶで、こどもが つかうのに あんぜんだよ。"
+    },
+    {
+      "n": 10,
+      "w": "危険",
+      "r": "きけん",
+      "m": "nguy hiểm",
+      "ex": "きけんな みちを とおると、そくどを おとしてください。",
+      "exVi": "Khi đi qua những đoạn đường nguy hiểm thì hãy giảm tốc độ nhé."
+    },
+    {
+      "n": 11,
+      "w": "濃い",
+      "r": "こい",
+      "m": "đậm, đặc",
+      "ex": "この コーヒーは こすぎて のみにくいです。",
+      "exVi": "Cà phê này đặc quá nên khó uống."
+    },
+    {
+      "n": 12,
+      "w": "薄い",
+      "r": "うすい",
+      "m": "loãng, nhạt",
+      "ex": "あじが ちょっと うすいですから、しおを いれて！",
+      "exVi": "Vị hơi nhạt, mày nêm thêm muối vào đi!",
+      "note": "Phần đầu câu bị cô giáo che trên slide; đối chiếu transcript 17:40."
+    },
+    {
+      "n": 13,
+      "w": "厚い",
+      "r": "あつい",
+      "m": "dày",
+      "ex": "この ほんは あつすぎるけれど、いちど よんでみる。"
+    },
+    {
+      "n": 14,
+      "w": "太い",
+      "r": "ふとい",
+      "m": "đậm",
+      "ex": "A: どうしたの？ B: ふといな せんを かべに らくがきしてしまったんですけど、どうしよう？",
+      "note": "Slide viết nhầm ngữ pháp ふといな せん / 太いな線 (đúng là ふとい せん / 太い線 vì 太い là tính từ đuôi い)."
+    },
+    {
+      "n": 15,
+      "w": "細い",
+      "r": "ほそい",
+      "m": "nhạt",
+      "note": "Slide ghi nghĩa là \"nhạt\" (lẫn với cặp đậm/nhạt 濃い・薄い; nghĩa chính xác của 細い là mảnh, nhỏ, thon)."
+    },
+    {
+      "n": 16,
+      "w": "空気",
+      "r": "くうき",
+      "m": "không khí",
+      "ex": "くうきが おせんされている ところに すみにくいです。"
+    },
+    {
+      "n": 17,
+      "w": "涙",
+      "r": "なみだ",
+      "m": "nước mắt",
+      "ex": "たまねぎを きると なみだが でます。",
+      "exVi": "Hễ cắt hành tây là nước mắt lại chảy."
+    },
+    {
+      "n": 18,
+      "w": "和食",
+      "r": "わしょく",
+      "m": "món ăn kiểu Nhật",
+      "ex": "わたしたちは わしょくレストランに いって、そこで ごはんを たべた。"
+    },
+    {
+      "n": 19,
+      "w": "洋食",
+      "r": "ようしょく",
+      "m": "món ăn kiểu Tây",
+      "ex": "A: ねえ、みて！かれは ようしょくを つくっていて、すごいなあ。 B: まあまあ、つくりかたは むずかしくなさそうです。",
+      "exVi": "A: Này, nhìn kìa! Anh ấy đang làm món ăn kiểu Tây, giỏi ghê! B: Cũng bình thường, cách làm trông cũng có khó lắm đâu."
+    },
+    {
+      "n": 20,
+      "w": "おかず",
+      "r": "おかず",
+      "m": "thức ăn kèm",
+      "ex": "きょうの おかずは なんが いいか、なやんでいる。",
+      "exVi": "Tôi đang phân vân không biết thức ăn kèm hôm nay là gì thì được.",
+      "note": "Dòng hiragana trên slide viết なんが nhưng dòng kanji viết 何が (なにが)."
+    },
+    {
+      "n": 21,
+      "w": "量",
+      "r": "りょう",
+      "m": "lượng",
+      "ex": "さとうの りょうを はんぶんに しました。"
+    },
+    {
+      "n": 22,
+      "w": "～倍",
+      "r": "～ばい",
+      "m": "gấp ～ lần",
+      "ex": "コロナかの えいきょうで ねだんが ばいに なる。"
+    },
+    {
+      "n": 23,
+      "w": "ツイン",
+      "r": "ツイン",
+      "m": "phòng đôi",
+      "ex": "へやは シングルに しますか、ツインに しますか？",
+      "exVi": "Anh dùng phòng đơn hay đôi ạ?"
+    },
+    {
+      "n": 24,
+      "w": "シングル",
+      "r": "シングル",
+      "m": "phòng đơn",
+      "ex": "わたしは ひとりなので シングルに します。"
+    },
+    {
+      "n": 25,
+      "w": "洗濯物",
+      "r": "せんたくもの",
+      "m": "quần áo giặt",
+      "ex": "あめが ふっているので、せんたくものを へやの なかに ほす。",
+      "exVi": "Trời đang mưa nên tôi phơi quần áo trong phòng."
+    },
+    {
+      "n": 26,
+      "w": "どうなさいますか。",
+      "r": "どうなさいますか。",
+      "m": "anh/chị muốn làm gì ạ?",
+      "ex": "いらっしゃいませ。きょうは どうなさいますか？",
+      "exVi": "Kính chào quý khách. Hôm nay quý khách muốn làm gì ạ?",
+      "note": "Phần đầu câu bị cô giáo che trên slide; đối chiếu transcript 34:29."
+    },
+    {
+      "n": 27,
+      "w": "カット",
+      "r": "カット",
+      "m": "cắt tóc",
+      "ex": "カット、おねがいします。"
+    },
+    {
+      "n": 28,
+      "w": "シャンプー",
+      "r": "シャンプー",
+      "m": "dầu gội",
+      "ex": "シャンプーを しますから、こちらへ どうぞ。",
+      "exVi": "Vì sẽ gội đầu trước nên mời chị lại chỗ này ạ."
+    },
+    {
+      "n": 29,
+      "w": "どういうふうになさいますか。",
+      "r": "どういうふうになさいますか。",
+      "m": "chị muốn cắt như thế nào?",
+      "ex": "カットは どういうふうに なさいますか？",
+      "exVi": "Chị muốn cắt kiểu gì ạ?"
+    },
+    {
+      "n": 30,
+      "w": "ショート",
+      "r": "ショート",
+      "m": "cắt ngắn",
+      "ex": "ショートに したいんですけど。。。"
+    },
+    {
+      "n": 31,
+      "w": "～みたいにしてください。",
+      "r": "～みたいにしてください。",
+      "m": "hãy làm giống như ～",
+      "note": "Slide trên sheet chỉ hiện tiêu đề; nghĩa tiếng Việt lấy từ transcript 37:32–37:59."
+    },
+    {
+      "n": 32,
+      "w": "これでよろしいでしょうか。",
+      "r": "これでよろしいでしょうか。",
+      "m": "như thế này được chưa ạ?",
+      "ex": "まえの ながさは これで よろしいでしょうか？"
+    },
+    {
+      "n": 33,
+      "w": "［どうも］ お疲れさまでした。",
+      "r": "［どうも］ おつかれさまでした。",
+      "m": "anh/chị đã vất vả",
+      "note": "Slide trên sheet chỉ hiện tiêu đề; nghĩa tiếng Việt lấy từ transcript 38:58–39:30."
+    },
+    {
+      "n": 34,
+      "w": "また",
+      "r": "また",
+      "m": "hơn nữa"
+    },
+    {
+      "n": 35,
+      "w": "嫌がります",
+      "r": "いやがります",
+      "m": "ghét, không ưa"
+    },
+    {
+      "n": 36,
+      "w": "うまく",
+      "r": "うまく",
+      "m": "tốt, giỏi"
+    },
+    {
+      "n": 37,
+      "w": "順序",
+      "r": "じゅんじょ",
+      "m": "trình tự",
+      "note": "Bổ sung từ transcript 40:09 (bảng tổng kết bỏ qua slide #37–#38)."
+    },
+    {
+      "n": 38,
+      "w": "安心",
+      "r": "あんしん",
+      "m": "yên tâm",
+      "note": "Bổ sung từ transcript 40:15 (bảng tổng kết bỏ qua slide #37–#38)."
+    },
+    {
+      "n": 39,
+      "w": "縁起が悪い",
+      "r": "えんぎがわるい",
+      "m": "xui, không may"
+    },
+    {
+      "n": 40,
+      "w": "これら",
+      "r": "これら",
+      "m": "những từ này"
+    },
+    {
+      "n": 41,
+      "w": "表現",
+      "r": "ひょうげん",
+      "m": "biểu hiện"
+    },
+    {
+      "n": 42,
+      "w": "例えば",
+      "r": "たとえば",
+      "m": "ví dụ",
+      "note": "Bổ sung từ transcript 40:32 (không có slide bảng tổng kết)."
+    },
+    {
+      "n": 43,
+      "w": "別れます",
+      "r": "わかれます",
+      "m": "chia tay",
+      "note": "Đã đối chiếu frame gốc 40:45: slide ghi đúng #43 別れます (không có thẻ bị sót)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "Vます / Aい(bỏ い) / Aな + すぎます (Quá...)",
+      "syn": "Vượt quá mức độ nào đó (thường mang ý xấu, ngoài mong đợi; すぎます chia như động từ nhóm II: すぎない/すぎる/すぎて)",
+      "ex": "お酒を 飲みすぎないようにしてください。 / タバコを 吸いすぎると 医者に 言われました。"
+    },
+    {
+      "n": 2,
+      "t": "Vます + やすいです (Dễ...)",
+      "syn": "Biểu thị động tác thực hiện dễ dàng (chia như tính từ đuôi い)"
+    },
+    {
+      "n": 3,
+      "t": "Vます + にくいです (Khó...)",
+      "syn": "Biểu thị khó thực hiện một cách đơn giản (chia như tính từ đuôi い)",
+      "ex": "京都は 物価が 高くて、住みにくいです。"
+    },
+    {
+      "n": 4,
+      "t": "N を Aいく / Aなに / Nに + します",
+      "syn": "Làm cho N trở thành trạng thái khác (do ý chí tác động)",
+      "ex": "部屋を きれいに しなさい。"
+    },
+    {
+      "n": 5,
+      "t": "N + にします (Chọn, quyết định)",
+      "syn": "Biểu thị quyết định, lựa chọn có ý chí của con người",
+      "ex": "出発は いつにしますか。… 21日にします。 / 飛行機は 何時の 便に しますか。… 11時の 便に します。 / 食事は 和食と 洋食と どちらに しますか。… 和食に します。",
+      "note": "Slide #20 ghi nhầm furigana ひん cho 便 (chuẩn là びん)."
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 48,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 48,
+      "videoId": "tjrNZ_ANMaM",
+      "videoTitle": "Minna no Nihongo 2 Vocabulary - Lesson 48 - Learn Japanese Minna no Nihongo 2 | Free N4 Basic Jap...",
+      "videoUrl": "https://www.youtube.com/watch?v=tjrNZ_ANMaM&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=48",
+      "durationSec": 1147.7,
+      "slideCount": 61
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 23,
+      "videoId": "TMGEUNjcT1A",
+      "videoTitle": "Ngữ pháp Mina 2 - Bài 48 [BẢN MỚI] - Học Tiếng Nhật Minna No Nihongo 2 | Học Tiếng Nhật N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=TMGEUNjcT1A&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=23",
+      "durationSec": 2423.1,
+      "slideCount": 17
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "降ろします",
+      "r": "おろします",
+      "m": "lấy xuống",
+      "ex": "にもつを おろしますので、ここに くるまを とめさせていただけませんか？",
+      "note": "Slide ghi (降ろします・下ろします)."
+    },
+    {
+      "n": 2,
+      "w": "届けます",
+      "r": "とどけます",
+      "m": "chuyển đến",
+      "ex": "くるとちゅうで ひろった さいふを けいさつに とどけた。"
+    },
+    {
+      "n": 3,
+      "w": "世話をします",
+      "r": "せわをします",
+      "m": "chăm sóc",
+      "ex": "すうじつかん いえを るすなので、むすめに ねこの せわを させます。"
+    },
+    {
+      "n": 4,
+      "w": "録音します",
+      "r": "ろくおんします",
+      "m": "ghi âm",
+      "ex": "この こうぎを ろくおんしても よろしいでしょうか？"
+    },
+    {
+      "n": 5,
+      "w": "嫌",
+      "r": "いや",
+      "m": "chán, không thích",
+      "ex": "A：どうして たべないの？ B：だって、いやな ものだから。",
+      "note": "Slide ghi (嫌な) いやな — đã lược bỏ な."
+    },
+    {
+      "n": 6,
+      "w": "塾",
+      "r": "じゅく",
+      "m": "nơi học thêm",
+      "ex": "むすこを じゅくに かよわせている。"
+    },
+    {
+      "n": 7,
+      "w": "生徒",
+      "r": "せいと",
+      "m": "học sinh",
+      "ex": "せんせいは せいとに じゆうに いけんを いわせた。"
+    },
+    {
+      "n": 8,
+      "w": "ファイル",
+      "r": "ファイル",
+      "m": "kẹp tài liệu",
+      "ex": "A：おっと、わたしの ファイル、こわれた。B：じゃ、この ファイル、かしてあげる。ふたつ あるから。"
+    },
+    {
+      "n": 9,
+      "w": "自由に",
+      "r": "じゆうに",
+      "m": "một cách tự do",
+      "ex": "その クッキー、ひとくち ちょうだい。... じゆうに たべて！"
+    },
+    {
+      "n": 10,
+      "w": "～間",
+      "r": "～かん",
+      "m": "trong khoảng～",
+      "ex": "A：ごめんごめん。まった？ B：もう ひどいよ。いちじかんも またせて。。。"
+    },
+    {
+      "n": 11,
+      "w": "いいことですね。",
+      "r": "いいことですね。",
+      "m": "điều đó hay quá nhỉ."
+    },
+    {
+      "n": 12,
+      "w": "お忙しいですか？",
+      "r": "おいそがしいですか？",
+      "m": "anh/chị có bận không ạ?",
+      "ex": "A：かちょう、いま おいそがしいですか？ B：いいえ、どうぞ。"
+    },
+    {
+      "n": 13,
+      "w": "営業",
+      "r": "えいぎょう",
+      "m": "kinh doanh",
+      "ex": "えいぎょうじかんは なんじから なんじまでですか？"
+    },
+    {
+      "n": 14,
+      "w": "それまでに",
+      "r": "それまでに",
+      "m": "cho đến lúc đấy",
+      "ex": "らいしゅうは かいぎが ありますが、それまでに かえれますよね。"
+    },
+    {
+      "n": 15,
+      "w": "かまいません。",
+      "r": "かまいません。",
+      "m": "không sao.",
+      "ex": "メールでも でんわでも どちらでも かまいません。",
+      "exVi": "Gửi mail cũng được, gọi điện cũng được, cách nào cũng không vấn đề đâu."
+    },
+    {
+      "n": 16,
+      "w": "楽しみます",
+      "r": "たのしみます",
+      "m": "tận hưởng",
+      "ex": "A：らいしゅう きょうとから ともだちが くるんだよ。B：そうなんだ。たのしみだね。",
+      "exVi": "A: Tuần sau, bạn của mình từ Kyoto sẽ đến đây. B: Thế à, mong chờ đến ngày đó nhỉ?!"
+    },
+    {
+      "n": 17,
+      "w": "～パーセント",
+      "r": "～パーセント",
+      "m": "phần trăm"
+    },
+    {
+      "n": 18,
+      "w": "親",
+      "r": "おや",
+      "m": "bố mẹ"
+    },
+    {
+      "n": 19,
+      "w": "その次",
+      "r": "そのつぎ",
+      "m": "tiếp theo đó"
+    },
+    {
+      "n": 20,
+      "w": "習字",
+      "r": "しゅうじ",
+      "m": "học viết bằng bút lông",
+      "note": "Đã đối chiếu frame gốc 18:42: slide ghi (習字) しゅうじ (trước đó ASR đọc nhầm thành 書道)."
+    },
+    {
+      "n": 21,
+      "w": "普通",
+      "r": "ふつう",
+      "m": "thông thường",
+      "note": "Slide ghi (普通の) ふつうの — đã lược bỏ の."
+    },
+    {
+      "n": 22,
+      "w": "小学生",
+      "r": "しょうがくせい",
+      "m": "học sinh tiểu học",
+      "note": "Bị thiếu frame slide, khôi phục từ transcript (18:43)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "使役動詞（Thể sai khiến）",
+      "syn": "Nhóm 1: い → あ+せる / Nhóm 2: ます → させる / Nhóm 3: します → させる・きます → こさせる",
+      "ex": "行きます → 行かせます / 食べます → 食べさせます / します → させます / 来ます → 来させます",
+      "note": "Quy tắc chia động từ thể sai khiến (xem chapter 2)."
+    },
+    {
+      "n": 2,
+      "t": "N（người）を／に V sai khiến",
+      "syn": "Sai khiến, cho phép, bắt ai làm gì",
+      "ex": "朝は忙しいですから、娘に朝ごはんの準備を手伝わせます。 / 先生は生徒に自由に意見を言わせた。 / 息子をイギリスへ留学させます。",
+      "note": "Người sai khiến làm chủ ngữ. Dùng に khi trong câu đã có tân ngữ を (ngoại động từ), dùng を khi là nội động từ."
+    },
+    {
+      "n": 3,
+      "t": "Thể sai khiến mang nghĩa gây ra",
+      "syn": "N を V（tình cảm/tâm trạng）sai khiến",
+      "ex": "恋人を悲しませてしまいました。 (Tôi đã lỡ làm cho người yêu mình đau khổ.)",
+      "note": "Với động từ chỉ tình cảm, tâm trạng (あんしんする, しんぱいする, がっかりする, よろこぶ, かなしむ, おこる,...), thể sai khiến mang hàm ý làm cho người khác cảm thấy buồn, vui, thất vọng,..."
+    },
+    {
+      "n": 4,
+      "t": "Vて sai khiến ＋ いただけませんか。",
+      "syn": "Xin phép cho tôi được làm V (lịch sự)",
+      "ex": "すみません、急に用事がありますので、今日、休ませていただけませんか。 / 友達の結婚式があるので、早退させていただけませんか。 / 3時に帰らせていただけませんか。",
+      "note": "Mang mức độ lịch sự cao, dùng để xin phép người nghe cho phép mình làm một việc gì đó."
+    },
+    {
+      "n": 5,
+      "t": "Phân biệt Vていただけませんか và Vて sai khiến + いただけませんか",
+      "syn": "Nhờ người nghe làm vs Xin phép cho mình làm",
+      "ex": "ドアを開けていただけませんか。 (Nhờ bạn mở cửa) vs 休ませていただけませんか。 (Xin phép cho tôi nghỉ)",
+      "note": "Slide #17 và transcript (37:38–38:28): đuôi câu giống nhau nhưng chủ thể thực hiện hành động khác nhau."
+    }
+  ]
+}

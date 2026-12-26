@@ -1,0 +1,330 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 35,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 35,
+      "videoId": "KYZeC1-JYjs",
+      "videoTitle": "Từ vựng minna 2 - Bài 35 - Học Tiếng Nhật Minna no nihongo 2 - Học tiếng nhật cơ bản N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=KYZeC1-JYjs&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=35",
+      "durationSec": 2908.8,
+      "slideCount": 45
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 10,
+      "videoId": "U7MPXRZrfho",
+      "videoTitle": "Ngữ pháp Mina 2 - Bài 35 [BẢN MỚI] - Học Tiếng Nhật Minna No Nihongo 2 | Học Tiếng Nhật N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=U7MPXRZrfho&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=10",
+      "durationSec": 3636.8,
+      "slideCount": 40
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "咲きます",
+      "r": "さきます",
+      "m": "nở",
+      "ex": "...の はなが さくのは いつ？"
+    },
+    {
+      "n": 2,
+      "w": "変わります",
+      "r": "かわります",
+      "m": "thay đổi, đổi",
+      "ex": "いろが かわれば だいじょうぶです。"
+    },
+    {
+      "n": 3,
+      "w": "困ります",
+      "r": "こまります",
+      "m": "rắc rối, khó xử",
+      "ex": "こまったことが あれば わたしに おしえてください。"
+    },
+    {
+      "n": 4,
+      "w": "付けます",
+      "r": "つけます",
+      "m": "đánh dấu",
+      "ex": "ただしい こたえに まるを つけてください。",
+      "exVi": "Đánh dấu tròn vào câu trả lời chính xác."
+    },
+    {
+      "n": 5,
+      "w": "治ります",
+      "r": "なおります",
+      "m": "khỏi",
+      "ex": "...たら みんなで すしを たべに いこう。"
+    },
+    {
+      "n": 6,
+      "w": "クリックします",
+      "r": "クリックします",
+      "m": "click chuột",
+      "ex": "したの ボタンを クリックしてください。"
+    },
+    {
+      "n": 7,
+      "w": "入力します",
+      "r": "にゅうりょくします",
+      "m": "nhập vào",
+      "ex": "...くしたいんですが、パソコンを かしていただけませんか？"
+    },
+    {
+      "n": 8,
+      "w": "正しい",
+      "r": "ただしい",
+      "m": "đúng"
+    },
+    {
+      "n": 9,
+      "w": "向こう",
+      "r": "むこう",
+      "m": "đằng ấy, đối diện",
+      "ex": "むこうなら やまが みられるでしょう。"
+    },
+    {
+      "n": 10,
+      "w": "島",
+      "r": "しま",
+      "m": "đảo",
+      "ex": "A：どこに いけば しまが みられる？ B：しまなら フー・クォックが いいですよ。"
+    },
+    {
+      "n": 11,
+      "w": "港",
+      "r": "みなと",
+      "m": "cảng",
+      "ex": "クイ・ニョンみなとに いきたいんです。"
+    },
+    {
+      "n": 12,
+      "w": "近所",
+      "r": "きんじょ",
+      "m": "hàng xóm",
+      "ex": "きんじょの ひとと なかよくした ほうが いいです。"
+    },
+    {
+      "n": 13,
+      "w": "屋上",
+      "r": "おくじょう",
+      "m": "tầng thượng",
+      "ex": "てんきが よければ おくじょうから うみが よく みえます。"
+    },
+    {
+      "n": 14,
+      "w": "海外",
+      "r": "かいがい",
+      "m": "nước ngoài",
+      "ex": "かいがいで はたらく にほんじんが ふえています",
+      "note": "Dòng kanji trên slide ghi 外国で働く日本人が増えています."
+    },
+    {
+      "n": 15,
+      "w": "山登り",
+      "r": "やまのぼり",
+      "m": "leo núi",
+      "ex": "らいしゅう ... ますが、なにを もっていけば いい？"
+    },
+    {
+      "n": 16,
+      "w": "歴史",
+      "r": "れきし",
+      "m": "lịch sử",
+      "ex": "れきし ... べんきょうしたいんです。"
+    },
+    {
+      "n": 17,
+      "w": "機会",
+      "r": "きかい",
+      "m": "cơ hội",
+      "ex": "きかいが あれば かいがいりゅうがくしたいです。"
+    },
+    {
+      "n": 18,
+      "w": "許可",
+      "r": "きょか",
+      "m": "cho phép",
+      "ex": "ぶちょうから きょかが もらえば やすめますね。"
+    },
+    {
+      "n": 19,
+      "w": "丸",
+      "r": "まる",
+      "m": "hình tròn",
+      "note": "Frame đã trích xuất chỉ có (丸) まる, thiếu nghĩa/ví dụ; bổ sung nghĩa theo Minna no Nihongo."
+    },
+    {
+      "n": 20,
+      "w": "ふりがな",
+      "r": "ふりがな",
+      "m": "furigana"
+    },
+    {
+      "n": 21,
+      "w": "設備",
+      "r": "せつび",
+      "m": "thiết bị",
+      "ex": "この かいしゃは せつびが ととのっている。",
+      "exVi": "Ở công ty này có thiết bị được trang bị tốt.",
+      "note": "Slide viết nhầm ここのっている trong dòng kana (dòng kanji ghi đúng 整っている)."
+    },
+    {
+      "n": 22,
+      "w": "レバー",
+      "r": "レバー",
+      "m": "cần, cần gạt",
+      "ex": "レバーを ひければ ロボットは うごきますよ。"
+    },
+    {
+      "n": 23,
+      "w": "キー",
+      "r": "キー",
+      "m": "phím",
+      "ex": "この キーを おせば ベルが なるでしょう。"
+    },
+    {
+      "n": 24,
+      "w": "カーテン",
+      "r": "カーテン",
+      "m": "rèm cửa",
+      "ex": "カーテンが やすければ かいますか？"
+    },
+    {
+      "n": 25,
+      "w": "ひも",
+      "r": "ひも",
+      "m": "sợi dây",
+      "ex": "A：くつの ひもが はずれているよ。B：あ、そうですね。ありがとう。"
+    },
+    {
+      "n": 26,
+      "w": "炊飯器",
+      "r": "すいはんき",
+      "m": "nồi cơm điện",
+      "ex": "すいはんきを かいたいんですが、どこで かえば いいですか？"
+    },
+    {
+      "n": 27,
+      "w": "葉",
+      "r": "は",
+      "m": "lá",
+      "ex": "あきに なれば きの はの いろが かわります。",
+      "exVi": "Nếu sang thu thì màu của lá sẽ đổi."
+    },
+    {
+      "n": 28,
+      "w": "昔",
+      "r": "むかし",
+      "m": "ngày xưa",
+      "ex": "A：ねえ、むかしばなしが すきですか？ B：もちろん。むかしばなしなら ももたろうが いちばん すきです。"
+    },
+    {
+      "n": 29,
+      "w": "夜行バス",
+      "r": "やこうバス",
+      "m": "xe buýt đêm",
+      "ex": "やこうバスで おおさかから とうきょうへ いこうかな？"
+    },
+    {
+      "n": 30,
+      "w": "旅行社",
+      "r": "りょこうしゃ",
+      "m": "công ty du lịch",
+      "ex": "フライトスケジュールを りょこうしゃに かくにんしたよ。"
+    },
+    {
+      "n": 31,
+      "w": "詳しい",
+      "r": "くわしい",
+      "m": "cụ thể, chi tiết",
+      "ex": "もっと くわしく しりたいなら せんせいと はなしなさい。"
+    },
+    {
+      "n": 32,
+      "w": "スキー場",
+      "r": "スキーじょう",
+      "m": "khu trượt tuyết",
+      "note": "Frame đã trích xuất chỉ có (スキー場) スキーじょう, thiếu nghĩa/ví dụ; bổ sung nghĩa theo Minna no Nihongo."
+    },
+    {
+      "n": 33,
+      "w": "朱",
+      "r": "しゅ",
+      "m": "màu đỏ tươi"
+    },
+    {
+      "n": 34,
+      "w": "交わります",
+      "r": "まじわります",
+      "m": "giao lưu"
+    },
+    {
+      "n": 35,
+      "w": "ことわざ",
+      "r": "ことわざ",
+      "m": "thành ngữ"
+    },
+    {
+      "n": 36,
+      "w": "関係",
+      "r": "かんけい",
+      "m": "quan hệ"
+    },
+    {
+      "n": 37,
+      "w": "仲よくします",
+      "r": "なかよくします",
+      "m": "chơi thân"
+    },
+    {
+      "n": 38,
+      "w": "必要",
+      "r": "ひつよう",
+      "m": "cần thiết",
+      "note": "Trên slide #45 dòng số 38 bị để trống, từ 必要 nằm ngay bên dưới (số thứ tự bị che)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "条件形 (Thể điều kiện ～ば)",
+      "syn": "Diễn tả điều kiện cần thiết để sự việc xảy ra (nếu vế 1 không xảy ra thì vế 2 cũng không xảy ra); hoặc biểu thị quyết định trong tình huống nhất định",
+      "ex": "このボタンを 押せば、しりを 洗ってくれます。 / この ボタンを 押せば、水を 流します。 / 説明書を 読めば、使い方が わかります。 / 道が できれば、生活は もっと 便利に なる。 / 機会が あれば、アメリカへ 行きたいです。 / いろいろな 外国語が 話せれば、外国旅行は 楽しいでしょう。 / 許可を もらわなければ、ここには 入れません。 / いい 商品で、安ければ、たくさん 売れます。",
+      "note": "Chú ý: Nếu 2 vế cùng chung chủ ngữ thì không dùng động từ biểu thị chủ ý ở vế sau. Transcript ghi nhầm OCR 案件形 (chuẩn trên slide là 条件形); phần chia nhóm 1/2/3/Aい/Aな/N chỉ có tiêu đề, không có bảng chia chi tiết."
+    },
+    {
+      "n": 2,
+      "t": "Phân biệt と, たら và ば",
+      "syn": "と: chỉ điều kiện thông thường, vế sau KHÔNG biểu thị ý chí; たら: cả giả định & thông thường, vế sau có thể mang ý chí; ば: cả giả định & thông thường, vế sau có ý chí khi chủ ngữ 2 vế khác nhau",
+      "ex": "暑かったら、エアコンをつけてください。 / 雨が 降ったら、いきません。 / 100万円が あれば、家を 建てる。"
+    },
+    {
+      "n": 3,
+      "t": "条件形 + いいですか。",
+      "syn": "Tôi nên làm gì thì tốt? (yêu cầu chỉ thị hoặc lời khuyên)",
+      "ex": "友達が 結婚しますが、どんな 物を あげれば いいですか。… ワインを あげれば いいですよ。 / 新宿駅に 行きたいんですが、どう 行けば いいですか。 / 地下鉄の きっぷを 買いたいんですが、どうすれば いいですか。ここに お金を 入れて、このボタンを おせば いいですよ。"
+    },
+    {
+      "n": 4,
+      "t": "N + なら (Nếu mà N thì...)",
+      "syn": "Nối tiếp thông tin, chủ đề mà đối phương đã nêu ra trước đó",
+      "ex": "電話を 買いたいんですが… 電話なら、NOKIA のが いいです。 / こんなに 雨が 降っていますから、明日の 山登りは 無理です。… 山登りが 無理なら、ゆっくり 温泉に 入りましょう。 / 東京へ 行きたいなら、新幹線が 便利です。"
+    },
+    {
+      "n": 5,
+      "t": "TĐK + (Vる/Aい/Aな) ほど (Càng... càng...)",
+      "syn": "Biểu thị một sự việc tiến triển/thay đổi thì sự việc khác cũng tiến triển/thay đổi theo (đôi khi dẫn tới kết quả ngoài dự đoán)",
+      "ex": "日本語を 勉強すれば、勉強するほど 頭が おかしくなる。 / 生活が 便利に なれば なるほど 電気を 使います。 / 給料や ボーナスは 多ければ 多いほど いいです。"
+    }
+  ]
+}

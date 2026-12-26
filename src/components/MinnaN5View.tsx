@@ -20,6 +20,7 @@ import { Card } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 
 let n5CourseCache: N5CourseDataset | null = null;
+let n4CourseCache: N5CourseDataset | null = null;
 
 export interface MinnaN5ViewProps {
   index: SearchIndex;
@@ -38,20 +39,41 @@ export function MinnaN5View({
   onActiveLessonChange,
   onToggleSrs,
 }: MinnaN5ViewProps) {
-  const [course, setCourse] = useState<N5CourseDataset | null>(n5CourseCache);
+  const [selectedLevel, setSelectedLevel] = useState<'N5' | 'N4'>(() =>
+    activeLessonNum && activeLessonNum >= 26 ? 'N4' : 'N5',
+  );
+  const [course, setCourse] = useState<N5CourseDataset | null>(() =>
+    activeLessonNum && activeLessonNum >= 26 ? n4CourseCache : n5CourseCache,
+  );
   const [loadError, setLoadError] = useState<string | null>(null);
   const [query, setQuery] = useState('');
 
   useEffect(() => {
-    if (n5CourseCache) return;
+    if (activeLessonNum) {
+      const target = activeLessonNum >= 26 ? 'N4' : 'N5';
+      if (target !== selectedLevel) setSelectedLevel(target);
+    }
+  }, [activeLessonNum, selectedLevel]);
+
+  useEffect(() => {
+    const cached = selectedLevel === 'N4' ? n4CourseCache : n5CourseCache;
+    if (cached) {
+      setCourse(cached);
+      setLoadError(null);
+      return;
+    }
+    setCourse(null);
+    setLoadError(null);
     let alive = true;
-    fetch('/data/n5-course.json')
+    const url = selectedLevel === 'N4' ? '/data/n4-course.json' : '/data/n5-course.json';
+    fetch(url)
       .then((r) => {
-        if (!r.ok) throw new Error(`Không tải được n5-course.json (HTTP ${r.status})`);
+        if (!r.ok) throw new Error(`Không tải được ${url} (HTTP ${r.status})`);
         return r.json() as Promise<N5CourseDataset>;
       })
       .then((data) => {
-        n5CourseCache = data;
+        if (selectedLevel === 'N4') n4CourseCache = data;
+        else n5CourseCache = data;
         if (alive) setCourse(data);
       })
       .catch((err) => {
@@ -60,7 +82,7 @@ export function MinnaN5View({
     return () => {
       alive = false;
     };
-  }, []);
+  }, [selectedLevel]);
 
   const mappingsByJlpt = useMemo(() => {
     const map = new Map<string, VocabMapping[]>();
@@ -98,7 +120,7 @@ export function MinnaN5View({
   if (loadError) {
     return (
       <div role="alert" className="rounded-xl border border-zh-border bg-zh-soft p-4 text-sm text-zh">
-        Lỗi tải học phần Minna N5: {loadError}
+        Lỗi tải học phần Minna {selectedLevel}: {loadError}
       </div>
     );
   }
@@ -106,14 +128,17 @@ export function MinnaN5View({
   if (!course) {
     return (
       <div role="status" aria-live="polite" className="py-20 text-center text-sm text-muted-foreground">
-        Đang nạp 25 cặp bài Minna no Nihongo 1 (N5)...
+        Đang nạp 25 cặp bài Minna no Nihongo ({selectedLevel})...
       </div>
     );
   }
 
   if (activeLesson) {
-    const prevNum = activeLesson.minnaLesson > 1 ? activeLesson.minnaLesson - 1 : null;
-    const nextNum = activeLesson.minnaLesson < course.totalLessons ? activeLesson.minnaLesson + 1 : null;
+    const minLesson = selectedLevel === 'N4' ? 26 : 1;
+    const maxLesson = selectedLevel === 'N4' ? 50 : 25;
+    const prevNum = activeLesson.minnaLesson > minLesson ? activeLesson.minnaLesson - 1 : null;
+    const nextNum = activeLesson.minnaLesson < maxLesson ? activeLesson.minnaLesson + 1 : null;
+    const bookNo = selectedLevel === 'N4' ? 2 : 1;
     const mappedCount = activeLesson.vocab.filter((v) => (mappingsByJlpt.get(v.jlptId)?.length ?? 0) > 0).length;
 
     return (
@@ -157,13 +182,13 @@ export function MinnaN5View({
 
         <header className="border-b border-border pb-4">
           <div className="flex flex-wrap items-center gap-2">
-            <Badge className="bg-jp-soft text-jp border-jp-border">JLPT N5</Badge>
+            <Badge className="bg-jp-soft text-jp border-jp-border">JLPT {selectedLevel}</Badge>
             <span className="text-xs text-muted-foreground tabular-nums">
               {activeLesson.vocab.length} từ vựng → {activeLesson.grammar.length} ngữ pháp · {mappedCount} từ có map HSK
             </span>
           </div>
           <h1 className="mt-2 text-2xl font-extrabold tracking-tight text-foreground">
-            Minna no Nihongo 1 · Bài {activeLesson.minnaLesson}
+            Minna no Nihongo {bookNo} · Bài {activeLesson.minnaLesson}
           </h1>
           <p className="mt-1 text-sm text-muted-foreground">
             Thứ tự học khuyến nghị: học trọn phần <strong>1. Từ vựng</strong> trước, sau đó chuyển sang <strong>2. Ngữ pháp</strong>.
@@ -249,7 +274,7 @@ export function MinnaN5View({
                               type="button"
                               onClick={() => onToggleSrs(m)}
                               aria-label={inSrs ? `Gỡ ${hsk.w} - ${v.w} khỏi SRS` : `Thêm ${hsk.w} - ${v.w} vào SRS`}
-                              className={`inline-flex min-h-8 items-center gap-1.5 rounded-md border px-2 py-1 text-xs font-medium transition-colors ${
+                              className={`inline-flex min-h-8 [@media(pointer:coarse)]:min-h-10 items-center gap-1.5 rounded-md border px-2.5 py-1 text-xs font-medium transition-colors ${
                                 inSrs
                                   ? 'border-jp-border bg-jp-soft text-jp'
                                   : 'border-zh-border bg-zh-soft/60 text-zh hover:bg-zh-soft'
@@ -317,12 +342,37 @@ export function MinnaN5View({
   return (
     <div className="space-y-6">
       <header className="border-b border-border pb-4">
-        <h1 className="text-2xl font-extrabold tracking-tight text-foreground">
-          Học phần Minna N5
-        </h1>
-        <p className="mt-1 text-sm text-muted-foreground">
-          {course.totalLessons} cặp bài · {course.totalVocab} mục từ vựng · {course.totalGrammar} mẫu ngữ pháp · Học <strong>Từ vựng</strong> trước, <strong>Ngữ pháp</strong> sau.
-        </p>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h1 className="text-2xl font-extrabold tracking-tight text-foreground">
+              Học phần Minna N5–N4
+            </h1>
+            <p className="mt-1 text-sm text-muted-foreground">
+              {course.totalLessons} cặp bài ({selectedLevel === 'N4' ? 'Bài 26–50' : 'Bài 1–25'}) · {course.totalVocab} mục từ vựng · {course.totalGrammar} mẫu ngữ pháp · Học <strong>Từ vựng</strong> trước, <strong>Ngữ pháp</strong> sau.
+            </p>
+          </div>
+          <div role="tablist" aria-label="Chọn cấp độ JLPT" className="inline-flex rounded-lg border border-border bg-muted/60 p-1">
+            {(['N5', 'N4'] as const).map((lvl) => (
+              <button
+                key={lvl}
+                type="button"
+                role="tab"
+                aria-selected={selectedLevel === lvl}
+                onClick={() => {
+                  setSelectedLevel(lvl);
+                  setQuery('');
+                }}
+                className={`min-h-9 rounded-md px-3.5 text-xs font-bold transition-colors ${
+                  selectedLevel === lvl
+                    ? 'bg-card text-jp shadow-xs'
+                    : 'text-muted-foreground hover:text-foreground'
+                }`}
+              >
+                {lvl === 'N5' ? 'N5 · Bài 1–25' : 'N4 · Bài 26–50'}
+              </button>
+            ))}
+          </div>
+        </div>
       </header>
 
       <div className="relative max-w-md">
@@ -331,8 +381,8 @@ export function MinnaN5View({
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Tìm bài, từ vựng hoặc ngữ pháp N5..."
-          aria-label="Tìm trong học phần Minna N5"
+          placeholder={`Tìm bài, từ vựng hoặc ngữ pháp ${selectedLevel}...`}
+          aria-label={`Tìm trong học phần Minna ${selectedLevel}`}
           className="pr-9 pl-9"
         />
         {query && (
@@ -361,7 +411,7 @@ export function MinnaN5View({
             >
               <div className="min-w-0">
                 <div className="flex items-center gap-2">
-                  <span className="text-sm font-extrabold text-foreground">
+                  <span className="shrink-0 whitespace-nowrap text-sm font-extrabold text-foreground">
                     Bài {String(lesson.minnaLesson).padStart(2, '0')}
                   </span>
                   <span className="text-xs text-muted-foreground">
@@ -387,7 +437,7 @@ export function MinnaN5View({
 
       {filteredLessons.length === 0 && (
         <div className="rounded-xl border border-dashed border-border bg-card p-8 text-center text-sm text-muted-foreground">
-          Không tìm thấy bài Minna N5 phù hợp với &ldquo;{query}&rdquo;.
+          Không tìm thấy bài Minna {selectedLevel} phù hợp với &ldquo;{query}&rdquo;.
         </div>
       )}
     </div>

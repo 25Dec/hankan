@@ -1,0 +1,516 @@
+{
+  "jlptLevel": "N4",
+  "minnaLesson": 37,
+  "studyOrder": [
+    "vocab",
+    "grammar"
+  ],
+  "extractedFromVideoFrames": true,
+  "sources": {
+    "vocab": {
+      "playlistId": "PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5",
+      "playlistTitle": "Tiếng Nhật Minna 1 - 50 bài từ vựng",
+      "videoIndex": 37,
+      "videoId": "qykPdGRPSwo",
+      "videoTitle": "Từ vựng minna 2 - Bài 37 - Học Tiếng Nhật Minna no nihongo 2 | Học tiếng nhật cơ bản N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=qykPdGRPSwo&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=37",
+      "durationSec": 3794.1,
+      "slideCount": 64
+    },
+    "grammar": {
+      "playlistId": "PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn",
+      "playlistTitle": "NGỮ PHÁP N4 - BẢN MỚI",
+      "videoIndex": 12,
+      "videoId": "xNHCD-O_Zqg",
+      "videoTitle": "Ngữ pháp Mina 2 - Bài 37 [BẢN MỚI] - Học Tiếng Nhật Minna No Nihongo 2 | Học Tiếng Nhật N4 miễn phí",
+      "videoUrl": "https://www.youtube.com/watch?v=xNHCD-O_Zqg&list=PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn&index=12",
+      "durationSec": 3682.7,
+      "slideCount": 30
+    }
+  },
+  "vocab": [
+    {
+      "n": 1,
+      "w": "褒めます",
+      "r": "ほめます",
+      "m": "khen",
+      "ex": "A: なにか いい ことが あったんですか？ B: わたしは せんせいに ほめられましたよ。"
+    },
+    {
+      "n": 2,
+      "w": "叱ります",
+      "r": "しかります",
+      "m": "mắng",
+      "ex": "かれは ぶちょうに しかられました。",
+      "note": "Slide trên sheet chỉ hiện tiêu đề しかります; nghĩa và ví dụ lấy từ transcript 3:55–5:47."
+    },
+    {
+      "n": 3,
+      "w": "誘います",
+      "r": "さそいます",
+      "m": "mời, rủ",
+      "ex": "マイさんに パーティーに さそわれましたよ。"
+    },
+    {
+      "n": 4,
+      "w": "招待します",
+      "r": "しょうたいします",
+      "m": "mời",
+      "ex": "ハさんに けっこんしきに しょうたいされましたか？"
+    },
+    {
+      "n": 5,
+      "w": "頼みます",
+      "r": "たのみます",
+      "m": "nhờ"
+    },
+    {
+      "n": 6,
+      "w": "注意します",
+      "r": "ちゅういします",
+      "m": "nhắc nhở",
+      "ex": "はなす ときは イントネーションに ちゅういされました。"
+    },
+    {
+      "n": 7,
+      "w": "取ります",
+      "r": "とります",
+      "m": "lấy cắp",
+      "ex": "だれかに さいふを とられました。"
+    },
+    {
+      "n": 8,
+      "w": "踏みます",
+      "r": "ふみます",
+      "m": "dẫm",
+      "ex": "バスで となりの ひとに あしを ふまれました。"
+    },
+    {
+      "n": 9,
+      "w": "壊します",
+      "r": "こわします",
+      "m": "làm hỏng",
+      "ex": "A: ねえ、どうしたの？ B: こどもに でんわを こわされた。たいへんだ。",
+      "note": "Phần giữa ví dụ bị cô giáo che trên slide; đối chiếu transcript 17:04–18:56."
+    },
+    {
+      "n": 10,
+      "w": "汚します",
+      "r": "よごします",
+      "m": "làm bẩn"
+    },
+    {
+      "n": 11,
+      "w": "行います",
+      "r": "おこないます",
+      "m": "tổ chức"
+    },
+    {
+      "n": 12,
+      "w": "輸出します",
+      "r": "ゆしゅつします",
+      "m": "xuất khẩu",
+      "ex": "ベトナムから せかいに コーヒーが ゆしゅつされる。",
+      "exVi": "Cà phê ở (từ) Việt Nam xuất khẩu ra toàn thế giới."
+    },
+    {
+      "n": 13,
+      "w": "輸入します",
+      "r": "ゆにゅうします",
+      "m": "nhập khẩu",
+      "ex": "ちゅうごくは ベトナムから こめが ゆにゅうされています。"
+    },
+    {
+      "n": 14,
+      "w": "翻訳します",
+      "r": "ほんやくします",
+      "m": "biên dịch",
+      "ex": "この ほんは にほんごから えいごに ほんやくされた。",
+      "note": "Dòng hiragana trên slide viết された nhưng dòng kanji viết 翻訳されました。"
+    },
+    {
+      "n": 15,
+      "w": "発明します",
+      "r": "はつめいします",
+      "m": "phát minh",
+      "ex": "でんわは じゅうきゅうせいきに はつめいされた。",
+      "exVi": "Điện thoại đã được phát minh vào thế kỷ 19."
+    },
+    {
+      "n": 16,
+      "w": "発見します",
+      "r": "はっけんします",
+      "m": "phát hiện",
+      "ex": "それは かいていで はっけんされた。"
+    },
+    {
+      "n": 17,
+      "w": "米",
+      "r": "こめ",
+      "m": "gạo",
+      "ex": "おさけは こめから つくられます。",
+      "exVi": "Rượu được làm từ gạo nếp.",
+      "note": "Dòng kanji trên slide dùng chữ 造られます."
+    },
+    {
+      "n": 18,
+      "w": "麦",
+      "r": "むぎ",
+      "m": "lúa mạch",
+      "ex": "ビールは むぎから つくられます。",
+      "note": "Dòng kanji trên slide dùng chữ 造られます."
+    },
+    {
+      "n": 19,
+      "w": "石油",
+      "r": "せきゆ",
+      "m": "dầu mỏ",
+      "ex": "イランの せきゆが せかいじゅうに ゆしゅつされています。",
+      "exVi": "Dầu mỏ của Iran được xuất khẩu ra khắp thế giới."
+    },
+    {
+      "n": 20,
+      "w": "原料",
+      "r": "げんりょう",
+      "m": "nguyên liệu",
+      "ex": "にほんしゅの げんりょうは なんですか？",
+      "note": "Phần đầu câu bị cô giáo che trên slide; đối chiếu transcript 35:46."
+    },
+    {
+      "n": 21,
+      "w": "インスタントラーメン",
+      "r": "インスタントラーメン",
+      "m": "mỳ ăn liền",
+      "ex": "まいにち ラーメンを たべてると びょうきに なってしまうよ。",
+      "note": "Phần đầu câu bị cô giáo che; đối chiếu transcript 36:54 (ví dụ lược bỏ インスタント)."
+    },
+    {
+      "n": 22,
+      "w": "デート",
+      "r": "デート",
+      "m": "hẹn hò",
+      "ex": "かれに デートに さそってもらったから、うれしい。"
+    },
+    {
+      "n": 23,
+      "w": "泥棒",
+      "r": "どろぼう",
+      "m": "kẻ trộm"
+    },
+    {
+      "n": 24,
+      "w": "警官",
+      "r": "けいかん",
+      "m": "cảnh sát",
+      "ex": "はしれ！けいかんが きてるよ。",
+      "exVi": "Chạy lẹ anh em ơi! Cảnh sát tới kìa."
+    },
+    {
+      "n": 25,
+      "w": "世界中",
+      "r": "せかいじゅう",
+      "m": "khắp thế giới, toàn thế giới",
+      "note": "Slide trên sheet chưa hiện nghĩa; bổ sung nghĩa từ transcript 40:38."
+    },
+    {
+      "n": 26,
+      "w": "～中",
+      "r": "～じゅう",
+      "m": "toàn ～",
+      "ex": "にほんじゅうを りょこうしたいと おもう。"
+    },
+    {
+      "n": 27,
+      "w": "～世紀",
+      "r": "～せいき",
+      "m": "thế kỷ ～",
+      "ex": "この かいがは じゅうごせいきの ものですか？",
+      "note": "Dòng hiragana trên slide viết nhầm がいが (dòng kanji đúng là 絵画 / かいが)."
+    },
+    {
+      "n": 28,
+      "w": "何語",
+      "r": "なにご",
+      "m": "tiếng gì",
+      "ex": "あなたは なにごが はなせますか？"
+    },
+    {
+      "n": 29,
+      "w": "だれか",
+      "r": "だれか",
+      "m": "ai đó",
+      "ex": "A: だれかから でんわが あったよ。 B: そうですか、ちょっと まって。",
+      "exVi": "A: Mày có điện thoại từ ai đây này. B: Thế à, chị đợi em xíu."
+    },
+    {
+      "n": 30,
+      "w": "よかったですね。",
+      "r": "よかったですね。",
+      "m": "hay quá nhỉ",
+      "ex": "やっぱり そうすれば よかったですね。"
+    },
+    {
+      "n": 31,
+      "w": "皆様",
+      "r": "みなさま",
+      "m": "quý vị",
+      "ex": "みなさま おせきに、どうぞ。"
+    },
+    {
+      "n": 32,
+      "w": "焼けます",
+      "r": "やけます",
+      "m": "cháy",
+      "ex": "かじで いえが やけた。"
+    },
+    {
+      "n": 33,
+      "w": "その後",
+      "r": "そのご",
+      "m": "sau đó",
+      "ex": "かれらは そのご いちども まだ あっていません。"
+    },
+    {
+      "n": 34,
+      "w": "世界遺産",
+      "r": "せかいいさん",
+      "m": "di sản thế giới",
+      "ex": "にほんに じゅうななけんの せかいいさんが あるでしょう。"
+    },
+    {
+      "n": 35,
+      "w": "金色",
+      "r": "きんいろ",
+      "m": "màu vàng",
+      "ex": "かみを きんいろに そめる つもりです。",
+      "exVi": "Tôi định nhuộm tóc màu vàng.",
+      "note": "Phần đầu câu bị cô giáo che trên slide; đối chiếu transcript 51:44."
+    },
+    {
+      "n": 36,
+      "w": "本物",
+      "r": "ほんもの",
+      "m": "đồ thật",
+      "ex": "これは ほんものの ダイヤかもしれないよ。"
+    },
+    {
+      "n": 37,
+      "w": "金",
+      "r": "きん",
+      "m": "vàng",
+      "ex": "この ゆびわは きんから つくられた。",
+      "exVi": "Cái nhẫn này được làm từ vàng.",
+      "note": "Dòng kanji trên slide dùng chữ 造られた."
+    },
+    {
+      "n": 38,
+      "w": "～キロ",
+      "r": "～キロ",
+      "m": "～kilogam, ～kilomet",
+      "ex": "せんせいが いった とおりに、まいにち にキロ はしっています。"
+    },
+    {
+      "n": 39,
+      "w": "美しい",
+      "r": "うつくしい",
+      "m": "đẹp"
+    },
+    {
+      "n": 40,
+      "w": "～の一つ",
+      "r": "～のひとつ",
+      "m": "một trong những",
+      "ex": "かのじょは いつも いそがしいですが、もんくの ひとつも いわない。"
+    },
+    {
+      "n": 41,
+      "w": "オリンピック",
+      "r": "オリンピック",
+      "m": "olympic"
+    },
+    {
+      "n": 42,
+      "w": "ワールドカップ",
+      "r": "ワールドカップ",
+      "m": "cúp bóng đá thế giới"
+    },
+    {
+      "n": 43,
+      "w": "寺",
+      "r": "てら",
+      "m": "chùa",
+      "note": "Bổ sung từ transcript 1:00:12 (bảng tổng kết bỏ qua slide #43–#47)."
+    },
+    {
+      "n": 44,
+      "w": "大仏",
+      "r": "だいぶつ",
+      "m": "tượng Phật lớn",
+      "note": "Bổ sung từ transcript 1:00:20 (bảng tổng kết bỏ qua slide #43–#47)."
+    },
+    {
+      "n": 45,
+      "w": "江戸時代",
+      "r": "えどじだい",
+      "m": "thời Edo",
+      "note": "Bổ sung từ transcript 1:00:28 (bảng tổng kết bỏ qua slide #43–#47)."
+    },
+    {
+      "n": 46,
+      "w": "ポルトガル",
+      "r": "ポルトガル",
+      "m": "Bồ Đào Nha",
+      "note": "Bổ sung từ transcript 1:00:34 (bảng tổng kết bỏ qua slide #43–#47)."
+    },
+    {
+      "n": 47,
+      "w": "サウジアラビア",
+      "r": "サウジアラビア",
+      "m": "Ả Rập Xê Út",
+      "note": "Bổ sung từ transcript 1:00:44 (bảng tổng kết bỏ qua slide #43–#47)."
+    },
+    {
+      "n": 48,
+      "w": "ロシア",
+      "r": "ロシア",
+      "m": "Nga"
+    },
+    {
+      "n": 49,
+      "w": "豪華",
+      "r": "ごうか",
+      "m": "sang trọng"
+    },
+    {
+      "n": 50,
+      "w": "彫刻",
+      "r": "ちょうこく",
+      "m": "điêu khắc"
+    },
+    {
+      "n": 51,
+      "w": "言い伝え",
+      "r": "いいつたえ",
+      "m": "truyền thuyết"
+    },
+    {
+      "n": 52,
+      "w": "眠ります",
+      "r": "ねむります",
+      "m": "ngủ"
+    },
+    {
+      "n": 53,
+      "w": "彫ります",
+      "r": "ほります",
+      "m": "khắc",
+      "note": "Bổ sung từ transcript 1:01:33 (bảng tổng kết bỏ qua slide #53–#54)."
+    },
+    {
+      "n": 54,
+      "w": "仲間",
+      "r": "なかま",
+      "m": "đồng nghiệp, bạn bè",
+      "note": "Bổ sung từ transcript 1:01:43 (bảng tổng kết bỏ qua slide #53–#54)."
+    },
+    {
+      "n": 55,
+      "w": "そのあと",
+      "r": "そのあと",
+      "m": "sau đó"
+    },
+    {
+      "n": 56,
+      "w": "しかし",
+      "r": "しかし",
+      "m": "nhưng"
+    },
+    {
+      "n": 57,
+      "w": "一生懸命",
+      "r": "いっしょうけんめい",
+      "m": "cố gắng hết sức",
+      "note": "Bổ sung từ transcript 1:02:06 (không có slide bảng tổng kết)."
+    },
+    {
+      "n": 58,
+      "w": "ねずみ",
+      "r": "ねずみ",
+      "m": "chuột",
+      "note": "Bổ sung từ transcript 1:02:15 (không có slide bảng tổng kết)."
+    },
+    {
+      "n": 59,
+      "w": "一匹も",
+      "r": "いっぴきも",
+      "m": "không có một con nào",
+      "note": "Bổ sung từ transcript 1:02:22 (không có slide bảng tổng kết)."
+    },
+    {
+      "n": 60,
+      "w": "家康",
+      "r": "いえやす",
+      "m": "đền thờ Ieyasu (Tokugawa Ieyasu)",
+      "note": "Bổ sung từ transcript 1:02:37 (ASR ghi \"đền thờ y gia sự\" → 家康 いえやす; cần kiểm tra lại xem slide ghi 家康 hay 東照宮)."
+    },
+    {
+      "n": 61,
+      "w": "眠り猫",
+      "r": "ねむりねこ",
+      "m": "mèo ngủ",
+      "note": "Bổ sung từ transcript 1:02:46–1:02:56 (không có slide bảng tổng kết)."
+    }
+  ],
+  "grammar": [
+    {
+      "n": 1,
+      "t": "受身形 (Thể bị động)",
+      "syn": "Nhóm 1: cột 「い」 → 「あ」 + れます / Nhóm 3: します → されます",
+      "note": "Cách chia nhóm 2 không có slide riêng trong khung hình trích xuất."
+    },
+    {
+      "n": 2,
+      "t": "N1 は N2 に V受身形",
+      "syn": "Bị, được (N1 tiếp nhận hành vi do N2 gây ra; N2 đánh dấu bằng に)",
+      "ex": "私は 先生に 褒められた。 / 花子ちゃんは 太郎くんに こくはくされた。 / 私は 警察に 聞かれた。"
+    },
+    {
+      "n": 3,
+      "t": "N1 は N2 に N3 を V受身形",
+      "syn": "Bị... (N2 tác động lên N3 là vật sở hữu của N1 và gây phiền toái/thiệt hại cho N1)",
+      "ex": "私は どろぼうに 財布を とられて しまった。 / 私は 女の人に 足を ふまれた。 / 私は 弟に パソコンを 壊されました。 / 私は 泥棒に カメラを 取られました。",
+      "note": "Không dùng mẫu này nếu người tiếp nhận cảm ơn hành vi do N2 làm — trường hợp đó dùng 「て もらいます」."
+    },
+    {
+      "n": 4,
+      "t": "N は・が + 受身形",
+      "syn": "Được... (dùng vật/việc làm chủ thể khi không cần nêu rõ người thực hiện)",
+      "ex": "4年に 1回 オリンピックが 開かれます。 / この絵は 200年ぐらい 前に かかれました。 / 1958年に インスタントラーメンが 発明されました。 / この 町で 国際会議が 開かれます。 / 桜公園で 毎年 高校野球の 試合が 行われています。",
+      "note": "Danh từ đứng trước thời gian/địa điểm dùng は; đứng sau thời gian/địa điểm dùng が."
+    },
+    {
+      "n": 5,
+      "t": "N1 は N2 によって V受身形",
+      "syn": "Nhấn mạnh N1 được làm ra, tạo ra bởi N2",
+      "ex": "この絵は Ngọc Tiệp Pi cát xô によって 書かれた。 / アメリカ 大陸は コロンバス によって 発見されました。 / 電話は グラハム ベル によって 発明されました。 / 去年 できたこの教会は 有名な建築家 によって設計されました。"
+    },
+    {
+      "n": 6,
+      "t": "Nから／Nで つくります",
+      "syn": "Làm ra từ nguyên liệu / vật liệu N",
+      "note": "Có trong Chapter 8 của transcript; không có slide chi tiết trong khung hình trích xuất."
+    },
+    {
+      "n": 7,
+      "t": "N1 の N2",
+      "syn": "Sở hữu / bổ nghĩa danh từ (ôn tập)",
+      "note": "Có trong Chapter 9 của transcript; không có slide chi tiết trong khung hình trích xuất."
+    },
+    {
+      "n": 8,
+      "t": "この／その／あの + N (vị trí)",
+      "syn": "Đi cùng danh từ chỉ vị trí (うえ, した, なか, となり, ちかく...) để biểu thị quan hệ vị trí của vật được nói tới",
+      "ex": "その中に 入れますか。 (その中 = その建物の中)"
+    }
+  ]
+}
