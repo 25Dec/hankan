@@ -134,16 +134,16 @@
       "n": 14,
       "w": "太い",
       "r": "ふとい",
-      "m": "đậm",
-      "ex": "A: どうしたの？ B: ふといな せんを かべに らくがきしてしまったんですけど、どうしよう？",
-      "note": "Slide viết nhầm ngữ pháp ふといな せん / 太いな線 (đúng là ふとい せん / 太い線 vì 太い là tính từ đuôi い)."
+      "m": "to, béo, dày (nét, sợi)",
+      "ex": "A: どうしたの？ B: ふとい せんを かべに らくがきしてしまったんですけど、どうしよう？",
+      "note": "Đã chuẩn hóa nghĩa (to, dày) và bỏ な thừa trong ふとい せん (slide gốc Minato ghi \"đậm\" và \"ふといな せん\")."
     },
     {
       "n": 15,
       "w": "細い",
       "r": "ほそい",
-      "m": "nhạt",
-      "note": "Slide ghi nghĩa là \"nhạt\" (lẫn với cặp đậm/nhạt 濃い・薄い; nghĩa chính xác của 細い là mảnh, nhỏ, thon)."
+      "m": "mảnh, nhỏ, thon (nét, sợi)",
+      "note": "Đã chuẩn hóa nghĩa mảnh, nhỏ, thon (slide gốc Minato ghi nhầm \"nhạt\", lẫn với 薄い)."
     },
     {
       "n": 16,
@@ -180,9 +180,9 @@
       "w": "おかず",
       "r": "おかず",
       "m": "thức ăn kèm",
-      "ex": "きょうの おかずは なんが いいか、なやんでいる。",
+      "ex": "きょうの おかずは なにが いいか、なやんでいる。",
       "exVi": "Tôi đang phân vân không biết thức ăn kèm hôm nay là gì thì được.",
-      "note": "Dòng hiragana trên slide viết なんが nhưng dòng kanji viết 何が (なにが)."
+      "note": "Đã sửa なにが (dòng hiragana trên slide gốc viết なんが, dòng kanji viết 何が)."
     },
     {
       "n": 21,
@@ -351,12 +351,13 @@
       "n": 1,
       "t": "Vます / Aい(bỏ い) / Aな + すぎます (Quá...)",
       "syn": "Vượt quá mức độ nào đó (thường mang ý xấu, ngoài mong đợi; すぎます chia như động từ nhóm II: すぎない/すぎる/すぎて)",
-      "ex": "お酒を 飲みすぎないようにしてください。 / タバコを 吸いすぎると 医者に 言われました。"
+      "ex": "お酒を 飲みすぎないようにしてください。 / タバコを 吸いすぎている と 医者に 言われました。"
     },
     {
       "n": 2,
       "t": "Vます + やすいです (Dễ...)",
-      "syn": "Biểu thị động tác thực hiện dễ dàng (chia như tính từ đuôi い)"
+      "syn": "Biểu thị động tác thực hiện dễ dàng (chia như tính từ đuôi い)",
+      "ex": "このペンは 書きやすいです。 / この靴は 歩きやすいです。"
     },
     {
       "n": 3,
@@ -366,7 +367,7 @@
     },
     {
       "n": 4,
-      "t": "N を Aいく / Aなに / Nに + します",
+      "t": "N を Aい(bỏ い)く / Aな(bỏ な)に / Nに + します",
       "syn": "Làm cho N trở thành trạng thái khác (do ý chí tác động)",
       "ex": "部屋を きれいに しなさい。"
     },

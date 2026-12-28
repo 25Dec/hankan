@@ -206,16 +206,17 @@
     {
       "n": 26,
       "w": "缶切り",
-      "r": "かんぎり",
+      "r": "かんきり",
       "m": "cái mở nắp hộp",
-      "ex": "... かんぎりが いくらか、しっていますか？"
+      "ex": "すみません、かんきりが いくらか、しっていますか？",
+      "note": "Đã sửa cách đọc chuẩn かんきり (slide gốc ghi nhầm âm đục かんぎり)."
     },
     {
       "n": 27,
       "w": "缶詰",
       "r": "かんづめ",
       "m": "đồ hộp",
-      "ex": "かんづめは ちょうりするのは ひつようが ないので キャンプに べんりだ。"
+      "ex": "かんづめは ちょうりする ひつようが ないので キャンプに べんりだ。"
     },
     {
       "n": 28,
@@ -271,7 +272,7 @@
       "w": "なぜ",
       "r": "なぜ",
       "m": "tại sao",
-      "ex": "... かのじょが ないたのを わかりません。"
+      "ex": "なぜ かのじょが ないたのか わかりません。"
     },
     {
       "n": 36,
@@ -342,10 +343,10 @@
     },
     {
       "n": 46,
-      "w": "カップ",
-      "r": "カップ",
-      "m": "ly, cốc (mì ly)",
-      "note": "Bị thiếu frame slide, khôi phục từ transcript (51:42–51:50, auto-caption ghi mờ)."
+      "w": "カップめん",
+      "r": "カップめん",
+      "m": "mỳ ly",
+      "note": "Đã đối chiếu frame gốc 51:56: slide ghi カップめん."
     },
     {
       "n": 47,
@@ -420,12 +421,14 @@
     {
       "n": 4,
       "t": "Lượng từ + は",
-      "syn": "Thêm vào sau lượng từ biểu thị mức độ tối thiểu mà người nói ước lượng"
+      "syn": "Thêm vào sau lượng từ biểu thị mức độ tối thiểu mà người nói ước lượng",
+      "ex": "日本へ 行くのに 10万円は かかります。"
     },
     {
       "n": 5,
       "t": "Lượng từ + も",
-      "syn": "Thêm vào sau lượng từ biểu thị rằng người nói cảm nhận con số hoặc số lượng đó là nhiều"
+      "syn": "Thêm vào sau lượng từ biểu thị rằng người nói cảm nhận con số hoặc số lượng đó là nhiều",
+      "ex": "駅まで 2時間も かかりました。"
     }
   ]
 }

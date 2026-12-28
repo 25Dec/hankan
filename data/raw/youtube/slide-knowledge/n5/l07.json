@@ -14,7 +14,7 @@
       "videoId": "Ssbf4CqMi0Y",
       "videoTitle": "Minna 1 Vocabulary - Lesson 7 - Learn Japanese Minna no Nihongo 1 | Free N5 Basic Japanese Lessons",
       "videoUrl": "https://www.youtube.com/watch?v=Ssbf4CqMi0Y&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=7",
-      "durationSec": 2819.0,
+      "durationSec": 2819,
       "slideCount": 43
     },
     "grammar": {
@@ -93,8 +93,8 @@
       "w": "手",
       "r": "て",
       "m": "tay",
-      "ex": "ランちゃんは なんで ごはんを たべますか？",
-      "exVi": "Bé Lan ăn cơm bằng gì?"
+      "ex": "てで ごはんを たべます。",
+      "exVi": "Tôi ăn cơm bằng tay."
     },
     {
       "n": 11,
@@ -172,7 +172,7 @@
       "w": "紙",
       "r": "かみ",
       "m": "giấy",
-      "ex": "かみで てがみを かきます。"
+      "ex": "かみに てがみを かきます。"
     },
     {
       "n": 22,

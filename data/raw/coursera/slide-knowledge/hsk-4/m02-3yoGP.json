@@ -9,19 +9,84 @@
   "durationSec": 557,
   "extractedFromSlides": true,
   "vocabFromSlides": [
-    { "w": "竞争", "p": "jìngzhēng", "mEn": "n./v. compete; competition", "mVi": "cạnh tranh" },
-    { "w": "压力", "p": "yālì", "mEn": "n. pressure", "mVi": "áp lực" },
-    { "w": "相同", "p": "xiāngtóng", "mEn": "adj. same; equal", "mVi": "giống nhau, tương đồng" },
-    { "w": "顾客", "p": "gùkè", "mEn": "n. customer", "mVi": "khách hàng" },
-    { "w": "符合", "p": "fúhé", "mEn": "v. accord with; meet (requirements)", "mVi": "phù hợp với, đáp ứng" },
-    { "w": "计划", "p": "jìhuà", "mEn": "n./v. plan", "mVi": "kế hoạch; lên kế hoạch" },
-    { "w": "专门", "p": "zhuānmén", "mEn": "adv. specialized; specially", "mVi": "chuyên, chuyên môn" },
-    { "w": "材料", "p": "cáiliào", "mEn": "n. material", "mVi": "chất liệu, vật liệu" },
-    { "w": "不仅", "p": "bùjǐn", "mEn": "conj. not only", "mVi": "không những, không chỉ" },
-    { "w": "陪", "p": "péi", "mEn": "v. to accompany", "mVi": "đi cùng, bầu bạn" },
-    { "w": "袜子", "p": "wàzi", "mEn": "n. socks", "mVi": "tất, vớ" },
-    { "w": "吃惊", "p": "chījīng", "mEn": "adj. be shocked; surprised", "mVi": "kinh ngạc, sửng sốt" },
-    { "w": "竟然", "p": "jìngrán", "mEn": "adv. unexpectedly; to one's surprise", "mVi": "vậy mà lại, không ngờ lại" }
+    {
+      "w": "竞争",
+      "p": "jìngzhēng",
+      "mEn": "n./v. compete; competition",
+      "mVi": "cạnh tranh"
+    },
+    {
+      "w": "压力",
+      "p": "yālì",
+      "mEn": "n. pressure",
+      "mVi": "áp lực"
+    },
+    {
+      "w": "相同",
+      "p": "xiāngtóng",
+      "mEn": "adj. same; equal",
+      "mVi": "giống nhau, tương đồng"
+    },
+    {
+      "w": "顾客",
+      "p": "gùkè",
+      "mEn": "n. customer",
+      "mVi": "khách hàng"
+    },
+    {
+      "w": "符合",
+      "p": "fúhé",
+      "mEn": "v. accord with; meet (requirements)",
+      "mVi": "phù hợp với, đáp ứng"
+    },
+    {
+      "w": "计划",
+      "p": "jìhuà",
+      "mEn": "n./v. plan",
+      "mVi": "kế hoạch; lên kế hoạch"
+    },
+    {
+      "w": "专门",
+      "p": "zhuānmén",
+      "mEn": "adv. specialized; specially",
+      "mVi": "chuyên, chuyên môn"
+    },
+    {
+      "w": "材料",
+      "p": "cáiliào",
+      "mEn": "n. material",
+      "mVi": "chất liệu, vật liệu"
+    },
+    {
+      "w": "不仅",
+      "p": "bùjǐn",
+      "mEn": "conj. not only",
+      "mVi": "không những, không chỉ"
+    },
+    {
+      "w": "陪",
+      "p": "péi",
+      "mEn": "v. to accompany",
+      "mVi": "đi cùng, bầu bạn"
+    },
+    {
+      "w": "袜子",
+      "p": "wàzi",
+      "mEn": "n. socks",
+      "mVi": "tất, vớ"
+    },
+    {
+      "w": "吃惊",
+      "p": "chījīng",
+      "mEn": "adj. be shocked; surprised",
+      "mVi": "kinh ngạc, sửng sốt"
+    },
+    {
+      "w": "竟然",
+      "p": "jìngrán",
+      "mEn": "adv. unexpectedly; to one's surprise",
+      "mVi": "vậy mà lại, không ngờ lại"
+    }
   ],
   "grammarFromSlides": [
     {
@@ -58,7 +123,7 @@
         },
         {
           "zh": "买来不仅可以自己用，还可以当礼物送给别人。",
-          "p": "Mǎi lái bùjǐn kěyǐ zìjǐ yòng, hái kěyǐ dāng lǐwù sòng gěi biérén.",
+          "p": "Mǎi lái bùjǐn kěyǐ zìjǐ yòng, hái kěyǐ dàng lǐwù sòng gěi biérén.",
           "en": "You can buy them for self-use and also as gifts for others.",
           "vi": "Mua về không chỉ có thể tự dùng mà còn có thể làm quà tặng người khác."
         }

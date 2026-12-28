@@ -1,5 +1,4 @@
 import type {
-  CurriculumDataset,
   CurriculumLesson,
   CurriculumStage,
   CurriculumVocabItem,
@@ -9,30 +8,8 @@ import type {
   JlptWord,
   VocabMapping,
 } from '../types/vocab';
-import type { LessonProgressRecord, SrsRecord } from './db';
-import { getLocalDateKey, isMastered, unmappedSrsId } from './srs.ts';
-
-export interface LessonStats {
-  totalVocab: number;
-  mappedVocab: number;
-  unmappedVocab: number;
-  inSrsCount: number;
-  masteredCount: number;
-  masteredPct: number;
-  completed: boolean;
-  progress?: LessonProgressRecord;
-}
-
-export interface StageStats {
-  totalLessons: number;
-  completedLessons: number;
-  totalVocab: number;
-  mappedVocab: number;
-  unmappedVocab: number;
-  inSrsCount: number;
-  masteredCount: number;
-  masteredPct: number;
-}
+import type { LessonProgressRecord } from './db';
+import { getLocalDateKey, unmappedSrsId } from './srs.ts';
 
 export interface CurriculumModuleGroup {
   key: string;
@@ -41,9 +18,20 @@ export interface CurriculumModuleGroup {
   partLabel?: string;
   title: string;
   lessons: CurriculumLesson[];
-  slideCount: number;
   vocabCount: number;
   grammarCount: number;
+}
+
+/** Shared compact Traditional/Japanese variant diff label for Hanzi cards. */
+export function formatHanziDiff(simp: string, trad: string, jp: string): string {
+  const parts: string[] = [];
+  if (trad !== simp && jp === trad) {
+    parts.push(`Phồn/Nhật ${trad}`);
+  } else {
+    if (trad !== simp) parts.push(`Phồn ${trad}`);
+    if (jp !== simp && jp !== trad) parts.push(`Nhật ${jp}`);
+  }
+  return parts.join(' · ');
 }
 
 /** Strip redundant leading "Lesson N" / "第N课" prefixes and tidy spacing. */
@@ -91,14 +79,12 @@ export function groupStageByModules(stage: CurriculumStage): CurriculumModuleGro
         ...(multiPart && partNum ? { partLabel: `Phần ${partNum}` } : {}),
         title: normalizeModuleTitle(lesson.source.moduleTitle, modIdx),
         lessons: [],
-        slideCount: 0,
         vocabCount: 0,
         grammarCount: 0,
       };
       map.set(key, group);
     }
     group.lessons.push(lesson);
-    if (lesson.extractedFromSlides) group.slideCount++;
     group.vocabCount += lesson.vocabItems.length;
     group.grammarCount += lesson.grammarItems.length;
   }
@@ -123,77 +109,6 @@ export function getVocabItemSrsKeys(item: CurriculumVocabItem): string[] {
   return item.mappingIds.length > 0 ? item.mappingIds : [unmappedSrsId(item.hskId)];
 }
 
-export function computeLessonStats(
-  lesson: CurriculumLesson,
-  srsMap: Map<string, SrsRecord>,
-  progressMap: Map<string, LessonProgressRecord>,
-): LessonStats {
-  let mappedVocab = 0;
-  let unmappedVocab = 0;
-  let inSrsCount = 0;
-  let masteredCount = 0;
-
-  for (const item of lesson.vocabItems) {
-    if (item.mappingStatus === 'mapped' && item.mappingIds.length > 0) mappedVocab++;
-    else unmappedVocab++;
-
-    const recs = getVocabItemSrsKeys(item)
-      .map((k) => srsMap.get(k))
-      .filter((r): r is SrsRecord => Boolean(r));
-    if (recs.length > 0) {
-      inSrsCount++;
-      if (recs.some((r) => isMastered(r))) masteredCount++;
-    }
-  }
-
-  const totalVocab = lesson.vocabItems.length;
-  const progress = progressMap.get(lesson.id);
-  return {
-    totalVocab,
-    mappedVocab,
-    unmappedVocab,
-    inSrsCount,
-    masteredCount,
-    masteredPct: totalVocab > 0 ? Math.round((masteredCount / totalVocab) * 100) : 0,
-    completed: Boolean(progress),
-    progress,
-  };
-}
-
-export function computeStageStats(
-  stage: CurriculumStage,
-  srsMap: Map<string, SrsRecord>,
-  progressMap: Map<string, LessonProgressRecord>,
-): StageStats {
-  let completedLessons = 0;
-  let totalVocab = 0;
-  let mappedVocab = 0;
-  let unmappedVocab = 0;
-  let inSrsCount = 0;
-  let masteredCount = 0;
-
-  for (const lesson of stage.lessons) {
-    const st = computeLessonStats(lesson, srsMap, progressMap);
-    if (st.completed) completedLessons++;
-    totalVocab += st.totalVocab;
-    mappedVocab += st.mappedVocab;
-    unmappedVocab += st.unmappedVocab;
-    inSrsCount += st.inSrsCount;
-    masteredCount += st.masteredCount;
-  }
-
-  return {
-    totalLessons: stage.lessons.length,
-    completedLessons,
-    totalVocab,
-    mappedVocab,
-    unmappedVocab,
-    inSrsCount,
-    masteredCount,
-    masteredPct: totalVocab > 0 ? Math.round((masteredCount / totalVocab) * 100) : 0,
-  };
-}
-
 export function countLessonsCompletedToday(
   progressList: LessonProgressRecord[],
   nowMs = Date.now(),
@@ -204,17 +119,6 @@ export function countLessonsCompletedToday(
     if (getLocalDateKey(p.completedAt) === today) count++;
   }
   return count;
-}
-
-export function pickNextLesson(
-  curriculum: CurriculumDataset,
-  progressMap: Map<string, LessonProgressRecord>,
-): CurriculumLesson | null {
-  for (const stage of curriculum.stages) {
-    const nextAny = stage.lessons.find((l) => !progressMap.has(l.id));
-    if (nextAny) return nextAny;
-  }
-  return curriculum.stages[0]?.lessons[0] ?? null;
 }
 
 function hashSeed(str: string): number {

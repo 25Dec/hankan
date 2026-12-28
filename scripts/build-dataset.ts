@@ -1,6 +1,31 @@
 import assert from 'node:assert/strict';
 import { mkdir, readdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
+import {
+  AUDIT_VOCAB_DENYLIST,
+  BAD_EXAMPLE_SUBSTRING_GUARDS,
+  BAD_HSK_EXAMPLE_RE,
+  CURATED_SEMANTIC_PAIRS,
+  GRAMMAR_MAPPING_PATCHES,
+  GRAMMAR_MAPPING_REMOVALS,
+  GRAMMAR_TARGET_FIXES,
+  HANVIET_CHAR_DEFAULT,
+  HANVIET_POLYPHONE,
+  HANVIET_TRAD_OVERRIDE,
+  HANVIET_WORD_OVERRIDES,
+  HSK_WORD_FIXES,
+  VOCAB_MAPPING_NOTES,
+  VOCAB_MAPPING_SCORE_OVERRIDES,
+} from './audit-overrides.ts';
+import {
+  COURSERA_RESTORED_OCCURRENCES,
+  HSK_MULTI_OCC_WORD_FIXES,
+  LESSON_SENSE_OVERRIDES,
+} from './hsk-occurrence-overrides.ts';
+import {
+  HANZII_LINE_PATCHES,
+  HANZII_META_PATCHES,
+} from './hanzii-grammar-overrides.ts';
 
 type HskLevel = 'HSK 1' | 'HSK 2' | 'HSK 3' | 'HSK 4' | 'HSK 5' | 'HSK 6';
 type JlptLevel = 'N5' | 'N4';
@@ -64,7 +89,6 @@ interface RawSlideKnowledge {
     timeLabel?: string;
   }>;
   dialoguesFromSlides?: SlideDialogue[];
-  notesFromSlides?: string[];
 }
 
 interface YouTubeSourceRef {
@@ -283,6 +307,9 @@ interface CurriculumVocabItem {
   hskId: string;
   mappingIds: string[];
   mappingStatus: MappingStatus;
+  lessonP?: string;
+  lessonM?: string;
+  lessonMEn?: string;
 }
 
 interface CurriculumGrammarItem {
@@ -304,7 +331,6 @@ interface CurriculumLesson {
   grammarItems: CurriculumGrammarItem[];
   hanzi: CurriculumHanziCard[];
   slideDialogues?: SlideDialogue[];
-  slideNotes?: string[];
 }
 
 interface CurriculumStage {
@@ -314,6 +340,15 @@ interface CurriculumStage {
   hskLevel: HskLevel;
   courseSlugs: string[];
   lessons: CurriculumLesson[];
+}
+
+interface JlptPathAnchor {
+  minnaLesson: number;
+  jlptLevel: JlptLevel;
+  afterHskLessonId: string;
+  sharedVocab: number;
+  sharedGrammar: number;
+  samplePairs: string[];
 }
 
 interface CurriculumDataset {
@@ -327,6 +362,7 @@ interface CurriculumDataset {
   totalMappedGrammar: number;
   totalUnmappedGrammar: number;
   stages: CurriculumStage[];
+  jlptAnchors: JlptPathAnchor[];
 }
 
 const RAW_DIR = resolve('data/raw');
@@ -430,7 +466,7 @@ const VARIANT_UNIFY: Record<string, string> = {
   營: '営', 勳: '勲', 徑: '径', 恆: '恒', 參: '参', 肅: '粛', 獎: '奨',
   將: '将', 孃: '嬢', 壤: '壌', 囑: '嘱', 晉: '晋', 壯: '壮', 瘦: '痩', 癡: '痴',
   鹽: '塩', 沒: '没', 豫: '予', 亞: '亜', 惡: '悪', 壹: '壱', 奧: '奥', 卷: '巻',
-  彌: '弥', 辨: '弁', 麵: '麺',
+  彌: '弥', 辨: '弁', 麵: '麺', 貓: '猫', 颱: '台', 傢: '家', 俱: '具',
 };
 
 const VI_STOPWORDS = new Set([
@@ -524,7 +560,6 @@ const JLPT_GLOSS_FIX: Record<string, string> = {
   '目': 'mắt',
   '鍵': 'chìa khóa',
   '場合': 'trường hợp',
-  '風': 'phong cách; kiểu',
   '服': 'quần áo; trang phục',
   '着物': 'kimono; trang phục truyền thống',
   '聞く': 'nghe; hỏi',
@@ -537,6 +572,7 @@ const JLPT_GLOSS_FIX: Record<string, string> = {
   'バス': 'xe buýt; bồn tắm',
   '薬': 'thuốc',
   '口': 'miệng',
+  'まだ': 'vẫn, còn; (với phủ định) vẫn chưa',
 };
 
 // Curated exclusions where homographs or divergent senses falsely collide across languages
@@ -612,18 +648,42 @@ const VOCAB_MAPPING_DENYLIST = new Set([
   '节约|貯金します',
   '节省|貯金します',
   '勤俭|貯金します',
+  // N5 semantic false positives
+  '小时|～語',
+  '乙|月曜日',
+  '导致|連れて来ます',
+  '改正|修理します',
+  '修改|修理します',
+  '纠正|修理します',
+  '讲座|レポート',
+  '地区|コーナー',
+  '领域|コーナー',
+  '局部|コーナー',
+  '区域|コーナー',
+  '交流|換えます',
+  '商量|換えます',
+  '马虎|だいたい',
+  '草率|だいたい',
+  '毛病|問題',
+  '艘|～台',
+  '特定|別々に',
+  '原始|まず',
+  '扎实|きっと',
+  '侧|隣',
+  '利用率|使います',
+  '乘|座ります',
+  ...AUDIT_VOCAB_DENYLIST,
 ]);
 
 const FALSE_FRIEND_FORCE = new Set([
   '次|次',
   '方|方',
   '热|熱',
-  '年|年',
   '本|本',
   '元|元',
   '空|空',
-  '口|口',
   '差|差',
+  '趣味|趣味',
 ]);
 
 const COGNATE_VI_SYNONYMS = new Set([
@@ -646,7 +706,6 @@ const COGNATE_VI_SYNONYMS = new Set([
   '干杯|乾杯',
   '资料|資料',
   '问题|問題',
-  '趣味|趣味',
   '梦|夢',
   '绿|緑',
   '十|十',
@@ -655,6 +714,11 @@ const COGNATE_VI_SYNONYMS = new Set([
   '景色|景色',
   '梅|梅',
   '嫌|嫌',
+  '年|年',
+  '口|口',
+  '家具|家具',
+  '猫|猫',
+  '台风|台風',
 ]);
 
 const SEMANTIC_MJA_SYNONYMS = new Set([
@@ -740,21 +804,72 @@ function buildConverters(s2tw: OpenCCJson, tw2s: OpenCCJson) {
   return { toTrad, toSimpChar, toCanonical };
 }
 
+function sanitizePinyin(raw: string): string {
+  return raw
+    .replace(/&nbsp;|&#160;|&#xa0;/gi, ' ')
+    .replace(/·/g, '')
+    .replace(/ɑ/g, 'a')
+    .replace(/ɡ/g, 'g')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function sanitizeHskExample(word: string, raw: string | undefined): string | undefined {
+  if (!raw) return undefined;
+  const ex = raw.replace(/&nbsp;|&#160;|&#xa0;/gi, ' ').replace(/\s+/g, ' ').trim();
+  if (!ex || ex.length < 4) return undefined;
+  if (BAD_HSK_EXAMPLE_RE.test(ex)) return undefined;
+  const key = cleanWordKey(word);
+  if (!key || !ex.includes(key)) return undefined;
+  const guard = BAD_EXAMPLE_SUBSTRING_GUARDS[word];
+  if (guard && guard.test(ex)) {
+    // Allow only if the target word also appears outside the colliding compound
+    const stripped = ex.replace(new RegExp(guard.source, 'g'), '');
+    if (!stripped.includes(key)) return undefined;
+  }
+  // Drop disconnected raw vocab-list fragments (e.g. "凡是不料", "偏偏姑且", "错.许多.快速")
+  if (ex.length <= key.length + 3 && !/[。？！?!，,；;]/.test(ex)) return undefined;
+  if (/^[\u4e00-\u9fff]{2,4}[/、][\u4e00-\u9fff]{2,4}/.test(ex)) return undefined;
+  if (/[\u4e00-\u9fff]\.[\u4e00-\u9fff]/.test(ex)) return undefined;
+  return ex;
+}
+
 function computeHskHanViet(
   word: string,
   pinyin: string,
   hanziMap: Record<string, string | Record<string, string>>,
+  trad?: string,
 ): string {
-  const syls = pinyin.trim().split(/[\s',]+/).filter(Boolean);
+  if (HANVIET_WORD_OVERRIDES[word]) return HANVIET_WORD_OVERRIDES[word];
+  const syls = sanitizePinyin(pinyin)
+    .toLowerCase()
+    .split(/[\s',·/-]+/)
+    .filter(Boolean);
   const chars = [...word].filter((c) => CJK_RE.test(c));
+  const tradChars = trad ? [...trad].filter((c) => CJK_RE.test(c)) : [];
   const out: string[] = [];
   for (let i = 0; i < chars.length; i++) {
-    const entry = hanziMap[chars[i]];
+    const ch = chars[i];
+    const tCh = tradChars[i];
+    const syl = syls[i];
+    if (tCh && HANVIET_TRAD_OVERRIDE[tCh]) {
+      out.push(HANVIET_TRAD_OVERRIDE[tCh]);
+      continue;
+    }
+    const poly = HANVIET_POLYPHONE[ch];
+    if (poly && syl && poly[syl]) {
+      out.push(poly[syl]);
+      continue;
+    }
+    if (HANVIET_CHAR_DEFAULT[ch]) {
+      out.push(HANVIET_CHAR_DEFAULT[ch]);
+      continue;
+    }
+    const entry = hanziMap[ch];
     if (!entry) continue;
     if (typeof entry === 'string') {
       out.push(entry.split(/[.,;/]/)[0].trim());
     } else {
-      const syl = syls[i];
       const exact = syl ? entry[syl] : undefined;
       const loose =
         exact ??
@@ -869,7 +984,7 @@ function extractKanjiShortMeaning(detail: string | undefined): string {
     const cleaned = line
       .replace(/^\d+\.\s*/, '')
       .replace(/^\([^)]*\)\s*/, '')
-      .split(/[;；]/)[0]
+      .split(/##|[;；]/)[0]
       .trim();
     if (cleaned && !/^\d+$/.test(cleaned)) return cleaned.slice(0, 72);
   }
@@ -1360,35 +1475,42 @@ async function main() {
     }
 
     const tradRaw = item.trad?.trim() || toTrad(cleanWordKey(w));
-    const hv = item.hv?.trim() || computeHskHanViet(w, item.p ?? '', rawHanzi);
+    const cleanP = sanitizePinyin(item.p ?? '');
+    const hv = computeHskHanViet(w, cleanP, rawHanzi, tradRaw);
+    const cleanEx = sanitizeHskExample(w, item.example);
     const mJa = hanziiJaMap.get(w);
     hskByWord.set(w, {
       id: `zh:${w}`,
       w,
       ...(tradRaw && tradRaw !== w ? { trad: tradRaw } : {}),
-      p: (item.p ?? '').trim(),
+      p: cleanP,
       hv,
       m: cleanedM,
       ...(item.mEn?.trim() ? { mEn: item.mEn.trim() } : {}),
       ...(mJa ? { mJa } : {}),
       level,
-      ...(item.example?.trim() ? { example: item.example.trim() } : {}),
+      ...(cleanEx ? { example: cleanEx } : {}),
       mappingStatus: 'unmapped',
       sources: [item.source],
     });
   }
 
   // Enrich/add Coursera video-slide vocab items so slide-only words appear in lessons & JLPT mapping
+  // Also preserve exact per-lesson taught senses for polysemous/polyphonic words shown in LessonView/HskCourseView
   const slideVocabAttachments: Array<{ source: CourseraSourceRef; hskId: string }> = [];
+  const lessonSenseByKey = new Map<string, { p?: string; m?: string; mEn?: string }>();
   for (const [key, sk] of slideKnowledgeByKey) {
     const slideSource = slideSourceByKey.get(key)!;
     for (const sv of sk.vocabFromSlides ?? []) {
       const w = sv.w?.trim();
       if (!w) continue;
       const cleanedVi = cleanCourseraViGloss(sv.mVi ?? sv.mEn ?? '', w);
+      const cleanSlideP = sanitizePinyin(sv.p ?? '');
+      const cleanSlideEn = sv.mEn?.trim() || undefined;
+      const hskId = `zh:${w}`;
       const existing = hskByWord.get(w);
       if (existing) {
-        if (!existing.mEn && sv.mEn?.trim()) existing.mEn = sv.mEn.trim();
+        if (!existing.mEn && cleanSlideEn) existing.mEn = cleanSlideEn;
         if (!existing.m && cleanedVi) existing.m = cleanedVi;
         const hasSlideSrc = existing.sources.some(
           (s) => s.courseSlug === slideSource.courseSlug && s.itemId === slideSource.itemId,
@@ -1396,23 +1518,96 @@ async function main() {
         if (!hasSlideSrc) existing.sources.push(slideSource);
       } else {
         const tradRaw = toTrad(cleanWordKey(w));
-        const hv = computeHskHanViet(w, sv.p ?? '', rawHanzi);
+        const hv = computeHskHanViet(w, cleanSlideP, rawHanzi, tradRaw);
         const mJa = hanziiJaMap.get(w);
         hskByWord.set(w, {
-          id: `zh:${w}`,
+          id: hskId,
           w,
           ...(tradRaw && tradRaw !== w ? { trad: tradRaw } : {}),
-          p: (sv.p ?? '').trim(),
+          p: cleanSlideP,
           hv,
           m: cleanedVi,
-          ...(sv.mEn?.trim() ? { mEn: sv.mEn.trim() } : {}),
+          ...(cleanSlideEn ? { mEn: cleanSlideEn } : {}),
           ...(mJa ? { mJa } : {}),
           level: sk.hskLevel,
           mappingStatus: 'unmapped',
           sources: [slideSource],
         });
       }
-      slideVocabAttachments.push({ source: slideSource, hskId: `zh:${w}` });
+      if (cleanedVi || cleanSlideP || cleanSlideEn) {
+        lessonSenseByKey.set(`${slideSource.courseSlug}|${slideSource.itemId}|${hskId}`, {
+          ...(cleanSlideP ? { p: cleanSlideP } : {}),
+          ...(cleanedVi ? { m: cleanedVi } : {}),
+          ...(cleanSlideEn ? { mEn: cleanSlideEn } : {}),
+        });
+      }
+      slideVocabAttachments.push({ source: slideSource, hskId });
+    }
+  }
+
+  // Apply curated audit overrides & re-sanitize examples/Hán-Việt across all HSK words
+  // Merge HSK_MULTI_OCC_WORD_FIXES over HSK_WORD_FIXES so refined fields win while keeping untouched fields
+  for (const [w, hw] of hskByWord) {
+    hw.p = sanitizePinyin(hw.p);
+    const baseFix = HSK_WORD_FIXES[w];
+    const occFix = HSK_MULTI_OCC_WORD_FIXES[w];
+    const fix = baseFix || occFix ? { ...(baseFix ?? {}), ...(occFix ?? {}) } : undefined;
+    if (fix) {
+      if (fix.p !== undefined) hw.p = sanitizePinyin(fix.p);
+      if (fix.trad !== undefined) {
+        if (fix.trad === '' || fix.trad === w) delete hw.trad;
+        else hw.trad = fix.trad;
+      }
+      if (fix.m !== undefined) hw.m = fix.m;
+      if (fix.mEn !== undefined) hw.mEn = fix.mEn;
+      if (fix.example !== undefined) hw.example = fix.example;
+      if (fix.hv !== undefined) hw.hv = fix.hv;
+      else hw.hv = computeHskHanViet(w, hw.p, rawHanzi, hw.trad);
+    } else {
+      hw.hv = computeHskHanViet(w, hw.p, rawHanzi, hw.trad);
+      const sanitizedEx = sanitizeHskExample(w, hw.example);
+      if (sanitizedEx) hw.example = sanitizedEx;
+      else delete hw.example;
+    }
+  }
+
+  // Restore confirmed raw Coursera vocabulary drops (preserving existing IDs and chunk boundaries)
+  for (const r of COURSERA_RESTORED_OCCURRENCES) {
+    const src: CourseraSourceRef = {
+      courseSlug: r.courseSlug,
+      courseName: r.courseName,
+      hskLevel: r.hskLevel,
+      moduleIndex: r.moduleIndex,
+      moduleTitle: r.moduleTitle,
+      lessonIndex: r.lessonIndex,
+      lessonTitle: r.lessonTitle,
+      itemId: r.itemId,
+      itemUrl: r.itemUrl,
+      extractionMethod: 'reading',
+    };
+    const existing = hskByWord.get(r.w);
+    if (existing) {
+      if (!existing.sources.some((s) => s.courseSlug === src.courseSlug && s.itemId === src.itemId)) {
+        existing.sources.push(src);
+      }
+    } else {
+      const tradRaw = toTrad(cleanWordKey(r.w));
+      const cleanP = sanitizePinyin(r.p);
+      const occFix = HSK_MULTI_OCC_WORD_FIXES[r.w];
+      const mJa = hanziiJaMap.get(r.w);
+      hskByWord.set(r.w, {
+        id: `zh:${r.w}`,
+        w: r.w,
+        ...(tradRaw && tradRaw !== r.w ? { trad: tradRaw } : {}),
+        p: occFix?.p ? sanitizePinyin(occFix.p) : cleanP,
+        hv: occFix?.hv ?? computeHskHanViet(r.w, cleanP, rawHanzi, tradRaw),
+        m: occFix?.m ?? r.m,
+        mEn: occFix?.mEn ?? r.mEn,
+        ...(mJa ? { mJa } : {}),
+        level: r.hskLevel,
+        mappingStatus: 'unmapped',
+        sources: [src],
+      });
     }
   }
 
@@ -1515,7 +1710,23 @@ async function main() {
         );
         if (!dupSource) existing.sources.push(item.source);
       }
-      if (!existing.r && item.r?.trim()) existing.r = item.r.trim();
+      // Merge distinct readings and meanings from later Minna lessons without changing ja:<w> ID
+      const nextR = (item.r ?? '').trim();
+      if (nextR) {
+        const existingReadings = existing.r.split(/\s*\/\s*/).map((s) => s.trim()).filter(Boolean);
+        if (!existingReadings.includes(nextR)) {
+          existing.r = existingReadings.length > 0 ? `${existing.r} / ${nextR}` : nextR;
+        }
+      }
+      if (fixedM && !JLPT_GLOSS_FIX[w]) {
+        const normExisting = existing.m.toLowerCase();
+        const nextParts = fixedM.split(/[;；]/).map((s) => s.trim()).filter(Boolean);
+        for (const part of nextParts) {
+          if (part && !normExisting.includes(part.toLowerCase())) {
+            existing.m = existing.m ? `${existing.m}; ${part}` : part;
+          }
+        }
+      }
       continue;
     }
     jlptByWord.set(w, {
@@ -1674,7 +1885,36 @@ async function main() {
     }
   }
 
-  const mappings = [...mappingMap.values()];
+  // Curated verified semantic pairs recovered from unmapped HSK <-> JLPT audit
+  for (const [zhW, jaW] of CURATED_SEMANTIC_PAIRS) {
+    const h = hskByWord.get(zhW);
+    const j = jlptByWord.get(jaW);
+    if (!h || !j) continue;
+    const mid = `m:${h.id}|${j.id}`;
+    if (mappingMap.has(mid) || VOCAB_MAPPING_DENYLIST.has(`${zhW}|${jaW}`)) continue;
+    addVocabMapping({
+      id: mid,
+      hskId: h.id,
+      jlptId: j.id,
+      kind: 'semantic',
+      reason: 'semantic_llm',
+      score: 0.90,
+    });
+  }
+
+  // Apply curated distinction notes and calibrated scores across all vocab mappings
+  const mappings = [...mappingMap.values()].map((m) => {
+    const h = hskByWord.get(m.hskId.replace(/^zh:/, ''));
+    const j = jlptByWord.get(m.jlptId.replace(/^ja:/, ''));
+    const pairKey = h && j ? `${h.w}|${j.w}` : '';
+    const customNote = VOCAB_MAPPING_NOTES[pairKey];
+    const customScore = VOCAB_MAPPING_SCORE_OVERRIDES[pairKey];
+    return {
+      ...m,
+      ...(customScore !== undefined ? { score: customScore } : {}),
+      ...(customNote ? { note: customNote } : {}),
+    };
+  });
   for (const m of mappings) {
     const arr = mappingsByHsk.get(m.hskId) ?? [];
     arr.push(m);
@@ -1788,8 +2028,14 @@ async function main() {
   const seenGmIds = new Set<string>();
 
   for (const spec of GRAMMAR_CORRESPONDENCES) {
+    const specPairKey = `${spec.hskTempId}|${spec.jlptTempId}`;
+    if (GRAMMAR_MAPPING_REMOVALS.has(spec.hskTempId) || GRAMMAR_MAPPING_REMOVALS.has(specPairKey)) {
+      continue;
+    }
+    const targetFix = GRAMMAR_TARGET_FIXES[spec.hskTempId];
+    const patch = GRAMMAR_MAPPING_PATCHES[specPairKey] ?? GRAMMAR_MAPPING_PATCHES[spec.hskTempId];
     const hg = courseraGrammarByTempId.get(spec.hskTempId);
-    const resolvedJlptTempId = N5_GRAMMAR_REMAP[spec.jlptTempId] ?? spec.jlptTempId;
+    const resolvedJlptTempId = targetFix?.jlptTempId ?? N5_GRAMMAR_REMAP[spec.jlptTempId] ?? spec.jlptTempId;
     const jg = ytGrammarByTempId.get(resolvedJlptTempId);
     assert.ok(hg, `Missing HSK grammar tempId in correspondence: ${spec.hskTempId}`);
     assert.ok(jg, `Missing JLPT grammar tempId in correspondence: ${resolvedJlptTempId} (from ${spec.jlptTempId})`);
@@ -1800,9 +2046,9 @@ async function main() {
       id: gmId,
       hskGrammarId: hg.id,
       jlptGrammarId: jg.id,
-      kind: spec.kind,
-      score: spec.score,
-      note: spec.note,
+      kind: targetFix?.kind ?? patch?.kind ?? spec.kind,
+      score: targetFix?.score ?? patch?.score ?? spec.score,
+      note: targetFix?.note ?? patch?.note ?? spec.note,
     };
     grammarMappings.push(gm);
     mappedHskGrammarIds.add(hg.id);
@@ -2035,10 +2281,29 @@ async function main() {
           if (status === 'mapped') totalMappedVocab++;
           else totalUnmappedVocab++;
           totalVocabItems++;
+          const hw = hskByWord.get(hskId.replace(/^zh:/, ''));
+          const slideSense = lessonSenseByKey.get(`${b.courseSlug}|${b.primarySource.itemId}|${hskId}`);
+          const manualOverride = LESSON_SENSE_OVERRIDES[`${lessonId}|${hskId}`];
+          // Emit per-lesson sense when manually overridden or when Coursera slide teaches a distinct polysemous sense
+          const showLessonSense = Boolean(
+            manualOverride ||
+              (slideSense &&
+                hw &&
+                ((slideSense.p && hw.p.includes('/') && slideSense.p.toLowerCase() !== hw.p.toLowerCase()) ||
+                  (slideSense.m &&
+                    !hasViSemanticOverlap(slideSense.m, hw.m.split(/[;；]/)[0] ?? hw.m) &&
+                    slideSense.m.toLowerCase() !== hw.m.toLowerCase()))),
+          );
+          const effP = manualOverride?.p ?? (showLessonSense ? slideSense?.p : undefined);
+          const effM = manualOverride?.m ?? (showLessonSense ? slideSense?.m : undefined);
+          const effMEn = manualOverride?.mEn ?? (showLessonSense ? slideSense?.mEn : undefined);
           return {
             hskId,
             mappingIds: ms.map((m) => m.id),
             mappingStatus: status,
+            ...(effP ? { lessonP: sanitizePinyin(effP) } : {}),
+            ...(effM ? { lessonM: effM } : {}),
+            ...(effMEn ? { lessonMEn: effMEn } : {}),
           };
         });
 
@@ -2062,7 +2327,6 @@ async function main() {
         const mappedV = vocabItems.filter((v) => v.mappingStatus === 'mapped').length;
         const mappedG = grammarItems.filter((g) => g.mappingStatus === 'mapped').length;
         const slideDialogues = ci === 0 ? b.slideKnowledge?.dialoguesFromSlides?.filter((d) => d.lines?.length > 0) : undefined;
-        const slideNotes = ci === 0 ? b.slideKnowledge?.notesFromSlides?.filter((n) => n.trim().length > 0) : undefined;
         const parts: string[] = [b.primarySource.moduleTitle];
         if (vocabItems.length > 0) parts.push(`${vocabItems.length} từ (${mappedV} map JLPT)`);
         if (grammarItems.length > 0) parts.push(`${grammarItems.length} ngữ pháp (${mappedG} map JLPT)`);
@@ -2081,7 +2345,6 @@ async function main() {
           grammarItems,
           hanzi,
           ...(slideDialogues && slideDialogues.length > 0 ? { slideDialogues } : {}),
-          ...(slideNotes && slideNotes.length > 0 ? { slideNotes } : {}),
         });
       }
     }
@@ -2097,6 +2360,156 @@ async function main() {
     });
   }
 
+  // Append restored Coursera raw drops onto their exact existing target lessons (zero lesson ID shifts)
+  const lessonById = new Map<string, CurriculumLesson>(
+    stages.flatMap((s) => s.lessons).map((l) => [l.id, l]),
+  );
+  for (const r of COURSERA_RESTORED_OCCURRENCES) {
+    const lesson = lessonById.get(r.targetLessonId);
+    assert.ok(lesson, `Restored occurrence targetLessonId not found: ${r.targetLessonId}`);
+    const hskId = `zh:${r.w}`;
+    if (lesson.vocabItems.some((v) => v.hskId === hskId)) continue;
+    const ms = mappingsByHsk.get(hskId) ?? [];
+    const status: MappingStatus = ms.length > 0 ? 'mapped' : 'unmapped';
+    if (status === 'mapped') totalMappedVocab++;
+    else totalUnmappedVocab++;
+    totalVocabItems++;
+    const ov = LESSON_SENSE_OVERRIDES[`${lesson.id}|${hskId}`];
+    lesson.vocabItems.push({
+      hskId,
+      mappingIds: ms.map((m) => m.id),
+      mappingStatus: status,
+      ...(ov?.p ? { lessonP: sanitizePinyin(ov.p) } : {}),
+      ...(ov?.m ? { lessonM: ov.m } : {}),
+      ...(ov?.mEn ? { lessonMEn: ov.mEn } : {}),
+    });
+    const mappedV = lesson.vocabItems.filter((v) => v.mappingStatus === 'mapped').length;
+    const mappedG = lesson.grammarItems.filter((g) => g.mappingStatus === 'mapped').length;
+    const parts: string[] = [lesson.source.moduleTitle];
+    if (lesson.vocabItems.length > 0) parts.push(`${lesson.vocabItems.length} từ (${mappedV} map JLPT)`);
+    if (lesson.grammarItems.length > 0) parts.push(`${lesson.grammarItems.length} ngữ pháp (${mappedG} map JLPT)`);
+    if (lesson.slideDialogues && lesson.slideDialogues.length > 0) parts.push(`${lesson.slideDialogues.length} hội thoại`);
+    lesson.subtitle = parts.join(' · ');
+  }
+
+  // Compute monotonic DP alignment interleaving Minna N5 (L1..25) -> HSK 1..3 and N4 (L26..50) -> HSK 3..4
+  const hskById = new Map<string, HskWord>(hskList.map((h) => [h.id, h]));
+  const jlptById = new Map<string, JlptWord>(jlptList.map((j) => [j.id, j]));
+  const vocabMapById = new Map<string, VocabMapping>(mappings.map((m) => [m.id, m]));
+  const gmMapById = new Map<string, GrammarMapping>(grammarMappings.map((gm) => [gm.id, gm]));
+  const jgById = new Map<string, GrammarEntry>(grammarList.map((g) => [g.id, g]));
+
+  const coreHsk14Lessons = stages
+    .filter((s) => s.id <= 4)
+    .flatMap((s) => s.lessons.filter((l) => l.source.moduleIndex !== 14));
+  const overlap: Array<Array<{ v: number; g: number; score: number; samplePairs: string[] }>> =
+    Array.from({ length: 50 }, () =>
+      Array.from({ length: coreHsk14Lessons.length }, () => ({ v: 0, g: 0, score: 0, samplePairs: [] })),
+    );
+
+  coreHsk14Lessons.forEach((l, hi) => {
+    const seenV = new Set<string>();
+    const seenG = new Set<string>();
+    for (const vi of l.vocabItems) {
+      const h = hskById.get(vi.hskId);
+      for (const mid of vi.mappingIds) {
+        const m = vocabMapById.get(mid);
+        const j = m ? jlptById.get(m.jlptId) : undefined;
+        if (!h || !j) continue;
+        for (const src of j.sources) {
+          if (!src.minnaLesson || src.minnaLesson < 1 || src.minnaLesson > 50) continue;
+          const key = `${src.minnaLesson}|${vi.hskId}`;
+          if (seenV.has(key)) continue;
+          seenV.add(key);
+          const cell = overlap[src.minnaLesson - 1][hi];
+          cell.v++;
+          if (cell.samplePairs.length < 3) cell.samplePairs.push(`${h.w}↔${j.w}`);
+        }
+      }
+    }
+    for (const gi of l.grammarItems) {
+      for (const gmid of gi.grammarMappingIds) {
+        const gm = gmMapById.get(gmid);
+        const jg = gm ? jgById.get(gm.jlptGrammarId) : undefined;
+        if (!jg) continue;
+        for (const src of jg.sources) {
+          if (!src.minnaLesson || src.minnaLesson < 1 || src.minnaLesson > 50) continue;
+          const key = `${src.minnaLesson}|${gi.hskGrammarId}`;
+          if (seenG.has(key)) continue;
+          seenG.add(key);
+          overlap[src.minnaLesson - 1][hi].g++;
+        }
+      }
+    }
+    for (let ml = 0; ml < 50; ml++) {
+      overlap[ml][hi].score = overlap[ml][hi].v * 1.5 + overlap[ml][hi].g * 4;
+    }
+  });
+
+  const alignMonotonic = (minnaStart: number, minnaEnd: number, hskStart: number, hskEnd: number): number[] => {
+    const M = minnaEnd - minnaStart + 1;
+    const H = hskEnd - hskStart + 1;
+    assert.ok(H >= M, `Need HSK window (${H}) >= Minna range (${M})`);
+    const NEG = -1e9;
+    const dp = Array.from({ length: M }, () => Array<number>(H).fill(NEG));
+    const prev = Array.from({ length: M }, () => Array<number>(H).fill(-1));
+    const idealStep = (H - 1) / Math.max(1, M - 1);
+
+    for (let h = 0; h < H; h++) {
+      dp[0][h] = overlap[minnaStart - 1][hskStart + h].score - h * 0.08;
+    }
+    for (let m = 1; m < M; m++) {
+      const idealH = m * idealStep;
+      for (let h = m; h < H; h++) {
+        let best = NEG;
+        let bestP = -1;
+        for (let p = m - 1; p < h; p++) {
+          const gap = h - p;
+          const gapBonus = gap >= 2 && gap <= 5 ? 0.5 : gap === 1 ? 0 : -0.05 * (gap - 5);
+          const cand = dp[m - 1][p] + gapBonus;
+          if (cand > best) {
+            best = cand;
+            bestP = p;
+          }
+        }
+        dp[m][h] = best + overlap[minnaStart - 1 + m][hskStart + h].score - Math.abs(h - idealH) * 0.06;
+        prev[m][h] = bestP;
+      }
+    }
+    let bestEnd = M - 1;
+    for (let h = M; h < H; h++) {
+      if (dp[M - 1][h] > dp[M - 1][bestEnd]) bestEnd = h;
+    }
+    const out = Array<number>(M).fill(0);
+    let cur = bestEnd;
+    for (let m = M - 1; m >= 0; m--) {
+      out[m] = hskStart + cur;
+      cur = prev[m][cur];
+    }
+    return out;
+  };
+
+  const n5EndWindow = Math.min(74, coreHsk14Lessons.length - 26);
+  const n5AnchorsIdx = alignMonotonic(1, 25, 0, n5EndWindow);
+  const n4AnchorsIdx = alignMonotonic(26, 50, n5AnchorsIdx[24] + 1, coreHsk14Lessons.length - 1);
+  const allAnchorIdxs = [...n5AnchorsIdx, ...n4AnchorsIdx];
+  const jlptAnchors: JlptPathAnchor[] = allAnchorIdxs.map((hi, i) => {
+    const minnaLesson = i + 1;
+    const cell = overlap[i][hi];
+    return {
+      minnaLesson,
+      jlptLevel: minnaLesson <= 25 ? 'N5' : 'N4',
+      afterHskLessonId: coreHsk14Lessons[hi].id,
+      sharedVocab: cell.v,
+      sharedGrammar: cell.g,
+      samplePairs: cell.samplePairs,
+    };
+  });
+  assert.equal(jlptAnchors.length, 50, 'Expected 50 monotonic JLPT anchors');
+  for (let i = 1; i < allAnchorIdxs.length; i++) {
+    assert.ok(allAnchorIdxs[i] > allAnchorIdxs[i - 1], `Non-monotonic anchor at Minna L${i + 1}`);
+  }
+
   const curriculumDataset: CurriculumDataset = {
     version: 2,
     generatedAt,
@@ -2108,6 +2521,7 @@ async function main() {
     totalMappedGrammar,
     totalUnmappedGrammar,
     stages,
+    jlptAnchors,
   };
 
   // 7. Integrity assertions before writing
@@ -2127,20 +2541,123 @@ async function main() {
     `Expected ${slideKnowledgeByKey.size} slide-enriched lessons, got ${attachedSlideLessons.length}`,
   );
 
-  // Ground-truth spot assertions on vocab mapping
-  const findM = (zh: string, ja: string) => mappingMap.get(`m:zh:${zh}|ja:${ja}`);
+  // Ground-truth & mandatory regression assertions on vocab, grammar, and mappings
+  const findM = (zh: string, ja: string) => mappings.find((m) => m.id === `m:zh:${zh}|ja:${ja}`);
   assert.equal(findM('学校', '学校')?.kind, 'cognate');
   assert.equal(findM('公园', '公園')?.kind, 'cognate');
   assert.equal(findM('图书馆', '図書館')?.kind ?? 'cognate', 'cognate');
+  assert.equal(findM('家具', '家具')?.kind, 'cognate');
+  assert.equal(findM('猫', '猫')?.kind, 'cognate');
+  assert.equal(findM('台风', '台風')?.kind, 'cognate');
   assert.equal(findM('阶段', '階段')?.kind, 'false_friend');
   assert.equal(findM('约束', '約束')?.kind, 'false_friend');
   assert.equal(findM('试验', '試験')?.kind, 'false_friend');
   assert.equal(findM('亲切', '親切')?.kind, 'false_friend');
+  assert.equal(findM('趣味', '趣味')?.kind, 'false_friend');
   assert.equal(findM('本', '本')?.kind, 'false_friend');
   assert.ok(findM('阶段', '階段')?.note, 'false_friend must have note');
   assert.equal(findM('不客气', '何も'), undefined);
   assert.equal(findM('吹牛', '上手'), undefined);
   assert.equal(findM('用户', '召し上がる'), undefined);
+
+  // Mandatory Regression Case #1: 点 (diǎn), HSK 1
+  const dian = hskByWord.get('点');
+  assert.ok(dian && dian.m.includes('giờ') && !dian.m.startsWith('ít'), `Regression #1 failed: 点.m = ${dian?.m}`);
+  assert.equal(findM('点', '点')?.kind, 'false_friend');
+  assert.ok(findM('点', '点')?.note?.includes('一点儿'), 'Regression #1 failed: 点↔点 note must distinguish 一点儿');
+  assert.equal(findM('点', '少し'), undefined, 'Regression #1 failed: 点↔少し must be removed');
+
+  // Mandatory Regression Case #2: 年↔年 cognate vs 丈夫↔丈夫 false_friend control
+  assert.equal(findM('年', '年')?.kind, 'cognate', 'Regression #2 failed: 年↔年 must be cognate');
+  assert.equal(findM('丈夫', '丈夫')?.kind, 'false_friend', 'Regression #2 control failed: 丈夫↔丈夫 must stay false_friend');
+
+  // Mandatory Regression Case #3: 了↔もう non-1:1 distinction note & calibrated score
+  const leMou = findM('了', 'もう');
+  assert.ok(leMou && leMou.score <= 0.85, `Regression #3 failed: 了↔もう score should be calibrated, got ${leMou?.score}`);
+  assert.ok(
+    leMou?.note?.includes('下雨了') && leMou.note.includes('雨が降ってきた') && leMou.note.includes('もう雨が降っている'),
+    'Regression #3 failed: 了↔もう must explain 下雨了 / 雨が降ってきた vs もう雨が降っている',
+  );
+
+  // Key dictionary & JLPT multi-occurrence regression guards
+  assert.equal(hskByWord.get('吃药')?.m, 'uống thuốc');
+  assert.ok(!hskByWord.get('无动于衷')?.m.includes('rốn'));
+  assert.ok(jlptByWord.get('降ります')?.r.includes('ふります') && jlptByWord.get('降ります')?.r.includes('おります'));
+  assert.equal(grammarList.find((g) => g.id === 'jg:n5-1-6')?.syn, 'N2 của N1');
+
+  // Reopened audit regressions: restored Coursera words, 0 stray middle-dot pinyin, exact occurrence count
+  assert.ok(hskByWord.has('包括') && hskByWord.has('词汇') && hskByWord.has('视频'), 'Restored HSK5/6 m14 words missing');
+  assert.equal(
+    hskList.filter((h) => /·/.test(h.p)).length,
+    0,
+    'Found stray middle-dot · in HSK pinyin',
+  );
+  assert.equal(curriculumDataset.totalVocabItems, 6845, `Expected 6845 HSK occurrences, got ${curriculumDataset.totalVocabItems}`);
+
+  // Rebuild public/data/hanzii-premium/grammar.json reproducibly from verbatim raw capture (UI kept unmounted)
+  interface RawHanziiGrammarVip {
+    _id: string;
+    id: number;
+    level: string;
+    queryLevel: string;
+    title: string;
+    keywords?: string;
+    use_for?: string;
+    contents: string[];
+  }
+  interface BuiltHanziiGrammar {
+    id: string;
+    l: string;
+    t: string;
+    kw?: string;
+    use?: string;
+    c: string[];
+  }
+  const RAW_TO_QUERY_LEVEL: Record<string, string> = {
+    B1: 'HSK 3', B2: 'HSK 4', C1: 'HSK 5', C2: 'HSK 6', '高等': 'HSK 7-9', 'Dịch': 'Dịch', 'Li hợp': 'Li hợp',
+  };
+  const rawVipGrammar = JSON.parse(await readFile(join(RAW_DIR, 'hanzii-grammar-vip.json'), 'utf8')) as RawHanziiGrammarVip[];
+  const dedupVip = new Map<string, RawHanziiGrammarVip>();
+  for (const entry of rawVipGrammar) {
+    const prev = dedupVip.get(entry._id);
+    const entryMatches = RAW_TO_QUERY_LEVEL[entry.level] === entry.queryLevel;
+    const prevMatches = prev ? RAW_TO_QUERY_LEVEL[prev.level] === prev.queryLevel : false;
+    if (!prev || (!prevMatches && entryMatches)) {
+      dedupVip.set(entry._id, entry);
+    }
+  }
+  const builtVipById = new Map<string, BuiltHanziiGrammar>();
+  const hanziiPremiumGrammar: BuiltHanziiGrammar[] = [];
+  for (const entry of dedupVip.values()) {
+    const built: BuiltHanziiGrammar = {
+      id: entry._id,
+      l: entry.queryLevel,
+      t: entry.title,
+      ...(entry.keywords?.trim() ? { kw: entry.keywords } : {}),
+      ...(entry.use_for?.trim() ? { use: entry.use_for } : {}),
+      c: [...(entry.contents ?? [])],
+    };
+    builtVipById.set(built.id, built);
+    hanziiPremiumGrammar.push(built);
+  }
+  for (const mp of HANZII_META_PATCHES) {
+    const target = builtVipById.get(mp.id);
+    assert.ok(target, `Hanzii meta patch target missing: ${mp.id}`);
+    const cur = target[mp.field] ?? '';
+    assert.ok(cur.includes(mp.before), `Hanzii meta patch mismatch ${mp.id}.${mp.field}: ${mp.before}`);
+    target[mp.field] = cur.replace(mp.before, mp.fix);
+  }
+  for (const lp of HANZII_LINE_PATCHES) {
+    const target = builtVipById.get(lp.id);
+    assert.ok(target && typeof target.c[lp.lineIndex] === 'string', `Hanzii line patch target missing: ${lp.id}[${lp.lineIndex}]`);
+    assert.ok(target.c[lp.lineIndex].includes(lp.before), `Hanzii line patch mismatch ${lp.id}[${lp.lineIndex}]: ${lp.before}`);
+    target.c[lp.lineIndex] = target.c[lp.lineIndex].replace(lp.before, lp.fix);
+  }
+  assert.equal(hanziiPremiumGrammar.length, 1530, `Expected 1530 Hanzii VIP grammar entries, got ${hanziiPremiumGrammar.length}`);
+  const qianzi = builtVipById.get('3e44c17ca0544def9378e4e78bca3824');
+  assert.ok(qianzi && qianzi.l === 'Li hợp' && !qianzi.c[0].startsWith('c1.'), 'Hanzii 签字 regression failed');
+  const hanziiGrammarJson = JSON.stringify(hanziiPremiumGrammar);
+  await mkdir(join(OUT_DIR, 'hanzii-premium'), { recursive: true });
 
   const hankanJson = JSON.stringify(hankanDataset);
   const curriculumJson = JSON.stringify(curriculumDataset);
@@ -2179,6 +2696,7 @@ async function main() {
     writeFile(join(OUT_DIR, 'hsk-grammar.json'), hskGrammarJson),
     writeFile(join(OUT_DIR, 'n5-course.json'), n5CourseJson),
     writeFile(join(OUT_DIR, 'n4-course.json'), n4CourseJson),
+    writeFile(join(OUT_DIR, 'hanzii-premium/grammar.json'), hanziiGrammarJson),
   ]);
 
   console.log('=== HANKAN REBUILD DATASET BUILT ===');

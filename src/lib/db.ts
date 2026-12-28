@@ -93,6 +93,18 @@ export async function putLessonProgress(record: LessonProgressRecord): Promise<v
   await db.put('lessonProgress', record);
 }
 
+export async function putLessonProgressBatch(records: LessonProgressRecord[]): Promise<void> {
+  if (records.length === 0) return;
+  const db = await getDb();
+  const tx = db.transaction('lessonProgress', 'readwrite');
+  await Promise.all([...records.map((r) => tx.store.put(r)), tx.done]);
+}
+
+export async function clearLessonProgress(): Promise<void> {
+  const db = await getDb();
+  await db.clear('lessonProgress');
+}
+
 export async function putSrsCard(record: SrsRecord): Promise<void> {
   const db = await getDb();
   await db.put('srsCards', record);
@@ -108,26 +120,6 @@ export async function putSrsCardsBatch(records: SrsRecord[]): Promise<void> {
 export async function deleteSrsCard(mappingId: string): Promise<void> {
   const db = await getDb();
   await db.delete('srsCards', mappingId);
-}
-
-export async function putCustomMapping(mapping: VocabMapping): Promise<void> {
-  const db = await getDb();
-  const tx = db.transaction(['customMappings', 'hiddenMappings'], 'readwrite');
-  await Promise.all([
-    tx.objectStore('customMappings').put(mapping),
-    tx.objectStore('hiddenMappings').delete(mapping.id),
-    tx.done,
-  ]);
-}
-
-export async function deleteOrHideMapping(id: string, isAuto: boolean): Promise<void> {
-  const db = await getDb();
-  const tx = db.transaction(['customMappings', 'hiddenMappings'], 'readwrite');
-  await tx.objectStore('customMappings').delete(id);
-  if (isAuto) {
-    await tx.objectStore('hiddenMappings').put({ id });
-  }
-  await tx.done;
 }
 
 export async function exportBackup(): Promise<BackupPayload> {

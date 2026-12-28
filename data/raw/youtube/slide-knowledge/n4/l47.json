@@ -182,9 +182,9 @@
       "w": "大統領",
       "r": "だいとうりょう",
       "m": "tổng thống",
-      "ex": "クリントさまは だいとうりょうに えらばれた。",
+      "ex": "クリントンさんは だいとうりょうに えらばれた。",
       "exVi": "Ngài Clinton đã được bầu làm tổng thống.",
-      "note": "Slide viết thiếu ン trong クリント (chuẩn là クリントン)."
+      "note": "Đã bổ sung ン trong クリントン (slide gốc viết thiếu thành クリントさま)."
     },
     {
       "n": 22,
@@ -297,7 +297,8 @@
       "n": 3,
       "t": "声・音・匂い・味が します",
       "syn": "Có (tiếng nói, âm thanh, mùi, vị...) mà người nói cảm nhận bằng giác quan",
-      "note": "Có trong slide #11–#12 (không có chapter riêng trong transcript)."
+      "note": "Có trong slide #11–#12 (không có chapter riêng trong transcript).",
+      "ex": "変な 音が します。 / いい 匂いが します。"
     }
   ]
 }

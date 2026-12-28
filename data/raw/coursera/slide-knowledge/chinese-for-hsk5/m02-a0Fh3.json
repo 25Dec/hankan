@@ -9,17 +9,72 @@
   "durationSec": 626,
   "extractedFromSlides": true,
   "vocabFromSlides": [
-    { "w": "朝", "p": "cháo", "mEn": "prep. towards; facing", "mVi": "hướng về, về phía; đối với" },
-    { "w": "打招呼", "p": "dǎ zhāohu", "mEn": "v. to greet; to say hello", "mVi": "chào hỏi" },
-    { "w": "趁", "p": "chèn", "mEn": "prep. while; taking advantage of (time/opportunity)", "mVi": "nhân lúc, tranh thủ lúc" },
-    { "w": "于", "p": "yú", "mEn": "prep. at; in; on; to (formal)", "mVi": "vào lúc, tại, đối với (giới từ văn viết)" },
-    { "w": "成立", "p": "chénglì", "mEn": "v. to establish; to found", "mVi": "thành lập" },
-    { "w": "讲座", "p": "jiǎngzuò", "mEn": "n. lecture; seminar", "mVi": "buổi diễn thuyết, tọa đàm" },
-    { "w": "位于", "p": "wèiyú", "mEn": "v. to be located in/at", "mVi": "nằm ở, tọa lạc tại" },
-    { "w": "接近", "p": "jiējìn", "mEn": "v./adj. to be close to; near", "mVi": "gần đạt tới, tiếp cận" },
-    { "w": "理论", "p": "lǐlùn", "mEn": "n. theory", "mVi": "lý luận, lý thuyết" },
-    { "w": "实践", "p": "shíjiàn", "mEn": "n./v. practice; to put into practice", "mVi": "thực tiễn, thực hành" },
-    { "w": "至于", "p": "zhìyú", "mEn": "prep. as for; as to", "mVi": "còn về, về phần" }
+    {
+      "w": "朝",
+      "p": "cháo",
+      "mEn": "prep. towards; facing",
+      "mVi": "hướng về, về phía; đối với"
+    },
+    {
+      "w": "打招呼",
+      "p": "dǎ zhāohu",
+      "mEn": "v. to greet; to say hello",
+      "mVi": "chào hỏi"
+    },
+    {
+      "w": "趁",
+      "p": "chèn",
+      "mEn": "prep. while; taking advantage of (time/opportunity)",
+      "mVi": "nhân lúc, tranh thủ lúc"
+    },
+    {
+      "w": "于",
+      "p": "yú",
+      "mEn": "prep. at; in; on; to (formal)",
+      "mVi": "vào lúc, tại, đối với (giới từ văn viết)"
+    },
+    {
+      "w": "成立",
+      "p": "chénglì",
+      "mEn": "v. to establish; to found",
+      "mVi": "thành lập"
+    },
+    {
+      "w": "讲座",
+      "p": "jiǎngzuò",
+      "mEn": "n. lecture; seminar",
+      "mVi": "buổi diễn thuyết, tọa đàm"
+    },
+    {
+      "w": "位于",
+      "p": "wèiyú",
+      "mEn": "v. to be located in/at",
+      "mVi": "nằm ở, tọa lạc tại"
+    },
+    {
+      "w": "接近",
+      "p": "jiējìn",
+      "mEn": "v./adj. to be close to; near",
+      "mVi": "gần đạt tới, tiếp cận"
+    },
+    {
+      "w": "理论",
+      "p": "lǐlùn",
+      "mEn": "n. theory",
+      "mVi": "lý luận, lý thuyết"
+    },
+    {
+      "w": "实践",
+      "p": "shíjiàn",
+      "mEn": "n./v. practice; to put into practice",
+      "mVi": "thực tiễn, thực hành"
+    },
+    {
+      "w": "至于",
+      "p": "zhìyú",
+      "mEn": "prep. as for; as to",
+      "mVi": "còn về, về phần"
+    }
   ],
   "grammarFromSlides": [
     {
@@ -93,10 +148,10 @@
           "vi": "Buổi tọa đàm sẽ bắt đầu đúng 7 giờ tối nay."
         },
         {
-          "zh": "北京位于中国的东部。",
-          "p": "Běijīng wèiyú Zhōngguó de dōngbù.",
-          "en": "Beijing is located in the eastern part of China.",
-          "vi": "Bắc Kinh nằm ở phía đông Trung Quốc."
+          "zh": "北京位于中国的北部。",
+          "p": "Běijīng wèiyú Zhōngguó de běibù.",
+          "en": "Beijing is located in northern China.",
+          "vi": "Bắc Kinh nằm ở phía bắc Trung Quốc."
         },
         {
           "zh": "他出生于上海。",

@@ -9,18 +9,78 @@
   "durationSec": 632,
   "extractedFromSlides": true,
   "vocabFromSlides": [
-    { "w": "干燥", "p": "gānzào", "mEn": "adj. dry (weather/air)", "mVi": "khô hanh" },
-    { "w": "场", "p": "chǎng", "mEn": "m.w. (for rain, snow, match)", "mVi": "trận, cơn (mưa/tuyết/trận đấu)" },
-    { "w": "春雨", "p": "chūnyǔ", "mEn": "n. spring rain", "mVi": "mưa xuân" },
-    { "w": "如", "p": "rú", "mEn": "v. to be like; as if (formal)", "mVi": "như, giống như (văn viết)" },
-    { "w": "全身", "p": "quánshēn", "mEn": "n. whole body; from head to foot", "mVi": "toàn thân" },
-    { "w": "湿透", "p": "shītòu", "mEn": "wet through; drenched", "mVi": "ướt sũng, ướt nhẹp" },
-    { "w": "赶紧", "p": "gǎnjǐn", "mEn": "adv. quickly; hurriedly", "mVi": "mau chóng, vội vàng" },
-    { "w": "干脆", "p": "gāncuì", "mEn": "adv. simply; just; might as well", "mVi": "dứt khoát, thôi thì cứ" },
-    { "w": "着凉", "p": "zháoliáng", "mEn": "v. to catch a cold / chill", "mVi": "bị nhiễm lạnh, cảm lạnh" },
-    { "w": "本来", "p": "běnlái", "mEn": "adv. originally; at first", "mVi": "vốn dĩ, ban đầu" },
-    { "w": "阵", "p": "zhèn", "mEn": "m.w. a burst/spell of (wind, rain, snow)", "mVi": "cơn, trận ngắn (一阵风/雨/雪)" },
-    { "w": "潮湿", "p": "cháoshī", "mEn": "adj. humid; damp (weather/climate)", "mVi": "ẩm ướt (thời tiết, khí hậu)" }
+    {
+      "w": "干燥",
+      "p": "gānzào",
+      "mEn": "adj. dry (weather/air)",
+      "mVi": "khô hanh"
+    },
+    {
+      "w": "场",
+      "p": "chǎng",
+      "mEn": "m.w. (for rain, snow, match)",
+      "mVi": "trận, cơn (mưa/tuyết/trận đấu)"
+    },
+    {
+      "w": "春雨",
+      "p": "chūnyǔ",
+      "mEn": "n. spring rain",
+      "mVi": "mưa xuân"
+    },
+    {
+      "w": "如",
+      "p": "rú",
+      "mEn": "v. to be like; as if (formal)",
+      "mVi": "như, giống như (văn viết)"
+    },
+    {
+      "w": "全身",
+      "p": "quánshēn",
+      "mEn": "n. whole body; from head to foot",
+      "mVi": "toàn thân"
+    },
+    {
+      "w": "湿透",
+      "p": "shītòu",
+      "mEn": "wet through; drenched",
+      "mVi": "ướt sũng, ướt nhẹp"
+    },
+    {
+      "w": "赶紧",
+      "p": "gǎnjǐn",
+      "mEn": "adv. quickly; hurriedly",
+      "mVi": "mau chóng, vội vàng"
+    },
+    {
+      "w": "干脆",
+      "p": "gāncuì",
+      "mEn": "adv. simply; just; might as well",
+      "mVi": "dứt khoát, thôi thì cứ"
+    },
+    {
+      "w": "着凉",
+      "p": "zháoliáng",
+      "mEn": "v. to catch a cold / chill",
+      "mVi": "bị nhiễm lạnh, cảm lạnh"
+    },
+    {
+      "w": "本来",
+      "p": "běnlái",
+      "mEn": "adv. originally; at first",
+      "mVi": "vốn dĩ, ban đầu"
+    },
+    {
+      "w": "阵",
+      "p": "zhèn",
+      "mEn": "m.w. a burst/spell of (wind, rain, snow)",
+      "mVi": "cơn, trận ngắn (一阵风/雨/雪)"
+    },
+    {
+      "w": "潮湿",
+      "p": "cháoshī",
+      "mEn": "adj. humid; damp (weather/climate)",
+      "mVi": "ẩm ướt (thời tiết, khí hậu)"
+    }
   ],
   "grammarFromSlides": [
     {
@@ -31,7 +91,7 @@
       "examples": [
         {
           "zh": "一阵雨，一阵雪，一阵风；一场雨，一场大风（不说“一场风”）。",
-          "p": "Yí zhèn yǔ, yí zhèn xuě, yí zhèn fēng; yì chǎng yǔ, yì chǎng dàfēng.",
+          "p": "Yí zhèn yǔ, yí zhèn xuě, yí zhèn fēng; yì cháng yǔ, yì cháng dàfēng.",
           "en": "A shower of rain/snow/gust of wind; a spell of rain, a strong gale (not 一场风).",
           "vi": "Một cơn mưa/tuyết/gió; một trận mưa, một trận gió lớn (không nói 一场风)."
         },

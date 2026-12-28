@@ -369,7 +369,7 @@
       "n": 1,
       "t": "N が あります／います。",
       "syn": "Có N (tồn tại): あります dùng cho đồ vật, います dùng cho người và động vật",
-      "ex": "おんなの ひとが います。",
+      "ex": "つくえが あります。 / おんなの ひとが います。",
       "note": "Ở bài 9 あります mang nghĩa sở hữu; bài 10 tìm hiểu nghĩa tồn tại của あります cùng います."
     },
     {
@@ -402,14 +402,15 @@
       "n": 6,
       "t": "N1 (vật/người/đđ) の N2 (vị trí, phương hướng)",
       "syn": "Cụm danh từ chỉ vị trí, dùng như một N đđ trong câu N đđ に N が あります／います。",
-      "ex": "N đđ に N が あります／います。",
+      "ex": "つくえの 上に 本が あります。 / いすの 下に ねこが います。",
       "note": "Kết hợp với 上, 下, 中, 隣, 間... để làm câu văn rõ nghĩa và chi tiết hơn."
     },
     {
       "n": 7,
       "t": "N1 や N2（など）",
       "syn": "Nào là N1 nào là N2 (liệt kê tiêu biểu)",
-      "note": "Khác với と (liệt kê tất cả danh từ), や chỉ liệt kê 1 vài danh từ tiêu biểu và ngụ ý vẫn còn các N khác nữa. Chapter 13 còn nhắc mẫu câu xác nhận Nですか。"
+      "note": "Khác với と (liệt kê tất cả danh từ), や chỉ liệt kê 1 vài danh từ tiêu biểu và ngụ ý vẫn còn các N khác nữa. Chapter 13 còn nhắc mẫu câu xác nhận Nですか。",
+      "ex": "かばんの中に 本や ノートなどが あります。"
     }
   ]
 }

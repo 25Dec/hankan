@@ -9,21 +9,96 @@
   "durationSec": 593,
   "extractedFromSlides": true,
   "vocabFromSlides": [
-    { "w": "来自", "p": "láizì", "mEn": "v. come from", "mVi": "đến từ" },
-    { "w": "建议", "p": "jiànyì", "mEn": "v./n. suggest; suggestion", "mVi": "kiến nghị, lời khuyên" },
-    { "w": "使用", "p": "shǐyòng", "mEn": "v. use", "mVi": "sử dụng" },
-    { "w": "耐心", "p": "nàixīn", "mEn": "adj. patient", "mVi": "kiên nhẫn" },
-    { "w": "仔细", "p": "zǐxì", "mEn": "adj. careful", "mVi": "cẩn thận, tỉ mỉ" },
-    { "w": "阅读", "p": "yuèdú", "mEn": "v. to read", "mVi": "đọc" },
-    { "w": "同时", "p": "tóngshí", "mEn": "conj. meanwhile; at the same time", "mVi": "đồng thời" },
-    { "w": "最好", "p": "zuìhǎo", "mEn": "adv. had better", "mVi": "tốt nhất là nên" },
-    { "w": "作用", "p": "zuòyòng", "mEn": "n. effect; function", "mVi": "tác dụng" },
-    { "w": "至少", "p": "zhìshǎo", "mEn": "adv. at least", "mVi": "ít nhất" },
-    { "w": "标准", "p": "biāozhǔn", "mEn": "n. standard", "mVi": "tiêu chuẩn" },
-    { "w": "百分之", "p": "bǎifēnzhī", "mEn": "phrase percent (%)", "mVi": "phần trăm (%)" },
-    { "w": "即使", "p": "jíshǐ", "mEn": "conj. even though; even if", "mVi": "cho dù, ngay cả khi" },
-    { "w": "咳嗽", "p": "késou", "mEn": "v. have a cough", "mVi": "ho" },
-    { "w": "打针", "p": "dǎzhēn", "mEn": "v. have an injection", "mVi": "tiêm thuốc" }
+    {
+      "w": "来自",
+      "p": "láizì",
+      "mEn": "v. come from",
+      "mVi": "đến từ"
+    },
+    {
+      "w": "建议",
+      "p": "jiànyì",
+      "mEn": "v./n. suggest; suggestion",
+      "mVi": "kiến nghị, lời khuyên"
+    },
+    {
+      "w": "使用",
+      "p": "shǐyòng",
+      "mEn": "v. use",
+      "mVi": "sử dụng"
+    },
+    {
+      "w": "耐心",
+      "p": "nàixīn",
+      "mEn": "adj. patient",
+      "mVi": "kiên nhẫn"
+    },
+    {
+      "w": "仔细",
+      "p": "zǐxì",
+      "mEn": "adj. careful",
+      "mVi": "cẩn thận, tỉ mỉ"
+    },
+    {
+      "w": "阅读",
+      "p": "yuèdú",
+      "mEn": "v. to read",
+      "mVi": "đọc"
+    },
+    {
+      "w": "同时",
+      "p": "tóngshí",
+      "mEn": "conj. meanwhile; at the same time",
+      "mVi": "đồng thời"
+    },
+    {
+      "w": "最好",
+      "p": "zuìhǎo",
+      "mEn": "adv. had better",
+      "mVi": "tốt nhất là nên"
+    },
+    {
+      "w": "作用",
+      "p": "zuòyòng",
+      "mEn": "n. effect; function",
+      "mVi": "tác dụng"
+    },
+    {
+      "w": "至少",
+      "p": "zhìshǎo",
+      "mEn": "adv. at least",
+      "mVi": "ít nhất"
+    },
+    {
+      "w": "标准",
+      "p": "biāozhǔn",
+      "mEn": "n. standard",
+      "mVi": "tiêu chuẩn"
+    },
+    {
+      "w": "百分之",
+      "p": "bǎifēnzhī",
+      "mEn": "phrase percent (%)",
+      "mVi": "phần trăm (%)"
+    },
+    {
+      "w": "即使",
+      "p": "jíshǐ",
+      "mEn": "conj. even though; even if",
+      "mVi": "cho dù, ngay cả khi"
+    },
+    {
+      "w": "咳嗽",
+      "p": "késou",
+      "mEn": "v. have a cough",
+      "mVi": "ho"
+    },
+    {
+      "w": "打针",
+      "p": "dǎzhēn",
+      "mEn": "v. have an injection",
+      "mVi": "tiêm thuốc"
+    }
   ],
   "grammarFromSlides": [
     {
@@ -42,7 +117,7 @@
           "zh": "经理现在很忙，你最好半个小时后再给他打电话。",
           "p": "Jīnglǐ xiànzài hěn máng, nǐ zuìhǎo bàn ge xiǎoshí hòu zài gěi tā dǎ diànhuà.",
           "en": "The manager is busy now, you'd better call him half an hour later.",
-          "vi": "Giám đốc hiện đang rất bận, tốt nhất nửa tiếng sau bạn hãy gọi lại cho ông ấy."
+          "vi": "Giám đốc hiện đang rất bận, tốt nhất nửa tiếng sau bạn hãy gọi cho ông ấy."
         }
       ]
     },

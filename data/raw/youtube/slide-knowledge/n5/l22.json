@@ -130,9 +130,9 @@
       "w": "お弁当",
       "r": "おべんとう",
       "m": "cơm hộp",
-      "ex": "これは じぶんで つくった おべんとです。",
+      "ex": "これは じぶんで つくった おべんとうです。",
       "exVi": "Đây là hộp cơm tớ tự (làm) đấy.",
-      "note": "Slide ghi おべんと trong dòng kana ví dụ (chuẩn là おべんとう); tiêu đề ghi (お弁当) 「お」べんとう."
+      "note": "Đã bổ sung trường âm おべんとう (slide gốc Minato ghi おべんと)."
     },
     {
       "n": 15,
@@ -260,7 +260,7 @@
       "n": 4,
       "t": "MĐBN với danh từ 時間・約束・用事",
       "syn": "VTTT + 時間／約束／用事 が あります／ありません。",
-      "ex": "新聞を読む時間がありません。 (Tôi không có thời gian đọc báo.) / 今晩、社長と食事する約束があります。 / 借りた本を返さなければなりません。",
+      "ex": "新聞を読む時間がありません。 (Tôi không có thời gian đọc báo.) / 今晩、社長と食事する約束があります。 / 今日、友達に会う用事があります。",
       "note": "Thường kết hợp với 時間 (thời gian), 約束 (lời hẹn), 用事 (việc bận)."
     },
     {

@@ -135,9 +135,9 @@
       "w": "教えます",
       "r": "おしえます",
       "m": "nói, cho biết",
-      "ex": "でんわばんごを おしえてください。",
+      "ex": "でんわばんごうを おしえてください。",
       "exVi": "Hãy cho tôi biết số điện thoại của bạn đi.",
-      "note": "Slide viết nhầm でんわばんご (đúng là でんわばんごう)."
+      "note": "Đã bổ sung trường âm う (slide gốc Minato viết thiếu thành でんわばんご)."
     },
     {
       "n": 16,
@@ -190,8 +190,8 @@
       "w": "電気",
       "r": "でんき",
       "m": "điện, đèn điện",
-      "ex": "でんきが つけていますよ。けしましょうか？",
-      "note": "Slide ghi でんきが つけていますよ (đúng ngữ pháp: でんきが ついていますよ)."
+      "ex": "でんきが ついていますよ。けしましょうか？",
+      "note": "Đã chuẩn hóa tự động từ ついています (slide gốc Minato viết nhầm でんきが つけていますよ)."
     },
     {
       "n": 23,
@@ -271,8 +271,8 @@
       "w": "～方",
       "r": "～かた",
       "m": "cách～",
-      "ex": "この りょうりの たべかたが しりません。",
-      "note": "Slide ghi trợ từ が しりません (tự nhiên hơn là を しりません)."
+      "ex": "この りょうりの たべかたを しりません。",
+      "note": "Đã chuẩn hóa trợ từ を (slide gốc Minato ghi が しりません)."
     },
     {
       "n": 34,
@@ -349,9 +349,9 @@
       "w": "信号を右へ曲がってください",
       "r": "しんごうを みぎへ まがってください",
       "m": "anh/chị hãy rẽ phải chỗ đèn tín hiệu",
-      "ex": "しんごを みぎへ まがってください。",
+      "ex": "しんごうを みぎへ まがってください。",
       "exVi": "Anh/ chị hãy rẽ phải chỗ đèn tín hiệu.",
-      "note": "Slide không có tiêu đề riêng và viết thiếu trường âm しんご (đúng là しんごう)."
+      "note": "Đã bổ sung trường âm う (slide gốc Minato viết thiếu thành しんご)."
     },
     {
       "n": 44,
@@ -364,10 +364,10 @@
       "n": 45,
       "w": "お釣り",
       "r": "おつり",
-      "m": "tiền lẻ",
+      "m": "tiền thừa, tiền thối lại",
       "ex": "おつりは ひゃくごじゅうえんで ございます。",
       "exVi": "Tiền thừa là 150 yên ạ.",
-      "note": "Slide ghi nghĩa 'Tiền lẻ' (thường dịch là tiền thừa)."
+      "note": "Đã chuẩn hóa nghĩa tiền thừa (slide gốc Minato ghi \"Tiền lẻ\", dễ nhầm với 小銭)."
     }
   ],
   "grammar": [
@@ -389,14 +389,14 @@
       "n": 3,
       "t": "(S は) Vて います。",
       "syn": "S đang làm V (diễn đạt một hành động đang diễn ra)",
-      "ex": "バスを 待っています。 / お茶を 飲んでいます。 / あなたは 英語を 勉強していますか。 / 仕事を はたらいています。",
+      "ex": "バスを 待っています。 / お茶を 飲んでいます。 / あなたは 英語を 勉強していますか。 / 仕事を しています。 / 会社で はたらいています。",
       "note": "Thêm か ở cuối câu để hỏi xác nhận chủ thể có đang làm hành động V hay không."
     },
     {
       "n": 4,
       "t": "何を していますか。／ [Từ để hỏi] Vていますか。",
       "syn": "Hỏi người khác đang làm gì (khác với 何を しますか ở bài 6)",
-      "ex": "先生は 何を していますか。 / 母は 何を していますか。 / ミラーさんは 何を していますか。 / ワンさんは 何の 本を 読んでいます。 / ミラーさんは だれと 話しています。"
+      "ex": "先生は 何を していますか。 / 母は 何を していますか。 / ミラーさんは 何を していますか。 / ワンさんは 何の 本を 読んでいますか。 / ミラーさんは だれと 話していますか。"
     },
     {
       "n": 5,

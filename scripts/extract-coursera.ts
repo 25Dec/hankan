@@ -1056,14 +1056,17 @@ async function extractAllCourses(rawCourses: RawCourseraCourse[]): Promise<Cours
           if (item.typeName === 'supplement' && /新增词汇/.test(item.itemTitle) && item.html) {
             const src = makeSource(course, mod, item, 'reading');
             const plain = item.html
+              .replace(/<h2[^>]*>[\s\S]*?<\/h2>/gi, ' ')
               .replace(/<[^>]+>/g, ' ')
               .replace(/阵振动/g, '阵 振动')
               .replace(/系领带/g, '系 领带')
               .replace(/\s+/g, ' ')
               .trim();
+            // Do not apply META_STOP to the official HSK5 新增词汇 appendix list (it dropped 包括, 词汇, 以及)
             for (const tok of plain.split(/\s+/)) {
-              if (/^[\u4e00-\u9fff]{1,6}$/.test(tok) && !META_STOP.has(tok)) {
-                pushVocab('chinese-for-hsk5', seenVocab, tok, src);
+              const w = tok.replace(/[（(][^）)]*[）)]/g, '').trim();
+              if (/^[\u4e00-\u9fff]{1,6}$/.test(w)) {
+                pushVocab('chinese-for-hsk5', seenVocab, w, src);
               }
             }
           }
@@ -1117,10 +1120,16 @@ async function extractAllCourses(rawCourses: RawCourseraCourse[]): Promise<Cours
         for (const item of mod.items) {
           if (item.typeName === 'supplement' && /新增词汇/.test(item.itemTitle) && item.html) {
             const src = makeSource(course, mod, item, 'reading');
-            const plain = item.html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+            const plain = item.html
+              .replace(/<h2[^>]*>[\s\S]*?<\/h2>/gi, ' ')
+              .replace(/<[^>]+>/g, ' ')
+              .replace(/\s+/g, ' ')
+              .trim();
+            // Do not apply META_STOP to the official HSK6 新增词汇 appendix list (it dropped 视频, 喂（动词）)
             for (const tok of plain.split(/\s+/)) {
-              if (/^[\u4e00-\u9fff]{1,6}$/.test(tok) && !META_STOP.has(tok)) {
-                pushVocab('chinese-for-hsk-6', seenVocab, tok, src);
+              const w = tok.replace(/[（(][^）)]*[）)]/g, '').trim();
+              if (/^[\u4e00-\u9fff]{1,6}$/.test(w)) {
+                pushVocab('chinese-for-hsk-6', seenVocab, w, src);
               }
             }
           }

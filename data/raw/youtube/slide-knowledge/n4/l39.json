@@ -380,7 +380,7 @@
   "grammar": [
     {
       "n": 1,
-      "t": "Vて・Vなくて・Aいくて・Aなで (Vì... nên...)",
+      "t": "Vて・Vなくて・Aい(bỏ い)くて・Aなで (Vì... nên...)",
       "syn": "Biểu thị nguyên nhân — vế sau thường là cảm giác tâm trạng, động từ thể khả năng/trạng thái, hoặc tình huống trong quá khứ",
       "ex": "誕生日で たくさん プレゼントを もらって、うれしかったです。 / 母の 元気な こえを 聞いて、安心しました。 / 試験に 合格して、うれしかったです。 / 家族に 会えなくて、さびしいです。 / スピーチが 上手に できなくて、恥ずかしかったです。 / 事故が あって、バスが 遅れてしまいました。 / 車と ぶつかって、大怪我した。",
       "note": "Chú ý: Không dùng với ý muốn, mệnh lệnh, lời mời, nhờ vả ở vế sau (khi đó dùng から). Trình tự thời gian chặt chẽ: vế trước xảy ra trước."
@@ -396,13 +396,14 @@
       "n": 3,
       "t": "V/Aい(TTT)・Aな/N(TTT bỏ だ + な) ので (Bởi vì...)",
       "syn": "Nêu nguyên nhân khách quan, nhẹ nhàng khiến người nghe không cảm thấy bị ép buộc (thường dùng xin phép)",
-      "note": "Không dùng mệnh lệnh, cấm đoán ở mệnh đề sau. Muốn lịch sự hơn có thể dùng ので với thể lịch sự."
+      "note": "Không dùng mệnh lệnh, cấm đoán ở mệnh đề sau. Muốn lịch sự hơn có thể dùng ので với thể lịch sự.",
+      "ex": "用事が あるので、お先に 失礼します。 / 頭が 痛いので、今日は 帰っても いいですか。"
     },
     {
       "n": 4,
       "t": "N の / Vる + 途中で (Trong lúc, khi đang...)",
       "syn": "Diễn tả sự gián đoạn 1 sự việc chưa kết thúc thì bị ngăn lại hoặc xảy ra 1 việc khác",
-      "ex": "学校に 来る 途中で 財布を わすれたのに きついた。"
+      "ex": "学校に 来る 途中で 財布を わすれたのに 気づいた。"
     }
   ]
 }

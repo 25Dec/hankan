@@ -46,7 +46,7 @@ export interface LookupViewProps {
   mappings: VocabMapping[];
   srsIds: Set<string>;
   customCount: number;
-  externalQuery?: string;
+  externalJump?: { word: string; seq: number } | null;
   onToggleSrs: (mapping: Pick<VocabMapping, 'id' | 'hskId' | 'jlptId'>) => void;
   onBulkAddSrs: (mappings: Array<Pick<VocabMapping, 'id' | 'hskId' | 'jlptId'>>) => void;
 }
@@ -58,25 +58,25 @@ export function LookupView({
   mappings,
   srsIds,
   customCount,
-  externalQuery,
+  externalJump,
   onToggleSrs,
   onBulkAddSrs,
 }: LookupViewProps) {
-  const [query, setQuery] = useState(externalQuery ?? '');
+  const [query, setQuery] = useState(externalJump?.word ?? '');
   const [hskFilter, setHskFilter] = useState<HskLevel | 'all'>('all');
   const [jlptFilter, setJlptFilter] = useState<JlptLevel | 'all'>('all');
   const [kindFilter, setKindFilter] = useState<KindFilter>('all');
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
   useEffect(() => {
-    if (externalQuery !== undefined) {
-      setQuery(externalQuery);
+    if (externalJump) {
+      setQuery(externalJump.word);
       setHskFilter('all');
       setJlptFilter('all');
       setKindFilter('all');
       setVisibleCount(PAGE_SIZE);
     }
-  }, [externalQuery]);
+  }, [externalJump]);
 
   const tokens = useMemo(() => normalizeQueryTokens(query), [query]);
 
@@ -147,9 +147,11 @@ export function LookupView({
 
   return (
     <section className="flex flex-col gap-4">
-      {/* Header & unified dictionary search sheet */}
-      <header className="flex flex-col gap-1">
-        <h1 className="text-xl font-bold tracking-tight sm:text-2xl">Tra cứu từ điển song ngữ</h1>
+      <header className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+        <h1 className="text-2xl font-extrabold tracking-tight text-foreground">Tra cứu</h1>
+        <span className="text-xs text-muted-foreground tabular-nums">
+          {totalShown.toLocaleString('vi-VN')} mục
+        </span>
       </header>
 
       <div className="flex flex-col gap-2.5">
@@ -181,7 +183,7 @@ export function LookupView({
             }}
             className={SELECT_CLS}
           >
-            <option value="all">Tất cả HSK (1–6)</option>
+            <option value="all">HSK: Tất cả</option>
             {HSK_LEVELS.map((l) => (
               <option key={l} value={l}>
                 {l}
@@ -198,7 +200,7 @@ export function LookupView({
             }}
             className={SELECT_CLS}
           >
-            <option value="all">Tất cả JLPT (N5–N4)</option>
+            <option value="all">JLPT: Tất cả</option>
             {JLPT_LEVELS.map((l) => (
               <option key={l} value={l}>
                 JLPT {l}
@@ -215,7 +217,7 @@ export function LookupView({
             }}
             className={SELECT_CLS}
           >
-            <option value="all">Tất cả loại cặp</option>
+            <option value="all">Loại: Tất cả</option>
             <option value="cognate">Đồng gốc (Cognate)</option>
             <option value="false_friend">Bẫy chữ (False Friend)</option>
             <option value="semantic">Cùng nghĩa (Semantic)</option>
@@ -242,29 +244,17 @@ export function LookupView({
             </Button>
           )}
 
-          <div className="ml-auto flex flex-wrap items-center gap-2">
-            <span className="text-xs font-medium text-muted-foreground tabular-nums">
-              {totalShown.toLocaleString('vi-VN')} mục
-            </span>
-            {kindFilter !== 'unmapped_hsk' && kindFilter !== 'unmapped_jlpt' && unaddedMappings.length > 0 && (
-              <>
-                <Button type="button" size="sm" onClick={() => onBulkAddSrs(unaddedMappings.slice(0, 20))}>
-                  <Plus className="size-3.5" />
-                  Thêm {Math.min(20, unaddedMappings.length)} SRS
-                </Button>
-                {unaddedMappings.length > 20 && (
-                  <Button
-                    type="button"
-                    size="sm"
-                    variant="outline"
-                    onClick={() => onBulkAddSrs(unaddedMappings.slice(0, 100))}
-                  >
-                    +{Math.min(100, unaddedMappings.length)}
-                  </Button>
-                )}
-              </>
-            )}
-          </div>
+          {kindFilter !== 'unmapped_hsk' && kindFilter !== 'unmapped_jlpt' && unaddedMappings.length > 0 && (
+            <Button
+              type="button"
+              size="sm"
+              className="ml-auto"
+              onClick={() => onBulkAddSrs(unaddedMappings.slice(0, 20))}
+            >
+              <Plus className="size-3.5" />
+              Thêm {Math.min(20, unaddedMappings.length)} SRS
+            </Button>
+          )}
         </div>
       </div>
 
@@ -338,7 +328,7 @@ export function LookupView({
                               {j.w}
                             </span>
                             <span className="truncate text-xs font-medium text-foreground/80" title={j.r}>
-                              {j.r.split(' ').slice(0, 3).join(' · ')}
+                              {j.r}
                             </span>
                           </div>
                           <div className="mt-1 flex flex-wrap items-center gap-1.5">
@@ -508,7 +498,7 @@ export function LookupView({
               <div className="min-w-0">
                 <div className="flex flex-wrap items-baseline gap-2">
                   <span className="text-[22px] font-bold leading-none text-ja">{j.w}</span>
-                  <span className="text-xs text-foreground/80">{j.r.split(' ')[0]}</span>
+                  <span className="text-xs text-foreground/80">{j.r}</span>
                 </div>
                 <div className="mt-1 flex flex-wrap items-center gap-1.5">
                   <Badge variant="ja" className="text-[10px]">

@@ -1,12 +1,7 @@
 'use client';
 
 import { useId, useMemo, useRef, useState } from 'react';
-import {
-  ArrowRight,
-  CheckCircle2,
-  ChevronRight,
-  Play,
-} from 'lucide-react';
+import { AlertTriangle, ArrowRight, CheckCircle2, RotateCcw } from 'lucide-react';
 import type {
   CurriculumDataset,
   CurriculumLesson,
@@ -16,20 +11,23 @@ import type {
 } from '@/types/vocab';
 import type { LessonProgressRecord, SrsRecord } from '@/lib/db';
 import type { SearchIndex } from '@/lib/search';
+import { countLessonsCompletedToday } from '@/lib/curriculum';
 import {
-  computeLessonStats,
-  computeStageStats,
-  countLessonsCompletedToday,
-  groupStageByModules,
-  normalizeModuleTitle,
-  pickNextLesson,
-  stripLessonPrefix,
-} from '@/lib/curriculum';
+  buildFullLinearPath,
+  pickNextPathNode,
+  type PathNode,
+} from '@/lib/linear-path';
 import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from '@/components/ui/dialog';
 import { LessonView } from '@/components/LessonView';
-
-type StageLessonFilter = 'all' | 'mapped' | 'unmapped';
+import { LinearPathUnit } from '@/components/LinearPathUnit';
+import { PathJlptLessonView } from '@/components/PathJlptLessonView';
 
 export interface CurriculumViewProps {
   curriculum: CurriculumDataset;
@@ -37,7 +35,6 @@ export interface CurriculumViewProps {
   mappingMap: Map<string, VocabMapping>;
   grammarMappingMap: Map<string, GrammarMapping>;
   srsCards: SrsRecord[];
-  dueCount: number;
   lessonProgress: LessonProgressRecord[];
   activeLessonId: string | null;
   onActiveLessonChange: (id: string | null) => void;
@@ -47,6 +44,8 @@ export interface CurriculumViewProps {
     srsEntries: Array<Pick<VocabMapping, 'id' | 'hskId' | 'jlptId'>>,
     quizResult?: { score: number; total: number },
   ) => Promise<{ addedSrs: number }>;
+  onCompletePathStep: (lessonId: string) => Promise<void>;
+  onResetProgress: () => Promise<void>;
   onGoSrs: () => void;
 }
 
@@ -56,12 +55,13 @@ export function CurriculumView({
   mappingMap,
   grammarMappingMap,
   srsCards,
-  dueCount,
   lessonProgress,
   activeLessonId,
   onActiveLessonChange,
   onToggleSrs,
   onCompleteLesson,
+  onCompletePathStep,
+  onResetProgress,
   onGoSrs,
 }: CurriculumViewProps) {
   const baseId = useId();
@@ -71,67 +71,50 @@ export function CurriculumView({
     () => new Map(lessonProgress.map((p) => [p.lessonId, p])),
     [lessonProgress],
   );
+  const allMappingsList = useMemo(() => [...mappingMap.values()], [mappingMap]);
 
-  const nextLesson = useMemo(
-    () => pickNextLesson(curriculum, progressMap),
-    [curriculum, progressMap],
+  const pathData = useMemo(() => buildFullLinearPath(curriculum), [curriculum]);
+  const nextNode = useMemo(
+    () => pickNextPathNode(pathData.allCoreNodes, progressMap),
+    [pathData.allCoreNodes, progressMap],
   );
   const completedToday = useMemo(
     () => countLessonsCompletedToday(lessonProgress),
     [lessonProgress],
   );
+  const completedCoreCount = useMemo(
+    () => pathData.allCoreNodes.filter((n) => progressMap.has(n.id)).length,
+    [pathData.allCoreNodes, progressMap],
+  );
 
   const [selectedStageId, setSelectedStageId] = useState<CurriculumStageId>(
-    () => nextLesson?.stage ?? 1,
+    () => nextNode?.stageId ?? 1,
   );
-  const [lessonFilter, setLessonFilter] = useState<StageLessonFilter>('all');
+  const [resetOpen, setResetOpen] = useState(false);
+  const [resetting, setResetting] = useState(false);
 
-  const stageStatsList = useMemo(
-    () => curriculum.stages.map((st) => ({ stage: st, stats: computeStageStats(st, srsMap, progressMap) })),
-    [curriculum.stages, srsMap, progressMap],
-  );
-
-  const selectedStage =
-    curriculum.stages.find((s) => s.id === selectedStageId) ?? curriculum.stages[0];
-
-  const allMappingsList = useMemo(() => [...mappingMap.values()], [mappingMap]);
-
-  const moduleGroups = useMemo(() => {
-    const raw = groupStageByModules(selectedStage);
-    if (lessonFilter === 'all') return raw;
-    return raw
-      .map((mod) => ({
-        ...mod,
-        lessons: mod.lessons.filter((l) => {
-          const hasMapped =
-            l.vocabItems.some((v) => v.mappingStatus === 'mapped') ||
-            l.grammarItems.some((g) => g.mappingStatus === 'mapped');
-          return lessonFilter === 'mapped' ? hasMapped : !hasMapped;
-        }),
-      }))
-      .filter((mod) => mod.lessons.length > 0);
-  }, [selectedStage, lessonFilter]);
-
-  const activeLessonCtx = useMemo(() => {
-    if (!activeLessonId) return null;
-    for (const st of curriculum.stages) {
-      const idx = st.lessons.findIndex((l) => l.id === activeLessonId);
-      if (idx !== -1) {
-        const lesson = st.lessons[idx];
-        const nextInStage = st.lessons[idx + 1] ?? null;
-        const stageMappings = st.lessons
-          .flatMap((l) => l.vocabItems.flatMap((v) => v.mappingIds))
-          .map((id) => mappingMap.get(id))
-          .filter((m): m is VocabMapping => Boolean(m));
-        const fallbackMappings = stageMappings.length >= 12 ? stageMappings : allMappingsList;
-        return { stage: st, lesson, idx, nextInStage, fallbackMappings };
-      }
+  async function handleConfirmReset() {
+    if (resetting) return;
+    setResetting(true);
+    try {
+      await onResetProgress();
+      setSelectedStageId(1);
+      setResetOpen(false);
+    } finally {
+      setResetting(false);
     }
-    return null;
-  }, [activeLessonId, curriculum.stages, mappingMap, allMappingsList]);
+  }
+
+  const selectedBundle =
+    pathData.bundles.find((b) => b.stage.id === selectedStageId) ?? pathData.bundles[0];
+
+  function openNode(node: PathNode) {
+    setSelectedStageId(node.stageId);
+    onActiveLessonChange(node.id);
+  }
 
   function handleTabKeyDown(e: React.KeyboardEvent, idx: number) {
-    const count = curriculum.stages.length;
+    const count = pathData.bundles.length;
     let nextIdx: number | null = null;
     if (e.key === 'ArrowRight') nextIdx = (idx + 1) % count;
     else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + count) % count;
@@ -139,260 +122,287 @@ export function CurriculumView({
     else if (e.key === 'End') nextIdx = count - 1;
     if (nextIdx === null) return;
     e.preventDefault();
-    const nextStage = curriculum.stages[nextIdx];
+    const nextStage = pathData.bundles[nextIdx].stage;
     setSelectedStageId(nextStage.id);
-    setLessonFilter('all');
     tabRefs.current[nextIdx]?.focus();
   }
 
-  if (activeLessonCtx) {
-    return (
-      <LessonView
-        lesson={activeLessonCtx.lesson}
-        stage={activeLessonCtx.stage}
-        nextLesson={activeLessonCtx.nextInStage}
-        index={index}
-        mappingMap={mappingMap}
-        grammarMappingMap={grammarMappingMap}
-        fallbackMappings={activeLessonCtx.fallbackMappings}
-        srsMap={srsMap}
-        progress={progressMap.get(activeLessonCtx.lesson.id)}
-        onBack={() => onActiveLessonChange(null)}
-        onToggleSrs={onToggleSrs}
-        onCompleteLesson={onCompleteLesson}
-        onOpenLesson={(l) => {
-          setSelectedStageId(l.stage);
-          onActiveLessonChange(l.id);
-        }}
-        onGoSrs={onGoSrs}
-      />
-    );
+  // Active lesson routing: JLPT step OR core HSK node OR HSK 5-6 m14 appendix
+  if (activeLessonId) {
+    const coreHit = pathData.nodeById.get(activeLessonId);
+    if (coreHit) {
+      const { node, index: nodeIdx } = coreHit;
+      const nextLinearNode = pathData.allCoreNodes[nodeIdx + 1] ?? null;
+
+      if (node.kind !== 'hsk' && node.jlptStep) {
+        return (
+          <PathJlptLessonView
+            node={node}
+            nextNode={nextLinearNode}
+            index={index}
+            mappings={allMappingsList}
+            grammarMappingMap={grammarMappingMap}
+            srsMap={srsMap}
+            progress={progressMap.get(node.id)}
+            onBack={() => onActiveLessonChange(null)}
+            onToggleSrs={onToggleSrs}
+            onCompleteStep={onCompletePathStep}
+            onOpenNode={openNode}
+          />
+        );
+      }
+
+      if (node.kind === 'hsk' && node.hskLesson) {
+        const stage = curriculum.stages.find((s) => s.id === node.stageId) ?? curriculum.stages[0];
+        const stageMappings = stage.lessons
+          .flatMap((l) => l.vocabItems.flatMap((v) => v.mappingIds))
+          .map((id) => mappingMap.get(id))
+          .filter((m): m is VocabMapping => Boolean(m));
+        const fallbackMappings = stageMappings.length >= 12 ? stageMappings : allMappingsList;
+        return (
+          <LessonView
+            lesson={node.hskLesson}
+            stage={stage}
+            nextLesson={null}
+            nextPathStep={
+              nextLinearNode
+                ? {
+                    label: `${nextLinearNode.badge} · ${nextLinearNode.shortTitle}`,
+                    onOpen: () => openNode(nextLinearNode),
+                  }
+                : undefined
+            }
+            index={index}
+            mappingMap={mappingMap}
+            grammarMappingMap={grammarMappingMap}
+            fallbackMappings={fallbackMappings}
+            srsMap={srsMap}
+            progress={progressMap.get(node.hskLesson.id)}
+            onBack={() => onActiveLessonChange(null)}
+            onToggleSrs={onToggleSrs}
+            onCompleteLesson={onCompleteLesson}
+            onOpenLesson={(l) => {
+              setSelectedStageId(l.stage);
+              onActiveLessonChange(l.id);
+            }}
+            onGoSrs={onGoSrs}
+          />
+        );
+      }
+    }
+
+    const appendixHit = pathData.appendixLessonById.get(activeLessonId);
+    if (appendixHit) {
+      return (
+        <LessonView
+          lesson={appendixHit.lesson}
+          stage={appendixHit.stage}
+          nextLesson={appendixHit.next}
+          index={index}
+          mappingMap={mappingMap}
+          grammarMappingMap={grammarMappingMap}
+          fallbackMappings={allMappingsList}
+          srsMap={srsMap}
+          progress={progressMap.get(appendixHit.lesson.id)}
+          onBack={() => onActiveLessonChange(null)}
+          onToggleSrs={onToggleSrs}
+          onCompleteLesson={onCompleteLesson}
+          onOpenLesson={(l) => {
+            setSelectedStageId(l.stage);
+            onActiveLessonChange(l.id);
+          }}
+          onGoSrs={onGoSrs}
+        />
+      );
+    }
   }
 
-  const nextLessonStats = nextLesson
-    ? computeLessonStats(nextLesson, srsMap, progressMap)
-    : null;
-  const nextModuleTitle = nextLesson
-    ? normalizeModuleTitle(nextLesson.source.moduleTitle, nextLesson.source.moduleIndex)
-    : '';
-  const defaultOpenModuleKey = nextLesson
-    ? `${nextLesson.source.courseSlug}::${nextLesson.source.moduleIndex}`
-    : moduleGroups[0]?.key;
+  const defaultOpenUnitKey =
+    nextNode && nextNode.stageId === selectedStageId
+      ? nextNode.unitKey
+      : selectedBundle.units[0]?.key;
+
+  const doneInSelectedStage = selectedBundle.units
+    .flatMap((u) => u.nodes)
+    .filter((n) => progressMap.has(n.id)).length;
+  const appendixDoneCount = selectedBundle.appendixLessons.filter((l) =>
+    progressMap.has(l.id),
+  ).length;
+  const appendixWordCount = selectedBundle.appendixLessons.reduce(
+    (a, l) => a + l.vocabItems.length,
+    0,
+  );
 
   return (
-    <div className="mx-auto max-w-4xl space-y-8">
-      {/* Minimal Header */}
-      <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h1 className="text-2xl font-extrabold tracking-tight">Lộ trình</h1>
-        <p className="text-xs text-muted-foreground tabular-nums">
-          Hôm nay {completedToday}/1 bài · Tiến độ {lessonProgress.length}/{curriculum.totalLessons}
-        </p>
-      </div>
-
-      {/* Single Focal Next-Lesson Card */}
-      {nextLesson && nextLessonStats && (
-        <Card className="flex flex-col gap-5 p-6 sm:flex-row sm:items-center sm:justify-between">
-          <div className="min-w-0 space-y-1.5">
-            <div className="text-xs font-medium text-muted-foreground">
-              Tiếp theo · <span className="font-semibold text-zh">{nextLesson.hskLevel}</span> · {nextModuleTitle}
-            </div>
-            <h2 className="truncate text-xl font-bold tracking-tight text-foreground">
-              {stripLessonPrefix(nextLesson.title)}
-            </h2>
-            <p className="text-xs text-muted-foreground tabular-nums">
-              {nextLessonStats.totalVocab} từ
-              {nextLesson.grammarItems.length > 0 && ` · ${nextLesson.grammarItems.length} ngữ pháp`}
-              {nextLessonStats.mappedVocab > 0 && (
-                <>
-                  {' '}· <span className="font-medium text-ja">{nextLessonStats.mappedVocab} liên kết JLPT</span>
-                </>
-              )}
-            </p>
-          </div>
-
-          <div className="flex shrink-0 flex-wrap items-center gap-2">
-            {dueCount > 0 && (
-              <Button type="button" variant="outline" onClick={onGoSrs}>
-                Ôn {dueCount} SRS
-              </Button>
-            )}
-            <Button
-              type="button"
-              size="lg"
-              onClick={() => {
-                setSelectedStageId(nextLesson.stage);
-                onActiveLessonChange(nextLesson.id);
-              }}
-            >
-              <Play className="size-4 fill-current" />
-              Bắt đầu học
-              <ArrowRight className="size-4" />
-            </Button>
-          </div>
-        </Card>
-      )}
-
-      {/* Separated Tablist Border + Quiet Filter Row (fixes F5 detached underline at 768px) */}
-      <section className="space-y-4">
-        <div className="space-y-3">
-          <div className="border-b border-border">
-            <div
-              className="hsk-tablist gap-1"
-              role="tablist"
-              aria-label="Chọn cấp độ HSK"
-            >
-              {stageStatsList.map(({ stage, stats }, idx) => {
-                const active = stage.id === selectedStageId;
-                return (
-                  <button
-                    key={stage.id}
-                    ref={(el) => {
-                      tabRefs.current[idx] = el;
-                    }}
-                    type="button"
-                    id={`${baseId}-tab-${stage.id}`}
-                    role="tab"
-                    aria-selected={active}
-                    aria-controls={`${baseId}-panel`}
-                    tabIndex={active ? 0 : -1}
-                    onClick={() => {
-                      setSelectedStageId(stage.id);
-                      setLessonFilter('all');
-                    }}
-                    onKeyDown={(e) => handleTabKeyDown(e, idx)}
-                    className={`hsk-tab inline-flex items-baseline gap-1.5 px-3 py-2.5 text-sm font-bold whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset ${
-                      active ? 'text-zh' : 'text-muted-foreground hover:text-foreground'
-                    }`}
-                  >
-                    <span>{stage.title}</span>
-                    <span className="text-xs font-normal tabular-nums text-muted-foreground">
-                      {stats.completedLessons}/{stats.totalLessons}
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-
-          <div
-            className="flex flex-wrap items-center justify-between gap-2 text-xs"
-            role="group"
-            aria-label="Lọc bài học"
-          >
-            <div className="flex items-center gap-3">
-              {([
-                ['all', 'Tất cả'],
-                ['mapped', 'Có JLPT'],
-                ['unmapped', 'Chỉ HSK'],
-              ] as Array<[StageLessonFilter, string]>).map(([val, label]) => {
-                const active = lessonFilter === val;
-                return (
-                  <button
-                    key={val}
-                    type="button"
-                    data-touch-target=""
-                    aria-pressed={active}
-                    onClick={() => setLessonFilter(val)}
-                    className={`px-1 transition-colors ${
-                      active
-                        ? 'font-bold text-foreground underline underline-offset-4'
-                        : 'text-muted-foreground hover:text-foreground'
-                    }`}
-                  >
-                    {label}
-                  </button>
-                );
-              })}
-            </div>
-            <span className="text-muted-foreground tabular-nums">
-              {moduleGroups.reduce((a, m) => a + m.lessons.length, 0)} bài
-            </span>
-          </div>
+    <div className="mx-auto max-w-4xl space-y-6">
+      {/* Distilled 1-Row Header: Title + Quiet Progress + Actions */}
+      <header className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+          <h1 className="text-2xl font-extrabold tracking-tight text-foreground">Lộ trình</h1>
+          <span className="text-xs text-muted-foreground tabular-nums">
+            Hôm nay {completedToday}/1 · {completedCoreCount}/{pathData.allCoreNodes.length} bước
+          </span>
         </div>
 
-        {/* Module-Grouped Lesson Accordions */}
-        <div id={`${baseId}-panel`} role="tabpanel" aria-labelledby={`${baseId}-tab-${selectedStage.id}`}>
-          {moduleGroups.length === 0 ? (
-            <div className="rounded-xl border border-dashed border-border bg-card p-10 text-center text-xs text-muted-foreground">
-              Không có bài học nào khớp bộ lọc này trong {selectedStage.title}.
-            </div>
-          ) : (
-            <div className="space-y-2.5">
-              {moduleGroups.map((mod, mIdx) => {
-                const shouldOpen =
-                  lessonFilter !== 'all' ||
-                  mod.key === defaultOpenModuleKey ||
-                  (nextLesson?.stage !== selectedStageId && mIdx === 0);
-                const modDone = mod.lessons.filter((l) => progressMap.has(l.id)).length;
+        <div className="flex items-center gap-2">
+          {lessonProgress.length > 0 && (
+            <Button
+              type="button"
+              size="sm"
+              variant="ghost"
+              className="text-muted-foreground hover:text-foreground"
+              onClick={() => setResetOpen(true)}
+            >
+              <RotateCcw className="size-3.5" />
+              Đặt lại
+            </Button>
+          )}
+          {nextNode && (
+            <Button
+              type="button"
+              size="sm"
+              aria-label={`Học tiếp: ${nextNode.badge} ${nextNode.title}`}
+              title={`${nextNode.badge} · ${nextNode.title}`}
+              onClick={() => openNode(nextNode)}
+            >
+              Học tiếp
+              <ArrowRight className="size-4" />
+            </Button>
+          )}
+        </div>
+      </header>
 
-                return (
-                  <details
-                    key={`${selectedStage.id}-${lessonFilter}-${mod.key}`}
-                    open={shouldOpen}
-                    className={`hsk-module overflow-hidden rounded-xl border border-border bg-card ${
-                      mIdx >= 8 ? 'deferred-card' : ''
-                    }`}
-                  >
-                    <summary className="flex cursor-pointer items-center gap-3 px-4 py-3.5 select-none hover:bg-muted/35">
-                      <span className="min-w-7 shrink-0 whitespace-nowrap font-mono text-xs font-bold tabular-nums text-zh">
-                        {mod.moduleIndex === 14 ? 'PL' : mod.partLabel ? `${mod.partLabel} · M${mod.moduleIndex}` : `M${mod.moduleIndex}`}
+      {/* Quiet Stage Tablist (clean HSK 1–6 labels + single active-stage counter on the right) */}
+      <section className="space-y-5">
+        <div className="flex items-center justify-between gap-3 border-b border-border">
+          <div className="hsk-tablist min-w-0 flex-1 gap-1" role="tablist" aria-label="Chọn chặng HSK 1–6">
+            {pathData.bundles.map((bundle, idx) => {
+              const active = bundle.stage.id === selectedStageId;
+              return (
+                <button
+                  key={bundle.stage.id}
+                  ref={(el) => {
+                    tabRefs.current[idx] = el;
+                  }}
+                  type="button"
+                  id={`${baseId}-tab-${bundle.stage.id}`}
+                  role="tab"
+                  aria-selected={active}
+                  aria-controls={`${baseId}-panel`}
+                  tabIndex={active ? 0 : -1}
+                  onClick={() => setSelectedStageId(bundle.stage.id)}
+                  onKeyDown={(e) => handleTabKeyDown(e, idx)}
+                  className={`hsk-tab inline-flex items-center px-3 py-2.5 text-sm font-bold whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset ${
+                    active ? 'text-zh' : 'text-muted-foreground hover:text-foreground'
+                  }`}
+                >
+                  {bundle.stage.title}
+                </button>
+              );
+            })}
+          </div>
+
+          <span className="shrink-0 pb-1 text-xs text-muted-foreground tabular-nums whitespace-nowrap">
+            {doneInSelectedStage}/{selectedBundle.totalCoreNodes} bước
+          </span>
+        </div>
+
+        {/* HeyChina-style Winding S-Curve Units */}
+        <div
+          id={`${baseId}-panel`}
+          role="tabpanel"
+          aria-labelledby={`${baseId}-tab-${selectedBundle.stage.id}`}
+          className="space-y-6"
+        >
+          {selectedBundle.units.map((unit) => (
+            <LinearPathUnit
+              key={`${selectedBundle.stage.id}-${unit.key}`}
+              unit={unit}
+              defaultOpen={unit.key === defaultOpenUnitKey}
+              activeNodeId={nextNode?.id ?? null}
+              progressMap={progressMap}
+              onOpenNode={openNode}
+            />
+          ))}
+
+          {/* Collapsed HSK 5-6 m14 Appendix Vocabulary Shelf (default closed) */}
+          {selectedBundle.appendixLessons.length > 0 && (
+            <details className="hsk-module overflow-hidden rounded-2xl border border-border bg-card">
+              <summary className="flex cursor-pointer items-center gap-3 px-4 py-4 select-none hover:bg-muted/35 sm:px-5">
+                <span className="font-mono text-xs font-bold tabular-nums text-zh">PL</span>
+                <div className="min-w-0 flex-1">
+                  <div className="text-sm font-bold text-foreground">
+                    Phụ lục từ vựng mở rộng ({selectedBundle.stage.title})
+                  </div>
+                  <div className="mt-0.5 text-xs text-muted-foreground tabular-nums">
+                    {appendixDoneCount}/{selectedBundle.appendixLessons.length} phần · {appendixWordCount.toLocaleString('vi-VN')} từ mới (học bổ sung ngoài trục video)
+                  </div>
+                </div>
+              </summary>
+              <div className="grid grid-cols-2 gap-2 border-t border-border-subtle p-4 sm:grid-cols-3 md:grid-cols-4 sm:p-5">
+                {selectedBundle.appendixLessons.map((lesson, idx) => {
+                  const done = progressMap.has(lesson.id);
+                  return (
+                    <button
+                      key={lesson.id}
+                      type="button"
+                      onClick={() => onActiveLessonChange(lesson.id)}
+                      className={`flex items-center justify-between gap-2 rounded-lg border px-3 py-2 text-left text-xs tabular-nums ${
+                        done
+                          ? 'border-ok-border bg-ok-soft text-ok font-semibold'
+                          : 'border-border-subtle bg-background text-foreground hover:border-zh-border hover:bg-zh-soft/50'
+                      }`}
+                    >
+                      <span className="truncate font-medium">
+                        Phần {idx + 1}/{selectedBundle.appendixLessons.length}
                       </span>
-                      <span className="min-w-0 flex-1 truncate text-sm font-bold text-foreground">
-                        {mod.title}
-                      </span>
-                      <span className="shrink-0 text-xs tabular-nums text-muted-foreground">
-                        {modDone > 0 ? `${modDone}/` : ''}
-                        {mod.lessons.length} bài
-                      </span>
-                    </summary>
-
-                    <div className="divide-y divide-border-subtle border-t border-border">
-                      {mod.lessons.map((lesson, lIdx) => {
-                        const st = computeLessonStats(lesson, srsMap, progressMap);
-                        const isNext = nextLesson?.id === lesson.id;
-
-                        return (
-                          <button
-                            key={lesson.id}
-                            type="button"
-                            onClick={() => onActiveLessonChange(lesson.id)}
-                            className={`group flex w-full items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-muted/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring ${
-                              isNext ? 'bg-zh-soft/40' : ''
-                            }`}
-                          >
-                            <span className="w-7 shrink-0 text-center text-xs font-medium tabular-nums text-muted-foreground">
-                              {lIdx + 1}
-                            </span>
-
-                            <span className="min-w-0 flex-1 truncate text-sm font-medium text-foreground group-hover:text-zh">
-                              {stripLessonPrefix(lesson.title)}
-                            </span>
-
-                            <div className="flex shrink-0 items-center gap-3 text-xs tabular-nums">
-                              {st.mappedVocab > 0 && (
-                                <span className="hidden font-medium text-ja sm:inline">
-                                  {st.mappedVocab} JLPT
-                                </span>
-                              )}
-                              {st.completed ? (
-                                <CheckCircle2 className="size-4 text-ok" aria-label="Đã hoàn thành" />
-                              ) : isNext ? (
-                                <span className="text-xs font-bold text-zh">Tiếp theo</span>
-                              ) : (
-                                <ChevronRight className="size-4 text-muted-foreground/45 transition-colors group-hover:text-foreground" />
-                              )}
-                            </div>
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </details>
-                );
-              })}
-            </div>
+                      {done ? (
+                        <CheckCircle2 className="size-3.5 shrink-0 text-ok" />
+                      ) : (
+                        <span className="shrink-0 text-[10px] text-muted-foreground">
+                          {lesson.vocabItems.length} từ
+                        </span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            </details>
           )}
         </div>
       </section>
+
+      <Dialog open={resetOpen} onOpenChange={setResetOpen}>
+        <DialogContent className="w-[min(92vw,25rem)]">
+          <DialogHeader>
+            <DialogTitle>Đặt lại tiến độ lộ trình?</DialogTitle>
+            <DialogDescription>
+              Đưa toàn bộ trạng thái hoàn thành bài học trên Lộ trình về mốc ban đầu.
+            </DialogDescription>
+          </DialogHeader>
+          <div className="flex items-start gap-2 rounded-lg border border-warn-border bg-warn-soft p-3 text-xs leading-relaxed text-warn">
+            <AlertTriangle className="mt-0.5 size-4 shrink-0" />
+            <span className="tabular-nums">
+              Sẽ xóa tiến độ của <strong>{lessonProgress.length} bước đã học</strong>. Kho thẻ SRS ({srsCards.length} thẻ) vẫn được giữ nguyên.
+            </span>
+          </div>
+          <div className="flex items-center justify-end gap-2">
+            <Button type="button" variant="outline" size="sm" onClick={() => setResetOpen(false)}>
+              Hủy
+            </Button>
+            <Button
+              type="button"
+              variant="destructive"
+              size="sm"
+              disabled={resetting}
+              onClick={() => void handleConfirmReset()}
+            >
+              <RotateCcw className="size-3.5" />
+              {resetting ? 'Đang đặt lại...' : 'Đặt lại lộ trình'}
+            </Button>
+          </div>
+        </DialogContent>
+      </Dialog>
     </div>
   );
 }

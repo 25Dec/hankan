@@ -9,19 +9,84 @@
   "durationSec": 684,
   "extractedFromSlides": true,
   "vocabFromSlides": [
-    { "w": "虚词", "p": "xūcí", "mEn": "n. function word (连词、副词、介词、助词)", "mVi": "hư từ (liên, phó, giới, trợ từ)" },
-    { "w": "后缀", "p": "hòuzhuì", "mEn": "n. suffix (度·率·化·力·家·迷·者·感·观·热·风·型·式·性·界·坛)", "mVi": "hậu tố (phụ tố đứng sau từ)" },
-    { "w": "利用率", "p": "lìyònglǜ", "mEn": "n. utilization rate (提高资源的利用率)", "mVi": "tỷ lệ tận dụng / sử dụng" },
-    { "w": "与其……不如……", "p": "yǔqí... bùrú...", "mEn": "conj. rather than A, it is better to B (fixed correlative pair)", "mVi": "thà rằng... còn hơn... / nói là A chi bằng nói B" },
-    { "w": "如释重负", "p": "rúshì zhòngfù", "mEn": "idiom. feel as if relieved of a heavy load", "mVi": "như trút được gánh nặng" },
-    { "w": "不以为然", "p": "bùyǐwéirán", "mEn": "idiom. not care; not take seriously; disapprove of", "mVi": "không lấy làm quan trọng, coi thường / không đồng tình" },
-    { "w": "漠不关心", "p": "mòbù guānxīn", "mEn": "idiom. completely indifferent; unconcerned", "mVi": "thờ ơ lãnh đạm, không hề quan tâm" },
-    { "w": "无所作为", "p": "wúsuǒ zuòwéi", "mEn": "idiom. attempt nothing and accomplish nothing", "mVi": "không làm nên trò trống gì" },
-    { "w": "不言而喻", "p": "bùyán éryù", "mEn": "idiom. self-evident; go without saying", "mVi": "không nói cũng hiểu rõ" },
-    { "w": "家喻户晓", "p": "jiāyù hùxiǎo", "mEn": "idiom. known to every household (near-synonyms: 妇孺皆知/尽人皆知/众所周知)", "mVi": "nhà nhà đều biết" },
-    { "w": "众说纷纭", "p": "zhòngshuō fēnyún", "mEn": "idiom. opinions vary widely (contrast: 众口一词/众口难调/人云亦云)", "mVi": "mỗi người một ý, bàn tán xôn xao không thống nhất" },
-    { "w": "众口一词", "p": "zhòngkǒu yīcí", "mEn": "idiom. speak with one voice; unanimous opinion", "mVi": "đồng thanh nhất trí" },
-    { "w": "人云亦云", "p": "rényún yìyún", "mEn": "idiom. echo what others say; parrot others blindly", "mVi": "nói leo theo người khác, không có chính kiến" }
+    {
+      "w": "虚词",
+      "p": "xūcí",
+      "mEn": "n. function word (连词、副词、介词、助词)",
+      "mVi": "hư từ (liên, phó, giới, trợ từ)"
+    },
+    {
+      "w": "后缀",
+      "p": "hòuzhuì",
+      "mEn": "n. suffix (度·率·化·力·家·迷·者·感·观·热·风·型·式·性·界·坛)",
+      "mVi": "hậu tố (phụ tố đứng sau từ)"
+    },
+    {
+      "w": "利用率",
+      "p": "lìyònglǜ",
+      "mEn": "n. utilization rate (提高资源的利用率)",
+      "mVi": "tỷ lệ tận dụng / sử dụng"
+    },
+    {
+      "w": "与其……不如……",
+      "p": "yǔqí... bùrú...",
+      "mEn": "conj. rather than A, it is better to B (fixed correlative pair)",
+      "mVi": "thà rằng... còn hơn... / nói là A chi bằng nói B"
+    },
+    {
+      "w": "如释重负",
+      "p": "rúshì zhòngfù",
+      "mEn": "idiom. feel as if relieved of a heavy load",
+      "mVi": "như trút được gánh nặng"
+    },
+    {
+      "w": "不以为然",
+      "p": "bùyǐwéirán",
+      "mEn": "idiom. not care; not take seriously; disapprove of",
+      "mVi": "không lấy làm quan trọng, coi thường / không đồng tình"
+    },
+    {
+      "w": "漠不关心",
+      "p": "mòbù guānxīn",
+      "mEn": "idiom. completely indifferent; unconcerned",
+      "mVi": "thờ ơ lãnh đạm, không hề quan tâm"
+    },
+    {
+      "w": "无所作为",
+      "p": "wúsuǒ zuòwéi",
+      "mEn": "idiom. attempt nothing and accomplish nothing",
+      "mVi": "không làm nên trò trống gì"
+    },
+    {
+      "w": "不言而喻",
+      "p": "bùyán éryù",
+      "mEn": "idiom. self-evident; go without saying",
+      "mVi": "không nói cũng hiểu rõ"
+    },
+    {
+      "w": "家喻户晓",
+      "p": "jiāyù hùxiǎo",
+      "mEn": "idiom. known to every household (near-synonyms: 妇孺皆知/尽人皆知/众所周知)",
+      "mVi": "nhà nhà đều biết"
+    },
+    {
+      "w": "众说纷纭",
+      "p": "zhòngshuō fēnyún",
+      "mEn": "idiom. opinions vary widely (contrast: 众口一词/众口难调/人云亦云)",
+      "mVi": "mỗi người một ý, bàn tán xôn xao không thống nhất"
+    },
+    {
+      "w": "众口一词",
+      "p": "zhòngkǒu yīcí",
+      "mEn": "idiom. speak with one voice; unanimous opinion",
+      "mVi": "đồng thanh nhất trí"
+    },
+    {
+      "w": "人云亦云",
+      "p": "rényún yìyún",
+      "mEn": "idiom. echo what others say; parrot others blindly",
+      "mVi": "nói leo theo người khác, không có chính kiến"
+    }
   ],
   "grammarFromSlides": [
     {
@@ -48,7 +113,7 @@
           "zh": "【例题1 & 2 成语辨析】① 孩子觉得受批评后如释重负，对过错也就“不以为然”了；父母“保持”沉默，孩子反而“紧张”→ D。② 女娲补天“家喻户晓”，但活动区域却“众说纷纭”，石碑“证实”了发源地 → C。",
           "p": "① dānxīn / bùyǐwéirán / bǎochí / jǐnzhāng (D); ② jiāyù hùxiǎo / zhòngshuō fēnyún / yǒuguān / zhèngshí (C).",
           "en": "Contrast 众说纷纭 (widely differing opinions) against 众口一词/人云亦云 to lock in C.",
-          "vi": "Chốt '不以为然' (coi thường lỗi lầm → D) và '众说纷纭' (mỗi người một ý → C)."
+          "vi": "Chốt '不以为然' (không cho là đúng/không coi là sai — lưu ý phân biệt với 不以为意 = không để tâm → D) và '众说纷纭' (mỗi người một ý → C)."
         }
       ]
     }

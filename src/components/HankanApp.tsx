@@ -18,11 +18,13 @@ import {
 } from 'lucide-react';
 import type { CurriculumDataset, CurriculumLesson, HankanDataset, VocabMapping } from '@/types/vocab';
 import {
+  clearLessonProgress,
   deleteSrsCard,
   exportBackup,
   importBackup,
   loadUserState,
   putLessonProgress,
+  putLessonProgressBatch,
   putSrsCard,
   putSrsCardsBatch,
   type LessonProgressRecord,
@@ -79,6 +81,8 @@ function getStoredScheme(): 'light' | 'dark' | null {
 function applySchemeMeta(scheme: 'light' | 'dark' | null) {
   const meta = document.querySelector<HTMLMetaElement>('meta[name="color-scheme"]');
   if (meta) meta.content = scheme ?? 'light dark';
+  if (scheme) document.documentElement.dataset.theme = scheme;
+  else delete document.documentElement.dataset.theme;
 }
 
 function parseUrlState(): { tab: Tab; lessonId: string | null } {
@@ -117,7 +121,7 @@ export function HankanApp() {
   const [toast, setToast] = useState<ToastState | null>(null);
   const [backupOpen, setBackupOpen] = useState(false);
   const [pendingImport, setPendingImport] = useState<PendingImport | null>(null);
-  const [lookupJumpQuery, setLookupJumpQuery] = useState<string | undefined>(undefined);
+  const [lookupJump, setLookupJump] = useState<{ word: string; seq: number } | null>(null);
 
   const [mounted, setMounted] = useState(false);
   const [storedScheme, setStoredScheme] = useState<'light' | 'dark' | null>(null);
@@ -232,11 +236,19 @@ export function HankanApp() {
     () => new Map((dataset?.grammarMappings ?? []).map((g) => [g.id, g])),
     [dataset],
   );
-  const srsIds = useMemo(() => new Set(srsCards.map((c) => c.mappingId)), [srsCards]);
+  const validSrsCards = useMemo(() => {
+    if (!index) return srsCards;
+    return srsCards.filter((c) => {
+      if (!index.hskMap.has(c.hskId)) return false;
+      if (c.jlptId !== '' && !index.jlptMap.has(c.jlptId)) return false;
+      return true;
+    });
+  }, [srsCards, index]);
+  const srsIds = useMemo(() => new Set(validSrsCards.map((c) => c.mappingId)), [validSrsCards]);
   const dueCount = useMemo(() => {
     const now = new Date();
-    return srsCards.filter((c) => isDue(c, now)).length;
-  }, [srsCards]);
+    return validSrsCards.filter((c) => isDue(c, now)).length;
+  }, [validSrsCards]);
 
   function handleToggleTheme() {
     const sysDark = getSystemDark();
@@ -313,6 +325,30 @@ export function HankanApp() {
     return { addedSrs: fresh.length };
   }
 
+  async function handleCompletePathStep(lessonId: string) {
+    const rec: LessonProgressRecord = {
+      lessonId,
+      completedAt: Date.now(),
+    };
+    await putLessonProgress(rec);
+    setLessonProgress((prev) => [...prev.filter((p) => p.lessonId !== lessonId), rec]);
+    showToast('Đã đánh dấu hoàn thành bước học');
+  }
+
+  async function handleResetProgress() {
+    if (lessonProgress.length === 0) return;
+    const snapshot = [...lessonProgress];
+    await clearLessonProgress();
+    setLessonProgress([]);
+    setCurriculumLessonId(null);
+    showToast(`Đã đặt lại tiến độ ${snapshot.length} bước học`, {
+      undo: async () => {
+        await putLessonProgressBatch(snapshot);
+        setLessonProgress(snapshot);
+      },
+    });
+  }
+
   async function handleGrade(record: SrsRecord, grade: Grade) {
     const updated = applyGrade(record, grade);
     await putSrsCard(updated);
@@ -334,6 +370,11 @@ export function HankanApp() {
 
   async function handleExportJson() {
     const payload = await exportBackup();
+    if (index) {
+      payload.srsCards = payload.srsCards.filter(
+        (c) => index.hskMap.has(c.hskId) && (c.jlptId === '' || index.jlptMap.has(c.jlptId)),
+      );
+    }
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -385,6 +426,11 @@ export function HankanApp() {
     }
   }
 
+  function selectNavTab(nextTab: Tab) {
+    if (nextTab === 'lookup') setLookupJump(null);
+    setTab(nextTab);
+  }
+
   const isDarkRendered = mounted ? (storedScheme ? storedScheme === 'dark' : systemDark) : false;
 
   const navItems: Array<{
@@ -426,7 +472,7 @@ export function HankanApp() {
                 key={item.id}
                 type="button"
                 aria-current={active ? 'page' : undefined}
-                onClick={() => setTab(item.id)}
+                onClick={() => selectNavTab(item.id)}
                 className={`flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2.5 text-left text-[13px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 ${
                   active
                     ? 'bg-rail-elevated text-white'
@@ -486,7 +532,7 @@ export function HankanApp() {
                   key={item.id}
                   type="button"
                   aria-current={active ? 'page' : undefined}
-                  onClick={() => setTab(item.id)}
+                  onClick={() => selectNavTab(item.id)}
                   className={`flex min-h-10 shrink-0 items-center gap-1 rounded-md px-2 text-xs font-semibold whitespace-nowrap transition-colors ${
                     active ? 'bg-rail-elevated text-white' : 'text-rail-muted hover:bg-rail-elevated/60 hover:text-white'
                   }`}
@@ -536,7 +582,7 @@ export function HankanApp() {
                   key={item.id}
                   type="button"
                   aria-current={active ? 'page' : undefined}
-                  onClick={() => setTab(item.id)}
+                  onClick={() => selectNavTab(item.id)}
                   className={`flex min-h-9 shrink-0 items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold whitespace-nowrap transition-colors ${
                     active ? 'bg-rail-elevated text-white' : 'text-rail-muted hover:text-white'
                   }`}
@@ -576,19 +622,20 @@ export function HankanApp() {
                 index={index}
                 mappingMap={mappingMap}
                 grammarMappingMap={grammarMappingMap}
-                srsCards={srsCards}
-                dueCount={dueCount}
+                srsCards={validSrsCards}
                 lessonProgress={lessonProgress}
                 activeLessonId={curriculumLessonId}
                 onActiveLessonChange={setCurriculumLessonId}
                 onToggleSrs={(m) => void handleToggleSrs(m)}
                 onCompleteLesson={handleCompleteLesson}
+                onCompletePathStep={handleCompletePathStep}
+                onResetProgress={handleResetProgress}
                 onGoSrs={() => setTab('srs')}
               />
             ) : (
               <div className="rounded-xl border border-dashed border-border bg-card p-10 text-center text-sm text-muted-foreground">
                 <p>Không tải được dữ liệu Lộ trình (`public/data/curriculum.json`). Hãy chạy <code>pnpm data:build</code>.</p>
-                <Button type="button" variant="outline" size="sm" className="mt-3" onClick={() => setTab('lookup')}>
+                <Button type="button" variant="outline" size="sm" className="mt-3" onClick={() => selectNavTab('lookup')}>
                   Chuyển sang Tra cứu
                 </Button>
               </div>
@@ -600,6 +647,7 @@ export function HankanApp() {
               <HskCourseView
                 curriculum={curriculum}
                 index={index}
+                mappingMap={mappingMap}
                 lessonProgress={lessonProgress}
                 srsIds={srsIds}
                 activeLessonId={hskLessonId}
@@ -609,7 +657,7 @@ export function HankanApp() {
             ) : (
               <div className="rounded-xl border border-dashed border-border bg-card p-10 text-center text-sm text-muted-foreground">
                 <p>Không tải được dữ liệu Học phần HSK (`public/data/curriculum.json`). Hãy chạy <code>pnpm data:build</code>.</p>
-                <Button type="button" variant="outline" size="sm" className="mt-3" onClick={() => setTab('lookup')}>
+                <Button type="button" variant="outline" size="sm" className="mt-3" onClick={() => selectNavTab('lookup')}>
                   Chuyển sang Tra cứu
                 </Button>
               </div>
@@ -635,7 +683,7 @@ export function HankanApp() {
               mappings={effectiveMappings}
               srsIds={srsIds}
               customCount={customMappings.length}
-              externalQuery={lookupJumpQuery}
+              externalJump={lookupJump}
               onToggleSrs={(m) => void handleToggleSrs(m)}
               onBulkAddSrs={(list) => void handleBulkAddSrs(list)}
             />
@@ -644,7 +692,7 @@ export function HankanApp() {
           {tab === 'library' && (
             <LibraryView
               onLookupWord={(w) => {
-                setLookupJumpQuery(w);
+                setLookupJump({ word: w, seq: Date.now() });
                 setTab('lookup');
               }}
             />
@@ -654,12 +702,12 @@ export function HankanApp() {
             <SrsView
               index={index}
               mappingMap={mappingMap}
-              srsCards={srsCards}
+              srsCards={validSrsCards}
               customCount={customMappings.length}
               onGrade={handleGrade}
               onRemoveCard={handleRemoveSrs}
-              onGoLookup={() => setTab('lookup')}
-              onGoCurriculum={() => setTab('curriculum')}
+              onGoLookup={() => selectNavTab('lookup')}
+              onGoCurriculum={() => selectNavTab('curriculum')}
             />
           )}
         </div>
@@ -676,7 +724,7 @@ export function HankanApp() {
           <DialogHeader>
             <DialogTitle>Sao lưu &amp; Khôi phục</DialogTitle>
             <DialogDescription>
-              Tiến độ ({lessonProgress.length} bài) và kho SRS ({srsCards.length} thẻ)
+              Tiến độ ({lessonProgress.length} bài) và kho SRS ({validSrsCards.length} thẻ)
               {customMappings.length > 0 ? ` cùng ${customMappings.length} cặp tùy chỉnh` : ''} được lưu trên trình duyệt này.
             </DialogDescription>
           </DialogHeader>
@@ -686,7 +734,7 @@ export function HankanApp() {
               <div className="rounded-lg border border-warn-border bg-warn-soft p-3 text-xs leading-relaxed text-warn">
                 <strong>Xác nhận ghi đè dữ liệu hiện tại?</strong>
                 <div className="mt-1 tabular-nums">
-                  Hiện tại: {srsCards.length} thẻ SRS · {lessonProgress.length} bài học
+                  Hiện tại: {validSrsCards.length} thẻ SRS · {lessonProgress.length} bài học
                   <br />
                   File nhập: {pendingImport.srsCount} thẻ SRS · {pendingImport.lessonCount} bài học
                   {pendingImport.customCount > 0 ? ` · ${pendingImport.customCount} cặp tùy chỉnh` : ''}

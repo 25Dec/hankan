@@ -282,6 +282,9 @@ export interface CurriculumVocabItem {
   hskId: string;
   mappingIds: string[];
   mappingStatus: MappingStatus;
+  lessonP?: string;
+  lessonM?: string;
+  lessonMEn?: string;
 }
 
 export interface CurriculumGrammarItem {
@@ -303,7 +306,6 @@ export interface CurriculumLesson {
   grammarItems: CurriculumGrammarItem[];
   hanzi: CurriculumHanziCard[];
   slideDialogues?: SlideDialogue[];
-  slideNotes?: string[];
 }
 
 export interface CurriculumStage {
@@ -313,6 +315,15 @@ export interface CurriculumStage {
   hskLevel: HskLevel;
   courseSlugs: string[];
   lessons: CurriculumLesson[];
+}
+
+export interface JlptPathAnchor {
+  minnaLesson: number;
+  jlptLevel: JlptLevel;
+  afterHskLessonId: string;
+  sharedVocab: number;
+  sharedGrammar: number;
+  samplePairs: string[];
 }
 
 export interface CurriculumDataset {
@@ -326,4 +337,5 @@ export interface CurriculumDataset {
   totalMappedGrammar: number;
   totalUnmappedGrammar: number;
   stages: CurriculumStage[];
+  jlptAnchors?: JlptPathAnchor[];
 }

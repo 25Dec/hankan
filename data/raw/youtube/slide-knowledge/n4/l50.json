@@ -78,7 +78,8 @@
       "w": "存じます",
       "r": "ぞんじます",
       "m": "biết",
-      "ex": "すみませんが、たなかせんせいの じゅうしょ、ごぞんじですか？"
+      "ex": "はい、たなかせんせいの じゅうしょを ぞんじております。",
+      "exVi": "Vâng, tôi biết địa chỉ của thầy Tanaka ạ."
     },
     {
       "n": 8,
@@ -160,11 +161,11 @@
     },
     {
       "n": 19,
-      "w": "始めに",
+      "w": "初めに",
       "r": "はじめに",
       "m": "trước hết",
       "ex": "はじめに とうきょうへ いって、それから おおさかに いく つもりです。",
-      "note": "Ô Hán-Việt trên slide ghi chữ 始 kèm âm Sơ (Sơ là của 初; âm Hán-Việt đúng của 始 là Thủy/Thỉ)."
+      "note": "Đã chuẩn hóa chữ Hán 初めに (âm Hán-Việt Sơ); slide gốc viết nhầm 始めに kèm âm Sơ."
     },
     {
       "n": 20,
@@ -231,21 +232,21 @@
       "w": "お礼",
       "r": "おれい",
       "m": "cảm ơn",
-      "note": "Bổ sung từ transcript 29:24–29:32 (ASR chỉ ghi nghĩa \"cảm ơn\"; cần đối chiếu video)."
+      "note": "Đã đối chiếu frame gốc 29:50: slide ghi đúng (お礼) おれい."
     },
     {
       "n": 30,
-      "w": "迷惑",
-      "r": "めいわく",
+      "w": "迷惑をかけます",
+      "r": "めいわくをかけます",
       "m": "làm phiền",
-      "note": "Bổ sung từ transcript 29:32 (ASR ghi \"làm phiền M\"; đối chiếu từ vựng Minna 2 bài 50 là 迷惑 めいわく)."
+      "note": "Đã đối chiếu frame gốc 29:50: slide ghi (迷惑) めいわくをかけます."
     },
     {
       "n": 31,
       "w": "活かします",
       "r": "いかします",
       "m": "phát huy",
-      "note": "Bổ sung từ transcript 29:43 (ASR chỉ ghi nghĩa \"phát huy\"; cần đối chiếu video xem đúng 活かします không)."
+      "note": "Đã đối chiếu frame gốc 29:50: slide ghi (生) いかします Phát huy (chữ chuẩn: 活かします)."
     },
     {
       "n": 32,
@@ -259,12 +260,14 @@
     {
       "n": 1,
       "t": "Tôn kính ngữ — Cách 1: Động từ thể bị động",
-      "syn": "Dùng thể bị động làm tôn kính ngữ (thường áp dụng với động từ nhóm 2)"
+      "syn": "Dùng thể bị động làm tôn kính ngữ (áp dụng được cho cả 3 nhóm động từ, phổ biến với nhóm 1 và 3)",
+      "ex": "部長は もう 帰られました。 / 社長は 新聞を 読まれます。"
     },
     {
       "n": 2,
       "t": "Tôn kính ngữ — Cách 2: お + V (I, II) ます + になります",
-      "syn": "Mức độ tôn kính cao hơn cách 1 (không dùng với động từ có 1 âm tiết)"
+      "syn": "Mức độ tôn kính cao hơn cách 1 (không dùng với động từ có 1 âm tiết)",
+      "ex": "社長は もう お帰りになりました。 / 先生は もう お休みになりました。"
     },
     {
       "n": 3,
@@ -276,19 +279,20 @@
     {
       "n": 4,
       "t": "Tôn kính ngữ — Cách 4: お + Vます + ください",
-      "syn": "Nhờ hoặc mời ai đó làm gì một cách kính trọng (không dùng nhóm 3, nhưng dùng được với めしあがります, ごらんになります)",
+      "syn": "Nhờ hoặc mời ai đó làm gì một cách kính trọng: お + V(I, II)ます + ください (vd: お待ちください, お召し上がりください); riêng ご覧になります dùng ご覧ください và động từ nhóm 3 dùng ご + N + ください",
       "ex": "少々 おまちください。"
     },
     {
       "n": 5,
       "t": "Khiêm nhường ngữ — Cách 1: お + V (I, II) ます + します",
-      "syn": "Phải có đối tượng tiếp nhận hành vi"
+      "syn": "Phải có đối tượng tiếp nhận hành vi",
+      "ex": "お荷物を お持ちします。 / 駅まで お送りします。"
     },
     {
       "n": 6,
-      "t": "Khiêm nhường ngữ — Cách 2: ご + V (III)",
+      "t": "Khiêm nhường ngữ — Cách 2: ご + N(nhóm III) + します",
       "syn": "Phải có đối tượng tiếp nhận hành vi; ngoại lệ 「電話します」「約束します」 dùng 「お」 thay vì 「ご」",
-      "ex": "今日は Thai Binh へ ご案内します。 / 今日の予定を ご説明します。 / 時間が 変更すれば お電話します。 / ちょっと ご相談 したいことが あります。"
+      "ex": "今日は タイビン へ ご案内します。 / 今日の予定を ご説明します。 / 時間が 変われば お電話します。 / ちょっと ご相談 したいことが あります。"
     },
     {
       "n": 7,
@@ -300,7 +304,8 @@
     {
       "n": 8,
       "t": "Thể lịch sự (丁寧語)",
-      "syn": "Dùng khi muốn giới thiệu về sự vật, sự việc không liên quan đến hành vi của người nói hoặc người nghe"
+      "syn": "Dùng khi muốn giới thiệu về sự vật, sự việc không liên quan đến hành vi của người nói hoặc người nghe",
+      "ex": "私は グエンでございます。 / デパートは あちらでございます。"
     }
   ]
 }

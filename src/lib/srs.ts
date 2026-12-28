@@ -1,4 +1,4 @@
-import { createEmptyCard, fsrs, Rating, State, type Grade, type RecordLog } from 'ts-fsrs';
+import { createEmptyCard, fsrs, Rating, type Grade, type RecordLog } from 'ts-fsrs';
 import type { HskWord, JlptWord, VocabMapping } from '../types/vocab';
 import type { SrsRecord } from './db';
 
@@ -45,10 +45,6 @@ export function applyGrade(record: SrsRecord, grade: Grade, now = new Date()): S
 
 export function isDue(record: SrsRecord, now = new Date()): boolean {
   return new Date(record.card.due).getTime() <= now.getTime();
-}
-
-export function isMastered(record: SrsRecord): boolean {
-  return record.card.state === State.Review && record.card.stability >= 7;
 }
 
 export function getLocalDateKey(ts: number): string {

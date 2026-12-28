@@ -41,6 +41,13 @@ type ExtraKind = 'opposite' | 'vi' | 'vt' | 'prt';
 const HSK_GRAMMAR_LEVELS: HskLevel[] = HSK_LEVELS;
 const PAGE_SIZE = 60;
 
+/** Extract the first genuine Chinese keyword from a grammar formula (skipping pure English syntax). */
+function extractChineseTerm(kw: string | undefined): string | null {
+  if (!kw) return null;
+  const hit = kw.match(/[\u4e00-\u9fff]+/);
+  return hit ? hit[0] : null;
+}
+
 let kanjiCache: KanjiEntry[] | null = null;
 let grammarCache: GrammarEntry[] | null = null;
 let hskGrammarCache: HskGrammarEntry[] | null = null;
@@ -345,20 +352,20 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
   );
 
   return (
-    <section className="flex flex-col gap-4">
-      <header className="flex flex-col gap-1">
-        <h1 className="text-xl font-bold tracking-tight sm:text-2xl">Thư viện tham khảo</h1>
+    <section className="flex flex-col gap-5">
+      <header className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+        <h1 className="text-2xl font-extrabold tracking-tight text-foreground">Thư viện</h1>
       </header>
 
       <Tabs value={subTab} onValueChange={(v) => setSubTab(v as LibrarySubTab)}>
-        <TabsList className="hsk-tablist w-full justify-start flex-nowrap">
-          <TabsTrigger value="kana">Bảng chữ cái</TabsTrigger>
+        <TabsList className="w-full justify-start">
           <TabsTrigger value="kanji">Hán tự JLPT</TabsTrigger>
+          <TabsTrigger value="kana">Bảng chữ cái</TabsTrigger>
           <TabsTrigger value="grammar">Ngữ pháp JLPT</TabsTrigger>
           <TabsTrigger value="hsk_grammar">Ngữ pháp HSK</TabsTrigger>
           <TabsTrigger value="specialized">Chuyên ngành Nhật</TabsTrigger>
           <TabsTrigger value="hanzii_vip">Chuyên đề Hanzii</TabsTrigger>
-          <TabsTrigger value="extras">Trái nghĩa · Động từ · Giới từ</TabsTrigger>
+          <TabsTrigger value="extras">Trái nghĩa · Động từ</TabsTrigger>
         </TabsList>
       </Tabs>
 
@@ -380,6 +387,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
           <div className="flex flex-wrap items-center gap-2">
             <Button
               type="button"
+              size="sm"
               variant={kanaScript === 'hira' ? 'default' : 'outline'}
               onClick={() => setKanaScript('hira')}
             >
@@ -387,6 +395,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
             </Button>
             <Button
               type="button"
+              size="sm"
               variant={kanaScript === 'kata' ? 'default' : 'outline'}
               onClick={() => setKanaScript('kata')}
             >
@@ -601,23 +610,18 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
       {/* 3b. GRAMMAR HSK */}
       {subTab === 'hsk_grammar' && !loading && (
         <div className="flex flex-col gap-3">
-          <div className="flex flex-col gap-2">
-            <div className="flex flex-wrap items-center gap-2">
-              <Input
-                type="search"
-                aria-label="Tìm mẫu ngữ pháp HSK"
-                value={hskGrammarQuery}
-                onChange={(e) => {
-                  setHskGrammarQuery(e.target.value);
-                  setVisibleCount(PAGE_SIZE);
-                }}
-                placeholder="Tìm ngữ pháp HSK (还是, 又, 了, cách dùng...)"
-                className="w-full sm:w-80"
-              />
-              <span className="ml-auto text-xs text-muted-foreground tabular-nums">
-                {filteredHskGrammar.length.toLocaleString('vi-VN')} mẫu
-              </span>
-            </div>
+          <div className="flex flex-wrap items-center gap-2">
+            <Input
+              type="search"
+              aria-label="Tìm mẫu ngữ pháp HSK"
+              value={hskGrammarQuery}
+              onChange={(e) => {
+                setHskGrammarQuery(e.target.value);
+                setVisibleCount(PAGE_SIZE);
+              }}
+              placeholder="Tìm ngữ pháp HSK (还是, 又, 了, cách dùng...)"
+              className="min-w-56 flex-1"
+            />
             <div className="flex flex-wrap gap-1">
               {(['all', ...availableHskGrammarLevels] as Array<HskLevel | 'all'>).map((lvl) => (
                 <Button
@@ -634,6 +638,9 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                 </Button>
               ))}
             </div>
+            <span className="text-xs text-muted-foreground tabular-nums">
+              {filteredHskGrammar.length.toLocaleString('vi-VN')} mẫu
+            </span>
           </div>
 
           <div className="flex flex-col gap-2.5">
@@ -641,31 +648,27 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
               const isOpen = expandedHskGrammar === g.id;
               const previewLines = isOpen ? g.c : previewHskGrammarLines(g.c, 3);
               const hasMore = g.c.length > previewLines.length;
+              const zhTerm = extractChineseTerm(g.kw);
               return (
                 <Card key={g.id} className={`p-4 ${idx >= 10 ? 'deferred-card' : ''}`}>
-                  <div className="flex flex-wrap items-start justify-between gap-2">
-                    <div className="flex flex-wrap items-baseline gap-2">
-                      <h3 className="text-base font-bold text-zh">{g.t}</h3>
-                      {g.kw && (
-                        <Badge variant="outline" className="font-normal">
-                          {g.kw}
+                  <div className="flex items-start justify-between gap-3">
+                    <h3 className="min-w-0 flex-1 text-base font-bold leading-snug text-zh">{g.t}</h3>
+                    <div className="flex shrink-0 items-center gap-1.5">
+                      <Badge variant="zh">{g.l}</Badge>
+                      {g.mappingStatus === 'mapped' && (
+                        <Badge variant="ok" className="text-[10px]">
+                          Map JLPT
                         </Badge>
                       )}
-                    </div>
-                    <div className="flex items-center gap-1.5">
-                      <Badge variant="zh">{g.l}</Badge>
-                      <Badge variant={g.mappingStatus === 'mapped' ? 'ok' : 'outline'} className="text-[10px]">
-                        {g.mappingStatus === 'mapped' ? 'Đã map JLPT' : 'Chưa map JLPT'}
-                      </Badge>
-                      {g.kw && (
+                      {zhTerm && (
                         <>
                           <Button
                             type="button"
                             size="icon"
                             variant="ghost"
                             className="size-7 text-zh hover:bg-zh-soft"
-                            onClick={() => speakText(g.kw!, 'zh-CN')}
-                            aria-label={`Phát âm ${g.kw}`}
+                            onClick={() => speakText(zhTerm, 'zh-CN')}
+                            aria-label={`Phát âm ${zhTerm}`}
                           >
                             <Volume2 className="size-3.5" />
                           </Button>
@@ -674,7 +677,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                             size="sm"
                             variant="link"
                             className="h-7 px-2 text-xs"
-                            onClick={() => onLookupWord(g.kw!.split(/[,，、/\s]/)[0])}
+                            onClick={() => onLookupWord(zhTerm)}
                           >
                             Tra <ArrowRight className="size-3" />
                           </Button>
@@ -682,6 +685,11 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                       )}
                     </div>
                   </div>
+                  {g.kw && (
+                    <p className="mt-1.5 rounded-md border border-border-subtle bg-muted/50 px-2.5 py-1 font-mono text-xs text-foreground">
+                      {g.kw}
+                    </p>
+                  )}
 
                   {g.use && <p className="mt-1 text-xs font-medium text-muted-foreground">Dùng để: {g.use}</p>}
 
@@ -828,7 +836,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                   type="search"
                   value={specFilter}
                   onChange={(e) => setSpecFilter(e.target.value)}
-                  placeholder="Tìm tên chuyên ngành (IT, Y tế, Kinh tế, Cơ khí, Xe cộ...)"
+                  placeholder="Tìm chuyên ngành (IT, Y tế, Kinh tế, Cơ khí...)"
                   className="w-full sm:w-96"
                 />
                 <span className="text-xs text-muted-foreground tabular-nums">
@@ -858,13 +866,13 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                           <button
                             type="button"
                             onClick={() => setOpenGroupCode(openGroupCode === g.code ? null : g.code)}
-                            className="flex w-full items-center justify-between text-left"
+                            className="flex w-full items-center justify-between gap-2 text-left"
                           >
-                            <span className="flex items-center gap-1.5 text-sm font-semibold">
-                              <Folder className="size-4 text-ja" />
-                              {g.name}
+                            <span className="flex min-w-0 items-center gap-1.5 text-sm font-semibold">
+                              <Folder className="size-4 shrink-0 text-ja" />
+                              <span className="truncate">{g.name}</span>
                             </span>
-                            <span className="text-xs text-muted-foreground tabular-nums">
+                            <span className="shrink-0 whitespace-nowrap text-xs text-muted-foreground tabular-nums">
                               {g.items.length} mục
                             </span>
                           </button>
@@ -1071,10 +1079,10 @@ pnpm data:build`}
         <div className="flex flex-col gap-3">
           <div className="flex flex-wrap items-center gap-2">
             {([
-              ['opposite', `Cặp từ trái nghĩa (${extras.opposite.length.toLocaleString('vi-VN')})`],
-              ['vi', `Tự động từ (${extras.vi.length.toLocaleString('vi-VN')})`],
-              ['vt', `Tha động từ (${extras.vt.length.toLocaleString('vi-VN')})`],
-              ['prt', `Giới từ (${extras.prt.length})`],
+              ['opposite', 'Trái nghĩa'],
+              ['vi', 'Tự động từ'],
+              ['vt', 'Tha động từ'],
+              ['prt', 'Giới từ'],
             ] as Array<[ExtraKind, string]>).map(([k, label]) => (
               <Button
                 key={k}
@@ -1146,7 +1154,7 @@ pnpm data:build`}
                         key={o}
                         type="button"
                         onClick={() => speakText(o, 'ja-JP')}
-                        className="rounded-md border border-zh-border bg-zh-soft px-2 py-0.5 font-medium text-zh hover:bg-zh-soft/75"
+                        className="rounded-md border border-ja-border bg-ja-soft px-2 py-0.5 font-medium text-ja hover:bg-ja-soft/75"
                       >
                         {o}
                       </button>
@@ -1166,10 +1174,6 @@ pnpm data:build`}
           )}
         </div>
       )}
-
-      <p className="pt-2 text-center text-[11px] text-muted-foreground">
-        Nguồn trục chính: Coursera HSK 1–6 (từ vựng &amp; ngữ pháp) đối chiếu chọn lọc với YouTube JLPT N5–N4.
-      </p>
     </section>
   );
 }

@@ -11,6 +11,8 @@
     "data:fetch": "node scripts/fetch-data.ts",
     "data:build": "node scripts/build-dataset.ts",
     "data:verify": "node scripts/verify-mapping-accuracy.ts",
+    "audit:build": "node scripts/generate-audit-ledgers.ts",
+    "audit:verify": "node scripts/verify-audit-ledgers.ts",
     "check": "node scripts/verify-core.ts"
   },
   "dependencies": {

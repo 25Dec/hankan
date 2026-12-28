@@ -9,16 +9,66 @@
   "durationSec": 727,
   "extractedFromSlides": true,
   "vocabFromSlides": [
-    { "w": "专有名词", "p": "zhuānyǒu míngcí", "mEn": "n. proper noun", "mVi": "danh từ riêng (địa danh, nhân danh, triều đại...)" },
-    { "w": "朝代", "p": "cháodài", "mEn": "n. dynasty (唐朝, 汉朝, 清朝)", "mVi": "triều đại" },
-    { "w": "京剧", "p": "Jīngjù", "mEn": "n. Peking opera", "mVi": "Kinh kịch" },
-    { "w": "二胡", "p": "èrhú", "mEn": "n. erhu (two-stringed Chinese fiddle)", "mVi": "đàn nhị (nhị hồ)" },
-    { "w": "禁止", "p": "jìnzhǐ", "mEn": "v. to prohibit; to forbid; to ban", "mVi": "cấm, nghiêm cấm" },
-    { "w": "拒绝", "p": "jùjué", "mEn": "v. to refuse; to reject", "mVi": "từ chối" },
-    { "w": "怀疑", "p": "huáiyí", "mEn": "v./n. to doubt; to suspect", "mVi": "nghi ngờ" },
-    { "w": "宁愿", "p": "nìngyuàn", "mEn": "adv. would rather; prefer to", "mVi": "thà rằng, thà" },
-    { "w": "准确", "p": "zhǔnquè", "mEn": "adj. accurate; exact (准确地说)", "mVi": "chính xác (nói chính xác thì)" },
-    { "w": "积极向上", "p": "jījí xiàngshàng", "mEn": "phr. positive and uplifting", "mVi": "tích cực, hướng thượng" }
+    {
+      "w": "专有名词",
+      "p": "zhuānyǒu míngcí",
+      "mEn": "n. proper noun",
+      "mVi": "danh từ riêng (địa danh, nhân danh, triều đại...)"
+    },
+    {
+      "w": "朝代",
+      "p": "cháodài",
+      "mEn": "n. dynasty (唐朝, 汉朝, 清朝)",
+      "mVi": "triều đại"
+    },
+    {
+      "w": "京剧",
+      "p": "Jīngjù",
+      "mEn": "n. Peking opera",
+      "mVi": "Kinh kịch"
+    },
+    {
+      "w": "二胡",
+      "p": "èrhú",
+      "mEn": "n. erhu (two-stringed Chinese fiddle)",
+      "mVi": "đàn nhị (nhị hồ)"
+    },
+    {
+      "w": "禁止",
+      "p": "jìnzhǐ",
+      "mEn": "v. to prohibit; to forbid; to ban",
+      "mVi": "cấm, nghiêm cấm"
+    },
+    {
+      "w": "拒绝",
+      "p": "jùjué",
+      "mEn": "v. to refuse; to reject",
+      "mVi": "từ chối"
+    },
+    {
+      "w": "怀疑",
+      "p": "huáiyí",
+      "mEn": "v./n. to doubt; to suspect",
+      "mVi": "nghi ngờ"
+    },
+    {
+      "w": "宁愿",
+      "p": "nìngyuàn",
+      "mEn": "adv. would rather; prefer to",
+      "mVi": "thà rằng, thà"
+    },
+    {
+      "w": "准确",
+      "p": "zhǔnquè",
+      "mEn": "adj. accurate; exact (准确地说)",
+      "mVi": "chính xác (nói chính xác thì)"
+    },
+    {
+      "w": "积极向上",
+      "p": "jījí xiàngshàng",
+      "mEn": "phr. positive and uplifting",
+      "mVi": "tích cực, hướng thượng"
+    }
   ],
   "grammarFromSlides": [
     {
@@ -43,7 +93,7 @@
       "examples": [
         {
           "zh": "原文：新鲜的樱桃【难于保存】 → 正确选项 A：樱桃【不易保存】（同义改写）| 错误选项 D：酸樱桃的价格比甜樱桃高（原词胡乱组合）",
-          "p": "Nányú bǎocún = bù yì bǎocún (đáp án đúng paraphrase); D lặp nguyên từ nhưng sai quan hệ.",
+          "p": "Yuánwén: Xīnxiān de yīngtáo nányú bǎocún → A: Yīngtáo bù yì bǎocún | D: Suān yīngtáo de jiàgé bǐ tián yīngtáo gāo.",
           "en": "Correct answer paraphrases '难于保存' as '不易保存'; trap option D remixes original words wrongly.",
           "vi": "Đáp án đúng thay '难于' bằng '不易'; đáp án nhiễu D dùng toàn từ có trong bài nhưng ghép sai đối tượng."
         }

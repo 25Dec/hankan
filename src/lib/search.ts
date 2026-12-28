@@ -21,7 +21,6 @@ export interface SearchIndex {
   jlptMap: Map<string, JlptWord>;
   hskSearch: Map<string, string>;
   jlptSearch: Map<string, string>;
-  autoMappingIds: Set<string>;
 }
 
 export function buildSearchIndex(dataset: HankanDataset): SearchIndex {
@@ -65,7 +64,6 @@ export function buildSearchIndex(dataset: HankanDataset): SearchIndex {
     jlptMap,
     hskSearch,
     jlptSearch,
-    autoMappingIds: new Set(dataset.mappings.map((m) => m.id)),
   };
 }
 

@@ -336,10 +336,10 @@
     },
     {
       "n": 43,
-      "w": "寺",
-      "r": "てら",
-      "m": "chùa",
-      "note": "Bổ sung từ transcript 1:00:12 (bảng tổng kết bỏ qua slide #43–#47)."
+      "w": "東大寺",
+      "r": "とうだいじ",
+      "m": "chùa Todaiji",
+      "note": "Đã đối chiếu frame gốc 1:00:46: slide ghi (東大寺) とうだいじ."
     },
     {
       "n": 44,
@@ -441,17 +441,17 @@
     },
     {
       "n": 59,
-      "w": "一匹も",
-      "r": "いっぴきも",
-      "m": "không có một con nào",
-      "note": "Bổ sung từ transcript 1:02:22 (không có slide bảng tổng kết)."
+      "w": "一匹もいません",
+      "r": "いっぴきもいません",
+      "m": "không có con nào",
+      "note": "Đã đối chiếu frame gốc 1:02:52: slide ghi (一匹もいません)."
     },
     {
       "n": 60,
-      "w": "家康",
-      "r": "いえやす",
-      "m": "đền thờ Ieyasu (Tokugawa Ieyasu)",
-      "note": "Bổ sung từ transcript 1:02:37 (ASR ghi \"đền thờ y gia sự\" → 家康 いえやす; cần kiểm tra lại xem slide ghi 家康 hay 東照宮)."
+      "w": "東照宮",
+      "r": "とうしょうぐう",
+      "m": "đền thờ Tokugawa Ieyasu",
+      "note": "Đã đối chiếu frame gốc 1:02:52: slide ghi (東照宮) とうしょうぐう (trước đó ASR nhầm 家康)."
     },
     {
       "n": 61,
@@ -465,8 +465,9 @@
     {
       "n": 1,
       "t": "受身形 (Thể bị động)",
-      "syn": "Nhóm 1: cột 「い」 → 「あ」 + れます / Nhóm 3: します → されます",
-      "note": "Cách chia nhóm 2 không có slide riêng trong khung hình trích xuất."
+      "syn": "Nhóm 1: cột 「い」 → 「あ」 + れます (riêng đuôi い → わ + れます) / Nhóm 2: bỏ ます + られます / Nhóm 3: します → されます・来ます → 来られます",
+      "note": "Cách chia nhóm 2 không có slide riêng trong khung hình trích xuất.",
+      "ex": "書きます → 書かれます / 買います → 買われます / 食べます → 食べられます / します → されます / 来ます → 来られます"
     },
     {
       "n": 2,
@@ -492,19 +493,22 @@
       "n": 5,
       "t": "N1 は N2 によって V受身形",
       "syn": "Nhấn mạnh N1 được làm ra, tạo ra bởi N2",
-      "ex": "この絵は Ngọc Tiệp Pi cát xô によって 書かれた。 / アメリカ 大陸は コロンバス によって 発見されました。 / 電話は グラハム ベル によって 発明されました。 / 去年 できたこの教会は 有名な建築家 によって設計されました。"
+      "ex": "この絵は ピカソ によって 描かれた。 / アメリカ 大陸は コロンバス によって 発見されました。 / 電話は グラハム ベル によって 発明されました。 / 去年 できたこの教会は 有名な建築家 によって設計されました。",
+      "note": "Đã sửa tên riêng ピカソ và kanji 描かれた (slide gốc Minato lọt chữ tiếng Việt \"Ngọc Tiệp Pi cát xô\" và viết 書かれた)."
     },
     {
       "n": 6,
-      "t": "Nから／Nで つくります",
-      "syn": "Làm ra từ nguyên liệu / vật liệu N",
-      "note": "Có trong Chapter 8 của transcript; không có slide chi tiết trong khung hình trích xuất."
+      "t": "N1 は N2 から／で つくられます",
+      "syn": "N1 được làm ra từ nguyên liệu (から) / vật liệu (で) N2 (thể bị động)",
+      "note": "Có trong Chapter 8 của transcript; không có slide chi tiết trong khung hình trích xuất.",
+      "ex": "ビールは 麦から 作られます。 / 日本の 家は 木で 作られます。"
     },
     {
       "n": 7,
       "t": "N1 の N2",
       "syn": "Sở hữu / bổ nghĩa danh từ (ôn tập)",
-      "note": "Có trong Chapter 9 của transcript; không có slide chi tiết trong khung hình trích xuất."
+      "note": "Có trong Chapter 9 của transcript; không có slide chi tiết trong khung hình trích xuất.",
+      "ex": "これは 日本語の 本です。 / 先生に いただいた 本です。"
     },
     {
       "n": 8,

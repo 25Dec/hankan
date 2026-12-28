@@ -48,7 +48,7 @@
       "w": "飾ります",
       "r": "かざります",
       "m": "trang trí",
-      "ex": "テーブルに はなびんが かざってあります。"
+      "ex": "テーブルに かびんが かざってあります。"
     },
     {
       "n": 4,
@@ -384,7 +384,8 @@
     {
       "n": 4,
       "t": "Vてあります (đã hoàn thành, đã làm xong)",
-      "syn": "Nhấn mạnh việc gì đó đã được chuẩn bị/làm xong rồi"
+      "syn": "Nhấn mạnh việc gì đó đã được chuẩn bị/làm xong rồi",
+      "ex": "宿題は もう してあります。 / ホテルは もう 予約してあります。"
     },
     {
       "n": 5,
@@ -401,19 +402,20 @@
     {
       "n": 7,
       "t": "まだ (vẫn còn...)",
-      "syn": "Thường dùng dưới dạng まだ… Vている để diễn tả một việc/trạng thái kéo dài liên tục"
+      "syn": "Thường dùng dưới dạng まだ… Vている để diễn tả một việc/trạng thái kéo dài liên tục",
+      "ex": "まだ 雨が 降っています。 / まだ 昼ご飯を 食べていません。"
     },
     {
       "n": 8,
       "t": "～とか～ (như là)",
       "syn": "Liệt kê danh từ; có thể đứng sau cả danh từ cuối cùng của câu",
-      "ex": "バス とか 電車 とか の 交通機関 は よく 使い…"
+      "ex": "バス とか 電車 とか の 交通機関 は よく 使います。"
     },
     {
       "n": 9,
       "t": "Trợ từ cách + も～ (cũng, chẳng, đến mức)",
       "syn": "Đứng ngay sau các trợ từ khác (で/から/へ/に/など/と...) để nhấn mạnh thông tin đưa ra",
-      "ex": "Sáng nay, đã không có 1 vị khách nào tới."
+      "ex": "今朝、お客さんは 一人も 来ませんでした。 (Sáng nay, đã không có 1 vị khách nào tới.) / 休みは どこへも 行きませんでした。"
     }
   ]
 }

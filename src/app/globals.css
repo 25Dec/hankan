@@ -1,146 +1,146 @@
 @import "tailwindcss";
 
-/* ── Song ngữ Ấn phẩm — Two-color Bilingual Print Dictionary Tokens ── */
+/* ── Song ngữ Ấn phẩm · Rừng Thông & Giấy Trúc (Forest Pine & Bamboo Paper) ── */
 :root {
   color-scheme: light dark;
-  --background: #f4f6f9;
-  --foreground: #141c2b;
+  --background: #f3f7f4;
+  --foreground: #13231c;
   --card: #ffffff;
-  --card-foreground: #141c2b;
+  --card-foreground: #13231c;
   --popover: #ffffff;
-  --popover-foreground: #141c2b;
-  --primary: #162236;
-  --primary-foreground: #f8fafc;
-  --secondary: #edf1f6;
-  --secondary-foreground: #1e293b;
-  --muted: #eef2f6;
-  --muted-foreground: #506078;
-  --accent: #e7ecf3;
-  --accent-foreground: #141c2b;
+  --popover-foreground: #13231c;
+  --primary: #144532;
+  --primary-foreground: #f5faf7;
+  --secondary: #e8f1ec;
+  --secondary-foreground: #183126;
+  --muted: #ebf2ee;
+  --muted-foreground: #4a6357;
+  --accent: #e2ede7;
+  --accent-foreground: #13231c;
   --destructive: #b42318;
   --destructive-foreground: #ffffff;
-  --border: #d4dce6;
-  --border-subtle: #e4eaf2;
-  --input: #c6d0de;
-  --ring: #165a75;
+  --border: #cde0d5;
+  --border-subtle: #dfece4;
+  --input: #b8d1c3;
+  --ring: #1b6b4b;
   --radius: 0.625rem;
 
-  /* Persistent ink-navy navigation rail */
-  --rail: #162236;
-  --rail-elevated: #22324d;
-  --rail-border: rgba(255, 255, 255, 0.12);
-  --rail-fg: #e7edf5;
-  --rail-muted: #9eb1cc;
+  /* Persistent deep forest-pine navigation rail */
+  --rail: #112920;
+  --rail-elevated: #1b3d30;
+  --rail-border: rgba(235, 248, 240, 0.13);
+  --rail-fg: #e6f2ec;
+  --rail-muted: #96b8a8;
 
   /* Bilingual ink tracks (light mode — WCAG AA >= 4.5:1) */
-  --zh: #ad2c20;
-  --zh-soft: #fcf1ef;
-  --zh-border: #eac4be;
-  --ja: #145670;
-  --ja-soft: #edf5f8;
-  --ja-border: #b8d6e3;
-  --warn: #8f4604;
-  --warn-soft: #fef5e3;
+  --zh: #a63222;
+  --zh-soft: #fcf2ef;
+  --zh-border: #e8c5bc;
+  --ja: #12576b;
+  --ja-soft: #edf6f8;
+  --ja-border: #b6d7e0;
+  --warn: #8d4805;
+  --warn-soft: #fef5e4;
   --warn-border: #e6c27a;
-  --ok: #135e42;
-  --ok-soft: #ebf6f1;
-  --ok-border: #b1dbc8;
-  --custom: #563291;
-  --custom-soft: #f4effb;
-  --custom-border: #d4c3ed;
+  --ok: #156a46;
+  --ok-soft: #e9f7f0;
+  --ok-border: #aadac4;
+  --custom: #5a388c;
+  --custom-soft: #f4f0fb;
+  --custom-border: #d4c5ec;
 }
 
-:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+:root[data-theme="dark"] {
   color-scheme: dark;
-  --background: #0e1420;
-  --foreground: #e8eef6;
-  --card: #151e2e;
-  --card-foreground: #e8eef6;
-  --popover: #182234;
-  --popover-foreground: #e8eef6;
-  --primary: #e8eef6;
-  --primary-foreground: #121a28;
-  --secondary: #1e2a40;
-  --secondary-foreground: #e2e9f3;
-  --muted: #1b263a;
-  --muted-foreground: #96a8c3;
-  --accent: #223048;
-  --accent-foreground: #e8eef6;
-  --destructive: #e5534b;
+  --background: #0c1612;
+  --foreground: #e4f0ea;
+  --card: #12201a;
+  --card-foreground: #e4f0ea;
+  --popover: #162720;
+  --popover-foreground: #e4f0ea;
+  --primary: #63c998;
+  --primary-foreground: #0a1a13;
+  --secondary: #1a2e25;
+  --secondary-foreground: #dcebe3;
+  --muted: #172921;
+  --muted-foreground: #8eb09f;
+  --accent: #1e352b;
+  --accent-foreground: #e4f0ea;
+  --destructive: #e55c54;
   --destructive-foreground: #ffffff;
-  --border: #27344b;
-  --border-subtle: #1f2b3f;
-  --input: #32415d;
-  --ring: #66bbd9;
+  --border: #243d32;
+  --border-subtle: #1c3128;
+  --input: #2f4f41;
+  --ring: #63c998;
 
-  --rail: #0a0f19;
-  --rail-elevated: #172338;
-  --rail-border: rgba(255, 255, 255, 0.1);
-  --rail-fg: #e7edf5;
-  --rail-muted: #8ea3c2;
+  --rail: #08110d;
+  --rail-elevated: #142920;
+  --rail-border: rgba(228, 240, 234, 0.11);
+  --rail-fg: #e4f0ea;
+  --rail-muted: #88ab9a;
 
-  --zh: #f28479;
-  --zh-soft: #2a1718;
-  --zh-border: #5e2d2d;
-  --ja: #6cc0df;
-  --ja-soft: #102532;
-  --ja-border: #214c61;
-  --warn: #f0b657;
-  --warn-soft: #2a2010;
-  --warn-border: #63491b;
-  --ok: #61cb9d;
-  --ok-soft: #10271e;
-  --ok-border: #20523d;
+  --zh: #f08b7c;
+  --zh-soft: #2a1917;
+  --zh-border: #5c312b;
+  --ja: #69c4dc;
+  --ja-soft: #0f262e;
+  --ja-border: #214f5e;
+  --warn: #f0b95c;
+  --warn-soft: #2a2110;
+  --warn-border: #634b1d;
+  --ok: #63cf9d;
+  --ok-soft: #102a1f;
+  --ok-border: #21563f;
   --custom: #be9df2;
   --custom-soft: #221936;
   --custom-border: #493374;
 }
 
-:root:has(> head > meta[name="color-scheme"][content="light"]) {
+:root[data-theme="light"] {
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) {
-    --background: #0e1420;
-    --foreground: #e8eef6;
-    --card: #151e2e;
-    --card-foreground: #e8eef6;
-    --popover: #182234;
-    --popover-foreground: #e8eef6;
-    --primary: #e8eef6;
-    --primary-foreground: #121a28;
-    --secondary: #1e2a40;
-    --secondary-foreground: #e2e9f3;
-    --muted: #1b263a;
-    --muted-foreground: #96a8c3;
-    --accent: #223048;
-    --accent-foreground: #e8eef6;
-    --destructive: #e5534b;
+  :root:not([data-theme="light"]) {
+    --background: #0c1612;
+    --foreground: #e4f0ea;
+    --card: #12201a;
+    --card-foreground: #e4f0ea;
+    --popover: #162720;
+    --popover-foreground: #e4f0ea;
+    --primary: #63c998;
+    --primary-foreground: #0a1a13;
+    --secondary: #1a2e25;
+    --secondary-foreground: #dcebe3;
+    --muted: #172921;
+    --muted-foreground: #8eb09f;
+    --accent: #1e352b;
+    --accent-foreground: #e4f0ea;
+    --destructive: #e55c54;
     --destructive-foreground: #ffffff;
-    --border: #27344b;
-    --border-subtle: #1f2b3f;
-    --input: #32415d;
-    --ring: #66bbd9;
+    --border: #243d32;
+    --border-subtle: #1c3128;
+    --input: #2f4f41;
+    --ring: #63c998;
 
-    --rail: #0a0f19;
-    --rail-elevated: #172338;
-    --rail-border: rgba(255, 255, 255, 0.1);
-    --rail-fg: #e7edf5;
-    --rail-muted: #8ea3c2;
+    --rail: #08110d;
+    --rail-elevated: #142920;
+    --rail-border: rgba(228, 240, 234, 0.11);
+    --rail-fg: #e4f0ea;
+    --rail-muted: #88ab9a;
 
-    --zh: #f28479;
-    --zh-soft: #2a1718;
-    --zh-border: #5e2d2d;
-    --ja: #6cc0df;
-    --ja-soft: #102532;
-    --ja-border: #214c61;
-    --warn: #f0b657;
-    --warn-soft: #2a2010;
-    --warn-border: #63491b;
-    --ok: #61cb9d;
-    --ok-soft: #10271e;
-    --ok-border: #20523d;
+    --zh: #f08b7c;
+    --zh-soft: #2a1917;
+    --zh-border: #5c312b;
+    --ja: #69c4dc;
+    --ja-soft: #0f262e;
+    --ja-border: #214f5e;
+    --warn: #f0b95c;
+    --warn-soft: #2a2110;
+    --warn-border: #634b1d;
+    --ok: #63cf9d;
+    --ok-soft: #102a1f;
+    --ok-border: #21563f;
     --custom: #be9df2;
     --custom-soft: #221936;
     --custom-border: #493374;
@@ -148,11 +148,11 @@
 }
 
 @custom-variant dark {
-  &:where(:root:has(> head > meta[name="color-scheme"][content="dark"]) *) {
+  &:where(:root[data-theme="dark"] *) {
     @slot;
   }
   @media (prefers-color-scheme: dark) {
-    &:where(:root:not(:has(> head > meta[name="color-scheme"][content="light"])) *) {
+    &:where(:root:not([data-theme="light"]) *) {
       @slot;
     }
   }
@@ -217,7 +217,7 @@
   }
   body {
     @apply bg-background text-foreground antialiased;
-    caret-color: var(--ja);
+    caret-color: var(--ok);
   }
   button,
   a,
@@ -228,8 +228,8 @@
     -webkit-tap-highlight-color: transparent;
   }
   ::selection {
-    background: var(--ja-soft);
-    color: var(--ja);
+    background: var(--ok-soft);
+    color: var(--ok);
   }
   a {
     text-underline-offset: 3px;
@@ -314,11 +314,12 @@
   scroll-snap-align: start;
 }
 
-.hsk-tab[aria-selected="true"]::after {
+.hsk-tab[aria-selected="true"]::after,
+.hsk-tab[data-state="active"]::after {
   content: "";
   position: absolute;
   inset: auto 0 0;
-  border-block-end: 2.5px solid var(--zh);
+  border-block-end: 2.5px solid var(--tab-ink, var(--zh));
 }
 
 /* Native <details> module accordion with progressive-enhancement animation */
@@ -404,5 +405,27 @@
 @media (hover: none) and (pointer: coarse) {
   .touch-hide {
     display: none;
+  }
+}
+
+/* Linear learning path node press feedback (respects reduced motion) */
+.path-node-btn {
+  transition: transform 0.16s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.16s ease-out;
+}
+
+.path-node-btn:hover {
+  transform: translateY(-1px) scale(1.03);
+}
+
+.path-node-btn:active {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .path-node-btn,
+  .path-node-btn:hover,
+  .path-node-btn:active {
+    transition: none;
+    transform: none;
   }
 }

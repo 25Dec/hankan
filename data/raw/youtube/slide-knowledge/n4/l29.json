@@ -177,8 +177,9 @@
       "n": 22,
       "w": "ガラス",
       "r": "ガラス",
-      "m": "ly",
-      "ex": "この ガラスを きれいに ふいてください。"
+      "m": "kính, thủy tinh",
+      "ex": "この ガラスを きれいに ふいてください。",
+      "note": "Đã sửa nghĩa kính, thủy tinh (slide gốc Minato nhầm ガラス với グラス = cái ly; ví dụ dùng nghĩa lau kính)."
     },
     {
       "n": 23,
@@ -324,7 +325,7 @@
     {
       "n": 1,
       "t": "Phân biệt Tự động từ (自動詞) và Tha động từ (他動詞)",
-      "syn": "Tự động từ: không chủ ý, đi với が (thường nhóm 1); Tha động từ: có chủ ý, đi với を (thường nhóm 2; đuôi します = tha động từ)",
+      "syn": "Tự động từ: trạng thái/hành động tự xảy ra không chủ ý, đi với が; Tha động từ: có chủ ý tác động lên tân ngữ, đi với を",
       "ex": "ドアが開きます。 / ドアを開けます。 / ドアが閉まります。 / ドアを閉めます。 / 犬が出ます。 / 犬を出します。"
     },
     {
@@ -341,7 +342,7 @@
     },
     {
       "n": 4,
-      "t": "Vてしまいました (đã lỡ, đã chót...)",
+      "t": "Vてしまいました (đã lỡ, đã trót...)",
       "syn": "Diễn tả sự bối rối hoặc nuối tiếc của người nói trong 1 hoàn cảnh khó khăn",
       "ex": "門の前で アイスクリームを 食べてしまいました。"
     },
@@ -354,7 +355,8 @@
     {
       "n": 6,
       "t": "どこかで、どこかに",
-      "syn": "どこかで: ở đâu đó làm hành động nào đó; どこかに: ở đâu đó có cái gì đó"
+      "syn": "どこかで: ở đâu đó làm hành động nào đó; どこかに: ở đâu đó có cái gì đó",
+      "ex": "どこかで 会いましたか。 / どこかに かぎが ありませんか。"
     }
   ]
 }

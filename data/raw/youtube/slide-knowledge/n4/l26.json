@@ -255,7 +255,8 @@
       "w": "かたづきます",
       "r": "かたづきます",
       "m": "được dọn dẹp ngăn nắp, gọn gàng",
-      "ex": "ミさんが 遊びに来るので、部屋が かたづいておく。"
+      "ex": "ミさんが 遊びに来るので、部屋を かたづけておきます。",
+      "note": "Đã đổi sang tha động từ かたづけておきます cho hợp thể ～ておく (slide gốc dùng tự động từ かたづいておく)."
     },
     {
       "n": 31,
@@ -348,7 +349,7 @@
     {
       "n": 1,
       "t": "～んですか。",
-      "syn": "V/Aい(TTT) + んですか ／ Aな/N(TTT bỏ だ + な) + んですか",
+      "syn": "V/Aい(TTT) + んですか ／ Aな/N(hiện tại khẳng định bỏ だ + な; quá khứ/phủ định giữ nguyên) + んですか",
       "ex": "どうして 泣いているんですか。",
       "note": "Dùng khi người nói phỏng đoán và xác nhận nguyên nhân, lý do với những gì mình nghe/thấy, hoặc muốn được cung cấp thêm thông tin."
     },

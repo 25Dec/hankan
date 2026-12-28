@@ -34,7 +34,7 @@
       "w": "置きます",
       "r": "おきます",
       "m": "đặt, để",
-      "ex": "ここで おいても いいですか。",
+      "ex": "ここに おいても いいですか。",
       "exVi": "Tôi để ở đây được không?"
     },
     {
@@ -57,8 +57,8 @@
       "w": "知ります",
       "r": "しります",
       "m": "biết",
-      "ex": "ナムさんの でんわばんごを しっていますか？",
-      "note": "Slide viết nhầm でんわばんご / 電話番語 (đúng là でんわばんごう / 電話番号)."
+      "ex": "ナムさんの でんわばんごうを しっていますか？",
+      "note": "Đã sửa trường âm でんわばんごう (slide gốc Minato viết nhầm でんわばんご / 電話番語)."
     },
     {
       "n": 5,
@@ -73,9 +73,9 @@
       "w": "研究します",
       "r": "けんきゅうします",
       "m": "nghiên cứu",
-      "ex": "リンさんは なにを けんしゅうしていますか？",
+      "ex": "リンさんは なにを けんきゅうしていますか？",
       "exVi": "Linh đang nghiên cứu gì vậy?",
-      "note": "Slide viết nhầm けんしゅう / 研修 trong ví dụ (đúng là けんきゅう / 研究)."
+      "note": "Đã sửa けんきゅう (slide gốc Minato viết nhầm けんしゅう / 研修)."
     },
     {
       "n": 7,
@@ -103,7 +103,7 @@
       "w": "服",
       "r": "ふく",
       "m": "quần áo",
-      "ex": "ふくは ここで おいては いけません。"
+      "ex": "ふくは ここに おいては いけません。"
     },
     {
       "n": 11,
@@ -196,26 +196,27 @@
       "n": 2,
       "t": "Vては いけません。",
       "syn": "Không được làm V (cấm đoán)",
-      "ex": "図書館で 音楽を 聞いても いいですか。 / 日本で、道の みぎがわを うんてんしては いけません。"
+      "ex": "図書館で 音楽を 聞いても いいですか。いいえ、聞いては いけません。 / ここで 写真を とっては いけません。"
     },
     {
       "n": 3,
       "t": "Vて います (kết quả trạng thái còn tồn tại ở hiện tại)",
       "syn": "Thể hiện trạng thái của một hành động xảy ra trong quá khứ và kết quả vẫn còn tồn tại ở hiện tại",
-      "ex": "Anh ấy kết hôn rồi. / Nam có cửa hàng sách. / Em trai tôi đang sống ở Mỹ.",
+      "ex": "彼は 結婚しています。 (Anh ấy kết hôn rồi.) / 弟は アメリカに 住んでいます。 (Em trai tôi đang sống ở Mỹ.)",
       "note": "Slide #20 ghi tiêu đề 'Quá khứ tiếp diễn'; khác với bài 14 (đang làm tại thời điểm nói)."
     },
     {
       "n": 4,
       "t": "Vて います (thói quen, tập quán)",
       "syn": "Diễn đạt thói quen, tập quán",
-      "note": "Có trong mục lục Chapter 7 của transcript; khung hình trích xuất không có slide riêng."
+      "note": "Có trong mục lục Chapter 7 của transcript; khung hình trích xuất không có slide riêng.",
+      "ex": "毎朝 ジョギングを しています。 / パワー電気は コンピューターを 作っています。"
     },
     {
       "n": 5,
       "t": "N đđ に 入ります／のります。",
       "syn": "入ります: 'vào' một địa điểm; のります: 'lên' một phương tiện (tàu, xe, máy bay...)",
-      "ex": "私たちは カラオケに 入ります。 / 会議室に 入っても いいですか。入っては いけません。"
+      "ex": "私たちは カラオケに 入ります。 / 会議室に 入っても いいですか。入っては いけません。 / 電車に のります。"
     },
     {
       "n": 6,

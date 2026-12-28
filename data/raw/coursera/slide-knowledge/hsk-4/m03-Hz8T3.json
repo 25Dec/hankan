@@ -9,20 +9,90 @@
   "durationSec": 694,
   "extractedFromSlides": true,
   "vocabFromSlides": [
-    { "w": "研究", "p": "yánjiū", "mEn": "v./n. research", "mVi": "nghiên cứu" },
-    { "w": "证明", "p": "zhèngmíng", "mEn": "v. to prove", "mVi": "chứng minh" },
-    { "w": "感情", "p": "gǎnqíng", "mEn": "n. feeling; emotion", "mVi": "tình cảm, cảm xúc" },
-    { "w": "兴奋", "p": "xīngfèn", "mEn": "adj. excited; excitement", "mVi": "hưng phấn, hào hứng" },
-    { "w": "伤心", "p": "shāngxīn", "mEn": "adj. sad", "mVi": "đau lòng, buồn bã" },
-    { "w": "好处", "p": "hǎochu", "mEn": "n. benefit; advantage", "mVi": "lợi ích, điểm tốt" },
-    { "w": "往往", "p": "wǎngwǎng", "mEn": "adv. often; frequently (regularly)", "mVi": "thường thường, hay" },
-    { "w": "阳光", "p": "yángguāng", "mEn": "n./adj. sunshine; cheerful/sunny", "mVi": "ánh nắng; tươi sáng, cởi mở" },
-    { "w": "生活", "p": "shēnghuó", "mEn": "n. life", "mVi": "cuộc sống" },
-    { "w": "积极", "p": "jījí", "mEn": "adj. positive; active", "mVi": "tích cực" },
-    { "w": "共同", "p": "gòngtóng", "mEn": "adj. common; shared", "mVi": "chung, cùng nhau" },
-    { "w": "浪漫", "p": "làngmàn", "mEn": "adj. romantic", "mVi": "lãng mạn" },
-    { "w": "爱情", "p": "àiqíng", "mEn": "n. love", "mVi": "tình yêu" },
-    { "w": "互相", "p": "hùxiāng", "mEn": "adv. each other", "mVi": "lẫn nhau" }
+    {
+      "w": "研究",
+      "p": "yánjiū",
+      "mEn": "v./n. research",
+      "mVi": "nghiên cứu"
+    },
+    {
+      "w": "证明",
+      "p": "zhèngmíng",
+      "mEn": "v. to prove",
+      "mVi": "chứng minh"
+    },
+    {
+      "w": "感情",
+      "p": "gǎnqíng",
+      "mEn": "n. feeling; emotion",
+      "mVi": "tình cảm, cảm xúc"
+    },
+    {
+      "w": "兴奋",
+      "p": "xīngfèn",
+      "mEn": "adj. excited; excitement",
+      "mVi": "hưng phấn, hào hứng"
+    },
+    {
+      "w": "伤心",
+      "p": "shāngxīn",
+      "mEn": "adj. sad",
+      "mVi": "đau lòng, buồn bã"
+    },
+    {
+      "w": "好处",
+      "p": "hǎochu",
+      "mEn": "n. benefit; advantage",
+      "mVi": "lợi ích, điểm tốt"
+    },
+    {
+      "w": "往往",
+      "p": "wǎngwǎng",
+      "mEn": "adv. often; frequently (regularly)",
+      "mVi": "thường thường, hay"
+    },
+    {
+      "w": "阳光",
+      "p": "yángguāng",
+      "mEn": "n./adj. sunshine; cheerful/sunny",
+      "mVi": "ánh nắng; tươi sáng, cởi mở"
+    },
+    {
+      "w": "生活",
+      "p": "shēnghuó",
+      "mEn": "n. life",
+      "mVi": "cuộc sống"
+    },
+    {
+      "w": "积极",
+      "p": "jījí",
+      "mEn": "adj. positive; active",
+      "mVi": "tích cực"
+    },
+    {
+      "w": "共同",
+      "p": "gòngtóng",
+      "mEn": "adj. common; shared",
+      "mVi": "chung, cùng nhau"
+    },
+    {
+      "w": "浪漫",
+      "p": "làngmàn",
+      "mEn": "adj. romantic",
+      "mVi": "lãng mạn"
+    },
+    {
+      "w": "爱情",
+      "p": "àiqíng",
+      "mEn": "n. love",
+      "mVi": "tình yêu"
+    },
+    {
+      "w": "互相",
+      "p": "hùxiāng",
+      "mEn": "adv. each other",
+      "mVi": "lẫn nhau"
+    }
   ],
   "grammarFromSlides": [
     {
@@ -72,10 +142,10 @@
       "timeLabel": "08:51",
       "examples": [
         {
-          "zh": "（狗）会和人产生感情。",
-          "p": "(Gǒu) huì hé rén chǎnshēng gǎnqíng.",
-          "en": "Dogs can gradually develop affection for people.",
-          "vi": "(Chó) sẽ nảy sinh tình cảm với con người."
+          "zh": "我和我的朋友经常互相帮助。",
+          "p": "Wǒ hé wǒ de péngyou jīngcháng hùxiāng bāngzhù.",
+          "en": "My friends and I often help each other.",
+          "vi": "Tôi và bạn bè thường xuyên giúp đỡ lẫn nhau."
         },
         {
           "zh": "人们喜欢养狗，是因为在孤单的时候，狗会陪着他们，互相信任，互相照顾。",

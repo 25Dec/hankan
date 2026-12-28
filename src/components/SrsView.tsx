@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { State, type Grade } from 'ts-fsrs';
-import { AlertTriangle, Download, ExternalLink, Trash2, Volume2 } from 'lucide-react';
+import { AlertTriangle, Download, ExternalLink, SlidersHorizontal, Trash2, Volume2, X } from 'lucide-react';
 import type { HskLevel, JlptLevel, MappingKind, VocabMapping } from '@/types/vocab';
 import type { SrsRecord } from '@/lib/db';
 import { HSK_LEVELS, JLPT_LEVELS, KIND_META, SELECT_CLS, type SearchIndex } from '@/lib/search';
@@ -62,6 +62,12 @@ export function SrsView({
   const [kindFilter, setKindFilter] = useState<SrsKindFilter>('all');
   const [revealed, setRevealed] = useState(false);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [showFilters, setShowFilters] = useState(false);
+
+  const activeFilterCount =
+    (hskFilter !== 'all' ? 1 : 0) +
+    (jlptFilter !== 'all' ? 1 : 0) +
+    (kindFilter !== 'all' ? 1 : 0);
 
   const filteredCards = useMemo(() => {
     return srsCards.filter((r) => {
@@ -150,16 +156,19 @@ export function SrsView({
   }
 
   return (
-    <section className="flex flex-col gap-4">
-      <header className="flex flex-col gap-1">
-        <h1 className="text-xl font-bold tracking-tight sm:text-2xl">Ôn tập SRS (FSRS)</h1>
+    <section className="flex flex-col gap-5">
+      <header className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+        <h1 className="text-2xl font-extrabold tracking-tight text-foreground">Ôn tập SRS</h1>
+        <span className="text-xs text-muted-foreground tabular-nums">
+          {dueQueue.length} đến hạn · {srsCards.length} thẻ
+        </span>
       </header>
 
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border">
         <Tabs value={subTab} onValueChange={(v) => setSubTab(v as SubTab)}>
-          <TabsList>
+          <TabsList className="border-b-0">
             <TabsTrigger value="review" className="tabular-nums">
-              Ôn tập ({dueQueue.length} đến hạn)
+              Ôn tập ({dueQueue.length})
             </TabsTrigger>
             <TabsTrigger value="manage" className="tabular-nums">
               Danh sách thẻ ({filteredCards.length})
@@ -167,7 +176,44 @@ export function SrsView({
           </TabsList>
         </Tabs>
 
-        <div className="flex flex-wrap items-center gap-2">
+        {srsCards.length > 0 && (
+          <div className="flex items-center gap-1.5 pb-1.5">
+            <Button
+              type="button"
+              size="sm"
+              variant={showFilters || activeFilterCount > 0 ? 'secondary' : 'outline'}
+              aria-expanded={showFilters}
+              onClick={() => setShowFilters((v) => !v)}
+              className="h-8 gap-1.5 text-xs"
+            >
+              <SlidersHorizontal className="size-3.5" />
+              Bộ lọc
+              {activeFilterCount > 0 && (
+                <span className="rounded-full bg-primary px-1.5 py-0.2 text-[10px] font-bold text-primary-foreground tabular-nums">
+                  {activeFilterCount}
+                </span>
+              )}
+            </Button>
+
+            {subTab === 'manage' && (
+              <Button
+                type="button"
+                size="sm"
+                variant="outline"
+                disabled={filteredCards.length === 0}
+                onClick={handleExportAnki}
+                className="h-8 text-xs"
+              >
+                <Download className="size-3.5" />
+                Export Anki
+              </Button>
+            )}
+          </div>
+        )}
+      </div>
+
+      {srsCards.length > 0 && showFilters && (
+        <div className="flex flex-wrap items-center gap-2 rounded-xl border border-border bg-card p-3">
           <select
             aria-label="Lọc SRS theo HSK"
             value={hskFilter}
@@ -177,7 +223,7 @@ export function SrsView({
             }}
             className={SELECT_CLS}
           >
-            <option value="all">Tất cả HSK (1–6)</option>
+            <option value="all">HSK: Tất cả</option>
             {HSK_LEVELS.map((l) => (
               <option key={l} value={l}>
                 {l}
@@ -194,7 +240,7 @@ export function SrsView({
             }}
             className={SELECT_CLS}
           >
-            <option value="all">Tất cả JLPT</option>
+            <option value="all">JLPT: Tất cả</option>
             {JLPT_LEVELS.map((l) => (
               <option key={l} value={l}>
                 JLPT {l}
@@ -211,7 +257,7 @@ export function SrsView({
             }}
             className={SELECT_CLS}
           >
-            <option value="all">Tất cả loại</option>
+            <option value="all">Loại: Tất cả</option>
             <option value="mapped">Đã map JLPT</option>
             <option value="unmapped">Chưa map JLPT (chỉ HSK)</option>
             <option value="cognate">Đồng gốc</option>
@@ -220,48 +266,54 @@ export function SrsView({
             {customCount > 0 && <option value="custom">Tùy chỉnh</option>}
           </select>
 
-          {subTab === 'manage' && (
+          {activeFilterCount > 0 && (
             <Button
               type="button"
               size="sm"
-              variant="outline"
-              disabled={filteredCards.length === 0}
-              onClick={handleExportAnki}
+              variant="ghost"
+              onClick={() => {
+                setHskFilter('all');
+                setJlptFilter('all');
+                setKindFilter('all');
+                setRevealed(false);
+              }}
             >
-              <Download className="size-3.5" />
-              Export Anki (.tsv)
+              <X className="size-3.5" />
+              Xóa lọc
             </Button>
           )}
         </div>
-      </div>
+      )}
 
       {subTab === 'review' && (
         <div className="flex flex-col gap-4">
-          <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-            <div className="flex flex-wrap items-center gap-1.5">
-              <span className="text-muted-foreground">Mặt trước:</span>
-              {([
-                ['vi_both', 'Nghĩa Việt → Cả hai'],
-                ['zh_ja', 'HSK → JLPT'],
-                ['ja_zh', 'JLPT → HSK'],
-              ] as Array<[FrontMode, string]>).map(([mode, label]) => (
-                <Button
-                  key={mode}
-                  type="button"
-                  size="sm"
-                  variant={frontMode === mode ? 'default' : 'outline'}
-                  className="h-7 px-3"
-                  onClick={() => {
-                    setFrontMode(mode);
-                    setRevealed(false);
-                  }}
-                >
-                  {label}
-                </Button>
-              ))}
+          {current && (
+            <div className="mx-auto flex w-full max-w-2xl flex-wrap items-center justify-between gap-2 text-xs">
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="text-muted-foreground">Mặt trước:</span>
+                {([
+                  ['vi_both', 'Nghĩa Việt'],
+                  ['zh_ja', 'HSK → JLPT'],
+                  ['ja_zh', 'JLPT → HSK'],
+                ] as Array<[FrontMode, string]>).map(([mode, label]) => (
+                  <Button
+                    key={mode}
+                    type="button"
+                    size="sm"
+                    variant={frontMode === mode ? 'default' : 'outline'}
+                    className="h-7 px-2.5 text-xs"
+                    onClick={() => {
+                      setFrontMode(mode);
+                      setRevealed(false);
+                    }}
+                  >
+                    {label}
+                  </Button>
+                ))}
+              </div>
+              <span className="touch-hide text-muted-foreground">Space lật thẻ · 1–4 chấm điểm</span>
             </div>
-            <span className="touch-hide text-muted-foreground">Space lật thẻ · 1–4 chấm điểm</span>
-          </div>
+          )}
 
           {!current || !currentHsk || (!currentIsUnmapped && !currentJlpt) ? (
             <Card className="flex flex-col items-center gap-3 border-dashed p-12 text-center">
@@ -445,11 +497,17 @@ export function SrsView({
                           {currentJlpt.w}
                         </div>
                         <p className="text-sm font-medium text-foreground/80">
-                          {currentJlpt.r.split(' ').slice(0, 3).join(' · ')}
+                          {currentJlpt.r}
                         </p>
                         <p className="mt-1.5 text-sm leading-snug text-foreground">{currentJlpt.m}</p>
                         {currentMapping?.note && (
-                          <p className="mt-1 text-xs font-medium text-warn">{currentMapping.note}</p>
+                          <p
+                            className={`mt-1 text-xs leading-relaxed ${
+                              currentKind === 'false_friend' ? 'font-medium text-warn' : 'text-muted-foreground'
+                            }`}
+                          >
+                            {currentMapping.note}
+                          </p>
                         )}
                         {currentJlpt.sources[0] && (
                           <a
@@ -546,7 +604,7 @@ export function SrsView({
                         {j && (
                           <div className="text-xs">
                             <span className="font-semibold text-ja">{j.w}</span>{' '}
-                            <span className="text-muted-foreground">({j.r.split(' ')[0]}) · {j.m}</span>
+                            <span className="text-muted-foreground">({j.r}) · {j.m}</span>
                           </div>
                         )}
                         <div className="flex flex-wrap items-center gap-2 text-[11px] tabular-nums">
@@ -606,7 +664,7 @@ export function SrsView({
                                   <div className="font-semibold text-ja">
                                     {j.w}{' '}
                                     <span className="text-xs font-normal text-muted-foreground">
-                                      {j.r.split(' ')[0]}
+                                      {j.r}
                                     </span>
                                   </div>
                                   <div className="max-w-xs truncate text-xs text-muted-foreground">

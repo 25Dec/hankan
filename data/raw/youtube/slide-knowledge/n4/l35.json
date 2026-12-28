@@ -154,7 +154,7 @@
       "w": "許可",
       "r": "きょか",
       "m": "cho phép",
-      "ex": "ぶちょうから きょかが もらえば やすめますね。"
+      "ex": "ぶちょうから きょかを もらえば やすめますね。"
     },
     {
       "n": 19,
@@ -183,7 +183,7 @@
       "w": "レバー",
       "r": "レバー",
       "m": "cần, cần gạt",
-      "ex": "レバーを ひければ ロボットは うごきますよ。"
+      "ex": "レバーを ひけば ロボットは うごきますよ。"
     },
     {
       "n": 23,
@@ -305,8 +305,8 @@
     {
       "n": 2,
       "t": "Phân biệt と, たら và ば",
-      "syn": "と: chỉ điều kiện thông thường, vế sau KHÔNG biểu thị ý chí; たら: cả giả định & thông thường, vế sau có thể mang ý chí; ば: cả giả định & thông thường, vế sau có ý chí khi chủ ngữ 2 vế khác nhau",
-      "ex": "暑かったら、エアコンをつけてください。 / 雨が 降ったら、いきません。 / 100万円が あれば、家を 建てる。"
+      "syn": "と: chỉ điều kiện tất yếu/thông thường, vế sau KHÔNG biểu thị ý chí; たら: cả giả định & thông thường, vế sau có thể mang ý chí; ば: cả giả định & thông thường, vế sau có ý chí khi chủ ngữ 2 vế khác nhau hoặc vế trước là động từ trạng thái/tính từ",
+      "ex": "このボタンを 押すと、お釣りが 出ます。 / 暑かったら、エアコンをつけてください。 / 雨が 降ったら、いきません。 / 100万円が あれば、家を 建てる。"
     },
     {
       "n": 3,
@@ -316,13 +316,13 @@
     },
     {
       "n": 4,
-      "t": "N + なら (Nếu mà N thì...)",
+      "t": "V/Aい/Aな(bỏ だ)/N + なら (Nếu mà ... thì...)",
       "syn": "Nối tiếp thông tin, chủ đề mà đối phương đã nêu ra trước đó",
       "ex": "電話を 買いたいんですが… 電話なら、NOKIA のが いいです。 / こんなに 雨が 降っていますから、明日の 山登りは 無理です。… 山登りが 無理なら、ゆっくり 温泉に 入りましょう。 / 東京へ 行きたいなら、新幹線が 便利です。"
     },
     {
       "n": 5,
-      "t": "TĐK + (Vる/Aい/Aな) ほど (Càng... càng...)",
+      "t": "TĐK + (Vる/Aい/Aな+な) ほど (Càng... càng...)",
       "syn": "Biểu thị một sự việc tiến triển/thay đổi thì sự việc khác cũng tiến triển/thay đổi theo (đôi khi dẫn tới kết quả ngoài dự đoán)",
       "ex": "日本語を 勉強すれば、勉強するほど 頭が おかしくなる。 / 生活が 便利に なれば なるほど 電気を 使います。 / 給料や ボーナスは 多ければ 多いほど いいです。"
     }

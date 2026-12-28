@@ -368,7 +368,7 @@
     {
       "n": 6,
       "t": "N1 の N2",
-      "syn": "N1 của N2",
+      "syn": "N2 của N1",
       "ex": "リンさんは ABCかいしゃの しゃいんです。 / ポンさんは コベびょういんの いしゃです。",
       "note": "N1 bổ nghĩa, xác định phạm vi/nơi trực thuộc cho N2 (có thể rút gọn như ABCの しゃいんです)."
     }

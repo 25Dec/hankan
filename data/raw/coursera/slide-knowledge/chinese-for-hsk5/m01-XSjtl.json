@@ -9,20 +9,90 @@
   "durationSec": 625,
   "extractedFromSlides": true,
   "vocabFromSlides": [
-    { "w": "中心", "p": "zhōngxīn", "mEn": "n. center", "mVi": "trung tâm" },
-    { "w": "票务", "p": "piàowù", "mEn": "n. ticketing", "mVi": "bán vé, dịch vụ vé" },
-    { "w": "订", "p": "dìng", "mEn": "v. to book; to order", "mVi": "đặt (vé, phòng)" },
-    { "w": "香港", "p": "Xiānggǎng", "mEn": "n. Hong Kong", "mVi": "Hồng Kông" },
-    { "w": "机票", "p": "jīpiào", "mEn": "n. plane ticket", "mVi": "vé máy bay" },
-    { "w": "辛苦", "p": "xīnkǔ", "mEn": "adj. hard; toilsome", "mVi": "vất vả" },
-    { "w": "机场", "p": "jīchǎng", "mEn": "n. airport", "mVi": "sân bay" },
-    { "w": "接", "p": "jiē", "mEn": "v. to pick sb. up", "mVi": "đón" },
-    { "w": "航班", "p": "hángbān", "mEn": "n. scheduled flight", "mVi": "chuyến bay" },
-    { "w": "准时", "p": "zhǔnshí", "mEn": "adj. on time; punctual", "mVi": "đúng giờ" },
-    { "w": "行李", "p": "xíngli", "mEn": "n. baggage; luggage", "mVi": "hành lý" },
-    { "w": "到达", "p": "dàodá", "mEn": "v. to arrive at", "mVi": "đến nơi, tới (địa điểm)" },
-    { "w": "达到", "p": "dádào", "mEn": "v. to achieve; to reach", "mVi": "đạt tới (mục tiêu, tiêu chuẩn)" },
-    { "w": "晕", "p": "yūn", "mEn": "adj./v. dizzy; seasick/carsick/airsick", "mVi": "chóng mặt, say (xe/tàu/máy bay)" }
+    {
+      "w": "中心",
+      "p": "zhōngxīn",
+      "mEn": "n. center",
+      "mVi": "trung tâm"
+    },
+    {
+      "w": "票务",
+      "p": "piàowù",
+      "mEn": "n. ticketing",
+      "mVi": "bán vé, dịch vụ vé"
+    },
+    {
+      "w": "订",
+      "p": "dìng",
+      "mEn": "v. to book; to order",
+      "mVi": "đặt (vé, phòng)"
+    },
+    {
+      "w": "香港",
+      "p": "Xiānggǎng",
+      "mEn": "n. Hong Kong",
+      "mVi": "Hồng Kông"
+    },
+    {
+      "w": "机票",
+      "p": "jīpiào",
+      "mEn": "n. plane ticket",
+      "mVi": "vé máy bay"
+    },
+    {
+      "w": "辛苦",
+      "p": "xīnkǔ",
+      "mEn": "adj. hard; toilsome",
+      "mVi": "vất vả"
+    },
+    {
+      "w": "机场",
+      "p": "jīchǎng",
+      "mEn": "n. airport",
+      "mVi": "sân bay"
+    },
+    {
+      "w": "接",
+      "p": "jiē",
+      "mEn": "v. to pick sb. up",
+      "mVi": "đón"
+    },
+    {
+      "w": "航班",
+      "p": "hángbān",
+      "mEn": "n. scheduled flight",
+      "mVi": "chuyến bay"
+    },
+    {
+      "w": "准时",
+      "p": "zhǔnshí",
+      "mEn": "adj. on time; punctual",
+      "mVi": "đúng giờ"
+    },
+    {
+      "w": "行李",
+      "p": "xíngli",
+      "mEn": "n. baggage; luggage",
+      "mVi": "hành lý"
+    },
+    {
+      "w": "到达",
+      "p": "dàodá",
+      "mEn": "v. to arrive at",
+      "mVi": "đến nơi, tới (địa điểm)"
+    },
+    {
+      "w": "达到",
+      "p": "dádào",
+      "mEn": "v. to achieve; to reach",
+      "mVi": "đạt tới (mục tiêu, tiêu chuẩn)"
+    },
+    {
+      "w": "晕",
+      "p": "yūn",
+      "mEn": "adj./v. dizzy; seasick/carsick/airsick",
+      "mVi": "chóng mặt, say (xe/tàu/máy bay)"
+    }
   ],
   "grammarFromSlides": [
     {
@@ -45,7 +115,7 @@
         },
         {
           "zh": "他晕船，也晕车，但是不晕机。",
-          "p": "Tā yūnchuán, yě yūnchē, dànshì bù yūnjī.",
+          "p": "Tā yùnchuán, yě yùnchē, dànshì bù yùnjī.",
           "en": "He gets seasick and carsick, but not airsick.",
           "vi": "Anh ấy say tàu thủy, cũng say ô tô, nhưng không say máy bay."
         }

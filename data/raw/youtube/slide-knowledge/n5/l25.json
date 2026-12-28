@@ -57,8 +57,8 @@
       "w": "足ります",
       "r": "たります",
       "m": "đủ",
-      "ex": "カードの おかねが たりないだと おもいますよ。",
-      "note": "Slide viết nhầm たりないだと / 足りないだと思いますよ (đúng ngữ pháp là たりないと / 足りないと思いますよ)."
+      "ex": "カードの おかねが たりないと おもいますよ。",
+      "note": "Đã bỏ だ thừa trước と思います (slide gốc Minato viết nhầm たりないだと)."
     },
     {
       "n": 5,
@@ -80,7 +80,7 @@
       "w": "億",
       "r": "おく",
       "m": "một trăm triệu",
-      "ex": "おくえんが あったら、いえを かいます。",
+      "ex": "いちおくえんが あったら、いえを かいます。",
       "exVi": "Nếu có 100 triệu yên, tôi sẽ mua nhà."
     },
     {
@@ -147,8 +147,8 @@
       "n": 1,
       "t": "MĐ1（Quá khứ thể thông thường）ら、MĐ2。",
       "syn": "Nếu MĐ1 thì MĐ2",
-      "ex": "日本語を 勉強する時、なにが わからなかったら、先生に 聞いてください。 (Khi học tiếng Nhật, nếu không hiểu hãy hỏi thầy cô giáo.) / 薬を 飲んだら、調子が よくなるよ。 (Nếu uống thuốc thì tình trạng sẽ khá lên.) / 暇なら、部屋を 掃除してください。 (Nếu rảnh thì hãy dọn dẹp phòng đi.)",
-      "note": "Bảng chia quá khứ thể thông thường + ら trên slide: Aい → かったら, Aな → だったら (ví dụ 4 dùng なら), N → だったら, Vた → たら, Vなかった → なかったら. Dùng đưa ra tình huống giả định (có thể thêm もし ở đầu câu)."
+      "ex": "日本語を 勉強する時、なにか わからなかったら、先生に 聞いてください。 (Khi học tiếng Nhật, nếu có gì không hiểu hãy hỏi thầy cô giáo.) / 薬を 飲んだら、調子が よくなるよ。 (Nếu uống thuốc thì tình trạng sẽ khá lên.) / 暇なら、部屋を 掃除してください。 (Nếu rảnh thì hãy dọn dẹp phòng đi.)",
+      "note": "Bảng chia quá khứ thể thông thường + ら trên slide: Aい → かったら, Aな → だったら (ví dụ 3 dùng なら), N → だったら, Vた → たら, Vなかった → なかったら. Dùng đưa ra tình huống giả định (có thể thêm もし ở đầu câu)."
     },
     {
       "n": 2,
@@ -175,7 +175,7 @@
       "n": 5,
       "t": "～も、MĐ2（Vても／Vなくても／Aくても／Aなでも／Nでも、MĐ2）。",
       "syn": "Cho dù ～ thì (cũng) MĐ2",
-      "ex": "雨が 降っても、友達と 遊びに行きます。 (Dù trời mưa tôi vẫn đi chơi với bạn bè.) / 眠くても、勉強しなければなりません。 (Dù buồn ngủ nhưng tôi vẫn phải học bài.) / 彼は 有名な人に なっても、彼と 結婚しません。 (Dù anh ấy trở thành người nổi tiếng thì tôi cũng không kết hôn với anh ấy.)",
+      "ex": "雨が 降っても、友達と 遊びに行きます。 (Dù trời mưa tôi vẫn đi chơi với bạn bè.) / 眠くても、勉強しなければなりません。 (Dù buồn ngủ nhưng tôi vẫn phải học bài.) / 彼が 有名な人に なっても、彼と 結婚しません。 (Dù anh ấy trở thành người nổi tiếng thì tôi cũng không kết hôn với anh ấy.)",
       "note": "Biểu thị một kết quả trái với nhận định thông thường của mọi người, hoặc một việc đáng lẽ phải xảy ra nhưng lại không xảy ra. Slide luyện tập câu 3 viết nhầm 彼らは và に なくても (thầy giáo đính chính đọc là 彼は và なっても)."
     }
   ]

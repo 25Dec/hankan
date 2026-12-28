@@ -202,7 +202,8 @@
       "n": 1,
       "t": "Thể thông thường (普通形 / TTT) và lưu ý sử dụng",
       "syn": "Dùng với bạn bè thân thiết, người trong gia đình; không dùng với khách hàng, cấp trên",
-      "note": "So sánh với thể lịch sự (丁寧). Khi ký hiệu chung: TTT gồm VTTT, AいTTT, AなTTT, NTTT."
+      "note": "So sánh với thể lịch sự (丁寧). Khi ký hiệu chung: TTT gồm VTTT, AいTTT, AなTTT, NTTT.",
+      "ex": "東京へ 行きます ↔ 東京へ 行く / 暑いです ↔ 暑い / きれいです ↔ きれいだ / 雨です ↔ 雨だ"
     },
     {
       "n": 2,
@@ -226,7 +227,7 @@
       "n": 5,
       "t": "Chuyển đuôi các mẫu câu (CTNP) sang TTT",
       "syn": "Dựa trên nguyên tắc chuyển A, N, V để đưa toàn bộ mẫu câu sang TTT",
-      "ex": "Vることができます → Vることができる / Vたことがあります → Vたことがある / Vたり、たりします → Vたり、たりする / Aい・Aな・Nなります → Aい・Aな・Nなる"
+      "ex": "Vることができます → Vることができる / Vたことがあります → Vたことがある / V1たり、V2たりします → V1たり、V2たりする / Aい(bỏ い)くなります → Aい(bỏ い)くなる / Aな・Nになります → Aな・Nになる"
     },
     {
       "n": 6,

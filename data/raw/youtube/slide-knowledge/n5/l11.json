@@ -218,8 +218,8 @@
       "w": "封筒",
       "r": "ふうとう",
       "m": "phong bì",
-      "note": "Slide viết trợ từ が trong ví dụ, chuẩn ngữ pháp là を",
-      "ex": "ふうとうが なんまい かいましたか？"
+      "note": "Đã chuẩn hóa trợ từ を (slide gốc Minato ghi nhầm が).",
+      "ex": "ふうとうを なんまい かいましたか？"
     },
     {
       "n": 20,
@@ -338,7 +338,7 @@
       "w": "～か月",
       "r": "～かげつ",
       "m": "～ tháng",
-      "ex": "いままで さんかげつ にほんごを べんきょうします。"
+      "ex": "いままで さんかげつ にほんごを べんきょうしました。"
     },
     {
       "n": 36,
@@ -467,14 +467,14 @@
       "n": 3,
       "t": "Câu hỏi có từ để hỏi (いくつ／なん＋LT／どのくらい)",
       "syn": "Hỏi số lượng hoặc khoảng thời gian mất bao lâu",
-      "ex": "Bố tôi đi làm bằng xe bus chỉ mất 15 phút. / Từ nhà bạn đến trường mất bao lâu? Chỉ mất 5 phút thôi.",
+      "ex": "父は バスで 会社へ 行きます。15分ぐらい かかります。 / うちから 学校まで どのくらい かかりますか。5分ぐらいです。",
       "note": "Trên slide #2 còn liệt kê mẫu 〈期間〉 Vます."
     },
     {
       "n": 4,
       "t": "Khoảng thời gian / Lượng từ + ぐらい",
       "syn": "Khoảng ～ (thêm sau lượng từ để biểu thị con số đại khái)",
-      "ex": "きのう、りんごを 12ぐらい 買いました。 / 私の会社に 30人ぐらい います。 / 本棚に 15本ぐらい あります。"
+      "ex": "きのう、りんごを 12こぐらい 買いました。 / 私の会社に 30人ぐらい います。 / 本棚に 15本ぐらい あります。"
     },
     {
       "n": 5,
@@ -486,13 +486,14 @@
       "n": 6,
       "t": "〈期間〉に 〈～回〉 Vます。",
       "syn": "Tần suất thực hiện hành động (trong khoảng thời gian ～ làm ～ lần)",
-      "ex": "Tháng này tôi về quê 5 lần. / 1 năm Hoa đi du lịch 3 lần. / 1 tuần tôi gặp người yêu 6 lần."
+      "ex": "1か月に 2回 映画を 見ます。 / 1年に 3回 旅行します。"
     },
     {
       "n": 7,
       "t": "～だけ",
       "syn": "Chỉ ～",
-      "note": "Có trong mục lục slide #2 và Chapter 9 của transcript; không có slide chi tiết trong các khung hình đã trích xuất."
+      "note": "Có trong mục lục slide #2 và Chapter 9 của transcript; không có slide chi tiết trong các khung hình đã trích xuất.",
+      "ex": "休みは 日曜日だけです。"
     }
   ]
 }

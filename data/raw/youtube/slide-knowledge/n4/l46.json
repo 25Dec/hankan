@@ -223,7 +223,7 @@
       "w": "転びます",
       "r": "ころびます",
       "m": "ngã",
-      "note": "Bổ sung từ transcript 31:33 (ASR ghi \"thim kimas\" / ngã; từ Minna 2 bài 46 là 転びます ころびます, nên đối chiếu video)."
+      "note": "Đã đối chiếu frame gốc 32:02: slide ghi đúng (転びます) ころびます."
     },
     {
       "n": 29,
@@ -237,7 +237,7 @@
       "w": "慌てて",
       "r": "あわてて",
       "m": "vội vàng",
-      "note": "Bổ sung từ transcript 31:50 (ASR chỉ ghi nghĩa \"vội vàng\"; cần đối chiếu video xem slide ghi 慌てて hay 急いで)."
+      "note": "Đã đối chiếu frame gốc 32:02: slide ghi đúng (慌てて) あわてて."
     },
     {
       "n": 31,
@@ -276,7 +276,8 @@
     {
       "n": 4,
       "t": "Vた + ばかりです",
-      "syn": "Mới, vừa mới (hành động kết thúc chưa lâu theo cảm giác chủ quan của người nói — khác Vたところ)"
+      "syn": "Mới, vừa mới (hành động kết thúc chưa lâu theo cảm giác chủ quan của người nói — khác Vたところ)",
+      "ex": "先月 日本へ 来たばかりです。 / さっき 昼ご飯を 食べたばかりです。"
     },
     {
       "n": 5,

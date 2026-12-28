@@ -14,7 +14,7 @@
       "videoId": "tN-76BEKp_c",
       "videoTitle": "Minna vocabulary 1 - Lesson 24 - Learn Japanese Minna no nihongo 1 | Learn basic Japanese N5 for ...",
       "videoUrl": "https://www.youtube.com/watch?v=tN-76BEKp_c&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=24",
-      "durationSec": 1186.0,
+      "durationSec": 1186,
       "slideCount": 28
     },
     "grammar": {
@@ -24,7 +24,7 @@
       "videoId": "jrLHhG4OFW8",
       "videoTitle": "Minna Grammar 1 - Lesson 24 - Learn Japanese Minna No Nihongo 1 | Learn basic Japanese N5 for free",
       "videoUrl": "https://www.youtube.com/watch?v=jrLHhG4OFW8&list=PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k&index=24",
-      "durationSec": 3181.0,
+      "durationSec": 3181,
       "slideCount": 10
     }
   },
@@ -128,14 +128,14 @@
       "w": "ホームステイ",
       "r": "ホームステイ",
       "m": "homestay",
-      "ex": "ホームステイに すみたいです。"
+      "ex": "ホームステイを したいです。"
     },
     {
       "n": 15,
       "w": "全部",
       "r": "ぜんぶ",
       "m": "toàn bộ, tất cả",
-      "ex": "ぜんぶで たべました。"
+      "ex": "ぜんぶ たべました。"
     },
     {
       "n": 16,

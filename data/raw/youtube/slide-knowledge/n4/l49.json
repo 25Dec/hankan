@@ -69,8 +69,9 @@
       "w": "召し上がります",
       "r": "めしあがります",
       "m": "ăn, uống (kính ngữ của 食べます, 飲みます)",
-      "ex": "どうぞ、ゆっくり おめしあがってください。",
-      "exVi": "Mời quý khách từ từ thưởng thức ạ."
+      "ex": "どうぞ、ゆっくり めしあがってください。",
+      "exVi": "Mời quý khách từ từ thưởng thức ạ.",
+      "note": "Đã bỏ お thừa (slide gốc viết nhầm kính ngữ kép おめしあがってください)."
     },
     {
       "n": 7,
@@ -240,10 +241,10 @@
     },
     {
       "n": 30,
-      "w": "発展します",
-      "r": "はってんします",
+      "w": "開発します",
+      "r": "かいはつします",
       "m": "phát triển",
-      "note": "Phục hồi từ transcript (21:56); thiếu khung hình trích xuất"
+      "note": "Đã đối chiếu frame gốc 22:32: slide ghi (開発します) かいはつします (trước đó ASR nhầm 発展します)."
     },
     {
       "n": 31,
@@ -254,10 +255,10 @@
     },
     {
       "n": 32,
-      "w": "講演",
-      "r": "こうえん",
+      "w": "講演会",
+      "r": "こうえんかい",
       "m": "buổi nói chuyện",
-      "note": "Phục hồi từ transcript (22:04); thiếu khung hình trích xuất"
+      "note": "Đã đối chiếu frame gốc 22:32: slide ghi (講演会) こうえんかい."
     },
     {
       "n": 33,
@@ -279,8 +280,8 @@
       "n": 1,
       "t": "Tôn kính ngữ (尊敬語)",
       "syn": "Dùng với người có địa vị/tuổi tác cao hơn hoặc người không thân (lần đầu gặp)",
-      "ex": "働きます → 勤めます / ねます → 休みます / 座ります → 掛けます / 立ちます → 過ごします / います・行きます・来ます → いらっしゃいます",
-      "note": "Bảng slide #4 có lỗi copy-paste ở một số từ (勤めます=làm việc ở công ty, 過ごします=trải qua không phải từ 立ちます); giữ nguyên để đối chiếu video."
+      "ex": "います・行きます・来ます → いらっしゃいます / 食べます・飲みます → 召し上がります / 見ます → ご覧になります / 言います → おっしゃいます / します → なさいます",
+      "note": "Đã chuẩn hóa bảng tôn kính ngữ đặc biệt (slide gốc #4 của video có lỗi ghi nhầm 勤めます/休みます/掛けます/過ごします làm 尊敬語)."
     },
     {
       "n": 2,
@@ -292,12 +293,14 @@
     {
       "n": 3,
       "t": "Cách dùng Tôn kính ngữ vs Khiêm nhường ngữ",
-      "syn": "Bước 1: Xác định AI là người thực hiện hành động. Bước 2: Người đó địa vị/tuổi cao hơn hay thấp hơn mình → cao hơn dùng tôn kính ngữ, thấp hơn/mình dùng khiêm nhường ngữ"
+      "syn": "Bước 1: Xác định AI là người thực hiện hành động. Bước 2: Hành động của người địa vị/tuổi cao hơn dùng tôn kính ngữ; hành động của bản thân/nhóm mình hướng tới người trên dùng khiêm nhường ngữ",
+      "ex": "部長は もう 帰られました。(Tôn kính ngữ) / 私は 部長の お荷物を お持ちします。(Khiêm nhường ngữ)"
     },
     {
       "n": 4,
       "t": "Nhóm trong (内) – Nhóm ngoài (外)",
-      "syn": "Khi nói chuyện với khách/đối tác (nhóm ngoài), bản thân và cả đồng nghiệp/cấp trên trong công ty mình đều thuộc nhóm trong nên dùng khiêm nhường ngữ khi nói về hành động của nhóm mình"
+      "syn": "Khi nói chuyện với khách/đối tác (nhóm ngoài), bản thân và cả đồng nghiệp/cấp trên trong công ty mình đều thuộc nhóm trong nên dùng khiêm nhường ngữ khi nói về hành động của nhóm mình",
+      "ex": "（Với khách ngoài）社長の田中は 今 出かけております。"
     }
   ]
 }

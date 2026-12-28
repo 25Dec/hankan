@@ -9,15 +9,60 @@
   "durationSec": 586,
   "extractedFromSlides": true,
   "vocabFromSlides": [
-    { "w": "琢磨", "p": "zuómo", "mEn": "v. to ponder; to mull over", "mVi": "suy ngẫm, nghiền ngẫm (琢磨图的意思)" },
-    { "w": "引申", "p": "yǐnshēn", "mEn": "v. to extend (the meaning of); to extrapolate", "mVi": "mở rộng, suy diễn thêm (引申和发挥)" },
-    { "w": "警示牌", "p": "jǐngshìpái", "mEn": "n. warning sign", "mVi": "biển cảnh báo" },
-    { "w": "斜杠", "p": "xiégàng", "mEn": "n. slash; diagonal stroke (/)", "mVi": "nét gạch chéo (biểu thị cấm)" },
-    { "w": "割裂", "p": "gēliè", "mEn": "v. to sever; to split apart; disjointed", "mVi": "chia cắt, rời rạc (两段内容是割裂的)" },
-    { "w": "荒凉", "p": "huāngliáng", "mEn": "adj. desolate; bleak", "mVi": "hoang vu, tiêu điều" },
-    { "w": "遗漏", "p": "yílòu", "mEn": "v. to omit; to leave out", "mVi": "bỏ sót (不要遗漏任何信息)" },
-    { "w": "扣题", "p": "kòutí", "mEn": "v. to stick to the topic/prompt", "mVi": "bám sát đề bài" },
-    { "w": "失策", "p": "shīcè", "mEn": "n./adj. unwise move; tactical mistake", "mVi": "thất sách, sai lầm (空着更加失策)" }
+    {
+      "w": "琢磨",
+      "p": "zuómo",
+      "mEn": "v. to ponder; to mull over",
+      "mVi": "suy ngẫm, nghiền ngẫm (琢磨图的意思)"
+    },
+    {
+      "w": "引申",
+      "p": "yǐnshēn",
+      "mEn": "v. to extend (the meaning of); to extrapolate",
+      "mVi": "mở rộng, suy diễn thêm (引申和发挥)"
+    },
+    {
+      "w": "警示牌",
+      "p": "jǐngshìpái",
+      "mEn": "n. warning sign",
+      "mVi": "biển cảnh báo"
+    },
+    {
+      "w": "斜杠",
+      "p": "xiégàng",
+      "mEn": "n. slash; diagonal stroke (/)",
+      "mVi": "nét gạch chéo (biểu thị cấm)"
+    },
+    {
+      "w": "割裂",
+      "p": "gēliè",
+      "mEn": "v. to sever; to split apart; disjointed",
+      "mVi": "chia cắt, rời rạc (两段内容是割裂的)"
+    },
+    {
+      "w": "荒凉",
+      "p": "huāngliáng",
+      "mEn": "adj. desolate; bleak",
+      "mVi": "hoang vu, tiêu điều"
+    },
+    {
+      "w": "遗漏",
+      "p": "yílòu",
+      "mEn": "v. to omit; to leave out",
+      "mVi": "bỏ sót (不要遗漏任何信息)"
+    },
+    {
+      "w": "扣题",
+      "p": "kòutí",
+      "mEn": "v. to stick to the topic/prompt",
+      "mVi": "bám sát đề bài"
+    },
+    {
+      "w": "失策",
+      "p": "shīcè",
+      "mEn": "n./adj. unwise move; tactical mistake",
+      "mVi": "thất sách, sai lầm (空着更加失策)"
+    }
   ],
   "grammarFromSlides": [
     {
@@ -34,7 +79,7 @@
         },
         {
           "zh": "【例二：绿油油青山山路 + 弯道交通标志牌】切忌未仔细观察而误写成\"沙漠、荒凉\"；实在没时间时直接客观描述画面内容，绝不留白。",
-          "p": "Lǜyóuyóu de qīngshān shānlù hé wāndào jiāotōng biāozhìpái (fēi shāmò huāngliáng).",
+          "p": "Lǜyōuyōu de qīngshān shānlù hé wāndào jiāotōng biāozhìpái (fēi shāmò huāngliáng).",
           "en": "Green mountain road with curve sign—observe details carefully instead of misreading it as a 'desolate desert'.",
           "vi": "Đường núi nhựa đẹp giữa núi xanh và biển báo khúc cua — quan sát kỹ để không viết nhầm thành 'sa mạc hoang vu'."
         }

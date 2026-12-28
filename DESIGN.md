@@ -2,34 +2,35 @@
 name: Hankan
 description: Modern two-color bilingual print dictionary for parallel HSK 1–6 and JLPT N5–N4 study.
 colors:
-  paper-bg: "#f4f6f9"
+  paper-bg: "#f3f7f4"
   sheet-white: "#ffffff"
-  surface-muted: "#eef2f6"
-  surface-secondary: "#edf1f6"
-  ink-navy: "#141c2b"
-  ink-muted: "#506078"
-  rail-navy: "#162236"
-  rail-elevated: "#22324d"
-  rail-fg: "#e7edf5"
-  rail-muted: "#9eb1cc"
-  rule-border: "#d4dce6"
-  rule-subtle: "#e4eaf2"
-  input-border: "#c6d0de"
-  cinnabar-zh: "#ad2c20"
-  cinnabar-soft: "#fcf1ef"
-  cinnabar-border: "#eac4be"
-  indigo-teal-ja: "#145670"
-  indigo-teal-soft: "#edf5f8"
-  indigo-teal-border: "#b8d6e3"
-  ochre-warn: "#8f4604"
-  ochre-soft: "#fef5e3"
+  surface-muted: "#ebf2ee"
+  surface-secondary: "#e8f1ec"
+  ink-pine: "#13231c"
+  ink-muted: "#4a6357"
+  primary-pine: "#144532"
+  rail-pine: "#112920"
+  rail-elevated: "#1b3d30"
+  rail-fg: "#e6f2ec"
+  rail-muted: "#96b8a8"
+  rule-border: "#cde0d5"
+  rule-subtle: "#dfece4"
+  input-border: "#b8d1c3"
+  terracotta-zh: "#a63222"
+  terracotta-soft: "#fcf2ef"
+  terracotta-border: "#e8c5bc"
+  ocean-teal-ja: "#12576b"
+  ocean-teal-soft: "#edf6f8"
+  ocean-teal-border: "#b6d7e0"
+  ochre-warn: "#8d4805"
+  ochre-soft: "#fef5e4"
   ochre-border: "#e6c27a"
-  pine-ok: "#135e42"
-  pine-soft: "#ebf6f1"
-  pine-border: "#b1dbc8"
-  plum-custom: "#563291"
-  plum-soft: "#f4effb"
-  plum-border: "#d4c3ed"
+  jade-ok: "#156a46"
+  jade-soft: "#e9f7f0"
+  jade-border: "#aadac4"
+  plum-custom: "#5a388c"
+  plum-soft: "#f4f0fb"
+  plum-border: "#d4c5ec"
 typography:
   page-title:
     fontFamily: "Be Vietnam Pro, PingFang SC, Microsoft YaHei, Hiragino Sans, Yu Gothic, system-ui, sans-serif"
@@ -128,37 +129,28 @@ components:
 # Design System: Hankan
 
 ## Overview
-**Creative North Star: "Song ngữ Ấn phẩm — The Two-Color Bilingual Print Dictionary"**
+**Creative North Star: "Song ngữ Ấn phẩm · Rừng Thông & Giấy Trúc — Forest Pine & Bamboo Paper"**
 
-Hankan is styled as a disciplined, flat-printed reference tool where Chinese (HSK 1–6) and Japanese (JLPT N5–N4) never blur into undifferentiated prose. A deep ink-navy navigation rail anchors the workspace like a cloth spine, while cool uncoated paper hosts flat white ruled sheets divided by crisp 1px hairlines. Every color carries linguistic or semantic meaning so a learner scanning a lesson, lookup table, or FSRS flashcard can immediately distinguish Mandarin, Japanese, true cognates, and false-friend traps in milliseconds.
-
-The system deliberately rejects document-like density, pastel pill soup, soft drop shadows under bordered cards, one-sided left border stripes, and Unicode emoji icons. Controls stay flat, keyboard-accessible, and quiet until interacted with, reserving cinnabar-vermilion, indigo-teal, ochre-amber, and pine-green ink strictly for language tracks and study status.
-
-**Key Characteristics:**
-- Persistent ink-navy navigation rail (`#162236`) on desktop paired with a compact single-line mobile top bar.
-- Uncoated cool-paper workspace (`#f4f6f9` light, `#0e1420` dark) with flat ruled sheets (`1px #d4dce6` / `#27344b`).
-- Strict two-color language coding: cinnabar-vermilion (`#ad2c20`) for Chinese HSK, indigo-teal (`#145670`) for Japanese JLPT.
-- Full-border tinted alert boxes with vector `AlertTriangle` icons for false-friend traps (`#8f4604` on `#fef5e3`).
-- `Be Vietnam Pro` UI typography with CJK system fallbacks and `tabular-nums` across all counts, lesson numbers, and SRS intervals.
+Hankan is styled as a disciplined, flat-printed reference tool in a Wood-element (Mệnh Mộc) forest-pine and bamboo-paper palette where Chinese (HSK 1–6) and Japanese (JLPT N5–N4) never blur into undifferentiated prose. A deep forest-pine navigation rail (`#112920`) anchors the workspace like a cloth spine, while bamboo-tinted uncoated paper (`#f3f7f4` light, `#0c1612` dark) hosts flat white ruled sheets divided by crisp 1px moss-tinted hairlines. Every color carries linguistic or semantic meaning so a learner scanning a lesson, lookup table, or FSRS flashcard can immediately distinguish Mandarin, Japanese, true cognates, and false-friend traps in milliseconds.
 
 ## Colors
-Restrained cool paper neutrals paired with high-contrast print-ink accents calibrated for WCAG AA (≥ 4.5:1) in both light and dark modes.
+Restrained bamboo-paper neutrals paired with deep forest-pine primary controls and high-contrast print-ink accents calibrated for WCAG AA (≥ 4.5:1) in both light and dark modes.
 
 ### Primary & Bilingual Language Tracks
-- **Ink Navy (`#162236`)**: Persistent desktop rail spine, mobile top bar, and primary action buttons (`#e8eef6` text on dark primary inversion).
-- **Cinnabar Vermilion (`#ad2c20`, dark `#f28479`)**: Chinese HSK track, headwords, active HSK level underline, and due-SRS rail badge. Soft tint `#fcf1ef` (dark `#2a1718`), border `#eac4be` (dark `#5e2d2d`).
-- **Indigo Teal (`#145670`, dark `#6cc0df`)**: Japanese JLPT track, headwords, JLPT links, text selection/caret accent, and semantic mapping badges. Soft tint `#edf5f8` (dark `#102532`), border `#b8d6e3` (dark `#214c61`).
+- **Forest Pine (`#112920` rail, `#144532` primary; dark `#08110d` rail, `#63c998` primary)**: Persistent desktop rail spine, mobile top bar, neutral active tab underlines, focus rings, and primary action buttons.
+- **Terracotta Cinnabar (`#a63222`, dark `#f08b7c`)**: Chinese HSK track, headwords, active HSK level underline, and due-SRS rail badge. Soft tint `#fcf2ef` (dark `#2a1917`), border `#e8c5bc` (dark `#5c312b`).
+- **Deep Ocean Teal (`#12576b`, dark `#69c4dc`)**: Japanese JLPT track (Thủy sinh Mộc), headwords, active JLPT tab underline, kana/kanji tiles, and linked video references. Soft tint `#edf6f8` (dark `#0f262e`), border `#b6d7e0` (dark `#214f5e`).
 
 ### Semantic Feedback
-- **Ochre Amber (`#8f4604`, dark `#f0b657`)**: False-friend traps (`Bẫy chữ`), destructive-overwrite confirmation banners, and "Hard" SRS grade. Soft tint `#fef5e3` (dark `#2a2010`), border `#e6c27a` (dark `#63491b`).
-- **Pine Green (`#135e42`, dark `#61cb9d`)**: Cognate pairs (`Đồng gốc`), completed lessons, "In SRS" state, and "Good" SRS grade. Soft tint `#ebf6f1` (dark `#10271e`), border `#b1dbc8` (dark `#20523d`).
-- **Plum Custom (`#563291`, dark `#be9df2`)**: User-created custom mappings (`Tùy chỉnh`). Soft tint `#f4effb` (dark `#221936`), border `#d4c3ed` (dark `#493374`).
+- **Jade Green (`#156a46`, dark `#63cf9d`)**: Cognate pairs (`Đồng gốc`), completed lessons, text selection/caret accent, "In SRS" state, and "Good" SRS grade. Soft tint `#e9f7f0` (dark `#102a1f`), border `#aadac4` (dark `#21563f`).
+- **Ochre Amber (`#8d4805`, dark `#f0b95c`)**: False-friend traps (`Bẫy chữ`), destructive-overwrite confirmation banners, and "Hard" SRS grade. Soft tint `#fef5e4` (dark `#2a2110`), border `#e6c27a` (dark `#634b1d`).
+- **Plum Custom (`#5a388c`, dark `#be9df2`)**: User-created custom mappings (`Tùy chỉnh`). Soft tint `#f4f0fb` (dark `#221936`), border `#d4c5ec` (dark `#493374`).
 
 ### Neutrals
-- **Paper Background (`#f4f6f9`, dark `#0e1420`)**: Main scrollable reading surface.
-- **Sheet White (`#ffffff`, dark `#151e2e`)**: Ruled dictionary sheets, cards, inputs, and table bodies.
-- **Rule Border (`#d4dce6`, dark `#27344b`)** and **Subtle Rule (`#e4eaf2`, dark `#1f2b3f`)**: Outer frames and internal row/column dividers.
-- **Ink Text (`#141c2b`, dark `#e8eef6`)** and **Muted Ink (`#506078`, dark `#96a8c3`)**: Body text, metadata, and secondary labels.
+- **Bamboo Paper (`#f3f7f4`, dark `#0c1612`)**: Main scrollable reading surface.
+- **Sheet White (`#ffffff`, dark `#12201a`)**: Ruled dictionary sheets, cards, inputs, and table bodies.
+- **Rule Border (`#cde0d5`, dark `#243d32`)** and **Subtle Rule (`#dfece4`, dark `#1c3128`)**: Outer frames and internal row/column dividers.
+- **Pine Ink (`#13231c`, dark `#e4f0ea`)** and **Muted Pine (`#4a6357`, dark `#8eb09f`)**: Body text, metadata, and secondary labels.
 
 ### Named Rules
 **The One Ink Per Language Rule.** Never swap or blend Chinese and Japanese track colors: HSK headwords and tags always read in cinnabar-vermilion (`--zh`), while JLPT headwords, kana/kanji tiles, and linked video references always read in indigo-teal (`--ja`).

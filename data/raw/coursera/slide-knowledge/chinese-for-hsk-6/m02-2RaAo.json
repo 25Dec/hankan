@@ -9,13 +9,48 @@
   "durationSec": 451,
   "extractedFromSlides": true,
   "vocabFromSlides": [
-    { "w": "以免", "p": "yǐmiǎn", "mEn": "conj. in order to avoid; lest (formal)", "mVi": "để tránh, kẻo (văn viết)" },
-    { "w": "免得", "p": "miǎnde", "mEn": "conj. so as not to; so as to avoid", "mVi": "khỏi phải, để khỏi (thiên khẩu ngữ)" },
-    { "w": "以便", "p": "yǐbiàn", "mEn": "conj. so that; in order to", "mVi": "để tiện, nhằm mục đích" },
-    { "w": "以至", "p": "yǐzhì", "mEn": "conj. down to; to such an extent that (neutral/deep degree)", "mVi": "đến mức mà, tới nỗi (chỉ mức độ sâu)" },
-    { "w": "以致", "p": "yǐzhì", "mEn": "conj. so that; as a result (usually negative outcome)", "mVi": "dẫn đến, đến nỗi (hậu quả xấu)" },
-    { "w": "尚且", "p": "shàngqiě", "mEn": "conj. even; still (paired with 何况)", "mVi": "còn, huống hồ (尚且…何况…)" },
-    { "w": "况且", "p": "kuàngqiě", "mEn": "conj. moreover; besides; in addition", "mVi": "hơn nữa, vả lại (bổ sung lý do)" }
+    {
+      "w": "以免",
+      "p": "yǐmiǎn",
+      "mEn": "conj. in order to avoid; lest (formal)",
+      "mVi": "để tránh, kẻo (văn viết)"
+    },
+    {
+      "w": "免得",
+      "p": "miǎnde",
+      "mEn": "conj. so as not to; so as to avoid",
+      "mVi": "khỏi phải, để khỏi (thiên khẩu ngữ)"
+    },
+    {
+      "w": "以便",
+      "p": "yǐbiàn",
+      "mEn": "conj. so that; in order to",
+      "mVi": "để tiện, nhằm mục đích"
+    },
+    {
+      "w": "以至",
+      "p": "yǐzhì",
+      "mEn": "conj. down to; to such an extent that (neutral/deep degree)",
+      "mVi": "đến mức mà, tới nỗi (chỉ mức độ sâu)"
+    },
+    {
+      "w": "以致",
+      "p": "yǐzhì",
+      "mEn": "conj. so that; as a result (usually negative outcome)",
+      "mVi": "dẫn đến, đến nỗi (hậu quả xấu)"
+    },
+    {
+      "w": "尚且",
+      "p": "shàngqiě",
+      "mEn": "conj. even; still (paired with 何况)",
+      "mVi": "còn, huống hồ (尚且…何况…)"
+    },
+    {
+      "w": "况且",
+      "p": "kuàngqiě",
+      "mEn": "conj. moreover; besides; in addition",
+      "mVi": "hơn nữa, vả lại (bổ sung lý do)"
+    }
   ],
   "grammarFromSlides": [
     {
@@ -61,7 +96,7 @@
     {
       "t": "Liên từ tăng tiến HSK 6: 尚且…(又)何况…呢 (còn… huống chi…) vs 况且 (hơn nữa, bổ sung lý do)",
       "structure": "Vế nhẹ/dễ hơn + 尚且 + …，(又)何况 + Vế khó hơn + 呢！ | 理由1，况且 + 理由2，[Đề xuất/Kết luận]",
-      "useVi": "'尚且' đưa ra ví dụ ở mức cao hơn/rõ hơn làm nền rồi luôn hô ứng với '何况' ở vế sau (thường là câu phản vấn); '况且' đứng đầu vế 2 để bổ sung thêm một lý do thuyết phục nữa cho kết luận (trần thuật/đề nghị).",
+      "useVi": "'尚且' đưa ra ví dụ ở mức nhẹ/dễ/hiển nhiên hơn làm nền rồi luôn hô ứng với '何况' ở vế sau (thường là câu phản vấn); '况且' đứng đầu vế 2 để bổ sung thêm một lý do thuyết phục nữa cho kết luận (trần thuật/đề nghị).",
       "timeLabel": "06:42",
       "examples": [
         {

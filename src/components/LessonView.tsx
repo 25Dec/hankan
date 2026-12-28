@@ -8,10 +8,7 @@ import {
   BookOpen,
   Check,
   CheckCircle2,
-  ClipboardList,
   ExternalLink,
-  Languages,
-  MessageSquareText,
   RotateCcw,
   Sparkles,
   Volume2,
@@ -32,16 +29,19 @@ import {
   compactVideoLabel,
   generateLessonQuiz,
   getVocabItemSrsKeys,
-  isHskStructureLine,
   loadGrammarBundle,
   normalizeModuleTitle,
-  previewHskGrammarLines,
   stripLessonPrefix,
   type GrammarBundle,
 } from '@/lib/curriculum';
 import { unmappedSrsId } from '@/lib/srs';
 import { speakText } from '@/lib/text';
 import { HanziStrokeLink } from '@/components/HanziStrokeLink';
+import {
+  HanziFocusSection,
+  HskGrammarContent,
+  SlideDialoguesSection,
+} from '@/components/HskLessonSections';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
@@ -66,6 +66,7 @@ export interface LessonViewProps {
     quizResult?: { score: number; total: number },
   ) => Promise<{ addedSrs: number }>;
   onOpenLesson: (lesson: CurriculumLesson) => void;
+  nextPathStep?: { label: string; onOpen: () => void };
   onGoSrs: () => void;
 }
 
@@ -84,17 +85,6 @@ const GRAMMAR_KIND_META: Record<GrammarMapping['kind'], { label: string; badgeCl
   },
 };
 
-function formatHanziDiff(simp: string, trad: string, jp: string): string {
-  const parts: string[] = [];
-  if (trad !== simp && jp === trad) {
-    parts.push(`Phồn/Nhật ${trad}`);
-  } else {
-    if (trad !== simp) parts.push(`Phồn ${trad}`);
-    if (jp !== simp && jp !== trad) parts.push(`Nhật ${jp}`);
-  }
-  return parts.join(' · ');
-}
-
 export function LessonView({
   lesson,
   stage,
@@ -109,6 +99,7 @@ export function LessonView({
   onToggleSrs,
   onCompleteLesson,
   onOpenLesson,
+  nextPathStep,
   onGoSrs,
 }: LessonViewProps) {
   const [step, setStep] = useState<LessonStep>('study');
@@ -133,6 +124,7 @@ export function LessonView({
     setQuizCompleted(false);
     setSavedResult(null);
     setExcludedSrsIds(new Set());
+    window.scrollTo({ top: 0 });
   }, [lesson]);
 
   useEffect(() => {
@@ -152,6 +144,9 @@ export function LessonView({
   const vocabRows = useMemo(() => {
     const out: Array<{
       h: HskWord;
+      lessonP?: string;
+      lessonM?: string;
+      lessonMEn?: string;
       mappedPairs: Array<{ m: VocabMapping; j: JlptWord }>;
       srsKeys: string[];
     }> = [];
@@ -164,7 +159,14 @@ export function LessonView({
         const j = m ? index.jlptMap.get(m.jlptId) : undefined;
         if (m && j) mappedPairs.push({ m, j });
       }
-      out.push({ h, mappedPairs, srsKeys: getVocabItemSrsKeys(item) });
+      out.push({
+        h,
+        lessonP: item.lessonP,
+        lessonM: item.lessonM,
+        lessonMEn: item.lessonMEn,
+        mappedPairs,
+        srsKeys: getVocabItemSrsKeys(item),
+      });
     }
     return out;
   }, [lesson.vocabItems, mappingMap, index]);
@@ -272,16 +274,24 @@ export function LessonView({
         const idx = Number(e.key) - 1;
         if (idx >= 0 && idx < currentQ.options.length) {
           e.preventDefault();
-          handleSelectOption(currentQ.options[idx].id);
+          const optId = currentQ.options[idx].id;
+          setSelectedOptId(optId);
+          if (optId === currentQ.correctId) setScore((s) => s + 1);
         }
       } else if (e.key === 'Enter' || e.code === 'Space') {
         e.preventDefault();
-        handleNextQuestion();
+        if (qIdx + 1 < questions.length) {
+          setQIdx((i) => i + 1);
+          setSelectedOptId(null);
+        } else {
+          setQuizCompleted(true);
+          setStep('complete');
+        }
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  });
+  }, [step, currentQ, selectedOptId, qIdx, questions.length]);
 
   const stepsMeta: Array<{ id: LessonStep; num: number; label: string }> = hasQuiz
     ? [
@@ -294,45 +304,53 @@ export function LessonView({
         { id: 'complete', num: 2, label: 'Chốt bài' },
       ];
 
-  const mappedVocabCount = vocabRows.filter((r) => r.mappedPairs.length > 0).length;
-  const unmappedVocabCount = vocabRows.length - mappedVocabCount;
+  const mappedVocabRows = vocabRows.filter((r) => r.mappedPairs.length > 0);
+  const unmappedVocabRows = vocabRows.filter((r) => r.mappedPairs.length === 0);
+  const mappedVocabCount = mappedVocabRows.length;
+  const unmappedVocabCount = unmappedVocabRows.length;
 
   return (
     <div className="space-y-6">
-      {/* Ruled Lesson Header */}
-      <div className="flex flex-col gap-4 border-b border-border pb-4 lg:flex-row lg:items-start lg:justify-between">
+      {/* Unified Single-Block Lesson Header */}
+      <header className="flex flex-col gap-3 border-b border-border pb-4 lg:flex-row lg:items-start lg:justify-between">
         <div className="flex min-w-0 items-start gap-2.5">
           <Button type="button" variant="outline" size="icon" onClick={onBack} aria-label="Quay lại Lộ trình">
             <ArrowLeft className="size-4" />
           </Button>
           <div className="min-w-0 space-y-1">
-            <div className="flex flex-wrap items-center gap-1.5">
+            <div className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
               <Badge variant="zh">{stage.title}</Badge>
+              <span className="truncate">
+                {normalizeModuleTitle(lesson.source.moduleTitle, lesson.source.moduleIndex)}
+              </span>
               {progress && (
                 <Badge variant="ok">
                   <Check className="size-3" /> Đã xong
                 </Badge>
               )}
             </div>
-            <h1 className="text-xl font-extrabold tracking-tight sm:text-2xl">{stripLessonPrefix(lesson.title)}</h1>
-            <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground">
+            <h1 className="text-xl font-extrabold tracking-tight text-foreground sm:text-2xl">
+              {stripLessonPrefix(lesson.title)}
+            </h1>
+            <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-xs text-muted-foreground tabular-nums">
               <span>
-                {lesson.source.courseName} · {normalizeModuleTitle(lesson.source.moduleTitle, lesson.source.moduleIndex)}
+                {vocabRows.length} từ · {lesson.grammarItems.length} ngữ pháp
               </span>
+              <span className="text-border">·</span>
               <a
                 href={lesson.source.itemUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-semibold text-ja hover:underline"
+                className="inline-flex items-center gap-1 font-medium text-ja hover:underline"
               >
-                Mở nguồn Coursera
+                Nguồn Coursera
                 <ExternalLink className="size-3" />
               </a>
             </div>
           </div>
         </div>
 
-        <div className="flex shrink-0 items-center gap-1 rounded-lg border border-border bg-card p-1">
+        <div className="flex shrink-0 items-center gap-1 self-start rounded-lg border border-border bg-card p-1">
           {stepsMeta.map((s) => {
             const active = step === s.id;
             return (
@@ -355,42 +373,13 @@ export function LessonView({
             );
           })}
         </div>
-      </div>
+      </header>
 
       {/* STEP 1: STUDY */}
       {step === 'study' && (
         <div className="space-y-8">
           {/* A. Core Hanzi / Kanji 3-script strip */}
-          {lesson.hanzi.length > 0 && (
-            <section className="space-y-3">
-              <div className="flex flex-wrap items-center gap-2">
-                <Languages className="size-4 text-zh" />
-                <h2 className="text-sm font-bold tracking-tight">Hán tự trọng tâm ({lesson.hanzi.length})</h2>
-                <span className="text-xs text-muted-foreground">Bấm chữ Hán để xem thứ tự nét</span>
-              </div>
-              <div className="grid items-start gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
-                {lesson.hanzi.map((hz) => {
-                  const diff = formatHanziDiff(hz.simp, hz.trad, hz.jp);
-                  return (
-                    <Card key={`${hz.simp}-${hz.jp}`} className="p-3.5">
-                      <div className="flex min-w-0 items-baseline gap-2">
-                        <HanziStrokeLink text={hz.simp} className="text-3xl font-extrabold leading-none text-zh" />
-                        {diff && <span className="truncate text-[11px] text-muted-foreground">{diff}</span>}
-                      </div>
-                      {hz.meaning && (
-                        <p className="mt-2 truncate text-xs font-medium text-foreground/90">{hz.meaning}</p>
-                      )}
-                      {(hz.on || hz.kun) && (
-                        <p className="mt-0.5 truncate text-[11px] text-ja">
-                          {[hz.on ? `On: ${hz.on}` : '', hz.kun ? `Kun: ${hz.kun}` : ''].filter(Boolean).join(' · ')}
-                        </p>
-                      )}
-                    </Card>
-                  );
-                })}
-              </div>
-            </section>
-          )}
+          <HanziFocusSection hanzi={lesson.hanzi} showReadings />
 
           {/* B. Bilingual Ruled Vocabulary Sheet */}
           <section className="space-y-3">
@@ -411,42 +400,170 @@ export function LessonView({
                 Bài học này tập trung vào ngữ pháp và hội thoại, không có bảng từ vựng mới tách riêng.
               </Card>
             ) : (
-              <div className="overflow-hidden rounded-xl border border-border bg-card">
-                <div className="hidden grid-cols-2 border-b border-border bg-muted/60 text-[11px] font-bold uppercase tracking-wider md:grid">
-                  <div className="border-r border-border px-5 py-2.5 text-zh">Tiếng Trung · {lesson.hskLevel}</div>
-                  <div className="px-5 py-2.5 text-ja">Tiếng Nhật · JLPT N5–N4</div>
-                </div>
+              <div className="space-y-3">
+                {mappedVocabRows.length > 0 && (
+                  <div className="overflow-hidden rounded-xl border border-border bg-card">
+                    <div className="hidden grid-cols-2 border-b border-border bg-muted/60 text-[11px] font-bold uppercase tracking-wider md:grid">
+                      <div className="border-r border-border px-5 py-2.5 text-zh">Tiếng Trung · {lesson.hskLevel}</div>
+                      <div className="px-5 py-2.5 text-ja">Tiếng Nhật · JLPT N5–N4</div>
+                    </div>
 
-                <div className="divide-y divide-border">
-                  {vocabRows.map(({ h, mappedPairs, srsKeys }, idx) => {
-                    const inSrs = srsKeys.some((k) => srsMap.has(k));
-                    const primarySrsEntry =
-                      mappedPairs.length > 0
-                        ? { id: mappedPairs[0].m.id, hskId: h.id, jlptId: mappedPairs[0].j.id }
-                        : { id: unmappedSrsId(h.id), hskId: h.id, jlptId: '' };
-                    const isFalseFriend = mappedPairs.some((p) => p.m.kind === 'false_friend');
+                    <div className="divide-y divide-border">
+                      {mappedVocabRows.map(({ h, lessonP, lessonM, lessonMEn, mappedPairs, srsKeys }, idx) => {
+                        const inSrs = srsKeys.some((k) => srsMap.has(k));
+                        const primarySrsEntry = {
+                          id: mappedPairs[0].m.id,
+                          hskId: h.id,
+                          jlptId: mappedPairs[0].j.id,
+                        };
+                        const isFalseFriend = mappedPairs.some((p) => p.m.kind === 'false_friend');
+                        const displayP = lessonP ?? h.p;
+                        const displayM = lessonM ?? h.m;
+                        const displayMEn = lessonM ? lessonMEn : h.mEn;
 
-                    return (
-                      <article
-                        key={h.id}
-                        className={idx >= 10 ? 'deferred-card' : undefined}
-                      >
-                        <div className={mappedPairs.length > 0 ? 'grid grid-cols-1 md:grid-cols-2' : 'grid grid-cols-1'}>
-                          {/* Chinese Column */}
-                          <div
-                            className={`min-w-0 space-y-1 px-5 py-4 ${
-                              mappedPairs.length > 0 ? 'border-b border-border-subtle md:border-r md:border-b-0' : ''
+                        return (
+                          <article key={h.id} className={idx >= 10 ? 'deferred-card' : undefined}>
+                            <div className="grid grid-cols-1 md:grid-cols-2">
+                              <div className="min-w-0 space-y-1 border-b border-border-subtle px-5 py-4 md:border-r md:border-b-0">
+                                <div className="flex items-baseline justify-between gap-2">
+                                  <div className="flex min-w-0 flex-wrap items-baseline gap-2">
+                                    <HanziStrokeLink text={h.w} className="text-[26px] font-extrabold leading-tight text-zh" />
+                                    {h.trad && h.trad !== h.w && (
+                                      <span className="text-xs text-muted-foreground">({h.trad})</span>
+                                    )}
+                                  </div>
+                                  <div className="flex shrink-0 items-center gap-1">
+                                    <Button
+                                      type="button"
+                                      size="icon"
+                                      variant="ghost"
+                                      className="size-7 text-zh hover:bg-zh-soft"
+                                      aria-label={`Nghe tiếng Trung ${h.w}`}
+                                      onClick={() => speakText(h.w, 'zh-CN')}
+                                    >
+                                      <Volume2 className="size-4" />
+                                    </Button>
+                                    <Button
+                                      type="button"
+                                      size="sm"
+                                      variant={inSrs ? 'secondary' : 'outline'}
+                                      className={`h-7 px-2 text-[11px] ${inSrs ? 'border border-ok-border bg-ok-soft text-ok' : ''}`}
+                                      onClick={() => onToggleSrs(primarySrsEntry)}
+                                    >
+                                      {inSrs ? <Check className="size-3" /> : null}
+                                      {inSrs ? 'Đã SRS' : '+ SRS'}
+                                    </Button>
+                                  </div>
+                                </div>
+                                <div className="text-xs font-medium text-muted-foreground">{displayP}</div>
+                                <p className="pt-1 text-[13px] leading-relaxed text-foreground">
+                                  {displayM}
+                                  {displayMEn ? <span className="text-muted-foreground"> ({displayMEn})</span> : null}
+                                </p>
+                              </div>
+
+                              <div className="min-w-0 space-y-2 px-5 py-4">
+                                {mappedPairs.map(({ m, j }) => {
+                                  const yt = j.sources[0];
+                                  return (
+                                    <div key={m.id} className="space-y-1">
+                                      <div className="flex items-baseline justify-between gap-2">
+                                        <div className="flex min-w-0 flex-wrap items-baseline gap-2">
+                                          <span className="text-[26px] font-extrabold leading-tight text-ja">{j.w}</span>
+                                          <Badge variant="ja" className="text-[10px]">
+                                            {j.level}
+                                          </Badge>
+                                          <Badge className={KIND_META[m.kind].badgeClass}>
+                                            {m.kind === 'false_friend' && <AlertTriangle className="size-3" />}
+                                            {KIND_META[m.kind].label}
+                                          </Badge>
+                                        </div>
+                                        <Button
+                                          type="button"
+                                          size="icon"
+                                          variant="ghost"
+                                          className="size-7 shrink-0 text-ja hover:bg-ja-soft"
+                                          aria-label={`Nghe tiếng Nhật ${j.w}`}
+                                          onClick={() => speakText(j.w, 'ja-JP')}
+                                        >
+                                          <Volume2 className="size-4" />
+                                        </Button>
+                                      </div>
+                                      <div className="text-xs font-medium text-muted-foreground">{j.r}</div>
+                                      <p className="pt-1 text-[13px] leading-relaxed text-foreground">{j.m}</p>
+                                      {yt && (
+                                        <a
+                                          href={yt.videoUrl}
+                                          target="_blank"
+                                          rel="noopener noreferrer"
+                                          className="inline-flex max-w-full min-w-0 items-center gap-1 pt-0.5 text-[11px] font-medium text-ja hover:underline"
+                                        >
+                                          <ExternalLink className="size-3 shrink-0" />
+                                          <span className="min-w-0 truncate">
+                                            {compactVideoLabel(yt.videoTitle, yt.minnaLesson)}
+                                          </span>
+                                        </a>
+                                      )}
+                                    </div>
+                                  );
+                                })}
+                              </div>
+                            </div>
+
+                            {(isFalseFriend || mappedPairs.some((p) => p.m.note)) && (
+                              <div className="px-5 pb-3.5">
+                                <div
+                                  className={`flex items-start gap-2 rounded-lg border px-3 py-2 text-xs ${
+                                    isFalseFriend
+                                      ? 'border-warn-border bg-warn-soft text-warn'
+                                      : 'border-border-subtle bg-muted/45 text-muted-foreground'
+                                  }`}
+                                >
+                                  {isFalseFriend && <AlertTriangle className="mt-0.5 size-3.5 shrink-0" />}
+                                  <span className="leading-relaxed">
+                                    {mappedPairs.find((p) => p.m.note)?.m.note ||
+                                      'Cẩn thận bẫy chữ: cùng viết chữ Hán giống nhau nhưng nghĩa tiếng Trung và tiếng Nhật khác biệt.'}
+                                  </span>
+                                </div>
+                              </div>
+                            )}
+                          </article>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
+
+                {unmappedVocabRows.length > 0 && (
+                  <div className="space-y-2">
+                    {mappedVocabRows.length > 0 && (
+                      <h3 className="text-xs font-semibold text-muted-foreground">
+                        Từ chỉ có trong {lesson.hskLevel} ({unmappedVocabRows.length})
+                      </h3>
+                    )}
+                    <div className="grid gap-2.5 md:grid-cols-2">
+                      {unmappedVocabRows.map(({ h, lessonP, lessonM, lessonMEn, srsKeys }, idx) => {
+                        const inSrs = srsKeys.some((k) => srsMap.has(k));
+                        const primarySrsEntry = { id: unmappedSrsId(h.id), hskId: h.id, jlptId: '' };
+                        const displayP = lessonP ?? h.p;
+                        const displayM = lessonM ?? h.m;
+                        const displayMEn = lessonM ? lessonMEn : h.mEn;
+                        return (
+                          <article
+                            key={h.id}
+                            className={`rounded-xl border border-border bg-card p-4 ${
+                              idx >= 12 ? 'deferred-card' : ''
                             }`}
                           >
-                            <div className="flex items-baseline justify-between gap-2">
-                              <div className="flex min-w-0 flex-wrap items-baseline gap-2">
-                                <HanziStrokeLink text={h.w} className="text-[26px] font-extrabold leading-tight text-zh" />
-                                {h.trad && h.trad !== h.w && (
-                                  <span className="text-xs text-muted-foreground">({h.trad})</span>
-                                )}
-                                {mappedPairs.length === 0 && (
-                                  <span className="text-[11px] font-medium text-muted-foreground">Chỉ HSK</span>
-                                )}
+                            <div className="flex items-start justify-between gap-2">
+                              <div className="min-w-0 flex-1 space-y-0.5">
+                                <div className="flex flex-wrap items-baseline gap-2">
+                                  <HanziStrokeLink text={h.w} className="text-[24px] font-extrabold leading-tight text-zh" />
+                                  {h.trad && h.trad !== h.w && (
+                                    <span className="text-xs text-muted-foreground">({h.trad})</span>
+                                  )}
+                                </div>
+                                <div className="text-xs font-medium text-muted-foreground">{displayP}</div>
                               </div>
                               <div className="flex shrink-0 items-center gap-1">
                                 <Button
@@ -471,81 +588,16 @@ export function LessonView({
                                 </Button>
                               </div>
                             </div>
-                            <div className="text-xs font-medium text-muted-foreground">{h.p}</div>
-                            <p className="pt-1 text-[13px] leading-relaxed text-foreground">
-                              {h.m}
-                              {h.mEn ? <span className="text-muted-foreground"> ({h.mEn})</span> : null}
+                            <p className="mt-2 border-t border-border-subtle pt-2 text-[13px] leading-relaxed text-foreground">
+                              {displayM}
+                              {displayMEn ? <span className="text-muted-foreground"> ({displayMEn})</span> : null}
                             </p>
-                          </div>
-
-                          {/* Japanese Column (only shown when mapped to avoid repeating empty half-rows) */}
-                          {mappedPairs.length > 0 && (
-                            <div className="min-w-0 space-y-2 px-5 py-4">
-                              {mappedPairs.map(({ m, j }) => {
-                                const yt = j.sources[0];
-                                return (
-                                  <div key={m.id} className="space-y-1">
-                                    <div className="flex items-baseline justify-between gap-2">
-                                      <div className="flex min-w-0 flex-wrap items-baseline gap-2">
-                                        <span className="text-[26px] font-extrabold leading-tight text-ja">{j.w}</span>
-                                        <Badge variant="ja" className="text-[10px]">
-                                          {j.level}
-                                        </Badge>
-                                        <Badge className={KIND_META[m.kind].badgeClass}>
-                                          {m.kind === 'false_friend' && <AlertTriangle className="size-3" />}
-                                          {KIND_META[m.kind].label}
-                                        </Badge>
-                                      </div>
-                                      <Button
-                                        type="button"
-                                        size="icon"
-                                        variant="ghost"
-                                        className="size-7 shrink-0 text-ja hover:bg-ja-soft"
-                                        aria-label={`Nghe tiếng Nhật ${j.w}`}
-                                        onClick={() => speakText(j.w, 'ja-JP')}
-                                      >
-                                        <Volume2 className="size-4" />
-                                      </Button>
-                                    </div>
-                                    <div className="text-xs font-medium text-muted-foreground">
-                                      {j.r ? j.r.split(' ').slice(0, 3).join(' · ') : ''}
-                                    </div>
-                                    <p className="pt-1 text-[13px] leading-relaxed text-foreground">{j.m}</p>
-                                    {yt && (
-                                      <a
-                                        href={yt.videoUrl}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="inline-flex max-w-full min-w-0 items-center gap-1 pt-0.5 text-[11px] font-medium text-ja hover:underline"
-                                      >
-                                        <ExternalLink className="size-3 shrink-0" />
-                                        <span className="min-w-0 truncate">
-                                          {compactVideoLabel(yt.videoTitle, yt.minnaLesson)}
-                                        </span>
-                                      </a>
-                                    )}
-                                  </div>
-                                );
-                              })}
-                            </div>
-                          )}
-                        </div>
-
-                        {(isFalseFriend || mappedPairs.some((p) => p.m.note)) && (
-                          <div className="px-5 pb-3.5">
-                            <div className="flex items-start gap-2 rounded-lg border border-warn-border bg-warn-soft px-3 py-2 text-xs text-warn">
-                              <AlertTriangle className="mt-0.5 size-3.5 shrink-0" />
-                              <span className="leading-relaxed">
-                                {mappedPairs.find((p) => p.m.note)?.m.note ||
-                                  'Cẩn thận bẫy chữ: cùng viết chữ Hán giống nhau nhưng nghĩa tiếng Trung và tiếng Nhật khác biệt.'}
-                              </span>
-                            </div>
-                          </div>
-                        )}
-                      </article>
-                    );
-                  })}
-                </div>
+                          </article>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
               </div>
             )}
           </section>
@@ -567,242 +619,76 @@ export function LessonView({
               <p className="text-xs text-muted-foreground">Đang nạp ngữ pháp HSK &amp; JLPT...</p>
             ) : (
               <div className="space-y-3">
-                {grammarRows.map(({ hg, mapped }) => {
-                  const preview = previewHskGrammarLines(hg.c, 4);
-                  const hskSrc = hg.sources[0];
-                  return (
-                    <div key={hg.id} className="overflow-hidden rounded-xl border border-border bg-card">
-                      <div className="grid grid-cols-1 divide-y divide-border md:grid-cols-2 md:divide-x md:divide-y-0">
-                        {/* HSK Grammar Column */}
-                        <div className="min-w-0 space-y-2.5 p-5">
-                          <div className="flex flex-wrap items-start justify-between gap-2">
-                            <h3 className="text-sm font-bold text-zh">{hg.t}</h3>
-                            <div className="flex shrink-0 items-center gap-1">
-                              {hg.timeLabel && (
-                                <Badge variant="outline" className="font-mono text-[10px]">
-                                  {hg.timeLabel}
-                                </Badge>
-                              )}
-                              <Badge variant="zh">{hg.l}</Badge>
-                            </div>
-                          </div>
-                          {hg.kw && (
-                            <p className="rounded-md border border-zh-border bg-zh-soft px-3 py-1.5 font-mono text-xs text-foreground">
-                              {hg.kw}
-                            </p>
-                          )}
-                          {hg.use && <p className="text-[13px] leading-relaxed text-foreground/90">{hg.use}</p>}
-                          {hg.examples && hg.examples.length > 0 ? (
-                            <ul className="space-y-2 pt-1">
-                              {hg.examples.map((ex, i) => (
-                                <li key={i} className="rounded-lg border border-border-subtle bg-muted/35 px-3 py-2 text-xs">
-                                  <div className="flex items-start justify-between gap-2">
-                                    <span className="text-[13px] font-bold text-foreground">{ex.zh}</span>
-                                    <Button
-                                      type="button"
-                                      size="icon"
-                                      variant="ghost"
-                                      className="size-6 shrink-0 text-zh hover:bg-zh-soft"
-                                      aria-label={`Nghe ví dụ ${ex.zh}`}
-                                      onClick={() => speakText(ex.zh, 'zh-CN')}
-                                    >
-                                      <Volume2 className="size-3.5" />
-                                    </Button>
-                                  </div>
-                                  {ex.p && <div className="mt-0.5 text-[11px] text-muted-foreground">{ex.p}</div>}
-                                  {(ex.vi || ex.en) && (
-                                    <div className="mt-0.5 text-xs text-foreground/85">
-                                      {ex.vi}
-                                      {ex.en && ex.vi ? (
-                                        <span className="text-muted-foreground"> ({ex.en})</span>
-                                      ) : !ex.vi ? (
-                                        ex.en
-                                      ) : null}
-                                    </div>
-                                  )}
-                                </li>
-                              ))}
-                            </ul>
-                          ) : (
-                            preview.length > 0 && (
-                              <div className="space-y-1 text-xs text-muted-foreground">
-                                {preview.map((line, i) => (
-                                  <p
-                                    key={i}
-                                    className={
-                                      isHskStructureLine(line)
-                                        ? 'rounded-md border border-zh-border bg-zh-soft px-2.5 py-1 font-mono text-foreground'
-                                        : 'leading-relaxed'
-                                    }
-                                  >
-                                    {line}
-                                  </p>
-                                ))}
-                              </div>
-                            )
-                          )}
-                          {hskSrc && (
-                            <a
-                              href={hskSrc.itemUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-flex max-w-full min-w-0 items-center gap-1 text-[11px] font-medium text-ja hover:underline"
-                            >
-                              <ExternalLink className="size-3 shrink-0" />
-                              <span className="min-w-0 truncate">Coursera: {hskSrc.lessonTitle}</span>
-                            </a>
-                          )}
-                        </div>
+                {grammarRows.map(({ hg, mapped }) => (
+                  <div key={hg.id} className="overflow-hidden rounded-xl border border-border bg-card">
+                    <div className="grid grid-cols-1 divide-y divide-border md:grid-cols-2 md:divide-x md:divide-y-0">
+                      {/* HSK Grammar Column */}
+                      <div className="p-5">
+                        <HskGrammarContent entry={hg} showSourceLink />
+                      </div>
 
-                        {/* JLPT Grammar Column */}
-                        <div className="min-w-0 space-y-2.5 bg-muted/15 p-5">
-                          {mapped.length === 0 ? (
-                            <div className="flex h-full flex-col justify-center text-xs text-muted-foreground">
-                              <span className="font-semibold text-foreground/75">
-                                Ngoài phạm vi đối chiếu JLPT N5–N4
-                              </span>
-                              <span className="mt-1 text-[11px]">
-                                Mẫu ngữ pháp này được giữ nguyên trên trục học phần HSK.
-                              </span>
-                            </div>
-                          ) : (
-                            mapped.map(({ gm, jg }) => {
-                              const km = GRAMMAR_KIND_META[gm.kind];
-                              const yt = jg.sources[0];
-                              return (
-                                <div key={gm.id} className="space-y-2">
-                                  <div className="flex flex-wrap items-start justify-between gap-2">
-                                    <span className="text-sm font-bold text-ja">{jg.t}</span>
-                                    <div className="flex shrink-0 items-center gap-1">
-                                      <Badge className={km.badgeClass}>{km.label}</Badge>
-                                      <Badge variant="ja">JLPT {jg.l}</Badge>
-                                    </div>
+                      {/* JLPT Grammar Column */}
+                      <div className="min-w-0 space-y-2.5 bg-muted/15 p-5">
+                        {mapped.length === 0 ? (
+                          <div className="flex h-full flex-col justify-center text-xs text-muted-foreground">
+                            <span className="font-semibold text-foreground/75">
+                              Ngoài phạm vi đối chiếu JLPT N5–N4
+                            </span>
+                            <span className="mt-1 text-[11px]">
+                              Mẫu ngữ pháp này được giữ nguyên trên trục học phần HSK.
+                            </span>
+                          </div>
+                        ) : (
+                          mapped.map(({ gm, jg }) => {
+                            const km = GRAMMAR_KIND_META[gm.kind];
+                            const yt = jg.sources[0];
+                            return (
+                              <div key={gm.id} className="space-y-2">
+                                <div className="flex flex-wrap items-start justify-between gap-2">
+                                  <span className="text-sm font-bold text-ja">{jg.t}</span>
+                                  <div className="flex shrink-0 items-center gap-1">
+                                    <Badge className={km.badgeClass}>{km.label}</Badge>
+                                    <Badge variant="ja">JLPT {jg.l}</Badge>
                                   </div>
-                                  {jg.syn && (
-                                    <p className="rounded-md border border-ja-border bg-ja-soft px-3 py-1.5 font-mono text-xs text-foreground">
-                                      {jg.syn}
-                                    </p>
-                                  )}
-                                  {jg.ex && (
-                                    <p className="whitespace-pre-line text-xs leading-relaxed text-foreground/85">{jg.ex}</p>
-                                  )}
-                                  {gm.note && (
-                                    <div className="rounded-md border border-warn-border bg-warn-soft px-3 py-2 text-xs text-warn">
-                                      {gm.note}
-                                    </div>
-                                  )}
-                                  {yt && (
-                                    <a
-                                      href={yt.videoUrl}
-                                      target="_blank"
-                                      rel="noopener noreferrer"
-                                      className="inline-flex max-w-full min-w-0 items-center gap-1 text-[11px] font-medium text-ja hover:underline"
-                                    >
-                                      <ExternalLink className="size-3 shrink-0" />
-                                      <span className="min-w-0 truncate">{yt.videoTitle}</span>
-                                    </a>
-                                  )}
                                 </div>
-                              );
-                            })
-                          )}
-                        </div>
+                                {jg.syn && (
+                                  <p className="rounded-md border border-ja-border bg-ja-soft px-3 py-1.5 font-mono text-xs text-foreground">
+                                    {jg.syn}
+                                  </p>
+                                )}
+                                {jg.ex && (
+                                  <p className="whitespace-pre-line text-xs leading-relaxed text-foreground/85">{jg.ex}</p>
+                                )}
+                                {gm.note && (
+                                  <div className="rounded-md border border-warn-border bg-warn-soft px-3 py-2 text-xs text-warn">
+                                    {gm.note}
+                                  </div>
+                                )}
+                                {yt && (
+                                  <a
+                                    href={yt.videoUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-flex max-w-full min-w-0 items-center gap-1 text-[11px] font-medium text-ja hover:underline"
+                                  >
+                                    <ExternalLink className="size-3 shrink-0" />
+                                    <span className="min-w-0 truncate">{yt.videoTitle}</span>
+                                  </a>
+                                )}
+                              </div>
+                            );
+                          })
+                        )}
                       </div>
                     </div>
-                  );
-                })}
+                  </div>
+                ))}
               </div>
             )}
           </section>
 
           {/* D. Slide Dialogues */}
-          {lesson.slideDialogues && lesson.slideDialogues.length > 0 && (
-            <section className="space-y-3" aria-labelledby="slide-dialogues-heading">
-              <div className="flex items-center gap-2">
-                <MessageSquareText className="size-4 text-zh" />
-                <h2 id="slide-dialogues-heading" className="text-sm font-bold tracking-tight">
-                  Hội thoại ({lesson.slideDialogues.length})
-                </h2>
-              </div>
-              <div className="space-y-2">
-                {lesson.slideDialogues.map((dlg, dIdx) => (
-                  <details
-                    key={`${dlg.title}-${dIdx}`}
-                    open={dIdx === 0}
-                    className="hsk-module rounded-xl border border-border bg-card"
-                  >
-                    <summary className="flex cursor-pointer items-center gap-2 px-4 py-3 text-xs font-bold select-none hover:bg-muted/40">
-                      <span>{dlg.title}</span>
-                      <span className="font-normal text-muted-foreground">({dlg.lines.length} câu)</span>
-                      {dlg.timeLabel && (
-                        <Badge variant="outline" className="ml-auto font-mono text-[10px]">
-                          {dlg.timeLabel}
-                        </Badge>
-                      )}
-                    </summary>
-                    <div className="divide-y divide-border-subtle border-t border-border-subtle px-4 py-1">
-                      {dlg.lines.map((line, lIdx) => (
-                        <div key={lIdx} className="flex items-start gap-3 py-2.5">
-                          <Badge variant="zh" className="mt-0.5 shrink-0 font-mono text-[10px]">
-                            {line.speaker}
-                          </Badge>
-                          <div className="min-w-0 flex-1 space-y-0.5">
-                            <div className="text-sm font-bold leading-snug text-foreground">{line.zh}</div>
-                            {line.p && <div className="text-xs text-muted-foreground">{line.p}</div>}
-                            {(line.vi || line.en) && (
-                              <div className="text-xs text-foreground/85">
-                                {line.vi}
-                                {line.en && line.vi ? (
-                                  <span className="text-muted-foreground"> ({line.en})</span>
-                                ) : !line.vi ? (
-                                  line.en
-                                ) : null}
-                              </div>
-                            )}
-                          </div>
-                          <Button
-                            type="button"
-                            size="icon"
-                            variant="ghost"
-                            className="size-7 shrink-0 text-zh hover:bg-zh-soft"
-                            aria-label={`Nghe câu thoại ${line.zh}`}
-                            onClick={() => speakText(line.zh, 'zh-CN')}
-                          >
-                            <Volume2 className="size-3.5" />
-                          </Button>
-                        </div>
-                      ))}
-                    </div>
-                  </details>
-                ))}
-              </div>
-            </section>
-          )}
-
-          {/* E. Slide Notes & Exercises */}
-          {lesson.slideNotes && lesson.slideNotes.length > 0 && (
-            <section className="space-y-3" aria-labelledby="slide-notes-heading">
-              <div className="flex items-center gap-2">
-                <ClipboardList className="size-4 text-ja" />
-                <h2 id="slide-notes-heading" className="text-sm font-bold tracking-tight">
-                  Ghi chú &amp; Bài tập trên slide ({lesson.slideNotes.length})
-                </h2>
-              </div>
-              <details open className="hsk-module rounded-xl border border-border bg-card">
-                <summary className="flex cursor-pointer items-center gap-2 px-4 py-3 text-xs font-semibold text-muted-foreground select-none hover:bg-muted/40">
-                  <span>Xem chi tiết bài tập &amp; mẹo từ slide</span>
-                </summary>
-                <ul className="space-y-2 border-t border-border-subtle px-5 py-3.5 text-xs leading-relaxed text-foreground/90">
-                  {lesson.slideNotes.map((note, nIdx) => (
-                    <li key={nIdx} className="flex items-start gap-2.5">
-                      <span className="mt-1.5 size-1.5 shrink-0 rounded-full bg-ja" />
-                      <span>{note}</span>
-                    </li>
-                  ))}
-                </ul>
-              </details>
-            </section>
-          )}
+          <SlideDialoguesSection dialogues={lesson.slideDialogues} headingId="slide-dialogues-heading" />
 
           {/* Footer CTAs */}
           <Card className="flex flex-wrap items-center justify-between gap-3 p-4">
@@ -1047,7 +933,17 @@ export function LessonView({
                   Ôn tập SRS ngay
                 </Button>
               )}
-              {nextLesson ? (
+              {nextPathStep ? (
+                <Button
+                  type="button"
+                  size="sm"
+                  className="max-w-xs"
+                  onClick={nextPathStep.onOpen}
+                >
+                  <span className="truncate">Tiếp theo: {nextPathStep.label}</span>
+                  <ArrowRight className="size-4 shrink-0" />
+                </Button>
+              ) : nextLesson ? (
                 <Button
                   type="button"
                   size="sm"

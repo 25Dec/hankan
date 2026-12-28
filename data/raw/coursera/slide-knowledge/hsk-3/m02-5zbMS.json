@@ -9,16 +9,66 @@
   "durationSec": 497,
   "extractedFromSlides": true,
   "vocabFromSlides": [
-    { "w": "腿", "p": "tuǐ", "mEn": "leg", "mVi": "chân, đùi" },
-    { "w": "发", "p": "fā", "mEn": "to send", "mVi": "gửi, phát" },
-    { "w": "电子邮件", "p": "diànzǐ yóujiàn", "mEn": "email", "mVi": "thư điện tử, email" },
-    { "w": "向", "p": "xiàng", "mEn": "to; towards (preposition)", "mVi": "hướng về, đối với (giới từ)" },
-    { "w": "经理", "p": "jīnglǐ", "mEn": "manager", "mVi": "giám đốc, quản lý" },
-    { "w": "请假", "p": "qǐngjià", "mEn": "to ask for leave; to take days off", "mVi": "xin nghỉ phép" },
-    { "w": "帮忙", "p": "bāngmáng", "mEn": "to help (separable verb: 帮……忙)", "mVi": "giúp đỡ (động từ ly hợp)" },
-    { "w": "超市", "p": "chāoshì", "mEn": "supermarket", "mVi": "siêu thị" },
-    { "w": "瓶", "p": "píng", "mEn": "bottle (measure word & noun)", "mVi": "chai, bình (lượng từ & danh từ)" },
-    { "w": "饮料", "p": "yǐnliào", "mEn": "soft drink; beverage", "mVi": "đồ uống, nước giải khát" }
+    {
+      "w": "腿",
+      "p": "tuǐ",
+      "mEn": "leg",
+      "mVi": "chân, đùi"
+    },
+    {
+      "w": "发",
+      "p": "fā",
+      "mEn": "to send",
+      "mVi": "gửi, phát"
+    },
+    {
+      "w": "电子邮件",
+      "p": "diànzǐ yóujiàn",
+      "mEn": "email",
+      "mVi": "thư điện tử, email"
+    },
+    {
+      "w": "向",
+      "p": "xiàng",
+      "mEn": "to; towards (preposition)",
+      "mVi": "hướng về, đối với (giới từ)"
+    },
+    {
+      "w": "经理",
+      "p": "jīnglǐ",
+      "mEn": "manager",
+      "mVi": "giám đốc, quản lý"
+    },
+    {
+      "w": "请假",
+      "p": "qǐngjià",
+      "mEn": "to ask for leave; to take days off",
+      "mVi": "xin nghỉ phép"
+    },
+    {
+      "w": "帮忙",
+      "p": "bāngmáng",
+      "mEn": "to help (separable verb: 帮……忙)",
+      "mVi": "giúp đỡ (động từ ly hợp)"
+    },
+    {
+      "w": "超市",
+      "p": "chāoshì",
+      "mEn": "supermarket",
+      "mVi": "siêu thị"
+    },
+    {
+      "w": "瓶",
+      "p": "píng",
+      "mEn": "bottle (measure word & noun)",
+      "mVi": "chai, bình (lượng từ & danh từ)"
+    },
+    {
+      "w": "饮料",
+      "p": "yǐnliào",
+      "mEn": "soft drink; beverage",
+      "mVi": "đồ uống, nước giải khát"
+    }
   ],
   "grammarFromSlides": [
     {
@@ -26,19 +76,44 @@
       "structure": "Subj. + 向 + [Đối tượng / Người] + V.",
       "useVi": "Biểu thị đối tượng tiếp nhận hành động (xin phép, hỏi thăm, học hỏi...): 向经理请假 (xin phép giám đốc), 向家人问好 (gửi lời hỏi thăm gia đình), 向你学习 (học hỏi từ bạn).",
       "examples": [
-        { "zh": "向你的家人问好！", "p": "Xiàng nǐ de jiārén wènhǎo!", "en": "Give my regards to your family!", "vi": "Cho tôi gửi lời hỏi thăm gia đình bạn nhé!" },
-        { "zh": "我应该向你学习。", "p": "Wǒ yīnggāi xiàng nǐ xuéxí.", "en": "I should learn from you.", "vi": "Tôi nên học hỏi từ bạn." }
+        {
+          "zh": "向你的家人问好！",
+          "p": "Xiàng nǐ de jiārén wènhǎo!",
+          "en": "Give my regards to your family!",
+          "vi": "Cho tôi gửi lời hỏi thăm gia đình bạn nhé!"
+        },
+        {
+          "zh": "我应该向你学习。",
+          "p": "Wǒ yīnggāi xiàng nǐ xuéxí.",
+          "en": "I should learn from you.",
+          "vi": "Tôi nên học hỏi từ bạn."
+        }
       ],
       "timeLabel": "04:52"
     },
     {
-      "t": "Động từ ly hợp「离合词」(líhécí — 請假、帮忙、睡觉、游泳、结婚...)",
+      "t": "Động từ ly hợp「离合词」(líhécí — 请假、帮忙、睡觉、游泳、结婚...)",
       "structure": "V + [Bổ ngữ thời lượng / Định ngữ / 了 / 过] + O  |  Lặp lại: AAB (帮帮忙、唱唱歌)",
       "useVi": "Động từ ly hợp có cấu tạo Động + Tân, KHÔNG mang thêm tân ngữ trực tiếp phía sau (không nói「帮忙朋友」mà nói「帮朋友的忙」). Thời lượng, số lần hoặc định ngữ phải chèn vào giữa.",
       "examples": [
-        { "zh": "我想请三天假。", "p": "Wǒ xiǎng qǐng sān tiān jià.", "en": "I want to take three days off.", "vi": "Tôi muốn xin nghỉ phép ba ngày." },
-        { "zh": "没有人帮他的忙。", "p": "Méiyǒu rén bāng tā de máng.", "en": "No one helps him.", "vi": "Không có ai giúp đỡ anh ấy." },
-        { "zh": "请帮帮忙！", "p": "Qǐng bāng bang máng!", "en": "Please help!", "vi": "Làm ơn giúp một tay với!" }
+        {
+          "zh": "我想请三天假。",
+          "p": "Wǒ xiǎng qǐng sān tiān jià.",
+          "en": "I want to take three days off.",
+          "vi": "Tôi muốn xin nghỉ phép ba ngày."
+        },
+        {
+          "zh": "没有人帮他的忙。",
+          "p": "Méiyǒu rén bāng tā de máng.",
+          "en": "No one helps him.",
+          "vi": "Không có ai giúp đỡ anh ấy."
+        },
+        {
+          "zh": "请帮帮忙！",
+          "p": "Qǐng bāng bang máng!",
+          "en": "Please help!",
+          "vi": "Làm ơn giúp một tay với!"
+        }
       ],
       "timeLabel": "05:07"
     }
@@ -48,11 +123,41 @@
       "title": "Dialogue — Chân hơi đau, xin nghỉ phép",
       "timeLabel": "03:32",
       "lines": [
-        { "speaker": "A", "zh": "你今天怎么没去上班？", "p": "Nǐ jīntiān zěnme méi qù shàngbān?", "en": "Why didn't you go to work today?", "vi": "Hôm nay sao bạn không đi làm?" },
-        { "speaker": "B", "zh": "我腿有点儿疼，已经发了电子邮件，向经理请了一天假。", "p": "Wǒ tuǐ yǒudiǎnr téng, yǐjīng fā le diànzǐ yóujiàn, xiàng jīnglǐ qǐng le yì tiān jià.", "en": "My leg hurts a bit; I already sent an email to ask the manager for a day off.", "vi": "Chân mình hơi đau, đã gửi email xin giám đốc nghỉ một ngày rồi." },
-        { "speaker": "A", "zh": "如果你需要我帮什么忙，就告诉我。", "p": "Rúguǒ nǐ xūyào wǒ bāng shénme máng, jiù gàosu wǒ.", "en": "If you need me to help with anything, just tell me.", "vi": "Nếu bạn cần mình giúp việc gì thì cứ nói nhé." },
-        { "speaker": "B", "zh": "你能帮我去楼下的超市买几瓶饮料吗？", "p": "Nǐ néng bāng wǒ qù lóuxià de chāoshì mǎi jǐ píng yǐnliào ma?", "en": "Could you help me go to the supermarket downstairs to buy a few bottles of drinks?", "vi": "Bạn có thể giúp mình xuống siêu thị dưới lầu mua mấy chai nước giải khát được không?" },
-        { "speaker": "A", "zh": "好的，没问题！", "p": "Hǎo de, méi wèntí!", "en": "Sure, no problem!", "vi": "Được thôi, không vấn đề gì!" }
+        {
+          "speaker": "A",
+          "zh": "你今天怎么没去上班？",
+          "p": "Nǐ jīntiān zěnme méi qù shàngbān?",
+          "en": "Why didn't you go to work today?",
+          "vi": "Hôm nay sao bạn không đi làm?"
+        },
+        {
+          "speaker": "B",
+          "zh": "我腿有点儿疼，已经发了电子邮件，向经理请了一天假。",
+          "p": "Wǒ tuǐ yǒudiǎnr téng, yǐjīng fā le diànzǐ yóujiàn, xiàng jīnglǐ qǐng le yì tiān jià.",
+          "en": "My leg hurts a bit; I already sent an email to ask the manager for a day off.",
+          "vi": "Chân mình hơi đau, đã gửi email xin giám đốc nghỉ một ngày rồi."
+        },
+        {
+          "speaker": "A",
+          "zh": "如果你需要我帮什么忙，就告诉我。",
+          "p": "Rúguǒ nǐ xūyào wǒ bāng shénme máng, jiù gàosu wǒ.",
+          "en": "If you need me to help with anything, just tell me.",
+          "vi": "Nếu bạn cần mình giúp việc gì thì cứ nói nhé."
+        },
+        {
+          "speaker": "B",
+          "zh": "你能帮我去楼下的超市买几瓶饮料吗？",
+          "p": "Nǐ néng bāng wǒ qù lóuxià de chāoshì mǎi jǐ píng yǐnliào ma?",
+          "en": "Could you help me go to the supermarket downstairs to buy a few bottles of drinks?",
+          "vi": "Bạn có thể giúp mình xuống siêu thị dưới lầu mua mấy chai nước giải khát được không?"
+        },
+        {
+          "speaker": "A",
+          "zh": "好的，没问题！",
+          "p": "Hǎo de, méi wèntí!",
+          "en": "Sure, no problem!",
+          "vi": "Được thôi, không vấn đề gì!"
+        }
       ]
     }
   ],

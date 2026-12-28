@@ -6,9 +6,6 @@ import {
   ArrowRight,
   BookOpen,
   Check,
-  ClipboardList,
-  Languages,
-  MessageSquareText,
   Plus,
   Search,
   Sparkles,
@@ -26,10 +23,9 @@ import type {
 import type { LessonProgressRecord } from '@/lib/db';
 import type { SearchIndex } from '@/lib/search';
 import {
+  getVocabItemSrsKeys,
   groupStageByModules,
-  isHskStructureLine,
   loadGrammarBundle,
-  previewHskGrammarLines,
   stripLessonPrefix,
   type CurriculumModuleGroup,
   type GrammarBundle,
@@ -37,6 +33,11 @@ import {
 import { unmappedSrsId } from '@/lib/srs';
 import { speakText, stripDiacritics } from '@/lib/text';
 import { HanziStrokeLink } from '@/components/HanziStrokeLink';
+import {
+  HanziFocusSection,
+  HskGrammarContent,
+  SlideDialoguesSection,
+} from '@/components/HskLessonSections';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
@@ -45,22 +46,12 @@ import { Input } from '@/components/ui/input';
 export interface HskCourseViewProps {
   curriculum: CurriculumDataset;
   index: SearchIndex;
+  mappingMap: Map<string, VocabMapping>;
   lessonProgress: LessonProgressRecord[];
   srsIds: Set<string>;
   activeLessonId: string | null;
   onActiveLessonChange: (id: string | null) => void;
   onToggleSrs: (mapping: Pick<VocabMapping, 'id' | 'hskId' | 'jlptId'>) => void;
-}
-
-function formatHanziDiff(simp: string, trad: string, jp: string): string {
-  const parts: string[] = [];
-  if (trad !== simp && jp === trad) {
-    parts.push(`Phồn/Nhật ${trad}`);
-  } else {
-    if (trad !== simp) parts.push(`Phồn ${trad}`);
-    if (jp !== simp && jp !== trad) parts.push(`Nhật ${jp}`);
-  }
-  return parts.join(' · ');
 }
 
 function moduleBadgeText(mod: CurriculumModuleGroup): string {
@@ -71,6 +62,7 @@ function moduleBadgeText(mod: CurriculumModuleGroup): string {
 export function HskCourseView({
   curriculum,
   index,
+  mappingMap,
   lessonProgress,
   srsIds,
   activeLessonId,
@@ -80,7 +72,6 @@ export function HskCourseView({
   const baseId = useId();
   const tablistRef = useRef<HTMLDivElement>(null);
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
-  const panelRef = useRef<HTMLDivElement>(null);
 
   const [selectedStageId, setSelectedStageId] = useState<CurriculumStageId>(1);
   const [query, setQuery] = useState('');
@@ -131,7 +122,6 @@ export function HskCourseView({
         out.push({
           ...mod,
           lessons: matchingLessons,
-          slideCount: matchingLessons.filter((l) => l.extractedFromSlides).length,
           vocabCount: matchingLessons.reduce((a, l) => a + l.vocabItems.length, 0),
           grammarCount: matchingLessons.reduce((a, l) => a + l.grammarItems.length, 0),
         });
@@ -189,6 +179,8 @@ export function HskCourseView({
 
   useEffect(() => {
     if (!activeLessonCtx) return;
+    setSelectedStageId(activeLessonCtx.stage.id);
+    window.scrollTo({ top: 0 });
     let active = true;
     loadGrammarBundle()
       .then((b) => {
@@ -269,9 +261,12 @@ export function HskCourseView({
   if (activeLessonCtx) {
     const { stage, module: mod, lesson, prevLesson, nextLesson } = activeLessonCtx;
     const isCompleted = progressIds.has(lesson.id);
-    const vocabWords: HskWord[] = lesson.vocabItems
-      .map((item) => index.hskMap.get(item.hskId))
-      .filter((w): w is HskWord => Boolean(w));
+    const vocabRows = lesson.vocabItems
+      .map((item) => {
+        const h = index.hskMap.get(item.hskId);
+        return h ? { h, item } : null;
+      })
+      .filter((row): row is { h: HskWord; item: (typeof lesson.vocabItems)[number] } => Boolean(row));
 
     const grammarRows: HskGrammarEntry[] = grammarBundle
       ? lesson.grammarItems
@@ -281,7 +276,7 @@ export function HskCourseView({
 
     return (
       <div className="space-y-6">
-        <div className="flex flex-col gap-4 border-b border-border pb-4 sm:flex-row sm:items-start sm:justify-between">
+        <header className="flex flex-col gap-3 border-b border-border pb-4 sm:flex-row sm:items-start sm:justify-between">
           <div className="flex min-w-0 items-start gap-2.5">
             <Button
               type="button"
@@ -292,26 +287,26 @@ export function HskCourseView({
             >
               <ArrowLeft className="size-4" />
             </Button>
-            <div className="min-w-0 space-y-1.5">
-              <div className="flex flex-wrap items-center gap-1.5">
+            <div className="min-w-0 space-y-1">
+              <div className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
                 <Badge variant="zh">{stage.title}</Badge>
                 {mod && (
-                  <Badge variant="outline">
+                  <span className="truncate">
                     {moduleBadgeText(mod)} · {mod.title}
-                  </Badge>
+                  </span>
                 )}
-                {lesson.extractedFromSlides && <Badge variant="secondary">Slide bài giảng</Badge>}
                 {isCompleted && (
                   <Badge variant="ok">
                     <Check className="size-3" /> Đã học
                   </Badge>
                 )}
               </div>
-              <h1 className="text-xl font-extrabold tracking-tight sm:text-2xl">{lesson.title}</h1>
+              <h1 className="text-xl font-extrabold tracking-tight text-foreground sm:text-2xl">
+                {stripLessonPrefix(lesson.title)}
+              </h1>
               <p className="text-xs text-muted-foreground tabular-nums">
-                {vocabWords.length} từ vựng · {lesson.grammarItems.length} mẫu ngữ pháp
+                {vocabRows.length} từ · {lesson.grammarItems.length} ngữ pháp
                 {lesson.slideDialogues?.length ? ` · ${lesson.slideDialogues.length} hội thoại` : ''}
-                {lesson.slideNotes?.length ? ` · ${lesson.slideNotes.length} ghi chú` : ''}
               </p>
             </div>
           </div>
@@ -338,55 +333,38 @@ export function HskCourseView({
               <ArrowRight className="size-3.5" />
             </Button>
           </div>
-        </div>
+        </header>
 
         {/* Hán tự trọng tâm */}
-        {lesson.hanzi.length > 0 && (
-          <section className="space-y-3" aria-labelledby={`${baseId}-hanzi`}>
-            <div className="flex flex-wrap items-center gap-2">
-              <Languages className="size-4 text-zh" />
-              <h2 id={`${baseId}-hanzi`} className="text-sm font-bold tracking-tight">
-                Hán tự trọng tâm ({lesson.hanzi.length})
-              </h2>
-              <span className="text-xs text-muted-foreground">Bấm vào chữ Hán để xem thứ tự nét</span>
-            </div>
-            <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
-              {lesson.hanzi.map((hz) => {
-                const diff = formatHanziDiff(hz.simp, hz.trad, hz.jp);
-                return (
-                  <Card key={`${hz.simp}-${hz.jp}`} className="p-3.5">
-                    <div className="flex min-w-0 items-baseline gap-2">
-                      <HanziStrokeLink text={hz.simp} className="text-3xl font-extrabold leading-none text-zh" />
-                      {diff && <span className="truncate text-[11px] text-muted-foreground">{diff}</span>}
-                    </div>
-                    {hz.meaning && (
-                      <p className="mt-2 truncate text-xs font-medium text-foreground/90">{hz.meaning}</p>
-                    )}
-                  </Card>
-                );
-              })}
-            </div>
-          </section>
-        )}
+        <HanziFocusSection hanzi={lesson.hanzi} headingId={`${baseId}-hanzi`} />
 
         {/* Từ vựng — Clean 2-column ruled sheet */}
         <section className="space-y-3" aria-labelledby={`${baseId}-vocab`}>
           <div className="flex items-center gap-2">
             <BookOpen className="size-4 text-zh" />
             <h2 id={`${baseId}-vocab`} className="text-sm font-bold tracking-tight">
-              Từ vựng {lesson.hskLevel} ({vocabWords.length} từ)
+              Từ vựng {lesson.hskLevel} ({vocabRows.length} từ)
             </h2>
           </div>
 
-          {vocabWords.length === 0 ? (
+          {vocabRows.length === 0 ? (
             <Card className="border-dashed p-5 text-xs text-muted-foreground">
               Bài học này tập trung ôn tập ngữ pháp và hội thoại, không có từ mới tách riêng.
             </Card>
           ) : (
             <div className="grid gap-2.5 md:grid-cols-2">
-              {vocabWords.map((h, idx) => {
-                const uid = unmappedSrsId(h.id);
-                const inSrs = srsIds.has(uid);
+              {vocabRows.map(({ h, item }, idx) => {
+                const primaryMapping = item.mappingIds
+                  .map((mid) => mappingMap.get(mid))
+                  .find((m): m is VocabMapping => Boolean(m && index.jlptMap.has(m.jlptId)));
+                const srsKeys = getVocabItemSrsKeys(item);
+                const inSrs = srsKeys.some((k) => srsIds.has(k));
+                const primarySrsEntry = primaryMapping
+                  ? { id: primaryMapping.id, hskId: primaryMapping.hskId, jlptId: primaryMapping.jlptId }
+                  : { id: unmappedSrsId(h.id), hskId: h.id, jlptId: '' };
+                const displayP = item.lessonP ?? h.p;
+                const displayM = item.lessonM ?? h.m;
+                const displayMEn = item.lessonM ? item.lessonMEn : h.mEn;
                 return (
                   <article
                     key={h.id}
@@ -402,7 +380,7 @@ export function HskCourseView({
                             <span className="text-xs text-muted-foreground">({h.trad})</span>
                           )}
                         </div>
-                        <div className="text-xs font-medium text-muted-foreground">{h.p}</div>
+                        <div className="text-xs font-medium text-muted-foreground">{displayP}</div>
                       </div>
                       <div className="flex shrink-0 items-center gap-1">
                         <Button
@@ -420,7 +398,7 @@ export function HskCourseView({
                           size="sm"
                           variant={inSrs ? 'secondary' : 'outline'}
                           className={`h-7 px-2 text-[11px] ${inSrs ? 'border border-ok-border bg-ok-soft text-ok' : ''}`}
-                          onClick={() => onToggleSrs({ id: uid, hskId: h.id, jlptId: '' })}
+                          onClick={() => onToggleSrs(primarySrsEntry)}
                         >
                           {inSrs ? <Check className="size-3" /> : <Plus className="size-3" />}
                           SRS
@@ -428,8 +406,8 @@ export function HskCourseView({
                       </div>
                     </div>
                     <p className="mt-2 border-t border-border-subtle pt-2 text-[13px] leading-relaxed text-foreground">
-                      {h.m}
-                      {h.mEn ? <span className="text-muted-foreground"> ({h.mEn})</span> : null}
+                      {displayM}
+                      {displayMEn ? <span className="text-muted-foreground"> ({displayMEn})</span> : null}
                     </p>
                   </article>
                 );
@@ -455,171 +433,17 @@ export function HskCourseView({
             <p className="text-xs text-muted-foreground">Đang nạp ngữ pháp {lesson.hskLevel}...</p>
           ) : (
             <div className="space-y-3">
-              {grammarRows.map((hg) => {
-                const preview = previewHskGrammarLines(hg.c, 4);
-                return (
-                  <Card key={hg.id} className="space-y-2.5 p-5">
-                    <div className="flex flex-wrap items-start justify-between gap-2">
-                      <h3 className="text-sm font-bold text-zh">{hg.t}</h3>
-                      <div className="flex shrink-0 items-center gap-1">
-                        {hg.timeLabel && (
-                          <Badge variant="outline" className="font-mono text-[10px]">
-                            {hg.timeLabel}
-                          </Badge>
-                        )}
-                        <Badge variant="zh">{hg.l}</Badge>
-                      </div>
-                    </div>
-                    {hg.kw && (
-                      <p className="rounded-md border border-zh-border bg-zh-soft px-3 py-1.5 font-mono text-xs text-foreground">
-                        {hg.kw}
-                      </p>
-                    )}
-                    {hg.use && <p className="max-w-[72ch] text-[13px] leading-relaxed text-foreground/90">{hg.use}</p>}
-                    {hg.examples && hg.examples.length > 0 ? (
-                      <ul className="space-y-2 pt-1">
-                        {hg.examples.map((ex, i) => (
-                          <li key={i} className="rounded-lg border border-border-subtle bg-muted/35 px-3 py-2 text-xs">
-                            <div className="flex items-start justify-between gap-2">
-                              <span className="text-[13px] font-bold text-foreground">{ex.zh}</span>
-                              <Button
-                                type="button"
-                                size="icon"
-                                variant="ghost"
-                                className="size-6 shrink-0 text-zh hover:bg-zh-soft"
-                                aria-label={`Nghe ví dụ ${ex.zh}`}
-                                onClick={() => speakText(ex.zh, 'zh-CN')}
-                              >
-                                <Volume2 className="size-3.5" />
-                              </Button>
-                            </div>
-                            {ex.p && <div className="mt-0.5 text-[11px] text-muted-foreground">{ex.p}</div>}
-                            {(ex.vi || ex.en) && (
-                              <div className="mt-0.5 text-xs text-foreground/85">
-                                {ex.vi}
-                                {ex.en && ex.vi ? (
-                                  <span className="text-muted-foreground"> ({ex.en})</span>
-                                ) : !ex.vi ? (
-                                  ex.en
-                                ) : null}
-                              </div>
-                            )}
-                          </li>
-                        ))}
-                      </ul>
-                    ) : (
-                      preview.length > 0 && (
-                        <div className="space-y-1 text-xs text-muted-foreground">
-                          {preview.map((line, i) => (
-                            <p
-                              key={i}
-                              className={
-                                isHskStructureLine(line)
-                                  ? 'rounded-md border border-zh-border bg-zh-soft px-2.5 py-1 font-mono text-foreground'
-                                  : 'leading-relaxed'
-                              }
-                            >
-                              {line}
-                            </p>
-                          ))}
-                        </div>
-                      )
-                    )}
-                  </Card>
-                );
-              })}
+              {grammarRows.map((hg) => (
+                <Card key={hg.id} className="p-5">
+                  <HskGrammarContent entry={hg} showSourceLink={false} />
+                </Card>
+              ))}
             </div>
           )}
         </section>
 
         {/* Hội thoại */}
-        {lesson.slideDialogues && lesson.slideDialogues.length > 0 && (
-          <section className="space-y-3" aria-labelledby={`${baseId}-dialogues`}>
-            <div className="flex items-center gap-2">
-              <MessageSquareText className="size-4 text-zh" />
-              <h2 id={`${baseId}-dialogues`} className="text-sm font-bold tracking-tight">
-                Hội thoại ({lesson.slideDialogues.length})
-              </h2>
-            </div>
-            <div className="space-y-2">
-              {lesson.slideDialogues.map((dlg, dIdx) => (
-                <details
-                  key={`${dlg.title}-${dIdx}`}
-                  open={dIdx === 0}
-                  className="hsk-module rounded-xl border border-border bg-card"
-                >
-                  <summary className="flex cursor-pointer items-center gap-2 px-4 py-3 text-xs font-bold select-none hover:bg-muted/40">
-                    <span>{dlg.title}</span>
-                    <span className="font-normal text-muted-foreground">({dlg.lines.length} câu)</span>
-                    {dlg.timeLabel && (
-                      <Badge variant="outline" className="ml-auto font-mono text-[10px]">
-                        {dlg.timeLabel}
-                      </Badge>
-                    )}
-                  </summary>
-                  <div className="divide-y divide-border-subtle border-t border-border-subtle px-4 py-1">
-                    {dlg.lines.map((line, lIdx) => (
-                      <div key={lIdx} className="flex items-start gap-3 py-2.5">
-                        <Badge variant="zh" className="mt-0.5 shrink-0 font-mono text-[10px]">
-                          {line.speaker}
-                        </Badge>
-                        <div className="min-w-0 flex-1 space-y-0.5">
-                          <div className="text-sm font-bold leading-snug text-foreground">{line.zh}</div>
-                          {line.p && <div className="text-xs text-muted-foreground">{line.p}</div>}
-                          {(line.vi || line.en) && (
-                            <div className="text-xs text-foreground/85">
-                              {line.vi}
-                              {line.en && line.vi ? (
-                                <span className="text-muted-foreground"> ({line.en})</span>
-                              ) : !line.vi ? (
-                                line.en
-                              ) : null}
-                            </div>
-                          )}
-                        </div>
-                        <Button
-                          type="button"
-                          size="icon"
-                          variant="ghost"
-                          className="size-7 shrink-0 text-zh hover:bg-zh-soft"
-                          aria-label={`Nghe câu thoại ${line.zh}`}
-                          onClick={() => speakText(line.zh, 'zh-CN')}
-                        >
-                          <Volume2 className="size-3.5" />
-                        </Button>
-                      </div>
-                    ))}
-                  </div>
-                </details>
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* Ghi chú */}
-        {lesson.slideNotes && lesson.slideNotes.length > 0 && (
-          <section className="space-y-3" aria-labelledby={`${baseId}-notes`}>
-            <div className="flex items-center gap-2">
-              <ClipboardList className="size-4 text-zh" />
-              <h2 id={`${baseId}-notes`} className="text-sm font-bold tracking-tight">
-                Ghi chú &amp; Bài tập ({lesson.slideNotes.length})
-              </h2>
-            </div>
-            <details open className="hsk-module rounded-xl border border-border bg-card">
-              <summary className="flex cursor-pointer items-center gap-2 px-4 py-3 text-xs font-semibold text-muted-foreground select-none hover:bg-muted/40">
-                <span>Xem chi tiết bài tập &amp; mẹo trên slide</span>
-              </summary>
-              <ul className="space-y-2 border-t border-border-subtle px-5 py-3.5 text-xs leading-relaxed text-foreground/90">
-                {lesson.slideNotes.map((note, nIdx) => (
-                  <li key={nIdx} className="flex items-start gap-2.5">
-                    <span className="mt-1.5 size-1.5 shrink-0 rounded-full bg-zh" />
-                    <span>{note}</span>
-                  </li>
-                ))}
-              </ul>
-            </details>
-          </section>
-        )}
+        <SlideDialoguesSection dialogues={lesson.slideDialogues} headingId={`${baseId}-dialogues`} />
 
         {/* Bottom Prev / Next bar */}
         <Card className="flex flex-wrap items-center justify-between gap-2 p-3.5">
@@ -658,24 +482,23 @@ export function HskCourseView({
 
   return (
     <div className="space-y-5">
-      <div className="space-y-1">
-        <h1 className="text-2xl font-extrabold tracking-tight">Học phần HSK 1–6</h1>
-        <p className="text-sm text-muted-foreground tabular-nums">
-          {curriculum.totalLessons} bài · {curriculum.totalGrammarItems} ngữ pháp theo từng cấp độ và module.
-        </p>
-      </div>
+      <header className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+        <h1 className="text-2xl font-extrabold tracking-tight text-foreground">Học phần HSK</h1>
+        <span className="text-xs text-muted-foreground tabular-nums">
+          {curriculum.totalLessons} bài · {curriculum.totalGrammarItems} ngữ pháp
+        </span>
+      </header>
 
-      {/* Single-row scrollable HSK level tablist */}
-      <div className="border-b border-border">
+      {/* Quiet HSK 1–6 underline tablist matching Lộ trình */}
+      <div className="flex items-center justify-between gap-3 border-b border-border">
         <div
           ref={tablistRef}
           role="tablist"
           aria-label="Chọn cấp độ HSK"
-          className="hsk-tablist gap-1"
+          className="hsk-tablist min-w-0 flex-1 gap-1"
         >
           {curriculum.stages.map((st, idx) => {
             const active = st.id === selectedStageId;
-            const modCount = modulesByStage.get(st.id)?.length ?? 0;
             return (
               <button
                 key={st.id}
@@ -689,30 +512,29 @@ export function HskCourseView({
                 tabIndex={active ? 0 : -1}
                 onClick={() => selectStage(st.id, false)}
                 onKeyDown={(e) => handleTabKeyDown(e, idx)}
-                className={`hsk-tab inline-flex items-center gap-1.5 px-2.5 py-2.5 text-[13px] font-bold whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset ${
+                className={`hsk-tab inline-flex items-center px-3 py-2.5 text-sm font-bold whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset ${
                   active ? 'text-zh' : 'text-muted-foreground hover:text-foreground'
                 }`}
               >
-                <span>{st.title}</span>
-                <span className="text-[11px] font-medium tabular-nums text-muted-foreground">
-                  {modCount} mod · {st.lessons.length} bài
-                </span>
+                {st.title}
               </button>
             );
           })}
         </div>
+
+        <span className="shrink-0 pb-1 text-xs text-muted-foreground tabular-nums whitespace-nowrap">
+          {stageCompleted > 0
+            ? `${stageCompleted}/${selectedStage.lessons.length} bài`
+            : `${selectedStage.lessons.length} bài`}
+        </span>
       </div>
 
       {/* Active Level Panel */}
-      <div ref={panelRef} role="tabpanel" aria-labelledby={`${baseId}-tab-${selectedStage.id}`}>
+      <div role="tabpanel" aria-labelledby={`${baseId}-tab-${selectedStage.id}`}>
         <div className="space-y-4">
           <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-xs text-muted-foreground tabular-nums">
-              {stageModules.length} module · {selectedStage.lessons.length} bài · {stageTotalVocab} từ ·{' '}
-              {stageTotalGrammar} ngữ pháp
-              {stageCompleted > 0 && (
-                <span className="ml-2 font-semibold text-ok">({stageCompleted} đã học)</span>
-              )}
+              {stageModules.length} module · {stageTotalVocab} từ · {stageTotalGrammar} ngữ pháp
             </p>
 
             <div className="flex items-center gap-2">

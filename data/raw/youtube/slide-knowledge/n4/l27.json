@@ -329,29 +329,29 @@
     {
       "n": 1,
       "t": "可能形 (Thể khả năng: có thể)",
-      "syn": "Nhóm 1: cột い → cột え + ます(る) / Nhóm 2: bỏ ます + られます / Nhóm 3: します → できます(できる)",
+      "syn": "Nhóm 1: cột い → cột え + ます(る) / Nhóm 2: bỏ ます + られます / Nhóm 3: します → できます(できる)・きます → こられます(こられる)",
       "ex": "飛べるよ！ / 歌が 歌える！ / 食べます → 食べられます (食べられる) / 簡単な 料理だったら、自分で 料理が つくれます。 / また会いたいですね。今度 いつ 会えますか。 / 10時までに 帰れたら、電話ください。",
-      "note": "Trợ từ を đổi thành が; các trợ từ に/で/へ/から giữ nguyên. あります, わかります, 知ります, できます tự thân mang nghĩa khả năng nên không chuyển sang thể khả năng."
+      "note": "Trợ từ を đổi thành が; các trợ từ に/で/へ/から giữ nguyên. あります, わかります, できます tự thân mang nghĩa khả năng nên không chuyển sang thể khả năng."
     },
     {
       "n": 2,
       "t": "見えます／聞こえます (phân biệt với 見られます／聞けます)",
       "syn": "見えます・聞こえます: tự nhiên nhìn/nghe thấy (không chủ ý); 見られます・聞けます: có thể nhìn/nghe (có chủ ý)",
-      "ex": "あの店へ行くと、好きな 音楽を 聞けます。",
+      "ex": "あの店へ行くと、好きな 音楽が 聞けます。 / 窓から 富士山が 見えます。 / 隣の部屋から 音楽が 聞こえます。 / この美術館で ピカソの絵が 見られます。",
       "note": "Có chủ ý = dùng thời gian, công lực, phương tiện, cách thức để nhìn/nghe; không chủ ý = đối tượng tự lọt vào tầm nhìn/tai."
     },
     {
       "n": 3,
       "t": "～できます (phát sinh ra, được hoàn thành, được làm ra)",
       "syn": "Địa điểm hoàn thành/hình thành đánh dấu bằng に",
-      "ex": "ビルの 前に 大きい公園が できます。 / 時計の 修理は いつできますか。… 3日後に できます。 / 大阪に 新しい 空港が できました。 / 先生、急に 用事が できて、先生に 帰ってもいいですか。",
-      "note": "Ví dụ #1 slide #33 viết nhầm 先生に (chuẩn ý nghĩa 'về trước' là 先に)."
+      "ex": "ビルの 前に 大きい公園が できます。 / 時計の 修理は いつできますか。… 3日後に できます。 / 大阪に 新しい 空港が できました。 / 先生、急に 用事が できて、先に 帰ってもいいですか。",
+      "note": "Đã sửa 先に (slide gốc Minato #33 viết nhầm thành 先生に)."
     },
     {
       "n": 4,
       "t": "～しか + V(phủ định) (phân biệt với ～だけ + V(khẳng định))",
-      "syn": "しか: chỉ có cái đó (ngoài ra không có cái khác), luôn đi với phủ định để nhấn mạnh số ít; だけ: chỉ dùng khẳng định",
-      "ex": "冷蔵庫に 卵が いくつ ありますか。… 2つ しかありません。 / どんな料理が 作れますか。… カレー しか作れません。 / そのみかんを 一つだけ わたしください。"
+      "syn": "しか: chỉ có cái đó (ngoài ra không có cái khác), luôn đi với phủ định để nhấn mạnh số ít; だけ: thường dùng khẳng định trong đối chiếu N4 (nhưng vẫn dùng được với phủ định)",
+      "ex": "冷蔵庫に 卵が いくつ ありますか。… 2つ しかありません。 / どんな料理が 作れますか。… カレー しか作れません。 / そのみかんを 一つだけ わたしに ください。"
     },
     {
       "n": 5,

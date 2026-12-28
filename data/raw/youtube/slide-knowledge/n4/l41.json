@@ -128,7 +128,7 @@
       "w": "文法",
       "r": "ぶんぽう",
       "m": "ngữ pháp",
-      "ex": "...でいので、もう いちど おしえてくださいませんか？"
+      "ex": "ぶんぽうが わからないので、もう いちど おしえてくださいませんか？"
     },
     {
       "n": 15,
@@ -242,9 +242,9 @@
       "w": "孫",
       "r": "まご",
       "m": "cháu (của mình)",
-      "ex": "A：あの、なんを しているか？ B：まごに かみひこうきを つくってるよ。",
+      "ex": "A：あの、なにを しているんですか？ B：まごに かみひこうきを つくってるよ。",
       "exVi": "A: Này, cậu đang làm gì vậy? B: Mình đang làm máy bay giấy cho cháu của mình.",
-      "note": "Slide viết nhầm なんを (đúng là なにを)."
+      "note": "Đã sửa なにを (slide gốc Minato viết nhầm なんを)."
     },
     {
       "n": 32,
@@ -436,20 +436,22 @@
       "n": 1,
       "t": "～に N を いただきます",
       "syn": "Mình nhận từ ai đó cái gì (khiêm nhường ngữ của もらいます)",
-      "ex": "誕生日に 娘に 花を もらいました。",
-      "note": "Dùng khi nhận từ người có tuổi tác/địa vị cao hơn (trừ người trong gia đình), người không thân quen, hoặc khi muốn tôn trọng người cho."
+      "ex": "誕生日に 部長に 花を いただきました。 / 私は 先生に 本を いただきました。",
+      "note": "Đã sửa ví dụ dùng いただきました với người trên (slide gốc Minato dùng sai 娘に…もらいました). Dùng khi nhận từ người có tuổi tác/địa vị cao hơn (trừ người trong gia đình), người không thân quen, hoặc khi muốn tôn trọng người cho."
     },
     {
       "n": 2,
-      "t": "～に N を くださいます",
+      "t": "～は／が （わたしに） N を くださいます",
       "syn": "Ai đó cho mình cái gì (tôn kính ngữ của くれます)",
-      "note": "Chủ thể luôn là ngôi 2 hoặc ngôi 3 (không bao giờ là わたし). Thể thông thường: くださる; thể て: くださって."
+      "note": "Chủ thể luôn là ngôi 2 hoặc ngôi 3 (không bao giờ là わたし). Thể thông thường: くださる; thể て: くださって.",
+      "ex": "先生は 私に 辞書を くださいました。 / 部長は 誕生日に ワインを くださいました。"
     },
     {
       "n": 3,
       "t": "～に N を やります",
       "syn": "Dùng thay cho あげます khi đối tượng nhận có địa vị thấp hơn, ít tuổi hơn (em trai/gái, con cái) hoặc động thực vật",
-      "note": "Khi muốn thể hiện thái độ tôn kính với người trên thì dùng さしあげます."
+      "note": "Khi muốn thể hiện thái độ tôn kính với người trên thì dùng さしあげます.",
+      "ex": "私は 犬に えさを やります。 / 息子に おもちゃを やりました。"
     },
     {
       "n": 4,
@@ -467,7 +469,7 @@
       "n": 6,
       "t": "Vて やります",
       "syn": "Làm việc gì đó cho người dưới (em, con cháu) hoặc động thực vật",
-      "ex": "私は 犬に 散歩に 連れて行ってやりました。 / 私は 弟に 作文を 直してやりました。 / 私は 孫を 幼稚園まで 迎えに 行ってやりました。 / 私は 弟に 誕生日の パーティーを 準備してやりました。",
+      "ex": "私は 犬を 散歩に 連れて行ってやりました。 / 私は 弟に 作文を 直してやりました。 / 私は 孫を 幼稚園まで 迎えに 行ってやりました。 / 私は 弟に 誕生日の パーティーを 準備してやりました。",
       "note": "Tránh dùng てあげます / てさしあげます nói trực tiếp với người trên vì dễ gây ấn tượng 'ra vẻ, khoe khoang'."
     },
     {

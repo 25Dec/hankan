@@ -9,16 +9,66 @@
   "durationSec": 434,
   "extractedFromSlides": true,
   "vocabFromSlides": [
-    { "w": "感情色彩", "p": "gǎnqíng sècǎi", "mEn": "n. emotional connotation (positive/negative/neutral)", "mVi": "sắc thái biểu cảm của từ" },
-    { "w": "中性词", "p": "zhōngxìngcí", "mEn": "n. neutral word", "mVi": "từ trung tính" },
-    { "w": "褒义词", "p": "bāoyìcí", "mEn": "n. commendatory / positive word", "mVi": "từ mang nghĩa khen / tích cực" },
-    { "w": "贬义词", "p": "biǎnyìcí", "mEn": "n. derogatory / negative word", "mVi": "từ mang nghĩa chê / tiêu cực" },
-    { "w": "得体", "p": "détǐ", "mEn": "adj. appropriate; fitting", "mVi": "phù hợp, đúng mực" },
-    { "w": "天真", "p": "tiānzhēn", "mEn": "adj. innocent; naive", "mVi": "ngây thơ (trẻ em: khen; người lớn: chê khờ khạo)" },
-    { "w": "造成", "p": "zàochéng", "mEn": "v. to cause (negative result)", "mVi": "gây ra (hậu quả xấu)" },
-    { "w": "恐怖", "p": "kǒngbù", "mEn": "adj. terrifying; horrific", "mVi": "kinh hoàng, khủng bố (nặng hơn 可怕)" },
-    { "w": "豪华", "p": "háohuá", "mEn": "adj. luxurious; sumptuous", "mVi": "xa hoa, sang trọng" },
-    { "w": "荣誉", "p": "róngyù", "mEn": "n. honor; glory", "mVi": "vinh dự, danh dự lớn" }
+    {
+      "w": "感情色彩",
+      "p": "gǎnqíng sècǎi",
+      "mEn": "n. emotional connotation (positive/negative/neutral)",
+      "mVi": "sắc thái biểu cảm của từ"
+    },
+    {
+      "w": "中性词",
+      "p": "zhōngxìngcí",
+      "mEn": "n. neutral word",
+      "mVi": "từ trung tính"
+    },
+    {
+      "w": "褒义词",
+      "p": "bāoyìcí",
+      "mEn": "n. commendatory / positive word",
+      "mVi": "từ mang nghĩa khen / tích cực"
+    },
+    {
+      "w": "贬义词",
+      "p": "biǎnyìcí",
+      "mEn": "n. derogatory / negative word",
+      "mVi": "từ mang nghĩa chê / tiêu cực"
+    },
+    {
+      "w": "得体",
+      "p": "détǐ",
+      "mEn": "adj. appropriate; fitting",
+      "mVi": "phù hợp, đúng mực"
+    },
+    {
+      "w": "天真",
+      "p": "tiānzhēn",
+      "mEn": "adj. innocent; naive",
+      "mVi": "ngây thơ (trẻ em: khen; người lớn: chê khờ khạo)"
+    },
+    {
+      "w": "造成",
+      "p": "zàochéng",
+      "mEn": "v. to cause (negative result)",
+      "mVi": "gây ra (hậu quả xấu)"
+    },
+    {
+      "w": "恐怖",
+      "p": "kǒngbù",
+      "mEn": "adj. terrifying; horrific",
+      "mVi": "kinh hoàng, khủng bố (nặng hơn 可怕)"
+    },
+    {
+      "w": "豪华",
+      "p": "háohuá",
+      "mEn": "adj. luxurious; sumptuous",
+      "mVi": "xa hoa, sang trọng"
+    },
+    {
+      "w": "荣誉",
+      "p": "róngyù",
+      "mEn": "n. honor; glory",
+      "mVi": "vinh dự, danh dự lớn"
+    }
   ],
   "grammarFromSlides": [
     {
@@ -41,7 +91,7 @@
         },
         {
           "zh": "[Lỗi quá mức] 他住在一个豪华的宿舍里…… / 老师夸我做作业很认真，这是一个很高的荣誉。",
-          "p": "Háohuá / róngyù are overly elevated in degree for a regular dorm or homework praise.",
+          "p": "Tā zhù zài yí gè háohuá de sùshè lǐ... / Lǎoshī kuā wǒ zuò zuòyè hěn rènzhēn, zhè shì yí gè hěn gāo de róngyù.",
           "en": "Degree mismatch: 豪华 (luxurious) and 荣誉 (high honor) are too grand for ordinary situations.",
           "vi": "Lỗi dùng từ quá tầm: ký túc xá có tivi/tủ lạnh không gọi là 豪华; thầy khen làm bài chăm chỉ không gọi là 荣誉."
         }

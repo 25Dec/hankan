@@ -14,7 +14,7 @@
       "videoId": "OALJXFG7OtQ",
       "videoTitle": "Minna vocabulary 1 - Lesson 8 - Learn Japanese Minna no nihongo 1 | Learn basic Japanese N5 for free",
       "videoUrl": "https://www.youtube.com/watch?v=OALJXFG7OtQ&list=PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5&index=8",
-      "durationSec": 3427.0,
+      "durationSec": 3427,
       "slideCount": 52
     },
     "grammar": {
@@ -412,9 +412,9 @@
     },
     {
       "n": 2,
-      "t": "S は Aいくないです ／ Aな じゃありません。",
+      "t": "S は Aい(bỏ い)くないです ／ Aな じゃありません。",
       "syn": "Câu phủ định tính từ: S thì không A",
-      "ex": "Dưa hấu của Nhật không rẻ. / Rau không ngon."
+      "ex": "日本の スイカは 安くないです。 (Dưa hấu của Nhật không rẻ.) / 野菜は おいしくないです。 (Rau không ngon.)"
     },
     {
       "n": 3,
@@ -426,7 +426,7 @@
       "n": 4,
       "t": "Aい／Aな N",
       "syn": "Tính từ bổ nghĩa cho danh từ",
-      "ex": "しんせつな 人 / きれいな 人 / ハンサムな 人 / いい 人 / ひくい 人",
+      "ex": "しんせつな 人 / きれいな 人 / ハンサムな 人 / いい 人 / せが ひくい 人",
       "note": "Tính từ đuôi な giữ nguyên な khi đứng trước danh từ N."
     },
     {
@@ -453,7 +453,7 @@
       "n": 8,
       "t": "そして ／ ～が、～",
       "syn": "Và, thêm nữa (cùng chiều) / ～ nhưng ～ (trái chiều)",
-      "ex": "私の 家は 小さいです。そして 古いです。"
+      "ex": "私の 家は 小さいです。そして 古いです。 / 日本の 食べ物は おいしいですが、高いです。"
     }
   ]
 }

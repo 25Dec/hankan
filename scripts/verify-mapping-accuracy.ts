@@ -207,6 +207,130 @@ async function main() {
   assert.equal(curriculum.totalGrammarItems, currGrammarCount);
   assert.equal(curriculum.totalMappedGrammar, currMappedG);
 
+  // 4b. Audit regression assertions (3 mandatory cases + systemic invariants)
+  // Case 1: 点 (diǎn) HSK 1
+  const dian = hskMap.get('zh:点');
+  assert.ok(dian, 'Missing zh:点');
+  assert.ok(dian.m.includes('giờ') && !dian.m.startsWith('ít'), `Regression #1: zh:点 m="${dian.m}"`);
+  assert.ok(/o['’]clock/i.test(dian.mEn ?? ''), `Regression #1: zh:点 mEn="${dian.mEn}"`);
+  assert.ok(dian.example && !dian.example.includes('一点儿'), `Regression #1: zh:点 example="${dian.example}"`);
+  assert.equal(vocabMappingMap.get('m:zh:点|ja:点')?.kind, 'false_friend', 'Regression #1: 点↔点 must be false_friend');
+  assert.ok(
+    vocabMappingMap.get('m:zh:点|ja:点')?.note?.includes('一点儿'),
+    'Regression #1: 点↔点 note must distinguish 一点儿',
+  );
+  assert.equal(vocabMappingMap.get('m:zh:点|ja:少し'), undefined, 'Regression #1: 点↔少し must be removed');
+  assert.ok(vocabMappingMap.get('m:zh:一点儿|ja:少し'), 'Regression #1: 一点儿↔少し must exist');
+
+  // Case 2: 年↔年 cognate vs 丈夫↔丈夫 false_friend control
+  assert.equal(vocabMappingMap.get('m:zh:年|ja:年')?.kind, 'cognate', 'Regression #2: 年↔年 must be cognate');
+  assert.equal(
+    vocabMappingMap.get('m:zh:丈夫|ja:丈夫')?.kind,
+    'false_friend',
+    'Regression #2 control: 丈夫↔丈夫 must stay false_friend',
+  );
+
+  // Case 3: 了↔もう non-1:1 distinction & calibrated score
+  const leMou = vocabMappingMap.get('m:zh:了|ja:もう');
+  assert.ok(leMou && leMou.score <= 0.85, `Regression #3: 了↔もう score=${leMou?.score}`);
+  assert.ok(
+    leMou?.note?.includes('下雨了') && leMou.note.includes('雨が降ってきた') && leMou.note.includes('もう雨が降っている'),
+    'Regression #3: 了↔もう note must contrast 下雨了 / 雨が降ってきた vs もう雨が降っている',
+  );
+
+  // Systemic quality & confirmed audit bug regressions
+  for (const h of hankan.hsk) {
+    assert.ok(!/&[a-z#0-9]+;/i.test(`${h.p} ${h.m} ${h.mEn ?? ''}`), `HTML entity in ${h.id}`);
+    assert.ok(!/[ɑɡ]/.test(h.p), `IPA char in pinyin of ${h.id}: ${h.p}`);
+    if (h.example) {
+      assert.ok(!/汉语课堂|语言点大纲|主要内容是/.test(h.example), `Meta-speech example in ${h.id}: ${h.example}`);
+    }
+  }
+  assert.equal(hskMap.get('zh:吃药')?.m, 'uống thuốc');
+  assert.ok(!hskMap.get('zh:无动于衷')?.m.includes('rốn'));
+  assert.equal(vocabMappingMap.get('m:zh:家具|ja:家具')?.kind, 'cognate');
+  assert.equal(vocabMappingMap.get('m:zh:猫|ja:猫')?.kind, 'cognate');
+  assert.equal(vocabMappingMap.get('m:zh:台风|ja:台風')?.kind, 'cognate');
+  assert.equal(vocabMappingMap.get('m:zh:趣味|ja:趣味')?.kind, 'false_friend');
+  assert.equal(jlptMap.get('ja:ガラス')?.m, 'kính, thủy tinh');
+  assert.equal(jlptMap.get('ja:缶切り')?.r, 'かんきり');
+  assert.ok(jlptMap.get('ja:風')?.m.includes('gió'), `ja:風 corrupted: ${jlptMap.get('ja:風')?.m}`);
+  assert.ok(
+    jlptMap.get('ja:降ります')?.r.includes('ふります') && jlptMap.get('ja:降ります')?.r.includes('おります'),
+    `Multi-reading lost on ja:降ります: ${jlptMap.get('ja:降ります')?.r}`,
+  );
+  assert.equal(jlptGrammarMap.get('jg:n5-1-6')?.syn, 'N2 của N1');
+  assert.ok(!jlptGrammarMap.get('jg:n4-37-5')?.ex.includes('Ngọc Tiệp'));
+  assert.ok(jlptGrammarMap.get('jg:n4-41-1')?.ex.includes('いただきました'));
+  assert.ok(!jlptGrammarMap.get('jg:n4-49-1')?.ex.includes('勤めます'));
+
+  // 4c. Reopened evidence audit regressions (HSK occurrences + Hanzii VIP grammar)
+  assert.equal(hankan.hsk.filter((h: any) => /·/.test(h.p)).length, 0, 'Stray middle-dot · left in HSK pinyin');
+  assert.ok(hskMap.has('zh:包括') && hskMap.has('zh:词汇') && hskMap.has('zh:视频'), 'Restored Coursera m14 words missing');
+  assert.equal(hskMap.get('zh:领带')?.m, 'cà vạt');
+  assert.ok(hskMap.get('zh:灵感')?.m.includes('cảm hứng'), `zh:灵感 false friend: ${hskMap.get('zh:灵感')?.m}`);
+  assert.ok(hskMap.get('zh:喂')?.m.includes('cho ăn'), `zh:喂 missing HSK 6 verb sense: ${hskMap.get('zh:喂')?.m}`);
+  assert.ok(
+    vocabMappingMap.get('m:zh:喂|ja:もしもし')?.note?.includes('cho ăn'),
+    'Missing distinction note on 喂↔もしもし',
+  );
+  const allLessonsById = new Map<string, any>(
+    curriculum.stages.flatMap((s: any) => s.lessons).map((l: any) => [l.id, l]),
+  );
+  const lessonItem = (lid: string, hid: string) =>
+    allLessonsById.get(lid)?.vocabItems.find((v: any) => v.hskId === hid);
+  assert.ok(lessonItem('hsk5-chinese-for-hsk5-m14-l01-p44', 'zh:包括'), 'Missing restored 包括 in p44');
+  assert.ok(lessonItem('hsk5-chinese-for-hsk5-m14-l01-p44', 'zh:词汇'), 'Missing restored 词汇 in p44');
+  assert.ok(lessonItem('hsk5-chinese-for-hsk5-m14-l01-p44', 'zh:以及'), 'Missing restored 以及 in p44');
+  assert.ok(lessonItem('hsk6-chinese-for-hsk-6-m14-l01-p84', 'zh:视频'), 'Missing restored 视频 in p84');
+  assert.ok(lessonItem('hsk6-chinese-for-hsk-6-m14-l01-p84', 'zh:喂')?.lessonM?.includes('cho ăn'), 'Missing HSK 6 verb sense on 喂');
+  assert.ok(lessonItem('hsk1-hsk-1-m05-l25', 'zh:呀'), 'Missing restored *呀 in HSK 1 M5L4');
+  assert.ok(lessonItem('hsk1-hsk-1-m02-l28', 'zh:会')?.lessonM?.includes('biết'), 'Missing HSK 1 M2L4 会 sense');
+  assert.ok(lessonItem('hsk1-hsk-1-m06-l09', 'zh:会')?.lessonM?.includes('sẽ'), 'Missing HSK 1 M6L2 会 sense');
+  assert.ok(lessonItem('hsk1-hsk-1-m03-l02', 'zh:分')?.lessonM?.includes('phút'), 'Missing HSK 1 M3L1 分 sense');
+  assert.ok(lessonItem('hsk3-hsk-3-m02-l01', 'zh:分')?.lessonM?.includes('xu'), 'Missing HSK 3 M2L1 分 sense');
+  assert.ok(lessonItem('hsk1-hsk-1-m05-l25', 'zh:喂')?.lessonM?.includes('alo'), 'Missing HSK 1 M5L4 喂 sense');
+  assert.equal(curriculum.totalVocabItems, 6845, `Expected 6845 HSK occurrences, got ${curriculum.totalVocabItems}`);
+
+  // 4d. Linear HSK <-> JLPT monotonic anchor regressions
+  assert.ok(Array.isArray(curriculum.jlptAnchors) && curriculum.jlptAnchors.length === 50, 'Expected 50 jlptAnchors');
+  const flatCoreOrder = new Map<string, number>();
+  let coreOrd = 0;
+  for (const st of curriculum.stages) {
+    for (const l of st.lessons) {
+      if (l.source.moduleIndex === 14) continue;
+      flatCoreOrder.set(l.id, coreOrd++);
+    }
+  }
+  let prevAnchorPos = -1;
+  curriculum.jlptAnchors.forEach((a: any, idx: number) => {
+    assert.equal(a.minnaLesson, idx + 1, `Expected Minna L${idx + 1}, got ${a.minnaLesson}`);
+    assert.equal(a.jlptLevel, idx + 1 <= 25 ? 'N5' : 'N4');
+    const pos = flatCoreOrder.get(a.afterHskLessonId);
+    assert.ok(pos !== undefined, `Unknown anchor HSK lesson: ${a.afterHskLessonId}`);
+    assert.ok(pos > prevAnchorPos, `Non-monotonic JLPT anchor at Minna L${a.minnaLesson}`);
+    prevAnchorPos = pos;
+  });
+  assert.ok(curriculum.jlptAnchors[0].afterHskLessonId.startsWith('hsk1-'), 'Minna L1 must anchor in HSK 1');
+  assert.ok(curriculum.jlptAnchors[3].afterHskLessonId.startsWith('hsk1-hsk-1-m03'), 'Minna L4 (time) must anchor in HSK 1 M3');
+
+  const hanziiGram = await readJson<any[]>(join(OUT_DIR, 'hanzii-premium/grammar.json'));
+  assert.equal(hanziiGram.length, 1530, `Expected 1530 Hanzii grammar entries, got ${hanziiGram.length}`);
+  const hgById = new Map<string, any>(hanziiGram.map((g) => [g.id, g]));
+  assert.equal(hgById.get('3e44c17ca0544def9378e4e78bca3824')?.l, 'Li hợp');
+  assert.ok(!hgById.get('3e44c17ca0544def9378e4e78bca3824')?.c[0].startsWith('c1.'));
+  assert.ok(hgById.get('6bf1a356196440d0ad83d7f9fd56604c')?.c[4].includes('古典乐团'));
+  assert.ok(!hgById.get('6bf1a356196440d0ad83d7f9fd56604c')?.c[4].includes('Đoàn kịch cổ điển'));
+  assert.ok(hgById.get('5f091d8fa0d3425f981ba4b304de226f')?.c[3].includes('Cóng jīntiān qǐ'));
+  assert.ok(hgById.get('d3ef368581d84ff299e07e5957d8404c')?.c[4].includes('老医生连同从北京'));
+  assert.ok(hgById.get('4a7265e38d5a42f4839b2fad57d22518')?.c[4].includes('不必下跪'));
+  assert.ok(hgById.get('bb1eb2d683b140e290bffd5c81602571')?.c[23].includes('从来没向银行'));
+  assert.ok(hgById.get('bb1eb2d683b140e290bffd5c81602571')?.c[26].includes('写字楼'));
+  const proseLeakRe = /(?:Replace with|Move this example|\(Thay bằng|\(Xóa dòng)/i;
+  for (const g of hanziiGram) {
+    assert.ok(!proseLeakRe.test(g.c.join('\n')), `Editorial prose leaked into Hanzii grammar ${g.id}`);
+  }
+
   // 5. Deterministic random sample (35 mapped grammar items, 60 mapped vocab items)
   assert.ok(hankan.grammarMappings.length >= 35, 'Need >= 35 mapped grammar items for audit sample');
   assert.ok(hankan.mappings.length >= 60, 'Need >= 60 mapped vocab items for audit sample');
