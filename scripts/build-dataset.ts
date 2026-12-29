@@ -246,6 +246,7 @@ interface JlptWord {
   r: string;
   hv: string;
   m: string;
+  mEn?: string;
   level: JlptLevel;
   sources: YouTubeSourceRef[];
 }
@@ -1815,16 +1816,36 @@ async function main() {
       };
       for (const v of lesson.vocab) {
         const w = v.w.trim();
-        if (!w || jlptByWord.has(w)) continue;
+        if (!w) continue;
+        const mEn = v.mEn?.trim() || '';
+        const existing = jlptByWord.get(w);
+        if (existing) {
+          if (mEn && !existing.mEn) existing.mEn = mEn;
+          continue;
+        }
         jlptByWord.set(w, {
           id: `ja:${w}`,
           w,
           r: v.r.trim(),
           hv: computeJlptHanViet(w, kanjiMap, rawHanzi, toSimpChar),
           m: v.m.trim(),
+          ...(mEn ? { mEn } : {}),
           level: 'N3',
           sources: [srcRef],
         });
+      }
+    }
+  }
+
+  // Backfill English glosses for remaining N5-N4 JLPT entries from compact JMdict map (EDRDG, CC BY-SA 4.0)
+  const jmdictJlptEn = await readJsonIfExists<{ entries?: Record<string, string> }>(
+    join(RAW_DIR, 'jmdict-jlpt-en.json'),
+  );
+  if (jmdictJlptEn?.entries) {
+    for (const [w, j] of jlptByWord) {
+      if (!j.mEn) {
+        const gloss = jmdictJlptEn.entries[w]?.trim();
+        if (gloss) j.mEn = gloss;
       }
     }
   }

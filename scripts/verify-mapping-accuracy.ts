@@ -357,6 +357,15 @@ async function main() {
   // N3 Udemy vocab & curated Tier-1 Hanzi/Shinjitai mapping regressions
   const n3VocabWords = hankan.jlpt.filter((j: any) => j.level === 'N3');
   assert.equal(n3VocabWords.length, 567, `Expected 567 net-new N3 JlptWord entries, got ${n3VocabWords.length}`);
+  const n3WithEn = n3VocabWords.filter((j: any) => typeof j.mEn === 'string' && j.mEn.trim().length > 0);
+  assert.equal(n3WithEn.length, 567, `Expected all 567 N3 JlptWord entries to carry mEn, got ${n3WithEn.length}`);
+  const jlptWithEnCount = hankan.jlpt.filter((j: any) => typeof j.mEn === 'string' && j.mEn.trim().length > 0).length;
+  assert.ok(jlptWithEnCount >= 2200, `Expected >=2200 JLPT words with mEn (Udemy N3 + JMdict N5-N4), got ${jlptWithEnCount}`);
+  assert.ok(/\bcut\b/i.test(jlptMap.get('ja:切ります')?.mEn ?? ''), `Missing JMdict mEn on ja:切ります`);
+  assert.ok(/\bteacher\b/i.test(jlptMap.get('ja:教師')?.mEn ?? ''), `Missing JMdict mEn on ja:教師`);
+  assert.ok(/company employee/i.test(jlptMap.get('ja:会社員')?.mEn ?? ''), `Missing JMdict mEn on ja:会社員`);
+  assert.ok(/\byou\b/i.test(jlptMap.get('ja:あなた')?.mEn ?? ''), `Wrong/missing JMdict mEn on ja:あなた: ${jlptMap.get('ja:あなた')?.mEn}`);
+  assert.ok(/\bfall\b/i.test(jlptMap.get('ja:降ります')?.mEn ?? '') && /\bdescend\b/i.test(jlptMap.get('ja:降ります')?.mEn ?? ''), `Missing multi-reading JMdict mEn on ja:降ります`);
   assert.ok(
     Array.isArray(curriculum.n3VocabAnchors) && curriculum.n3VocabAnchors.length === 10,
     `Expected 10 n3VocabAnchors, got ${curriculum.n3VocabAnchors?.length}`,

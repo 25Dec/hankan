@@ -24,6 +24,7 @@ import {
   KIND_META,
   matchesTokens,
   normalizeQueryTokens,
+  scoreSearchMatch,
   SELECT_CLS,
   type SearchIndex,
 } from '@/lib/search';
@@ -92,7 +93,7 @@ export function LookupView({
 
   const filteredMappings = useMemo(() => {
     if (kindFilter === 'unmapped_hsk' || kindFilter === 'unmapped_jlpt') return [];
-    const out: VocabMapping[] = [];
+    const out: Array<{ item: VocabMapping; score: number }> = [];
     for (const m of mappings) {
       if (kindFilter !== 'all' && m.kind !== kindFilter) continue;
       const h = index.hskMap.get(m.hskId);
@@ -100,34 +101,52 @@ export function LookupView({
       if (!h || !j) continue;
       if (hskFilter !== 'all' && h.level !== hskFilter) continue;
       if (jlptFilter !== 'all' && j.level !== jlptFilter) continue;
+      let score = 0;
       if (tokens.length > 0) {
-        const hs = index.hskSearch.get(h.id) ?? '';
-        const js = index.jlptSearch.get(j.id) ?? '';
-        if (!matchesTokens(`${hs} ${js}`, tokens)) continue;
+        const combined = `${index.hskSearch.get(h.id) ?? ''} ${index.jlptSearch.get(j.id) ?? ''}`;
+        if (!matchesTokens(combined, tokens)) continue;
+        score = scoreSearchMatch(combined, tokens);
       }
-      out.push(m);
+      out.push({ item: m, score });
     }
-    return out;
+    if (tokens.length > 0) out.sort((a, b) => b.score - a.score);
+    return out.map((x) => x.item);
   }, [mappings, kindFilter, hskFilter, jlptFilter, tokens, index]);
 
   const filteredUnmappedHsk = useMemo(() => {
     if (kindFilter !== 'unmapped_hsk') return [];
-    return hskList.filter((h) => {
-      if (mappedSets.hsk.has(h.id)) return false;
-      if (hskFilter !== 'all' && h.level !== hskFilter) return false;
-      if (tokens.length > 0 && !matchesTokens(index.hskSearch.get(h.id) ?? '', tokens)) return false;
-      return true;
-    });
+    const out: Array<{ item: HskWord; score: number }> = [];
+    for (const h of hskList) {
+      if (mappedSets.hsk.has(h.id)) continue;
+      if (hskFilter !== 'all' && h.level !== hskFilter) continue;
+      let score = 0;
+      if (tokens.length > 0) {
+        const hs = index.hskSearch.get(h.id) ?? '';
+        if (!matchesTokens(hs, tokens)) continue;
+        score = scoreSearchMatch(hs, tokens);
+      }
+      out.push({ item: h, score });
+    }
+    if (tokens.length > 0) out.sort((a, b) => b.score - a.score);
+    return out.map((x) => x.item);
   }, [kindFilter, hskList, mappedSets.hsk, hskFilter, tokens, index]);
 
   const filteredUnmappedJlpt = useMemo(() => {
     if (kindFilter !== 'unmapped_jlpt') return [];
-    return jlptList.filter((j) => {
-      if (mappedSets.jlpt.has(j.id)) return false;
-      if (jlptFilter !== 'all' && j.level !== jlptFilter) return false;
-      if (tokens.length > 0 && !matchesTokens(index.jlptSearch.get(j.id) ?? '', tokens)) return false;
-      return true;
-    });
+    const out: Array<{ item: JlptWord; score: number }> = [];
+    for (const j of jlptList) {
+      if (mappedSets.jlpt.has(j.id)) continue;
+      if (jlptFilter !== 'all' && j.level !== jlptFilter) continue;
+      let score = 0;
+      if (tokens.length > 0) {
+        const js = index.jlptSearch.get(j.id) ?? '';
+        if (!matchesTokens(js, tokens)) continue;
+        score = scoreSearchMatch(js, tokens);
+      }
+      out.push({ item: j, score });
+    }
+    if (tokens.length > 0) out.sort((a, b) => b.score - a.score);
+    return out.map((x) => x.item);
   }, [kindFilter, jlptList, mappedSets.jlpt, jlptFilter, tokens, index]);
 
   const unaddedMappings = useMemo(
@@ -167,7 +186,7 @@ export function LookupView({
               setQuery(e.target.value);
               resetPaging();
             }}
-            placeholder="Tra Hán tự (热/熱, 学习), Pinyin (re, xuexi), Kana/Romaji (netsu, gakkou), nghĩa Việt..."
+            placeholder="Tra Hán tự (热/熱, 学习), Pinyin, Kana/Romaji, nghĩa Việt hoặc English..."
             aria-label="Tìm kiếm từ vựng song song"
             className="h-11 pl-9 text-sm"
           />
@@ -334,6 +353,11 @@ export function LookupView({
                         </div>
                       </div>
                       <p className="mt-0.5 text-sm leading-snug text-foreground">{h.m}</p>
+                      {h.mEn && (
+                        <p className="line-clamp-1 text-xs text-muted-foreground" title={h.mEn}>
+                          {h.mEn}
+                        </p>
+                      )}
                       {h.sources[0] && (
                         <p className="truncate text-[11px] text-muted-foreground">
                           {h.sources[0].courseName} · {h.sources[0].moduleTitle}
@@ -377,6 +401,11 @@ export function LookupView({
                         </Button>
                       </div>
                       <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-foreground">{j.m}</p>
+                      {j.mEn && (
+                        <p className="line-clamp-1 text-xs text-muted-foreground" title={j.mEn}>
+                          {j.mEn}
+                        </p>
+                      )}
                       {j.sources[0] && (
                         <a
                           href={j.sources[0].videoUrl}
@@ -443,6 +472,11 @@ export function LookupView({
                       </Badge>
                     </div>
                     <p className="mt-1.5 text-sm text-foreground">{h.m}</p>
+                    {h.mEn && (
+                      <p className="line-clamp-1 text-xs text-muted-foreground" title={h.mEn}>
+                        {h.mEn}
+                      </p>
+                    )}
                     {h.sources[0] && (
                       <p className="mt-0.5 truncate text-[11px] text-muted-foreground">
                         {h.sources[0].courseName} · {h.sources[0].lessonTitle}
@@ -500,6 +534,11 @@ export function LookupView({
                   </Badge>
                 </div>
                 <p className="mt-1.5 line-clamp-2 text-sm text-foreground">{j.m}</p>
+                {j.mEn && (
+                  <p className="line-clamp-1 text-xs text-muted-foreground" title={j.mEn}>
+                    {j.mEn}
+                  </p>
+                )}
                 {j.sources[0] && (
                   <p className="mt-0.5 truncate text-[11px] text-muted-foreground">
                     {j.sources[0].videoTitle}

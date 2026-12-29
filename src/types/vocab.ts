@@ -77,6 +77,7 @@ export interface JlptWord {
   r: string;
   hv: string;
   m: string;
+  mEn?: string;
   level: JlptLevel;
   sources: YouTubeSourceRef[];
 }

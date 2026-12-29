@@ -10,6 +10,7 @@ data/raw/coursera/*
 !data/raw/youtube/
 data/raw/youtube/*
 !data/raw/youtube/slide-knowledge/
+!data/raw/jmdict-jlpt-en.json
 public/data/hanzii-premium
 *.har
 .DS_Store

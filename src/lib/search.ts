@@ -55,7 +55,7 @@ export function buildSearchIndex(dataset: HankanDataset): SearchIndex {
     const romaji = kanaToRomaji(j.r || j.w);
     jlptSearch.set(
       j.id,
-      [j.w, j.r, romaji, romaji.replace(/\s+/g, ''), stripDiacritics(j.m)]
+      [j.w, j.r, romaji, romaji.replace(/\s+/g, ''), stripDiacritics(j.m), stripDiacritics(j.mEn ?? '')]
         .join(' ')
         .toLowerCase(),
     );
@@ -95,6 +95,22 @@ export function matchesTokens(haystack: string, tokens: string[]): boolean {
     if (!haystack.includes(t)) return false;
   }
   return true;
+}
+
+const REGEX_ESCAPE_RE = /[.*+?^${}()|[\]\\]/g;
+
+// Prioritize whole-word matches (e.g. "book" over "textbook") on already-filtered haystacks
+export function scoreSearchMatch(haystack: string, tokens: string[]): number {
+  let score = 0;
+  for (const t of tokens) {
+    const esc = t.replace(REGEX_ESCAPE_RE, '\\$&');
+    if (new RegExp(`(?:^|[\\s,;/()·\\-'"!?])${esc}(?:$|[\\s,;/()·\\-'"!?])`).test(haystack)) {
+      score += 3;
+    } else if (new RegExp(`(?:^|[\\s,;/()·\\-'"!?])${esc}`).test(haystack)) {
+      score += 1;
+    }
+  }
+  return score;
 }
 
 export const KIND_META: Record<MappingKind, { label: string; badgeClass: string }> = {

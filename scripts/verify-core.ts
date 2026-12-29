@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { Rating, State } from 'ts-fsrs';
 import { kanaToRomaji, stripDiacritics } from '../src/lib/text.ts';
-import { mergeMappings } from '../src/lib/search.ts';
+import { buildSearchIndex, matchesTokens, mergeMappings, normalizeQueryTokens, scoreSearchMatch } from '../src/lib/search.ts';
 import { applyGrade, buildAnkiTsv, createSrsRecord, isDue, unmappedSrsId } from '../src/lib/srs.ts';
 import { isHanziChar, kanjiStrokeOrderUrl, strokeOrderUrl } from '../src/lib/stroke-order.ts';
 import {
@@ -371,5 +371,59 @@ pMap1.set('jlpt:n5:1:grammar', { lessonId: 'jlpt:n5:1:grammar', completedAt: now
 assert.equal(pickNextPathNode(builtPath.allCoreNodes, pMap1)?.id, 'hsk1-m01-l02');
 pMap1.set('hsk1-m01-l02', { lessonId: 'hsk1-m01-l02', completedAt: now.getTime() });
 assert.equal(pickNextPathNode(builtPath.allCoreNodes, pMap1)?.id, 'jlpt:n3:dm-1-1');
+
+// 9. English search indexing (JLPT mEn) & whole-word ranking
+const enIdx = buildSearchIndex({
+  version: 3,
+  generatedAt: '2026-12-29T00:00:00Z',
+  stats: {
+    hskCount: 0,
+    jlptCount: 2,
+    mappingCount: 0,
+    mappedHskCount: 0,
+    unmappedHskCount: 0,
+    mappedJlptCount: 0,
+    byKind: { cognate: 0, false_friend: 0, semantic: 0 },
+    hskGrammarCount: 0,
+    jlptGrammarCount: 0,
+    grammarMappingCount: 0,
+    mappedHskGrammarCount: 0,
+    unmappedHskGrammarCount: 0,
+  },
+  hsk: [],
+  jlpt: [
+    {
+      id: 'ja:本',
+      w: '本',
+      r: 'ほん',
+      hv: 'bản',
+      m: 'sách',
+      mEn: 'book',
+      level: 'N5',
+      sources: [ytSrc],
+    },
+    {
+      id: 'ja:教科書',
+      w: '教科書',
+      r: 'きょうかしょ',
+      hv: 'giáo khoa thư',
+      m: 'sách giáo khoa',
+      mEn: 'textbook',
+      level: 'N3',
+      sources: [ytSrc],
+    },
+  ],
+  mappings: [],
+  grammarMappings: [],
+});
+const bookToks = normalizeQueryTokens('book');
+const bookHay = enIdx.jlptSearch.get('ja:本') ?? '';
+const textbookHay = enIdx.jlptSearch.get('ja:教科書') ?? '';
+assert.equal(matchesTokens(bookHay, bookToks), true);
+assert.equal(matchesTokens(textbookHay, bookToks), true);
+assert.ok(
+  scoreSearchMatch(bookHay, bookToks) > scoreSearchMatch(textbookHay, bookToks),
+  'Whole-word English match "book" must rank above substring "textbook"',
+);
 
 console.log('All core frontend self-checks PASSED.');
