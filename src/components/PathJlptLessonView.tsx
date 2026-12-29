@@ -28,6 +28,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { HanziStrokeLink } from '@/components/HanziStrokeLink';
+import { HighlightedSentence, SentenceHighlightLegend, UsageClauseList } from '@/components/HighlightedSentence';
 import { speakText } from '@/lib/text';
 
 export interface PathJlptLessonViewProps {
@@ -241,6 +242,9 @@ export function PathJlptLessonView({
       </header>
 
       {/* Step Content: Vocab OR Grammar */}
+      <div className="flex justify-end">
+        <SentenceHighlightLegend lang="ja" />
+      </div>
       {step === 'vocab' ? (
         <section className="space-y-2.5" aria-label="Danh sách từ vựng bài học">
           <div className="overflow-hidden rounded-xl border border-border bg-card divide-y divide-border-subtle">
@@ -307,9 +311,11 @@ export function PathJlptLessonView({
 
                   <p className="mt-1 text-sm font-medium text-foreground">{v.m}</p>
                   {v.ex && (
-                    <div className="mt-2 rounded-md border border-border-subtle bg-muted/45 px-3 py-1.5 text-xs">
-                      <div className="font-medium text-foreground">{v.ex}</div>
-                      {v.exVi && <div className="mt-0.5 text-muted-foreground">{v.exVi}</div>}
+                    <div className="mt-2 rounded-md border border-border-subtle bg-muted/45 px-3 py-2">
+                      <div className="text-[15px] font-medium leading-relaxed text-foreground">
+                        <HighlightedSentence text={v.ex} lang="ja" />
+                      </div>
+                      {v.exVi && <div className="mt-0.5 text-xs text-muted-foreground">{v.exVi}</div>}
                     </div>
                   )}
                   {v.note && (
@@ -345,15 +351,17 @@ export function PathJlptLessonView({
                   </Badge>
                 </div>
                 <div className="mt-2.5 rounded-md border border-border-subtle bg-muted/50 px-3 py-2 font-mono text-xs font-medium text-foreground">
-                  {g.syn}
+                  <HighlightedSentence text={g.syn} lang="ja" />
                 </div>
                 {g.ex && (
-                  <p className="mt-2.5 text-sm leading-relaxed text-foreground">{g.ex}</p>
+                  <p className="mt-2.5 whitespace-pre-line text-sm leading-relaxed text-foreground">
+                    <HighlightedSentence text={g.ex} lang="ja" />
+                  </p>
                 )}
                 {g.note && (
                   <div className="mt-2.5 flex items-start gap-2 rounded-md border border-warn-border bg-warn-soft px-3 py-2 text-xs text-warn">
                     <AlertTriangle className="mt-0.5 size-3.5 shrink-0" />
-                    <span>{g.note}</span>
+                    <UsageClauseList text={g.note} className="text-xs leading-relaxed text-warn" dotClassName="bg-warn/70" />
                   </div>
                 )}
                 {linkedHsk.length > 0 && (

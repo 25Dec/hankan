@@ -2,6 +2,12 @@ import assert from 'node:assert/strict';
 import { Rating, State } from 'ts-fsrs';
 import { kanaToRomaji, stripDiacritics } from '../src/lib/text.ts';
 import { buildSearchIndex, matchesTokens, mergeMappings, normalizeQueryTokens, scoreSearchMatch } from '../src/lib/search.ts';
+import {
+  extractChineseGrammarKeywords,
+  tokenizeChineseSentence,
+  tokenizeJapaneseSentence,
+} from '../src/lib/sentence-highlight.ts';
+import { alignChineseWithPinyin } from '../src/lib/pinyin-align.ts';
 import { applyGrade, buildAnkiTsv, createSrsRecord, isDue, unmappedSrsId } from '../src/lib/srs.ts';
 import { isHanziChar, kanjiStrokeOrderUrl, strokeOrderUrl } from '../src/lib/stroke-order.ts';
 import {
@@ -12,6 +18,7 @@ import {
   isHskStructureLine,
   previewHskGrammarLines,
   splitLessonTitle,
+  splitUsageClauses,
 } from '../src/lib/curriculum.ts';
 import {
   buildFullLinearPath,
@@ -425,5 +432,63 @@ assert.ok(
   scoreSearchMatch(bookHay, bookToks) > scoreSearchMatch(textbookHay, bookToks),
   'Whole-word English match "book" must rank above substring "textbook"',
 );
+
+// 10. Sentence component highlighting (JLPT script runs & HSK keyword/particle roles)
+assert.deepEqual(tokenizeJapaneseSentence('彼女はマリです。'), [
+  { text: '彼女', kind: 'ja_kanji' },
+  { text: 'は', kind: 'ja_hiragana' },
+  { text: 'マリ', kind: 'ja_katakana' },
+  { text: 'です', kind: 'ja_hiragana' },
+  { text: '。', kind: 'plain' },
+]);
+assert.deepEqual(tokenizeJapaneseSentence('コーヒーを飲みます。'), [
+  { text: 'コーヒー', kind: 'ja_katakana' },
+  { text: 'を', kind: 'ja_hiragana' },
+  { text: '飲', kind: 'ja_kanji' },
+  { text: 'みます', kind: 'ja_hiragana' },
+  { text: '。', kind: 'plain' },
+]);
+assert.deepEqual(extractChineseGrammarKeywords('虽然……但是……', '主语 + 虽然 + A，但是 + B'), ['虽然', '但是']);
+assert.deepEqual(tokenizeChineseSentence('我喝茶还是喝咖啡？', ['还是']), [
+  { text: '我喝茶', kind: 'plain' },
+  { text: '还是', kind: 'zh_keyword' },
+  { text: '喝咖啡？', kind: 'plain' },
+]);
+assert.deepEqual(tokenizeChineseSentence('我的书在桌子上。'), [
+  { text: '我', kind: 'plain' },
+  { text: '的', kind: 'zh_particle' },
+  { text: '书', kind: 'plain' },
+  { text: '在', kind: 'zh_particle' },
+  { text: '桌子上。', kind: 'plain' },
+]);
+
+// 11. Interlinear Pinyin-to-Hanzi word alignment
+assert.deepEqual(
+  alignChineseWithPinyin('她是我妈妈。她今年四十六岁。', 'Tā shì wǒ māma. Tā jīnnián sìshíliù suì.')?.map(
+    (c) => `${c.zh}/${c.p}`,
+  ),
+  ['她/Tā', '是/shì', '我/wǒ', '妈妈。/māma.', '她/Tā', '今年/jīnnián', '四十六/sìshíliù', '岁。/suì.'],
+);
+assert.deepEqual(
+  alignChineseWithPinyin('十二点。', "Shí'èr diǎn.")?.map((c) => `${c.zh}/${c.p}`),
+  ["十二/Shí'èr", '点。/diǎn.'],
+);
+assert.deepEqual(
+  alignChineseWithPinyin('有点儿冷。', 'Yǒu diǎnr lěng.')?.map((c) => `${c.zh}/${c.p}`),
+  ['有/Yǒu', '点儿/diǎnr', '冷。/lěng.'],
+);
+assert.equal(alignChineseWithPinyin('我的是 62767175。', 'Wǒ de shì liù èr qī liù qī yāo qī wǔ.'), null);
+
+// 12. Grammar usage clause splitting (preserve semicolons inside parens/quotes)
+assert.deepEqual(
+  splitUsageClauses(
+    'Đại từ nghi vấn「谁」đặt sau động từ「是」để hỏi "... là ai?"; lược bỏ「的」trước danh từ chỉ người thân gần gũi (我妈妈, 我妹妹).',
+  ),
+  [
+    'Đại từ nghi vấn「谁」đặt sau động từ「是」để hỏi "... là ai?"',
+    'Lược bỏ「的」trước danh từ chỉ người thân gần gũi (我妈妈, 我妹妹).',
+  ],
+);
+assert.deepEqual(splitUsageClauses('Ví dụ (a; b) giữ nguyên.'), ['Ví dụ (a; b) giữ nguyên.']);
 
 console.log('All core frontend self-checks PASSED.');

@@ -335,11 +335,6 @@ export function HskCourseView({
                     </span>
                   </>
                 )}
-                <span className="text-border">·</span>
-                <span>
-                  {vocabRows.length} từ · {lesson.grammarItems.length} ngữ pháp
-                  {lesson.slideDialogues?.length ? ` · ${lesson.slideDialogues.length} hội thoại` : ''}
-                </span>
               </div>
             </div>
           </div>
@@ -664,14 +659,11 @@ export function HskCourseView({
                       <span className="min-w-0 flex-1 text-sm font-bold text-foreground">
                         {mod.title}
                       </span>
-                      <span className="flex flex-wrap items-center gap-1.5 text-[11px] font-medium tabular-nums text-muted-foreground">
-                        <span>{mod.lessons.length} bài</span>
-                        <span>· {mod.vocabCount} từ</span>
-                        {mod.grammarCount > 0 && <span>· {mod.grammarCount} NP</span>}
-                        {modCompleted > 0 && (
-                          <span className="text-ok">· {modCompleted}/{mod.lessons.length} xong</span>
-                        )}
-                      </span>
+                      {modCompleted > 0 && (
+                        <span className="text-[11px] font-medium tabular-nums text-ok">
+                          {modCompleted}/{mod.lessons.length} xong
+                        </span>
+                      )}
                     </summary>
 
                     <div className="divide-y divide-border-subtle border-t border-border">
@@ -696,10 +688,6 @@ export function HskCourseView({
                             </div>
 
                             <div className="flex shrink-0 items-center gap-2 pl-13 text-[11px] tabular-nums sm:pl-0">
-                              <span className="text-muted-foreground">
-                                {lesson.vocabItems.length} từ
-                                {lesson.grammarItems.length > 0 ? ` · ${lesson.grammarItems.length} NP` : ''}
-                              </span>
                               {completed ? (
                                 <Badge variant="ok">
                                   <Check className="size-3" /> Đã học

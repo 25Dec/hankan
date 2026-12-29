@@ -31,6 +31,7 @@ import { HSK_LEVELS, JLPT_GRAMMAR_LEVELS, KANJI_JLPT_LEVELS } from '@/lib/search
 import { kanjiStrokeOrderUrl } from '@/lib/stroke-order';
 import { kanaToRomaji, speakText, stripDiacritics } from '@/lib/text';
 import { HanziStrokeLink } from '@/components/HanziStrokeLink';
+import { HighlightedSentence, SentenceHighlightLegend, UsageClauseList } from '@/components/HighlightedSentence';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
@@ -664,6 +665,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
             <span className="text-xs text-muted-foreground tabular-nums">
               {filteredGrammar.length.toLocaleString('vi-VN')} mẫu
             </span>
+            <SentenceHighlightLegend lang="ja" />
           </div>
 
           <div className="flex flex-col gap-2.5">
@@ -677,14 +679,18 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                 </div>
                 {g.syn && (
                   <p className="mt-2 rounded-md border border-border-subtle bg-muted/60 px-3 py-1.5 font-mono text-xs text-foreground">
-                    {g.syn}
+                    <HighlightedSentence text={g.syn} lang="ja" />
                   </p>
                 )}
-                {g.ex && <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-foreground/90">{g.ex}</p>}
-                {g.note && (
-                  <p className="mt-2 rounded-md border border-warn-border bg-warn-soft px-3 py-1.5 text-xs text-warn">
-                    Lưu ý: {g.note}
+                {g.ex && (
+                  <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-foreground/90">
+                    <HighlightedSentence text={g.ex} lang="ja" />
                   </p>
+                )}
+                {g.note && (
+                  <div className="mt-2 rounded-md border border-warn-border bg-warn-soft px-3 py-1.5 text-xs text-warn">
+                    <UsageClauseList text={g.note} className="text-xs leading-relaxed text-warn" dotClassName="bg-warn/70" />
+                  </div>
                 )}
                 {g.sources[0] &&
                   (g.sources[0].videoUrl ? (
@@ -805,7 +811,11 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                     </p>
                   )}
 
-                  {g.use && <p className="mt-1 text-xs font-medium text-muted-foreground">Dùng để: {g.use}</p>}
+                  {g.use && (
+                    <div className="mt-1">
+                      <UsageClauseList text={g.use} className="text-xs font-medium leading-relaxed text-muted-foreground" dotClassName="bg-zh/55" />
+                    </div>
+                  )}
 
                   {previewLines.length > 0 && (
                     <div className="mt-2 flex flex-col gap-1 text-sm text-foreground/90">

@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 import {
   BookOpen,
   BookOpenText,
@@ -21,35 +21,69 @@ export interface LinearPathUnitProps {
   onOpenNode: (node: PathNode) => void;
 }
 
-// 344px winding river keeps 212px full-title captions strictly inside [0, 344] from 360px mobile to desktop
-const PATH_WIDTH = 344;
-const CENTER_X = 172;
-const OFFSET_X = 66;
-const CAPTION_WIDTH = 212;
+interface PathLayout {
+  pathWidth: number;
+  centerX: number;
+  offsetX: number;
+  captionWidth: number;
+  charsPerLine: number;
+}
+
+const COMPACT_LAYOUT: PathLayout = {
+  pathWidth: 344,
+  centerX: 172,
+  offsetX: 64,
+  captionWidth: 216,
+  charsPerLine: 26,
+};
+
+const WIDE_LAYOUT: PathLayout = {
+  pathWidth: 560,
+  centerX: 280,
+  offsetX: 110,
+  captionWidth: 320,
+  charsPerLine: 40,
+};
+
+const WIDE_MQ = '(min-width: 640px)';
 const TOP_Y = 58;
 const BASE_ROW_STEP = 136;
 const EXTRA_LINE_STEP = 18;
 const BASE_BOTTOM_PAD = 76;
 
+function subscribeWide(cb: () => void): () => void {
+  if (typeof window === 'undefined') return () => {};
+  const mq = window.matchMedia(WIDE_MQ);
+  mq.addEventListener('change', cb);
+  return () => mq.removeEventListener('change', cb);
+}
+
+function getWideSnapshot(): boolean {
+  return typeof window !== 'undefined' && window.matchMedia(WIDE_MQ).matches;
+}
+
 // Alternating Center -> Left -> Center -> Right rhythm
 const X_PATTERN = [0, -1, 0, 1] as const;
 
-/** Estimate wrapped line count for a full title inside CAPTION_WIDTH (CJK glyphs count ~1.6x wider). */
-function estimateTitleLines(title: string): number {
+/** Estimate wrapped line count for a full title inside captionWidth (CJK glyphs count ~1.65x wider). */
+function estimateTitleLines(title: string, charsPerLine: number): number {
   let units = 0;
   for (const ch of title) {
     units += /[\u3000-\u9fff\uff00-\uffef]/.test(ch) ? 1.65 : 1;
   }
-  return Math.max(1, Math.ceil(units / 26));
+  return Math.max(1, Math.ceil(units / charsPerLine));
 }
 
-function buildNodePoints(nodes: PathNode[]): Array<{ x: number; y: number; extraLines: number }> {
+function buildNodePoints(
+  nodes: PathNode[],
+  layout: PathLayout,
+): Array<{ x: number; y: number; extraLines: number }> {
   const pts: Array<{ x: number; y: number; extraLines: number }> = [];
   let y = TOP_Y;
   for (let i = 0; i < nodes.length; i++) {
     const dir = X_PATTERN[i % X_PATTERN.length];
-    const extraLines = Math.max(0, estimateTitleLines(nodes[i].title) - 2);
-    pts.push({ x: CENTER_X + dir * OFFSET_X, y, extraLines });
+    const extraLines = Math.max(0, estimateTitleLines(nodes[i].title, layout.charsPerLine) - 2);
+    pts.push({ x: layout.centerX + dir * layout.offsetX, y, extraLines });
     y += BASE_ROW_STEP + extraLines * EXTRA_LINE_STEP;
   }
   return pts;
@@ -59,10 +93,11 @@ function buildNodePoints(nodes: PathNode[]): Array<{ x: number; y: number; extra
 function segmentPathD(
   a: { x: number; y: number },
   b: { x: number; y: number },
+  centerX: number,
 ): string {
   const dx = b.x - a.x;
   const dy = b.y - a.y;
-  const leavingCenter = a.x === CENTER_X;
+  const leavingCenter = a.x === centerX;
   if (leavingCenter) {
     // Exit horizontally from center node, bend smoothly downward into side node
     return `M ${a.x} ${a.y} C ${a.x + dx * 0.8} ${a.y}, ${b.x} ${a.y + dy * 0.22}, ${b.x} ${b.y}`;
@@ -80,11 +115,13 @@ export function LinearPathUnit({
 }: LinearPathUnitProps) {
   const [open, setOpen] = useState(defaultOpen);
   const [showOverview, setShowOverview] = useState(false);
+  const isWide = useSyncExternalStore(subscribeWide, getWideSnapshot, () => true);
+  const layout = isWide ? WIDE_LAYOUT : COMPACT_LAYOUT;
 
   const doneCount = unit.nodes.filter((n) => progressMap.has(n.id)).length;
   const totalCount = unit.nodes.length;
   const allDone = totalCount > 0 && doneCount === totalCount;
-  const points = buildNodePoints(unit.nodes);
+  const points = buildNodePoints(unit.nodes, layout);
   const lastPt = points[points.length - 1];
   const svgHeight = lastPt
     ? lastPt.y + BASE_BOTTOM_PAD + lastPt.extraLines * EXTRA_LINE_STEP
@@ -117,7 +154,7 @@ export function LinearPathUnit({
                 <span className="font-mono text-xs font-bold tabular-nums text-zh">
                   {unit.code}
                 </span>
-                <h2 className="truncate text-sm font-bold tracking-tight text-foreground sm:text-base">
+                <h2 className="text-sm font-bold tracking-tight text-foreground sm:text-base">
                   {unit.title}
                 </h2>
               </div>
@@ -234,13 +271,13 @@ export function LinearPathUnit({
       {open && totalCount > 0 && (
         <div
           className="relative mx-auto select-none"
-          style={{ width: PATH_WIDTH, height: svgHeight }}
+          style={{ width: layout.pathWidth, height: svgHeight }}
         >
           {/* Dashed cubic Bézier connector tracks */}
           <svg
-            width={PATH_WIDTH}
+            width={layout.pathWidth}
             height={svgHeight}
-            viewBox={`0 0 ${PATH_WIDTH} ${svgHeight}`}
+            viewBox={`0 0 ${layout.pathWidth} ${svgHeight}`}
             aria-hidden="true"
             className="pointer-events-none absolute inset-0"
           >
@@ -260,7 +297,7 @@ export function LinearPathUnit({
               return (
                 <path
                   key={`${node.id}->${nextNode.id}`}
-                  d={segmentPathD(points[idx], points[idx + 1])}
+                  d={segmentPathD(points[idx], points[idx + 1], layout.centerX)}
                   fill="none"
                   stroke={strokeColor}
                   strokeWidth={2.5}
@@ -344,7 +381,7 @@ export function LinearPathUnit({
                   left: pt.x,
                   top: pt.y,
                   transform: 'translate(-50%, -36px)',
-                  width: CAPTION_WIDTH,
+                  width: layout.captionWidth,
                 }}
               >
                 {/* Floating "Tiếp theo" cue positioned above node so circle stays dead-center on (pt.x, pt.y) */}
@@ -403,7 +440,10 @@ export function LinearPathUnit({
                   </span>
 
                   {/* Legible Full-Title Caption masked cleanly over dashed S-curve */}
-                  <span className="mt-1.5 max-w-[208px] rounded-sm bg-background/95 px-1.5 py-0.5 text-center">
+                  <span
+                    className="mt-1.5 rounded-sm bg-background/95 px-1.5 py-0.5 text-center"
+                    style={{ maxWidth: layout.captionWidth - 4 }}
+                  >
                     <span
                       className={`block text-balance break-words text-xs leading-snug ${
                         isActive

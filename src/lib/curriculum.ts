@@ -207,7 +207,7 @@ export function generateLessonQuiz(
       seenMapIds.add(e.m.id);
     }
   }
-  for (const m of fallbackMappings) {
+  for (const m of fallbackMappings.length > 0 ? fallbackMappings : mappingMap.values()) {
     if (jlptDistractorPool.length >= 16) break;
     if (seenMapIds.has(m.id)) continue;
     const h = hskMap.get(m.hskId);
@@ -400,6 +400,44 @@ export function previewHskGrammarLines(lines: string[], limit = 3): string[] {
 // Highlight genuine formula lines ("Cấu trúc: A + B"), not prose ("Cấu trúc dùng để...") or empty labels ("Cấu trúc:")
 export function isHskStructureLine(line: string): boolean {
   return /^Cấu trúc\s*:\s*\S/i.test(line);
+}
+
+// Split semicolon-separated grammar rules outside parentheses/quotes so each rule sits on its own logical line
+export function splitUsageClauses(text: string): string[] {
+  const trimmed = text.trim();
+  if (!trimmed) return [];
+  const parts: string[] = [];
+  let buf = '';
+  let parenDepth = 0;
+  let quoteDepth = 0;
+  let inDoubleQuote = false;
+
+  for (const ch of trimmed) {
+    if (ch === '(' || ch === '（') parenDepth++;
+    else if (ch === ')' || ch === '）') parenDepth = Math.max(0, parenDepth - 1);
+    else if (ch === '「' || ch === '『' || ch === '“') quoteDepth++;
+    else if (ch === '」' || ch === '』' || ch === '”') quoteDepth = Math.max(0, quoteDepth - 1);
+    else if (ch === '"') inDoubleQuote = !inDoubleQuote;
+
+    if ((ch === ';' || ch === '；') && parenDepth === 0 && quoteDepth === 0 && !inDoubleQuote) {
+      const seg = buf.trim();
+      if (seg) parts.push(seg);
+      buf = '';
+      continue;
+    }
+    buf += ch;
+  }
+  const tail = buf.trim();
+  if (tail) parts.push(tail);
+  if (parts.length <= 1) return parts;
+
+  return parts.map((p) => {
+    const first = p[0];
+    if (first && first >= 'a' && first <= 'z' || (first && first.toLowerCase() !== first.toUpperCase() && first === first.toLowerCase())) {
+      return first.toUpperCase() + p.slice(1);
+    }
+    return p;
+  });
 }
 
 export interface GrammarBundle {

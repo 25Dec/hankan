@@ -3,8 +3,15 @@
 import { ExternalLink, Languages, MessageSquareText, Volume2 } from 'lucide-react';
 import type { CurriculumHanziCard, HskGrammarEntry, SlideDialogue } from '@/types/vocab';
 import { formatHanziDiff, isHskStructureLine, previewHskGrammarLines } from '@/lib/curriculum';
+import { extractChineseGrammarKeywords } from '@/lib/sentence-highlight';
 import { speakText } from '@/lib/text';
 import { HanziStrokeLink } from '@/components/HanziStrokeLink';
+import {
+  AlignedChineseSentence,
+  HighlightedSentence,
+  SentenceHighlightLegend,
+  UsageClauseList,
+} from '@/components/HighlightedSentence';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
@@ -27,7 +34,6 @@ export function HanziFocusSection({
         <h2 id={headingId} className="text-sm font-bold tracking-tight">
           Hán tự trọng tâm ({hanzi.length})
         </h2>
-        <span className="text-xs text-muted-foreground">Bấm chữ Hán để xem thứ tự nét</span>
       </div>
 
       <div className="grid grid-cols-2 gap-2.5 lg:grid-cols-4">
@@ -73,6 +79,7 @@ export function HskGrammarContent({
 }) {
   const preview = previewHskGrammarLines(entry.c, 4);
   const hskSrc = showSourceLink ? entry.sources[0] : undefined;
+  const grammarKeywords = extractChineseGrammarKeywords(entry.t, entry.kw);
 
   return (
     <div className="min-w-0 space-y-2.5">
@@ -95,14 +102,22 @@ export function HskGrammarContent({
         </p>
       )}
 
-      {entry.use && <p className="max-w-[72ch] text-[13px] leading-relaxed text-foreground/90">{entry.use}</p>}
+      {entry.use && <UsageClauseList text={entry.use} />}
 
       {entry.examples && entry.examples.length > 0 ? (
         <ul className="space-y-2 pt-1">
           {entry.examples.map((ex, i) => (
             <li key={i} className="rounded-lg border border-border-subtle bg-muted/35 px-3 py-2 text-xs">
               <div className="flex items-start justify-between gap-2">
-                <span className="text-[13px] font-bold text-foreground">{ex.zh}</span>
+                <div className="min-w-0 flex-1">
+                  <AlignedChineseSentence
+                    zh={ex.zh}
+                    p={ex.p}
+                    keywords={grammarKeywords}
+                    zhClassName="text-[15px] font-bold leading-snug text-foreground"
+                    pClassName="text-[11px] text-muted-foreground"
+                  />
+                </div>
                 <Button
                   type="button"
                   size="icon"
@@ -114,9 +129,8 @@ export function HskGrammarContent({
                   <Volume2 className="size-3.5" />
                 </Button>
               </div>
-              {ex.p && <div className="mt-0.5 text-[11px] text-muted-foreground">{ex.p}</div>}
               {(ex.vi || ex.en) && (
-                <div className="mt-0.5 text-xs text-foreground/85">
+                <div className="mt-1 text-xs text-foreground/85">
                   {ex.vi}
                   {ex.en && ex.vi ? (
                     <span className="text-muted-foreground"> ({ex.en})</span>
@@ -140,7 +154,11 @@ export function HskGrammarContent({
                     : 'leading-relaxed'
                 }
               >
-                {line}
+                {isHskStructureLine(line) ? (
+                  line
+                ) : (
+                  <HighlightedSentence text={line} lang="zh" keywords={grammarKeywords} />
+                )}
               </p>
             ))}
           </div>
@@ -165,19 +183,24 @@ export function HskGrammarContent({
 export function SlideDialoguesSection({
   dialogues,
   headingId,
+  keywords,
 }: {
   dialogues?: SlideDialogue[];
   headingId?: string;
+  keywords?: string[];
 }) {
   if (!dialogues || dialogues.length === 0) return null;
 
   return (
     <section className="space-y-3" aria-labelledby={headingId}>
-      <div className="flex items-center gap-2">
-        <MessageSquareText className="size-4 text-zh" />
-        <h2 id={headingId} className="text-sm font-bold tracking-tight">
-          Hội thoại ({dialogues.length})
-        </h2>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex items-center gap-2">
+          <MessageSquareText className="size-4 text-zh" />
+          <h2 id={headingId} className="text-sm font-bold tracking-tight">
+            Hội thoại ({dialogues.length})
+          </h2>
+        </div>
+        <SentenceHighlightLegend lang="zh" />
       </div>
       <div className="space-y-2">
         {dialogues.map((dlg, dIdx) => (
@@ -201,9 +224,14 @@ export function SlideDialoguesSection({
                   <Badge variant="zh" className="mt-0.5 shrink-0 font-mono text-[10px]">
                     {line.speaker}
                   </Badge>
-                  <div className="min-w-0 flex-1 space-y-0.5">
-                    <div className="text-sm font-bold leading-snug text-foreground">{line.zh}</div>
-                    {line.p && <div className="text-xs text-muted-foreground">{line.p}</div>}
+                  <div className="min-w-0 flex-1 space-y-1">
+                    <AlignedChineseSentence
+                      zh={line.zh}
+                      p={line.p}
+                      keywords={keywords}
+                      zhClassName="text-[15px] font-bold leading-snug text-foreground"
+                      pClassName="text-xs text-muted-foreground"
+                    />
                     {(line.vi || line.en) && (
                       <div className="text-xs text-foreground/85">
                         {line.vi}

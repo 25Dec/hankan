@@ -14,6 +14,7 @@ import type { PathNode } from '@/lib/linear-path';
 import { loadGrammarBundle, splitLessonTitle, type GrammarBundle } from '@/lib/curriculum';
 import { speakText } from '@/lib/text';
 import { HanziStrokeLink } from '@/components/HanziStrokeLink';
+import { HighlightedSentence, SentenceHighlightLegend, UsageClauseList } from '@/components/HighlightedSentence';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
@@ -43,6 +44,9 @@ export function N3GrammarCards({
 }) {
   return (
     <section className="space-y-3" aria-label="Danh sách ngữ pháp JLPT N3">
+      <div className="flex justify-end">
+        <SentenceHighlightLegend lang="ja" />
+      </div>
       {entries.map((g, idx) => {
         const linkedHsk = hskGrammarByJlptId.get(g.id) ?? [];
         const firstExampleJa = g.ex
@@ -71,7 +75,7 @@ export function N3GrammarCards({
 
             {g.syn && (
               <div className="mt-2.5 whitespace-pre-line rounded-md border border-border-subtle bg-muted/50 px-3 py-2 font-mono text-xs font-medium text-foreground">
-                {g.syn}
+                <HighlightedSentence text={g.syn} lang="ja" />
               </div>
             )}
 
@@ -91,7 +95,7 @@ export function N3GrammarCards({
                             : 'pt-0.5 font-medium text-foreground'
                       }
                     >
-                      {line}
+                      {isMeaning || isVi ? line : <HighlightedSentence text={line} lang="ja" />}
                     </p>
                   );
                 })}
@@ -99,9 +103,9 @@ export function N3GrammarCards({
             )}
 
             {g.note && (
-              <p className="mt-2 rounded-md border border-border-subtle bg-muted/35 px-3 py-2 text-xs leading-relaxed text-muted-foreground">
-                {g.note}
-              </p>
+              <div className="mt-2 rounded-md border border-border-subtle bg-muted/35 px-3 py-2">
+                <UsageClauseList text={g.note} className="text-xs leading-relaxed text-muted-foreground" dotClassName="bg-ja/60" />
+              </div>
             )}
 
             {linkedHsk.length > 0 && (

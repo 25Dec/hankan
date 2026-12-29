@@ -2,12 +2,12 @@
 name: Hankan
 description: Modern two-color bilingual print dictionary for parallel HSK 1–6 and JLPT N5–N4 study.
 colors:
-  paper-bg: "#f3f7f4"
-  sheet-white: "#ffffff"
-  surface-muted: "#ebf2ee"
-  surface-secondary: "#e8f1ec"
-  ink-pine: "#13231c"
-  ink-muted: "#4a6357"
+  paper-bg: "#ecefe9"
+  sheet-white: "#f7f8f3"
+  surface-muted: "#e4e9e2"
+  surface-secondary: "#e2e8e0"
+  ink-pine: "#1b2922"
+  ink-muted: "#4c6256"
   primary-pine: "#144532"
   rail-pine: "#112920"
   rail-elevated: "#1b3d30"

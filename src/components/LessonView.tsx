@@ -38,6 +38,7 @@ import {
 import { unmappedSrsId } from '@/lib/srs';
 import { speakText } from '@/lib/text';
 import { HanziStrokeLink } from '@/components/HanziStrokeLink';
+import { HighlightedSentence, SentenceHighlightLegend } from '@/components/HighlightedSentence';
 import {
   HanziFocusSection,
   HskGrammarContent,
@@ -349,10 +350,6 @@ export function LessonView({
                 {normalizeModuleTitle(lesson.source.moduleTitle, lesson.source.moduleIndex)}
               </span>
               <span className="text-border">·</span>
-              <span>
-                {vocabRows.length} từ · {lesson.grammarItems.length} ngữ pháp
-              </span>
-              <span className="text-border">·</span>
               <a
                 href={lesson.source.itemUrl}
                 target="_blank"
@@ -405,9 +402,6 @@ export function LessonView({
                 <h2 className="text-sm font-bold tracking-tight">
                   Từ vựng {lesson.hskLevel} ({vocabRows.length} từ)
                 </h2>
-              </div>
-              <div className="text-xs text-muted-foreground tabular-nums">
-                <span className="font-semibold text-ja">{mappedVocabCount} map JLPT</span> · {unmappedVocabCount} chỉ HSK
               </div>
             </div>
 
@@ -624,11 +618,14 @@ export function LessonView({
 
           {/* C. Grammar Comparison Sheet */}
           <section className="space-y-3">
-            <div className="flex items-center gap-2">
-              <Sparkles className="size-4 text-ja" />
-              <h2 className="text-sm font-bold tracking-tight">
-                Ngữ pháp bài học ({lesson.grammarItems.length} mẫu)
-              </h2>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <Sparkles className="size-4 text-ja" />
+                <h2 className="text-sm font-bold tracking-tight">
+                  Ngữ pháp bài học ({lesson.grammarItems.length} mẫu)
+                </h2>
+              </div>
+              {lesson.grammarItems.length > 0 && <SentenceHighlightLegend lang="zh" />}
             </div>
 
             {lesson.grammarItems.length === 0 ? (
@@ -673,11 +670,13 @@ export function LessonView({
                                 </div>
                                 {jg.syn && (
                                   <p className="rounded-md border border-ja-border bg-ja-soft px-3 py-1.5 font-mono text-xs text-foreground">
-                                    {jg.syn}
+                                    <HighlightedSentence text={jg.syn} lang="ja" />
                                   </p>
                                 )}
                                 {jg.ex && (
-                                  <p className="whitespace-pre-line text-xs leading-relaxed text-foreground/85">{jg.ex}</p>
+                                  <p className="whitespace-pre-line text-xs leading-relaxed text-foreground/85">
+                                    <HighlightedSentence text={jg.ex} lang="ja" />
+                                  </p>
                                 )}
                                 {gm.note && (
                                   <div className="rounded-md border border-warn-border bg-warn-soft px-3 py-2 text-xs text-warn">
@@ -713,7 +712,13 @@ export function LessonView({
           </section>
 
           {/* D. Slide Dialogues */}
-          <SlideDialoguesSection dialogues={lesson.slideDialogues} headingId="slide-dialogues-heading" />
+          <SlideDialoguesSection
+            dialogues={lesson.slideDialogues}
+            headingId="slide-dialogues-heading"
+            keywords={lesson.vocabItems
+              .map((vi) => index.hskMap.get(vi.hskId)?.w)
+              .filter((w): w is string => Boolean(w))}
+          />
 
           {/* Footer CTAs */}
           <Card className="flex flex-wrap items-center justify-between gap-3 p-4">

@@ -33,6 +33,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
+import { HighlightedSentence, SentenceHighlightLegend, UsageClauseList } from '@/components/HighlightedSentence';
 import { HanziStrokeLink } from '@/components/HanziStrokeLink';
 import { N3GrammarCards } from '@/components/PathN3GrammarView';
 
@@ -577,9 +578,12 @@ export function MinnaN5View({
         {/* Bước 1: Từ vựng — hairline-ruled dictionary sheet */}
         <section id="n5-vocab" className="scroll-mt-20 space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <h2 className="text-base font-bold text-foreground">
-              1. Từ vựng ({activeLesson.vocab.length})
-            </h2>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <h2 className="text-base font-bold text-foreground">
+                1. Từ vựng ({activeLesson.vocab.length})
+              </h2>
+              <SentenceHighlightLegend lang="ja" />
+            </div>
             <a
               href={activeLesson.sources.vocab.videoUrl}
               target="_blank"
@@ -649,9 +653,11 @@ export function MinnaN5View({
 
                   <p className="mt-1 text-sm font-medium text-foreground">{v.m}</p>
                   {v.ex && (
-                    <div className="mt-2 rounded-md border border-border-subtle bg-muted/50 px-3 py-1.5 text-xs">
-                      <div className="font-medium text-foreground">{v.ex}</div>
-                      {v.exVi && <div className="mt-0.5 text-muted-foreground">{v.exVi}</div>}
+                    <div className="mt-2 rounded-md border border-border-subtle bg-muted/50 px-3 py-2">
+                      <div className="text-[15px] font-medium leading-relaxed text-foreground">
+                        <HighlightedSentence text={v.ex} lang="ja" />
+                      </div>
+                      {v.exVi && <div className="mt-0.5 text-xs text-muted-foreground">{v.exVi}</div>}
                     </div>
                   )}
                   {v.note && (
@@ -699,15 +705,17 @@ export function MinnaN5View({
                   </Badge>
                 </div>
                 <div className="mt-2 rounded-md border border-border-subtle bg-muted/60 px-3 py-2 font-mono text-xs font-medium text-foreground">
-                  {g.syn}
+                  <HighlightedSentence text={g.syn} lang="ja" />
                 </div>
                 {g.ex && (
-                  <p className="mt-2.5 whitespace-pre-line text-sm leading-relaxed text-foreground">{g.ex}</p>
+                  <p className="mt-2.5 whitespace-pre-line text-sm leading-relaxed text-foreground">
+                    <HighlightedSentence text={g.ex} lang="ja" />
+                  </p>
                 )}
                 {g.note && (
                   <div className="mt-2.5 flex items-start gap-2 rounded-md border border-warn-border bg-warn-soft px-3 py-2 text-xs text-warn">
                     <AlertTriangle className="mt-0.5 size-3.5 shrink-0" />
-                    <span>{g.note}</span>
+                    <UsageClauseList text={g.note} className="text-xs leading-relaxed text-warn" dotClassName="bg-warn/70" />
                   </div>
                 )}
               </Card>
@@ -843,9 +851,6 @@ export function MinnaN5View({
                             <span className="shrink-0 whitespace-nowrap text-sm font-extrabold text-foreground group-hover:text-ja">
                               Bài {String(lesson.lesson).padStart(2, '0')}
                             </span>
-                            <span className="text-xs text-muted-foreground tabular-nums">
-                              {lesson.vocab.length} từ · {lesson.grammar.length} ngữ pháp
-                            </span>
                           </div>
                           <p className="mt-1 truncate text-xs text-muted-foreground">{lesson.titleEn}</p>
                         </div>
@@ -890,9 +895,6 @@ export function MinnaN5View({
                           <span className="shrink-0 whitespace-nowrap text-sm font-extrabold text-foreground group-hover:text-ja">
                             {anchor.ch === 10 ? anchor.lesson : `Bài ${anchor.lesson}`}
                           </span>
-                          <span className="text-xs text-muted-foreground tabular-nums">
-                            {anchor.grammarIds.length} ngữ pháp
-                          </span>
                         </div>
                         <p className="mt-1 truncate text-xs text-muted-foreground">{anchor.title}</p>
                       </div>
@@ -934,9 +936,6 @@ export function MinnaN5View({
                     <div className="flex items-center gap-2">
                       <span className="shrink-0 whitespace-nowrap text-sm font-extrabold text-foreground group-hover:text-ja">
                         Bài {String(lesson.minnaLesson).padStart(2, '0')}
-                      </span>
-                      <span className="text-xs text-muted-foreground tabular-nums">
-                        {lesson.vocab.length} từ · {lesson.grammar.length} ngữ pháp
                       </span>
                     </div>
                     <p className="mt-1 truncate text-xs text-muted-foreground">

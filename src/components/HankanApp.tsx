@@ -50,6 +50,9 @@ import { SrsView } from '@/components/SrsView';
 type Tab = 'curriculum' | 'hsk' | 'n5' | 'lookup' | 'library' | 'srs';
 
 const VALID_TABS = new Set<Tab>(['curriculum', 'hsk', 'n5', 'lookup', 'library', 'srs']);
+const FONT_SCALES = [16, 18, 20] as const;
+const FONT_SCALE_LABELS = ['100%', '112%', '125%'] as const;
+const FONT_STORAGE_KEY = 'hankan_font_scale';
 
 interface ToastState {
   msg: string;
@@ -126,6 +129,7 @@ export function HankanApp() {
   const [mounted, setMounted] = useState(false);
   const [storedScheme, setStoredScheme] = useState<'light' | 'dark' | null>(null);
   const [systemDark, setSystemDark] = useState(false);
+  const [fontScale, setFontScale] = useState<0 | 1 | 2>(0);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const toastTimerRef = useRef<number | null>(null);
 
@@ -151,6 +155,15 @@ export function HankanApp() {
     setMounted(true);
     setStoredScheme(getStoredScheme());
     setSystemDark(getSystemDark());
+    try {
+      const savedScale = Number(localStorage.getItem(FONT_STORAGE_KEY));
+      if (savedScale === 0 || savedScale === 1 || savedScale === 2) {
+        setFontScale(savedScale);
+        document.documentElement.style.fontSize = `${FONT_SCALES[savedScale]}px`;
+      }
+    } catch {
+      // Ignore storage errors
+    }
 
     const initial = parseUrlState();
     setTab(initial.tab);
@@ -431,6 +444,14 @@ export function HankanApp() {
     setTab(nextTab);
   }
 
+  const handleSetFontScale = (next: 0 | 1 | 2) => {
+    setFontScale(next);
+    document.documentElement.style.fontSize = `${FONT_SCALES[next]}px`;
+    try {
+      localStorage.setItem(FONT_STORAGE_KEY, String(next));
+    } catch {}
+  };
+
   const isDarkRendered = mounted ? (storedScheme ? storedScheme === 'dark' : systemDark) : false;
 
   const navItems: Array<{
@@ -500,26 +521,52 @@ export function HankanApp() {
         </nav>
 
         {/* Utility actions */}
-        <div className="mt-auto flex items-center gap-1.5 border-t border-rail-border pt-4">
-          <button
-            type="button"
-            onClick={() => {
-              setPendingImport(null);
-              setBackupOpen(true);
-            }}
-            className="flex h-9 flex-1 items-center justify-center gap-1.5 rounded-md border border-rail-border px-2.5 text-xs font-medium text-rail-muted transition-colors hover:bg-rail-elevated hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
-          >
-            <Archive className="size-3.5" />
-            Sao lưu
-          </button>
-          <button
-            type="button"
-            onClick={handleToggleTheme}
-            aria-label={isDarkRendered ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối'}
-            className="flex size-9 items-center justify-center rounded-md border border-rail-border text-rail-muted transition-colors hover:bg-rail-elevated hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
-          >
-            {isDarkRendered ? <Sun className="size-4" /> : <Moon className="size-4" />}
-          </button>
+        <div className="mt-auto space-y-2 border-t border-rail-border pt-4">
+          <div className="flex h-8 items-center rounded-md border border-rail-border text-xs font-semibold text-rail-muted">
+            <button
+              type="button"
+              disabled={fontScale === 0}
+              onClick={() => handleSetFontScale(Math.max(0, fontScale - 1) as 0 | 1 | 2)}
+              aria-label="Giảm cỡ chữ"
+              className="flex h-full flex-1 items-center justify-center hover:bg-rail-elevated hover:text-white disabled:opacity-35"
+            >
+              A-
+            </button>
+            <span className="border-x border-rail-border px-2.5 tabular-nums text-[11px]">
+              {FONT_SCALE_LABELS[fontScale]}
+            </span>
+            <button
+              type="button"
+              disabled={fontScale === 2}
+              onClick={() => handleSetFontScale(Math.min(2, fontScale + 1) as 0 | 1 | 2)}
+              aria-label="Tăng cỡ chữ"
+              className="flex h-full flex-1 items-center justify-center hover:bg-rail-elevated hover:text-white disabled:opacity-35"
+            >
+              A+
+            </button>
+          </div>
+
+          <div className="flex items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => {
+                setPendingImport(null);
+                setBackupOpen(true);
+              }}
+              className="flex h-9 flex-1 items-center justify-center gap-1.5 rounded-md border border-rail-border px-2.5 text-xs font-medium text-rail-muted transition-colors hover:bg-rail-elevated hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
+            >
+              <Archive className="size-3.5" />
+              Sao lưu
+            </button>
+            <button
+              type="button"
+              onClick={handleToggleTheme}
+              aria-label={isDarkRendered ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối'}
+              className="flex size-9 items-center justify-center rounded-md border border-rail-border text-rail-muted transition-colors hover:bg-rail-elevated hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
+            >
+              {isDarkRendered ? <Sun className="size-4" /> : <Moon className="size-4" />}
+            </button>
+          </div>
         </div>
       </aside>
 
@@ -556,6 +603,14 @@ export function HankanApp() {
           </nav>
 
           <div className="flex shrink-0 items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => handleSetFontScale(((fontScale + 1) % 3) as 0 | 1 | 2)}
+              aria-label={`Đổi cỡ chữ (hiện tại ${FONT_SCALE_LABELS[fontScale]})`}
+              className="inline-flex h-9 items-center justify-center rounded-md border border-rail-border px-2 text-xs font-semibold tabular-nums text-rail-muted hover:bg-rail-elevated hover:text-white md:h-10"
+            >
+              A{fontScale === 0 ? '' : fontScale === 1 ? '+' : '++'}
+            </button>
             <button
               type="button"
               onClick={() => {
@@ -607,8 +662,8 @@ export function HankanApp() {
       </header>
 
       {/* Main Uncoated Paper Workspace */}
-      <main id="main-content" tabIndex={-1} className="min-w-0 py-6 pr-[max(1rem,env(safe-area-inset-right))] pb-[max(5rem,env(safe-area-inset-bottom))] pl-[max(1rem,env(safe-area-inset-left))] sm:px-6 lg:px-10 focus:outline-none">
-        <div className="mx-auto max-w-6xl">
+      <main id="main-content" tabIndex={-1} className="min-w-0 py-6 pr-[max(1rem,env(safe-area-inset-right))] pb-[max(5rem,env(safe-area-inset-bottom))] pl-[max(1rem,env(safe-area-inset-left))] sm:px-5 lg:px-6 focus:outline-none">
+        <div className="mx-auto max-w-[1440px]">
           {loadError && (
             <div role="alert" className="rounded-xl border border-zh-border bg-zh-soft p-4 text-sm text-zh">
               Lỗi tải dữ liệu: {loadError}

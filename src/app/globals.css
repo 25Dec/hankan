@@ -1,27 +1,27 @@
 @import "tailwindcss";
 
-/* ── Song ngữ Ấn phẩm · Rừng Thông & Giấy Trúc (Forest Pine & Bamboo Paper) ── */
+/* ── Song ngữ Ấn phẩm · Giấy Trúc Ấm & Rừng Thông (Warm Bamboo & Forest Pine) ── */
 :root {
   color-scheme: light dark;
-  --background: #f3f7f4;
-  --foreground: #13231c;
-  --card: #ffffff;
-  --card-foreground: #13231c;
-  --popover: #ffffff;
-  --popover-foreground: #13231c;
+  --background: #ecefe9;
+  --foreground: #1b2922;
+  --card: #f7f8f3;
+  --card-foreground: #1b2922;
+  --popover: #f7f8f3;
+  --popover-foreground: #1b2922;
   --primary: #144532;
   --primary-foreground: #f5faf7;
-  --secondary: #e8f1ec;
-  --secondary-foreground: #183126;
-  --muted: #ebf2ee;
-  --muted-foreground: #4a6357;
-  --accent: #e2ede7;
-  --accent-foreground: #13231c;
+  --secondary: #e2e8e0;
+  --secondary-foreground: #1b2922;
+  --muted: #e4e9e2;
+  --muted-foreground: #4c6256;
+  --accent: #dce4da;
+  --accent-foreground: #1b2922;
   --destructive: #b42318;
   --destructive-foreground: #ffffff;
-  --border: #cde0d5;
-  --border-subtle: #dfece4;
-  --input: #b8d1c3;
+  --border: #cdd8cd;
+  --border-subtle: #dde5dc;
+  --input: #b8c9bc;
   --ring: #1b6b4b;
   --radius: 0.625rem;
 
@@ -39,6 +39,9 @@
   --ja: #12576b;
   --ja-soft: #edf6f8;
   --ja-border: #b6d7e0;
+  --hl-red: #c81e1e;
+  --hl-green: #15803d;
+  --hl-blue: #1d4ed8;
   --warn: #8d4805;
   --warn-soft: #fef5e4;
   --warn-border: #e6c27a;
@@ -52,12 +55,12 @@
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --background: #0c1612;
-  --foreground: #e4f0ea;
-  --card: #12201a;
-  --card-foreground: #e4f0ea;
-  --popover: #162720;
-  --popover-foreground: #e4f0ea;
+  --background: #101915;
+  --foreground: #d7e3dc;
+  --card: #16231d;
+  --card-foreground: #d7e3dc;
+  --popover: #1a2922;
+  --popover-foreground: #d7e3dc;
   --primary: #63c998;
   --primary-foreground: #0a1a13;
   --secondary: #1a2e25;
@@ -85,6 +88,9 @@
   --ja: #69c4dc;
   --ja-soft: #0f262e;
   --ja-border: #214f5e;
+  --hl-red: #ff8a7a;
+  --hl-green: #4ade80;
+  --hl-blue: #7cb3ff;
   --warn: #f0b95c;
   --warn-soft: #2a2110;
   --warn-border: #634b1d;
@@ -102,12 +108,12 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --background: #0c1612;
-    --foreground: #e4f0ea;
-    --card: #12201a;
-    --card-foreground: #e4f0ea;
-    --popover: #162720;
-    --popover-foreground: #e4f0ea;
+    --background: #101915;
+    --foreground: #d7e3dc;
+    --card: #16231d;
+    --card-foreground: #d7e3dc;
+    --popover: #1a2922;
+    --popover-foreground: #d7e3dc;
     --primary: #63c998;
     --primary-foreground: #0a1a13;
     --secondary: #1a2e25;
@@ -135,6 +141,9 @@
     --ja: #69c4dc;
     --ja-soft: #0f262e;
     --ja-border: #214f5e;
+    --hl-red: #ff8a7a;
+    --hl-green: #4ade80;
+    --hl-blue: #7cb3ff;
     --warn: #f0b95c;
     --warn-soft: #2a2110;
     --warn-border: #634b1d;
