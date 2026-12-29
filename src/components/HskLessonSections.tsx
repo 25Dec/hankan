@@ -20,13 +20,6 @@ export function HanziFocusSection({
 }) {
   if (hanzi.length === 0) return null;
 
-  const rich: CurriculumHanziCard[] = [];
-  const sparse: CurriculumHanziCard[] = [];
-  for (const hz of hanzi) {
-    if (hz.meaning || (showReadings && (hz.on || hz.kun))) rich.push(hz);
-    else sparse.push(hz);
-  }
-
   return (
     <section className="space-y-3" aria-labelledby={headingId}>
       <div className="flex flex-wrap items-center gap-2">
@@ -37,16 +30,17 @@ export function HanziFocusSection({
         <span className="text-xs text-muted-foreground">Bấm chữ Hán để xem thứ tự nét</span>
       </div>
 
-      {rich.length > 0 && (
-        <div className="grid grid-cols-2 gap-2.5 lg:grid-cols-4">
-          {rich.map((hz) => {
-            const diff = formatHanziDiff(hz.simp, hz.trad, hz.jp);
-            return (
-              <Card key={`${hz.simp}-${hz.jp}`} className="flex flex-col justify-between p-3">
-                <div className="flex min-w-0 items-baseline gap-2">
-                  <HanziStrokeLink text={hz.simp} className="text-3xl font-extrabold leading-none text-zh" />
-                  {diff && <span className="truncate text-[11px] text-muted-foreground">{diff}</span>}
-                </div>
+      <div className="grid grid-cols-2 gap-2.5 lg:grid-cols-4">
+        {hanzi.map((hz) => {
+          const diff = formatHanziDiff(hz.simp, hz.trad, hz.jp);
+          const hasInfo = Boolean(hz.meaning) || (showReadings && Boolean(hz.on || hz.kun));
+          return (
+            <Card key={`${hz.simp}-${hz.jp}`} className="flex flex-col justify-between p-3">
+              <div className="flex min-w-0 items-baseline gap-2">
+                <HanziStrokeLink text={hz.simp} className="text-3xl font-extrabold leading-none text-zh" />
+                {diff && <span className="truncate text-[11px] text-muted-foreground">{diff}</span>}
+              </div>
+              {hasInfo ? (
                 <div className="mt-2 space-y-0.5">
                   {hz.meaning && (
                     <p className="line-clamp-2 text-xs leading-snug font-medium text-foreground/90">{hz.meaning}</p>
@@ -57,28 +51,13 @@ export function HanziFocusSection({
                     </p>
                   )}
                 </div>
-              </Card>
-            );
-          })}
-        </div>
-      )}
-
-      {sparse.length > 0 && (
-        <div className="flex flex-wrap gap-2">
-          {sparse.map((hz) => {
-            const diff = formatHanziDiff(hz.simp, hz.trad, hz.jp);
-            return (
-              <div
-                key={`${hz.simp}-${hz.jp}`}
-                className="inline-flex items-baseline gap-1.5 rounded-lg border border-border bg-card px-3 py-2"
-              >
-                <HanziStrokeLink text={hz.simp} className="text-xl font-extrabold leading-none text-zh" />
-                {diff && <span className="text-[11px] text-muted-foreground">{diff}</span>}
-              </div>
-            );
-          })}
-        </div>
-      )}
+              ) : (
+                <p className="mt-2 text-[11px] text-muted-foreground">Thuần tiếng Trung</p>
+              )}
+            </Card>
+          );
+        })}
+      </div>
     </section>
   );
 }
@@ -86,9 +65,11 @@ export function HanziFocusSection({
 export function HskGrammarContent({
   entry,
   showSourceLink = false,
+  extraBadges,
 }: {
   entry: HskGrammarEntry;
   showSourceLink?: boolean;
+  extraBadges?: React.ReactNode;
 }) {
   const preview = previewHskGrammarLines(entry.c, 4);
   const hskSrc = showSourceLink ? entry.sources[0] : undefined;
@@ -104,6 +85,7 @@ export function HskGrammarContent({
             </Badge>
           )}
           <Badge variant="zh">{entry.l}</Badge>
+          {extraBadges}
         </div>
       </div>
 

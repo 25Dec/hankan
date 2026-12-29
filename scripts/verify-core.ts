@@ -3,7 +3,7 @@ import { Rating, State } from 'ts-fsrs';
 import { kanaToRomaji, stripDiacritics } from '../src/lib/text.ts';
 import { mergeMappings } from '../src/lib/search.ts';
 import { applyGrade, buildAnkiTsv, createSrsRecord, isDue, unmappedSrsId } from '../src/lib/srs.ts';
-import { isHanziChar, strokeOrderUrl } from '../src/lib/stroke-order.ts';
+import { isHanziChar, kanjiStrokeOrderUrl, strokeOrderUrl } from '../src/lib/stroke-order.ts';
 import {
   countLessonsCompletedToday,
   formatHanziDiff,
@@ -11,6 +11,7 @@ import {
   groupStageByModules,
   isHskStructureLine,
   previewHskGrammarLines,
+  splitLessonTitle,
 } from '../src/lib/curriculum.ts';
 import {
   buildFullLinearPath,
@@ -40,9 +41,23 @@ assert.equal(kanaToRomaji('ちゃわん'), 'chawan');
 assert.equal(isHanziChar('图'), true);
 assert.equal(isHanziChar('a'), false);
 assert.equal(strokeOrderUrl('谢'), 'https://www.strokeorder.com/chinese/%E8%B0%A2');
+assert.equal(kanjiStrokeOrderUrl('私'), 'https://jisho.org/search/%E7%A7%81%20%23kanji');
 assert.equal(formatHanziDiff('么', '麼', '麼'), 'Phồn/Nhật 麼');
 assert.equal(formatHanziDiff('国', '國', '国'), 'Phồn 國');
 assert.equal(formatHanziDiff('人', '人', '人'), '');
+assert.deepEqual(splitLessonTitle('Lesson 2 你是哪国人 Nǐ shì nǎ guó rén? Where are you from?'), {
+  main: '你是哪国人',
+  sub: 'Nǐ shì nǎ guó rén? Where are you from?',
+});
+assert.deepEqual(splitLessonTitle('Lesson 3 你多大了Nǐ duō dà le？ How old are you?'), {
+  main: '你多大了',
+  sub: 'Nǐ duō dà le？ How old are you?',
+});
+assert.deepEqual(splitLessonTitle('第1课 你想看什么节目?(Lesson 1 What programs do you want to watch? )'), {
+  main: '你想看什么节目?',
+  sub: 'What programs do you want to watch?',
+});
+assert.deepEqual(splitLessonTitle('第1课 家庭生活'), { main: '家庭生活', sub: '' });
 
 // 3. Mapping merge (auto + custom override - hidden)
 const base: VocabMapping[] = [
@@ -324,13 +339,26 @@ const pathTestDataset: CurriculumDataset = {
       samplePairs: ['我↔私'],
     },
   ],
+  n3Anchors: [
+    {
+      id: 'jlpt:n3:dm-1-1',
+      ch: 1,
+      lesson: '1.1',
+      title: 'Điều kiện tăng tiến',
+      afterHskLessonId: 'hsk1-m01-l02',
+      grammarIds: ['jg:n3-dm-1-1-1'],
+      sharedGrammar: 1,
+      sourceLabel: 'Dũng Mori · Ch.1 Bài 1.1',
+    },
+  ],
 };
 
 const builtPath = buildFullLinearPath(pathTestDataset);
 assert.deepEqual(
   builtPath.allCoreNodes.map((n) => n.id),
-  ['hsk1-m01-l01', 'jlpt:n5:1:vocab', 'jlpt:n5:1:grammar', 'hsk1-m01-l02'],
+  ['hsk1-m01-l01', 'jlpt:n5:1:vocab', 'jlpt:n5:1:grammar', 'hsk1-m01-l02', 'jlpt:n3:dm-1-1'],
 );
+assert.equal(builtPath.allCoreNodes[4].kind, 'jlpt_n3_grammar');
 assert.equal(builtPath.bundles[1].appendixLessons.length, 1);
 assert.equal(builtPath.bundles[1].units.length, 0);
 const pMap1 = new Map<string, LessonProgressRecord>([
@@ -341,5 +369,7 @@ pMap1.set('jlpt:n5:1:vocab', { lessonId: 'jlpt:n5:1:vocab', completedAt: now.get
 assert.equal(pickNextPathNode(builtPath.allCoreNodes, pMap1)?.id, 'jlpt:n5:1:grammar');
 pMap1.set('jlpt:n5:1:grammar', { lessonId: 'jlpt:n5:1:grammar', completedAt: now.getTime() });
 assert.equal(pickNextPathNode(builtPath.allCoreNodes, pMap1)?.id, 'hsk1-m01-l02');
+pMap1.set('hsk1-m01-l02', { lessonId: 'hsk1-m01-l02', completedAt: now.getTime() });
+assert.equal(pickNextPathNode(builtPath.allCoreNodes, pMap1)?.id, 'jlpt:n3:dm-1-1');
 
 console.log('All core frontend self-checks PASSED.');

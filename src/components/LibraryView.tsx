@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowRight, ChevronLeft, ExternalLink, Folder, Volume2 } from 'lucide-react';
+import { ArrowRight, BookOpen, ChevronLeft, ExternalLink, Folder, Volume2 } from 'lucide-react';
 import type {
   GrammarEntry,
   HanziiPremiumIndex,
@@ -9,7 +9,7 @@ import type {
   HanziiPremiumWord,
   HskGrammarEntry,
   HskLevel,
-  JlptLevel,
+  JlptGrammarLevel,
   JpExtrasDataset,
   KanjiEntry,
   KanjiJlptLevel,
@@ -27,11 +27,14 @@ import {
   type KanaRow,
 } from '@/lib/kana';
 import { isHskStructureLine, loadGrammarBundle, previewHskGrammarLines } from '@/lib/curriculum';
-import { HSK_LEVELS, JLPT_LEVELS, KANJI_JLPT_LEVELS } from '@/lib/search';
+import { HSK_LEVELS, JLPT_GRAMMAR_LEVELS, KANJI_JLPT_LEVELS } from '@/lib/search';
+import { kanjiStrokeOrderUrl } from '@/lib/stroke-order';
 import { kanaToRomaji, speakText, stripDiacritics } from '@/lib/text';
+import { HanziStrokeLink } from '@/components/HanziStrokeLink';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Input } from '@/components/ui/input';
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
@@ -77,10 +80,10 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
   const [kanjiList, setKanjiList] = useState<KanjiEntry[]>(kanjiCache ?? []);
   const [kanjiLevel, setKanjiLevel] = useState<KanjiJlptLevel | 'all'>('N5');
   const [kanjiQuery, setKanjiQuery] = useState('');
-  const [expandedKanji, setExpandedKanji] = useState<string | null>(null);
+  const [selectedKanji, setSelectedKanji] = useState<KanjiEntry | null>(null);
 
   const [grammarList, setGrammarList] = useState<GrammarEntry[]>(grammarCache ?? []);
-  const [grammarLevel, setGrammarLevel] = useState<JlptLevel | 'all'>('N5');
+  const [grammarLevel, setGrammarLevel] = useState<JlptGrammarLevel | 'all'>('N5');
   const [grammarQuery, setGrammarQuery] = useState('');
 
   const [hskGrammarList, setHskGrammarList] = useState<HskGrammarEntry[]>(hskGrammarCache ?? []);
@@ -352,12 +355,12 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
   );
 
   return (
-    <section className="flex flex-col gap-5">
+    <section className="flex min-w-0 max-w-full flex-col gap-5">
       <header className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
         <h1 className="text-2xl font-extrabold tracking-tight text-foreground">Thư viện</h1>
       </header>
 
-      <Tabs value={subTab} onValueChange={(v) => setSubTab(v as LibrarySubTab)}>
+      <Tabs className="min-w-0 max-w-full" value={subTab} onValueChange={(v) => setSubTab(v as LibrarySubTab)}>
         <TabsList className="w-full justify-start">
           <TabsTrigger value="kanji">Hán tự JLPT</TabsTrigger>
           <TabsTrigger value="kana">Bảng chữ cái</TabsTrigger>
@@ -446,75 +449,176 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
           </div>
 
           <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
-            {filteredKanji.slice(0, visibleCount).map((k, idx) => {
-              const isOpen = expandedKanji === k.k;
-              return (
-                <Card key={k.k} className={`flex flex-col gap-2 p-4 ${idx >= 12 ? 'deferred-card' : ''}`}>
-                  <div className="flex items-start gap-3">
-                    <button
-                      type="button"
-                      data-touch-target=""
-                      aria-expanded={isOpen}
-                      aria-label={`${isOpen ? 'Thu gọn' : 'Xem chi tiết'} chữ ${k.k}`}
-                      onClick={() => setExpandedKanji(isOpen ? null : k.k)}
-                      className="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg border border-ja-border bg-ja-soft text-3xl font-bold text-ja transition-colors hover:bg-ja-soft/75 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-                    >
-                      {k.k}
-                    </button>
-                    <div className="min-w-0 flex-1">
-                      <div className="flex items-center justify-end">
-                        <Badge variant="ja" className="tabular-nums text-[10px]">
-                          {k.l} · {k.st} nét
-                        </Badge>
-                      </div>
-                      {k.on && <p className="truncate text-xs text-muted-foreground">On: {k.on}</p>}
-                      {k.kun && <p className="truncate text-xs text-muted-foreground">Kun: {k.kun}</p>}
+            {filteredKanji.slice(0, visibleCount).map((k, idx) => (
+              <Card key={k.k} className={`flex flex-col gap-2 p-4 ${idx >= 12 ? 'deferred-card' : ''}`}>
+                <div className="flex items-start gap-3">
+                  <a
+                    href={kanjiStrokeOrderUrl(k.k)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-touch-target=""
+                    aria-label={`Xem thứ tự nét Kanji "${k.k}" trên jisho.org (mở tab mới)`}
+                    title={`Xem thứ tự nét Kanji "${k.k}" trên jisho.org (mở tab mới)`}
+                    className="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg border border-ja-border bg-ja-soft text-3xl font-bold text-ja transition-colors hover:bg-ja-soft/75 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  >
+                    {k.k}
+                  </a>
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-center justify-end">
+                      <Badge variant="ja" className="tabular-nums text-[11px]">
+                        {k.l} · {k.st} nét
+                      </Badge>
                     </div>
+                    {k.on && <p className="truncate text-xs text-muted-foreground">On: {k.on}</p>}
+                    {k.kun && <p className="truncate text-xs text-muted-foreground">Kun: {k.kun}</p>}
                   </div>
+                </div>
 
-                  <p className={`whitespace-pre-line text-xs leading-relaxed text-foreground/90 ${isOpen ? '' : 'line-clamp-3'}`}>
+                <button
+                  type="button"
+                  onClick={() => setSelectedKanji(k)}
+                  aria-label={`Xem chi tiết và ví dụ của Kanji ${k.k}`}
+                  className="-mx-1.5 rounded-md px-1.5 py-1 text-left transition-colors hover:bg-muted/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  <p className="line-clamp-3 whitespace-pre-line text-xs leading-relaxed text-foreground/90">
                     {k.d}
                   </p>
+                </button>
 
-                  {isOpen && k.ex.length > 0 && (
-                    <div className="mt-1 flex flex-col gap-1 border-t border-border-subtle pt-2">
-                      <span className="text-[11px] font-semibold text-muted-foreground">Từ ghép ví dụ</span>
-                      {k.ex.map((e, ei) => (
-                        <div key={ei} className="flex items-baseline justify-between gap-2 text-xs">
-                          <span className="font-medium text-ja">
-                            {e.w} <span className="font-normal text-muted-foreground">{e.p}</span>
-                          </span>
-                          <span className="truncate text-muted-foreground">{e.m}</span>
-                        </div>
-                      ))}
-                    </div>
-                  )}
-
-                  <div className="mt-auto flex items-center justify-between border-t border-border-subtle pt-2 text-xs">
-                    <button
-                      type="button"
-                      data-touch-target=""
-                      aria-expanded={isOpen}
-                      onClick={() => setExpandedKanji(isOpen ? null : k.k)}
-                      className="text-muted-foreground hover:text-foreground"
-                    >
-                      {isOpen ? 'Thu gọn' : 'Chi tiết & ví dụ'}
-                    </button>
-                    <Button
-                      type="button"
-                      size="sm"
-                      variant="link"
-                      className="h-auto p-0 text-xs"
-                      onClick={() => onLookupWord(k.k)}
-                    >
-                      Tra song song
-                      <ArrowRight className="size-3" />
-                    </Button>
-                  </div>
-                </Card>
-              );
-            })}
+                <div className="mt-auto flex items-center justify-between gap-2 border-t border-border-subtle pt-2.5 text-xs">
+                  <button
+                    type="button"
+                    data-touch-target=""
+                    aria-haspopup="dialog"
+                    onClick={() => setSelectedKanji(k)}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-border-subtle bg-muted/50 px-2.5 py-1 text-xs font-medium text-foreground/85 transition-colors hover:border-ja-border hover:bg-ja-soft hover:text-ja focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  >
+                    <BookOpen className="size-3.5 shrink-0" />
+                    <span className="tabular-nums">
+                      {k.ex.length > 0 ? `Chi tiết · ${k.ex.length} VD` : 'Chi tiết'}
+                    </span>
+                  </button>
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="link"
+                    className="min-h-8 px-1.5 py-1 text-xs"
+                    onClick={() => onLookupWord(k.k)}
+                  >
+                    Tra song song
+                    <ArrowRight className="size-3" />
+                  </Button>
+                </div>
+              </Card>
+            ))}
           </div>
+
+          <Dialog open={selectedKanji !== null} onOpenChange={(open) => !open && setSelectedKanji(null)}>
+            {selectedKanji && (
+              <DialogContent className="w-[min(94vw,38rem)] gap-5 p-6">
+                <DialogHeader className="flex-row items-start gap-4 space-y-0">
+                  <a
+                    href={kanjiStrokeOrderUrl(selectedKanji.k)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-touch-target=""
+                    aria-label={`Xem thứ tự nét Kanji "${selectedKanji.k}" trên jisho.org (mở tab mới)`}
+                    title="Xem thứ tự nét trên jisho.org"
+                    className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl border border-ja-border bg-ja-soft text-4xl font-bold text-ja transition-colors hover:bg-ja-soft/75 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  >
+                    {selectedKanji.k}
+                  </a>
+                  <div className="min-w-0 flex-1 space-y-1.5">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <DialogTitle className="text-xl font-bold text-foreground">
+                        Kanji {selectedKanji.k}
+                      </DialogTitle>
+                      <Badge variant="ja" className="tabular-nums text-[11px]">
+                        {selectedKanji.l} · {selectedKanji.st} nét
+                      </Badge>
+                    </div>
+                    <DialogDescription asChild>
+                      <div className="space-y-0.5 text-xs text-muted-foreground">
+                        {selectedKanji.on && (
+                          <p>
+                            <span className="font-semibold text-foreground/80">On:</span> {selectedKanji.on}
+                          </p>
+                        )}
+                        {selectedKanji.kun && (
+                          <p>
+                            <span className="font-semibold text-foreground/80">Kun:</span> {selectedKanji.kun}
+                          </p>
+                        )}
+                      </div>
+                    </DialogDescription>
+                  </div>
+                </DialogHeader>
+
+                <div className="space-y-1.5 border-t border-border-subtle pt-4">
+                  <h3 className="text-xs font-semibold text-muted-foreground">Nghĩa & cách dùng</h3>
+                  <p className="whitespace-pre-line text-sm leading-relaxed text-foreground/95">
+                    {selectedKanji.d}
+                  </p>
+                </div>
+
+                {selectedKanji.ex.length > 0 && (
+                  <div className="space-y-2 border-t border-border-subtle pt-4">
+                    <div className="flex items-center justify-between">
+                      <h3 className="text-xs font-semibold text-muted-foreground">Từ ghép ví dụ</h3>
+                      <span className="text-xs text-muted-foreground tabular-nums">
+                        {selectedKanji.ex.length} mục
+                      </span>
+                    </div>
+                    <ul className="divide-y divide-border-subtle">
+                      {selectedKanji.ex.map((e, ei) => (
+                        <li key={ei} className="flex items-center justify-between gap-3 py-2 text-sm">
+                          <div className="flex min-w-0 items-center gap-2">
+                            <button
+                              type="button"
+                              onClick={() => speakText(e.w, 'ja-JP')}
+                              aria-label={`Nghe phát âm ${e.w}`}
+                              className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-ja transition-colors hover:bg-ja-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                            >
+                              <Volume2 className="size-3.5" />
+                            </button>
+                            <div className="min-w-0">
+                              <span className="font-semibold text-ja">{e.w}</span>
+                              {e.p && <span className="ml-2 text-xs text-muted-foreground">{e.p}</span>}
+                            </div>
+                          </div>
+                          <span className="shrink-0 text-right text-xs text-foreground/90">{e.m}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border-subtle pt-4">
+                  <a
+                    href={kanjiStrokeOrderUrl(selectedKanji.k)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-border bg-card px-3 text-xs font-medium text-foreground transition-colors hover:border-ja-border hover:bg-ja-soft hover:text-ja focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  >
+                    Thứ tự nét (Jisho)
+                    <ExternalLink className="size-3.5" />
+                  </a>
+                  <Button
+                    type="button"
+                    size="sm"
+                    onClick={() => {
+                      const target = selectedKanji.k;
+                      setSelectedKanji(null);
+                      onLookupWord(target);
+                    }}
+                  >
+                    Tra song song
+                    <ArrowRight className="size-3.5" />
+                  </Button>
+                </div>
+              </DialogContent>
+            )}
+          </Dialog>
 
           {visibleCount < filteredKanji.length && (
             <div className="flex justify-center pt-2">
@@ -542,7 +646,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
               className="min-w-56 flex-1"
             />
             <div className="flex flex-wrap gap-1">
-              {(['all', ...JLPT_LEVELS] as Array<JlptLevel | 'all'>).map((lvl) => (
+              {(['all', ...JLPT_GRAMMAR_LEVELS] as Array<JlptGrammarLevel | 'all'>).map((lvl) => (
                 <Button
                   key={lvl}
                   type="button"
@@ -582,17 +686,27 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                     Lưu ý: {g.note}
                   </p>
                 )}
-                {g.sources[0] && (
-                  <a
-                    href={g.sources[0].videoUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-2 inline-flex max-w-full min-w-0 items-center gap-1 text-xs text-ja hover:underline"
-                  >
-                    <ExternalLink className="size-3 shrink-0" />
-                    <span className="min-w-0 truncate">{g.sources[0].videoTitle}</span>
-                  </a>
-                )}
+                {g.sources[0] &&
+                  (g.sources[0].videoUrl ? (
+                    <a
+                      href={g.sources[0].videoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-2 inline-flex max-w-full min-w-0 items-center gap-1 text-xs text-ja hover:underline"
+                    >
+                      <ExternalLink className="size-3 shrink-0" />
+                      <span className="min-w-0 truncate">{g.sources[0].videoTitle}</span>
+                    </a>
+                  ) : (
+                    <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-muted-foreground">
+                      {g.sources.map((src, si) => (
+                        <span key={`${g.id}-s-${si}`}>
+                          {si > 0 ? '· ' : ''}
+                          {src.videoTitle}
+                        </span>
+                      ))}
+                    </div>
+                  ))}
               </Card>
             ))}
           </div>
@@ -656,7 +770,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                     <div className="flex shrink-0 items-center gap-1.5">
                       <Badge variant="zh">{g.l}</Badge>
                       {g.mappingStatus === 'mapped' && (
-                        <Badge variant="ok" className="text-[10px]">
+                        <Badge variant="ok" className="text-[11px]">
                           Map JLPT
                         </Badge>
                       )}
@@ -791,7 +905,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                   >
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-baseline gap-2">
-                        <span className="text-base font-bold text-ja">{w.w}</span>
+                        <HanziStrokeLink text={w.w} lang="ja" className="text-base font-bold text-ja" />
                         <span className="text-xs text-muted-foreground">{w.r}</span>
                       </div>
                       <p className="mt-0.5 text-xs text-muted-foreground">{w.m}</p>
@@ -1115,10 +1229,10 @@ pnpm data:build`}
               <Card key={`${it.w}-${idx}`} className={`flex flex-col gap-1.5 p-3.5 ${idx >= 12 ? 'deferred-card' : ''}`}>
                 <div className="flex items-start justify-between gap-2">
                   <div className="flex flex-wrap items-baseline gap-2">
-                    <span className="text-lg font-bold text-ja">{it.w}</span>
+                    <HanziStrokeLink text={it.w} lang="ja" className="text-lg font-bold text-ja" />
                     <span className="text-xs text-muted-foreground">{it.r}</span>
                     {it.l && (
-                      <Badge variant="ja" className="text-[10px]">
+                      <Badge variant="ja" className="text-[11px]">
                         {it.l}
                       </Badge>
                     )}

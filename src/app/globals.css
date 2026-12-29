@@ -367,14 +367,20 @@
   block-size: 0;
 }
 
+/* Symmetric block padding without fixed height keeps native <select> text vertically centered */
+.hankan-select {
+  padding-block: 0.375rem;
+  line-height: 1.125rem;
+}
+
 /* Tablet / touch ergonomics (e.g. Samsung Galaxy Tab S11 Ultra finger & S-Pen) */
 @media (pointer: coarse) {
-  [data-slot="button"],
-  select {
-    min-block-size: 2.5rem;
-  }
   [data-slot="button"] {
+    min-block-size: 2.5rem;
     min-inline-size: 2.5rem;
+  }
+  .hankan-select {
+    padding-block: 0.625rem;
   }
   .hsk-tab,
   [data-slot="tabs-trigger"],

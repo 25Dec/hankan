@@ -256,7 +256,7 @@ export const HSK_MULTI_OCC_WORD_FIXES: Record<string, HskWordFix> = {
     "m": "hơi, một chút"
   },
   "大概": {
-    "m": "đại khái, sơ lược; khoảng, ước chừng"
+    "m": "có lẽ, đại khái, sơ lược; khoảng, ước chừng"
   },
   "场": {
     "p": "chǎng / cháng",
@@ -748,6 +748,110 @@ export const HSK_MULTI_OCC_WORD_FIXES: Record<string, HskWordFix> = {
     "p": "wèi",
     "m": "alo (khi nghe điện thoại); (động từ) cho ăn, đút ăn",
     "mEn": "hello (on the phone); (v.) to feed"
+  },
+  "酷": {
+    "m": "ngầu, chất",
+    "mEn": "cool"
+  },
+  "多": {
+    "m": "nhiều (tính từ); bao nhiêu (phó từ nghi vấn trước tính từ)",
+    "mEn": "many, a lot; how (before adj.)"
+  },
+  "呢": {
+    "m": "còn ... thì sao? (hỏi ngược); đâu, thế, nhỉ (trợ từ ngữ khí)"
+  },
+  "个": {
+    "m": "cái, người (lượng từ thông dụng cho người và vật)"
+  },
+  "没": {
+    "m": "chưa, không (phủ định hành động/trạng thái)"
+  },
+  "站": {
+    "m": "bến, trạm (danh từ); đứng (động từ)",
+    "mEn": "(n) station, stop; (v) to stand"
+  },
+  "借给": {
+    "p": "jiègěi",
+    "mEn": "to lend to"
+  },
+  "肯定": {
+    "m": "chắc chắn, nhất định; khẳng định",
+    "mEn": "adj./adv. sure, definitely; (v) affirm"
+  },
+  "导游": {
+    "m": "hướng dẫn viên du lịch"
+  },
+  "擦": {
+    "m": "cọ xước, quệt; lau, chùi, chà",
+    "mEn": "v. to scratch, rub against; wipe, polish"
+  },
+  "生意": {
+    "p": "shēngyi"
+  },
+  "底": {
+    "m": "đáy, đế; cuối (thời gian: 年底)"
+  },
+  "父亲": {
+    "p": "fùqin"
+  },
+  "实在": {
+    "p": "shízai"
+  },
+  "响": {
+    "mEn": "v. to ring, make a sound; (adj) loud"
+  },
+  "好处": {
+    "p": "hǎochu",
+    "m": "lợi ích, điểm tốt"
+  },
+  "千万": {
+    "p": "qiānwàn",
+    "m": "nhất định phải, tuyệt đối (đừng)",
+    "mEn": "adv. make sure to; by all means; must"
+  },
+  "经历": {
+    "m": "trải nghiệm, kinh nghiệm (danh từ); từng trải, trải qua (động từ)",
+    "mEn": "(n) experience; (v) go through"
+  },
+  "辣": {
+    "m": "cay",
+    "mEn": "adj. spicy, hot (taste)"
+  },
+  "无": {
+    "m": "không có, vô-",
+    "mEn": "v. not have; without"
+  },
+  "打扮": {
+    "m": "ăn diện, chải chuốt, trang điểm",
+    "mEn": "v. to dress up, deck out"
+  },
+  "超过": {
+    "mEn": "v. to exceed; surpass; outstrip"
+  },
+  "空": {
+    "p": "kōng / kòng",
+    "m": "(kōng) trống rỗng, rỗng; (kòng) rảnh rỗi, thời gian trống, chỗ trống",
+    "mEn": "(kōng) adj. empty, vacant; (kòng) n. free time, spare time; blank space"
+  },
+  "主意": {
+    "p": "zhǔyi",
+    "m": "ý tưởng, chủ ý, sáng kiến"
+  },
+  "优秀": {
+    "mEn": "adj. excellent, outstanding"
+  },
+  "可惜": {
+    "mEn": "adj. pitiful; what a pity"
+  },
+  "性格": {
+    "mEn": "n. character, personality, disposition"
+  },
+  "除了": {
+    "m": "trừ ... ra, ngoài ... ra (giới từ)"
+  },
+  "当": {
+    "p": "dāng / dàng",
+    "m": "(dāng) khi, lúc; làm, đảm nhiệm; (dàng) coi như, xem như"
   }
 };
 
@@ -774,8 +878,8 @@ export const LESSON_SENSE_OVERRIDES: Record<string, { p?: string; m?: string; mE
   },
   "hsk3-hsk-3-m05-l25|zh:和": {
     "p": "hé",
-    "m": "cùng với, với (giới từ: 和…聊天儿)",
-    "mEn": "with (preposition)"
+    "m": "cùng với (giới từ: 和…聊天儿); và (liên từ: 面包和蛋糕)",
+    "mEn": "prep. with (和…聊天儿); conj. and (面包和蛋糕)"
   },
   "hsk4-hsk-4-m01-l06|zh:和": {
     "p": "huo",
@@ -804,8 +908,8 @@ export const LESSON_SENSE_OVERRIDES: Record<string, { p?: string; m?: string; mE
   },
   "hsk1-hsk-1-m04-l25|zh:呀": {
     "p": "ya",
-    "m": "à, ấy, thì (trợ từ ngữ khí đánh dấu chủ đề)",
-    "mEn": "modal particle (topic pause)"
+    "m": "à, hả, ấy (trợ từ ngữ khí nhấn chủ đề / phản hồi: 电视呀？)",
+    "mEn": "modal particle (topic pause / echoing question: 电视呀？)"
   },
   "hsk1-hsk-1-m03-l02|zh:几": {
     "p": "jǐ",
@@ -1217,5 +1321,95 @@ export const LESSON_SENSE_OVERRIDES: Record<string, { p?: string; m?: string; mE
     "p": "wèi",
     "m": "cho ăn, đút ăn, nuôi (động từ)",
     "mEn": "to feed (verb)"
+  },
+  "hsk1-hsk-1-m01-l06|zh:叫": {
+    "p": "jiào",
+    "m": "gọi là, tên là",
+    "mEn": "to be called (name)"
+  },
+  "hsk1-hsk-1-m02-l36|zh:呀": {
+    "p": "ya",
+    "m": "à, nha, nhé (trợ từ ngữ khí cuối câu: 想看呀！)",
+    "mEn": "sentence-final modal particle (softening/exclamatory)"
+  },
+  "hsk1-hsk-1-m03-l02|zh:点": {
+    "p": "diǎn",
+    "m": "giờ (chỉ thời gian: 三点 = 3 giờ)",
+    "mEn": "o'clock"
+  },
+  "hsk1-hsk-1-m05-l09|zh:件": {
+    "p": "jiàn",
+    "m": "chiếc, cái (lượng từ cho quần áo: 那件衣服)",
+    "mEn": "measure word for clothes"
+  },
+  "hsk3-hsk-3-m01-l01|zh:好": {
+    "p": "hǎo",
+    "m": "tốt, đẹp (đối chiếu thanh 3 hǎo với thanh 4 hào trong 爱好)",
+    "mEn": "good (contrasted in lesson with 4th-tone hào in 爱好)"
+  },
+  "hsk3-hsk-3-m01-l07|zh:张": {
+    "p": "zhāng",
+    "m": "tấm, tờ, chiếc (lượng từ cho ảnh, giấy, vé: 一张照片)",
+    "mEn": "measure word for flat objects (photos, paper, tickets)"
+  },
+  "hsk3-hsk-3-m01-l19|zh:一般": {
+    "p": "yìbān",
+    "m": "thường, thông thường (phó từ: 你一般喜欢去哪儿旅游？)",
+    "mEn": "adv. usually; generally"
+  },
+  "hsk3-hsk-3-m02-l13|zh:应该": {
+    "p": "yīnggāi",
+    "m": "chắc là, có lẽ là (suy đoán: 我应该是感冒了)",
+    "mEn": "probably; must be (epistemic inference)"
+  },
+  "hsk3-hsk-3-m04-l01|zh:拿": {
+    "p": "ná",
+    "m": "lấy, cầm (trong cấu trúc 拿…来说 = lấy… làm ví dụ / đối với… mà nói)",
+    "mEn": "to take, hold (used in pattern 拿…来说, 'take … for example')"
+  },
+  "hsk3-hsk-3-m04-l07|zh:差": {
+    "p": "chà",
+    "m": "kém, tệ (tính từ: 我的数学比你更差)",
+    "mEn": "adj. poor, bad, not up to standard"
+  },
+  "hsk4-hsk-4-m01-l06|zh:材料": {
+    "p": "cáiliào",
+    "m": "tài liệu (一篇材料 = một bản tài liệu)",
+    "mEn": "n. written material; document"
+  },
+  "hsk4-hsk-4-m04-l01|zh:害": {
+    "p": "hai",
+    "m": "(tách từ 厉害 lìhai: lợi hại, giỏi; bài này không dạy 害 hài độc lập)",
+    "mEn": "neutral-tone syllable extracted from 厉害 (lìhai, awesome); standalone 害 (hài, harm) not taught here"
+  },
+  "hsk4-hsk-4-m04-l11|zh:收": {
+    "p": "shōu",
+    "m": "nhận, nhận lấy (động từ: 收红包 / 收信)",
+    "mEn": "v. to receive"
+  },
+  "hsk3-hsk-3-part2-m02-l07|zh:节日": {
+    "p": "jiérì",
+    "m": "ngày lễ (Hankan bổ sung từ phần giảng '节 / 教师节 = a kind of festival'; bài gốc không xuất hiện nguyên văn 节日)",
+    "mEn": "festival (Hankan editorial expansion from lesson's '节 / 教师节 = a kind of festival')"
+  },
+  "hsk3-hsk-3-part2-m03-l10|zh:爬山": {
+    "p": "páshān",
+    "m": "leo núi (Hankan quy về dạng từ điển từ câu bài đọc '我去年秋天爬过这个山')",
+    "mEn": "to climb a mountain (normalized to dictionary form from reading passage '爬过这个山')"
+  },
+  "hsk4-hsk-4-m08-l04|zh:仍然": {
+    "p": "réngrán",
+    "m": "vẫn còn (Hankan bổ sung từ đồng nghĩa để đối chiếu với 还是 trong bài; bài gốc không xuất hiện 仍然)",
+    "mEn": "still (Hankan editorial synonym note for lesson's 还是; not verbatim in source)"
+  },
+  "hsk6-chinese-for-hsk-6-m11-l03|zh:超纲": {
+    "p": "chāogāng",
+    "m": "vượt ngoài đề cương (Hankan rút gọn từ cụm gốc trên slide '超过6级大纲词汇')",
+    "mEn": "beyond the syllabus (Hankan abbreviation of slide phrase '超过6级大纲词汇')"
+  },
+  "hsk4-hsk-4-m03-l01|zh:当": {
+    "p": "dāng",
+    "m": "khi, lúc (giới từ chỉ thời điểm/nơi chốn)",
+    "mEn": "prep. just at (a time or place); when"
   }
 };

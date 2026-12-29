@@ -13,13 +13,13 @@
 | HSK 1 | M1 | `hsk1-hsk-1-m01-l46` | Lesson 5 谢谢 Xièxie！Thanks！ | 15 | 0 | 15 | 15 | 0 | 0 | 0 |
 | HSK 1 | M2 | `hsk1-hsk-1-m02-l02` | Lesson 1 她是谁 Tā shì shéi？Who is she? | 10 | 0 | 10 | 10 | 0 | 1 | 0 |
 | HSK 1 | M2 | `hsk1-hsk-1-m02-l10` | Lesson 2 我有一只大狗 Wǒ yǒu yì zhī dà ɡǒu I have a big dog | 15 | 0 | 15 | 15 | 0 | 2 | 0 |
-| HSK 1 | M2 | `hsk1-hsk-1-m02-l21` | Lesson 3 我的汉语老师 Wǒ de hànyǔ lǎoshī My Chinese teacher | 12 | 0 | 12 | 12 | 0 | 2 | 0 |
-| HSK 1 | M2 | `hsk1-hsk-1-m02-l28` | Lesson 4 会说汉语很酷！Huì shuō hànyǔ hěn kù! Speaking Chinese is cool! | 12 | 0 | 12 | 12 | 0 | 2 | 0 |
+| HSK 1 | M2 | `hsk1-hsk-1-m02-l21` | Lesson 3 我的汉语老师 Wǒ de hànyǔ lǎoshī My Chinese teacher | 12 | 0 | 12 | 12 | 0 | 3 | 0 |
+| HSK 1 | M2 | `hsk1-hsk-1-m02-l28` | Lesson 4 会说汉语很酷！Huì shuō hànyǔ hěn kù! Speaking Chinese is cool! | 12 | 0 | 12 | 12 | 0 | 3 | 0 |
 | HSK 1 | M2 | `hsk1-hsk-1-m02-l36` | Lesson 5 他是你的同学吗 Tā shì nǐ de tónɡxué mɑ？Is he your classmate? | 14 | 0 | 14 | 14 | 0 | 1 | 0 |
 | HSK 1 | M3 | `hsk1-hsk-1-m03-l02` | Lesson 1 现在几点？Xiànzài jǐ diǎn? What time is it? | 12 | 0 | 12 | 12 | 0 | 4 | 0 |
 | HSK 1 | M3 | `hsk1-hsk-1-m03-l09` | Lesson 2 今天星期几 Jīntiān xīnɡqī jǐ? What day is today? | 7 | 0 | 7 | 7 | 0 | 2 | 0 |
 | HSK 1 | M3 | `hsk1-hsk-1-m03-l19` | Lesson 3 下雨了Xià yǔ le! It's raining! | 11 | 0 | 11 | 11 | 0 | 2 | 0 |
-| HSK 1 | M3 | `hsk1-hsk-1-m03-l26` | Lesson 4 我在上海 Wǒ zài Shànɡhǎi I am in Shanghai | 11 | 0 | 11 | 11 | 0 | 1 | 0 |
+| HSK 1 | M3 | `hsk1-hsk-1-m03-l26` | Lesson 4 我在上海 Wǒ zài Shànɡhǎi I am in Shanghai | 11 | 0 | 11 | 11 | 0 | 2 | 0 |
 | HSK 1 | M3 | `hsk1-hsk-1-m03-l34` | Lesson 5 我去西安了 Wǒ qù Xī’ān le I went to Xi'an | 9 | 0 | 9 | 9 | 0 | 0 | 0 |
 | HSK 1 | M4 | `hsk1-hsk-1-m04-l02` | Lesson 1 我妈妈是中学老师 Wǒ māmɑ shì zhōnɡxué lǎoshī My mother is a secondary school teacher | 8 | 0 | 8 | 8 | 0 | 2 | 0 |
 | HSK 1 | M4 | `hsk1-hsk-1-m04-l09` | Lesson 2 我姐姐在医院工作 Wǒ jiějie zài yīyuàn ɡōnɡzuò My elder sister works in hospital | 8 | 0 | 8 | 8 | 0 | 1 | 0 |
@@ -33,7 +33,7 @@
 | HSK 1 | M5 | `hsk1-hsk-1-m05-l34` | Lesson 5 你喝点儿什么 Nǐ hē diǎnr shénme? What would you like to drink? | 11 | 0 | 11 | 11 | 0 | 2 | 0 |
 | HSK 1 | M6 | `hsk1-hsk-1-m06-l02` | Lesson 1 你怎么去 Nǐ zěnme qù? How do you go there? | 8 | 0 | 8 | 8 | 0 | 0 | 0 |
 | HSK 1 | M6 | `hsk1-hsk-1-m06-l09` | Lesson 2 我走路回家 Wǒ zǒulù huíjiā I will walk home | 9 | 0 | 9 | 9 | 0 | 4 | 0 |
-| HSK 1 | M6 | `hsk1-hsk-1-m06-l19` | Lesson 3 他们是坐飞机来的 Tā men shì zuò fēijī lái de They came by air | 6 | 0 | 6 | 6 | 0 | 0 | 0 |
+| HSK 1 | M6 | `hsk1-hsk-1-m06-l19` | Lesson 3 他们是坐飞机来的 Tā men shì zuò fēijī lái de They came by air | 6 | 0 | 6 | 6 | 0 | 1 | 0 |
 | HSK 1 | M6 | `hsk1-hsk-1-m06-l27` | Lesson 4 我的小猫呢 Wǒ de xiǎomāo ne? Where is my small cat? | 6 | 0 | 6 | 6 | 0 | 0 | 0 |
 | HSK 1 | M6 | `hsk1-hsk-1-m06-l34` | Lesson 5 太美了 Tài měi le! It's beautiful! | 10 | 0 | 10 | 10 | 0 | 2 | 0 |
 | HSK 2 | M1 | `hsk2-hsk-2-m01-l01` | Lesson 1 我姓王 Wǒ Xìnɡ Wánɡ | 9 | 0 | 9 | 9 | 0 | 1 | 0 |
@@ -63,19 +63,19 @@
 | HSK 3 | M1 | `hsk3-hsk-3-m01-l01` | 第一课 最大的爱好 (Lesson 1 Favorite hobby) | 17 | 0 | 17 | 17 | 0 | 5 | 0 |
 | HSK 3 | M1 | `hsk3-hsk-3-m01-l07` | 第二课 你经常照相吗？（Lesson 2 Do you often take photos?) | 10 | 0 | 10 | 10 | 0 | 1 | 0 |
 | HSK 3 | M1 | `hsk3-hsk-3-m01-l13` | 第三课 没什么打算 (Lesson 3 Haven’t any plans) | 10 | 0 | 10 | 10 | 0 | 0 | 0 |
-| HSK 3 | M1 | `hsk3-hsk-3-m01-l19` | 第四课 去哪儿旅游 (Lesson 4 Where to travel?) | 13 | 0 | 13 | 13 | 0 | 1 | 0 |
+| HSK 3 | M1 | `hsk3-hsk-3-m01-l19` | 第四课 去哪儿旅游 (Lesson 4 Where to travel?) | 13 | 0 | 13 | 13 | 0 | 2 | 0 |
 | HSK 3 | M1 | `hsk3-hsk-3-m01-l25` | 第5课 你瘦了 (Lesson 5 You has lost weight) | 25 | 0 | 25 | 25 | 0 | 4 | 0 |
 | HSK 3 | M2 | `hsk3-hsk-3-m02-l01` | 第1课 准备礼物 (Lesson 1 Prepare presents) | 14 | 0 | 14 | 14 | 0 | 3 | 0 |
 | HSK 3 | M2 | `hsk3-hsk-3-m02-l07` | 第二课 当然是春节 (Lesson 2 Of course it’s the Sprinɡ Festival!) | 7 | 0 | 7 | 7 | 0 | 2 | 0 |
-| HSK 3 | M2 | `hsk3-hsk-3-m02-l13` | 第三课 感冒了 (Lesson 3 Have a cold) | 13 | 0 | 13 | 13 | 0 | 1 | 0 |
+| HSK 3 | M2 | `hsk3-hsk-3-m02-l13` | 第三课 感冒了 (Lesson 3 Have a cold) | 13 | 0 | 13 | 13 | 0 | 2 | 0 |
 | HSK 3 | M2 | `hsk3-hsk-3-m02-l19` | 第4课 腿有点儿疼 (Lesson 4 Leɡs are a bit hurt) | 10 | 0 | 10 | 10 | 0 | 0 | 0 |
 | HSK 3 | M2 | `hsk3-hsk-3-m02-l25` | 第5课 我试试 (Lesson 5 I will try it) | 14 | 0 | 14 | 14 | 0 | 4 | 0 |
 | HSK 3 | M3 | `hsk3-hsk-3-m03-l01` | 第1课 你想看什么节目?(Lesson 1 What programs do you want to watch? ) | 12 | 0 | 12 | 12 | 0 | 2 | 0 |
 | HSK 3 | M3 | `hsk3-hsk-3-m03-l07` | 第2课 我不能迟到 (Lesson 2 I cannot be late!) | 11 | 0 | 11 | 11 | 0 | 0 | 0 |
 | HSK 3 | M3 | `hsk3-hsk-3-m03-l13` | 第3课 看熊猫 (Lesson 3 To see panda) | 14 | 0 | 14 | 14 | 0 | 3 | 0 |
-| HSK 3 | M3 | `hsk3-hsk-3-m03-l19` | 第4课 不在东北边 (Lesson 4 Not the northeast side) | 9 | 0 | 9 | 9 | 0 | 2 | 0 |
+| HSK 3 | M3 | `hsk3-hsk-3-m03-l19` | 第4课 不在东北边 (Lesson 4 Not the northeast side) | 9 | 0 | 9 | 9 | 0 | 3 | 0 |
 | HSK 3 | M3 | `hsk3-hsk-3-m03-l25` | 第5课 一直向南走 (Lesson 5 Keeping walking towards the south) | 8 | 0 | 8 | 8 | 0 | 2 | 0 |
-| HSK 3 | M4 | `hsk3-hsk-3-m04-l01` | 第1课 上网买东西 (Lesson1 Online Shoppinɡ) | 11 | 0 | 11 | 11 | 0 | 1 | 0 |
+| HSK 3 | M4 | `hsk3-hsk-3-m04-l01` | 第1课 上网买东西 (Lesson1 Online Shoppinɡ) | 11 | 0 | 11 | 11 | 0 | 2 | 0 |
 | HSK 3 | M4 | `hsk3-hsk-3-m04-l07` | 第二课 数学考试太难了 (Lesson 2 Math exam is so difficult) | 9 | 0 | 9 | 9 | 0 | 2 | 0 |
 | HSK 3 | M4 | `hsk3-hsk-3-m04-l13` | 第3课 你怎么知道得这么多！(Lesson 3 How could you know that much!) | 10 | 0 | 10 | 10 | 0 | 1 | 0 |
 | HSK 3 | M4 | `hsk3-hsk-3-m04-l19` | 第4课 你能教我吗？(Lesson 4 Could you teach me?) | 9 | 0 | 9 | 9 | 0 | 2 | 0 |
@@ -83,11 +83,11 @@
 | HSK 3 | M5 | `hsk3-hsk-3-m05-l01` | 第1课 我长得像我奶奶 (Lesson 1 I look like my grandmother) | 12 | 0 | 12 | 12 | 0 | 2 | 0 |
 | HSK 3 | M5 | `hsk3-hsk-3-m05-l07` | 第2课 她长什么样？(Lesson 2 What does she look like?) | 13 | 0 | 13 | 13 | 0 | 2 | 0 |
 | HSK 3 | M5 | `hsk3-hsk-3-m05-l13` | 第3课 我喜欢的房间 (Lesson 3 The room what I like) | 10 | 0 | 10 | 10 | 0 | 1 | 0 |
-| HSK 3 | M5 | `hsk3-hsk-3-m05-l19` | 第4课 我忙着搬家 (Lesson 4 I am busy with movinɡ out) | 16 | 0 | 16 | 16 | 0 | 2 | 0 |
+| HSK 3 | M5 | `hsk3-hsk-3-m05-l19` | 第4课 我忙着搬家 (Lesson 4 I am busy with movinɡ out) | 16 | 0 | 16 | 16 | 0 | 3 | 0 |
 | HSK 3 | M5 | `hsk3-hsk-3-m05-l25` | 第5课 楼下的咖啡馆 (Lesson 5 The Cafe downstairs) | 12 | 0 | 12 | 12 | 0 | 1 | 0 |
 | HSK 3 | M6 | `hsk3-hsk-3-m06-l01` | 第1 课 桌子上有什么？(Lesson 1 What’s on the table?) | 9 | 0 | 9 | 9 | 0 | 1 | 0 |
 | HSK 3 | M6 | `hsk3-hsk-3-m06-l07` | 第2课 我们叫外卖吧 (Lesson 2 Let’s order take-out food) | 6 | 0 | 6 | 6 | 0 | 0 | 0 |
-| HSK 3 | M6 | `hsk3-hsk-3-m06-l13` | 第3课 把手机借给我? (Lesson 3 Borrow your cellphone to me?) | 7 | 0 | 7 | 7 | 0 | 3 | 0 |
+| HSK 3 | M6 | `hsk3-hsk-3-m06-l13` | 第3课 把手机借给我? (Lesson 3 Borrow your cellphone to me?) | 7 | 0 | 7 | 7 | 0 | 4 | 0 |
 | HSK 3 | M6 | `hsk3-hsk-3-m06-l19` | 第4课 钱快被我花完了 (Lesson 4 I almost spend all of my money) | 9 | 0 | 9 | 9 | 0 | 3 | 0 |
 | HSK 3 | M6 | `hsk3-hsk-3-m06-l25` | 第5课 去机场接阿姨 (Lesson 5 Go to airport to pick up my aunt) | 11 | 0 | 11 | 11 | 0 | 0 | 0 |
 | HSK 3 | M1 | `hsk3-hsk-3-part2-m01-l01` | 第一课 听力第一部分 Listening I | 14 | 0 | 14 | 14 | 0 | 4 | 0 |
@@ -98,49 +98,49 @@
 | HSK 3 | M1 | `hsk3-hsk-3-part2-m01-l15` | 第六课 书写 Writing | 10 | 0 | 10 | 10 | 0 | 2 | 0 |
 | HSK 3 | M2 | `hsk3-hsk-3-part2-m02-l01` | 第一课 听力第一和第二部分 Listening I and Listening II | 9 | 0 | 9 | 9 | 0 | 2 | 0 |
 | HSK 3 | M2 | `hsk3-hsk-3-part2-m02-l04` | 第二课 听力第三和第四部分 Listening III and Listening IV | 8 | 0 | 8 | 8 | 0 | 3 | 0 |
-| HSK 3 | M2 | `hsk3-hsk-3-part2-m02-l07` | 第三课 阅读第一和第二部分 Reading I and Reading II | 10 | 0 | 10 | 9 | 1 | 1 | 0 |
+| HSK 3 | M2 | `hsk3-hsk-3-part2-m02-l07` | 第三课 阅读第一和第二部分 Reading I and Reading II | 10 | 0 | 10 | 9 | 1 | 2 | 0 |
 | HSK 3 | M2 | `hsk3-hsk-3-part2-m02-l10` | 第四课 阅读第三部分 Reading III | 9 | 0 | 9 | 9 | 0 | 0 | 0 |
 | HSK 3 | M2 | `hsk3-hsk-3-part2-m02-l12` | 第五课 书写 Writing | 8 | 0 | 8 | 8 | 0 | 2 | 0 |
 | HSK 3 | M3 | `hsk3-hsk-3-part2-m03-l01` | 第一课 听力第一部分和第二部分 Listening I and Listening II | 10 | 0 | 10 | 10 | 0 | 3 | 0 |
 | HSK 3 | M3 | `hsk3-hsk-3-part2-m03-l04` | 第二课 听力第三部分和第四部分 Listening III and Listening IV | 8 | 0 | 8 | 8 | 0 | 1 | 0 |
 | HSK 3 | M3 | `hsk3-hsk-3-part2-m03-l07` | 第三课 阅读第一和第二部分 Reading I and Reading II | 8 | 0 | 8 | 8 | 0 | 2 | 0 |
-| HSK 3 | M3 | `hsk3-hsk-3-part2-m03-l10` | 第四课 阅读第三部分 Reading III | 8 | 0 | 8 | 7 | 1 | 2 | 0 |
+| HSK 3 | M3 | `hsk3-hsk-3-part2-m03-l10` | 第四课 阅读第三部分 Reading III | 8 | 0 | 8 | 7 | 1 | 3 | 0 |
 | HSK 3 | M3 | `hsk3-hsk-3-part2-m03-l12` | 第五课 书写 Writing | 9 | 0 | 9 | 9 | 0 | 2 | 0 |
 | HSK 3 | M4 | `hsk3-hsk-3-part2-m04-l01` | 第一课 听力第一部分和第二部分 Listening I and Listening II | 8 | 0 | 8 | 8 | 0 | 2 | 0 |
 | HSK 3 | M4 | `hsk3-hsk-3-part2-m04-l04` | 第二课 听力第三部分和第四部分 Listening III and Listening IV | 9 | 0 | 9 | 9 | 0 | 5 | 0 |
 | HSK 3 | M4 | `hsk3-hsk-3-part2-m04-l07` | 第三课 阅读第一和第二部分 Reading I and Reading II | 8 | 0 | 8 | 8 | 0 | 1 | 0 |
 | HSK 3 | M4 | `hsk3-hsk-3-part2-m04-l10` | 第四课 阅读第三部分 Reading III | 8 | 0 | 8 | 8 | 0 | 3 | 0 |
 | HSK 3 | M4 | `hsk3-hsk-3-part2-m04-l12` | 第五课 书写 Writing | 9 | 0 | 9 | 9 | 0 | 2 | 0 |
-| HSK 4 | M1 | `hsk4-hsk-4-m01-l01` | 第1课 外面很凉快 (Lesson 1 It’s very cool outside ) | 21 | 0 | 21 | 21 | 0 | 3 | 0 |
-| HSK 4 | M1 | `hsk4-hsk-4-m01-l06` | 第2课 坐火车更节约时间 (Lesson 2 Traveling by train saves more time) | 21 | 0 | 21 | 21 | 0 | 2 | 0 |
-| HSK 4 | M1 | `hsk4-hsk-4-m01-l11` | 第3课 这房子家具全 (Lesson 3 This apartment provides a whole set of furniture) | 17 | 0 | 17 | 17 | 0 | 0 | 0 |
+| HSK 4 | M1 | `hsk4-hsk-4-m01-l01` | 第1课 外面很凉快 (Lesson 1 It’s very cool outside ) | 21 | 0 | 21 | 21 | 0 | 4 | 0 |
+| HSK 4 | M1 | `hsk4-hsk-4-m01-l06` | 第2课 坐火车更节约时间 (Lesson 2 Traveling by train saves more time) | 21 | 0 | 21 | 21 | 0 | 3 | 0 |
+| HSK 4 | M1 | `hsk4-hsk-4-m01-l11` | 第3课 这房子家具全 (Lesson 3 This apartment provides a whole set of furniture) | 17 | 0 | 17 | 17 | 0 | 2 | 0 |
 | HSK 4 | M1 | `hsk4-hsk-4-m01-l16` | 第4课 去丽江旅游 (Lesson 4 Travel to Lijiang) | 16 | 0 | 16 | 16 | 0 | 2 | 0 |
 | HSK 4 | M1 | `hsk4-hsk-4-m01-l21` | 第5课 地球变成了一个小村子 (Lesson 5 The earth has become a small village) | 18 | 0 | 18 | 18 | 0 | 1 | 0 |
-| HSK 4 | M2 | `hsk4-hsk-4-m02-l01` | 第1课 生意越做越大 (Lesson 1 The business grew bigger and bigger) | 19 | 0 | 19 | 19 | 0 | 3 | 0 |
+| HSK 4 | M2 | `hsk4-hsk-4-m02-l01` | 第1课 生意越做越大 (Lesson 1 The business grew bigger and bigger) | 19 | 0 | 19 | 19 | 0 | 5 | 0 |
 | HSK 4 | M2 | `hsk4-hsk-4-m02-l06` | 第2课 机会是相同的 (Lesson 2 The opportunities are the same ) | 14 | 0 | 14 | 14 | 0 | 2 | 0 |
-| HSK 4 | M2 | `hsk4-hsk-4-m02-l11` | 第3课 工资还挺高 (Lesson 3 The salary is quite high) | 20 | 0 | 20 | 20 | 0 | 2 | 0 |
-| HSK 4 | M2 | `hsk4-hsk-4-m02-l16` | 第4课 保证很漂亮(Lesson 4 I promise it’s beautiful) | 16 | 0 | 16 | 16 | 0 | 1 | 0 |
+| HSK 4 | M2 | `hsk4-hsk-4-m02-l11` | 第3课 工资还挺高 (Lesson 3 The salary is quite high) | 20 | 0 | 20 | 20 | 0 | 3 | 0 |
+| HSK 4 | M2 | `hsk4-hsk-4-m02-l16` | 第4课 保证很漂亮(Lesson 4 I promise it’s beautiful) | 16 | 0 | 16 | 16 | 0 | 2 | 0 |
 | HSK 4 | M2 | `hsk4-hsk-4-m02-l21` | 第5课 丰富工作经验 (Lesson 5 Enrich work experience) | 19 | 0 | 19 | 19 | 0 | 0 | 0 |
-| HSK 4 | M3 | `hsk4-hsk-4-m03-l01` | 第1课 去热闹的地方 (Lesson 1 Go to noisy places ) | 14 | 0 | 14 | 14 | 0 | 2 | 0 |
-| HSK 4 | M3 | `hsk4-hsk-4-m03-l06` | 第2课 性格没有好坏 (Lesson 2 Personality don’t have the differences from good to bad) | 12 | 0 | 12 | 12 | 0 | 0 | 0 |
+| HSK 4 | M3 | `hsk4-hsk-4-m03-l01` | 第1课 去热闹的地方 (Lesson 1 Go to noisy places ) | 14 | 0 | 14 | 14 | 0 | 3 | 0 |
+| HSK 4 | M3 | `hsk4-hsk-4-m03-l06` | 第2课 性格没有好坏 (Lesson 2 Personality don’t have the differences from good to bad) | 12 | 0 | 12 | 12 | 0 | 1 | 0 |
 | HSK 4 | M3 | `hsk4-hsk-4-m03-l11` | 第3课 脾气不好难交朋友 (Lesson 3 It’ s difficult for A bad-tempered person to make friends) | 16 | 0 | 16 | 16 | 0 | 1 | 0 |
-| HSK 4 | M3 | `hsk4-hsk-4-m03-l16` | 第4课 颜色影响心情 (Lesson 4 Colors affect people's feelings) | 17 | 0 | 17 | 17 | 0 | 0 | 0 |
-| HSK 4 | M3 | `hsk4-hsk-4-m03-l21` | 第5课 最大的幸福 (Lesson 5 The greatest happiness) | 17 | 0 | 17 | 17 | 0 | 3 | 0 |
+| HSK 4 | M3 | `hsk4-hsk-4-m03-l16` | 第4课 颜色影响心情 (Lesson 4 Colors affect people's feelings) | 17 | 0 | 17 | 17 | 0 | 1 | 0 |
+| HSK 4 | M3 | `hsk4-hsk-4-m03-l21` | 第5课 最大的幸福 (Lesson 5 The greatest happiness) | 17 | 0 | 17 | 17 | 0 | 6 | 0 |
 | HSK 4 | M4 | `hsk4-hsk-4-m04-l01` | 第一课 运动的好处 (Lesson 1 The benefits of exercise) | 18 | 0 | 18 | 18 | 0 | 6 | 0 |
 | HSK 4 | M4 | `hsk4-hsk-4-m04-l06` | 第二课 医生的建议 (Lesson 2 The doctor's advice) | 15 | 0 | 15 | 15 | 0 | 1 | 0 |
-| HSK 4 | M4 | `hsk4-hsk-4-m04-l11` | 第三课 电影和电视节目 (Lesson 3 Films and teleplays) | 14 | 0 | 14 | 14 | 0 | 1 | 0 |
+| HSK 4 | M4 | `hsk4-hsk-4-m04-l11` | 第三课 电影和电视节目 (Lesson 3 Films and teleplays) | 14 | 0 | 14 | 14 | 0 | 2 | 0 |
 | HSK 4 | M4 | `hsk4-hsk-4-m04-l16` | 第4课 演员的表演 (Lesson 4 The performances of actors/actresses) | 18 | 0 | 18 | 18 | 0 | 0 | 0 |
 | HSK 4 | M4 | `hsk4-hsk-4-m04-l21` | 第5课 科技发展与生活烦恼 (Lesson 5 The development of technology and life troubles ) | 15 | 0 | 15 | 15 | 0 | 3 | 0 |
 | HSK 4 | M5 | `hsk4-hsk-4-m05-l01` | 第1课 参加面试 (Lesson 1 To ɡo for an interview) | 13 | 0 | 13 | 13 | 0 | 1 | 0 |
 | HSK 4 | M5 | `hsk4-hsk-4-m05-l07` | 第2课 年龄和理想 (Lesson 2 The age and ideal ) | 11 | 0 | 11 | 11 | 0 | 0 | 0 |
-| HSK 4 | M5 | `hsk4-hsk-4-m05-l12` | 第3课 面对失败(Lesson 3 To face failure) | 13 | 0 | 13 | 13 | 0 | 2 | 0 |
+| HSK 4 | M5 | `hsk4-hsk-4-m05-l12` | 第3课 面对失败(Lesson 3 To face failure) | 13 | 0 | 13 | 13 | 0 | 3 | 0 |
 | HSK 4 | M5 | `hsk4-hsk-4-m05-l18` | 第4课 工作和生活(Lesson 4 Work and life) | 11 | 0 | 11 | 11 | 0 | 0 | 0 |
-| HSK 4 | M5 | `hsk4-hsk-4-m05-l24` | 第5课 约会经历 (Lesson 5 My datinɡ experience ) | 13 | 0 | 13 | 13 | 0 | 0 | 0 |
+| HSK 4 | M5 | `hsk4-hsk-4-m05-l24` | 第5课 约会经历 (Lesson 5 My datinɡ experience ) | 13 | 0 | 13 | 13 | 0 | 1 | 0 |
 | HSK 4 | M6 | `hsk4-hsk-4-m06-l01` | 第1课 教育孩子的方法 (Lesson 1 The best way to educate kids) | 13 | 0 | 13 | 13 | 0 | 2 | 0 |
-| HSK 4 | M6 | `hsk4-hsk-4-m06-l06` | 第2课 教育的作用 (Lesson 2 The function of education) | 13 | 0 | 13 | 13 | 0 | 3 | 0 |
-| HSK 4 | M6 | `hsk4-hsk-4-m06-l11` | 第3课 选择专业 (Lesson 3 To choose a major) | 12 | 0 | 12 | 12 | 0 | 1 | 0 |
+| HSK 4 | M6 | `hsk4-hsk-4-m06-l06` | 第2课 教育的作用 (Lesson 2 The function of education) | 13 | 0 | 13 | 13 | 0 | 4 | 0 |
+| HSK 4 | M6 | `hsk4-hsk-4-m06-l11` | 第3课 选择专业 (Lesson 3 To choose a major) | 12 | 0 | 12 | 12 | 0 | 2 | 0 |
 | HSK 4 | M6 | `hsk4-hsk-4-m06-l16` | 第4课 成功的经验 (Lesson 4 Some successful experiences) | 10 | 0 | 10 | 10 | 0 | 2 | 0 |
-| HSK 4 | M6 | `hsk4-hsk-4-m06-l21` | 第5课 变化和计划 (Lesson 5 The chanɡe and plan) | 8 | 0 | 8 | 8 | 0 | 0 | 0 |
+| HSK 4 | M6 | `hsk4-hsk-4-m06-l21` | 第5课 变化和计划 (Lesson 5 The chanɡe and plan) | 8 | 0 | 8 | 8 | 0 | 1 | 0 |
 | HSK 4 | M7 | `hsk4-hsk-4-m07-l01` | 第1课 听力1 (Lesson 1 Listening comprehension part I) | 10 | 0 | 10 | 10 | 0 | 2 | 0 |
 | HSK 4 | M7 | `hsk4-hsk-4-m07-l02` | 第2课 听力2 (Lesson 2 Listening comprehension part II) | 10 | 0 | 10 | 10 | 0 | 2 | 0 |
 | HSK 4 | M7 | `hsk4-hsk-4-m07-l03` | 第3课 听力3 (Lesson 3 Listening comprehension part III) | 10 | 0 | 10 | 10 | 0 | 0 | 0 |
@@ -148,7 +148,7 @@
 | HSK 4 | M8 | `hsk4-hsk-4-m08-l01` | 第1课 HSK4级阅读1 (Lesson1 Reading part I) | 12 | 0 | 12 | 12 | 0 | 2 | 0 |
 | HSK 4 | M8 | `hsk4-hsk-4-m08-l02` | 第2课 HSK4级阅读2 (Lesson2 Reading part II) | 11 | 0 | 11 | 11 | 0 | 2 | 0 |
 | HSK 4 | M8 | `hsk4-hsk-4-m08-l03` | 第3课 HSK4级阅读3 (Lesson3 Reading part III) | 9 | 0 | 9 | 9 | 0 | 0 | 0 |
-| HSK 4 | M8 | `hsk4-hsk-4-m08-l04` | 第4课 HSK4级写作 (Lesson 4 Writing part I and part II ) | 8 | 0 | 8 | 7 | 1 | 1 | 0 |
+| HSK 4 | M8 | `hsk4-hsk-4-m08-l04` | 第4课 HSK4级写作 (Lesson 4 Writing part I and part II ) | 8 | 0 | 8 | 7 | 1 | 2 | 0 |
 | HSK 4 | M9 | `hsk4-hsk-4-m09-l01` | 第1课 听力1 (Lesson 1 Listening comprehension part I) | 9 | 0 | 9 | 9 | 0 | 1 | 0 |
 | HSK 4 | M9 | `hsk4-hsk-4-m09-l02` | 第2课 听力2 (Lesson 2 Listening comprehension part II) | 10 | 0 | 10 | 10 | 0 | 2 | 0 |
 | HSK 4 | M9 | `hsk4-hsk-4-m09-l03` | 第3课 听力3 (Lesson 3 Listening comprehension part III) | 8 | 0 | 8 | 8 | 0 | 2 | 0 |
@@ -311,13 +311,13 @@
 | HSK 6 | M10 | `hsk6-chinese-for-hsk-6-m10-l03` | 第8课 阅读一考点与难点（三）（四） | 8 | 0 | 8 | 8 | 0 | 0 | 0 |
 | HSK 6 | M10 | `hsk6-chinese-for-hsk-6-m10-l04` | 第9课 阅读二题型介绍、考点与难点（一） | 10 | 0 | 10 | 10 | 0 | 1 | 0 |
 | HSK 6 | M10 | `hsk6-chinese-for-hsk-6-m10-l05` | 第10课 阅读二考点与难点（二）（三）（四） | 13 | 0 | 13 | 13 | 0 | 2 | 0 |
-| HSK 6 | M11 | `hsk6-chinese-for-hsk-6-m11-l01` | 第11课 阅读三题目分析 | 9 | 0 | 9 | 8 | 1 | 0 | 0 |
-| HSK 6 | M11 | `hsk6-chinese-for-hsk-6-m11-l02` | 第12课 阅读三解题技巧 | 10 | 0 | 10 | 8 | 2 | 0 | 0 |
-| HSK 6 | M11 | `hsk6-chinese-for-hsk-6-m11-l03` | 第13课 阅读四题目分析 | 9 | 0 | 9 | 8 | 1 | 0 | 0 |
-| HSK 6 | M11 | `hsk6-chinese-for-hsk-6-m11-l04` | 第14课 阅读四解题技巧1 | 10 | 0 | 10 | 8 | 2 | 2 | 0 |
-| HSK 6 | M11 | `hsk6-chinese-for-hsk-6-m11-l05` | 第15课 阅读四解题技巧2 | 10 | 0 | 10 | 8 | 2 | 0 | 0 |
+| HSK 6 | M11 | `hsk6-chinese-for-hsk-6-m11-l01` | 第11课 阅读三题目分析 | 9 | 0 | 9 | 9 | 0 | 0 | 0 |
+| HSK 6 | M11 | `hsk6-chinese-for-hsk-6-m11-l02` | 第12课 阅读三解题技巧 | 10 | 0 | 10 | 10 | 0 | 0 | 0 |
+| HSK 6 | M11 | `hsk6-chinese-for-hsk-6-m11-l03` | 第13课 阅读四题目分析 | 9 | 0 | 9 | 8 | 1 | 1 | 0 |
+| HSK 6 | M11 | `hsk6-chinese-for-hsk-6-m11-l04` | 第14课 阅读四解题技巧1 | 10 | 0 | 10 | 10 | 0 | 2 | 0 |
+| HSK 6 | M11 | `hsk6-chinese-for-hsk-6-m11-l05` | 第15课 阅读四解题技巧2 | 10 | 0 | 10 | 10 | 0 | 0 | 0 |
 | HSK 6 | M12 | `hsk6-chinese-for-hsk-6-m12-l01` | 第16课 题型与特点 | 9 | 0 | 9 | 9 | 0 | 0 | 0 |
-| HSK 6 | M12 | `hsk6-chinese-for-hsk-6-m12-l02` | 第17课 缩写的概念和要求 | 10 | 0 | 10 | 9 | 1 | 0 | 0 |
+| HSK 6 | M12 | `hsk6-chinese-for-hsk-6-m12-l02` | 第17课 缩写的概念和要求 | 10 | 0 | 10 | 10 | 0 | 0 | 0 |
 | HSK 6 | M12 | `hsk6-chinese-for-hsk-6-m12-l03` | 第18课 缩写的步骤和方法 | 9 | 0 | 9 | 9 | 0 | 0 | 0 |
 | HSK 6 | M12 | `hsk6-chinese-for-hsk-6-m12-l04` | 第19课 快速阅读试卷文章 | 9 | 0 | 9 | 9 | 0 | 0 | 0 |
 | HSK 6 | M12 | `hsk6-chinese-for-hsk-6-m12-l05` | 第20课 记忆重点信息 | 10 | 0 | 10 | 10 | 0 | 0 | 0 |

@@ -189,7 +189,7 @@ export function SrsView({
               <SlidersHorizontal className="size-3.5" />
               Bộ lọc
               {activeFilterCount > 0 && (
-                <span className="rounded-full bg-primary px-1.5 py-0.2 text-[10px] font-bold text-primary-foreground tabular-nums">
+                <span className="rounded-full bg-primary px-1.5 py-0.2 text-[11px] font-bold text-primary-foreground tabular-nums">
                   {activeFilterCount}
                 </span>
               )}
@@ -447,7 +447,7 @@ export function SrsView({
                   <div className="grid overflow-hidden rounded-xl border border-border sm:grid-cols-2">
                     <div className="flex min-w-0 flex-col gap-1 bg-card p-4">
                       <div className="flex items-center justify-between">
-                        <Badge variant="zh" className="text-[10px]">
+                        <Badge variant="zh" className="text-[11px]">
                           {currentHsk.level}
                         </Badge>
                         <Button
@@ -479,7 +479,7 @@ export function SrsView({
                     {currentJlpt ? (
                       <div className="flex min-w-0 flex-col gap-1 border-t border-border-subtle bg-card p-4 sm:border-l sm:border-t-0">
                         <div className="flex items-center justify-between">
-                          <Badge variant="ja" className="text-[10px]">
+                          <Badge variant="ja" className="text-[11px]">
                             JLPT {currentJlpt.level}
                           </Badge>
                           <Button
@@ -493,8 +493,12 @@ export function SrsView({
                             <Volume2 className="size-3.5" />
                           </Button>
                         </div>
-                        <div className="mt-1 text-[28px] font-bold leading-tight text-ja">
-                          {currentJlpt.w}
+                        <div className="mt-1">
+                          <HanziStrokeLink
+                            text={currentJlpt.w}
+                            lang="ja"
+                            className="text-[28px] font-bold leading-tight text-ja"
+                          />
                         </div>
                         <p className="text-sm font-medium text-foreground/80">
                           {currentJlpt.r}

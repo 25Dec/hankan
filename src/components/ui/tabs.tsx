@@ -14,7 +14,7 @@ export function TabsList({
     <TabsPrimitive.List
       data-slot="tabs-list"
       className={cn(
-        'hsk-tablist items-center gap-1 border-b border-border text-muted-foreground',
+        'hsk-tablist min-w-0 max-w-full items-center gap-1 border-b border-border text-muted-foreground',
         className,
       )}
       {...props}

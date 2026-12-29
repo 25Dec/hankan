@@ -26,9 +26,18 @@ import {
   HANZII_LINE_PATCHES,
   HANZII_META_PATCHES,
 } from './hanzii-grammar-overrides.ts';
+import {
+  DM_LESSON_TITLES,
+  DM_SLIDE_PATCHES,
+  DM_TO_SUKI_ENRICHMENT,
+  DM_VI_TRANSLATIONS,
+  N3_GRAMMAR_MAPPINGS,
+  SUKI_EXTRA_GROUPS,
+} from './n3-grammar-data.ts';
 
 type HskLevel = 'HSK 1' | 'HSK 2' | 'HSK 3' | 'HSK 4' | 'HSK 5' | 'HSK 6';
 type JlptLevel = 'N5' | 'N4';
+type JlptGrammarLevel = 'N5' | 'N4' | 'N3';
 type MappingStatus = 'mapped' | 'unmapped';
 type UnmappedReason = 'outside_n5_n4_scope' | 'no_n5_n4_equivalent';
 type MappingKind = 'cognate' | 'false_friend' | 'semantic' | 'custom';
@@ -92,15 +101,22 @@ interface RawSlideKnowledge {
 }
 
 interface YouTubeSourceRef {
-  playlistId: 'PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k' | 'PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5' | 'PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn';
+  playlistId:
+    | 'PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k'
+    | 'PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5'
+    | 'PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn'
+    | 'local-n3-dung-mori'
+    | 'local-n3-suki-part1';
   playlistTitle: string;
-  jlptLevel: JlptLevel;
+  jlptLevel: JlptGrammarLevel;
   kind: 'vocab' | 'grammar';
   videoIndex: number;
   videoId: string;
   videoTitle: string;
   videoUrl: string;
   minnaLesson?: number;
+  channel?: string;
+  timestamp?: string;
   extractionMethod: 'transcript' | 'captions+normalized' | 'description' | 'video_frames';
 }
 
@@ -238,7 +254,7 @@ interface VocabMapping {
 
 interface GrammarEntry {
   id: string;
-  l: JlptLevel;
+  l: JlptGrammarLevel;
   t: string;
   syn: string;
   ex: string;
@@ -351,6 +367,17 @@ interface JlptPathAnchor {
   samplePairs: string[];
 }
 
+interface N3PathAnchor {
+  id: string;
+  ch: number;
+  lesson: string;
+  title: string;
+  afterHskLessonId: string;
+  grammarIds: string[];
+  sharedGrammar: number;
+  sourceLabel: string;
+}
+
 interface CurriculumDataset {
   version: 2;
   generatedAt: string;
@@ -363,6 +390,7 @@ interface CurriculumDataset {
   totalUnmappedGrammar: number;
   stages: CurriculumStage[];
   jlptAnchors: JlptPathAnchor[];
+  n3Anchors: N3PathAnchor[];
 }
 
 const RAW_DIR = resolve('data/raw');
@@ -1698,6 +1726,7 @@ async function main() {
     const w = item.w?.trim();
     if (!w) continue;
     const level = item.source.jlptLevel;
+    assert.ok(level === 'N5' || level === 'N4', `Unexpected JLPT vocab level: ${level} on ${w}`);
     const fixedM = JLPT_GLOSS_FIX[w] ?? (item.m ?? '').replace(/\s+/g, ' ').trim();
     const existing = jlptByWord.get(w);
     if (existing) {
@@ -1957,6 +1986,259 @@ async function main() {
     grammarList.push(entry);
   }
 
+  // 5b. Load & enrich JLPT N3 Grammar (Dũng Mori 158 backbone + Tiếng Nhật Suki Phần 1 enrichment & extras)
+  interface RawN3DmItem {
+    key: string;
+    ch: number;
+    lesson: string;
+    num: number;
+    ts: string;
+    slideFile: string;
+    t: string;
+    syn: string;
+    meaningVi: string;
+    exJa: string;
+    exVi: string;
+    note?: string;
+  }
+  interface RawN3DmFile {
+    channel: string;
+    title: string;
+    fileName: string;
+    items: RawN3DmItem[];
+  }
+  interface RawN3SukiItem {
+    key: string;
+    ts: string;
+    slideFile: string;
+    t: string;
+    syn: string;
+    meaningVi: string;
+    note?: string;
+    examples: Array<{ ja: string; vi: string }>;
+  }
+  interface RawN3SukiFile {
+    channel: string;
+    title: string;
+    fileName: string;
+    items: RawN3SukiItem[];
+  }
+
+  const [rawN3Dm, rawN3Suki] = await Promise.all([
+    readJsonIfExists<RawN3DmFile>(join(RAW_DIR, 'youtube/slide-knowledge/n3/dung-mori.json')),
+    readJsonIfExists<RawN3SukiFile>(join(RAW_DIR, 'youtube/slide-knowledge/n3/suki-part1.json')),
+  ]);
+  const n3EntryByRef = new Map<string, GrammarEntry>();
+  const n3LessonsPlan: Array<{
+    id: string;
+    ch: number;
+    lesson: string;
+    title: string;
+    grammarIds: string[];
+    sourceLabel: string;
+  }> = [];
+
+  if (rawN3Dm && rawN3Suki) {
+    const sukiByKey = new Map<string, RawN3SukiItem>(rawN3Suki.items.map((it) => [it.key, it]));
+    const dmLessonBuckets = new Map<string, { ch: number; lesson: string; grammarIds: string[] }>();
+    const makeDmSource = (item: RawN3DmItem): YouTubeSourceRef => ({
+      playlistId: 'local-n3-dung-mori',
+      playlistTitle: rawN3Dm.title,
+      jlptLevel: 'N3',
+      kind: 'grammar',
+      videoIndex: 1,
+      videoId: `dm-n3-${item.key.replace(/[^a-z0-9]/gi, '-')}`,
+      videoTitle: `Dũng Mori N3 · Chương ${item.ch} Bài ${item.lesson} (${item.ts})`,
+      videoUrl: '',
+      channel: 'Dũng Mori',
+      timestamp: item.ts,
+      extractionMethod: 'video_frames',
+    });
+    const makeSukiSource = (item: RawN3SukiItem): YouTubeSourceRef => ({
+      playlistId: 'local-n3-suki-part1',
+      playlistTitle: rawN3Suki.title,
+      jlptLevel: 'N3',
+      kind: 'grammar',
+      videoIndex: 2,
+      videoId: `suki-n3-${item.key.replace(/[^a-z0-9]/gi, '-')}`,
+      videoTitle: `Tiếng Nhật Suki N3 · Phần 1 (${item.ts})`,
+      videoUrl: '',
+      channel: 'Tiếng Nhật Suki',
+      timestamp: item.ts,
+      extractionMethod: 'video_frames',
+    });
+    const cleanSukiTitle = (t: string): string =>
+      t
+        .replace(/^Các mẫu câu với\s+/, '')
+        .replace(/^Các cách dùng của\s+/, '')
+        .replace(/\s*\(Cấu trúc\s*\d+[^)]*\)\s*$/i, '')
+        .trim();
+
+    for (const item of rawN3Dm.items) {
+      const patch = DM_SLIDE_PATCHES[item.key];
+      const slug = item.key.toLowerCase().replace('#', '-').replace(/\./g, '-');
+      const id = `jg:n3-dm-${slug}`;
+      const title = (patch?.t ?? item.t).trim();
+      const syn = (patch?.syn ?? item.syn ?? '').trim();
+      const exJa = (patch?.exJa ?? item.exJa ?? '').trim();
+      const hasSlideVi = Boolean(item.exVi?.trim());
+      const viFromPatch = patch?.exVi ?? DM_VI_TRANSLATIONS[item.key];
+      assert.ok(hasSlideVi || Boolean(viFromPatch), `Missing Vietnamese translation for Dũng Mori item ${item.key}`);
+      const exVi = (hasSlideVi ? item.exVi : viFromPatch!).trim();
+
+      const exLines: string[] = [];
+      if (item.meaningVi?.trim()) exLines.push(`Nghĩa: ${item.meaningVi.trim()}`);
+      if (exJa) {
+        const jaParts = exJa.split('\n').map((s) => s.trim()).filter(Boolean);
+        const viParts = exVi.split(/\s*\/\s*|\n/).map((s) => s.trim()).filter(Boolean);
+        if (jaParts.length === viParts.length && jaParts.length > 1) {
+          jaParts.forEach((jp, idx) => exLines.push(`${jp}\n→ ${viParts[idx]}`));
+        } else {
+          exLines.push(`${exJa}\n→ ${exVi}`);
+        }
+      }
+
+      const sources: YouTubeSourceRef[] = [makeDmSource(item)];
+      const noteParts: string[] = [];
+      const cleanDmNote = (raw?: string): string => {
+        if (!raw?.trim()) return '';
+        let s = raw
+          .replace(/\s*\([^)]*(?:s_\d+|idx_\d+|from idx)[^)]*\)/gi, '')
+          .replace(/Chú thích từ vựng ở khung trước\s*:\s*/gi, 'Từ vựng: ')
+          .trim();
+        if (
+          /^(?:No TOC|TOC\b|Bottom banner|Intro slide|Slide\b|Bút đỏ|Ghi chú viết tay|Pen:|Aい bị gạch|Vます bị gạch|Vない bị gạch|\*しないでいる.*pen note)/i.test(
+            s,
+          )
+        ) {
+          // Keep genuine learner equivalents buried after ":" when present
+          if (/大学院:\s*Cao học/i.test(s)) return 'Từ vựng: 大学院 (cao học).';
+          if (/それって\s*=\s*それは/.test(s)) return 'Ghi chú: それって = それは.';
+          if (/ずに\s*=\s*ないで/.test(s)) return 'Lưu ý: 〜ずに = 〜ないで.';
+          if (/かのような N/.test(s)) return 'Thường đi kèm まるで…; かのような + N, かのように + V/A (gần nghĩa よう／みたい).';
+          if (/N có thể là danh từ chỉ người/.test(s)) return 'Lưu ý: N có thể là danh từ chỉ người.';
+          if (/〜ず\s*=\s*ないで/.test(s)) return 'Ngoại lệ: しないでいる → せずにいる (〜ず = 〜ないで).';
+          return '';
+        }
+        return s;
+      };
+      const dmNoteCleaned = cleanDmNote(item.note);
+      if (dmNoteCleaned) noteParts.push(dmNoteCleaned);
+      if (patch?.noteAppend) noteParts.push(patch.noteAppend);
+
+      const sukiKeys = DM_TO_SUKI_ENRICHMENT[item.key] ?? [];
+      let enrichedFromSuki = false;
+      for (const sk of sukiKeys) {
+        const sItem = sukiByKey.get(sk);
+        if (!sItem) continue;
+        enrichedFromSuki = true;
+        sources.push(makeSukiSource(sItem));
+        const extraEx = sItem.examples.slice(0, 2);
+        for (const e of extraEx) {
+          if (e.ja?.trim() && e.vi?.trim()) {
+            exLines.push(`${e.ja.trim()}\n→ ${e.vi.trim()}`);
+          }
+        }
+        if (sItem.note?.trim()) {
+          const cleanNote = sItem.note.replace(/\s*\(từ s_\d+[^)]*\)/gi, '').trim();
+          if (cleanNote.length > 0 && cleanNote.length <= 280) noteParts.push(cleanNote);
+        }
+      }
+
+      const provTags: string[] = [];
+      if (!hasSlideVi) provTags.push('biên dịch ví dụ bổ sung từ slide Dũng Mori');
+      if (enrichedFromSuki) provTags.push('bổ sung ví dụ từ Tiếng Nhật Suki');
+      if (provTags.length > 0) noteParts.push(`Nguồn xử lý: ${provTags.join(' · ')}.`);
+
+      const entry: GrammarEntry = {
+        id,
+        l: 'N3',
+        t: title,
+        syn,
+        ex: exLines.join('\n'),
+        ...(noteParts.length > 0 ? { note: noteParts.join(' | ') } : {}),
+        sources,
+      };
+      grammarList.push(entry);
+      n3EntryByRef.set(item.key, entry);
+
+      let b = dmLessonBuckets.get(item.lesson);
+      if (!b) {
+        b = { ch: item.ch, lesson: item.lesson, grammarIds: [] };
+        dmLessonBuckets.set(item.lesson, b);
+      }
+      b.grammarIds.push(id);
+    }
+
+    for (const b of dmLessonBuckets.values()) {
+      const lessonSlug = b.lesson.replace(/\./g, '-');
+      n3LessonsPlan.push({
+        id: `jlpt:n3:dm-${lessonSlug}`,
+        ch: b.ch,
+        lesson: b.lesson,
+        title: DM_LESSON_TITLES[b.lesson] ?? `Bài ${b.lesson}`,
+        grammarIds: b.grammarIds,
+        sourceLabel: `Dũng Mori · Ch.${b.ch} Bài ${b.lesson}`,
+      });
+    }
+
+    // Add unique Suki-only N3 grammar patterns in 2 compact supplementary packs
+    for (const grp of SUKI_EXTRA_GROUPS) {
+      const grammarIds: string[] = [];
+      for (const sk of grp.keys) {
+        const sItem = sukiByKey.get(sk);
+        assert.ok(sItem, `Missing Suki extra key: ${sk}`);
+        const num = sk.replace('suki:', '');
+        const id = `jg:n3-suki-${num}`;
+        const exLines: string[] = [];
+        if (sItem.meaningVi?.trim()) exLines.push(`Nghĩa: ${sItem.meaningVi.trim()}`);
+        for (const e of sItem.examples.slice(0, 3)) {
+          if (e.ja?.trim() && e.vi?.trim()) exLines.push(`${e.ja.trim()}\n→ ${e.vi.trim()}`);
+        }
+        const sources: YouTubeSourceRef[] = [makeSukiSource(sItem)];
+        const noteParts: string[] = [];
+        if (sItem.note?.trim()) {
+          noteParts.push(sItem.note.replace(/\s*\([^)]*s_\d+[^)]*\)/gi, '').trim());
+        }
+        // Pull companion slide examples for multi-part Suki items (32 -> 31, 82/83 -> 81)
+        const companions: Record<string, string[]> = {
+          'suki:31': ['suki:32'],
+          'suki:81': ['suki:82', 'suki:83'],
+        };
+        for (const ck of companions[sk] ?? []) {
+          const cItem = sukiByKey.get(ck);
+          if (!cItem) continue;
+          sources.push(makeSukiSource(cItem));
+          for (const e of cItem.examples.slice(0, 2)) {
+            if (e.ja?.trim() && e.vi?.trim()) exLines.push(`${e.ja.trim()}\n→ ${e.vi.trim()}`);
+          }
+        }
+        noteParts.push('Nguồn xử lý: video_frames từ Tiếng Nhật Suki (Phần 1).');
+
+        const entry: GrammarEntry = {
+          id,
+          l: 'N3',
+          t: cleanSukiTitle(sItem.t),
+          syn: (sItem.syn ?? '').trim(),
+          ex: exLines.join('\n'),
+          note: noteParts.join(' | '),
+          sources,
+        };
+        grammarList.push(entry);
+        n3EntryByRef.set(sk, entry);
+        grammarIds.push(id);
+      }
+      n3LessonsPlan.push({
+        id: `jlpt:n3:${grp.slug}`,
+        ch: grp.ch,
+        lesson: grp.lesson,
+        title: grp.title,
+        grammarIds,
+        sourceLabel: `Tiếng Nhật Suki · ${grp.lesson}`,
+      });
+    }
+  }
+
   const courseraGrammarByTempId = new Map<string, HskGrammarEntry>();
   const hskGrammarList: HskGrammarEntry[] = [];
   const emittedSlideGrammarKeys = new Set<string>();
@@ -2049,6 +2331,31 @@ async function main() {
       kind: targetFix?.kind ?? patch?.kind ?? spec.kind,
       score: targetFix?.score ?? patch?.score ?? spec.score,
       note: targetFix?.note ?? patch?.note ?? spec.note,
+    };
+    grammarMappings.push(gm);
+    mappedHskGrammarIds.add(hg.id);
+    const arr = grammarMappingsByHsk.get(hg.id) ?? [];
+    arr.push(gm);
+    grammarMappingsByHsk.set(hg.id, arr);
+  }
+
+  // Append curated HSK 3–6 <-> JLPT N3 grammar mappings
+  const hskGrammarById = new Map<string, HskGrammarEntry>(hskGrammarList.map((g) => [g.id, g]));
+  for (const spec of N3_GRAMMAR_MAPPINGS) {
+    const hg = hskGrammarById.get(spec.hskGrammarId);
+    const jg = n3EntryByRef.get(spec.n3Ref);
+    assert.ok(hg, `Missing HSK grammar id in N3 mapping: ${spec.hskGrammarId}`);
+    assert.ok(jg, `Missing N3 grammar ref in N3 mapping: ${spec.n3Ref}`);
+    const gmId = `gm:${hg.id}|${jg.id}`;
+    if (seenGmIds.has(gmId)) continue;
+    seenGmIds.add(gmId);
+    const gm: GrammarMapping = {
+      id: gmId,
+      hskGrammarId: hg.id,
+      jlptGrammarId: jg.id,
+      kind: spec.kind,
+      score: spec.score,
+      note: spec.note,
     };
     grammarMappings.push(gm);
     mappedHskGrammarIds.add(hg.id);
@@ -2510,6 +2817,83 @@ async function main() {
     assert.ok(allAnchorIdxs[i] > allAnchorIdxs[i - 1], `Non-monotonic anchor at Minna L${i + 1}`);
   }
 
+  // Compute monotonic DP alignment interleaving JLPT N3 grammar steps (26 Dũng Mori + 2 Suki packs) across core HSK 4–6
+  const coreHsk46Lessons = stages
+    .filter((s) => s.id >= 4)
+    .flatMap((s) => s.lessons.filter((l) => l.source.moduleIndex !== 14));
+  const n3Anchors: N3PathAnchor[] = [];
+  if (n3LessonsPlan.length > 0 && coreHsk46Lessons.length >= n3LessonsPlan.length) {
+    const n3SetByIdx = n3LessonsPlan.map((p) => new Set(p.grammarIds));
+    const n3Overlap = Array.from({ length: n3LessonsPlan.length }, () =>
+      Array<number>(coreHsk46Lessons.length).fill(0),
+    );
+    coreHsk46Lessons.forEach((l, hi) => {
+      for (const gi of l.grammarItems) {
+        for (const gmid of gi.grammarMappingIds) {
+          const gm = gmMapById.get(gmid);
+          if (!gm || !gm.jlptGrammarId.startsWith('jg:n3-')) continue;
+          n3SetByIdx.forEach((gSet, ni) => {
+            if (gSet.has(gm.jlptGrammarId)) n3Overlap[ni][hi]++;
+          });
+        }
+      }
+    });
+
+    const M = n3LessonsPlan.length;
+    const H = coreHsk46Lessons.length;
+    const NEG = -1e9;
+    const dp = Array.from({ length: M }, () => Array<number>(H).fill(NEG));
+    const prev = Array.from({ length: M }, () => Array<number>(H).fill(-1));
+    const idealStep = (H - 1) / Math.max(1, M - 1);
+    for (let h = 0; h < H; h++) {
+      dp[0][h] = n3Overlap[0][h] * 4 - h * 0.1;
+    }
+    for (let m = 1; m < M; m++) {
+      const idealH = m * idealStep;
+      for (let h = m; h < H; h++) {
+        let best = NEG;
+        let bestP = -1;
+        for (let p = m - 1; p < h; p++) {
+          const gap = h - p;
+          const gapBonus = gap >= 4 && gap <= 8 ? 0.6 : gap >= 2 ? 0.1 : -0.4;
+          const cand = dp[m - 1][p] + gapBonus;
+          if (cand > best) {
+            best = cand;
+            bestP = p;
+          }
+        }
+        dp[m][h] = best + n3Overlap[m][h] * 4 - Math.abs(h - idealH) * 0.18;
+        prev[m][h] = bestP;
+      }
+    }
+    let bestEnd = M - 1;
+    for (let h = M; h < H; h++) {
+      if (dp[M - 1][h] > dp[M - 1][bestEnd]) bestEnd = h;
+    }
+    const chosen = Array<number>(M).fill(0);
+    let cur = bestEnd;
+    for (let m = M - 1; m >= 0; m--) {
+      chosen[m] = cur;
+      cur = prev[m][cur];
+    }
+    for (let i = 1; i < chosen.length; i++) {
+      assert.ok(chosen[i] > chosen[i - 1], `Non-monotonic N3 anchor at ${n3LessonsPlan[i].id}`);
+    }
+    chosen.forEach((hi, ni) => {
+      const plan = n3LessonsPlan[ni];
+      n3Anchors.push({
+        id: plan.id,
+        ch: plan.ch,
+        lesson: plan.lesson,
+        title: plan.title,
+        afterHskLessonId: coreHsk46Lessons[hi].id,
+        grammarIds: plan.grammarIds,
+        sharedGrammar: n3Overlap[ni][hi],
+        sourceLabel: plan.sourceLabel,
+      });
+    });
+  }
+
   const curriculumDataset: CurriculumDataset = {
     version: 2,
     generatedAt,
@@ -2522,6 +2906,7 @@ async function main() {
     totalUnmappedGrammar,
     stages,
     jlptAnchors,
+    n3Anchors,
   };
 
   // 7. Integrity assertions before writing
@@ -2705,7 +3090,9 @@ async function main() {
   console.log(
     `curriculum.json: ${curriculumDataset.totalLessons} lessons, ${curriculumDataset.totalVocabItems} vocabItems (${curriculumDataset.totalMappedVocab} mapped, ${curriculumDataset.totalUnmappedVocab} unmapped), ${curriculumDataset.totalGrammarItems} grammarItems (${curriculumDataset.totalMappedGrammar} mapped, ${curriculumDataset.totalUnmappedGrammar} unmapped) — ${(Buffer.byteLength(curriculumJson) / 1024 / 1024).toFixed(2)} MB`,
   );
-  console.log(`grammar.json: ${grammarList.length} N5-N4 entries — ${(Buffer.byteLength(grammarJson) / 1024).toFixed(0)} KB`);
+  console.log(
+    `grammar.json: ${grammarList.length} N5-N3 entries (N3: ${grammarList.filter((g) => g.l === 'N3').length}, n3Anchors: ${n3Anchors.length}) — ${(Buffer.byteLength(grammarJson) / 1024).toFixed(0)} KB`,
+  );
   console.log(`hsk-grammar.json: ${hskGrammarList.length} HSK 1-6 entries — ${(Buffer.byteLength(hskGrammarJson) / 1024).toFixed(0)} KB`);
 }
 

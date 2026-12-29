@@ -31,6 +31,7 @@ import {
   getVocabItemSrsKeys,
   loadGrammarBundle,
   normalizeModuleTitle,
+  splitLessonTitle,
   stripLessonPrefix,
   type GrammarBundle,
 } from '@/lib/curriculum';
@@ -308,31 +309,46 @@ export function LessonView({
   const unmappedVocabRows = vocabRows.filter((r) => r.mappedPairs.length === 0);
   const mappedVocabCount = mappedVocabRows.length;
   const unmappedVocabCount = unmappedVocabRows.length;
+  const titleParts = splitLessonTitle(lesson.title);
 
   return (
     <div className="space-y-6">
-      {/* Unified Single-Block Lesson Header */}
-      <header className="flex flex-col gap-3 border-b border-border pb-4 lg:flex-row lg:items-start lg:justify-between">
-        <div className="flex min-w-0 items-start gap-2.5">
-          <Button type="button" variant="outline" size="icon" onClick={onBack} aria-label="Quay lại Lộ trình">
+      {/* Distilled Zero-Kicker Lesson Header */}
+      <header className="flex flex-col gap-3 border-b border-border pb-4 lg:flex-row lg:items-center lg:justify-between">
+        <div className="flex min-w-0 items-start gap-3">
+          <Button
+            type="button"
+            variant="outline"
+            size="icon"
+            onClick={onBack}
+            aria-label="Quay lại Lộ trình"
+            className="mt-0.5 shrink-0"
+          >
             <ArrowLeft className="size-4" />
           </Button>
           <div className="min-w-0 space-y-1">
-            <div className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
-              <Badge variant="zh">{stage.title}</Badge>
-              <span className="truncate">
-                {normalizeModuleTitle(lesson.source.moduleTitle, lesson.source.moduleIndex)}
-              </span>
+            <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+              <h1 className="text-xl font-extrabold tracking-tight text-foreground sm:text-2xl">
+                {titleParts.main}
+              </h1>
+              {titleParts.sub && (
+                <span className="text-sm font-normal text-muted-foreground">
+                  {titleParts.sub}
+                </span>
+              )}
               {progress && (
-                <Badge variant="ok">
+                <Badge variant="ok" className="self-center">
                   <Check className="size-3" /> Đã xong
                 </Badge>
               )}
             </div>
-            <h1 className="text-xl font-extrabold tracking-tight text-foreground sm:text-2xl">
-              {stripLessonPrefix(lesson.title)}
-            </h1>
-            <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-xs text-muted-foreground tabular-nums">
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-muted-foreground tabular-nums">
+              <span className="font-semibold text-zh">{stage.title}</span>
+              <span className="text-border">·</span>
+              <span className="truncate">
+                {normalizeModuleTitle(lesson.source.moduleTitle, lesson.source.moduleIndex)}
+              </span>
+              <span className="text-border">·</span>
               <span>
                 {vocabRows.length} từ · {lesson.grammarItems.length} ngữ pháp
               </span>
@@ -343,14 +359,14 @@ export function LessonView({
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 font-medium text-ja hover:underline"
               >
-                Nguồn Coursera
+                Coursera
                 <ExternalLink className="size-3" />
               </a>
             </div>
           </div>
         </div>
 
-        <div className="flex shrink-0 items-center gap-1 self-start rounded-lg border border-border bg-card p-1">
+        <div className="flex shrink-0 items-center gap-1 self-start rounded-lg border border-border bg-card p-1 lg:self-center">
           {stepsMeta.map((s) => {
             const active = step === s.id;
             return (
@@ -469,8 +485,12 @@ export function LessonView({
                                     <div key={m.id} className="space-y-1">
                                       <div className="flex items-baseline justify-between gap-2">
                                         <div className="flex min-w-0 flex-wrap items-baseline gap-2">
-                                          <span className="text-[26px] font-extrabold leading-tight text-ja">{j.w}</span>
-                                          <Badge variant="ja" className="text-[10px]">
+                                          <HanziStrokeLink
+                                            text={j.w}
+                                            lang="ja"
+                                            className="text-[26px] font-extrabold leading-tight text-ja"
+                                          />
+                                          <Badge variant="ja" className="text-[11px]">
                                             {j.level}
                                           </Badge>
                                           <Badge className={KIND_META[m.kind].badgeClass}>
@@ -632,7 +652,7 @@ export function LessonView({
                         {mapped.length === 0 ? (
                           <div className="flex h-full flex-col justify-center text-xs text-muted-foreground">
                             <span className="font-semibold text-foreground/75">
-                              Ngoài phạm vi đối chiếu JLPT N5–N4
+                              Ngoài phạm vi đối chiếu JLPT N5–N3
                             </span>
                             <span className="mt-1 text-[11px]">
                               Mẫu ngữ pháp này được giữ nguyên trên trục học phần HSK.
@@ -664,17 +684,22 @@ export function LessonView({
                                     {gm.note}
                                   </div>
                                 )}
-                                {yt && (
-                                  <a
-                                    href={yt.videoUrl}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="inline-flex max-w-full min-w-0 items-center gap-1 text-[11px] font-medium text-ja hover:underline"
-                                  >
-                                    <ExternalLink className="size-3 shrink-0" />
-                                    <span className="min-w-0 truncate">{yt.videoTitle}</span>
-                                  </a>
-                                )}
+                                {yt &&
+                                  (yt.videoUrl ? (
+                                    <a
+                                      href={yt.videoUrl}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      className="inline-flex max-w-full min-w-0 items-center gap-1 text-[11px] font-medium text-ja hover:underline"
+                                    >
+                                      <ExternalLink className="size-3 shrink-0" />
+                                      <span className="min-w-0 truncate">{yt.videoTitle}</span>
+                                    </a>
+                                  ) : (
+                                    <p className="text-[11px] font-medium text-muted-foreground">
+                                      {yt.videoTitle}
+                                    </p>
+                                  ))}
                               </div>
                             );
                           })

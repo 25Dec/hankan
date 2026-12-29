@@ -2,6 +2,7 @@ import type {
   HankanDataset,
   HskLevel,
   HskWord,
+  JlptGrammarLevel,
   JlptLevel,
   JlptWord,
   KanjiJlptLevel,
@@ -12,9 +13,10 @@ import { kanaToRomaji, stripDiacritics } from './text.ts';
 
 export const HSK_LEVELS: HskLevel[] = ['HSK 1', 'HSK 2', 'HSK 3', 'HSK 4', 'HSK 5', 'HSK 6'];
 export const JLPT_LEVELS: JlptLevel[] = ['N5', 'N4'];
+export const JLPT_GRAMMAR_LEVELS: JlptGrammarLevel[] = ['N5', 'N4', 'N3'];
 export const KANJI_JLPT_LEVELS: KanjiJlptLevel[] = ['N5', 'N4', 'N3', 'N2', 'N1'];
 export const SELECT_CLS =
-  'h-8 rounded-md border border-input bg-card px-2.5 text-xs font-medium text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring';
+  'hankan-select [@media(pointer:coarse)]:min-h-11 rounded-md border border-input bg-card px-2.5 text-xs font-medium text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring';
 
 export interface SearchIndex {
   hskMap: Map<string, HskWord>;

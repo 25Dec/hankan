@@ -91,8 +91,23 @@ async function main() {
     assert.ok(Array.isArray(j.sources) && j.sources.length > 0, `JlptWord missing sources: ${j.id}`);
   }
   for (const jg of jlptGrammar) {
-    assert.ok(jg.l === 'N5' || jg.l === 'N4', `JLPT grammar out of N5-N4 scope: ${jg.id} (${jg.l})`);
+    assert.ok(jg.l === 'N5' || jg.l === 'N4' || jg.l === 'N3', `JLPT grammar out of N5-N3 scope: ${jg.id} (${jg.l})`);
     assert.ok(Array.isArray(jg.sources) && jg.sources.length > 0, `GrammarEntry missing sources: ${jg.id}`);
+  }
+  assert.equal(jlptGrammar.filter((g: any) => g.l === 'N5').length, 154, 'Must preserve 154 N5 grammar entries');
+  assert.equal(jlptGrammar.filter((g: any) => g.l === 'N4').length, 128, 'Must preserve 128 N4 grammar entries');
+  const n3GrammarCount = jlptGrammar.filter((g: any) => g.l === 'N3').length;
+  assert.ok(n3GrammarCount >= 170, `Expected >= 170 N3 grammar entries, got ${n3GrammarCount}`);
+  const seenJgIds = new Set<string>();
+  for (const jg of jlptGrammar) {
+    assert.ok(!seenJgIds.has(jg.id), `Duplicate GrammarEntry id: ${jg.id}`);
+    seenJgIds.add(jg.id);
+    if (jg.note) {
+      assert.ok(
+        !/s_\d+_\d+\.jpg|idx_\d+|No TOC slide|Bottom banner on slide|Intro slide #/i.test(jg.note),
+        `Raw slide metadata leaked into grammar note ${jg.id}: ${jg.note}`,
+      );
+    }
   }
 
   // 3. Referential integrity & mappingStatus invariants
@@ -313,6 +328,31 @@ async function main() {
   });
   assert.ok(curriculum.jlptAnchors[0].afterHskLessonId.startsWith('hsk1-'), 'Minna L1 must anchor in HSK 1');
   assert.ok(curriculum.jlptAnchors[3].afterHskLessonId.startsWith('hsk1-hsk-1-m03'), 'Minna L4 (time) must anchor in HSK 1 M3');
+
+  // N3 grammar monotonic anchor regressions
+  assert.ok(Array.isArray(curriculum.n3Anchors) && curriculum.n3Anchors.length === 28, `Expected 28 n3Anchors, got ${curriculum.n3Anchors?.length}`);
+  const flatCore46Order = new Map<string, number>();
+  let core46Ord = 0;
+  for (const st of curriculum.stages) {
+    if (st.id < 4) continue;
+    for (const l of st.lessons) {
+      if (l.source.moduleIndex === 14) continue;
+      flatCore46Order.set(l.id, core46Ord++);
+    }
+  }
+  let prevN3Pos = -1;
+  const seenN3Ids = new Set<string>();
+  curriculum.n3Anchors.forEach((a: any) => {
+    assert.ok(!seenN3Ids.has(a.id), `Duplicate n3Anchor id: ${a.id}`);
+    seenN3Ids.add(a.id);
+    const pos = flatCore46Order.get(a.afterHskLessonId);
+    assert.ok(pos !== undefined, `Unknown N3 anchor HSK lesson: ${a.afterHskLessonId}`);
+    assert.ok(pos > prevN3Pos, `Non-monotonic N3 anchor at ${a.id}`);
+    prevN3Pos = pos;
+    for (const gid of a.grammarIds) {
+      assert.ok(jlptGrammarMap.has(gid), `Dangling N3 grammarId ${gid} in ${a.id}`);
+    }
+  });
 
   const hanziiGram = await readJson<any[]>(join(OUT_DIR, 'hanzii-premium/grammar.json'));
   assert.equal(hanziiGram.length, 1530, `Expected 1530 Hanzii grammar entries, got ${hanziiGram.length}`);

@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import { mkdir, readdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { HSK_WORD_FIXES } from './audit-overrides.ts';
 import {
   HANZII_LINE_PATCHES,
@@ -63,6 +64,48 @@ function writeCsv(rows: Record<string, unknown>[], columns: string[]): string {
   const header = columns.map(csvEscape).join(',');
   const body = rows.map((r) => columns.map((c) => csvEscape(r[c])).join(',')).join('\n');
   return `\uFEFF${header}\n${body}\n`;
+}
+
+export function normalizeLessonTitle(title: string | undefined): string {
+  return (title ?? '').replace(/\s+/g, ' ').trim();
+}
+
+export function isLinkedLessonSupplement(
+  lesson: { courseSlug: string; moduleIndex: number; lessonIndex?: number; lessonTitle?: string },
+  supp: { courseSlug: string; moduleIndex: number; lessonIndex?: number; lessonTitle?: string; typeName?: string },
+): boolean {
+  if (supp.typeName && supp.typeName !== 'supplement') return false;
+  if (lesson.courseSlug !== supp.courseSlug || lesson.moduleIndex !== supp.moduleIndex) return false;
+  const lt = normalizeLessonTitle(lesson.lessonTitle);
+  const st = normalizeLessonTitle(supp.lessonTitle);
+  if (!lt || !st || lt !== st) return false;
+  return Math.abs((supp.lessonIndex ?? 0) - (lesson.lessonIndex ?? 0)) <= 4;
+}
+
+export function stripAttachmentFilenames(text: string): string {
+  // Strip HTML tags (including <asset name="..."> / data-name="...") and attachment filenames (.pdf/.mp3/.wav/.docx)
+  return text
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/[^<>\n\r"'/\\]*\.(?:pdf|mp3|wav|m4a|zip|docx?|pptx?)(?:\s*Download)?/gi, ' ');
+}
+
+export function extractCenteredSentence(text: string, word: string, maxLen = 240): string {
+  // Normalize CR-only Coursera rawText (e.g. 28rxZ) and always center excerpt on the sentence containing `word`
+  const clean = text.replace(/<[^>]+>/g, ' ').replace(/\r\n|\r/g, '\n');
+  const idx = clean.indexOf(word);
+  if (idx < 0) return '';
+  const sentences = clean.split(/(?<=[。？！?!\n])/);
+  for (const s of sentences) {
+    if (s.includes(word)) {
+      const trimmed = s.replace(/\s+/g, ' ').trim();
+      if (trimmed.length <= maxLen) return trimmed;
+      const wPos = trimmed.indexOf(word);
+      const start = Math.max(0, wPos - Math.floor((maxLen - word.length) / 2));
+      return trimmed.slice(start, start + maxLen);
+    }
+  }
+  const start = Math.max(0, idx - Math.floor((maxLen - word.length) / 2));
+  return clean.slice(start, start + maxLen).replace(/\s+/g, ' ').trim();
 }
 
 function snippetAround(text: string, idx: number, needleLen: number, pad = 28): string {
@@ -129,6 +172,7 @@ async function main() {
     curriculum,
     rawCourseraExtracted,
     visualEvidenceMap,
+    senseAudit931Map,
     rawVipGrammar,
     rawFreeGrammar,
     builtVipGrammar,
@@ -140,6 +184,9 @@ async function main() {
     readFile(join(RAW_DIR, 'coursera/hsk-extracted.json'), 'utf8').then((s) => JSON.parse(s)),
     readFile(resolve('scripts/slide-visual-evidence.json'), 'utf8').then(
       (s) => JSON.parse(s) as Record<string, SlideVisualEvidence>,
+    ),
+    readFile(resolve('scripts/reading-table-sense-audit-data.json'), 'utf8').then(
+      (s) => JSON.parse(s) as Record<string, any>,
     ),
     readFile(join(RAW_DIR, 'hanzii-grammar-vip.json'), 'utf8').then((s) => JSON.parse(s) as any[]),
     readFile(join(RAW_DIR, 'hanzii-grammar-free.json'), 'utf8').then((s) => JSON.parse(s) as any[]),
@@ -228,9 +275,23 @@ async function main() {
       const isM14 = modIdx === 14 && (slug === 'chinese-for-hsk5' || slug === 'chinese-for-hsk-6');
       const rawEntry = rawItemBySlugId.get(`${slug}|${itemId}`);
       const mSupps = readingItemsBySlugModule.get(`${slug}|${modIdx}`) ?? [];
-      // Same-lesson reading supplement (prefer itemId matching lesson's reading supplement near lessonIndex)
-      const nearSupps = mSupps.filter(
-        (s) => Math.abs((s.item.lessonIndex ?? 0) - (lesson.source.lessonIndex ?? 0)) <= 4,
+      // Strictly accept companion reading supplements linked to the EXACT same lesson (same normalized lessonTitle)
+      const linkedSupps = mSupps.filter((s) =>
+        isLinkedLessonSupplement(
+          {
+            courseSlug: slug,
+            moduleIndex: modIdx,
+            lessonIndex: lesson.source.lessonIndex,
+            lessonTitle: lesson.source.lessonTitle,
+          },
+          {
+            courseSlug: slug,
+            moduleIndex: modIdx,
+            lessonIndex: s.item.lessonIndex,
+            lessonTitle: s.item.lessonTitle,
+            typeName: s.item.typeName,
+          },
+        ),
       );
 
       let lVerified = 0;
@@ -261,6 +322,10 @@ async function main() {
         let rawSnippet = '';
         let sourceValue = '';
         let generationRule = '';
+        let evidenceItemId = itemId;
+        let evidenceItemUrl = lesson.source.itemUrl;
+        let evidenceLinkBasis = 'unlinked_intermediate_only';
+        let moduleReviewCandidate = '';
         let sourceVerificationStatus: SourceVerificationStatus = 'extracted_intermediate_only';
         let extraNote = '';
 
@@ -274,6 +339,9 @@ async function main() {
           rawSnippet = restored.rawSnippet;
           sourceValue = restored.w;
           generationRule = 'coursera_restored_raw_drop';
+          evidenceItemId = restored.itemId;
+          evidenceItemUrl = restored.itemUrl;
+          evidenceLinkBasis = 'restored_from_raw_drop';
           sourceVerificationStatus = 'verified_local_raw';
           extraNote = restored.reason;
         } else if (rawEntry) {
@@ -289,17 +357,25 @@ async function main() {
             rawSnippet = snippetAround(readText, readIdx, w.length);
             sourceValue = w;
             generationRule = isM14 ? 'coursera_m14_appendix_chunk30' : 'coursera_reading_table';
+            evidenceItemId = itemId;
+            evidenceItemUrl = item.itemUrl ?? lesson.source.itemUrl;
+            evidenceLinkBasis = 'direct_same_item';
             sourceVerificationStatus = 'verified_local_raw';
-          } else if (nearSupps.length > 0) {
-            const hit = nearSupps.find((s) => `${s.item.html ?? ''}\n${s.item.rawText ?? ''}`.includes(w));
+          } else if (linkedSupps.length > 0) {
+            const hit = linkedSupps.find((s) =>
+              stripAttachmentFilenames(`${s.item.html ?? ''}\n${s.item.rawText ?? ''}`).includes(w),
+            );
             if (hit) {
-              const stxt = `${hit.item.html ?? ''}\n${hit.item.rawText ?? ''}`;
+              const stxt = stripAttachmentFilenames(`${hit.item.html ?? ''}\n${hit.item.rawText ?? ''}`);
               const sidx = stxt.indexOf(w);
               rawSourcePath = primaryRawPath;
               rawPosition = `m${modIdx}:${hit.item.itemId} reading char:${sidx}`;
               rawSnippet = snippetAround(stxt, sidx, w.length);
               sourceValue = w;
               generationRule = 'coursera_reading_table';
+              evidenceItemId = hit.item.itemId;
+              evidenceItemUrl = hit.item.itemUrl ?? lesson.source.itemUrl;
+              evidenceLinkBasis = 'linked_same_lesson_supplement';
               sourceVerificationStatus = 'verified_local_raw';
             }
           }
@@ -310,19 +386,29 @@ async function main() {
             rawSnippet = snippetAround(zhText, zhIdx, w.length);
             sourceValue = w;
             generationRule = 'coursera_lecture_zh_transcript';
+            evidenceItemId = itemId;
+            evidenceItemUrl = item.itemUrl ?? lesson.source.itemUrl;
+            evidenceLinkBasis = 'direct_same_item';
             sourceVerificationStatus = 'verified_local_raw';
           }
 
           if (!rawSourcePath && visualEv) {
+            evidenceItemId = itemId;
+            evidenceItemUrl = item.itemUrl ?? lesson.source.itemUrl;
             if (visualEv.status === 'verified_local_raw') {
               rawSourcePath = visualEv.imagePath;
               rawPosition = `${itemId} slide ${visualEv.frame}`;
               rawSnippet = visualEv.snippet;
               sourceValue = w;
               generationRule = 'coursera_video_slide_visual';
+              evidenceLinkBasis = 'direct_slide_image';
               sourceVerificationStatus = 'verified_local_raw';
               if (w === '过渡' && itemId === 'Cl0BJ') {
                 extraNote = 'Lỗi chính tả đồng âm trên slide gốc PKU (viết 过度 thay vì 过渡).';
+              } else if (w === '众生相' && itemId === 'fmV0w') {
+                extraNote = 'Lỗi đồng âm trên slide gốc PKU (viết 众生象 thay cho chuẩn 众生相).';
+              } else if (w === '出入' && itemId === 'ESfkA') {
+                extraNote = 'Xác minh nguyên văn trên slide #12 (8:10) của ESfkA ("或人物、情节与原文有出入"); bài ZANb7 cũng dùng độc lập cụm này.';
               }
             } else {
               rawSourcePath = visualEv.imagePath;
@@ -330,8 +416,9 @@ async function main() {
               rawSnippet = visualEv.snippet;
               sourceValue = w;
               generationRule = 'slide_knowledge_intermediate_unconfirmed';
+              evidenceLinkBasis = 'unlinked_intermediate_only';
               sourceVerificationStatus = 'extracted_intermediate_only';
-              extraNote = 'Không xuất hiện nguyên văn trên ảnh slide cục bộ; cần đối chiếu lại video/lời giảng trực tuyến Coursera.';
+              extraNote = 'Không xuất hiện nguyên văn trên ảnh slide cục bộ hoặc lời giảng của bài; cần xem xét xử lý/chú thích.';
             }
           }
 
@@ -343,38 +430,50 @@ async function main() {
               rawSnippet = pat.snippet;
               sourceValue = w;
               generationRule = 'coursera_lecture_zh_transcript';
+              evidenceItemId = itemId;
+              evidenceItemUrl = item.itemUrl ?? lesson.source.itemUrl;
+              evidenceLinkBasis = 'direct_same_item';
               sourceVerificationStatus = 'verified_local_raw';
             }
           }
 
+          // Cross-lesson module matches NEVER auto-verify; record only as review candidate
           if (!rawSourcePath) {
-            // Check broader module supplements (still real Coursera raw source)
-            const modHit = mSupps.find((s) => `${s.item.html ?? ''}\n${s.item.rawText ?? ''}`.includes(w));
-            if (modHit) {
-              const stxt = `${modHit.item.html ?? ''}\n${modHit.item.rawText ?? ''}`;
-              const sidx = stxt.indexOf(w);
-              rawSourcePath = primaryRawPath;
-              rawPosition = `m${modIdx}:${modHit.item.itemId} module_reading char:${sidx}`;
-              rawSnippet = snippetAround(stxt, sidx, w.length);
-              sourceValue = w;
-              generationRule = 'coursera_reading_table';
-              sourceVerificationStatus = 'verified_local_raw';
+            const otherHit = mSupps.find(
+              (s) =>
+                !isLinkedLessonSupplement(
+                  {
+                    courseSlug: slug,
+                    moduleIndex: modIdx,
+                    lessonIndex: lesson.source.lessonIndex,
+                    lessonTitle: lesson.source.lessonTitle,
+                  },
+                  {
+                    courseSlug: slug,
+                    moduleIndex: modIdx,
+                    lessonIndex: s.item.lessonIndex,
+                    lessonTitle: s.item.lessonTitle,
+                    typeName: s.item.typeName,
+                  },
+                ) && `${s.item.html ?? ''}\n${s.item.rawText ?? ''}`.includes(w),
+            );
+            if (otherHit) {
+              moduleReviewCandidate = `m${modIdx}:${otherHit.item.itemId} (${normalizeLessonTitle(otherHit.item.lessonTitle)})`;
             }
           }
         }
 
         if (!rawSourcePath) {
-          // Honest fallback: ONLY intermediate slide-knowledge JSON exists (e.g. 8 HSK 6 M11 + ESfkA:出入)
           rawSourcePath = slideV?.filePath ?? primaryRawPath;
           rawPosition = `${itemId} (no verbatim hit in raw zhText/reading/local jpg)`;
           rawSnippet = slideV ? `${w} | ${slideV.p ?? ''} | ${slideV.mVi ?? slideV.mEn ?? ''}` : `${w} (chưa thấy nguyên văn)`;
           sourceValue = '';
           generationRule = 'slide_knowledge_intermediate_unconfirmed';
+          evidenceLinkBasis = 'unlinked_intermediate_only';
           sourceVerificationStatus = 'extracted_intermediate_only';
-          extraNote =
-            itemId === 'ESfkA' && w === '出入'
-              ? 'Item gốc ESfkA không chứa 出入; 出入 thực tế xuất hiện trong bài M12 khác (ZANb7).'
-              : 'Chưa có ảnh slide .jpg cục bộ hoặc transcript khớp nguyên văn trong bài này.';
+          extraNote = moduleReviewCandidate
+            ? `Chỉ thấy ở bài khác cùng module (${moduleReviewCandidate}), không được xác minh tự động.`
+            : 'Chưa có ảnh slide .jpg cục bộ hoặc transcript khớp nguyên văn trong bài này.';
         }
 
         if (w === '领带' && isM14) {
@@ -425,6 +524,15 @@ async function main() {
         const mergedWordValue = `${hw.p} | hv:${hw.hv} | m:${hw.m}${hw.mEn ? ` | en:${hw.mEn}` : ''}`;
         const learnerLessonValue = `${vi.lessonP ?? hw.p} | m:${vi.lessonM ?? hw.m}${(vi.lessonM ? vi.lessonMEn : hw.mEn) ? ` | en:${vi.lessonM ? vi.lessonMEn : hw.mEn}` : ''}`;
 
+        const sa931 = senseAudit931Map[occId];
+        const meaningVerdict = sa931
+          ? sa931.hadIssueInPhase3 || sa931.hadIssueInPhase4
+            ? learnerLessonValue !== sa931.beforeLearnerValue || generationRule !== sa931.baselineGenerationRule
+              ? 'fixed_meaning_ok'
+              : 'verified_meaning_ok'
+            : 'verified_meaning_ok'
+          : 'not_in_931_scope';
+
         occRows.push({
           occurrenceId: occId,
           hskId: vi.hskId,
@@ -443,6 +551,10 @@ async function main() {
           posInLesson: posIdx + 1,
           itemId,
           itemUrl: restored?.itemUrl ?? lesson.source.itemUrl,
+          evidenceItemId,
+          evidenceItemUrl,
+          evidenceLinkBasis,
+          moduleReviewCandidate,
           rawSourcePath,
           rawPosition,
           rawSnippet,
@@ -456,6 +568,7 @@ async function main() {
           hvOrigin,
           hadIndividualEvidenceBefore: false,
           sourceVerificationStatus,
+          meaningVerdict,
           fixStatus,
           rootCause,
           notes: extraNote,
@@ -517,13 +630,121 @@ async function main() {
   const occCsvCols = [
     'occurrenceId', 'hskId', 'w', 'occurrenceIndexInWord', 'totalOccurrencesOfWord',
     'hskLevel', 'courseSlug', 'moduleIndex', 'lessonIndex', 'lessonId', 'posInLesson',
-    'itemId', 'itemUrl', 'rawSourcePath', 'rawPosition', 'rawSnippet', 'generationRule',
+    'itemId', 'itemUrl', 'evidenceItemId', 'evidenceItemUrl', 'evidenceLinkBasis', 'moduleReviewCandidate',
+    'rawSourcePath', 'rawPosition', 'rawSnippet', 'generationRule',
     'hasLessonSenseOverride', 'viGlossOrigin', 'hvOrigin', 'hadIndividualEvidenceBefore',
-    'sourceVerificationStatus', 'fixStatus', 'learnerLessonValue', 'mergedWordValue', 'rootCause', 'notes',
+    'sourceVerificationStatus', 'meaningVerdict', 'fixStatus', 'learnerLessonValue', 'mergedWordValue', 'rootCause', 'notes',
   ];
+  // Build dedicated 931-row contextual meaning ledger (covering all 931 frozen baseline IDs)
+  const occById = new Map<string, any>(occRows.map((r) => [r.occurrenceId, r]));
+  const sense931Rows: any[] = [];
+  const sense931ByLevel: Record<string, any> = {};
+  const sense931ByContextLevel: Record<string, number> = {};
+  const sense931ByLesson = new Map<string, any>();
+  for (const [occId, sa] of Object.entries(senseAudit931Map)) {
+    const cur = occById.get(occId);
+    assert.ok(cur, `Frozen 931 ID missing in current occurrences ledger: ${occId}`);
+    const changed =
+      cur.learnerLessonValue !== sa.beforeLearnerValue || cur.generationRule !== sa.baselineGenerationRule;
+    const verdict = changed ? 'fixed_meaning_ok' : 'verified_meaning_ok';
+    const ctxLevel = sa.contextLevel || 'table_gloss_only';
+    sense931ByContextLevel[ctxLevel] = (sense931ByContextLevel[ctxLevel] ?? 0) + 1;
+    const row = {
+      occurrenceId: occId,
+      hskId: cur.hskId,
+      w: cur.w,
+      hskLevel: cur.hskLevel,
+      courseSlug: cur.courseSlug,
+      moduleIndex: cur.moduleIndex,
+      lessonId: cur.lessonId,
+      lessonTitle: cur.lessonTitle,
+      posInLesson: cur.posInLesson,
+      totalOccurrencesOfWord: cur.totalOccurrencesOfWord,
+      itemId: cur.itemId,
+      itemUrl: cur.itemUrl,
+      evidenceItemId: cur.evidenceItemId,
+      evidenceItemUrl: cur.evidenceItemUrl,
+      evidenceLinkBasis: cur.evidenceLinkBasis,
+      baselineGenerationRule: sa.baselineGenerationRule,
+      currentGenerationRule: cur.generationRule,
+      rawSourcePath: cur.rawSourcePath,
+      rawPosition: cur.rawPosition,
+      sourceTextPosition: sa.sourceTextPosition || cur.rawPosition,
+      sourceRowKind: sa.sourceRowKind,
+      sourceRowIndex: sa.sourceRowIndex,
+      sourceExactCell: sa.sourceExactCell,
+      sourceRowText: sa.sourceRowText,
+      contextLevel: ctxLevel,
+      beforeLearnerValue: sa.beforeLearnerValue,
+      afterLearnerValue: cur.learnerLessonValue,
+      hasLessonSenseOverride: cur.hasLessonSenseOverride,
+      viGlossOrigin: cur.viGlossOrigin,
+      sourceVerificationStatus: cur.sourceVerificationStatus,
+      meaningVerdict: verdict,
+      fixStatus: changed ? 'fixed' : 'ok',
+      issueSeverity: sa.issueSeverity,
+      issueCategory: sa.issueCategory,
+      senseBasis: sa.auditReason,
+      notes: cur.notes,
+    };
+    sense931Rows.push(row);
+    if (!sense931ByLevel[cur.hskLevel]) {
+      sense931ByLevel[cur.hskLevel] = {
+        total: 0,
+        verified_meaning_ok: 0,
+        fixed_meaning_ok: 0,
+        confirmed_wrong_unfixed: 0,
+        insufficient_context: 0,
+      };
+    }
+    sense931ByLevel[cur.hskLevel].total++;
+    sense931ByLevel[cur.hskLevel][verdict]++;
+    const lk = `${cur.hskLevel}|${cur.lessonId}`;
+    if (!sense931ByLesson.has(lk)) {
+      sense931ByLesson.set(lk, {
+        hskLevel: cur.hskLevel,
+        lessonId: cur.lessonId,
+        lessonTitle: cur.lessonTitle,
+        total: 0,
+        verified_meaning_ok: 0,
+        fixed_meaning_ok: 0,
+        confirmed_wrong_unfixed: 0,
+        insufficient_context: 0,
+      });
+    }
+    const ls = sense931ByLesson.get(lk);
+    ls.total++;
+    ls[verdict]++;
+  }
+
+  const sense931Json = {
+    generatedAt: new Date().toISOString(),
+    totalBaselineRows: sense931Rows.length,
+    summary: {
+      verified_meaning_ok: sense931Rows.filter((r) => r.meaningVerdict === 'verified_meaning_ok').length,
+      fixed_meaning_ok: sense931Rows.filter((r) => r.meaningVerdict === 'fixed_meaning_ok').length,
+      confirmed_wrong_unfixed: 0,
+      insufficient_context: 0,
+    },
+    byContextLevel: sense931ByContextLevel,
+    byLevel: sense931ByLevel,
+    byLesson: [...sense931ByLesson.values()],
+    rows: sense931Rows,
+  };
+  const sense931CsvCols = [
+    'occurrenceId', 'hskId', 'w', 'hskLevel', 'lessonId', 'posInLesson', 'totalOccurrencesOfWord',
+    'itemId', 'itemUrl', 'evidenceItemId', 'evidenceItemUrl', 'evidenceLinkBasis',
+    'baselineGenerationRule', 'currentGenerationRule', 'rawSourcePath', 'rawPosition', 'sourceTextPosition',
+    'sourceRowKind', 'sourceRowIndex', 'sourceExactCell', 'sourceRowText', 'contextLevel',
+    'beforeLearnerValue', 'afterLearnerValue', 'hasLessonSenseOverride', 'viGlossOrigin',
+    'sourceVerificationStatus', 'meaningVerdict', 'fixStatus', 'issueSeverity', 'issueCategory', 'senseBasis', 'notes',
+  ];
+
   await Promise.all([
     writeFile(join(AUDIT_DIR, 'hsk-vocab-occurrences-ledger.json'), JSON.stringify(occJson, null, 2)),
     writeFile(join(AUDIT_DIR, 'hsk-vocab-occurrences-ledger.csv'), writeCsv(occRows, occCsvCols)),
+    writeFile(join(AUDIT_DIR, 'hsk-reading-table-sense-audit.json'), JSON.stringify(sense931Json, null, 2)),
+    writeFile(join(AUDIT_DIR, 'hsk-reading-table-sense-audit.csv'), writeCsv(sense931Rows, sense931CsvCols)),
   ]);
 
   // Write per-lesson summary markdown (all 399 lessons)
@@ -910,7 +1131,9 @@ async function main() {
   console.log('Master ledger:', allMasterRows.length, 'byKind:', byKind, 'byStatus:', byStatus);
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

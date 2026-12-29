@@ -28,6 +28,7 @@ import {
 import { LessonView } from '@/components/LessonView';
 import { LinearPathUnit } from '@/components/LinearPathUnit';
 import { PathJlptLessonView } from '@/components/PathJlptLessonView';
+import { PathN3GrammarView } from '@/components/PathN3GrammarView';
 
 export interface CurriculumViewProps {
   curriculum: CurriculumDataset;
@@ -134,6 +135,20 @@ export function CurriculumView({
       const { node, index: nodeIdx } = coreHit;
       const nextLinearNode = pathData.allCoreNodes[nodeIdx + 1] ?? null;
 
+      if (node.kind === 'jlpt_n3_grammar' && node.n3Step) {
+        return (
+          <PathN3GrammarView
+            node={node}
+            nextNode={nextLinearNode}
+            grammarMappingMap={grammarMappingMap}
+            progress={progressMap.get(node.id)}
+            onBack={() => onActiveLessonChange(null)}
+            onCompleteStep={onCompletePathStep}
+            onOpenNode={openNode}
+          />
+        );
+      }
+
       if (node.kind !== 'hsk' && node.jlptStep) {
         return (
           <PathJlptLessonView
@@ -234,7 +249,7 @@ export function CurriculumView({
   );
 
   return (
-    <div className="mx-auto max-w-4xl space-y-6">
+    <div className="space-y-6">
       {/* Distilled 1-Row Header: Title + Quiet Progress + Actions */}
       <header className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
@@ -359,7 +374,7 @@ export function CurriculumView({
                       {done ? (
                         <CheckCircle2 className="size-3.5 shrink-0 text-ok" />
                       ) : (
-                        <span className="shrink-0 text-[10px] text-muted-foreground">
+                        <span className="shrink-0 text-[11px] text-muted-foreground">
                           {lesson.vocabItems.length} từ
                         </span>
                       )}

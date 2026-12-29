@@ -7,3 +7,7 @@ export function isHanziChar(ch: string): boolean {
 export function strokeOrderUrl(char: string): string {
   return `https://www.strokeorder.com/chinese/${encodeURIComponent(char)}`;
 }
+
+export function kanjiStrokeOrderUrl(char: string): string {
+  return `https://jisho.org/search/${encodeURIComponent(char)}%20%23kanji`;
+}

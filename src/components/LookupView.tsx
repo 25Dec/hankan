@@ -37,7 +37,7 @@ import { Input } from '@/components/ui/input';
 
 type KindFilter = 'all' | MappingKind | 'unmapped_hsk' | 'unmapped_jlpt';
 
-const PAGE_SIZE = 60;
+const PAGE_SIZE = 30;
 
 export interface LookupViewProps {
   index: SearchIndex;
@@ -261,12 +261,9 @@ export function LookupView({
       {/* Mapped bilingual dictionary sheet */}
       {kindFilter !== 'unmapped_hsk' && kindFilter !== 'unmapped_jlpt' && filteredMappings.length > 0 && (
         <div className="overflow-hidden rounded-xl border border-border bg-card">
-          <div className="hidden grid-cols-[minmax(0,1fr)_minmax(0,1fr)_168px] border-b border-border bg-muted/60 text-[11px] font-semibold uppercase tracking-wide lg:grid">
+          <div className="hidden grid-cols-2 border-b border-border bg-muted/60 text-[11px] font-semibold uppercase tracking-wide md:grid">
             <div className="px-4 py-2.5 text-zh">Tiếng Trung · HSK</div>
             <div className="border-l border-border-subtle px-4 py-2.5 text-ja">Tiếng Nhật · JLPT N5–N4</div>
-            <div className="border-l border-border-subtle px-4 py-2.5 text-right text-muted-foreground">
-              Quan hệ &amp; SRS
-            </div>
           </div>
 
           <div className="divide-y divide-border-subtle">
@@ -282,7 +279,7 @@ export function LookupView({
                   key={m.id}
                   className={idx >= 12 ? 'deferred-card' : undefined}
                 >
-                  <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_168px]">
+                  <div className="grid md:grid-cols-2">
                     {/* Chinese column */}
                     <div className="flex min-w-0 flex-col gap-1 px-4 py-3.5">
                       <div className="flex items-start justify-between gap-2">
@@ -295,21 +292,46 @@ export function LookupView({
                             <span className="text-xs font-medium text-foreground/80">{h.p}</span>
                           </div>
                           <div className="mt-1 flex flex-wrap items-center gap-1.5">
-                            <Badge variant="zh" className="text-[10px]">
+                            <Badge variant="zh" className="text-[11px]">
                               {h.level}
                             </Badge>
                           </div>
                         </div>
-                        <Button
-                          type="button"
-                          size="icon"
-                          variant="ghost"
-                          onClick={() => speakText(h.w, 'zh-CN')}
-                          aria-label={`Phát âm tiếng Trung ${h.w}`}
-                          className="size-7 shrink-0 text-zh hover:bg-zh-soft"
-                        >
-                          <Volume2 className="size-3.5" />
-                        </Button>
+                        <div className="flex shrink-0 items-center gap-1">
+                          <Button
+                            type="button"
+                            size="icon"
+                            variant="ghost"
+                            onClick={() => speakText(h.w, 'zh-CN')}
+                            aria-label={`Phát âm tiếng Trung ${h.w}`}
+                            className="size-7 [@media(pointer:coarse)]:size-10 shrink-0 text-zh hover:bg-zh-soft"
+                          >
+                            <Volume2 className="size-3.5" />
+                          </Button>
+                          <Button
+                            type="button"
+                            size="sm"
+                            variant={inSrs ? 'secondary' : 'outline'}
+                            className={`h-7 [@media(pointer:coarse)]:min-h-10 px-2 text-[11px] ${
+                              inSrs
+                                ? 'border border-ok-border bg-ok-soft text-ok hover:bg-ok-soft/80'
+                                : ''
+                            }`}
+                            onClick={() => onToggleSrs(m)}
+                          >
+                            {inSrs ? (
+                              <>
+                                <Check className="size-3" />
+                                Đã SRS
+                              </>
+                            ) : (
+                              <>
+                                <Plus className="size-3" />
+                                SRS
+                              </>
+                            )}
+                          </Button>
+                        </div>
                       </div>
                       <p className="mt-0.5 text-sm leading-snug text-foreground">{h.m}</p>
                       {h.sources[0] && (
@@ -320,20 +342,26 @@ export function LookupView({
                     </div>
 
                     {/* Japanese column */}
-                    <div className="flex min-w-0 flex-col gap-1 border-t border-border-subtle px-4 py-3.5 lg:border-l lg:border-t-0">
+                    <div className="flex min-w-0 flex-col gap-1 border-t border-border-subtle px-4 py-3.5 md:border-l md:border-t-0">
                       <div className="flex items-start justify-between gap-2">
                         <div className="min-w-0">
                           <div className="flex flex-wrap items-baseline gap-2">
-                            <span className="text-[24px] font-bold leading-none tracking-tight text-ja">
-                              {j.w}
-                            </span>
+                            <HanziStrokeLink
+                              text={j.w}
+                              lang="ja"
+                              className="text-[24px] font-bold leading-none tracking-tight text-ja"
+                            />
                             <span className="truncate text-xs font-medium text-foreground/80" title={j.r}>
                               {j.r}
                             </span>
                           </div>
                           <div className="mt-1 flex flex-wrap items-center gap-1.5">
-                            <Badge variant="ja" className="text-[10px]">
+                            <Badge variant="ja" className="text-[11px]">
                               JLPT {j.level}
+                            </Badge>
+                            <Badge variant="outline" className={`text-[11px] ${meta.badgeClass}`}>
+                              {isFF && <AlertTriangle className="size-3" />}
+                              {meta.label}
                             </Badge>
                           </div>
                         </div>
@@ -343,7 +371,7 @@ export function LookupView({
                           variant="ghost"
                           onClick={() => speakText(j.w, 'ja-JP')}
                           aria-label={`Phát âm tiếng Nhật ${j.w}`}
-                          className="size-7 shrink-0 text-ja hover:bg-ja-soft"
+                          className="size-7 [@media(pointer:coarse)]:size-10 shrink-0 text-ja hover:bg-ja-soft"
                         >
                           <Volume2 className="size-3.5" />
                         </Button>
@@ -354,46 +382,12 @@ export function LookupView({
                           href={j.sources[0].videoUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex max-w-full min-w-0 items-center gap-1 text-[11px] text-ja hover:underline"
+                          className="inline-flex min-h-6 max-w-full min-w-0 items-center gap-1 py-0.5 text-[11px] text-ja hover:underline"
                         >
                           <ExternalLink className="size-3 shrink-0" />
                           <span className="min-w-0 truncate">{j.sources[0].videoTitle}</span>
                         </a>
                       )}
-                    </div>
-
-                    {/* Relation & actions */}
-                    <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border-subtle px-4 py-3 lg:flex-col lg:items-end lg:justify-between lg:border-l lg:border-t-0">
-                      <Badge variant="outline" className={meta.badgeClass}>
-                        {isFF && <AlertTriangle className="size-3" />}
-                        {meta.label}
-                      </Badge>
-
-                      <div className="flex items-center gap-1 lg:flex-col lg:items-end lg:gap-1.5">
-                        <Button
-                          type="button"
-                          size="sm"
-                          variant={inSrs ? 'secondary' : 'outline'}
-                          className={
-                            inSrs
-                              ? 'border border-ok-border bg-ok-soft text-ok hover:bg-ok-soft/80'
-                              : ''
-                          }
-                          onClick={() => onToggleSrs(m)}
-                        >
-                          {inSrs ? (
-                            <>
-                              <Check className="size-3.5" />
-                              Đã SRS
-                            </>
-                          ) : (
-                            <>
-                              <Plus className="size-3.5" />
-                              SRS
-                            </>
-                          )}
-                        </Button>
-                      </div>
                     </div>
                   </div>
 
@@ -441,10 +435,10 @@ export function LookupView({
                       <span className="text-xs text-foreground/80">{h.p}</span>
                     </div>
                     <div className="mt-1 flex flex-wrap items-center gap-1.5">
-                      <Badge variant="zh" className="text-[10px]">
+                      <Badge variant="zh" className="text-[11px]">
                         {h.level}
                       </Badge>
-                      <Badge variant="outline" className="text-[10px]">
+                      <Badge variant="outline" className="text-[11px]">
                         Chưa map JLPT
                       </Badge>
                     </div>
@@ -497,11 +491,11 @@ export function LookupView({
             >
               <div className="min-w-0">
                 <div className="flex flex-wrap items-baseline gap-2">
-                  <span className="text-[22px] font-bold leading-none text-ja">{j.w}</span>
+                  <HanziStrokeLink text={j.w} lang="ja" className="text-[22px] font-bold leading-none text-ja" />
                   <span className="text-xs text-foreground/80">{j.r}</span>
                 </div>
                 <div className="mt-1 flex flex-wrap items-center gap-1.5">
-                  <Badge variant="ja" className="text-[10px]">
+                  <Badge variant="ja" className="text-[11px]">
                     JLPT {j.level}
                   </Badge>
                 </div>

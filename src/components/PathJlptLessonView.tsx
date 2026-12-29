@@ -8,9 +8,7 @@ import {
   Check,
   CheckCircle2,
   ExternalLink,
-  Languages,
   Plus,
-  Sparkles,
   Volume2,
 } from 'lucide-react';
 import type {
@@ -25,10 +23,11 @@ import {
   loadMinnaCourse,
   type PathNode,
 } from '@/lib/linear-path';
-import { loadGrammarBundle, stripLessonPrefix, type GrammarBundle } from '@/lib/curriculum';
+import { loadGrammarBundle, splitLessonTitle, type GrammarBundle } from '@/lib/curriculum';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
+import { HanziStrokeLink } from '@/components/HanziStrokeLink';
 import { speakText } from '@/lib/text';
 
 export interface PathJlptLessonViewProps {
@@ -151,7 +150,7 @@ export function PathJlptLessonView({
 
   if (loadError) {
     return (
-      <div className="mx-auto max-w-4xl space-y-4">
+      <div className="space-y-4">
         <Button type="button" variant="outline" size="sm" onClick={onBack}>
           <ArrowLeft className="size-4" />
           Quay lại Lộ trình
@@ -175,49 +174,58 @@ export function PathJlptLessonView({
   const isCompleted = Boolean(progress);
 
   return (
-    <div className="mx-auto max-w-4xl space-y-6">
-      {/* Unified Single-Block Lesson Header */}
-      <header className="flex flex-col gap-3 border-b border-border pb-4 sm:flex-row sm:items-start sm:justify-between">
-        <div className="flex min-w-0 items-start gap-2.5">
-          <Button type="button" variant="outline" size="icon" onClick={onBack} aria-label="Quay lại Lộ trình">
+    <div className="space-y-6">
+      {/* Distilled Zero-Kicker Lesson Header */}
+      <header className="flex flex-col gap-3 border-b border-border pb-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex min-w-0 items-start gap-3">
+          <Button
+            type="button"
+            variant="outline"
+            size="icon"
+            onClick={onBack}
+            aria-label="Quay lại Lộ trình"
+            className="mt-0.5 shrink-0"
+          >
             <ArrowLeft className="size-4" />
           </Button>
           <div className="min-w-0 space-y-1">
-            <div className="flex flex-wrap items-center gap-1.5">
-              <Badge variant="ja" className="gap-1">
-                {step === 'vocab' ? <Languages className="size-3" /> : <Sparkles className="size-3" />}
-                JLPT {jlptLevel} · {step === 'vocab' ? 'Từ vựng' : 'Ngữ pháp'}
-              </Badge>
-              <span className="text-xs text-muted-foreground tabular-nums">
-                {step === 'vocab'
-                  ? `${lesson.vocab.length} từ`
-                  : `${lesson.grammar.length} ngữ pháp`}
+            <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+              <h1 className="text-xl font-extrabold tracking-tight text-foreground sm:text-2xl">
+                Minna {bookNo} · Bài {minnaLesson}
+              </h1>
+              <span className="text-sm font-semibold text-ja">
+                {step === 'vocab' ? 'Từ vựng' : 'Ngữ pháp'}
               </span>
               {isCompleted && (
-                <Badge variant="ok" className="gap-1">
+                <Badge variant="ok" className="self-center gap-1">
                   <CheckCircle2 className="size-3" />
                   Đã xong
                 </Badge>
               )}
             </div>
 
-            <h1 className="text-xl font-extrabold tracking-tight text-foreground sm:text-2xl">
-              Minna no Nihongo {bookNo} · Bài {minnaLesson}
-            </h1>
-
-            <p className="text-xs text-muted-foreground">
-              Sau{' '}
-              <span className="font-semibold text-zh">
-                {anchorHskLesson.hskLevel} · {stripLessonPrefix(anchorHskLesson.title)}
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-muted-foreground tabular-nums">
+              <span className="font-semibold text-ja">JLPT {jlptLevel}</span>
+              <span className="text-border">·</span>
+              <span>
+                {step === 'vocab'
+                  ? `${lesson.vocab.length} từ`
+                  : `${lesson.grammar.length} ngữ pháp`}
+              </span>
+              <span className="text-border">·</span>
+              <span>
+                Sau{' '}
+                <span className="font-semibold text-zh">
+                  {anchorHskLesson.hskLevel} · {splitLessonTitle(anchorHskLesson.title).main}
+                </span>
               </span>
               {(anchor.sharedVocab > 0 || anchor.sharedGrammar > 0) && (
-                <span className="ml-1.5 tabular-nums text-ja">
-                  · chung {anchor.sharedVocab} từ
-                  {anchor.sharedGrammar > 0 ? `, ${anchor.sharedGrammar} NP` : ''}
-                  {anchor.samplePairs.length > 0 ? ` (${anchor.samplePairs.join(', ')})` : ''}
+                <span className="text-ja">
+                  (chung {anchor.sharedVocab} từ
+                  {anchor.sharedGrammar > 0 ? `, ${anchor.sharedGrammar} NP` : ''})
                 </span>
               )}
-            </p>
+            </div>
           </div>
         </div>
 
@@ -225,7 +233,7 @@ export function PathJlptLessonView({
           href={videoUrl}
           target="_blank"
           rel="noreferrer"
-          className="inline-flex min-h-9 shrink-0 items-center gap-1.5 self-start rounded-md border border-ja-border bg-ja-soft px-3 text-xs font-semibold text-ja hover:bg-ja-soft/75"
+          className="inline-flex min-h-9 shrink-0 items-center gap-1.5 self-start rounded-md border border-ja-border bg-ja-soft px-3 text-xs font-semibold text-ja hover:bg-ja-soft/75 sm:self-center"
         >
           <ExternalLink className="size-3.5" />
           Mở video
@@ -242,34 +250,26 @@ export function PathJlptLessonView({
               return (
                 <div key={`${minnaLesson}-${idx}-${v.w}`} className="p-4">
                   <div className="flex flex-wrap items-start justify-between gap-3">
-                    <div className="min-w-0 flex-1">
-                      <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-                        <span className="text-xs font-semibold text-muted-foreground tabular-nums">
-                          #{v.n ?? idx + 1}
-                        </span>
-                        <span className="text-2xl font-bold leading-tight text-ja">{v.w}</span>
-                        {v.r && v.r !== v.w && (
-                          <span className="text-sm text-muted-foreground">{v.r}</span>
-                        )}
-                        <button
-                          type="button"
-                          onClick={() => speakText(v.r || v.w, 'ja-JP')}
-                          aria-label={`Phát âm ${v.w}`}
-                          className="inline-flex size-8 items-center justify-center rounded-md text-muted-foreground hover:bg-muted hover:text-ja"
-                        >
-                          <Volume2 className="size-4" />
-                        </button>
-                      </div>
-                      <p className="mt-1 text-sm font-medium text-foreground">{v.m}</p>
-                      {v.ex && (
-                        <div className="mt-2 rounded-md border border-border-subtle bg-muted/45 px-3 py-1.5 text-xs">
-                          <div className="font-medium text-foreground">{v.ex}</div>
-                          {v.exVi && <div className="mt-0.5 text-muted-foreground">{v.exVi}</div>}
-                        </div>
+                    <div className="flex min-w-0 flex-1 flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                      <span className="text-xs font-semibold text-muted-foreground tabular-nums">
+                        #{v.n ?? idx + 1}
+                      </span>
+                      <HanziStrokeLink
+                        text={v.w}
+                        lang="ja"
+                        className="text-2xl font-bold leading-tight text-ja"
+                      />
+                      {v.r && v.r !== v.w && (
+                        <span className="text-sm text-muted-foreground">{v.r}</span>
                       )}
-                      {v.note && (
-                        <p className="mt-1.5 text-xs text-muted-foreground">Ghi chú: {v.note}</p>
-                      )}
+                      <button
+                        type="button"
+                        onClick={() => speakText(v.r || v.w, 'ja-JP')}
+                        aria-label={`Phát âm ${v.w}`}
+                        className="inline-flex size-8 [@media(pointer:coarse)]:size-10 items-center justify-center rounded-md text-muted-foreground hover:bg-muted hover:text-ja"
+                      >
+                        <Volume2 className="size-4" />
+                      </button>
                     </div>
 
                     {linked.length > 0 && (
@@ -288,7 +288,7 @@ export function PathJlptLessonView({
                                   ? `Gỡ ${hsk.w} - ${v.w} khỏi SRS`
                                   : `Thêm ${hsk.w} - ${v.w} vào SRS`
                               }
-                              className={`inline-flex min-h-8 items-center gap-1.5 rounded-md border px-2.5 py-1 text-xs font-medium ${
+                              className={`inline-flex min-h-8 [@media(pointer:coarse)]:min-h-10 items-center gap-1.5 rounded-md border px-2.5 py-1 text-xs font-medium ${
                                 inSrs
                                   ? 'border-ok-border bg-ok-soft text-ok'
                                   : 'border-zh-border bg-zh-soft text-zh hover:bg-zh-soft/70'
@@ -304,6 +304,17 @@ export function PathJlptLessonView({
                       </div>
                     )}
                   </div>
+
+                  <p className="mt-1 text-sm font-medium text-foreground">{v.m}</p>
+                  {v.ex && (
+                    <div className="mt-2 rounded-md border border-border-subtle bg-muted/45 px-3 py-1.5 text-xs">
+                      <div className="font-medium text-foreground">{v.ex}</div>
+                      {v.exVi && <div className="mt-0.5 text-muted-foreground">{v.exVi}</div>}
+                    </div>
+                  )}
+                  {v.note && (
+                    <p className="mt-1.5 text-xs text-muted-foreground">Ghi chú: {v.note}</p>
+                  )}
 
                   {falseFriendPair && (
                     <div className="mt-2.5 flex items-start gap-2 rounded-md border border-warn-border bg-warn-soft px-3 py-2 text-xs text-warn">

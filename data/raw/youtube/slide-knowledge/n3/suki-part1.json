@@ -1,0 +1,2037 @@
+{
+  "channel": "Tiếng Nhật Suki",
+  "title": "TOÀN BỘ NGỮ PHÁP N3 - ĐẦY ĐỦ NHẤT 1 - Ngữ pháp N3",
+  "fileName": "TOÀN BỘ NGỮ PHÁP N3 - ĐẦY ĐỦ NHẤT 1 - Ngữ pháp N3 - Tiếng Nhật Suki.mp4",
+  "durationSec": 15551,
+  "extractionMethod": "video_frames",
+  "totalItems": 85,
+  "items": [
+    {
+      "key": "suki:1",
+      "ts": "0:04:05",
+      "slideFile": "s_002_00245.jpg",
+      "t": "～ないと、～なくちゃ",
+      "syn": "Vない → ～ないと / ～なくちゃ",
+      "meaningVi": "Phải làm gì (thể ngắn của ～ないといけない và ～なければならない)",
+      "note": "「～ないと」 là thể ngắn của 「～ないといけない」 và 「～なくちゃ」 là thể ngắn của 「～なければならない」 mà chúng ta đã học ở trình độ N5.",
+      "examples": [
+        {
+          "ja": "試験（しけん）まであと1ヵ月だ。がんばって勉強しないと。",
+          "vi": "Chỉ còn một tháng nữa là đến kỳ thì rồi. Phải cố gắng học thôi."
+        },
+        {
+          "ja": "田中さんにメールの返事をしなくちゃ。",
+          "vi": "Tôi phải trả lời mail cho anh Tanaka."
+        },
+        {
+          "ja": "明日までに先生にレポートをださなくちゃ。",
+          "vi": "Tôi phải nộp báo cáo cho thầy giáo trước ngày mai."
+        }
+      ]
+    },
+    {
+      "key": "suki:2",
+      "ts": "0:06:05",
+      "slideFile": "s_003_00365.jpg",
+      "t": "～ちゃう",
+      "syn": "～てしまいます→～ちゃいます ； ～でしまいます→～じゃいます",
+      "meaningVi": "Làm xong / lỡ làm mất rồi (thể rút gọn của ～てしまいます)",
+      "note": "「ちゃいます」 là thể rút gọn, ít trang trọng hơn của 「てしまいます」, được sử dụng trong hội thoại hàng ngày.\nたべてしまいますー>たべちゃいます\nのんでしまいますー>のんじゃいます",
+      "examples": [
+        {
+          "ja": "宿題をしてしまいました　→　宿題をしちゃいました",
+          "vi": "Đã làm xong hết bài tập rồi"
+        },
+        {
+          "ja": "ビールを飲んでしまった　→　ビールを飲んじゃった",
+          "vi": "Uống hết bia mất rồi."
+        }
+      ]
+    },
+    {
+      "key": "suki:3",
+      "ts": "0:09:05",
+      "slideFile": "s_004_00545.jpg",
+      "t": "～とく",
+      "syn": "ておきます → ときます ； でおきます → どきます",
+      "meaningVi": "Làm sẵn trước (thể rút gọn của ～ておきます)",
+      "note": "「～ときます」 là thể rút gọn của 「～ておきます」 và được dùng trong hội thoại hàng ngày.\nVD:\n書いておきますー>書いときます。\n読んでおきますー>読んどきます\nかっておきますー>かっときます。",
+      "examples": [
+        {
+          "ja": "これ洗濯（せんたく）しといて。(=洗濯しておいて)",
+          "vi": "Giặt cái này đi nhé."
+        },
+        {
+          "ja": "トイレペーパーがもうすぐなくなるから、買っとかないと。",
+          "vi": "Giấy vệ sinh sắp hết rồi nên phải mua thôi."
+        }
+      ]
+    },
+    {
+      "key": "suki:4",
+      "ts": "0:13:05",
+      "slideFile": "s_005_00785.jpg",
+      "t": "～みたい",
+      "syn": "[Mọi thứ để thể thường, nếu có だ thì bỏ đi] + みたいだ/ みたいに/ みたいな",
+      "meaningVi": "giống như, hình như là (nghĩa giống よう đã học ở N4)",
+      "note": "1. ～みたい： dùng để so sánh những thứ khác nhau hoàn toàn về bản chất.",
+      "examples": [
+        {
+          "ja": "彼みたいな強い人が好きです。",
+          "vi": "Tôi thích những người mạnh mẽ như anh ấy."
+        },
+        {
+          "ja": "あなたみたいな美（うつく）しい人に会うのは初（はじ）めてです。",
+          "vi": "Gặp một người đẹp như em là lần đầu tiên ."
+        },
+        {
+          "ja": "あなたは太陽（たいよう）みたいに明（あか）るい。",
+          "vi": "Em tỏa sáng như mặt trời vậy"
+        },
+        {
+          "ja": "このアパートはだれも住んでいないみたいだ。",
+          "vi": "Hình như không có ai sống trong căn hộ này."
+        }
+      ]
+    },
+    {
+      "key": "suki:5",
+      "ts": "0:16:35",
+      "slideFile": "s_006_00995.jpg",
+      "t": "～らしい",
+      "syn": "[Danh từ] + らしい",
+      "meaningVi": "Cảm thấy như là, giống như là (tính chất)",
+      "note": "③ Cách dùng: Ở trình độ N4, chúng ta đã học về ～らしい “nghe nói” diễn tả sự suy đoán dựa trên những gì nghe được. Ở mẫu câu này, ～らしい chỉ đứng sau danh từ, diễn tả sự sánh giữa những thứ giống nhau về bản chất, đàn ông vs đàn ông, phụ nữ vs phụ nữ....",
+      "examples": [
+        {
+          "ja": "今日は、春（はる）らしい暖（あたた）かい日ですね。",
+          "vi": "Hôm nay ấm áp như một ngày mùa xuân vậy."
+        },
+        {
+          "ja": "私は女性らしい洋服（ようふく）はあまり着（き）ない。",
+          "vi": "Tôi hầu như không mặc quần áo nữ tính."
+        },
+        {
+          "ja": "彼は男（おとこ）らしいね。",
+          "vi": "Anh ta nam tính nhỉ."
+        }
+      ]
+    },
+    {
+      "key": "suki:6",
+      "ts": "0:21:05",
+      "slideFile": "s_008_01265.jpg",
+      "t": "～っぽい (a. Danh từ chỉ màu sắc + っぽい)",
+      "syn": "Danh từ chỉ màu sắc + っぽい",
+      "meaningVi": "thiên về màu sắc đó, không phải giống hoàn toàn nhưng gần với màu đó, có cảm giác là màu đó.",
+      "note": "Tổng quan (từ s_007_01175.jpg): Cấu trúc: [Danh từ] っぽい/ [Động từ thể ます(bỏ ます)] っぽい. Ý nghĩa: “gần như, thiên về, gần giống” (vẻ ngoài/hành động/ tính chất giống với ai/cái gì đó) hoặc nếu đi vs động từ sẽ mang nghĩa “ hay...”",
+      "examples": [
+        {
+          "ja": "私は白（しろ）っぽい服（ふく）を着（き）ません。",
+          "vi": "Tôi không mặc quần áo màu hơi trắng"
+        },
+        {
+          "ja": "この靴（くつ）は黒（くろ）っぽいね。",
+          "vi": "Giày này là tông màu tối nhỉ."
+        },
+        {
+          "ja": "あの白っぽいセーターを着ている人は田中さんです。",
+          "vi": "Người đang mặc áo màu trắng trắng đó là anh Tanaka."
+        }
+      ]
+    },
+    {
+      "key": "suki:7",
+      "ts": "0:21:35",
+      "slideFile": "s_009_01295.jpg",
+      "t": "～っぽい (b. Động từ thể ます(bỏ ます) + っぽい)",
+      "syn": "Động từ thể ます(bỏ ます) + っぽい",
+      "meaningVi": "hay làm gì đó",
+      "note": "",
+      "examples": [
+        {
+          "ja": "彼は忘（わす）れっぽい人だ。",
+          "vi": "Anh ta là người hay quên."
+        },
+        {
+          "ja": "会社（かいしゃ）にすごく怒（おこ）りっぽい人がいます。",
+          "vi": "Ở công ty tôi có một người hay tức giận"
+        }
+      ]
+    },
+    {
+      "key": "suki:8",
+      "ts": "0:23:05",
+      "slideFile": "s_010_01385.jpg",
+      "t": "～っぽい (c. Danh từ + っぽい)",
+      "syn": "Danh từ + っぽい",
+      "meaningVi": "giống như là (tính chất/ vẻ ngoài giống), có cảm giác giống",
+      "note": "",
+      "examples": [
+        {
+          "ja": "あの小学生（しょうがくせい）、大人（おとな）っぽい。",
+          "vi": "Em học sinh tiểu học kia rất ra dáng người lớn."
+        },
+        {
+          "ja": "この料理は油（あぶら）っぽくていやだ。",
+          "vi": "Món ăn này nhiều dầu mỡ quá tôi không thích."
+        },
+        {
+          "ja": "これは水（みず）っぽいお茶（ちゃ）ですね。",
+          "vi": "Trà này nhạt như nước nhỉ."
+        },
+        {
+          "ja": "彼は子どもっぽいです。",
+          "vi": "Anh ta tính trẻ con."
+        }
+      ]
+    },
+    {
+      "key": "suki:9",
+      "ts": "0:27:35",
+      "slideFile": "s_013_01655.jpg",
+      "t": "まるで ～ よう/ みたい",
+      "syn": "+mọi thứ để thể thường, nếu có だ thì bỏ đi +みたい\n+mọi thứ để thể thường, nếu có だ của tính từ đuôi NA thì chuyển だ->な / nếu có だ của danh từ thì chuyển だ->の +よう",
+      "meaningVi": "“cứ như thể là”, ”giống hệt như là”",
+      "note": "Trong ngữ pháp N4, chúng ta đã học cấu trúc về よう/ みたい mang ý nghĩa là “giống như, có vẻ như, dường như” khi thêm まるで vào mẫu câu này, nó mang nghĩa là “cứ như thể là’, ”giống hệt như là”. (Phần cấu trúc lấy từ s_012_01535.jpg)",
+      "examples": [
+        {
+          "ja": "合格（ごうかく）した。まるで夢（ゆめ）のようだ。",
+          "vi": "Đỗ rồi! Cứ như là mơ vậy!"
+        },
+        {
+          "ja": "彼の日本語はまるで日本人が話しているみたいに聞こえる。",
+          "vi": "Tiếng Nhật của anh ấy nghe cứ như là người Nhật nói vậy."
+        },
+        {
+          "ja": "田中さんは歌がじょうずですね。まるで歌手のようです。",
+          "vi": "Tanaka hát hay nhỉ. Cứ như là ca sĩ ấy."
+        },
+        {
+          "ja": "鳥取（とっとり）にある砂丘（さきゅう）はまるで砂漠（さばく）みたいです。",
+          "vi": "Đồi cát ở Tottori cứ như là sa mạc vậy."
+        }
+      ]
+    },
+    {
+      "key": "suki:10",
+      "ts": "0:36:05",
+      "slideFile": "s_016_02165.jpg",
+      "t": "～よう（な） (Cấu trúc 1)",
+      "syn": "[Danh từ+ の] / [Động từ thể thường] + ように + VẾ 2",
+      "meaningVi": "Theo như/ Như ... . Dùng để bắt đầu một lời giải thích.",
+      "note": "Ở trình độ N4, chúng ta đã học mẫu câu 「ようになる」 và ように chỉ mục đích. Trong bài này chúng ta sẽ học thêm cách dùng khác của よう",
+      "examples": [
+        {
+          "ja": "皆様ご存知（ぞんじ）のように、試験の内容（ないよう）が変わります。",
+          "vi": "Như mọi người đã biết, nội dung bài kiểm tra sẽ thay đổi."
+        },
+        {
+          "ja": "ここに書いてあるように、今度の木曜日、授業（じゅぎょう）は午前中だけです。",
+          "vi": "Như đã viết ở đây, thứ năm này sẽ chỉ có lớp học vào buổi sáng."
+        },
+        {
+          "ja": "この図（ず）のように、ウェブサイトを作ってください。",
+          "vi": "Hãy tạo website theo bản vẽ này."
+        }
+      ]
+    },
+    {
+      "key": "suki:11",
+      "ts": "0:38:35",
+      "slideFile": "s_017_02315.jpg",
+      "t": "～よう（な） (Cấu trúc 2)",
+      "syn": "[Động từ thể từ điển/ thể ない] + ように（しましょう/ しなさい/してください）",
+      "meaningVi": "Hãy/ Đừng ..., thể hiện một yêu cầu, đề nghị mà người nghe có nghĩa vụ hay trách nhiệm phải thực hiện",
+      "note": "Ở trình độ N4, chúng ta đã học mẫu câu 「ようになる」 và ように chỉ mục đích. Trong bài này chúng ta sẽ học thêm cách dùng khác của よう",
+      "examples": [
+        {
+          "ja": "明日はもっと早く来るように",
+          "vi": "Ngày mai hãy đến sớm hơn."
+        },
+        {
+          "ja": "ここで、たばこを吸（す）わないように。",
+          "vi": "Xin đừng hút thuốc ở đây."
+        },
+        {
+          "ja": "健康（けんこう）のために、野菜（やさい）を食べるようにしましょう。",
+          "vi": "Để khỏe mạnh thì hãy ăn rau nào!"
+        }
+      ]
+    },
+    {
+      "key": "suki:12",
+      "ts": "0:40:35",
+      "slideFile": "s_018_02435.jpg",
+      "t": "～よう（な） (Cấu trúc 2 - trích dẫn gián tiếp)",
+      "syn": "[Động từ thể từ điển/ thể ない] + ように（しましょう/ しなさい/してください）",
+      "meaningVi": "Biểu thị lời trích dẫn gián tiếp một yêu cầu hay đề nghị.",
+      "note": "* Trong cấu trúc này, đằng sau ように có thể dùng những động từ như 「言う」（nói, bảo）「頼む」（yêu cầu, nhờ vả）, 「注意する」（nhắc nhở, lưu ý） biểu thị lời trích dẫn gián tiếp một yêu cầu hay đề nghị.",
+      "examples": [
+        {
+          "ja": "田中さんに、私の部屋に来るように言ってください。",
+          "vi": "Hãy bảo anh Tanaka đến phòng tôi."
+        },
+        {
+          "ja": "お母さんにショートパンツをはいて学校へ行かないように注意された。",
+          "vi": "Tôi bị mẹ nhắc là không được mặc quần soóc đến trường."
+        }
+      ]
+    },
+    {
+      "key": "suki:13",
+      "ts": "0:42:05",
+      "slideFile": "s_019_02525.jpg",
+      "t": "～よう（な） (Cấu trúc 3)",
+      "syn": "[Vます/ ません/ れます] + ように",
+      "meaningVi": "Diễn đạt hy vọng, điều ước, lời chúc",
+      "note": "Ở trình độ N4, chúng ta đã học mẫu câu 「ようになる」 và ように chỉ mục đích. Trong bài này chúng ta sẽ học thêm cách dùng khác của よう",
+      "examples": [
+        {
+          "ja": "合格（ごうかく）しますように。",
+          "vi": "Tôi hy vọng là sẽ đỗ (kì thi)"
+        },
+        {
+          "ja": "母の病気が治（なお）りますように。",
+          "vi": "Mong là mẹ tôi sẽ khỏi bệnh."
+        },
+        {
+          "ja": "インフルエンザにかかりませんように。",
+          "vi": "Hy vọng tôi sẽ không bị cúm."
+        }
+      ]
+    },
+    {
+      "key": "suki:14",
+      "ts": "0:45:35",
+      "slideFile": "s_020_02735.jpg",
+      "t": "～よう（な） (Cấu trúc 4)",
+      "syn": "[Danh từ+ の] / [Động từ thể thường] + よう（な）",
+      "meaningVi": "Cái gì đó giống như ... (so sánh). 「ような」 có thể thay bằng 「みたいな」",
+      "note": "Ở trình độ N4, chúng ta đã học mẫu câu 「ようになる」 và ように chỉ mục đích. Trong bài này chúng ta sẽ học thêm cách dùng khác của よう",
+      "examples": [
+        {
+          "ja": "お茶のような甘くない飲み物が飲みたい。",
+          "vi": "Tôi muốn uống đồ uống gì đó không ngọt, giống như trà ấy."
+        },
+        {
+          "ja": "それは夢（ゆめ）みたいな/ のような 話だ。",
+          "vi": "Đó là một câu chuyện giống như mơ."
+        },
+        {
+          "ja": "彼女みたいな/ のような人と結婚（けっこん）したい。",
+          "vi": "Tôi muốn lấy người như cô ấy."
+        }
+      ]
+    },
+    {
+      "key": "suki:15",
+      "ts": "0:48:35",
+      "slideFile": "s_021_02915.jpg",
+      "t": "～よう（な） (Cấu trúc 5)",
+      "syn": "Thể thường（ふつう）+ ように + 感じる/ 見える/ 思う",
+      "meaningVi": "“Cảm thấy như là/ trông có vẻ như là ... “, mẫu câu thể hiện cảm giác, tâm trạng chủ quan của người nói một cách nhẹ nhàng, gián tiếp.",
+      "note": "Ở trình độ N4, chúng ta đã học mẫu câu 「ようになる」 và ように chỉ mục đích. Trong bài này chúng ta sẽ học thêm cách dùng khác của よう",
+      "examples": [
+        {
+          "ja": "彼は大学を卒業（そつぎょう）してから、少し変わったように感（かん）じる。",
+          "vi": "Từ khi anh ấy tốt nghiệp đại học, tôi cảm thấy hình như anh ấy có chút thay đổi."
+        },
+        {
+          "ja": "この服（ふく）を着（き）ると、太（ふと）っているように見える。",
+          "vi": "Mặc bộ này vào trông tôi có vẻ béo."
+        },
+        {
+          "ja": "こちらの色のほうがいいように思いますが…。",
+          "vi": "Tôi nghĩ màu này có vẻ được hơn."
+        }
+      ]
+    },
+    {
+      "key": "suki:16",
+      "ts": "0:55:35",
+      "slideFile": "s_024_03335.jpg",
+      "t": "～ ようとする/ ようとしない (1. ようとする)",
+      "syn": "[Động từ thể ý chí] + ようとする/ようとしている/ ようとした",
+      "meaningVi": "Diễn tả cố gắng, nỗ lực làm gì đó hoặc ý định làm gì đó nhưng không phải là mục tiêu ở tương lai xa mà là hành động trong khoảnh khắc (vừa mới định bắt đầu làm gì đó).",
+      "note": "Ở trình độ N4, chúng ta đã học mẫu câu 「ようと思う」 diễn tả ý định làm việc gì đó. Trong bài này chúng ta sẽ học tiếp hai mẫu câu khác với 「ようと」 đó là 「ようとする」 và 「ようとしない」.\n(Từ s_023_03155.jpg): Khi dùng thì quá khứ（ようとした）thường diễn đạt ý định cố gắng làm gì đó nhưng kết quả không như ý muốn. Khi dùng dạng tiếp diễn（ようとしている） thì có ý nghĩa diễn đạt một điều gì đó sắp bắt đầu. Mẫu câu này ít dùng ở thì hiện tại（ようとする）",
+      "examples": [
+        {
+          "ja": "電車に乗ろうとしたときに、ドアが閉まって、乗れなかった。",
+          "vi": "Lúc tôi đang định lên tàu thì cửa đóng lại, thế là không lên được nữa."
+        },
+        {
+          "ja": "先生の質問に答えようとしたが、急に恥ずかしくなって、何も言えませんでした。",
+          "vi": "Tôi đang định trả lời câu hỏi của cô giáo thì đột nhiên cảm thấy xấu hổ nên chả nói được gì cả."
+        },
+        {
+          "ja": "あ、ポチが、あなたの靴（くつ）をかもうとしているよ。",
+          "vi": "Á, con Pochi (chó) đang định cắn giày của cậu kìa."
+        }
+      ]
+    },
+    {
+      "key": "suki:17",
+      "ts": "0:58:05",
+      "slideFile": "s_025_03485.jpg",
+      "t": "～ ようとする/ ようとしない (2. ようとしない)",
+      "syn": "[Động từ thể ý chí] + ようとしない/ようとしません",
+      "meaningVi": "Không có ý định làm gì/ Không có cố gắng hay nỗ lực muốn làm gì",
+      "note": "Ở trình độ N4, chúng ta đã học mẫu câu 「ようと思う」 diễn tả ý định làm việc gì đó. Trong bài này chúng ta sẽ học tiếp hai mẫu câu khác với 「ようと」 đó là 「ようとする」 và 「ようとしない」.",
+      "examples": [
+        {
+          "ja": "彼は自分のことは何も言おうとしない。",
+          "vi": "Anh ta không muốn nói về bản thân."
+        },
+        {
+          "ja": "ジャックはどうしても私の手紙（てがみ）に返事を書こうとしません。",
+          "vi": "Dù thế nào Jack cũng không có ý định viết thư trả lời tôi."
+        },
+        {
+          "ja": "あの子はしかられても、決（けっ）して謝（あやま）ろうとしない。",
+          "vi": "Đứa bé đó dù bị mắng nhưng nhất quyết không định xin lỗi."
+        }
+      ]
+    },
+    {
+      "key": "suki:18",
+      "ts": "1:01:35",
+      "slideFile": "s_026_03695.jpg",
+      "t": "～ ばいい/ ～ たらいい/ ～ といい",
+      "syn": "Thể điều kiện ～ば/ ～たら/ ～と + いい",
+      "meaningVi": "Đưa ra lời khuyên hoặc gợi ý, đề xuất.",
+      "note": "",
+      "examples": [
+        {
+          "ja": "勉強したくないなら、学校をやめればいい。",
+          "vi": "Nếu không thích học thì bỏ học đi cũng được."
+        },
+        {
+          "ja": "食べたくないなら、食べなければいい。",
+          "vi": "Nếu không muốn ăn thì không ăn cũng được."
+        },
+        {
+          "ja": "日本語がうまくなるには、日本人の友だちになるといいですよ。",
+          "vi": "Muốn giỏi tiếng Nhật thì kết bạn với người Nhật là tốt đấy."
+        },
+        {
+          "ja": "どこですしをたべたらいいですか？",
+          "vi": "Nên đi ăn sushi ở đâu?"
+        }
+      ]
+    },
+    {
+      "key": "suki:19",
+      "ts": "1:04:05",
+      "slideFile": "s_028_03845.jpg",
+      "t": "～ばかり (Cấu trúc 1)",
+      "syn": "Danh từ] + ばかり/ ばかりだ/ ばかりで\n[Danh từ 1] + ばかりの + [Danh từ 2]",
+      "meaningVi": "Chỉ, chỉ có, chỉ toàn là",
+      "note": "",
+      "examples": [
+        {
+          "ja": "この店のお客（きゃく）さんは、女性ばかりですね。",
+          "vi": "Khách của quán này chỉ toàn là nữ thôi nhỉ."
+        },
+        {
+          "ja": "彼とお金の話ばかりで、疲（つか）れてきました。",
+          "vi": "Nói chuyện với anh ta chỉ toàn về tiền bạc nên tôi cảm thấy mệt mỏi."
+        },
+        {
+          "ja": "あるものはこればかりだ。",
+          "vi": "Những gì tôi có chỉ thế này thôi."
+        }
+      ]
+    },
+    {
+      "key": "suki:20",
+      "ts": "1:05:05",
+      "slideFile": "s_029_03905.jpg",
+      "t": "～ばかり (Cấu trúc 2)",
+      "syn": "[Động từ thể て] + ばかり/ ばかりだ/ ばかりの\n[Động từ thể て] + ばかりいる",
+      "meaningVi": "Chỉ làm gì, chỉ toàn làm gì",
+      "note": "",
+      "examples": [
+        {
+          "ja": "弟（おとうと）は、テレビを見てばかりいる。",
+          "vi": "Em trai tôi chỉ toàn xem tivi. (lúc nào cũng thế)"
+        },
+        {
+          "ja": "息子（むすこ）は仕事もしないで、遊んでばかりいる。",
+          "vi": "Con trai tôi chẳng chịu làm việc gì suốt ngày chỉ chơi bời."
+        },
+        {
+          "ja": "彼女は寝てばかりいる。",
+          "vi": "Cô ta chỉ toàn ngủ."
+        }
+      ]
+    },
+    {
+      "key": "suki:21",
+      "ts": "1:07:05",
+      "slideFile": "s_030_04025.jpg",
+      "t": "～ばかり (Cấu trúc 3)",
+      "syn": "～ たばかりだ/ たばかりです\n[Động từ thể た] + ばかりだ/ ばかりで\n[Động từ thể た] + ばかりの + [Danh từ]",
+      "meaningVi": "Diễn tả hành động, sự việc gì vừa mới xảy ra.",
+      "note": "",
+      "examples": [
+        {
+          "ja": "日本に来たばかりです。",
+          "vi": "Tôi vừa mới đến Nhật."
+        },
+        {
+          "ja": "産まれたばかりの赤ちゃんの平均体重（へいきんたいじゅう）が3000グラムです。",
+          "vi": "Cân nặng trung bình của em bé mới sinh là 3000g."
+        },
+        {
+          "ja": "さっき起きたばかりで、まだ眠（ねむ）いです。",
+          "vi": "Vừa mới ngủ dậy nên vẫn còn buồn ngủ."
+        }
+      ]
+    },
+    {
+      "key": "suki:22",
+      "ts": "1:10:35",
+      "slideFile": "s_031_04235.jpg",
+      "t": "～ さえ",
+      "syn": "[Danh từ] + Trợ từ + さえ",
+      "meaningVi": "“Ngay cả, thậm chí”. Mẫu câu dùng để nhấn mạnh điều gì đó là dĩ nhiên.",
+      "note": "nếu trợ từ を、が、は thì bỏ đi, còn trợ từ khác giữ nguyên. Nếu さえ đi với chủ ngữ, hoặc chủ đề của câu thì sẽ thêm で vào, sẽ thành でさえ",
+      "examples": [
+        {
+          "ja": "この問題（もんだい）は小学生さえわかる。",
+          "vi": "Câu hỏi này thì thậm chí học sinh tiểu học cũng hiểu được."
+        },
+        {
+          "ja": "そんなこと、子どもでさえ知（し）っている。",
+          "vi": "Điều đó, ngay cả trẻ con cũng biết."
+        },
+        {
+          "ja": "ひらがなさえ書けないんですから、漢字（かんじ）なんて書けません。",
+          "vi": "Ngay cả hiragana tôi còn không viết được, nói gì đến kanji."
+        },
+        {
+          "ja": "転勤（てんきん）の話は、まだ家族（かぞく）にさえ話していない。",
+          "vi": "Việc chuyển công tác tôi thậm chí còn chưa nói với gia đình."
+        }
+      ]
+    },
+    {
+      "key": "suki:23",
+      "ts": "1:17:35",
+      "slideFile": "s_033_04655.jpg",
+      "t": "～ さえ ～ ば (Cấu trúc 1)",
+      "syn": "Vます（bỏ ます） + さえすれば/ さえしなければ\nVて + さえいれば\n[Aい（bỏ い） + く/ NA+ で/ Danh từ + で] + さえあれば/ さえなければ",
+      "meaningVi": "“Chỉ cần ... thì (sẽ) ...”",
+      "note": "",
+      "examples": [
+        {
+          "ja": "インスタントラーメンはお湯をいれさえすれば、食べられる便利な食品だ。",
+          "vi": "Mì ăn liền là món ăn tiện lợi chỉ cần thêm nước sôi là có thể ăn được."
+        },
+        {
+          "ja": "あなたはここで待ってさえいればいいのです。",
+          "vi": "Cậu chỉ cần đợi ở đây là được rồi."
+        },
+        {
+          "ja": "交通が便利でさえあれば、この辺（へん）も住みやすいだが。",
+          "vi": "Chỉ cần giao thông thuận lợi thì khu này cũng dễ sống đấy."
+        }
+      ]
+    },
+    {
+      "key": "suki:24",
+      "ts": "1:21:35",
+      "slideFile": "s_034_04895.jpg",
+      "t": "～ さえ ～ ば (Cấu trúc 2)",
+      "syn": "Danh từ + さえ + Vば\nDanh từ + さえ + Aい（bỏ い） → ければ\nDanh từ + さえ + NA・名 + なら、～",
+      "meaningVi": "“Chỉ cần ... thì (sẽ) ...”",
+      "note": "",
+      "examples": [
+        {
+          "ja": "住所さえ分かれば、地図（ちず）で探（さが）しています。",
+          "vi": "Chỉ cần biết địa chỉ thì tôi sẽ tìm được bằng bản đồ."
+        },
+        {
+          "ja": "あなたのご都合（つごう）さえよければ、今度の日曜日のコンサートのチケットを買っておきます。",
+          "vi": "Chỉ cần anh có thể đi được thì em sẽ mua sẵn vé cho buổi hòa nhạc vào chủ nhật lần này."
+        },
+        {
+          "ja": "体さえ丈夫なら、どんな苦労（くろう）にも耐（た）えられると思う。",
+          "vi": "Chỉ cần cơ thể khỏe mạnh thì khổ mấy cũng có thể chịu đựng được."
+        }
+      ]
+    },
+    {
+      "key": "suki:25",
+      "ts": "1:23:35",
+      "slideFile": "s_035_05015.jpg",
+      "t": "～ こそ",
+      "syn": "[Danh từ] + こそ\n[Nguyên nhân]～からこそ",
+      "meaningVi": "Mẫu câu dùng để nhấn mạnh, “chính là/ nhất định là”",
+      "note": "",
+      "examples": [
+        {
+          "ja": "あなたこそ私が探（さが）していた人だ。",
+          "vi": "Em chính là người mà anh đã tìm kiếm."
+        },
+        {
+          "ja": "明日こそ勉強するぞ！",
+          "vi": "Nhất định ngày mai tôi sẽ học!"
+        },
+        {
+          "ja": "これこそ私が読みたい本です。",
+          "vi": "Đây chính là cuốn sách tôi muốn đọc."
+        },
+        {
+          "ja": "愛情（あいじょう）があるからこそ、しかるんです。",
+          "vi": "Chính vì yêu nên tôi mới trách mắng."
+        }
+      ]
+    },
+    {
+      "key": "suki:26",
+      "ts": "1:26:35",
+      "slideFile": "s_036_05195.jpg",
+      "t": "～ べきだ/ べきではない",
+      "syn": "[Động từ thể từ điển] + べきだ/ べきではない。\n[Tính từ -na (bỏ な)] + である + べきだ/ べきではない。\n＊する → すべきだ/ すべきではない",
+      "meaningVi": "Mẫu câu diễn đạt việc nên/ không nên làm gì đó.",
+      "note": "",
+      "examples": [
+        {
+          "ja": "学生はもっと勉強すべきだ。",
+          "vi": "Học sinh nên học nhiều hơn."
+        },
+        {
+          "ja": "電車の中では、若者（わかもの）はお年寄りに席を譲（ゆず）るべきです。",
+          "vi": "Ở trên tàu thì người trẻ tuổi nên nhường chỗ cho người già."
+        },
+        {
+          "ja": "そんな大声（おおごえ）で話すべきではない。",
+          "vi": "Anh/ chị không nên nói lớn tiếng như vậy."
+        },
+        {
+          "ja": "無断（むだん）で欠席（けっせき）すべきではない。",
+          "vi": "Anh/chị không nên tự ý vắng mặt mà không thông báo."
+        }
+      ]
+    },
+    {
+      "key": "suki:27",
+      "ts": "1:28:35",
+      "slideFile": "s_037_05315.jpg",
+      "t": "～ べきだ/ べきではない (dạng べき không ở cuối câu)",
+      "syn": "[Động từ thể từ điển] + べきだ/ べきではない。\n[Tính từ -na (bỏ な)] + である + べきだ/ べきではない。\n＊する → すべきだ/ すべきではない",
+      "meaningVi": "Mẫu câu diễn đạt việc nên/ không nên làm gì đó.",
+      "note": "* Một số ví dụ với 「べき」 nhưng không phải dưới dạng 「べきだ/ べきではない」 ở cuối câu.",
+      "examples": [
+        {
+          "ja": "私は彼に言うべきことを全部言った。",
+          "vi": "Tôi đã nói hết những gì cần nói với anh ta."
+        },
+        {
+          "ja": "彼は信頼（しんらい）すべき人ではない。",
+          "vi": "Anh ta không phải là người nên tin tưởng."
+        },
+        {
+          "ja": "それは記念（きねん）すべき出来事（できごと）だ。",
+          "vi": "Đó là một sự kiện đáng nhớ."
+        }
+      ]
+    },
+    {
+      "key": "suki:28",
+      "ts": "1:30:35",
+      "slideFile": "s_038_05435.jpg",
+      "t": "～ てしょうがない",
+      "syn": "[Động từ thể て] + しょうがない/ 仕方（が）ない\n[Aい（bỏ い） + くて] + しょうがない/ 仕方（が）ない\n[NA → で] + しょうがない/ 仕方（が）ない\n[Vたい（bỏ い） + くて] + しょうがない/ 仕方（が）ない",
+      "meaningVi": "Diễn tả cảm xúc mạnh đến mức không kiềm chế được, không chịu nổi, không thể không nghĩ đến",
+      "note": "",
+      "examples": [
+        {
+          "ja": "かわいてしょうがない。",
+          "vi": "Khát chết mất/ Khát không chịu nổi."
+        },
+        {
+          "ja": "試合の結果が気になってしょうがない。",
+          "vi": "Tôi không thể không nghĩ mãi về kết quả trận đấu."
+        },
+        {
+          "ja": "さびしくてしょうがない。",
+          "vi": "Cô đơn không chịu nổi."
+        },
+        {
+          "ja": "今日は寒くてしょうがない。",
+          "vi": "Hôm nay lạnh không chịu được."
+        }
+      ]
+    },
+    {
+      "key": "suki:29",
+      "ts": "1:33:35",
+      "slideFile": "s_039_05615.jpg",
+      "t": "～ て+たまらない/ ならない",
+      "syn": "[Tính từ -i → くて] + たまらない/ ならない\n[NA/ Danh từ → で] + たまらない/ ならない\n[Động từ thể て] + たまらない/ ならない\n[Vたい→ たくて] + たまらない/ ならない",
+      "meaningVi": "Diễn tả cảm xúc mạnh đến mức không kiềm chế được, không chịu nổi, không thể không nghĩ đến (tương tự 「てしょうがない」)",
+      "note": "",
+      "examples": [
+        {
+          "ja": "遠くに住んでいる母のことが心配でならない。",
+          "vi": "Tôi lo lắng về người mẹ đang sống ở xa quá."
+        },
+        {
+          "ja": "となりの家の様子（ようす）が気になってならない。",
+          "vi": "Muốn quan tâm đến tình hình căn nhà bên cạnh quá đi mất."
+        }
+      ]
+    },
+    {
+      "key": "suki:30",
+      "ts": "1:36:05",
+      "slideFile": "s_040_05765.jpg",
+      "t": "～ つもりだったのに",
+      "syn": "[thể thường] + つもりだったのに\n[Tính từ -NA + な/ Danh từ の] + つもりだったのに",
+      "meaningVi": "Có ý định làm gì, nghĩ là đã làm gì nhưng kết quả/ sự thật lại không như thế.",
+      "note": "",
+      "examples": [
+        {
+          "ja": "小さい声のつもりだったのに、「うるさい」と言われてしまった。",
+          "vi": "Tôi nghĩ là nói nhỏ thôi nhưng lại bị nói là “ồn ào quá/ im đi”."
+        },
+        {
+          "ja": "窓（まど）を閉めたつもりだったのに、帰ったら窓が開（あ）いていた。",
+          "vi": "Tôi nghĩ là đã đóng cửa sổ rồi nhưng lúc về nhà lại thấy cửa sổ đang mở."
+        },
+        {
+          "ja": "今日中（きょうじゅう）に宿題をするつもりだったのに、できなかった。",
+          "vi": "Tôi đã định làm bài tập trong hôm nay nhưng lại không thể."
+        },
+        {
+          "ja": "彼女と一緒に出かけるつもりだったのに、忙しすぎてできなかった。",
+          "vi": "Đã định là đi chơi với cô ấy nhưng bận quá không thể đi được."
+        }
+      ]
+    },
+    {
+      "key": "suki:31",
+      "ts": "1:39:35",
+      "slideFile": "s_041_05975.jpg",
+      "t": "～ ため（に）",
+      "syn": "[thể thường] + ため（に）/ ためだ。\n[Tính từ-na な/ Danh từ の] + ため（に）/ ためだ。",
+      "meaningVi": "Bởi vì, do (nguyên nhân).",
+      "note": "Ở phần ngữ pháp N4, chúng ta đã học cấu trúc 「ために」 với ý nghĩa chỉ mục đích. Trong bài này, chúng ta sẽ học một cách dùng khác của 「ために」. Về mặt ý nghĩa thì tương tự như 「ので/ から」 nhưng về sắc thái thì trang trọng hơn, thường dùng trong văn viết, trong các thông báo. Nguyên nhân được nêu ra trong vế trước 「ため」 thường dẫn đến kết quả không tốt.\n* そのため（に）: Vì lý do/ nguyên nhân đó/ vì thế nên ....",
+      "examples": [
+        {
+          "ja": "雪が降ったため（に）、電車が遅れた。",
+          "vi": "Vì tuyết rơi nên tàu đến muộn."
+        },
+        {
+          "ja": "読み方も一つだけではないため、漢字が苦手だと言う学習者もいます。",
+          "vi": "Vì kanji không chỉ có một cách đọc nên nhiều người học nói là họ kém về khoản kanji."
+        }
+      ]
+    },
+    {
+      "key": "suki:32",
+      "ts": "1:41:05",
+      "slideFile": "s_042_06065.jpg",
+      "t": "～ ため（に） (tiếp)",
+      "syn": "[ふつう] + ため（に）/ ためだ。\n[Tính từ-na な/ Danh từ の] + ため（に）/ ためだ。",
+      "meaningVi": "Bởi vì, do (nguyên nhân).",
+      "note": "Về mặt ý nghĩa thì tương tự như 「ので/ から」 nhưng về sắc thái thì trang trọng hơn, thường dùng trong văn viết, trong các thông báo. Nguyên nhân được nêu ra trong vế trước 「ため」 thường dẫn đến kết quả không tốt.",
+      "examples": [
+        {
+          "ja": "会議が延期（えんき）されたのは、社長の体調が悪いためだ。",
+          "vi": "Cuộc họp bị hoãn là do sức khỏe của giám đốc không tốt."
+        },
+        {
+          "ja": "ただ今、品川駅で人身事故（じんしんじこ）が起こったため、電車が止まっております。",
+          "vi": "Hiện giờ, tại ga Shinagawa đã xảy ra tai nạn liên quan đến con người nên tàu đang tạm dừng lại."
+        }
+      ]
+    },
+    {
+      "key": "suki:33",
+      "ts": "1:43:35",
+      "slideFile": "s_043_06215.jpg",
+      "t": "～ がる",
+      "syn": "[Chủ ngữ] は/ が + Vたい（bỏ い） + がる/ がっている。",
+      "meaningVi": "Ai đó muốn làm gì.",
+      "note": "* Chủ ngữ ở đây phải là ngôi thứ ba (không phải “tôi” hay “bạn”)\nCách cấu tạo động từ: Vたい（bỏ い） + がる.\n食べたい → たべたがる、飲みたい → 飲みたがる、",
+      "examples": [
+        {
+          "ja": "うちの娘が 留学したがる。",
+          "vi": "Con gái tôi muốn đi du học."
+        },
+        {
+          "ja": "彼はいつも私の給料の額（がく）を知りたがっている。",
+          "vi": "Hắn ta lúc nào cũng muốn biết số tiền lương của tôi."
+        },
+        {
+          "ja": "妹は その馬（うま）に乗りたがっている。",
+          "vi": "Em gái tôi muốn cưỡi con ngựa đó."
+        }
+      ]
+    },
+    {
+      "key": "suki:34",
+      "ts": "1:46:05",
+      "slideFile": "s_044_06365.jpg",
+      "t": "～ てほしい/ もらいたい",
+      "syn": "Vて + ほしい/もらいたい\nVないで + ほしい/もらいたい",
+      "meaningVi": "Thể hiện mong muốn ai đó làm hoặc không làm điều gì đó cho mình.",
+      "note": "",
+      "examples": [
+        {
+          "ja": "父にたばこをやめてほしいです。",
+          "vi": "Tôi muốn bố bỏ thuốc lá."
+        },
+        {
+          "ja": "彼女に日本語の勉強を続けてもらいたいです。",
+          "vi": "Tôi muốn cô ấy tiếp tục học tiếng Nhật."
+        },
+        {
+          "ja": "この話は他の人に言わないでほしいです。",
+          "vi": "Chuyện này mong bạn đừng nói cho người khác biết."
+        },
+        {
+          "ja": "明日は雨が降らないでもらいたい。",
+          "vi": "Tôi mong ngày mai trời không mưa."
+        }
+      ]
+    },
+    {
+      "key": "suki:35",
+      "ts": "1:48:35",
+      "slideFile": "s_045_06515.jpg",
+      "t": "～ うちに",
+      "syn": "[Động từ（Vる/Vている/Vない）] + うちに\n[Tính từ-i/ Tính từ-na + な] + うちに\n[Danh từ] + の + うちに",
+      "meaningVi": "Trong lúc, trong khi, trước khi điều gì đó xảy ra thì ～",
+      "note": "",
+      "examples": [
+        {
+          "ja": "若いうちに勉強しておきなさい。",
+          "vi": "Trong lúc còn trẻ thì hãy học đi."
+        },
+        {
+          "ja": "雨が降らないうちに帰りましょう。",
+          "vi": "Trước khi trời mưa thì hãy về nhà thôi."
+        },
+        {
+          "ja": "日本にいるうちに富士山（ふじさん）に登（のぼ）りましょう。",
+          "vi": "Trong khi còn ở Nhật thì hãy leo núi Phú Sĩ đi."
+        },
+        {
+          "ja": "元気なうちに海外旅行しようと思っています。",
+          "vi": "Tôi dự định sẽ đi du lịch nước ngoài khi còn khỏe mạnh."
+        }
+      ]
+    },
+    {
+      "key": "suki:36",
+      "ts": "1:54:05",
+      "slideFile": "s_047_06845.jpg",
+      "t": "～ あいだ、～ あいだに",
+      "syn": "Cấu trúc 1: Vている + あいだ / Tính từ -i/ Tính từ-na な + あいだ / Danh từ + の + あいだ + VẾ 2\nCấu trúc 2: Vる/ Vている/ Vない + あいだに / Tính từ -i/ Tính từ-na な + あいだに / Danh từ + の + あいだに + VẾ 2",
+      "meaningVi": "Trong suốt (あいだ) / Trong giới hạn một khoảng thời gian (あいだに)",
+      "note": "*** Phân biệt ý nghĩa của 「あいだ」 và 「あいだに」 (từ s_046_06635.jpg)\n「あいだ」 nghĩa là trong suốt một khoảng thời gian vế 1, thì vế 2 diễn ra liên tục từ đầu đến cuối. Còn 「あいだに」 nghĩa là trong giới hạn một khoảng thời gian nào đó của vế 1 (nhưng trước khi kết thúc), có một sự việc, hay hành động vế 2 c mang tính khoảnh khắc xảy ra, không phải là hành động diễn ra liên tục.",
+      "examples": [
+        {
+          "ja": "夏休みのあいだ、弟（おとうと）は毎日プールで泳いでいた。",
+          "vi": "Trong suốt thời gian nghỉ hè, em trai tôi ngày nào cũng đi bơi ở bể bơi."
+        },
+        {
+          "ja": "雨が降っているあいだ、喫茶店（きっさてん）で雨が止（や）むのを待っていた。",
+          "vi": "Trong khi trời mưa, tôi đã ngồi suốt ở quán cà phê để chờ mưa tạnh."
+        },
+        {
+          "ja": "お風呂（おふろ）に入っているあいだに、地震（じしん）があった。",
+          "vi": "Trong khi đang tắm thì có động đất."
+        },
+        {
+          "ja": "この新聞（しんぶん）は電車を待っているあいだに、買った。",
+          "vi": "Tờ báo này là tôi đã mua trong khi đợi tàu."
+        }
+      ]
+    },
+    {
+      "key": "suki:37",
+      "ts": "1:57:35",
+      "slideFile": "s_048_07055.jpg",
+      "t": "～ 最中に",
+      "syn": "Vている/ Danh từ + の + 最中（に）（さいちゅうに）",
+      "meaningVi": "“Đúng lúc đang, ngay giữa lúc đang ...”",
+      "note": "(thường là có sự việc bất ngờ, ngoài dự đoán xảy ra)",
+      "examples": [
+        {
+          "ja": "シャワーを浴（あ）びている最中に、客（きゃく）が来た。",
+          "vi": "Đúng lúc đang tắm thì có khách đến."
+        },
+        {
+          "ja": "引っ越し（ひっこし）の最中に雨が降り出した。",
+          "vi": "Đúng lúc đang chuyển nhà thì trời đổ mưa."
+        },
+        {
+          "ja": "会議の最中に停電（ていでん）になった。",
+          "vi": "Đúng lúc đang họp thì mất điện."
+        },
+        {
+          "ja": "人が話している最中に口を挟（はさ）まないでください。",
+          "vi": "Đừng có nói xen vào lúc người khác đang nói."
+        }
+      ]
+    },
+    {
+      "key": "suki:38",
+      "ts": "1:59:05",
+      "slideFile": "s_049_07145.jpg",
+      "t": "～ から ～ にかけて",
+      "syn": "[Danh từ] + から + [Danh từ] + にかけて（Danh từ ở đây là thời gian hoặc địa điểm）",
+      "meaningVi": "Từ... đến.../ Trong suốt ..., chỉ phạm vi của thời gian hoặc không gian",
+      "note": "",
+      "examples": [
+        {
+          "ja": "このブドウは、8月から9月にかけて収穫（しゅうかく）されます。",
+          "vi": "Nho này được thu hoạch từ tháng 8 đến tháng 9."
+        },
+        {
+          "ja": "あすは、北海道から東北地方にかけて、強い風が吹くでしょう。",
+          "vi": "Dự báo ngày mai sẽ có gió mạnh trong khu vực từ Hokkaido đến vùng Tohoku."
+        }
+      ]
+    },
+    {
+      "key": "suki:39",
+      "ts": "2:02:35",
+      "slideFile": "s_050_07355.jpg",
+      "t": "～ ということ/ ～ というの",
+      "syn": "[Thể thường] + ということ/ ～ というの",
+      "meaningVi": "“Việc .../ cái gọi là ... ”",
+      "note": "Thêm 「ということ/ ～ というの」 vào sau một câu để danh từ hóa câu đó.",
+      "examples": [
+        {
+          "ja": "テストは明日だということを忘れないでください。",
+          "vi": "Đừng quên việc ngày mai có bài kiểm tra nhé."
+        },
+        {
+          "ja": "彼女が会社をやめたというのは、本当ですか。",
+          "vi": "Việc cô ấy nghỉ việc là thật à?"
+        },
+        {
+          "ja": "目的を遂（と）げるというのは難しいことです。",
+          "vi": "Đạt được mục tiêu là một việc khó."
+        },
+        {
+          "ja": "家族を大切にするということに、気づきました。",
+          "vi": "Tôi đã nhận ra việc phải coi gia đình là quan trọng."
+        }
+      ]
+    },
+    {
+      "key": "suki:40",
+      "ts": "2:05:05",
+      "slideFile": "s_051_07505.jpg",
+      "t": "〜 かな",
+      "syn": "[Thể thường / Thể ý chí (〜よう)] + かな (*) (Tính từ-na/ Danh từ) bỏ だ + かな",
+      "meaningVi": "“Liệu có phải.../ Có... không nhỉ?”",
+      "note": "Đây là hậu tố thường đặt ở cuối câu để biểu hiện sự không chắc chắn, phân vân chưa có câu trả lời về một việc gì đó. (thường là người nói tự hỏi bản thân hoặc hỏi ý kiến người đối diện khi mình không chắc). Trong hội thoại hàng ngày chữ な thường được kéo dài → かなあ",
+      "examples": [
+        {
+          "ja": "明日は晴れるかなあ。",
+          "vi": "Mai liệu có nắng không nhỉ?"
+        },
+        {
+          "ja": "行こうかな。どうしようかな。",
+          "vi": "Có nên đi không nhỉ? Tôi nên làm gì bây giờ?"
+        },
+        {
+          "ja": "私、そんなこと言ったかな…",
+          "vi": "Chẳng lẽ tôi đã nói điều đó à?"
+        },
+        {
+          "ja": "あの人は誰かな…",
+          "vi": "Người kia là ai vậy nhỉ?"
+        },
+        {
+          "ja": "誰かコンサートに一緒に行かないかなあ。",
+          "vi": "Có ai đi nghe hòa nhạc với tôi không nhỉ?"
+        }
+      ]
+    },
+    {
+      "key": "suki:41",
+      "ts": "2:11:35",
+      "slideFile": "s_053_07895.jpg",
+      "t": "〜 わけだ、〜 わけがない (1. わけだ)",
+      "syn": "Động/ tính từ thể thường (な形 + な) + わけだ。 (Kanji: 訳だ)\nVている/ ていた/ られる/ させる + わけだ。",
+      "meaningVi": "“thảo nào, thì ra là thế, thì ra đó là lý do ...“.",
+      "note": "Mẫu câu diễn tả nguyên nhân, hay lý do của việc gì/ sự kiện gì đó đã được sáng tỏ (đã hiểu ra vấn đề). Tương đương với 「なるほど、それで…」 / 「〜のは当然（とうぜん）だ」",
+      "examples": [
+        {
+          "ja": "このエアコン、20年前のだ。こわれるわけだ。",
+          "vi": "Cái điều hòa này, của 20 năm trước rồi. Thảo nào mà bị hỏng."
+        },
+        {
+          "ja": "「山田さん、大学に落ちたらしいよ」 / 「そうか。それで元気がないわけだ」",
+          "vi": "”Nghe nói Yamada trượt đại học rồi đấy.”/ “Thảo nào, thì ra là thế nên cậu ấy trông không được khỏe.”"
+        },
+        {
+          "ja": "暑いわけだ。気温（きおん）が36度もある。",
+          "vi": "Thảo nào mà nóng thế. Nhiệt độ lên đến 36 độ."
+        },
+        {
+          "ja": "あんなに食べたら太るわけだ。",
+          "vi": "Ăn nhiều như thế thảo nào chả béo."
+        }
+      ]
+    },
+    {
+      "key": "suki:42",
+      "ts": "2:14:35",
+      "slideFile": "s_054_08075.jpg",
+      "t": "〜 わけだ、〜 わけがない (2. わけ（が）ない/ わけはない)",
+      "syn": "Động/ tính từ thể thường (な形 + な) + わけ（が）ない。\nVている/ ていた/ られる/ させる + わけ（が）ない。",
+      "meaningVi": "“chả có lý do gì/ không thể nào, sao có thể“.",
+      "note": "* Có thể dùng 「わけは ない」, ý nghĩa và cách dùng vẫn tương tự như vậy, nhưng 「わけ（が）ない」 phổ biến hơn.\n* Dạng lịch sự hơn của 「わけが ない」 là 「わけが ないです/ わけがありません」\nTrong hội thoại thân mật thường chỉ dùng 「わけない」\nMẫu câu diễn đạt sự phủ nhận lý do/ khả năng xảy ra của việc gì đó. Ý nghĩa tương tự như 「はずがない」",
+      "examples": [
+        {
+          "ja": "お金がないのだから、家を買えるわけがない。",
+          "vi": "Không có tiền nên không thể nào mua được nhà."
+        },
+        {
+          "ja": "「今日、ひま？」 / 「ひまなわけないよ。明日、引っ越しなんだから」",
+          "vi": "”Hôm nay rảnh không?” / “Rảnh thế nào được? Mai là phải chuyển nhà rồi.”"
+        },
+        {
+          "ja": "あの強い相手（あいて）に勝てるわけがない。",
+          "vi": "Không có lý do gì khiến tôi có thể thắng được đối thủ mạnh đó."
+        }
+      ]
+    },
+    {
+      "key": "suki:43",
+      "ts": "2:20:35",
+      "slideFile": "s_055_08435.jpg",
+      "t": "〜 わけじゃない/ わけではない",
+      "syn": "[Thể thường + わけじゃない/ わけではない (Kanji: 訳じゃない)\nnếu có だー＞な + わけじゃない/ わけではない",
+      "meaningVi": "“Không có nghĩa là.../ không hẳn (không phải) là .../ không nhất thiết là...”",
+      "note": "*** Thể lịch sự hơn của 「わけじゃない/ わけではない」 là 「わけではないです/ わけではありません」\nMẫu câu này dùng để phủ nhận một phần điều gì đó hoặc điều được ai đó nói trước đó.",
+      "examples": [
+        {
+          "ja": "高い料理がすべて美味しいわけではない。",
+          "vi": "Không phải tất cả món ăn đắt đều ngon."
+        },
+        {
+          "ja": "えっ！日本人なのに、さしみが嫌いなの？ ー日本人が皆好きなわけじゃないよ。",
+          "vi": "Ế, là người Nhật mà lại không thích sashimi à? Người Nhật không phải ai cũng thích đâu."
+        },
+        {
+          "ja": "料理が作れないわけではないが、忙しいからあまり作らない。",
+          "vi": "Không phải là tôi không biết nấu ăn, nhưng vì bận quá nên hầu như tôi không nấu."
+        },
+        {
+          "ja": "彼があの人と別（わか）れてしまったのはあなたが悪いわけではないから、心配しないで。",
+          "vi": "Anh ấy chia tay với người đó không phải là lỗi của cậu nên đừng có lo lắng."
+        }
+      ]
+    },
+    {
+      "key": "suki:44",
+      "ts": "2:24:05",
+      "slideFile": "s_057_08645.jpg",
+      "t": "〜 わけにはいかない (Cấu trúc 1)",
+      "syn": "Cấu trúc 1: Động từ thể từ điển + わけにはいかない",
+      "meaningVi": "“không thể (vì lý do nào đó)“.",
+      "note": "Mẫu câu diễn tả cảm giác không thể làm gì vì điều đó là sai, là không hợp lí, là vô trách nhiệm, là không đúng bổn phận v.v",
+      "examples": [
+        {
+          "ja": "大事な会議があるから、休むわけにはいかない。",
+          "vi": "Vì có cuộc họp quan trọng nên tôi không thể nghỉ được."
+        },
+        {
+          "ja": "明日は試験だから、寝坊（ねぼう）するわけにはいかない。",
+          "vi": "Mai là kì thi nên không thể ngủ quên được."
+        },
+        {
+          "ja": "仕事が終わっていないから、帰るわけにはいかない。",
+          "vi": "Vì công việc còn chưa xong nên không thể về được."
+        },
+        {
+          "ja": "車で来たから、お酒を飲むわけにはいかない。",
+          "vi": "Vì tôi lái xe ô tô đến đây nên tôi không thể uống rượu được."
+        }
+      ]
+    },
+    {
+      "key": "suki:45",
+      "ts": "2:26:35",
+      "slideFile": "s_058_08795.jpg",
+      "t": "〜 わけにはいかない (Cấu trúc 2)",
+      "syn": "Cấu trúc 2: Động từ thể ない + わけにはいかない",
+      "meaningVi": "“Đành phải, buộc phải, không thể không“.",
+      "note": "Mẫu câu diễn tả cảm giác không thể không làm gì vì đó là trách nhiệm, là bổn phận, là không có sự lựa chọn nào khác, không có lý do gì để từ chối.",
+      "examples": [
+        {
+          "ja": "怖（こわ）い先輩（せんぱい）に頼（たの）まれたら、やらないわけにはいかない。",
+          "vi": "Vì được nhờ vả bởi 1 tiền bối đáng sợ nên tôi không thể không làm."
+        },
+        {
+          "ja": "社長の命令（めいれい）だから、従（したが）わないわけにはいかない。",
+          "vi": "Vì là mệnh lệnh của giám đốc nên tôi buộc phải làm theo."
+        },
+        {
+          "ja": "仕事が終わっていないから、残業（ざんぎょう）しないわけにはいかない。",
+          "vi": "Vì công việc vẫn chưa xong nên tôi không thể không làm thêm."
+        },
+        {
+          "ja": "家族がいるから、働かないわけにはいかない。",
+          "vi": "Vì đã có gia đình nên tôi không thể không làm việc."
+        }
+      ]
+    },
+    {
+      "key": "suki:46",
+      "ts": "2:29:35",
+      "slideFile": "s_059_08975.jpg",
+      "t": "〜 おかげで",
+      "syn": "[Thể thường] + おかげで/ おかげだ\n(*) có だ của tính từ NA, thì だ=＞ な/ có だ của danh từ だ=＞の",
+      "meaningVi": "Nhờ vào, nhờ có ... nên có kết quả tốt.",
+      "note": "Mẫu câu diễn tả sự biết ơn vì nhờ có người/ việc được nói đến mà đã thành công/ đạt kết quả mong muốn.",
+      "examples": [
+        {
+          "ja": "奨学金（しょうがくきん）をもらったおかげで、留学できた。",
+          "vi": "Nhờ nhận được học bổng mà tôi đã có thể đi du học."
+        },
+        {
+          "ja": "病気が治（なお）ったのは、この薬のおかげだ。",
+          "vi": "Bệnh khỏi được là nhờ vào thuốc này."
+        },
+        {
+          "ja": "先生のおかげで、僕（ぼく）の英語はすこしずつ上手になった。",
+          "vi": "Nhờ có cô giáo mà tiếng Anh của tôi đã dần dần giỏi lên."
+        },
+        {
+          "ja": "日本に来たおかげで、日本語が上手になりました。",
+          "vi": "Nhờ sang Nhật mà tôi đã giỏi tiếng Nhật."
+        }
+      ]
+    },
+    {
+      "key": "suki:47",
+      "ts": "2:31:35",
+      "slideFile": "s_060_09095.jpg",
+      "t": "〜 に違いない",
+      "syn": "[Thể thường] + に違いない（にちがいない）\n(*) nếu có だ thì bỏ đi.",
+      "meaningVi": "Chắc chắn, nhất định là...",
+      "note": "(*) Thể lịch sự hơn của 「に違いない」 là 「に違いありません」\nBiểu hiện sự khẳng định của người nói về việc gì đó.",
+      "examples": [
+        {
+          "ja": "私の傘（かさ）がない。誰かが持っていったに違いない。",
+          "vi": "Không thấy ô của tôi đâu. Chắc chắn là ai đó đã cầm đi rồi."
+        },
+        {
+          "ja": "あの店はいつも込んでいるから、安いに違いない。",
+          "vi": "Quán kia lúc nào cũng đông nên nhất định là rẻ rồi."
+        },
+        {
+          "ja": "今ごろ、山田さんはひまにちがいありません。",
+          "vi": "Bây giờ chắc chắn là Yamada đang rảnh."
+        },
+        {
+          "ja": "あれは、田村さんに違いない。",
+          "vi": "Kia chắc chắn là anh Tamura."
+        }
+      ]
+    },
+    {
+      "key": "suki:48",
+      "ts": "2:38:05",
+      "slideFile": "s_062_09485.jpg",
+      "t": "Các cách dùng của って (Mẫu 1)",
+      "syn": "[Động từ thể た] + って / [Tính từ -i: い → く] + たって / [Tính từ-na/ Danh từ] + だって",
+      "meaningVi": "“Mặc dù/ Thậm chí/ Ngay cả”",
+      "note": "Sử dụng như từ nối ở giữa câu, mang nghĩa là “Mặc dù/ Thậm chí/ Ngay cả” (giống với ても nhưng ít trang trọng hơn, dùng trong hội thoại hàng ngày)",
+      "examples": [
+        {
+          "ja": "今から走ったって、間に合わない。",
+          "vi": "Dù bây giờ có chạy đi nữa thì cũng không kịp."
+        },
+        {
+          "ja": "いくら広くたって、駅から遠い部屋には住みたくない。",
+          "vi": "Dù rộng thế nào đi nữa tôi cũng không muốn ở một căn phòng cách xa ga."
+        },
+        {
+          "ja": "この料理は簡単だから、子供だって作れる。",
+          "vi": "Món này dễ nên ngay cả trẻ con cũng có thể làm được."
+        }
+      ]
+    },
+    {
+      "key": "suki:49",
+      "ts": "2:39:05",
+      "slideFile": "s_063_09545.jpg",
+      "t": "Các cách dùng của って (Mẫu 2)",
+      "syn": "[Thể thường] + って / [Thể thường] + って + Danh từ",
+      "meaningVi": "Dùng để nhắc lại (nhấn mạnh) cái được nói đến trước đó (cái gọi là).",
+      "note": "Đây là cách nói ít trang trọng hơn của 「という／というのは／ と」 (cái gọi là)",
+      "examples": [
+        {
+          "ja": "木村先生ってどんな人ですか。（＝木村先生という人はどんな人ですか）",
+          "vi": "Thầy Kimura là người thế nào?"
+        },
+        {
+          "ja": "「ちょっと手伝ってよ」－「手伝うって、何を？」（＝手伝うというのは、何を）",
+          "vi": "Này, giúp tớ một chút./ Cậu bảo giúp là giúp cái gì?"
+        }
+      ]
+    },
+    {
+      "key": "suki:50",
+      "ts": "2:42:05",
+      "slideFile": "s_064_09725.jpg",
+      "t": "Các cách dùng của って (Mẫu 3)",
+      "syn": "[Thể thường] + って",
+      "meaningVi": "(Ai đó đã nói là.../ Tôi nghe nói là ...)",
+      "note": "Dùng để trích dẫn lại lời người khác nói. Đây là cách dùng ít trang trọng hơn của 「と言いました／と聞きました／そうです」 (Ai đó đã nói là.../ Tôi nghe nói là ...) và hay dùng trong hội thoại hàng ngày.\n「んだって／んですって」 hay được dùng trong hội thoại hàng ngày. 「んですって」 lịch sự hơn một chút, hay được phụ nữ sử dụng.\n*** Bạn cũng có thể nghe người Nhật thêm 「さ」 ở sau って. Đây cũng là một cách nói thân mật trong hội thoại.",
+      "examples": [
+        {
+          "ja": "彼はしらないって。（＝ 彼はしらないと言いました）",
+          "vi": "Anh ấy nói là không biết."
+        },
+        {
+          "ja": "彼はしらないんだって",
+          "vi": "Anh ấy nói là không biết"
+        },
+        {
+          "ja": "明日は雪だって。（＝明日は雪だそうです）",
+          "vi": "Nghe nói mai sẽ có tuyết rơi."
+        },
+        {
+          "ja": "明日は雪だってさ。",
+          "vi": "Nghe nói mai sẽ có tuyết rơi"
+        }
+      ]
+    },
+    {
+      "key": "suki:51",
+      "ts": "2:48:35",
+      "slideFile": "s_066_10115.jpg",
+      "t": "〜 なんか、なんて (1. なんか)",
+      "syn": "[Danh từ] + なんか",
+      "meaningVi": "“Ví dụ như/ chẳng hạn như ... / Cái gọi là/ Những thứ như...”",
+      "note": "+ Đưa ra một số ví dụ (đây là cách nói trong hội thoại hàng ngày thay cho など)\n+ Nhấn mạnh cái được nói đến, thể hiện sự hứng thú hoặc không hứng thú.\n+ Dùng như một từ nối trong khi nói, thường là để nhấn nhá trước khi nói ra tiếp ý còn lại, có thể dịch theo nghĩa “Kiểu như là“. Trong các cuộc nói chuyện thân mật, なんかね／ なんかさ cũng thường được dùng.",
+      "examples": [
+        {
+          "ja": "休みの日は渋谷や原宿なんかよく行きます。",
+          "vi": "Ngày nghỉ tôi thường đi những chỗ như Shibuya hay Harajuku."
+        },
+        {
+          "ja": "「どれにしようかなあ」－「これなんか（は）、どう」",
+          "vi": "”Lấy cái nào bây giờ?” / Cái này chẳng hạn, thế nào?"
+        },
+        {
+          "ja": "ゲームなんか興味（きょうみ）ないよ。",
+          "vi": "Mấy thứ game gủng tôi không có hứng thú."
+        },
+        {
+          "ja": "お金なんかはちょっとでいいのだ。",
+          "vi": "Tiền thì có chút cũng tốt."
+        },
+        {
+          "ja": "最近、いくら寝ても眠い。なんか、変な病気にでもかかったのかな。",
+          "vi": "Gần đây, tớ ngủ bao nhiêu cũng vẫn thấy buồn ngủ. Kiểu như là mắc phải bệnh gì lạ rồi ấy."
+        }
+      ]
+    },
+    {
+      "key": "suki:52",
+      "ts": "2:51:05",
+      "slideFile": "s_067_10265.jpg",
+      "t": "〜 なんか、なんて (2. なんて)",
+      "syn": "[Động từ thể thường (ふつう)/ Danh từ] + なんて",
+      "meaningVi": "“Cái thứ như/ Cái gọi là ...”",
+      "note": "+ Nhấn mạnh điều được nói đến, thể hiện cảm xúc ngạc nhiên, hoặc chán nản, không hứng thú\n(*) Cách dùng này giống với 「なんか」 nhưng 「なんか」 chỉ dùng được sau danh từ còn 「なんて」 dùng được sau cả động từ.\n+ Nhấn mạnh việc gì đó là dễ dàng (có chút khinh thường) *** Đôi khi, người nói dừng câu ở なんて, không thêm gì phía sau nhưng người nghe vẫn hiểu được ý nghĩa đằng sau đó.",
+      "examples": [
+        {
+          "ja": "試験なんて嫌（きら）いだ。",
+          "vi": "Tôi ghét (những thứ như) thi cử. → chán nản/ bất mãn."
+        },
+        {
+          "ja": "日本に一人で行くなんてすごいね。",
+          "vi": "Một mình đi sang Nhật thật là ngưỡng mộ ghê. → ngạc nhiên, hứng thú"
+        },
+        {
+          "ja": "ケーキを作るなんて、簡単だよ。",
+          "vi": "Làm bánh ư, quá là dễ dàng."
+        },
+        {
+          "ja": "HKTの曲なんて歌わない。",
+          "vi": "Tôi không hát thứ nhạc như của HKT."
+        },
+        {
+          "ja": "そんなことを言うなんて…",
+          "vi": "Điều như vậy mà cũng nói ra được, thật là ...→ kinh ngạc, bức xúc"
+        }
+      ]
+    },
+    {
+      "key": "suki:53",
+      "ts": "2:55:35",
+      "slideFile": "s_069_10535.jpg",
+      "t": "〜 かわりに",
+      "syn": "[động từ thể từ điển / Danh từ + の] + かわりに/ かわりの + Danh từ\nĐộng từ thể từ điển + かわりに/ かわりの + Danh từ",
+      "meaningVi": "Thay vì, thay cho, để đổi lấy.",
+      "note": "(*) Có thể dùng dạng kanji của 「かわりに」 là 「代わりに」",
+      "examples": [
+        {
+          "ja": "最近、時計のかわりに携帯電話（けいたいでんわ）を使う人が増（ふ）えた。",
+          "vi": "Gần đây số người sử dụng điện thoại di động thay cho đồng hồ đã tăng lên."
+        },
+        {
+          "ja": "山下さんのかわりに、山田さんがA社の会議に出ます。",
+          "vi": "Anh Yamada sẽ đi họp ở công ty A thay cho anh Yamashita."
+        },
+        {
+          "ja": "山下さんのかわりの人は、決まりましたか。",
+          "vi": "Đã quyết định được người sẽ thay thế anh Yamashita chưa?"
+        },
+        {
+          "ja": "引っ越しを手伝うかわりに、宿題を手伝ってよ。",
+          "vi": "Đổi lại việc tớ giúp cậu chuyển nhà, hãy giúp tớ làm bài tập đi.."
+        }
+      ]
+    },
+    {
+      "key": "suki:54",
+      "ts": "3:00:05",
+      "slideFile": "s_070_10805.jpg",
+      "t": "〜 うえに",
+      "syn": "Thể thường (ふつう) + うえ（に） （Kanji: 上に）\nTính từ -na + な/ である + うえ（に）\nDanh từ + の/ である + うえ（に）",
+      "meaningVi": "“Hơn nữa, bên cạnh đó, thêm vào đó.”",
+      "note": "",
+      "examples": [
+        {
+          "ja": "この町は、地下鉄が通（とお）ったうえに、デパートもできて、便利になった。",
+          "vi": "Thị trấn này có tàu điện ngầm chạy qua, hơn nữa các trung tâm thương mại cũng được xây dựng nên đã tiện lợi hơn nhiều."
+        },
+        {
+          "ja": "彼女は誰にでも親切なうえ、頭もいい。",
+          "vi": "Cô ấy không chỉ tốt với tất cả mọi người mà còn thông minh nữa."
+        },
+        {
+          "ja": "今庭に咲いている花は、きれいなうえに香りもすごくいい。",
+          "vi": "Hoa anh đào đang nở trong vườn vừa đẹp mà hương thơm cũng rất tuyệt."
+        },
+        {
+          "ja": "最近のケータイは小型である上に多機能だ。",
+          "vi": "Gần đây điện thoại di động không chỉ nhỏ gọn mà còn nhiều chức năng nữa."
+        }
+      ]
+    },
+    {
+      "key": "suki:55",
+      "ts": "3:03:05",
+      "slideFile": "s_071_10985.jpg",
+      "t": "〜 に加えて",
+      "syn": "Danh từ + に加え（て） （にくわえて）",
+      "meaningVi": "Không chỉ ... mà còn, thêm vào đó, hơn nữa.",
+      "note": "",
+      "examples": [
+        {
+          "ja": "土曜日は、アルバイトに加えて、ボランティア活動もしている。",
+          "vi": "Vào thứ 7 tôi không chỉ làm thêm mà còn tham gia các hoạt động tình nguyện."
+        },
+        {
+          "ja": "彼女は看護師（かんごし）の資格に加え、保育士（ほいくし）の資格も持っている。",
+          "vi": "Cô ấy không chỉ có chứng chỉ y tá mà còn có cả chứng chỉ trông trẻ."
+        },
+        {
+          "ja": "大雨に加えて、風も激（はげ）しくなりました。",
+          "vi": "Trời không chỉ mưa to mà gió cũng dữ dội hơn."
+        },
+        {
+          "ja": "英語に加えて、フランス語も勉強しています。",
+          "vi": "Tôi không chỉ học tiếng Anh và cả tiếng Pháp nữa."
+        }
+      ]
+    },
+    {
+      "key": "suki:56",
+      "ts": "3:05:35",
+      "slideFile": "s_072_11135.jpg",
+      "t": "〜 ことがある/ こともある",
+      "syn": "Thể thường (ふつう) + ことがある/ こともある\nTính từ -na + な + ことがある/ こともある\nDanh từ + の + ことがある/ こともある",
+      "meaningVi": "Có lúc, thỉnh thoảng, cũng có lúc",
+      "note": "",
+      "examples": [
+        {
+          "ja": "電車は予定の時間に遅れることがある。",
+          "vi": "Thỉnh thoảng cũng có lúc tàu đến muộn so với lịch trình."
+        },
+        {
+          "ja": "時間がなくて、朝ごはんを食べないこともある。",
+          "vi": "Thỉnh thoảng vì không có thời gian nên tôi cũng không ăn sáng."
+        },
+        {
+          "ja": "たまにタクシーで通勤（つうきん）することがある。",
+          "vi": "Thỉnh thoảng tôi đi làm bằng taxi."
+        },
+        {
+          "ja": "たまに人の名前を忘れることがある。",
+          "vi": "Thỉnh thoảng tôi cũng bị quên tên người khác."
+        }
+      ]
+    },
+    {
+      "key": "suki:57",
+      "ts": "3:09:05",
+      "slideFile": "s_073_11345.jpg",
+      "t": "〜 おそれがある",
+      "syn": "[Động từ thể từ điển/ Danh từ + の] + おそれがある (*)Kanji: 恐れがある",
+      "meaningVi": "E là, e rằng, sợ rằng, có khả năng là (điều gì đó không tốt sẽ xảy ra)",
+      "note": "Kanji: 恐れがある",
+      "examples": [
+        {
+          "ja": "大きい地震が来たら、この建物は倒（たお）れるおそれがある。",
+          "vi": "Nếu mà có động đất lớn thì sợ rằng tòa nhà này sẽ đổ mất."
+        },
+        {
+          "ja": "明日は台風のおそれがあるので、注意してください。",
+          "vi": "Ngày mai có khả năng sẽ có bão nên xin (mọi người) hãy chú ý."
+        },
+        {
+          "ja": "こんな赤字（あかじ）が続くと、この会社は倒産（とうさん）のおそれがある。",
+          "vi": "Nếu cứ tiếp tục thâm hụt như thế này thì e rằng công ty này sẽ phá sản."
+        },
+        {
+          "ja": "このテレビドラマは子供に悪い影響（えいきょう）を与（あた）えるおそれがある。",
+          "vi": "Sợ rằng bộ phim truyền hình này sẽ có ảnh hưởng xấu đến trẻ em."
+        }
+      ]
+    },
+    {
+      "key": "suki:58",
+      "ts": "3:12:05",
+      "slideFile": "s_074_11525.jpg",
+      "t": "〜 に決まっている",
+      "syn": "Thể thường (***nếu có だ thì bỏ đi) + に決まっている",
+      "meaningVi": "chắc chắn, nhất định.",
+      "note": "Mẫu câu thể hiện sự khẳng định của người nói về việc gì đó, có thể có hoặc không có căn cứ. (= 絶対（ぜったい〜だ）",
+      "examples": [
+        {
+          "ja": "紙に書いても、忘れるに決まっている。",
+          "vi": "Dù có viết vào giấy nhưng chắc chắn vẫn quên."
+        },
+        {
+          "ja": "医者になりたいけど、無理に決まっている。",
+          "vi": "Tôi muốn trở thành bác sĩ nhưng nhất định là không thể rồi."
+        },
+        {
+          "ja": "「田中さん今日のパーティに来てくれるかな」－「来ないにきまっているでしょう。パーティ嫌いなんだから」",
+          "vi": "Không biết Tanaka có đến buổi tiệc hôm nay không nhỉ?/ Chắc chắn là không rồi còn gì. Cậu ấy ghét tiệc tùng mà."
+        },
+        {
+          "ja": "一人で外国へ旅行するなんて、親に反対（はんたい）されるに決まっている。",
+          "vi": "Tớ chắc chắn bố mẹ cậu sẽ phản đối việc cậu đi du lịch nước ngoài một mình."
+        }
+      ]
+    },
+    {
+      "key": "suki:59",
+      "ts": "3:15:05",
+      "slideFile": "s_075_11705.jpg",
+      "t": "〜 によって (1. Chỉ phương tiện, cách thức)",
+      "syn": "Danh từ + によって・により / Danh từ 1 + による + Danh từ 2",
+      "meaningVi": "“bằng, qua, thông qua”",
+      "note": "1. Chỉ phương tiện, cách thức",
+      "examples": [
+        {
+          "ja": "アンケート調査（ちょうさ）によって/により、消費者の考えがよく分かりました。",
+          "vi": "Thông qua khảo sát chúng tôi đã hiểu rõ suy nghĩ của người tiêu dùng."
+        },
+        {
+          "ja": "習った言葉をすぐ使ってみることによって、その言葉が覚えられます。",
+          "vi": "Bằng việc thử sử dụng ngay những từ vừa học, tôi có thể nhớ được những từ đó."
+        }
+      ]
+    },
+    {
+      "key": "suki:60",
+      "ts": "3:15:05",
+      "slideFile": "s_075_11705.jpg",
+      "t": "〜 によって (2. Chỉ nguyên nhân)",
+      "syn": "Danh từ + によって/により / Danh từ 1 + による + Danh từ 2",
+      "meaningVi": "“vì, do”",
+      "note": "2. Chỉ nguyên nhân",
+      "examples": [
+        {
+          "ja": "地震によって、ビルが壊（こわ）れました。",
+          "vi": "Tòa nhà bị hỏng vì động đất."
+        },
+        {
+          "ja": "台風によって、橋（はし）が壊れました。",
+          "vi": "Cây cầu bị hỏng do bão."
+        }
+      ]
+    },
+    {
+      "key": "suki:61",
+      "ts": "3:18:05",
+      "slideFile": "s_076_11885.jpg",
+      "t": "〜 によって (3. Chỉ sự thay đổi/ khác biệt)",
+      "syn": "Danh từ + によって/により / Danh từ 1 + による + Danh từ 2",
+      "meaningVi": "“Phụ thuộc vào/ thay đổi theo”",
+      "note": "3. Chỉ sự thay đổi/ khác biệt khi đối tượng nói đến khác nhau",
+      "examples": [
+        {
+          "ja": "人によって、考え方が違（ちが）います。",
+          "vi": "Tùy theo mỗi người có một cách suy nghĩ khác nhau."
+        },
+        {
+          "ja": "曜日によって、ランチのメニューが変わります。",
+          "vi": "Thực đơn bữa trưa thay đổi theo từng ngày trong tuần."
+        }
+      ]
+    },
+    {
+      "key": "suki:62",
+      "ts": "3:18:05",
+      "slideFile": "s_076_11885.jpg",
+      "t": "〜 によって (4. Dùng trong câu bị động)",
+      "syn": "Danh từ + によって",
+      "meaningVi": "“bởi/ do”",
+      "note": "4. Dùng trong câu bị động",
+      "examples": [
+        {
+          "ja": "川に落ちた子どもは若い男性によって、助（たす）けられました。",
+          "vi": "Đứa trẻ bị rơi xuống sông đã được cứu bởi một chàng trai trẻ."
+        },
+        {
+          "ja": "モナリザはレオナルド・ダビンチによって、描（か）かれました。",
+          "vi": "Bức tranh nàng Monalisa do Leonardo Davinci vẽ."
+        }
+      ]
+    },
+    {
+      "key": "suki:63",
+      "ts": "3:27:35",
+      "slideFile": "s_080_12455.jpg",
+      "t": "Các mẫu câu với 〜 という (1. Danh từ 1 + という + danh từ 2)",
+      "syn": "Danh từ 1 + という + danh từ 2",
+      "meaningVi": "“Cái gọi là...”",
+      "note": "* Cách nói thân mật: っていう\nDùng để gọi tên. Danh từ 1 là chỉ cái/ người cụ thể còn danh từ 2 chỉ đối tượng, hay một nhóm nói chung.",
+      "examples": [
+        {
+          "ja": "一橋（ひとつばし）という大学に通っている。",
+          "vi": "Tôi đang học ở trường đại học có tên là Hitotsubashi"
+        },
+        {
+          "ja": "これは何という犬ですか。",
+          "vi": "Đây là loại chó gì thế?/ Con chó này tên gì thế?"
+        }
+      ]
+    },
+    {
+      "key": "suki:64",
+      "ts": "3:27:35",
+      "slideFile": "s_080_12455.jpg",
+      "t": "Các mẫu câu với 〜 という (2. Danh từ + というのは 〜)",
+      "syn": "Danh từ + というのは 〜（ことだ/ものだ/意味だ。）",
+      "meaningVi": "“Cái gọi là ... nghĩa là ...”",
+      "note": "* Cách nói thân mật: っていう\nDùng để định nghĩa hay giải thích.",
+      "examples": [
+        {
+          "ja": "「デジカメ」というのはデジタルカメラを短くした言い方です。",
+          "vi": "Dejikame là cách nói ngắn của digital camera (máy ảnh kĩ thuật số)."
+        },
+        {
+          "ja": "「各停車」（かくていしゃ）というのは何のことですか。ー各駅に停車する電車のことです。",
+          "vi": "Kakuteisha nghĩa là cái gì? / Nghĩa là cái tàu dừng ở tất cả các ga."
+        }
+      ]
+    },
+    {
+      "key": "suki:65",
+      "ts": "3:31:05",
+      "slideFile": "s_081_12665.jpg",
+      "t": "Các mẫu câu với 〜 という (3. Thể thường/ Danh từ + ということだ)",
+      "syn": "Thể thường/ Danh từ + ということだ",
+      "meaningVi": "Ý nghĩa 1: “nghĩa là/ là...” / Ý nghĩa 2: “nghe nói là...”",
+      "note": "Ý nghĩa 1: “nghĩa là/ là...”, dùng khi tóm tắt, tóm lược, giải thích lại những gì được nói trước đó.\nÝ nghĩa 2: “nghe nói là...” dùng để dẫn lại những gì nghe được.",
+      "examples": [
+        {
+          "ja": "お金はいりません。無料ということです。",
+          "vi": "Cậu không cần phải trả tiền. Có nghĩa là miễn phí đó."
+        },
+        {
+          "ja": "試験の結果は70%、つまり合格ということだ。",
+          "vi": "Kết quả kì thi là 70%, nói cách khác là cậu đỗ rồi."
+        },
+        {
+          "ja": "物価は来月からさらに上がるということだ。",
+          "vi": "Nghe nói là vật giá từ tháng sau lại tăng lên nữa."
+        },
+        {
+          "ja": "ジムさんから電話があって、少し遅れるということです。",
+          "vi": "Jim vừa gọi điện bảo là sẽ muộn 1 chút."
+        }
+      ]
+    },
+    {
+      "key": "suki:66",
+      "ts": "3:31:05",
+      "slideFile": "s_081_12665.jpg",
+      "t": "Các mẫu câu với 〜 という (4. Thể thường/ Danh từ + というものだ)",
+      "syn": "Thể thường/ Danh từ + というものだ",
+      "meaningVi": "“là...” / “chính là ...”",
+      "note": "Để gọi tên của 1 vật gì đó/ dùng để đưa ra một kết luận chắc chắn hoặc mang tính hiển nhiên.",
+      "examples": [
+        {
+          "ja": "これは日本の楽器で「尺八」（しゃくはち）というものです。",
+          "vi": "Đây là một loại nhạc cụ Nhật Bản có tên gọi là Shakuhachi."
+        },
+        {
+          "ja": "とにかく勉強するのが大学生というものだ。",
+          "vi": "Dù sao thì học cũng là việc (chính) của sinh viên."
+        }
+      ]
+    },
+    {
+      "key": "suki:67",
+      "ts": "3:33:35",
+      "slideFile": "s_082_12815.jpg",
+      "t": "Các mẫu câu với 〜 という (5. Danh từ 1, danh từ 2,... + といった + danh từ 3)",
+      "syn": "Danh từ 1, danh từ 2,... + といった + danh từ 3",
+      "meaningVi": "“(những thứ) như ...”",
+      "note": "Dùng để đưa ra ví dụ cụ thể cho danh từ chung được nhắc đến ở danh từ 3.",
+      "examples": [
+        {
+          "ja": "この学校では、テニス、サッカー、野球といったスポーツが盛（さか）んです。",
+          "vi": "Ở trường này, những môn thể thao như tennis, bóng đá và bóng chày là hot nhất."
+        },
+        {
+          "ja": "この人形は、「こんにちは」「さようなら」といった簡単な言葉を話します。",
+          "vi": "Con búp bê này có thể nói những từ đơn giản như “konnichiwa”, “sayounara”."
+        }
+      ]
+    },
+    {
+      "key": "suki:68",
+      "ts": "3:33:35",
+      "slideFile": "s_082_12815.jpg",
+      "t": "Các mẫu câu với 〜 という (6. Câu + というの/ ということ/ という + Danh từ)",
+      "syn": "Câu + というの/ということ/ という + Danh từ",
+      "meaningVi": "“Cái việc/chuyện (mà) ...”",
+      "note": "* Cách nói thân mật: っていう\nDùng để danh từ hóa vế câu phía trước, biến nó thành cụm danh từ.",
+      "examples": [
+        {
+          "ja": "リンさんが帰国（きこく）するということを聞いて驚きました。",
+          "vi": "Tôi ngạc nhiên khi nghe về chuyện Linh sắp về nước."
+        },
+        {
+          "ja": "こんなによく遅刻するというのは、問題ですよ。",
+          "vi": "Việc anh đi muộn thường xuyên thế này là vấn đề đó."
+        }
+      ]
+    },
+    {
+      "key": "suki:69",
+      "ts": "3:36:35",
+      "slideFile": "s_083_12995.jpg",
+      "t": "Các mẫu câu với 〜 という (7. Thể thường/ Danh từ + というより/ というか)",
+      "syn": "Thể thường/ Danh từ + というより/ というか",
+      "meaningVi": "“(thì đúng) hơn là/ chính xác hơn là ...”",
+      "note": "Dùng để so sánh hai việc (vế sau というより/ というか thì đúng hơn là vế trước)",
+      "examples": [
+        {
+          "ja": "美人というよりかわいいです。",
+          "vi": "Thay vì nói là mỹ nhân thì đáng yêu đúng hơn."
+        },
+        {
+          "ja": "今日は涼しいというより寒いくらいだった。",
+          "vi": "Hôm nay hơi lạnh thì đúng hơn là mát."
+        }
+      ]
+    },
+    {
+      "key": "suki:70",
+      "ts": "3:36:35",
+      "slideFile": "s_083_12995.jpg",
+      "t": "Các mẫu câu với 〜 という (8. Danh từ + というと/ といえば/ といったら)",
+      "syn": "Danh từ + というと/ といえば/ といったら",
+      "meaningVi": "“Nếu mà nói về/ khi nói về...”",
+      "note": "Dùng để đưa ra một chủ đề nào đó.",
+      "examples": [
+        {
+          "ja": "京都というと、お寺をイメージします。",
+          "vi": "Nói đến Kyoto thì tôi lại hình dung đến đền chùa."
+        },
+        {
+          "ja": "夏の果物といったら、やっぱりスイカだね。",
+          "vi": "Nói về hoa quả mùa hè thì chắc chắn là dưa hấu rồi."
+        }
+      ]
+    },
+    {
+      "key": "suki:71",
+      "ts": "3:36:35",
+      "slideFile": "s_083_12995.jpg",
+      "t": "Các mẫu câu với 〜 という (9. Thể thường + といっても)",
+      "syn": "Thể thường + といっても",
+      "meaningVi": "“Dù/ cho dù/ Tuy nói là ... nhưng”",
+      "note": "Ở ví dụ ②, phần dịch tiếng Việt ở mép phải slide bị cắt mất sau chữ \"bằng tuần\".",
+      "examples": [
+        {
+          "ja": "週末は旅行しました。旅行といっても、近くの温泉にいっただけですが。",
+          "vi": "Cuối tuần tôi đã đi du lịch. Tuy nói là đi du lịch nhưng cũng chỉ là đi onsen ở gần nhà."
+        },
+        {
+          "ja": "今週は忙しいといっても来週ほどじゃない。",
+          "vi": "Tuy nói là tuần này bận, nhưng không thể bận bằng tuần"
+        }
+      ]
+    },
+    {
+      "key": "suki:72",
+      "ts": "3:42:35",
+      "slideFile": "s_086_13355.jpg",
+      "t": "〜 ものか/ もんか",
+      "syn": "[thể thường] + ものか/ もんか (*) NẾU CÓ だ=＞ な",
+      "meaningVi": "“không đời nào/ nhất định không“.",
+      "note": "Mẫu câu dùng trong hội thoại, thể hiện sự phủ định mạnh mẽ của người nói về vấn đề gì đó.",
+      "examples": [
+        {
+          "ja": "こんなにたくさんの仕事、明日までに終わるものか。",
+          "vi": "Nhiều việc thế này thì không đời nào xong trước ngày mai."
+        },
+        {
+          "ja": "「山田さんはまじめだね」－「まじめなものか。今日も遅刻したよ」",
+          "vi": "”Anh Yamada nghiêm chỉnh nhỉ!” – “Nghiêm chỉnh gì chứ? Hôm nay cũng đi muộn đấy thôi.”"
+        },
+        {
+          "ja": "あんな高いもの、頼まれても買うもんか。",
+          "vi": "Đồ đắt thế này có được nhờ, tôi cũng không đời nào mua."
+        },
+        {
+          "ja": "ボーナスもくれない会社でもう働くものか。",
+          "vi": "Tôi không đời nào làm việc cho 1 công ty mà tiền thưởng cũng không có."
+        }
+      ]
+    },
+    {
+      "key": "suki:73",
+      "ts": "3:47:35",
+      "slideFile": "s_087_13655.jpg",
+      "t": "どんなに 〜ことか",
+      "syn": "どんなに + [Động từ thể từ điển/ thể た/Tính từ -i/ Tính từ-na +な] + ことか",
+      "meaningVi": "“Thật là, cực kỳ, biết bao, làm sao!”",
+      "note": "Mẫu câu thường đi với những động, tính từ biểu hiện cảm xúc, tâm trạng như 喜ぶ（よろこぶ）、心配する、うれしい、悲しい、幸（しあわ）せ v.v. 「どんなに」 có thể thay bằng các phó từ như 「どれだけ」、「どれほど」、「なんと」 cũng cho sắc thái ý nghĩa tương tự.",
+      "examples": [
+        {
+          "ja": "新しい仕事が決まったと聞いたら、両親はどんなに喜ぶことか。",
+          "vi": "Bố mẹ tôi mà nghe thấy việc tôi đã quyết định công việc mới thì sẽ vui cực kỳ."
+        },
+        {
+          "ja": "1か月も入院（にゅういん）するなんて、けがをした選手はどんなにつらいことか。",
+          "vi": "Cầu thủ bị thương nằm viện đến 1 tháng trời vất vả biết chừng nào."
+        },
+        {
+          "ja": "初めての孫が生れたとき、母がどんなに喜んだことか。",
+          "vi": "Mẹ tôi đã vui biết bao khi đứa cháu đầu tiên ra đời."
+        },
+        {
+          "ja": "合格できたら、どんなに嬉しいことか。",
+          "vi": "Nếu mà đỗ thì vui biết mấy."
+        }
+      ]
+    },
+    {
+      "key": "suki:74",
+      "ts": "3:50:35",
+      "slideFile": "s_088_13835.jpg",
+      "t": "〜 として（は）/〜としても/〜としての",
+      "syn": "[Danh từ] + として（は）/としても/としての",
+      "meaningVi": "“Với tư cách là, như là, đứng trên lập trường của ...“.",
+      "note": "Mẫu câu dùng để nói về tư cách, chứng chỉ, lập trường của người nào đó, hay thể loại, loại hình của vật/ sự việc gì đó.",
+      "examples": [
+        {
+          "ja": "彼は国費（こくひ）留学生として日本へ来た。",
+          "vi": "Anh ấy đến Nhật với tư cách là lưu học sinh được nhà nước chu cấp học phí."
+        },
+        {
+          "ja": "この病気は難病（なんびょう）として認定（にんてい）された。",
+          "vi": "Bệnh này đã được xác nhận là bệnh nan y."
+        },
+        {
+          "ja": "あの人は学者としては立派（りっぱ）だが、人間としては尊敬（そんけい）できない。",
+          "vi": "Người đó là một học giả tuyệt vời nhưng với tư cách là con người thì không thể kính trọng nổi."
+        },
+        {
+          "ja": "彼は医者であるが、小説家としても有名である。",
+          "vi": "Anh ấy là bác sĩ nhưng cũng là một tiểu thuyết gia nổi tiếng (nổi tiếng với tư cách là 1 tiểu thuyết gia)"
+        }
+      ]
+    },
+    {
+      "key": "suki:75",
+      "ts": "3:54:35",
+      "slideFile": "s_089_14075.jpg",
+      "t": "〜 ば(いい)と思う/ 〜 ばいいのに/ 〜 ばよかった (1. 〜 ば（いい）と思う)",
+      "syn": "[Thể điều kiện ば] + (いい) と思う/ いいのに/ よかった",
+      "meaningVi": "Thể hiện ước muốn, hy vọng của người nói về một việc gì đó.",
+      "note": "Trong hội thoại hàng ngày có thể thay 「と思う」 bằng 「なあ」.\n(*) Mẫu câu 「〜いただければと思います」 hay được dùng như một lời đề nghị lịch sự trong hội thoại trang trọng hay trong thư/mail công việc.",
+      "examples": [
+        {
+          "ja": "だれかいい人と出会えればと思って、パーティーに行った。",
+          "vi": "Tôi đã đến dự tiệc với mong muốn gặp được ai đó tốt."
+        },
+        {
+          "ja": "あんなすてきな人が恋人なら（いい）なあ。",
+          "vi": "Người tuyệt vời như vậy nếu mà là người yêu tôi thì tốt biết mấy."
+        },
+        {
+          "ja": "お時間のあるときに返信いただければと思います。",
+          "vi": "Xin vui lòng hồi âm lại cho tôi khi có thời gian."
+        },
+        {
+          "ja": "これは、私の個人的な意見として聞いていただければと思います。",
+          "vi": "Đây chỉ là ý kiến cá nhân nên tôi rất biết ơn nếu quý vị lắng nghe."
+        }
+      ]
+    },
+    {
+      "key": "suki:76",
+      "ts": "4:00:05",
+      "slideFile": "s_090_14405.jpg",
+      "t": "〜 ばと思う/ 〜 ばいいのに/ 〜 ばよかった (2. 〜ばいいのに)",
+      "syn": "[Thể điều kiện ば] + いいのに",
+      "meaningVi": "“Giá mà... thì tốt...”",
+      "note": "Thể hiện sự nuối tiếc của người nói về việc gì đó không đúng như mong muốn hay dự định của mình.",
+      "examples": [
+        {
+          "ja": "このかばん、ほしいけど高いなあ。もっと安ければいいのに。",
+          "vi": "Tôi rất muốn có cái cặp này nhưng mà đắt quá nhỉ. Giá mà rẻ hơn thì tốt."
+        },
+        {
+          "ja": "金持ちであればいいのに。",
+          "vi": "Giá mà tôi giàu thì tốt biết mấy."
+        },
+        {
+          "ja": "君と一緒にパーティーに行ければいいのに。",
+          "vi": "Giá mà em có thể cùng anh đi dự tiệc."
+        },
+        {
+          "ja": "お父さんがここにいて、私達を助けてくれればいいのに。",
+          "vi": "Giá mà có bố ở đây giúp đỡ chúng ta nhỉ."
+        }
+      ]
+    },
+    {
+      "key": "suki:77",
+      "ts": "4:00:05",
+      "slideFile": "s_090_14405.jpg",
+      "t": "〜 ばと思う/ 〜 ばいいのに/ 〜 ばよかった (3. 〜ばよかった)",
+      "syn": "[Thể điều kiện ば] + よかった",
+      "meaningVi": "“Lẽ ra ... nên/ không nên...”",
+      "note": "Mẫu này cũng mang ý diễn tả sự nuối tiếc nhưng là nuối tiếc về những việc đã làm/ không làm trong quá khứ",
+      "examples": [
+        {
+          "ja": "漢字が書けない。学生のとき、もっと勉強すればよかった。",
+          "vi": "Tôi không thể viết được kanji. Lẽ ra tôi nên học chăm hơn khi còn là sinh viên."
+        },
+        {
+          "ja": "頭（あたま）が痛（いた）い。昨日あんなにお酒を飲まなければよかった。",
+          "vi": "Đau đầu quá. Lẽ ra hôm qua không nên uống nhiều rượu như thế."
+        }
+      ]
+    },
+    {
+      "key": "suki:78",
+      "ts": "4:03:05",
+      "slideFile": "s_091_14585.jpg",
+      "t": "〜 にすぎない",
+      "syn": "Danh từ + にすぎない\nĐộng từ (thể từ điển/ thể ている/ thể た) + にすぎない",
+      "meaningVi": "“chỉ/ chỉ đơn giản là...”",
+      "note": "Diễn tả sự ít ỏi, không vượt trội.",
+      "examples": [
+        {
+          "ja": "高校に進学（しんがく）しない人は、5％以下にすぎない。",
+          "vi": "Số người không học tiếp lên cấp 3 chỉ dưới 5%."
+        },
+        {
+          "ja": "彼のスピーチは長かったが、同じことを言っているにすぎなかった。",
+          "vi": "Bài diễn thuyết của anh ấy tuy dài nhưng chỉ là nói đi nói lại những điều tương tự."
+        },
+        {
+          "ja": "目標がないのにいくら頑張っても、時間を無駄（むだ）にしているにすぎません。",
+          "vi": "Đối với việc không có mục tiêu thì dù có cố gắng đến mấy cũng chỉ phí thời gian."
+        },
+        {
+          "ja": "彼はただの子どもにすぎない。一人で暮（く）らすことなどできない。",
+          "vi": "Cậu đó chỉ là một đứa trẻ. Sao có thể sống 1 mình được."
+        }
+      ]
+    },
+    {
+      "key": "suki:79",
+      "ts": "4:05:05",
+      "slideFile": "s_092_14705.jpg",
+      "t": "〜 ても",
+      "syn": "Động từ thể て + も\nTính từ -i → くても\nTính từ-na/ Danh từ + でも",
+      "meaningVi": "“Dù ... nhưng/ Dù ... đi chăng nữa cũng ...“.",
+      "note": "Mẫu câu diễn tả sự tương phản.\nCó thể dùng kèm mẫu câu này với các phó từ như 「どんなに、たとえ、いくら」 để nhấn mạnh (Cho dù ... thế nào/ biết bao/ bao nhiêu đi nữa)",
+      "examples": [
+        {
+          "ja": "調べても分からなかったので、先生に聞いた。",
+          "vi": "Dù đã tra cứu nhưng vẫn không hiểu nên phải hỏi cô giáo."
+        },
+        {
+          "ja": "必要なので、高くても買います。",
+          "vi": "Vì cần thiết nên dù đắt cũng sẽ mua."
+        },
+        {
+          "ja": "たとえ雨でも、自転車で行きます。",
+          "vi": "Thậm chí trời mưa đi nữa tôi cũng sẽ đi xe đạp đến."
+        },
+        {
+          "ja": "いくら安くても、買いたくない。",
+          "vi": "Dù rẻ bao nhiêu đi nữa tôi cũng không muốn mua."
+        }
+      ]
+    },
+    {
+      "key": "suki:80",
+      "ts": "4:06:35",
+      "slideFile": "s_093_14795.jpg",
+      "t": "〜 ても (Từ nghi vấn ... ても)",
+      "syn": "だれが/ どんな/ いつ/ どう/ なにを〜ても",
+      "meaningVi": "“Dù ... nhưng/ Dù ... đi chăng nữa cũng ...“.",
+      "note": "Động từ thể て + も / Tính từ -i → くても / Tính từ-na/ Danh từ + でも. Mẫu câu diễn tả sự tương phản.\n*** Cấu trúc 「Từ nghi vấn ... ても」 cũng thường được sử dụng: だれが/ どんな/ いつ/ どう/ なにを〜ても",
+      "examples": [
+        {
+          "ja": "このケーキはいつ食べてもおいしいです。",
+          "vi": "Cái bánh này ăn lúc nào cũng ngon."
+        },
+        {
+          "ja": "だれが選ばれても、おどろきません。",
+          "vi": "Ai được chọn đi nữa tôi cũng không ngạc nhiên."
+        }
+      ]
+    },
+    {
+      "key": "suki:81",
+      "ts": "4:12:05",
+      "slideFile": "s_095_15125.jpg",
+      "t": "〜 ないで、〜 なくて、〜 ず、〜 ずに (1. Chỉ nguyên nhân)",
+      "syn": "Động từ thể ない（bỏ ない） + ず （Ngoại lệ: しない → せず/ せずに）",
+      "meaningVi": "“không/ không có” (chỉ nguyên nhân)",
+      "note": "Cả 4 mẫu câu này đều mang nghĩa là “không/ không có” và dùng để nối giữa hai vế trong câu. Về cơ bản: ないで = ずに / なくて = ず.\n(Từ slide #94) ***Trong đó, 「ず」 và 「ずに」 trang trọng hơn 「ないで」 và 「なくて」, thường dùng trong văn viết và dùng khi nói với người lớn tuổi hơn hoặc người mà mình cần tỏ thái độ lịch sự, tôn kính. 「ないで」 và 「なくて」 dùng nhiều hơn trong hội thoại thân mật hàng ngày.\n* Lưu ý: Trong câu này chỉ dùng dấu phẩy tách 2 vế khi dùng với 「ず」",
+      "examples": [
+        {
+          "ja": "彼女が来ないで/ 来なくて/ 来ずに/ 来ず、心配している。",
+          "vi": "Vì cô ấy không đến nên tôi lo lắng."
+        },
+        {
+          "ja": "試験にうからないで/ うからなくて/ うからずに/ うからず、落（お）ち込（こ）んだ。",
+          "vi": "Tôi suy sụp vì không vượt qua kì thi."
+        }
+      ]
+    },
+    {
+      "key": "suki:82",
+      "ts": "4:12:05",
+      "slideFile": "s_095_15125.jpg",
+      "t": "〜 ないで、〜 なくて、〜 ず、〜 ずに (2. Chỉ tình trạng “không làm gì đó”)",
+      "syn": "Động từ thể ない（bỏ ない） + ず （Ngoại lệ: しない → せず/ せずに）",
+      "meaningVi": "“không/ không có” (chỉ tình trạng “không làm gì đó”)",
+      "note": "Trong trường hợp này không dùng với 「なくて」, các mẫu còn lại thì ok.\nVề cơ bản: ないで = ずに / なくて = ず.\n(Từ slide #94) * Lưu ý: Trong câu này chỉ dùng dấu phẩy tách 2 vế khi dùng với 「ず」",
+      "examples": [
+        {
+          "ja": "朝ごはんを食べないで/ 食べずに/ 食べず、学校に行った。",
+          "vi": "Tôi đã đến trường mà không ăn sáng."
+        },
+        {
+          "ja": "辞書を使わないで/使わずに/ 使わず、日本語で文章を書きました。",
+          "vi": "Tôi đã viết bài luận bằng tiếng Nhật mà không dùng từ điển."
+        }
+      ]
+    },
+    {
+      "key": "suki:83",
+      "ts": "4:14:05",
+      "slideFile": "s_096_15245.jpg",
+      "t": "〜 ないで、〜 なくて、〜 ず、〜 ずに (3. Chỉ sự tương phản giữa 2 vế của câu)",
+      "syn": "Động từ thể ない（bỏ ない） + ず （Ngoại lệ: しない → せず/ せずに）",
+      "meaningVi": "“không/ không có” (chỉ sự tương phản giữa 2 vế của câu)",
+      "note": "Trong trường hợp này cũng không dùng với 「なくて」, các mẫu còn lại thì ok.\nVề cơ bản: ないで = ずに / なくて = ず.\n(Từ slide #94) * Lưu ý: Trong câu này chỉ dùng dấu phẩy tách 2 vế khi dùng với 「ず」",
+      "examples": [
+        {
+          "ja": "東京に行かないで/ 行かずに/ 行かず、大阪に行った。",
+          "vi": "Tôi đã không đi Tokyo mà đi Osaka."
+        },
+        {
+          "ja": "コーヒーを飲まないで/ 飲まずに/ 飲まず、ココアを飲んだ。",
+          "vi": "Tôi đã không uống cà phê mà uống cacao."
+        },
+        {
+          "ja": "ご飯を食べないで/食べずに/食べず、うどんを食べた。",
+          "vi": "Tôi đã không ăn cơm mà ăn mì udon."
+        }
+      ]
+    },
+    {
+      "key": "suki:84",
+      "ts": "4:16:35",
+      "slideFile": "s_097_15395.jpg",
+      "t": "〜 としたら/ 〜 とすれば",
+      "syn": "thể thường + としたら/ とすれば",
+      "meaningVi": "“Giả dụ như/ Nếu như ...”",
+      "note": "(đưa ra 1 giả thuyết/ giả định)",
+      "examples": [
+        {
+          "ja": "その話は本当だとしたら、うれしいです。",
+          "vi": "Nếu như chuyện đó là thật thì tôi rất vui."
+        },
+        {
+          "ja": "飛行機で行くとしたら、いくらぐらいかかりますか。",
+          "vi": "Nếu đi bằng máy bay thì mất khoảng bao nhiêu tiền?"
+        },
+        {
+          "ja": "男に生まれるとしたら、何をしたいですか。",
+          "vi": "Nếu bạn sinh ra là con trai thì bạn muốn làm gì?"
+        },
+        {
+          "ja": "もしタイムマシンがあるとしたら、どの時代に行って誰に会ってみたいですか。",
+          "vi": "Nếu như có cỗ máy thời gian thì bạn muốn quay về thời đại nào và muốn gặp ai?"
+        }
+      ]
+    },
+    {
+      "key": "suki:85",
+      "ts": "4:19:05",
+      "slideFile": "s_098_15545.jpg",
+      "t": "〜 ことになった/ 〜 ことになっている",
+      "syn": "",
+      "meaningVi": "“đã được quyết định/ được quy định là...“.",
+      "note": "Mẫu câu diễn đạt những kế hoạch không phải do bản thân quyết định hoặc miêu tả những quy định hay nội quy. Tương đương với mẫu 「〜ことに決まった/ 〜ことに決まっている」\n*** Khác với 「〜ことにする」 ở chỗ 「〜ことにする」 diễn tả kế hoạch do chính bản thân quyết định.",
+      "examples": [
+        {
+          "ja": "来月から東京本社で働くことになった。",
+          "vi": "Việc tôi sẽ chuyển lên làm việc ở trụ sở chính ở Tokyo đã được quyết định."
+        },
+        {
+          "ja": "私の会社では、新入社員（しんにゅうしゃいん）は朝、掃除することになっている。",
+          "vi": "Ở công ty của tôi có quy định là nhân viên mới sẽ phải dọn dẹp vào buổi sáng."
+        },
+        {
+          "ja": "10時からA社の田中さんに会うことになっている。",
+          "vi": "Tôi sẽ có cuộc hẹn lúc 10 giờ với anh Tanaka ở công ty A."
+        },
+        {
+          "ja": "この部屋には、関係者（かんけいしゃ）以外入ってはいけないことになっている。",
+          "vi": "(Có quy định là) những người không liên quan không được phép vào phòng này."
+        }
+      ]
+    }
+  ]
+}

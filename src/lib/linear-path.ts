@@ -5,12 +5,13 @@ import type {
   CurriculumStageId,
   JlptLevel,
   JlptPathAnchor,
+  N3PathAnchor,
   N5CourseDataset,
 } from '../types/vocab';
 import type { LessonProgressRecord } from './db';
 import { groupStageByModules, stripLessonPrefix } from './curriculum.ts';
 
-export type PathNodeKind = 'hsk' | 'jlpt_vocab' | 'jlpt_grammar';
+export type PathNodeKind = 'hsk' | 'jlpt_vocab' | 'jlpt_grammar' | 'jlpt_n3_grammar';
 
 export interface PathNode {
   id: string;
@@ -19,13 +20,17 @@ export interface PathNode {
   unitKey: string;
   title: string;
   shortTitle: string;
-  badge: string; // e.g. 'HSK 1' | 'N5' | 'N4'
+  badge: string; // e.g. 'HSK 1' | 'N5' | 'N4' | 'N3'
   hskLesson?: CurriculumLesson;
   jlptStep?: {
     jlptLevel: JlptLevel;
     minnaLesson: number;
     step: 'vocab' | 'grammar';
     anchor: JlptPathAnchor;
+    anchorHskLesson: CurriculumLesson;
+  };
+  n3Step?: {
+    anchor: N3PathAnchor;
     anchorHskLesson: CurriculumLesson;
   };
 }
@@ -39,6 +44,7 @@ export interface PathUnit {
   hskCount: number;
   jlptCount: number;
   anchors: Array<{ anchor: JlptPathAnchor; hskLesson: CurriculumLesson }>;
+  n3Anchors: Array<{ anchor: N3PathAnchor; hskLesson: CurriculumLesson }>;
 }
 
 export interface StagePathBundle {
@@ -62,12 +68,19 @@ function compactHskNodeLabel(title: string): string {
 export function buildStagePathUnits(
   stage: CurriculumStage,
   jlptAnchors: JlptPathAnchor[] = [],
+  n3Anchors: N3PathAnchor[] = [],
 ): StagePathBundle {
   const anchorsByHskId = new Map<string, JlptPathAnchor[]>();
   for (const a of jlptAnchors) {
     const arr = anchorsByHskId.get(a.afterHskLessonId) ?? [];
     arr.push(a);
     anchorsByHskId.set(a.afterHskLessonId, arr);
+  }
+  const n3ByHskId = new Map<string, N3PathAnchor[]>();
+  for (const a of n3Anchors) {
+    const arr = n3ByHskId.get(a.afterHskLessonId) ?? [];
+    arr.push(a);
+    n3ByHskId.set(a.afterHskLessonId, arr);
   }
 
   const modules = groupStageByModules(stage);
@@ -83,6 +96,7 @@ export function buildStagePathUnits(
     const code = mod.partLabel ? `${mod.partLabel} · M${mod.moduleIndex}` : `M${mod.moduleIndex}`;
     const nodes: PathNode[] = [];
     const unitAnchors: Array<{ anchor: JlptPathAnchor; hskLesson: CurriculumLesson }> = [];
+    const unitN3Anchors: Array<{ anchor: N3PathAnchor; hskLesson: CurriculumLesson }> = [];
     let hskCount = 0;
     let jlptCount = 0;
 
@@ -139,6 +153,29 @@ export function buildStagePathUnits(
           jlptCount += 2;
         }
       }
+
+      const attachedN3 = n3ByHskId.get(lesson.id);
+      if (attachedN3) {
+        for (const n3Anchor of attachedN3) {
+          unitN3Anchors.push({ anchor: n3Anchor, hskLesson: lesson });
+          const isSuki = n3Anchor.ch === 10;
+          const shortTitle = isSuki ? n3Anchor.lesson : `N3 · Bài ${n3Anchor.lesson}`;
+          nodes.push({
+            id: n3Anchor.id,
+            kind: 'jlpt_n3_grammar',
+            stageId: stage.id,
+            unitKey: mod.key,
+            title: `${shortTitle} — ${n3Anchor.title}`,
+            shortTitle,
+            badge: 'N3',
+            n3Step: {
+              anchor: n3Anchor,
+              anchorHskLesson: lesson,
+            },
+          });
+          jlptCount += 1;
+        }
+      }
     }
 
     units.push({
@@ -150,6 +187,7 @@ export function buildStagePathUnits(
       hskCount,
       jlptCount,
       anchors: unitAnchors,
+      n3Anchors: unitN3Anchors,
     });
   }
 
@@ -168,7 +206,8 @@ export function buildFullLinearPath(curriculum: CurriculumDataset): {
   appendixLessonById: Map<string, { lesson: CurriculumLesson; stage: CurriculumStage; next: CurriculumLesson | null }>;
 } {
   const anchors = curriculum.jlptAnchors ?? [];
-  const bundles = curriculum.stages.map((st) => buildStagePathUnits(st, anchors));
+  const n3Anchors = curriculum.n3Anchors ?? [];
+  const bundles = curriculum.stages.map((st) => buildStagePathUnits(st, anchors, n3Anchors));
   const allCoreNodes = bundles.flatMap((b) => b.units.flatMap((u) => u.nodes));
   const nodeById = new Map<string, { node: PathNode; index: number }>();
   allCoreNodes.forEach((node, index) => nodeById.set(node.id, { node, index }));

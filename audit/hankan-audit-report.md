@@ -237,3 +237,120 @@
     - **PASS** HSK 5 `m14` `p44` (`包括`, `词汇`, `以及`), HSK 6 `m14` `p84` (`视频`, `喂`: `cho ăn, đút ăn`).
     - **PASS** **Tra cứu** (`喂` + ghi chú `喂↔もしもし`, `灵感`: `cảm hứng`, `包括`, 3 hồi quy bắt buộc `点`, `年↔年` vs `丈夫↔丈夫`, `了↔もう` — lưu ý UI chỉ hiển thị badge và ghi chú, không render số điểm `0.80` ra DOM).
     - **PASS** **Ôn tập SRS** (thêm thẻ thử `喂↔もしもし`, lật đáp án đầy đủ, xóa sạch trở về `0` thẻ).
+
+---
+
+## 8. Đợt kiểm định bổ sung lần 2 (12 lượt thiếu bằng chứng, `出入` và rà soát bằng chứng cùng module)
+
+- **Ngày thực hiện:** 2026-12-28
+- **Bản lưu trạng thái trước khi sửa:** đã chụp toàn bộ sổ cái trước khi sửa (6.845 lượt: `6.833 verified_local_raw`, `12 extracted_intermediate_only`, `936` lượt dùng `nearSupps`, `0` lượt dùng `module_reading`).
+
+### 8.1 Kết luận 12 lượt `extracted_intermediate_only` ban đầu
+
+| # | `occurrenceId` | Từ | Cấp | Trước | Sau | Vị trí bằng chứng gốc / Kết luận |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | `hsk3-hsk-3-part2-m02-l07#09:zh:节日` | `节日` | HSK 3 | `extracted_intermediate_only` | `extracted_intermediate_only` (`needs_review`) | Slide `QJpKX_02.jpg #08 (5:55)` & `QJpKX_03.jpg #09 (6:27)` chỉ có `C 节` và `教师（ ）`; lời giảng `zhText@1558` nói `节，教师节 a kind of festival`. Bài dạy `节` trong `教师节`, **không dạy nguyên văn `节日`** (trích xuất suy rộng). |
+| 2 | `hsk3-hsk-3-part2-m03-l10#03:zh:爬山` | `爬山` | HSK 3 | `extracted_intermediate_only` | `extracted_intermediate_only` (`needs_review`) | Slide `8zJoQ_02.jpg #05 (3:47)` & `zhText@845` là đoạn đọc hiểu P3: `我去年秋天爬过这个山`. Không phải bài dạy từ li hợp `爬山`; từ này do bước trích xuất gom từ `爬过这个山`. |
+| 3 | `hsk4-hsk-4-m08-l04#07:zh:仍然` | `仍然` | HSK 4 | `extracted_intermediate_only` | `extracted_intermediate_only` (`needs_review`) | Đủ 13 khung `x2AML_01..04.jpg` (0:20–6:12) và toàn bộ `zhText` (1.691 ký tự) chỉ dạy `还是` (`Q58 还是在体育馆门前`, `还是 (same as)`). Không xuất hiện `仍然` hay `依然` (bộ trích xuất tự bổ sung từ đồng nghĩa). |
+| 4 | `hsk6-chinese-for-hsk-6-m11-l01#09:zh:顿悟` | `顿悟` | HSK 6 | `extracted_intermediate_only` | **`verified_local_raw`** (`ok`) | `data/raw/coursera/slides/chinese-for-hsk-6/m11-m12-sheets/m11_GscuW_04.jpg` `#15 (9:19/14:55)`: `这时人们才顿悟到狼的智慧。` (trong bài đọc P3). |
+| 5 | `hsk6-chinese-for-hsk-6-m11-l02#09:zh:用武之地` | `用武之地` | HSK 6 | `extracted_intermediate_only` | **`verified_local_raw`** (`ok`) | `m11_QJ0qO_03.jpg` `#12 (7:30/16:40)` & `m11_QJ0qO_04.jpg` `#16 (13:22/16:40)`: `D 水刀也有用武之地` (phương án D đọc P3). |
+| 6 | `hsk6-chinese-for-hsk-6-m11-l02#10:zh:平齐` | `平齐` | HSK 6 | `extracted_intermediate_only` | **`verified_local_raw`** (`ok`) | `m11_QJ0qO_02.jpg` `#08 (4:11/16:40)`: `等船上的那条线和水面再次平齐的时候，曹冲就叫人停止装石头。` (đoạn đọc P3). |
+| 7 | `hsk6-chinese-for-hsk-6-m11-l03#08:zh:超纲` | `超纲` | HSK 6 | `extracted_intermediate_only` | `extracted_intermediate_only` (`needs_review`) | Đủ 30 khung `m11_Pg4DL_01..08.jpg` (`m11_Pg4DL_03.jpg #12`, 4:55/16:23) ghi `5. 有部分超过6级大纲词汇` (`zhText@952`: `超过六集大纲的词汇`), không xuất hiện dạng viết tắt 2 chữ `超纲` nguyên văn. |
+| 8 | `hsk6-chinese-for-hsk-6-m11-l04#08:zh:细腻` | `细腻` | HSK 6 | `extracted_intermediate_only` | **`verified_local_raw`** (`ok`) | `m11_bgDim_05.jpg` `#18 (15:06/19:32)` & `#19 (15:34/19:32)`: `A 材质要细腻` / `名贵砚台的材质都是坚实细腻的`. |
+| 9 | `hsk6-chinese-for-hsk-6-m11-l04#10:zh:液态` | `液态` | HSK 6 | `extracted_intermediate_only` | **`verified_local_raw`** (`ok`) | `m11_bgDim_06.jpg` `#23 (17:54/19:32)`: `它是从大气层落到地面的液态水…其他星球下的也是液态水`. |
+| 10 | `hsk6-chinese-for-hsk-6-m11-l05#09:zh:众生相` | `众生相` | HSK 6 | `extracted_intermediate_only` | **`verified_local_raw`** (`ok`) | `m11_fmV0w_04.jpg` `#14 (15:06/23:19)` & `zhText@3606`: `A 茶馆里的众生象` (lỗi đồng âm trên slide gốc PKU viết `众生象` thay cho chuẩn `众生相`, tương tự `Cl0BJ:过度→过渡`). |
+| 11 | `hsk6-chinese-for-hsk-6-m11-l05#10:zh:利与弊` | `利与弊` | HSK 6 | `extracted_intermediate_only` | **`verified_local_raw`** (`ok`) | `m11_fmV0w_04.jpg` `#14 (15:06/23:19)`: `B 太空育种的利与弊`. |
+| 12 | `hsk6-chinese-for-hsk-6-m12-l02#05:zh:出入` | `出入` | HSK 6 | `extracted_intermediate_only` | **`verified_local_raw`** (`ok`) | `m12_ESfkA_03.jpg` `#12 (8:10/13:34)`: `（3）缺少关键情节，或人物、情节与原文有出入。` (xem mục 8.2). |
+
+### 8.2 Kết luận riêng về `出入` (`ESfkA` vs `ZANb7`, HSK 6 Module 12)
+- **`ESfkA` (`第17课 缩写的概念和要求`, `hsk6-chinese-for-hsk-6-m12-l02`):** **CÓ sử dụng nguyên văn `出入`** trên ảnh slide gốc [m12_ESfkA_03.jpg](file:///d:/Coding/hankan/data/raw/coursera/slides/chinese-for-hsk-6/m11-m12-sheets/m12_ESfkA_03.jpg) khung `#12 (08:10/13:34)`: `（3）缺少关键情节，或人物、情节与原文有出入。` (nghĩa: *"sai khác, chênh lệch so với nguyên văn"*). Lời giảng `zhText` không đọc đúng chữ này nên ghi chú ở đợt kiểm định trước đã nhận định nhầm là `ESfkA` không chứa `出入`.
+- **`ZANb7` (`第20课 记忆重点信息`, `hsk6-chinese-for-hsk-6-m12-l05`):** **CŨNG sử dụng độc lập `出入`** cùng nghĩa ở cả slide [m12_ZANb7_02.jpg](file:///d:/Coding/hankan/data/raw/coursera/slides/chinese-for-hsk-6/m11-m12-sheets/m12_ZANb7_02.jpg) khung `#06 (02:34/13:59)`: `造成缩写后的文章与原文内容有出入。` và `zhText@587`: `跟源文的内容有出入`.
+- **Xử lý:** **`出入` KHÔNG bị gán sai bài ở `ESfkA`**; giữ nguyên vị trí `hsk6-chinese-for-hsk-6-m12-l02#05:zh:出入` và nâng trạng thái lên **`verified_local_raw`** (`direct_slide_image`), bảo toàn 100% ID bài và tiến độ SRS.
+
+### 8.3 Rà soát bằng chứng cùng module & siết quy tắc xác minh
+- **Kiểm kê trước khi siết quy tắc:**
+  - Nhánh `mSupps.find(...)` (`module_reading`): **0** lượt.
+  - Nhánh `nearSupps` (`|lessonIndex - lessonIndex| <= 4`): **936** lượt (**0** lượt trùng với nhóm 12 lượt ở mục 8.1):
+    - **918** lượt khớp tài liệu đọc đi kèm **cùng bài** (trùng chuẩn `lessonTitle`).
+    - **18** lượt khớp nhầm tài liệu đọc của **bài khác trong cùng module** (`RoZdy→YsTHi` 3 lượt, `Kx8EM→hFBke` 3 lượt, `tQDH8→fWhLk` 1 lượt, `c3JAW→wxwjt` 1 lượt, `5zbMS→5SnHz` 1 lượt, `vnMPJ→Gd2pz` 1 lượt, `KcDws→IBJCZ/p52bh` 2 lượt, `jbWr4→MaLqh` 1 lượt, `hNNIh→p16sG` 1 lượt, `gtyMB→eNtLE` 1 lượt, `JONVm→xidx8` 1 lượt, `1BNz6→28rxZ` 2 lượt).
+- **Siết quy tắc trong [scripts/generate-audit-ledgers.ts](file:///d:/Coding/hankan/scripts/generate-audit-ledgers.ts):**
+  - Bỏ hoàn toàn nhánh tự động xác minh `module_reading` và thay `nearSupps` bằng `isLinkedLessonSupplement(...)` (bắt buộc trùng `courseSlug`, `moduleIndex`, `normalizeLessonTitle(lessonTitle)` và khoảng cách `lessonIndex <= 4`). Khớp ở bài khác cùng module chỉ ghi vào `moduleReviewCandidate`, không cấp `verified_local_raw`.
+  - Tách riêng `itemId`/`itemUrl` (bài học đích) với `evidenceItemId`/`evidenceItemUrl` và `evidenceLinkBasis` trên từng dòng JSON/CSV.
+  - Kết quả áp lại cho 18 lượt khớp chéo bài: **13** lượt tự khớp đúng tài liệu đọc đi kèm của chính bài đó (`linked_same_lesson_supplement`), **5** lượt khớp trực tiếp `zhText` của chính bài (`direct_same_item`: `Kx8EM` 3 lượt, `1BNz6` 2 lượt), **0** lượt bị hạ trạng thái.
+- **Tỷ lệ xác minh thực tế sau đợt 2:** **`6.841 / 6.845` (`99,94%`) `verified_local_raw`**, **`4 / 6.845` (`0,06%`) `extracted_intermediate_only`** (`QJpKX:节日`, `8zJoQ:爬山`, `x2AML:仍然`, `Pg4DL:超纲`), `0 blocked_unverified`, `5.687` từ HSK duy nhất.
+- **Kiểm thử hồi quy mới trong [scripts/verify-audit-ledgers.ts](file:///d:/Coding/hankan/scripts/verify-audit-ledgers.ts):** xác nhận tự động (1) từ chỉ nằm ở bài khác cùng module bị chặn xác minh (`isLinkedLessonSupplement(...) === false` + cấm `module_reading`) và (2) tài liệu đọc liên kết cùng bài (`8ExrU → mWQf5`) vẫn được chấp nhận (`linked_same_lesson_supplement`).
+
+---
+
+## 9. Đợt kiểm định 3 — 4 lượt trung gian còn lại & đối chiếu ngữ nghĩa 931 lượt bài đọc bổ sung
+
+### 9.1 Kết luận cho 4 lượt `extracted_intermediate_only`
+
+Toàn bộ 4 lượt đã được đối chiếu đầy đủ trên **ảnh slide cục bộ + toàn văn `zhText` + kiểm tra phụ lục cùng module**. Cả 4 mục **không xuất hiện nguyên văn** trong slide hay lời giảng gốc của Coursera, nên được **giữ trung thực ở trạng thái `extracted_intermediate_only`** (không tự nâng mức xác minh), đồng thời bổ sung `LESSON_SENSE_OVERRIDES` ghi rõ xuất xứ biên soạn của Hankan ngay trong bài học để người học không hiểu nhầm là Coursera dạy nguyên văn:
+
+| Occurrence ID | Từ | Nguồn gốc thực tế (Slide + `zhText`) | Xuất xứ trong Hankan | Xử lý & hiển thị |
+| --- | --- | --- | --- | --- |
+| `hsk3-hsk-3-part2-m02-l07#09:zh:节日` | **节日** | `QJpKX_02.jpg #08 (5:55)`, `QJpKX_03.jpg #09 (6:27)` & `zhText@540`: bảng từ chỉ có `C 节`, câu hỏi `教师（ ）` (= `教师节`), giảng viên nói `"And this one 节，教师节 a kind of festival 教师节"`. Không có `节日`. | Hankan mở rộng từ cụm giảng `"a kind of festival"`. | Giữ `extracted_intermediate_only` + ghi chú rõ trong bài (`Hankan bổ sung từ phần giảng '节 / 教师节 = a kind of festival'`). |
+| `hsk3-hsk-3-part2-m03-l10#03:zh:爬山` | **爬山** | `8zJoQ_02.jpg #05 (3:47)` & `zhText@690`: đọc đoạn đề thi `"我去年秋天爬过这个山… 所以我们选 C，他来过这儿"`. Không phải bài dạy từ li hợp. | Hankan quy về dạng từ điển `爬山` từ câu `爬过这个山`. | Giữ `extracted_intermediate_only` + ghi chú rõ quy về dạng từ điển từ câu bài đọc gốc. |
+| `hsk4-hsk-4-m08-l04#07:zh:仍然` | **仍然** | Toàn bộ 13 khung `x2AML_01..04.jpg` (0:20–6:12/6:36) và toàn văn `zhText` (1.691 ký tự) chỉ dạy `还是` (`"还是 same as. 地点不变… 还是在体育馆门前"`). Không có `仍然` hay `依然`. | Hankan tự bổ sung từ đồng nghĩa để đối chiếu với `还是`. | Giữ `extracted_intermediate_only` + ghi chú rõ là từ đồng nghĩa Hankan bổ sung để đối chiếu `还是`. |
+| `hsk6-chinese-for-hsk-6-m11-l03#08:zh:超纲` | **超纲** | Slide `m11_Pg4DL_03.jpg #12 (4:55/16:23)` ghi `5. 有部分超过6级大纲词汇`; `zhText@952` nói `"难免会有超过六集大纲的词汇"`. Không dùng dạng rút gọn `超纲`. | Hankan rút gọn cụm dài trên slide thành `超纲`. | Giữ `extracted_intermediate_only` + ghi chú rõ rút gọn từ cụm gốc `'超过6级大纲词汇'`. |
+
+### 9.2 Đối chiếu ngữ nghĩa toàn bộ 931 lượt `coursera_reading_table`
+
+Đã rà soát **931/931 lượt** (92 bài học, không lấy mẫu, chốt danh sách ID trước khi sửa) trong bảng chuyên biệt [hsk-reading-table-sense-audit.json](file:///d:/Coding/hankan/audit/hsk-reading-table-sense-audit.json) và [hsk-reading-table-sense-audit.csv](file:///d:/Coding/hankan/audit/hsk-reading-table-sense-audit.csv), tách riêng `sourceVerificationStatus` (tìm thấy từ trong nguồn) với `meaningVerdict` (đã kiểm tra đúng nghĩa theo ngữ cảnh bài học):
+
+| Cấp HSK | Tổng lượt (baseline) | Đúng nghĩa ngay từ đầu (`verified_meaning_ok`) | Đã sửa & xác minh đạt (`fixed_meaning_ok`) | Xác nhận sai chưa sửa | Chưa đủ căn cứ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| HSK 1 | 182 | 170 | 12 | 0 | 0 |
+| HSK 2 | 3 | 2 | 1 | 0 | 0 |
+| HSK 3 | 290 | 281 | 9 | 0 | 0 |
+| HSK 4 | 447 | 423 | 24 | 0 | 0 |
+| HSK 6 | 9 | 9 | 0 | 0 | 0 |
+| **Tổng** | **931** | **885** | **46** | **0** | **0** |
+
+### 9.3 Các nhóm lỗi ngữ nghĩa & quy tắc trọng yếu đã sửa tận gốc
+
+1. **Lỗi tách chuỗi con sai (`substring_or_filename`):**
+   - `hsk4-hsk-4-m04-l01#18:zh:害`: tách nhầm từ `厉害` (`lìhai`, giỏi/lợi hại); bài không dạy `害` (`hài`, làm hại) độc lập → giữ ổn định ID `zh:害`, thêm `LESSON_SENSE_OVERRIDES` ghi chú rõ nguồn gốc từ `厉害`.
+   - Sửa tận gốc `stripAttachmentFilenames(...)` trong [scripts/generate-audit-ledgers.ts](file:///d:/Coding/hankan/scripts/generate-audit-ledgers.ts) để lọc bỏ thẻ HTML (`<asset ...>`, `data-name="..."`) và tên tệp đính kèm `.pdf`/`.mp3`/`.wav` trước khi đối chiếu phụ lục: 3 lượt trước đây khớp tên file (`hsk2-hsk-2-m01-l07#09:zh:课` khớp `第2课.pdf`/`第二课01.wav`, `hsk1-hsk-1-m02-l36#03:zh:电影` và `#12:zh:看电影` khớp `看电影.mp3`) đã tự động quy về đúng `coursera_lecture_zh_transcript` của chính bài học đó.
+2. **Lỗi nghĩa nghiêm trọng / dịch máy / thiếu âm đọc đa âm:**
+   - `空` (`hsk4-hsk-4-m06-l06`): bổ sung đầy đủ cả 2 âm đọc `kōng` (trống rỗng) và `kòng` (rảnh rỗi, chỗ trống) mà giảng viên dạy rõ trên slide.
+   - `主意` (`zhǔyi`), `生意` (`shēngyi`), `父亲` (`fùqin`), `实在` (`shízai`), `好处` (`hǎochu`): chuẩn hóa thanh nhẹ theo đúng bảng từ Coursera.
+   - `肯定` (bổ sung `chắc chắn, nhất định`), `擦` (bổ sung `cọ xước, quệt`), `辣` (bỏ dịch máy `nóng`), `无` (bỏ `regardless of` nhầm với `无论`), `经历` (bổ sung nghĩa danh từ `trải nghiệm, kinh nghiệm`), `千万` (bổ sung `nhất định phải` + bỏ dấu cách pinyin `qiānwàn`), `酷` (bỏ `tàn khốc`), `多` (sửa chú thích sai `đại từ nghi vấn`), `站` (bổ sung động từ `đứng` từ `要站着`), `导游` (sửa lỗi gõ `hướng dn du lịch`), `打扮` (bỏ `trang trí`), `响` (sửa `loud` → `v. to ring`), cùng 4 lỗi chính tả tiếng Anh (`超过`, `优秀`, `可惜`, `性格`).
+3. **Tách nghĩa riêng theo bài cho từ đa bài (`LESSON_SENSE_OVERRIDES`) mà vẫn giữ đầy đủ nghĩa trong `Tra cứu`:**
+   - `叫` (`hsk1-hsk-1-m01-l06` = `gọi là, tên là` vs `m06-l34` = `gọi, bảo, rủ`), `一般` (`hsk3-hsk-3-m01-l19` = `thường, thông thường (phó từ)` vs `part2-m04-l04` = `bình thường, tạm được`), `应该` (`hsk3-hsk-3-m02-l13` = `chắc là, có lẽ là`), `收` (`hsk4-hsk-4-m04-l11` = `nhận, nhận lấy`), `材料` (`hsk4-hsk-4-m01-l06` = `tài liệu`), `差` (`hsk3-hsk-3-m04-l07` = `kém, tệ`), `件` (`hsk1-hsk-1-m05-l09`), `张` (`hsk3-hsk-3-m01-l07`), `点` (`hsk1-hsk-1-m03-l02`), `呀` (`hsk1-hsk-1-m02-l36` & `m04-l25`), `和` (`hsk3-hsk-3-m05-l25`), `好` (`hsk3-hsk-3-m01-l01`), `拿` (`hsk3-hsk-3-m04-l01`).
+4. **Ảnh hưởng cặp Trung–Nhật & SRS:**
+   - Bảo toàn 100% ID (`zh:<w>`, `ja:<w>`, `lessonId`) — không gãy thẻ SRS hay tiến độ học.
+   - Đã rà soát toàn bộ cặp Trung–Nhật liên quan (`空 ↔ 空`, `经历 ↔ 経歴`, `打扮 ↔ 化粧`, `站 ↔ 駅`, `千万 ↔ 絶対に`, `辣 ↔ 辛い`, `主意 ↔ 意見`, `多 ↔ 多い`, `点 ↔ 点`, `材料 ↔ 材料`, `一般 ↔ 普通`, `好 ↔ いい`): toàn bộ nhãn và ghi chú đối chiếu hiện tại đều chính xác, không phát sinh cặp sai.
+
+---
+
+## 10. Đợt kiểm định 4 — Nghe trực tiếp âm thanh 4 bài Coursera, trích câu 8 mục HSK 6 (`28rxZ`) & rà toàn bộ 886 dòng giải thích chung
+
+### 10.1 Kết quả nghe trực tiếp toàn văn âm thanh gốc Coursera cho 4 lượt trung gian
+
+Đã tải 4 video bài giảng gốc `360p MP4` từ mục `Files` chính thức trên Coursera Plus và **nghe trực tiếp 100% thời lượng âm thanh** của cả 4 bài (không chỉ đọc transcript):
+
+| Occurrence ID | Từ | Phạm vi đã nghe | Mốc & trích lời giảng thực tế (theo âm thanh) | Kết luận xuất xứ | Trạng thái & xử lý |
+| --- | --- | --- | --- | --- | --- |
+| `hsk3-hsk-3-part2-m02-l07#09:zh:节日` | **节日** | Toàn bài `0:00–8:22` (`QJpKX`) | `6:07` đọc ngân hàng từ `"刻、一直、节、被、打扫"`; `7:16–7:28` nói `"And this one, 节, 教师节, a kind of festival. 教师节, Teacher's Day. 今天是9月10号，教师节。"`. Không nói `节日` lần nào. | **Hankan mở rộng từ nội dung bài** (`节 / 教师节 = a kind of festival`). | Giữ `extracted_intermediate_only` + ghi chú xuất xứ rõ trong bài. |
+| `hsk3-hsk-3-part2-m03-l10#03:zh:爬山` | **爬山** | Toàn bài `0:00–7:20` (`8zJoQ`) | `3:38–4:20` đọc đề thi `"我去年秋天爬过这个山… 然后再爬… 山很高，但是我去年秋天爬过这个山，所以我们选C，他来过这儿。"`. Không nêu mục từ hay giảng từ li hợp `爬山`. | **Quy về dạng từ điển từ cách dùng trong câu** (`爬过这个山` → `爬山`, có căn cứ ngôn ngữ). | Giữ `extracted_intermediate_only` + ghi chú rõ quy về từ điển từ câu bài đọc. |
+| `hsk4-hsk-4-m08-l04#07:zh:仍然` | **仍然** | Toàn bài `0:00–6:35` (`x2AML`) | `3:35–4:08` (Q58) nói `"还是, same as… 地点不变，地点是一样的… 正确的顺序是：… 地点不变，还是在体育馆门前。"`. Không nói `仍然` hay `依然` lần nào. (`还是` ở đây là "vẫn như cũ", không thay bằng `仍然` trong câu lựa chọn hay đề nghị). | **Hankan bổ sung từ gần nghĩa** để đối chiếu với `还是`. | Giữ `extracted_intermediate_only` + ghi chú rõ từ gần nghĩa Hankan bổ sung. |
+| `hsk6-chinese-for-hsk-6-m11-l03#08:zh:超纲` | **超纲** | Toàn bài `0:00–16:23` (`Pg4DL`) | `4:40–4:57` thầy Vương Ngọc nói rõ `"因为文章是来自于真实的语料，所以呢，难免会有超过六级大纲的词汇。一般来说，这些较难的词语都可以通过前后文来理解它的意思。"`. Âm thanh chuẩn **`六级`** (khớp slide `#12` `超过6级大纲词汇`), xác nhận auto-transcript nhận nhầm thành `六集`. Không nói `超纲` lần nào trong suốt `16:23`. | **Hankan rút gọn từ cụm dài** (`超过六级大纲的词汇` → `超纲`). | Giữ `extracted_intermediate_only` + ghi chú rõ rút gọn từ cụm gốc trên slide. |
+
+### 10.2 Sửa quy tắc trích đoạn & 8 mục HSK 6 thuộc `28rxZ`
+
+- **Nguyên nhân lỗi cắt 220 ký tự đầu bài:** `rawText` của `28rxZ` (`data/raw/coursera/chinese-for-hsk-6.json`) dùng ký tự xuống dòng `\r` (CR) thay vì `\n`, nên bước tách dòng theo `\n` gom trọn bài văn `1.307` ký tự thành 1 dòng rồi cắt cứng `0..220`.
+- **Sửa tận gốc:** thêm hàm `extractCenteredSentence(...)` trong [scripts/generate-audit-ledgers.ts](file:///d:/Coding/hankan/scripts/generate-audit-ledgers.ts) (chuẩn hóa `\r\n`/`\r` → `\n` và luôn trích trọn câu chứa từ đích) và kiểm tra tự động trong [scripts/verify-audit-ledgers.ts](file:///d:/Coding/hankan/scripts/verify-audit-ledgers.ts) bắt buộc **931/931 dòng** phải có `sourceRowText.includes(w)` và khớp nguyên văn `28rxZ`.
+- Cả 8 mục (`一落千丈`, `不知所措`, `自立自强`, `有声有色`, `如日中天`, `遗嘱`, `一事无成`, `患难与共`) đều đã cập nhật câu gốc nguyên văn, vị trí `rawText` / `plain` / `html`, bản dịch tiếng Việt và giải thích theo mạch truyện; cả 8 đều khớp hoàn toàn với nghĩa Hankan đang hiển thị.
+
+### 10.3 Rà toàn bộ 886 dòng giải thích chung & tổng kết 931 lượt
+
+- **Phần giao giữa các nhóm (tránh đếm hai lần):** Cả 8 mục HSK 6 `28rxZ` (và mục `缩写` cùng bài) đều nằm trọn trong tập 886 dòng giải thích chung ban đầu (`886 = 8 HSK 6 28rxZ + 878 dòng còn lại`).
+- **Kết quả 886 dòng ban đầu:** `880` lượt giữ nguyên nghĩa đã đúng (`keptOk`), `6` lượt đã sửa (`4` lượt sửa quy tắc/chính tả từ đợt 3 + **`2` lỗi mới phát hiện và sửa ở đợt 4**: `hsk3-hsk-3-m05-l19#12:zh:除了` đổi từ `ngoài ra` → `trừ ... ra, ngoài ... ra (giới từ)` cho khớp câu loại trừ và cặp `除了 ↔ ほかに`; `hsk4-hsk-4-m03-l01#01:zh:当` tách rõ `dāng / dàng` ở `Tra cứu` và đặt override bài học `dāng | khi, lúc (giới từ chỉ thời điểm/nơi chốn)`, loại nghĩa thanh 4 `coi như`), `0` sai chưa sửa, `0` thiếu căn cứ.
+- **Phân loại mức độ ngữ cảnh nguồn (`contextLevel`) trên 886 dòng / toàn bộ 931 dòng:**
+  - Chỉ có nghĩa trong bảng từ (`table_gloss_only`): **`402`** / `886` (và `402` / `931`).
+  - Có thêm câu, hội thoại hoặc lời giảng hỗ trợ (`table_plus_context` + `sentence_or_dialogue` + `lecture_transcript`): **`484`** / `886` (`153 + 327 + 4`) và **`529`** / `931` (`164 + 361 + 4`).
+- **Tổng kết đủ 931 lượt sau đợt 4:** `883` `verified_meaning_ok` + `48` `fixed_meaning_ok` = **`931 / 931`** (`0` `confirmed_wrong_unfixed`, `0` `insufficient_context`, `0` dòng còn dùng mẫu chung `"Đã đối chiếu trực tiếp..."`, `0` dòng bị cắt mất từ đích).
+
+

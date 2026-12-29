@@ -442,7 +442,7 @@ export function HankanApp() {
   }> = [
     { id: 'curriculum', label: 'Lộ trình', mobileLabel: 'Lộ trình', icon: Compass },
     { id: 'hsk', label: 'Học phần HSK', mobileLabel: 'HSK 1–6', icon: Layers },
-    { id: 'n5', label: 'Học phần N5–N4', mobileLabel: 'N5–N4', icon: BookOpen },
+    { id: 'n5', label: 'Học phần JLPT', mobileLabel: 'JLPT', icon: BookOpen },
     { id: 'lookup', label: 'Tra cứu', mobileLabel: 'Tra cứu', icon: Search },
     { id: 'library', label: 'Thư viện', mobileLabel: 'Thư viện', icon: BookMarked },
     {
@@ -456,11 +456,17 @@ export function HankanApp() {
 
   return (
     <div className="min-h-screen lg:grid lg:grid-cols-[240px_minmax(0,1fr)]">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-primary focus:px-3.5 focus:py-2 focus:text-xs focus:font-semibold focus:text-primary-foreground focus:shadow-lg"
+      >
+        Bỏ qua đến nội dung chính
+      </a>
       {/* Persistent Desktop / Landscape-Tablet Ink-Navy Rail */}
       <aside className="hidden lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:border-r lg:border-rail-border lg:bg-rail lg:py-6 lg:pr-4 lg:pl-[max(1rem,env(safe-area-inset-left))] lg:pb-[max(1.5rem,env(safe-area-inset-bottom))] lg:text-rail-fg">
         <div className="border-b border-rail-border px-2 pb-4">
           <div className="text-xl font-extrabold tracking-tight text-white">漢缶 Hankan</div>
-          <div className="mt-0.5 whitespace-nowrap text-xs text-rail-muted">HSK 1–6 ↔ JLPT N5–N4</div>
+          <div className="mt-0.5 whitespace-nowrap text-xs text-rail-muted">HSK 1–6 ↔ JLPT N5–N3</div>
         </div>
 
         <nav aria-label="Điều hướng chính" className="mt-5 flex flex-col gap-1">
@@ -574,7 +580,7 @@ export function HankanApp() {
 
         {/* Stacked compact nav strip on phones (< 768px) */}
         <div className="border-t border-rail-border md:hidden">
-          <nav aria-label="Điều hướng chính di động" className="hsk-tablist gap-1 px-3 py-1.5">
+          <nav aria-label="Điều hướng chính di động" className="hsk-tablist gap-0.5 px-2 py-1">
             {navItems.map((item) => {
               const active = tab === item.id;
               return (
@@ -583,7 +589,7 @@ export function HankanApp() {
                   type="button"
                   aria-current={active ? 'page' : undefined}
                   onClick={() => selectNavTab(item.id)}
-                  className={`flex min-h-9 shrink-0 items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold whitespace-nowrap transition-colors ${
+                  className={`flex min-h-10 shrink-0 items-center gap-1 rounded-md px-2 py-1.5 text-[11px] font-semibold whitespace-nowrap transition-colors ${
                     active ? 'bg-rail-elevated text-white' : 'text-rail-muted hover:text-white'
                   }`}
                 >
@@ -601,7 +607,7 @@ export function HankanApp() {
       </header>
 
       {/* Main Uncoated Paper Workspace */}
-      <main className="min-w-0 py-6 pr-[max(1rem,env(safe-area-inset-right))] pb-[max(5rem,env(safe-area-inset-bottom))] pl-[max(1rem,env(safe-area-inset-left))] sm:px-6 lg:px-10">
+      <main id="main-content" tabIndex={-1} className="min-w-0 py-6 pr-[max(1rem,env(safe-area-inset-right))] pb-[max(5rem,env(safe-area-inset-bottom))] pl-[max(1rem,env(safe-area-inset-left))] sm:px-6 lg:px-10 focus:outline-none">
         <div className="mx-auto max-w-6xl">
           {loadError && (
             <div role="alert" className="rounded-xl border border-zh-border bg-zh-soft p-4 text-sm text-zh">
@@ -611,7 +617,7 @@ export function HankanApp() {
 
           {!dataset && !loadError && (
             <div role="status" aria-live="polite" className="py-20 text-center text-sm text-muted-foreground">
-              Đang nạp dữ liệu HSK 1–6 &amp; JLPT N5–N4...
+              Đang nạp dữ liệu HSK 1–6 &amp; JLPT N5–N3...
             </div>
           )}
 
@@ -648,6 +654,7 @@ export function HankanApp() {
                 curriculum={curriculum}
                 index={index}
                 mappingMap={mappingMap}
+                grammarMappingMap={grammarMappingMap}
                 lessonProgress={lessonProgress}
                 srsIds={srsIds}
                 activeLessonId={hskLessonId}
@@ -668,6 +675,8 @@ export function HankanApp() {
             <MinnaN5View
               index={index}
               mappings={effectiveMappings}
+              n3Anchors={curriculum?.n3Anchors ?? []}
+              grammarMappingMap={grammarMappingMap}
               srsIds={srsIds}
               activeLessonNum={n5LessonNum}
               onActiveLessonChange={setN5LessonNum}

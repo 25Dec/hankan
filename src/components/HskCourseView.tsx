@@ -16,6 +16,8 @@ import type {
   CurriculumDataset,
   CurriculumLesson,
   CurriculumStageId,
+  GrammarEntry,
+  GrammarMapping,
   HskGrammarEntry,
   HskWord,
   VocabMapping,
@@ -26,6 +28,7 @@ import {
   getVocabItemSrsKeys,
   groupStageByModules,
   loadGrammarBundle,
+  splitLessonTitle,
   stripLessonPrefix,
   type CurriculumModuleGroup,
   type GrammarBundle,
@@ -47,6 +50,7 @@ export interface HskCourseViewProps {
   curriculum: CurriculumDataset;
   index: SearchIndex;
   mappingMap: Map<string, VocabMapping>;
+  grammarMappingMap: Map<string, GrammarMapping>;
   lessonProgress: LessonProgressRecord[];
   srsIds: Set<string>;
   activeLessonId: string | null;
@@ -63,6 +67,7 @@ export function HskCourseView({
   curriculum,
   index,
   mappingMap,
+  grammarMappingMap,
   lessonProgress,
   srsIds,
   activeLessonId,
@@ -268,46 +273,74 @@ export function HskCourseView({
       })
       .filter((row): row is { h: HskWord; item: (typeof lesson.vocabItems)[number] } => Boolean(row));
 
-    const grammarRows: HskGrammarEntry[] = grammarBundle
+    const grammarRows: Array<{
+      hg: HskGrammarEntry;
+      n3Matches: Array<{ gm: GrammarMapping; jg: GrammarEntry }>;
+    }> = grammarBundle
       ? lesson.grammarItems
-          .map((item) => grammarBundle.hskById.get(item.hskGrammarId))
-          .filter((g): g is HskGrammarEntry => Boolean(g))
+          .map((item) => {
+            const hg = grammarBundle.hskById.get(item.hskGrammarId);
+            if (!hg) return null;
+            const n3Matches = item.grammarMappingIds
+              .map((gmId) => {
+                const gm = grammarMappingMap.get(gmId);
+                const jg = gm ? grammarBundle.jlptById.get(gm.jlptGrammarId) : undefined;
+                return gm && jg && jg.l === 'N3' ? { gm, jg } : null;
+              })
+              .filter((x): x is { gm: GrammarMapping; jg: GrammarEntry } => Boolean(x));
+            return { hg, n3Matches };
+          })
+          .filter((x): x is { hg: HskGrammarEntry; n3Matches: Array<{ gm: GrammarMapping; jg: GrammarEntry }> } => Boolean(x))
       : [];
+
+    const titleParts = splitLessonTitle(lesson.title);
 
     return (
       <div className="space-y-6">
-        <header className="flex flex-col gap-3 border-b border-border pb-4 sm:flex-row sm:items-start sm:justify-between">
-          <div className="flex min-w-0 items-start gap-2.5">
+        <header className="flex flex-col gap-3 border-b border-border pb-4 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex min-w-0 items-start gap-3">
             <Button
               type="button"
               variant="outline"
               size="icon"
               onClick={() => setActiveLessonId(null)}
               aria-label={`Quay lại danh sách module ${stage.title}`}
+              className="mt-0.5 shrink-0"
             >
               <ArrowLeft className="size-4" />
             </Button>
             <div className="min-w-0 space-y-1">
-              <div className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
-                <Badge variant="zh">{stage.title}</Badge>
-                {mod && (
-                  <span className="truncate">
-                    {moduleBadgeText(mod)} · {mod.title}
+              <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+                <h1 className="text-xl font-extrabold tracking-tight text-foreground sm:text-2xl">
+                  {titleParts.main}
+                </h1>
+                {titleParts.sub && (
+                  <span className="text-sm font-normal text-muted-foreground">
+                    {titleParts.sub}
                   </span>
                 )}
                 {isCompleted && (
-                  <Badge variant="ok">
+                  <Badge variant="ok" className="self-center">
                     <Check className="size-3" /> Đã học
                   </Badge>
                 )}
               </div>
-              <h1 className="text-xl font-extrabold tracking-tight text-foreground sm:text-2xl">
-                {stripLessonPrefix(lesson.title)}
-              </h1>
-              <p className="text-xs text-muted-foreground tabular-nums">
-                {vocabRows.length} từ · {lesson.grammarItems.length} ngữ pháp
-                {lesson.slideDialogues?.length ? ` · ${lesson.slideDialogues.length} hội thoại` : ''}
-              </p>
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-muted-foreground tabular-nums">
+                <span className="font-semibold text-zh">{stage.title}</span>
+                {mod && (
+                  <>
+                    <span className="text-border">·</span>
+                    <span className="truncate">
+                      {moduleBadgeText(mod)} · {mod.title}
+                    </span>
+                  </>
+                )}
+                <span className="text-border">·</span>
+                <span>
+                  {vocabRows.length} từ · {lesson.grammarItems.length} ngữ pháp
+                  {lesson.slideDialogues?.length ? ` · ${lesson.slideDialogues.length} hội thoại` : ''}
+                </span>
+              </div>
             </div>
           </div>
 
@@ -433,9 +466,35 @@ export function HskCourseView({
             <p className="text-xs text-muted-foreground">Đang nạp ngữ pháp {lesson.hskLevel}...</p>
           ) : (
             <div className="space-y-3">
-              {grammarRows.map((hg) => (
+              {grammarRows.map(({ hg, n3Matches }) => (
                 <Card key={hg.id} className="p-5">
-                  <HskGrammarContent entry={hg} showSourceLink={false} />
+                  <HskGrammarContent
+                    entry={hg}
+                    showSourceLink={false}
+                    extraBadges={
+                      n3Matches.length > 0 ? <Badge variant="ja">JLPT N3</Badge> : undefined
+                    }
+                  />
+                  {n3Matches.length > 0 && (
+                    <div className="mt-3 space-y-1.5 border-t border-border-subtle pt-3">
+                      {n3Matches.map(({ gm, jg }) => (
+                        <div
+                          key={gm.id}
+                          className="rounded-md border border-ja-border bg-ja-soft/60 px-3 py-2 text-xs"
+                        >
+                          <div className="flex flex-wrap items-baseline justify-between gap-2">
+                            <span className="font-bold text-ja">↔ {jg.t}</span>
+                            {jg.syn && (
+                              <span className="font-mono text-[11px] text-foreground/80">
+                                {jg.syn.split('\n')[0]}
+                              </span>
+                            )}
+                          </div>
+                          {gm.note && <p className="mt-0.5 text-foreground/85">{gm.note}</p>}
+                        </div>
+                      ))}
+                    </div>
+                  )}
                 </Card>
               ))}
             </div>

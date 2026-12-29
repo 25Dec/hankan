@@ -1,5 +1,6 @@
 export type HskLevel = 'HSK 1' | 'HSK 2' | 'HSK 3' | 'HSK 4' | 'HSK 5' | 'HSK 6';
 export type JlptLevel = 'N5' | 'N4';
+export type JlptGrammarLevel = 'N5' | 'N4' | 'N3';
 export type KanjiJlptLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1';
 export type MappingStatus = 'mapped' | 'unmapped';
 export type UnmappedReason = 'outside_n5_n4_scope' | 'no_n5_n4_equivalent';
@@ -36,15 +37,19 @@ export interface YouTubeSourceRef {
   playlistId:
     | 'PLbBhikLbVlB0GaIO_rfgGtkTqSS70lS_k'
     | 'PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5'
-    | 'PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn';
+    | 'PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn'
+    | 'local-n3-dung-mori'
+    | 'local-n3-suki-part1';
   playlistTitle: string;
-  jlptLevel: JlptLevel;
+  jlptLevel: JlptGrammarLevel;
   kind: 'vocab' | 'grammar';
   videoIndex: number;
   videoId: string;
   videoTitle: string;
   videoUrl: string;
   minnaLesson?: number;
+  channel?: string;
+  timestamp?: string;
   extractionMethod: 'transcript' | 'captions+normalized' | 'description' | 'video_frames';
 }
 
@@ -86,7 +91,7 @@ export interface VocabMapping {
 
 export interface GrammarEntry {
   id: string;
-  l: JlptLevel;
+  l: JlptGrammarLevel;
   t: string;
   syn: string;
   ex: string;
@@ -326,6 +331,17 @@ export interface JlptPathAnchor {
   samplePairs: string[];
 }
 
+export interface N3PathAnchor {
+  id: string;
+  ch: number;
+  lesson: string;
+  title: string;
+  afterHskLessonId: string;
+  grammarIds: string[];
+  sharedGrammar: number;
+  sourceLabel: string;
+}
+
 export interface CurriculumDataset {
   version: 2;
   generatedAt: string;
@@ -338,4 +354,5 @@ export interface CurriculumDataset {
   totalUnmappedGrammar: number;
   stages: CurriculumStage[];
   jlptAnchors?: JlptPathAnchor[];
+  n3Anchors?: N3PathAnchor[];
 }

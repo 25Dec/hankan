@@ -43,6 +43,24 @@ export function stripLessonPrefix(title: string): string {
     .trim();
 }
 
+/** Split an HSK lesson title into its bold Chinese headline and calmer Pinyin/English subtitle. */
+export function splitLessonTitle(rawTitle: string): { main: string; sub: string } {
+  const clean = stripLessonPrefix(rawTitle);
+  const paren = clean.match(
+    /^(.+?)\s*[（(]\s*(?:Lesson\s*\d+\s*)?([A-Za-zÀ-ỹ\u0100-\u024f\u1e00-\u1eff][^）)]*?)\s*[)）]$/,
+  );
+  if (paren && /[\u4e00-\u9fff]/.test(paren[1])) {
+    return { main: paren[1].trim(), sub: paren[2].trim() };
+  }
+  const inline = clean.match(
+    /^([\u4e00-\u9fff\u3000-\u303f\uff00-\uffef\d\s?!,.:;“”‘’《》【】、，。？！…—·-]+?)\s*([A-Za-zÀ-ỹ\u0100-\u024f\u1e00-\u1eff].*)$/,
+  );
+  if (inline && /[\u4e00-\u9fff]/.test(inline[1])) {
+    return { main: inline[1].trim(), sub: inline[2].trim() };
+  }
+  return { main: clean, sub: '' };
+}
+
 /** Tidy raw Coursera module titles (e.g. "Week1 Hobbies" -> "Week 1 Hobbies"). */
 export function normalizeModuleTitle(title: string, moduleIndex: number): string {
   return (title || `Module ${moduleIndex}`)

@@ -21,29 +21,45 @@ export interface LinearPathUnitProps {
   onOpenNode: (node: PathNode) => void;
 }
 
-// Fixed 320px winding river matches HeyChina's centered S-curve cleanly on 390px mobile through desktop
-const PATH_WIDTH = 320;
-const CENTER_X = 160;
-const OFFSET_X = 76;
+// 344px winding river keeps 212px full-title captions strictly inside [0, 344] from 360px mobile to desktop
+const PATH_WIDTH = 344;
+const CENTER_X = 172;
+const OFFSET_X = 66;
+const CAPTION_WIDTH = 212;
 const TOP_Y = 58;
-const ROW_STEP = 132;
-const BOTTOM_PAD = 72;
+const BASE_ROW_STEP = 136;
+const EXTRA_LINE_STEP = 18;
+const BASE_BOTTOM_PAD = 76;
 
 // Alternating Center -> Left -> Center -> Right rhythm
 const X_PATTERN = [0, -1, 0, 1] as const;
 
-function nodePoint(idx: number): { x: number; y: number } {
-  const dir = X_PATTERN[idx % X_PATTERN.length];
-  return {
-    x: CENTER_X + dir * OFFSET_X,
-    y: TOP_Y + idx * ROW_STEP,
-  };
+/** Estimate wrapped line count for a full title inside CAPTION_WIDTH (CJK glyphs count ~1.6x wider). */
+function estimateTitleLines(title: string): number {
+  let units = 0;
+  for (const ch of title) {
+    units += /[\u3000-\u9fff\uff00-\uffef]/.test(ch) ? 1.65 : 1;
+  }
+  return Math.max(1, Math.ceil(units / 26));
+}
+
+function buildNodePoints(nodes: PathNode[]): Array<{ x: number; y: number; extraLines: number }> {
+  const pts: Array<{ x: number; y: number; extraLines: number }> = [];
+  let y = TOP_Y;
+  for (let i = 0; i < nodes.length; i++) {
+    const dir = X_PATTERN[i % X_PATTERN.length];
+    const extraLines = Math.max(0, estimateTitleLines(nodes[i].title) - 2);
+    pts.push({ x: CENTER_X + dir * OFFSET_X, y, extraLines });
+    y += BASE_ROW_STEP + extraLines * EXTRA_LINE_STEP;
+  }
+  return pts;
 }
 
 /** Smooth HeyChina-style quarter-arc S-turn between consecutive node centers. */
-function segmentPathD(idx: number): string {
-  const a = nodePoint(idx);
-  const b = nodePoint(idx + 1);
+function segmentPathD(
+  a: { x: number; y: number },
+  b: { x: number; y: number },
+): string {
   const dx = b.x - a.x;
   const dy = b.y - a.y;
   const leavingCenter = a.x === CENTER_X;
@@ -68,7 +84,11 @@ export function LinearPathUnit({
   const doneCount = unit.nodes.filter((n) => progressMap.has(n.id)).length;
   const totalCount = unit.nodes.length;
   const allDone = totalCount > 0 && doneCount === totalCount;
-  const svgHeight = TOP_Y + Math.max(0, totalCount - 1) * ROW_STEP + BOTTOM_PAD;
+  const points = buildNodePoints(unit.nodes);
+  const lastPt = points[points.length - 1];
+  const svgHeight = lastPt
+    ? lastPt.y + BASE_BOTTOM_PAD + lastPt.extraLines * EXTRA_LINE_STEP
+    : TOP_Y + BASE_BOTTOM_PAD;
 
   return (
     <section aria-label={`${unit.code} ${unit.title}`} className="space-y-3">
@@ -136,14 +156,14 @@ export function LinearPathUnit({
         {/* Inline Unit Bridge Overview Drawer */}
         {showOverview && (
           <div className="border-t border-border-subtle bg-muted/35 px-4 py-3.5 text-xs sm:px-5">
-            {unit.anchors.length === 0 ? (
+            {unit.anchors.length === 0 && unit.n3Anchors.length === 0 ? (
               <p className="text-muted-foreground">
-                Unit này gồm {unit.hskCount} bài giảng thuần HSK (chưa có bài Minna N5–N4 gắn trực tiếp).
+                Unit này gồm {unit.hskCount} bài giảng thuần HSK (chưa có bài JLPT gắn trực tiếp).
               </p>
             ) : (
               <div className="space-y-2">
                 <div className="font-semibold text-foreground">
-                  Cầu nối xen kẽ trong {unit.code} ({unit.anchors.length} bài Minna · {unit.jlptCount} video)
+                  Cầu nối xen kẽ trong {unit.code} ({unit.jlptCount} bước JLPT)
                 </div>
                 <ul className="space-y-1.5">
                   {unit.anchors.map(({ anchor, hskLesson }) => (
@@ -165,6 +185,24 @@ export function LinearPathUnit({
                           {anchor.samplePairs.length > 0 ? ` (${anchor.samplePairs.join(', ')})` : ''}
                         </span>
                       )}
+                    </li>
+                  ))}
+                  {unit.n3Anchors.map(({ anchor, hskLesson }) => (
+                    <li
+                      key={anchor.id}
+                      className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 text-muted-foreground"
+                    >
+                      <span className="font-semibold text-zh">
+                        {stripLessonPrefix(hskLesson.title)}
+                      </span>
+                      <span>→</span>
+                      <span className="font-semibold text-ja">
+                        N3 {anchor.lesson}: {anchor.title}
+                      </span>
+                      <span className="tabular-nums text-[11px]">
+                        · {anchor.grammarIds.length} ngữ pháp
+                        {anchor.sharedGrammar > 0 ? ` (chung ${anchor.sharedGrammar} NP)` : ''}
+                      </span>
                     </li>
                   ))}
                 </ul>
@@ -204,7 +242,7 @@ export function LinearPathUnit({
               return (
                 <path
                   key={`${node.id}->${nextNode.id}`}
-                  d={segmentPathD(idx)}
+                  d={segmentPathD(points[idx], points[idx + 1])}
                   fill="none"
                   stroke={strokeColor}
                   strokeWidth={2.5}
@@ -217,7 +255,7 @@ export function LinearPathUnit({
 
           {/* Positioned Path Nodes */}
           {unit.nodes.map((node, idx) => {
-            const pt = nodePoint(idx);
+            const pt = points[idx];
             const isDone = progressMap.has(node.id);
             const isActive = node.id === activeNodeId;
             const isHsk = node.kind === 'hsk';
@@ -267,6 +305,10 @@ export function LinearPathUnit({
                 }
                 return `${jlptLevel} · Bài ${anchor.minnaLesson}`;
               }
+              if (node.n3Step) {
+                const { anchor } = node.n3Step;
+                return `N3 · ${anchor.grammarIds.length} NP${anchor.sharedGrammar > 0 ? ` · chung ${anchor.sharedGrammar}` : ''}`;
+              }
               return node.badge;
             })();
 
@@ -280,13 +322,13 @@ export function LinearPathUnit({
                   left: pt.x,
                   top: pt.y,
                   transform: 'translate(-50%, -36px)',
-                  width: 152,
+                  width: CAPTION_WIDTH,
                 }}
               >
                 {/* Floating "Tiếp theo" cue positioned above node so circle stays dead-center on (pt.x, pt.y) */}
                 {isActive && (
                   <span
-                    className={`pointer-events-none absolute -top-6 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border px-2 py-0.5 text-[10px] font-bold tracking-wide uppercase ${
+                    className={`pointer-events-none absolute -top-6 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border px-2 py-0.5 text-[11px] font-bold tracking-wide uppercase ${
                       isHsk
                         ? 'border-zh-border bg-zh-soft text-zh'
                         : 'border-ja-border bg-ja-soft text-ja'
@@ -338,21 +380,21 @@ export function LinearPathUnit({
                     )}
                   </span>
 
-                  {/* Legible Caption masked cleanly over dashed S-curve */}
-                  <span className="mt-1.5 max-w-[148px] rounded-sm bg-background/95 px-1.5 py-0.5 text-center">
+                  {/* Legible Full-Title Caption masked cleanly over dashed S-curve */}
+                  <span className="mt-1.5 max-w-[208px] rounded-sm bg-background/95 px-1.5 py-0.5 text-center">
                     <span
-                      className={`block line-clamp-2 text-xs leading-snug ${
+                      className={`block text-balance break-words text-xs leading-snug ${
                         isActive
                           ? 'font-bold text-foreground'
                           : isDone
                             ? 'font-semibold text-foreground'
-                            : 'font-medium text-muted-foreground group-hover:text-foreground'
+                            : 'font-medium text-muted-foreground dark:text-foreground/80 group-hover:text-foreground'
                       }`}
                     >
-                      {node.shortTitle}
+                      {node.title}
                     </span>
                     <span
-                      className={`mt-0.5 block text-[10px] tabular-nums ${
+                      className={`mt-0.5 block text-[11px] tabular-nums ${
                         isHsk ? 'text-zh/85' : 'text-ja/90'
                       }`}
                     >

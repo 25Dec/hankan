@@ -170,7 +170,7 @@ Restrained bamboo-paper neutrals paired with deep forest-pine primary controls a
 ## Layout
 Landscape tablets and desktop (`>= 1024px` / `lg:`) use a two-column CSS grid: a sticky `240px` ink-navy navigation rail (`100vh`) beside a cool-paper reading column (`max-w-6xl mx-auto`). Portrait tablets (`768px–1023px` / `md:`) render a single-line ink-navy top bar with all 5 navigation items inline, preserving 100% width for content. Phones (`< 768px`) collapse into a compact top bar with a horizontally scrollable 5-item tab strip. Safe-area insets (`viewportFit: 'cover'`) are applied to header, rail, main workspace, and fixed toast.
 
-`LessonView` renders mapped vocabulary in a balanced 50/50 two-column hairline-ruled sheet (`TIẾNG TRUNG · HSK` | `TIẾNG NHẬT · JLPT N5–N4`) and collapses unmapped HSK-only words into clean single-band rows. `LookupView` uses a three-column sheet (`minmax(0,1fr) minmax(0,1fr) 168px`) on `lg:`. Tab bars always own their own `border-b border-border` wrapper so active underlines never detach on wrap.
+`LessonView` and `LookupView` both render mapped vocabulary in a balanced 50/50 two-column hairline-ruled sheet (`TIẾNG TRUNG · HSK` | `TIẾNG NHẬT · JLPT N5–N4`) with inline `+ SRS` and relation badges (`Đồng gốc`, `Cùng nghĩa`, `Bẫy chữ`). Tab bars always own their own `border-b border-border` wrapper so active underlines never detach on wrap.
 
 ## Elevation & Depth
 Flat print hierarchy. Cards, dictionary sheets, accordions, inputs, and buttons rely strictly on crisp `1px` borders (`--border`, `--border-subtle`) and tonal surface separation (`--background` vs `--card` vs `--muted`) with zero resting drop shadows.
