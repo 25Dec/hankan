@@ -20,7 +20,7 @@ export const viewport: Viewport = {
   viewportFit: 'cover',
 };
 
-const themeInitScript = `try{var s=localStorage.getItem('color-scheme');if(s==='light'||s==='dark'){document.querySelector('meta[name="color-scheme"]').content=s;document.documentElement.dataset.theme=s;}}catch(e){}`;
+const themeInitScript = `try{var s=localStorage.getItem('color-scheme');if(s==='light'||s==='dark'){document.querySelector('meta[name="color-scheme"]').content=s;document.documentElement.dataset.theme=s;}var f=Number(localStorage.getItem('hankan_font_scale'));if(f===1||f===2)document.documentElement.style.fontSize=f===1?'18px':'20px';}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

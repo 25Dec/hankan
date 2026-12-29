@@ -39,6 +39,7 @@ export function stripLessonPrefix(title: string): string {
   return title
     .replace(/^Lesson\s+\d+\s*/i, '')
     .replace(/^第[一二三四五六七八九十\d]+课\s*/, '')
+    .replace(/(\.{3,}|…+)([A-Za-z])/g, '$1 $2')
     .replace(/\s+/g, ' ')
     .trim();
 }

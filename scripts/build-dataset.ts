@@ -3152,7 +3152,33 @@ async function main() {
   const hanziiGrammarJson = JSON.stringify(hanziiPremiumGrammar);
   await mkdir(join(OUT_DIR, 'hanzii-premium'), { recursive: true });
 
-  const hankanJson = JSON.stringify(hankanDataset);
+  // Deduplicate repeated Coursera/YouTube source objects into a shared sourcePool (~68% smaller hankan.json)
+  const sourcePool: Array<CourseraSourceRef | YouTubeSourceRef> = [];
+  const sourcePoolKeyToIdx = new Map<string, number>();
+  const internSource = (src: CourseraSourceRef | YouTubeSourceRef): number => {
+    const key = JSON.stringify(src);
+    let idx = sourcePoolKeyToIdx.get(key);
+    if (idx === undefined) {
+      idx = sourcePool.length;
+      sourcePool.push(src);
+      sourcePoolKeyToIdx.set(key, idx);
+    }
+    return idx;
+  };
+  const compactHankanDataset = {
+    ...hankanDataset,
+    sourcePool,
+    hsk: hankanDataset.hsk.map(({ sources, ...rest }) => ({
+      ...rest,
+      srcIds: sources.map(internSource),
+    })),
+    jlpt: hankanDataset.jlpt.map(({ sources, ...rest }) => ({
+      ...rest,
+      srcIds: sources.map(internSource),
+    })),
+  };
+
+  const hankanJson = JSON.stringify(compactHankanDataset);
   const curriculumJson = JSON.stringify(curriculumDataset);
   const grammarJson = JSON.stringify(grammarList);
   const hskGrammarJson = JSON.stringify(hskGrammarList);

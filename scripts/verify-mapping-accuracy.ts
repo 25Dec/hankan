@@ -1,12 +1,12 @@
 import assert from 'node:assert/strict';
 import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
+import { hydrateHankanDataset } from '../src/lib/search.ts';
 
 const OUT_DIR = resolve('public/data');
 const DEFAULT_SAMPLE_OUT =
   'C:\\Users\\thien\\.gemini\\antigravity\\scratch\\teamwork_tmp\\b2c28b57-44e1-4dd2-9451-22f18d6583d4\\mapping-sample.json';
 
-const CJK_RE = /[\u3400-\u9fff\uf900-\ufaff]/;
 const REQUIRED_COURSERA_SLUGS = [
   'hsk-1',
   'hsk-2',
@@ -47,12 +47,13 @@ async function main() {
   const sampleOutPath =
     outArgIdx >= 0 && process.argv[outArgIdx + 1] ? process.argv[outArgIdx + 1] : DEFAULT_SAMPLE_OUT;
 
-  const [hankan, curriculum, jlptGrammar, hskGrammar] = await Promise.all([
+  const [hankanRaw, curriculum, jlptGrammar, hskGrammar] = await Promise.all([
     readJson<any>(join(OUT_DIR, 'hankan.json')),
     readJson<any>(join(OUT_DIR, 'curriculum.json')),
     readJson<any[]>(join(OUT_DIR, 'grammar.json')),
     readJson<any[]>(join(OUT_DIR, 'hsk-grammar.json')),
   ]);
+  const hankan = hydrateHankanDataset(hankanRaw) as any;
 
   // Verify preserved LibraryView static assets remain untouched
   for (const preserved of ['kanji.json', 'jp-extras.json', 'specialized/index.json']) {

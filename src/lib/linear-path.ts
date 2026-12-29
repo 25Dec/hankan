@@ -72,7 +72,7 @@ function compactHskNodeLabel(title: string): string {
   return trimmed.length > 34 ? `${trimmed.slice(0, 33).trim()}…` : trimmed;
 }
 
-export function buildStagePathUnits(
+function buildStagePathUnits(
   stage: CurriculumStage,
   jlptAnchors: JlptPathAnchor[] = [],
   n3Anchors: N3PathAnchor[] = [],

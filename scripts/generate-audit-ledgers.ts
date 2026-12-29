@@ -1,11 +1,11 @@
 // Reproducible audit ledger generator for HSK 1-6 vocab occurrences (6,845)
 // and Hanzii grammar (1,735 = 1,530 vip_built + 1 vip_duplicate + 204 free_excluded).
 import assert from 'node:assert/strict';
-import { existsSync } from 'node:fs';
 import { mkdir, readdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { HSK_WORD_FIXES } from './audit-overrides.ts';
+import { hydrateHankanDataset } from '../src/lib/search.ts';
 import {
   HANZII_LINE_PATCHES,
   HANZII_META_PATCHES,
@@ -179,7 +179,7 @@ async function main() {
     rawHanziiHsk,
     priorLedger,
   ] = await Promise.all([
-    readFile(join(OUT_DIR, 'hankan.json'), 'utf8').then((s) => JSON.parse(s)),
+    readFile(join(OUT_DIR, 'hankan.json'), 'utf8').then((s) => hydrateHankanDataset(JSON.parse(s)) as any),
     readFile(join(OUT_DIR, 'curriculum.json'), 'utf8').then((s) => JSON.parse(s)),
     readFile(join(RAW_DIR, 'coursera/hsk-extracted.json'), 'utf8').then((s) => JSON.parse(s)),
     readFile(resolve('scripts/slide-visual-evidence.json'), 'utf8').then(
@@ -197,7 +197,6 @@ async function main() {
 
   const hskMap = new Map<string, any>(hankan.hsk.map((h: any) => [h.id, h]));
   const hanziiHskSet = new Set<string>(rawHanziiHsk.map((x) => x.w?.trim()).filter(Boolean));
-  const restoredKeySet = new Set<string>(COURSERA_RESTORED_OCCURRENCES.map((r) => `${r.targetLessonId}|zh:${r.w}`));
   const restoredByKey = new Map(COURSERA_RESTORED_OCCURRENCES.map((r) => [`${r.targetLessonId}|zh:${r.w}`, r]));
 
   // Load raw Coursera course files keyed by slug
@@ -1012,7 +1011,6 @@ async function main() {
   const updatedHskRows = hankan.hsk.map((h: any) => {
     const prev = priorHskById.get(h.id);
     const multiFix = HSK_MULTI_OCC_WORD_FIXES[h.w];
-    const baseFix = HSK_WORD_FIXES[h.w];
     const restored = COURSERA_RESTORED_OCCURRENCES.find((r) => `zh:${r.w}` === h.id && !prev);
     const status = restored ? 'added' : multiFix ? 'fixed' : prev?.status ?? 'ok';
     return {

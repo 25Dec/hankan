@@ -1,6 +1,6 @@
 ---
 name: Hankan
-description: Modern two-color bilingual print dictionary for parallel HSK 1–6 and JLPT N5–N4 study.
+description: Modern two-color bilingual print dictionary for parallel HSK 1–6 and JLPT N5–N3 study.
 colors:
   paper-bg: "#ecefe9"
   sheet-white: "#f7f8f3"
@@ -168,9 +168,9 @@ Restrained bamboo-paper neutrals paired with deep forest-pine primary controls a
 - **Label** (600, `0.6875rem`, line-height `1.2`, tracking `0.04em`): Uppercase column headers (`TIẾNG TRUNG · HSK`, `TIẾNG NHẬT · JLPT N5–N4`) and compact badges. All counts, progress ratios, and SRS intervals enforce `tabular-nums`.
 
 ## Layout
-Landscape tablets and desktop (`>= 1024px` / `lg:`) use a two-column CSS grid: a sticky `240px` ink-navy navigation rail (`100vh`) beside a cool-paper reading column (`max-w-6xl mx-auto`). Portrait tablets (`768px–1023px` / `md:`) render a single-line ink-navy top bar with all 5 navigation items inline, preserving 100% width for content. Phones (`< 768px`) collapse into a compact top bar with a horizontally scrollable 5-item tab strip. Safe-area insets (`viewportFit: 'cover'`) are applied to header, rail, main workspace, and fixed toast.
+Landscape tablets and desktop (`>= 1024px` / `lg:`) use a two-column CSS grid: a sticky `240px` forest-pine navigation rail (`100vh`) beside a warm-bamboo reading column (`max-w-[1440px] mx-auto`). Portrait tablets (`768px–1023px` / `md:`) render a single-line forest-pine top bar with all 6 navigation items inline, preserving 100% width for content. Phones (`< 768px`) collapse into a compact top bar with a horizontally scrollable 6-item tab strip. Safe-area insets (`viewportFit: 'cover'`) are applied to header, rail, main workspace, and fixed toast.
 
-`LessonView` and `LookupView` both render mapped vocabulary in a balanced 50/50 two-column hairline-ruled sheet (`TIẾNG TRUNG · HSK` | `TIẾNG NHẬT · JLPT N5–N4`) with inline `+ SRS` and relation badges (`Đồng gốc`, `Cùng nghĩa`, `Bẫy chữ`). Tab bars always own their own `border-b border-border` wrapper so active underlines never detach on wrap.
+`LessonView` and `LookupView` both render mapped vocabulary in a balanced 50/50 two-column hairline-ruled sheet (`TIẾNG TRUNG · HSK` | `TIẾNG NHẬT · JLPT N5–N3`) with inline `+ SRS` and relation badges (`Đồng gốc`, `Cùng nghĩa`, `Bẫy chữ`). Tab bars always own their own `border-b border-border` wrapper so active underlines never detach on wrap.
 
 ## Elevation & Depth
 Flat print hierarchy. Cards, dictionary sheets, accordions, inputs, and buttons rely strictly on crisp `1px` borders (`--border`, `--border-subtle`) and tonal surface separation (`--background` vs `--card` vs `--muted`) with zero resting drop shadows.
@@ -183,8 +183,8 @@ Clean architectural rounding without pill bloat:
 - Status and language badges: `6px` radius (`rounded-md`) or compact pills only for rail numeric counters (`rounded-full`).
 
 ## Components
-- **Navigation Rail (`HankanApp`)**: Sticky `240px` `#162236` column (`>= 1024px`) holding wordmark (`漢缶 Hankan`), 5 nav rows (dynamic due-SRS pill in `--zh` shown **only** when `dueCount > 0`), and aligned bottom `Sao lưu` (`h-9`) + theme toggle (`size-9`) controls.
-- **Ruled Bilingual Sheet (`LookupView`, `LessonView`)**: Outer `1px` bordered white sheet with `#eef2f6` uppercase column header strip separating `--zh` and `--ja` tracks, locked CJK headword rows with per-track audio buttons, inline per-word `+ SRS` / `Đã SRS` controls, and full-border `--warn` `Bẫy chữ` callout below every false-friend pair (even when `note` is empty).
+- **Navigation Rail (`HankanApp`)**: Sticky `240px` `#112920` column (`>= 1024px`) holding wordmark (`漢缶 Hankan`), 6 nav rows (dynamic due-SRS pill in `--zh` shown **only** when `dueCount > 0`), font-scale control (`A- / 100% / A+`), and aligned bottom `Sao lưu` (`h-9`) + theme toggle (`size-9`) controls.
+- **Ruled Bilingual Sheet (`LookupView`, `LessonView`)**: Outer `1px` bordered warm-paper sheet with muted uppercase column header strip separating `--zh` and `--ja` tracks, locked CJK headword rows with per-track audio buttons, inline per-word `+ SRS` / `Đã SRS` controls, and full-border `--warn` `Bẫy chữ` callout below every false-friend pair (even when `note` is empty).
 - **Hanzi Stroke Link (`HanziStrokeLink`)**: Individual Chinese characters carry a subtle dotted underline on both desktop and touch (`hover` upgrades to solid) opening `https://www.strokeorder.com/chinese/<ch>` in a new tab with explicit Vietnamese `aria-label`.
 - **Undoable Toast & Backup Preview (`HankanApp`)**: Fixed toast stays `6s` for undoable actions (`Hoàn tác`) and `7s` for errors, with an explicit dismiss button; JSON backup import displays a full-border `--warn` confirmation preview comparing current vs incoming counts before overwriting.
 - **Buttons (`ui/button.tsx`)**: Flat `36px` default height (`32px` compact; `>= 40px` on `pointer: coarse`), crisp `2px` focus-visible ring in `--ring`. Variants: `default` (ink-navy), `outline` (white + `1px --input`), `secondary`, `ghost`, `destructive`, `link` (`--ja`).

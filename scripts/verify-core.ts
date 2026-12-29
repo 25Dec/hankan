@@ -34,7 +34,7 @@ import type {
   VocabMapping,
   YouTubeSourceRef,
 } from '../src/types/vocab.ts';
-import type { LessonProgressRecord, SrsRecord } from '../src/lib/db.ts';
+import type { LessonProgressRecord } from '../src/lib/db.ts';
 
 // 1. Text & Romaji search normalization
 assert.equal(stripDiacritics('Điện thoại diànhuà'), 'dien thoai dianhua');

@@ -14,9 +14,12 @@
     "data:verify": "node scripts/verify-mapping-accuracy.ts",
     "audit:build": "node scripts/generate-audit-ledgers.ts",
     "audit:verify": "node scripts/verify-audit-ledgers.ts",
-    "check": "node scripts/verify-core.ts"
+    "check": "node scripts/verify-core.ts",
+    "android:sync": "next build && cap sync android"
   },
   "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
     "@radix-ui/react-dialog": "^1.1.14",
     "@radix-ui/react-tabs": "^1.1.12",
     "class-variance-authority": "^0.7.1",
@@ -30,6 +33,7 @@
     "ts-fsrs": "^5.2.3"
   },
   "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^22.15.3",
     "@types/react": "^19.1.2",

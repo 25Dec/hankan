@@ -1,9 +1,10 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { Grade } from 'ts-fsrs';
+import { Rating, type Grade } from 'ts-fsrs';
 import {
   Archive,
+  Bell,
   BookMarked,
   BookOpen,
   Compass,
@@ -30,8 +31,20 @@ import {
   type LessonProgressRecord,
   type SrsRecord,
 } from '@/lib/db';
-import { buildSearchIndex, mergeMappings } from '@/lib/search';
+import { buildSearchIndex, hydrateHankanDataset, mergeMappings } from '@/lib/search';
 import { applyGrade, createSrsRecord, isDue } from '@/lib/srs';
+import {
+  buildWidgetQueue,
+  consumePendingWidgetGradesFromNative,
+  DEFAULT_WIDGET_SETTINGS,
+  isAndroidNativeApp,
+  loadWidgetSettings,
+  requestLockscreenNotificationPermission,
+  saveWidgetSettings,
+  showLockscreenStudyNow,
+  syncWidgetQueueToNative,
+  type WidgetSettings,
+} from '@/lib/native-widget-bridge';
 import { Button } from '@/components/ui/button';
 import {
   Dialog,
@@ -123,6 +136,9 @@ export function HankanApp() {
 
   const [toast, setToast] = useState<ToastState | null>(null);
   const [backupOpen, setBackupOpen] = useState(false);
+  const [widgetOpen, setWidgetOpen] = useState(false);
+  const [isAndroidNative, setIsAndroidNative] = useState(false);
+  const [widgetSettings, setWidgetSettings] = useState<WidgetSettings>(DEFAULT_WIDGET_SETTINGS);
   const [pendingImport, setPendingImport] = useState<PendingImport | null>(null);
   const [lookupJump, setLookupJump] = useState<{ word: string; seq: number } | null>(null);
 
@@ -155,6 +171,8 @@ export function HankanApp() {
     setMounted(true);
     setStoredScheme(getStoredScheme());
     setSystemDark(getSystemDark());
+    setIsAndroidNative(isAndroidNativeApp());
+    setWidgetSettings(loadWidgetSettings());
     try {
       const savedScale = Number(localStorage.getItem(FONT_STORAGE_KEY));
       if (savedScale === 0 || savedScale === 1 || savedScale === 2) {
@@ -211,7 +229,7 @@ export function HankanApp() {
     Promise.all([
       fetch('/data/hankan.json').then((r) => {
         if (!r.ok) throw new Error(`Không tải được dữ liệu (HTTP ${r.status})`);
-        return r.json() as Promise<HankanDataset>;
+        return r.json().then((raw) => hydrateHankanDataset(raw as HankanDataset));
       }),
       fetch('/data/curriculum.json')
         .then((r) => (r.ok ? (r.json() as Promise<CurriculumDataset>) : null))
@@ -262,6 +280,67 @@ export function HankanApp() {
     const now = new Date();
     return validSrsCards.filter((c) => isDue(c, now)).length;
   }, [validSrsCards]);
+
+  // Bidirectional Android Widget & Lock-Screen Notification sync
+  useEffect(() => {
+    if (!isAndroidNative || !index) return;
+    const { cards, dueCount: dCount } = buildWidgetQueue(
+      index.hskMap,
+      index.jlptMap,
+      mappingMap,
+      effectiveMappings,
+      validSrsCards,
+      widgetSettings,
+    );
+    void syncWidgetQueueToNative(cards, dCount, widgetSettings);
+  }, [isAndroidNative, index, mappingMap, effectiveMappings, validSrsCards, widgetSettings]);
+
+  useEffect(() => {
+    if (!isAndroidNative || !dataset) return;
+    const applyPendingGrades = async () => {
+      const pending = await consumePendingWidgetGradesFromNative();
+      if (pending.length === 0) return;
+      // Read fresh IndexedDB state so resuming from background never overwrites recently added cards
+      const latest = await loadUserState();
+      const byId = new Map(latest.srsCards.map((c) => [c.mappingId, c]));
+      const updated: SrsRecord[] = [];
+      for (const g of pending) {
+        const base =
+          byId.get(g.mappingId) ??
+          createSrsRecord(
+            { id: g.mappingId, hskId: g.hskId, jlptId: g.jlptId },
+            new Date(g.gradedAt),
+          );
+        const graded = applyGrade(base, Rating.Good, new Date(g.gradedAt));
+        byId.set(g.mappingId, graded);
+        updated.push(graded);
+      }
+      if (updated.length > 0) {
+        await putSrsCardsBatch(updated);
+        setSrsCards([...byId.values()]);
+        showToast(`Đã đồng bộ ${updated.length} thẻ ôn từ Widget/Màn hình khóa.`);
+      }
+    };
+    void applyPendingGrades();
+    const onVis = () => {
+      if (document.visibilityState === 'visible') void applyPendingGrades();
+    };
+    document.addEventListener('visibilitychange', onVis);
+    return () => document.removeEventListener('visibilitychange', onVis);
+  }, [isAndroidNative, dataset]);
+
+  const handleUpdateWidgetSettings = async (patch: Partial<WidgetSettings>) => {
+    let next: WidgetSettings = { ...widgetSettings, ...patch };
+    if (patch.lockscreenEnabled) {
+      const granted = await requestLockscreenNotificationPermission();
+      if (!granted) {
+        showToast('Cần cấp quyền thông báo để hiện thẻ học trên màn hình khóa.', { tone: 'error' });
+        next = { ...next, lockscreenEnabled: false };
+      }
+    }
+    setWidgetSettings(next);
+    saveWidgetSettings(next);
+  };
 
   function handleToggleTheme() {
     const sysDark = getSystemDark();
@@ -546,6 +625,17 @@ export function HankanApp() {
             </button>
           </div>
 
+          {isAndroidNative && (
+            <button
+              type="button"
+              onClick={() => setWidgetOpen(true)}
+              className="flex h-8 w-full items-center justify-center gap-1.5 rounded-md border border-rail-border px-2.5 text-xs font-medium text-rail-muted transition-colors hover:bg-rail-elevated hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
+            >
+              <Bell className="size-3.5" />
+              Widget &amp; Màn hình khóa
+            </button>
+          )}
+
           <div className="flex items-center gap-1.5">
             <button
               type="button"
@@ -603,6 +693,16 @@ export function HankanApp() {
           </nav>
 
           <div className="flex shrink-0 items-center gap-1.5">
+            {isAndroidNative && (
+              <button
+                type="button"
+                onClick={() => setWidgetOpen(true)}
+                aria-label="Widget và Màn hình khóa"
+                className="inline-flex size-9 items-center justify-center rounded-md border border-rail-border text-rail-muted hover:bg-rail-elevated hover:text-white md:size-10"
+              >
+                <Bell className="size-4" />
+              </button>
+            )}
             <button
               type="button"
               onClick={() => handleSetFontScale(((fontScale + 1) % 3) as 0 | 1 | 2)}
@@ -837,6 +937,106 @@ export function HankanApp() {
               />
             </div>
           )}
+        </DialogContent>
+      </Dialog>
+
+      <Dialog open={widgetOpen} onOpenChange={setWidgetOpen}>
+        <DialogContent className="w-[min(92vw,26rem)]">
+          <DialogHeader>
+            <DialogTitle>Widget &amp; Màn hình khóa</DialogTitle>
+            <DialogDescription>
+              Ưu tiên thẻ SRS đến hạn ({dueCount} thẻ), sau đó tự xoay vòng từ vựng theo cấp độ bạn chọn.
+            </DialogDescription>
+          </DialogHeader>
+
+          <div className="space-y-3 text-xs">
+            <label className="flex cursor-pointer items-center justify-between gap-3 rounded-lg border border-border-subtle bg-muted/40 px-3 py-2.5">
+              <span>
+                <strong className="block text-foreground">Thẻ học trên màn hình khóa</strong>
+                <span className="text-muted-foreground">Hiện thông báo im lặng có nút Hiện nghĩa / Đã nhớ</span>
+              </span>
+              <input
+                type="checkbox"
+                checked={widgetSettings.lockscreenEnabled}
+                onChange={(e) => void handleUpdateWidgetSettings({ lockscreenEnabled: e.target.checked })}
+                className="size-4 accent-primary"
+              />
+            </label>
+
+            <label className="flex cursor-pointer items-center justify-between gap-3 rounded-lg border border-border-subtle bg-muted/40 px-3 py-2.5">
+              <span>
+                <strong className="block text-foreground">Ẩn nghĩa mặc định</strong>
+                <span className="text-muted-foreground">Tự nhớ trước rồi bấm Hiện nghĩa kiểm tra</span>
+              </span>
+              <input
+                type="checkbox"
+                checked={widgetSettings.hideMeaningByDefault}
+                onChange={(e) => void handleUpdateWidgetSettings({ hideMeaningByDefault: e.target.checked })}
+                className="size-4 accent-primary"
+              />
+            </label>
+
+            <label className="flex cursor-pointer items-center justify-between gap-3 rounded-lg border border-border-subtle bg-muted/40 px-3 py-2.5">
+              <span>
+                <strong className="block text-foreground">Giờ yên tĩnh (23:00 – 07:00)</strong>
+                <span className="text-muted-foreground">Tạm dừng đổi từ vào ban đêm</span>
+              </span>
+              <input
+                type="checkbox"
+                checked={widgetSettings.quietHoursEnabled}
+                onChange={(e) => void handleUpdateWidgetSettings({ quietHoursEnabled: e.target.checked })}
+                className="size-4 accent-primary"
+              />
+            </label>
+
+            <div className="grid grid-cols-2 gap-2.5">
+              <div className="space-y-1">
+                <span className="font-medium text-muted-foreground">Chu kỳ đổi từ</span>
+                <select
+                  value={widgetSettings.intervalMinutes}
+                  onChange={(e) =>
+                    void handleUpdateWidgetSettings({
+                      intervalMinutes: Number(e.target.value) as 30 | 60 | 120,
+                    })
+                  }
+                  className="h-9 w-full rounded-md border border-input bg-card px-2 text-xs text-foreground"
+                >
+                  <option value={30}>Mỗi 30 phút</option>
+                  <option value={60}>Mỗi 1 giờ</option>
+                  <option value={120}>Mỗi 2 giờ</option>
+                </select>
+              </div>
+              <div className="space-y-1">
+                <span className="font-medium text-muted-foreground">Nguồn xoay vòng</span>
+                <select
+                  value={widgetSettings.fallbackScope}
+                  onChange={(e) =>
+                    void handleUpdateWidgetSettings({
+                      fallbackScope: e.target.value as WidgetSettings['fallbackScope'],
+                    })
+                  }
+                  className="h-9 w-full rounded-md border border-input bg-card px-2 text-xs text-foreground"
+                >
+                  <option value="all">Tất cả HSK ↔ JLPT</option>
+                  <option value="n5">Ưu tiên JLPT N5</option>
+                  <option value="n4">Ưu tiên JLPT N4</option>
+                  <option value="n3">Ưu tiên JLPT N3</option>
+                </select>
+              </div>
+            </div>
+
+            {widgetSettings.lockscreenEnabled && (
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                className="w-full"
+                onClick={() => void showLockscreenStudyNow()}
+              >
+                Hiện thử thẻ trên màn hình khóa ngay
+              </Button>
+            )}
+          </div>
         </DialogContent>
       </Dialog>
 

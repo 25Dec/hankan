@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Hankan</string>
+    <string name="title_activity_main">Hankan</string>
+    <string name="package_name">app.hankan.study</string>
+    <string name="custom_url_scheme">app.hankan.study</string>
+</resources>

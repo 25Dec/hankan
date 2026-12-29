@@ -25,47 +25,74 @@ export interface SearchIndex {
   jlptSearch: Map<string, string>;
 }
 
+export function hydrateHankanDataset(raw: HankanDataset & { sourcePool?: unknown[] }): HankanDataset {
+  const pool = raw.sourcePool;
+  if (!Array.isArray(pool)) return raw;
+  for (const h of raw.hsk as Array<HskWord & { srcIds?: number[] }>) {
+    if (!h.sources && Array.isArray(h.srcIds)) {
+      h.sources = h.srcIds.map((id) => pool[id] as HskWord['sources'][number]).filter(Boolean);
+    }
+  }
+  for (const j of raw.jlpt as Array<JlptWord & { srcIds?: number[] }>) {
+    if (!j.sources && Array.isArray(j.srcIds)) {
+      j.sources = j.srcIds.map((id) => pool[id] as JlptWord['sources'][number]).filter(Boolean);
+    }
+  }
+  return raw;
+}
+
 export function buildSearchIndex(dataset: HankanDataset): SearchIndex {
   const hskMap = new Map<string, HskWord>();
   const jlptMap = new Map<string, JlptWord>();
-  const hskSearch = new Map<string, string>();
-  const jlptSearch = new Map<string, string>();
 
-  for (const h of dataset.hsk) {
-    hskMap.set(h.id, h);
-    const pNoSpace = stripDiacritics(h.p).replace(/\s+/g, '');
-    hskSearch.set(
-      h.id,
-      [
-        h.w,
-        h.trad ?? '',
-        stripDiacritics(h.p),
-        pNoSpace,
-        stripDiacritics(h.m),
-        stripDiacritics(h.mEn ?? ''),
-        h.mJa ?? '',
-      ]
-        .join(' ')
-        .toLowerCase(),
-    );
-  }
+  for (const h of dataset.hsk) hskMap.set(h.id, h);
+  for (const j of dataset.jlpt) jlptMap.set(j.id, j);
 
-  for (const j of dataset.jlpt) {
-    jlptMap.set(j.id, j);
-    const romaji = kanaToRomaji(j.r || j.w);
-    jlptSearch.set(
-      j.id,
-      [j.w, j.r, romaji, romaji.replace(/\s+/g, ''), stripDiacritics(j.m), stripDiacritics(j.mEn ?? '')]
-        .join(' ')
-        .toLowerCase(),
-    );
-  }
+  // Build search haystacks lazily on first Lookup access to keep initial app startup instant
+  let cachedHskSearch: Map<string, string> | null = null;
+  let cachedJlptSearch: Map<string, string> | null = null;
 
   return {
     hskMap,
     jlptMap,
-    hskSearch,
-    jlptSearch,
+    get hskSearch() {
+      if (!cachedHskSearch) {
+        cachedHskSearch = new Map<string, string>();
+        for (const h of dataset.hsk) {
+          const pNoSpace = stripDiacritics(h.p).replace(/\s+/g, '');
+          cachedHskSearch.set(
+            h.id,
+            [
+              h.w,
+              h.trad ?? '',
+              stripDiacritics(h.p),
+              pNoSpace,
+              stripDiacritics(h.m),
+              stripDiacritics(h.mEn ?? ''),
+              h.mJa ?? '',
+            ]
+              .join(' ')
+              .toLowerCase(),
+          );
+        }
+      }
+      return cachedHskSearch;
+    },
+    get jlptSearch() {
+      if (!cachedJlptSearch) {
+        cachedJlptSearch = new Map<string, string>();
+        for (const j of dataset.jlpt) {
+          const romaji = kanaToRomaji(j.r || j.w);
+          cachedJlptSearch.set(
+            j.id,
+            [j.w, j.r, romaji, romaji.replace(/\s+/g, ''), stripDiacritics(j.m), stripDiacritics(j.mEn ?? '')]
+              .join(' ')
+              .toLowerCase(),
+          );
+        }
+      }
+      return cachedJlptSearch;
+    },
   };
 }
 

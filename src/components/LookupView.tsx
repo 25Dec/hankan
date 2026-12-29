@@ -28,6 +28,7 @@ import {
   SELECT_CLS,
   type SearchIndex,
 } from '@/lib/search';
+import { compactVideoLabel } from '@/lib/curriculum';
 import { unmappedSrsId } from '@/lib/srs';
 import { speakText } from '@/lib/text';
 import { HanziStrokeLink } from '@/components/HanziStrokeLink';
@@ -309,11 +310,7 @@ export function LookupView({
                               <span className="text-xs text-muted-foreground">({h.trad})</span>
                             )}
                             <span className="text-xs font-medium text-foreground/80">{h.p}</span>
-                          </div>
-                          <div className="mt-1 flex flex-wrap items-center gap-1.5">
-                            <Badge variant="zh" className="text-[11px]">
-                              {h.level}
-                            </Badge>
+                            <span className="text-[11px] font-semibold text-zh/80">{h.level}</span>
                           </div>
                         </div>
                         <div className="flex shrink-0 items-center gap-1">
@@ -378,11 +375,9 @@ export function LookupView({
                             <span className="truncate text-xs font-medium text-foreground/80" title={j.r}>
                               {j.r}
                             </span>
+                            <span className="text-[11px] font-semibold text-ja/80">JLPT {j.level}</span>
                           </div>
                           <div className="mt-1 flex flex-wrap items-center gap-1.5">
-                            <Badge variant="ja" className="text-[11px]">
-                              JLPT {j.level}
-                            </Badge>
                             <Badge variant="outline" className={`text-[11px] ${meta.badgeClass}`}>
                               {isFF && <AlertTriangle className="size-3" />}
                               {meta.label}
@@ -412,9 +407,10 @@ export function LookupView({
                           target="_blank"
                           rel="noopener noreferrer"
                           className="inline-flex min-h-6 max-w-full min-w-0 items-center gap-1 py-0.5 text-[11px] text-ja hover:underline"
+                          title={j.sources[0].videoTitle}
                         >
                           <ExternalLink className="size-3 shrink-0" />
-                          <span className="min-w-0 truncate">{j.sources[0].videoTitle}</span>
+                          <span className="min-w-0 truncate">{compactVideoLabel(j.sources[0].videoTitle)}</span>
                         </a>
                       )}
                     </div>
@@ -540,8 +536,8 @@ export function LookupView({
                   </p>
                 )}
                 {j.sources[0] && (
-                  <p className="mt-0.5 truncate text-[11px] text-muted-foreground">
-                    {j.sources[0].videoTitle}
+                  <p className="mt-0.5 truncate text-[11px] text-muted-foreground" title={j.sources[0].videoTitle}>
+                    {compactVideoLabel(j.sources[0].videoTitle)}
                   </p>
                 )}
               </div>

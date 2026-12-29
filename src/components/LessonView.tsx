@@ -309,7 +309,6 @@ export function LessonView({
   const mappedVocabRows = vocabRows.filter((r) => r.mappedPairs.length > 0);
   const unmappedVocabRows = vocabRows.filter((r) => r.mappedPairs.length === 0);
   const mappedVocabCount = mappedVocabRows.length;
-  const unmappedVocabCount = unmappedVocabRows.length;
   const titleParts = splitLessonTitle(lesson.title);
 
   return (

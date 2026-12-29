@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_bg">#16231D</color>
+    <color name="widget_border">#243D32</color>
+    <color name="widget_btn_bg">#1E352B</color>
+    <color name="widget_primary_bg">#63C998</color>
+    <color name="widget_primary_fg">#0A1A13</color>
+    <color name="widget_ink">#D7E3DC</color>
+    <color name="widget_muted">#8EB09F</color>
+    <color name="widget_zh">#FF8A7A</color>
+    <color name="widget_ja">#69C4DC</color>
+    <color name="widget_warn">#F0B95C</color>
+    <color name="widget_warn_bg">#2A2110</color>
+</resources>

@@ -44,7 +44,7 @@ function subscribe(onStoreChange: () => void): () => void {
   return () => window.removeEventListener(SYNC_EVENT, onStoreChange);
 }
 
-export function useSentenceHighlight(): [boolean, () => void] {
+function useSentenceHighlight(): [boolean, () => void] {
   const enabled = useSyncExternalStore(subscribe, readSnapshot, () => true);
 
   const toggle = useCallback(() => {
