@@ -87,7 +87,7 @@ async function main() {
   }
 
   for (const j of hankan.jlpt) {
-    assert.ok(j.level === 'N5' || j.level === 'N4', `JLPT vocab out of N5-N4 scope: ${j.id} (${j.level})`);
+    assert.ok(j.level === 'N5' || j.level === 'N4' || j.level === 'N3', `JLPT vocab out of N5-N3 scope: ${j.id} (${j.level})`);
     assert.ok(Array.isArray(j.sources) && j.sources.length > 0, `JlptWord missing sources: ${j.id}`);
   }
   for (const jg of jlptGrammar) {
@@ -353,6 +353,31 @@ async function main() {
       assert.ok(jlptGrammarMap.has(gid), `Dangling N3 grammarId ${gid} in ${a.id}`);
     }
   });
+
+  // N3 Udemy vocab & curated Tier-1 Hanzi/Shinjitai mapping regressions
+  const n3VocabWords = hankan.jlpt.filter((j: any) => j.level === 'N3');
+  assert.equal(n3VocabWords.length, 567, `Expected 567 net-new N3 JlptWord entries, got ${n3VocabWords.length}`);
+  assert.ok(
+    Array.isArray(curriculum.n3VocabAnchors) && curriculum.n3VocabAnchors.length === 10,
+    `Expected 10 n3VocabAnchors, got ${curriculum.n3VocabAnchors?.length}`,
+  );
+  const n3WordIdSet = new Set<string>(n3VocabWords.map((j: any) => j.id));
+  const n3VocabMaps = hankan.mappings.filter((m: any) => n3WordIdSet.has(m.jlptId));
+  assert.ok(n3VocabMaps.length >= 130, `Expected >=130 Tier-1 N3 vocab mappings, got ${n3VocabMaps.length}`);
+  for (const m of n3VocabMaps) {
+    assert.ok(
+      m.reason === 'hanzi_exact' || m.reason === 'hanzi_norm',
+      `Unexpected non-Hanzi N3 mapping reason on ${m.id}: ${m.reason}`,
+    );
+  }
+  const mapByPair = new Map<string, any>(hankan.mappings.map((m: any) => [`${m.hskId}|${m.jlptId}`, m]));
+  for (const ffPair of ['zh:迷惑|ja:迷惑', 'zh:检讨|ja:検討', 'zh:深刻|ja:深刻', 'zh:别人|ja:別人', 'zh:贩卖|ja:販売']) {
+    const m = mapByPair.get(ffPair);
+    assert.equal(m?.kind, 'false_friend', `Expected N3 false_friend for ${ffPair}, got ${m?.kind}`);
+    assert.ok(m?.note && m.note.length > 10, `Missing distinction note on N3 false_friend ${ffPair}`);
+  }
+  assert.equal(mapByPair.get('zh:突然|ja:突然')?.kind, 'cognate', 'Expected 突然 <-> 突然 to be cognate');
+  assert.equal(mapByPair.get('zh:可能|ja:可能')?.kind, 'cognate', 'Expected 可能 <-> 可能 to be cognate');
 
   const hanziiGram = await readJson<any[]>(join(OUT_DIR, 'hanzii-premium/grammar.json'));
   assert.equal(hanziiGram.length, 1530, `Expected 1530 Hanzii grammar entries, got ${hanziiGram.length}`);

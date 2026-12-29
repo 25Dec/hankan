@@ -528,10 +528,10 @@ export function SrsView({
                     ) : (
                       <div className="flex flex-col justify-center border-t border-border-subtle bg-muted/35 p-4 text-xs text-muted-foreground sm:border-l sm:border-t-0">
                         <span className="text-sm font-semibold text-foreground">
-                          Chưa map JLPT (ngoài phạm vi N5–N4)
+                          Chưa map JLPT (ngoài phạm vi N5–N3)
                         </span>
                         <span className="mt-1 leading-relaxed">
-                          Thẻ này nằm trên trục {currentHsk.level} và chưa có mục tương ứng trong 4 playlist JLPT N5–N4.
+                          Thẻ này nằm trên trục {currentHsk.level} và chưa có mục tương ứng trong dữ liệu JLPT N5–N3.
                         </span>
                       </div>
                     )}

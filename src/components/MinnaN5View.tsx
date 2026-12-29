@@ -16,13 +16,19 @@ import type {
   GrammarMapping,
   JlptGrammarLevel,
   N3PathAnchor,
+  N3VocabCourseDataset,
   N5CourseDataset,
   VocabMapping,
 } from '@/types/vocab';
 import type { SearchIndex } from '@/lib/search';
 import { loadGrammarBundle, type GrammarBundle } from '@/lib/curriculum';
 import { speakText, stripDiacritics } from '@/lib/text';
-import { getCachedMinnaCourse, loadMinnaCourse } from '@/lib/linear-path';
+import {
+  getCachedMinnaCourse,
+  getCachedN3VocabCourse,
+  loadMinnaCourse,
+  loadN3VocabCourse,
+} from '@/lib/linear-path';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
@@ -54,6 +60,9 @@ export function MinnaN5View({
   const [selectedLevel, setSelectedLevel] = useState<JlptGrammarLevel>(() =>
     activeLessonNum && activeLessonNum >= 26 ? 'N4' : 'N5',
   );
+  const [n3Mode, setN3Mode] = useState<'vocab' | 'grammar'>('vocab');
+  const [activeN3VocabLesson, setActiveN3VocabLesson] = useState<number | null>(null);
+  const [n3VocabCourse, setN3VocabCourse] = useState<N3VocabCourseDataset | null>(() => getCachedN3VocabCourse());
   const [activeN3Id, setActiveN3Id] = useState<string | null>(null);
   const [grammarBundle, setGrammarBundle] = useState<GrammarBundle | null>(null);
   const [course, setCourse] = useState<N5CourseDataset | null>(() =>
@@ -74,15 +83,25 @@ export function MinnaN5View({
   useEffect(() => {
     if (selectedLevel === 'N3') {
       setLoadError(null);
-      if (grammarBundle) return;
       let alive = true;
-      loadGrammarBundle()
-        .then((b) => {
-          if (alive) setGrammarBundle(b);
-        })
-        .catch((err) => {
-          if (alive) setLoadError(err instanceof Error ? err.message : String(err));
-        });
+      if (!grammarBundle) {
+        loadGrammarBundle()
+          .then((b) => {
+            if (alive) setGrammarBundle(b);
+          })
+          .catch((err) => {
+            if (alive) setLoadError(err instanceof Error ? err.message : String(err));
+          });
+      }
+      if (!n3VocabCourse) {
+        loadN3VocabCourse()
+          .then((data) => {
+            if (alive) setN3VocabCourse(data);
+          })
+          .catch((err) => {
+            if (alive) setLoadError(err instanceof Error ? err.message : String(err));
+          });
+      }
       return () => {
         alive = false;
       };
@@ -106,7 +125,19 @@ export function MinnaN5View({
     return () => {
       alive = false;
     };
-  }, [selectedLevel, grammarBundle]);
+  }, [selectedLevel, grammarBundle, n3VocabCourse]);
+
+  const filteredN3VocabLessons = useMemo(() => {
+    if (!n3VocabCourse) return [];
+    if (!query.trim()) return n3VocabCourse.lessons;
+    const nq = stripDiacritics(query.trim().toLowerCase());
+    return n3VocabCourse.lessons.filter((l) => {
+      if (stripDiacritics(`bai ${l.lesson} ${l.titleJa} ${l.titleEn}`.toLowerCase()).includes(nq)) return true;
+      return l.vocab.some((v) =>
+        stripDiacritics(`${v.w} ${v.r} ${v.m} ${v.mEn}`.toLowerCase()).includes(nq),
+      );
+    });
+  }, [n3VocabCourse, query]);
 
   const hskGrammarByJlptId = useMemo(() => {
     const map = new Map<string, Array<{ gm: GrammarMapping; hskTitle: string; hskLevel: string }>>();
@@ -178,6 +209,202 @@ export function MinnaN5View({
         Lỗi tải học phần JLPT {selectedLevel}: {loadError}
       </div>
     );
+  }
+
+  // N3 Udemy Vocab & Lesson Reader inside Học phần JLPT
+  if (selectedLevel === 'N3' && activeN3VocabLesson !== null && n3VocabCourse) {
+    const lIdx = n3VocabCourse.lessons.findIndex((l) => l.lesson === activeN3VocabLesson);
+    const activeLessonN3 = lIdx >= 0 ? n3VocabCourse.lessons[lIdx] : null;
+    if (activeLessonN3) {
+      const prevN3L = lIdx > 0 ? n3VocabCourse.lessons[lIdx - 1] : null;
+      const nextN3L = lIdx + 1 < n3VocabCourse.lessons.length ? n3VocabCourse.lessons[lIdx + 1] : null;
+      const hskCount = activeLessonN3.vocab.filter((v) => Boolean(v.hskId)).length;
+      return (
+        <div className="space-y-6">
+          <header className="flex flex-col gap-3 border-b border-border pb-4 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex min-w-0 items-start gap-3">
+              <Button
+                type="button"
+                variant="outline"
+                size="icon"
+                onClick={() => setActiveN3VocabLesson(null)}
+                aria-label="Quay lại danh sách bài từ vựng N3"
+                className="mt-0.5 shrink-0"
+              >
+                <ArrowLeft className="size-4" />
+              </Button>
+              <div className="min-w-0 space-y-1">
+                <h1 className="text-xl font-extrabold tracking-tight text-foreground sm:text-2xl">
+                  Online Japanese N3 · Bài {activeLessonN3.lesson}
+                </h1>
+                <p className="text-xs font-medium text-ja">{activeLessonN3.titleJa}</p>
+                <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-muted-foreground tabular-nums">
+                  <span className="font-semibold text-ja">JLPT N3</span>
+                  <span className="text-border">·</span>
+                  <a href="#n3-udemy-vocab" className="inline-flex min-h-7 items-center py-1 font-medium text-ja hover:underline">
+                    1. Từ vựng ({activeLessonN3.vocab.length})
+                  </a>
+                  <span className="text-border">·</span>
+                  <a href="#n3-udemy-grammar" className="inline-flex min-h-7 items-center py-1 font-medium text-ja hover:underline">
+                    2. Ngữ pháp trong bài ({activeLessonN3.grammar.length})
+                  </a>
+                  {hskCount > 0 && (
+                    <>
+                      <span className="text-border">·</span>
+                      <span>{hskCount} từ chung HSK</span>
+                    </>
+                  )}
+                </div>
+              </div>
+            </div>
+
+            <div className="flex shrink-0 items-center gap-1.5">
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                disabled={!prevN3L}
+                onClick={() => {
+                  if (prevN3L) {
+                    setActiveN3VocabLesson(prevN3L.lesson);
+                    window.scrollTo({ top: 0 });
+                  }
+                }}
+              >
+                <ArrowLeft className="size-3.5" />
+                Bài trước
+              </Button>
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                disabled={!nextN3L}
+                onClick={() => {
+                  if (nextN3L) {
+                    setActiveN3VocabLesson(nextN3L.lesson);
+                    window.scrollTo({ top: 0 });
+                  }
+                }}
+              >
+                Bài tiếp
+                <ArrowRight className="size-3.5" />
+              </Button>
+            </div>
+          </header>
+
+          <section id="n3-udemy-vocab" className="scroll-mt-20 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-base font-bold text-foreground">
+                1. Từ vựng ({activeLessonN3.vocab.length})
+              </h2>
+              <a
+                href={n3VocabCourse.source.courseUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex min-h-7 items-center gap-1 py-1 text-xs font-medium text-ja hover:underline"
+              >
+                <ExternalLink className="size-3.5" />
+                Khóa Udemy N3
+              </a>
+            </div>
+
+            <div className="divide-y divide-border-subtle overflow-hidden rounded-xl border border-border bg-card">
+              {activeLessonN3.vocab.map((v) => {
+                const linked = mappingsByJlpt.get(`ja:${v.w}`) ?? [];
+                const falseFriendPair = linked.find((m) => m.kind === 'false_friend');
+                const nuancePair = !falseFriendPair ? linked.find((m) => Boolean(m.note)) : undefined;
+                return (
+                  <div key={`${activeLessonN3.lesson}-${v.n}-${v.w}`} className="p-4">
+                    <div className="flex flex-wrap items-start justify-between gap-3">
+                      <div className="flex min-w-0 flex-1 flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                        <span className="text-xs font-semibold text-muted-foreground tabular-nums">
+                          #{v.n}
+                        </span>
+                        <HanziStrokeLink
+                          text={v.w}
+                          lang="ja"
+                          className="text-2xl font-bold leading-tight text-ja"
+                        />
+                        {v.r !== v.w && (
+                          <span className="text-sm text-muted-foreground">{v.r}</span>
+                        )}
+                        <span className="rounded border border-border-subtle bg-muted/60 px-1.5 py-0.5 text-[11px] font-medium text-muted-foreground">
+                          {v.pos}
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() => speakText(v.r || v.w, 'ja-JP')}
+                          aria-label={`Phát âm ${v.w}`}
+                          className="inline-flex size-8 [@media(pointer:coarse)]:size-10 items-center justify-center rounded-md text-muted-foreground hover:bg-muted hover:text-ja"
+                        >
+                          <Volume2 className="size-4" />
+                        </button>
+                      </div>
+
+                      {linked.length > 0 && (
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          {linked.slice(0, 3).map((m) => {
+                            const hsk = index.hskMap.get(m.hskId);
+                            if (!hsk) return null;
+                            const inSrs = srsIds.has(m.id);
+                            return (
+                              <button
+                                key={m.id}
+                                type="button"
+                                onClick={() => onToggleSrs(m)}
+                                aria-label={inSrs ? `Gỡ ${hsk.w} - ${v.w} khỏi SRS` : `Thêm ${hsk.w} - ${v.w} vào SRS`}
+                                className={`inline-flex min-h-8 [@media(pointer:coarse)]:min-h-10 items-center gap-1.5 rounded-md border px-2.5 py-1 text-xs font-medium ${
+                                  inSrs
+                                    ? 'border-ok-border bg-ok-soft text-ok'
+                                    : 'border-zh-border bg-zh-soft/60 text-zh hover:bg-zh-soft'
+                                }`}
+                              >
+                                <span>{hsk.level}: {hsk.w}</span>
+                                {inSrs ? <Check className="size-3.5" /> : <Plus className="size-3.5" />}
+                              </button>
+                            );
+                          })}
+                        </div>
+                      )}
+                    </div>
+
+                    <p className="mt-1 text-sm font-medium text-foreground">{v.m}</p>
+                    <p className="mt-0.5 text-xs text-muted-foreground">{v.mEn}</p>
+                    {falseFriendPair && (
+                      <div className="mt-2 flex items-start gap-1.5 rounded-md border border-warn-border bg-warn-soft px-2.5 py-1.5 text-xs text-warn">
+                        <AlertTriangle className="mt-0.5 size-3.5 shrink-0" />
+                        <span>{falseFriendPair.note}</span>
+                      </div>
+                    )}
+                    {nuancePair?.note && (
+                      <p className="mt-1.5 text-xs text-muted-foreground">Lưu ý: {nuancePair.note}</p>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+
+          <section id="n3-udemy-grammar" className="scroll-mt-20 space-y-3 border-t border-border pt-6">
+            <h2 className="text-base font-bold text-foreground">
+              2. Ngữ pháp trong bài ({activeLessonN3.grammar.length})
+            </h2>
+            <div className="divide-y divide-border-subtle overflow-hidden rounded-xl border border-border bg-card">
+              {activeLessonN3.grammar.map((g) => (
+                <div key={`${activeLessonN3.lesson}-g-${g.n}`} className="p-4">
+                  <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                    <span className="text-xs font-semibold text-muted-foreground tabular-nums">#{g.n}</span>
+                    <span className="text-base font-bold text-ja">{g.t}</span>
+                  </div>
+                  <p className="mt-1 text-sm font-medium text-foreground">{g.m}</p>
+                  <p className="mt-0.5 text-xs text-muted-foreground">{g.mEn}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        </div>
+      );
+    }
   }
 
   // N3 Grammar Reader inside Học phần JLPT
@@ -499,7 +726,9 @@ export function MinnaN5View({
         </h1>
         <span className="text-xs text-muted-foreground tabular-nums">
           {selectedLevel === 'N3'
-            ? `${n3Anchors.length} bài ngữ pháp · ${n3TotalPatterns} mẫu`
+            ? n3Mode === 'vocab'
+              ? `${n3VocabCourse?.totalLessons ?? 10} bài Udemy · ${n3VocabCourse?.totalVocab ?? 648} từ · ${n3VocabCourse?.totalGrammar ?? 94} ngữ pháp`
+              : `${n3Anchors.length} bài ngữ pháp · ${n3TotalPatterns} mẫu`
             : course
               ? `${course.totalLessons} bài · ${course.totalVocab} từ · ${course.totalGrammar} ngữ pháp`
               : ''}
@@ -511,7 +740,7 @@ export function MinnaN5View({
           {(['N5', 'N4', 'N3'] as const).map((lvl) => {
             const active = selectedLevel === lvl;
             const label =
-              lvl === 'N5' ? 'N5 · Bài 1–25' : lvl === 'N4' ? 'N4 · Bài 26–50' : `N3 · ${n3Anchors.length} bài NP`;
+              lvl === 'N5' ? 'N5 · Bài 1–25' : lvl === 'N4' ? 'N4 · Bài 26–50' : 'N3 · Từ vựng & NP';
             return (
               <button
                 key={lvl}
@@ -521,6 +750,7 @@ export function MinnaN5View({
                 onClick={() => {
                   setSelectedLevel(lvl);
                   setActiveN3Id(null);
+                  setActiveN3VocabLesson(null);
                   if (lvl === 'N3' && activeLessonNum !== null) onActiveLessonChange(null);
                   setQuery('');
                 }}
@@ -562,51 +792,130 @@ export function MinnaN5View({
       </div>
 
       {selectedLevel === 'N3' ? (
-        <>
-          <div className="grid gap-2.5 sm:grid-cols-[repeat(2,minmax(0,1fr))]">
-            {filteredN3Anchors.map((anchor) => {
-              const linkedCount = anchor.grammarIds.filter(
-                (gid) => (hskGrammarByJlptId.get(gid)?.length ?? 0) > 0,
-              ).length;
-              return (
-                <button
-                  key={anchor.id}
-                  type="button"
-                  onClick={() => {
-                    setActiveN3Id(anchor.id);
-                    window.scrollTo({ top: 0 });
-                  }}
-                  className="group flex min-h-16 w-full min-w-0 items-center justify-between gap-3 overflow-hidden rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-ja-border hover:bg-ja-soft/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-                >
-                  <div className="min-w-0">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="shrink-0 whitespace-nowrap text-sm font-extrabold text-foreground group-hover:text-ja">
-                        {anchor.ch === 10 ? anchor.lesson : `Bài ${anchor.lesson}`}
-                      </span>
-                      <span className="text-xs text-muted-foreground tabular-nums">
-                        {anchor.grammarIds.length} ngữ pháp
-                      </span>
-                    </div>
-                    <p className="mt-1 truncate text-xs text-muted-foreground">{anchor.title}</p>
-                  </div>
-                  <div className="flex shrink-0 items-center gap-2">
-                    {linkedCount > 0 && (
-                      <Badge variant="zh" className="tabular-nums">
-                        {linkedCount} map HSK
-                      </Badge>
-                    )}
-                    <ArrowRight className="size-4 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-ja" />
-                  </div>
-                </button>
-              );
-            })}
+        <div className="space-y-4">
+          <div className="flex flex-wrap items-center gap-2">
+            <Button
+              type="button"
+              size="sm"
+              variant={n3Mode === 'vocab' ? 'default' : 'outline'}
+              onClick={() => {
+                setN3Mode('vocab');
+                setActiveN3Id(null);
+              }}
+            >
+              Từ vựng Udemy · {n3VocabCourse?.totalLessons ?? 10} bài ({n3VocabCourse?.totalVocab ?? 648} từ)
+            </Button>
+            <Button
+              type="button"
+              size="sm"
+              variant={n3Mode === 'grammar' ? 'default' : 'outline'}
+              onClick={() => {
+                setN3Mode('grammar');
+                setActiveN3VocabLesson(null);
+              }}
+            >
+              Ngữ pháp · {n3Anchors.length} bài ({n3TotalPatterns} mẫu)
+            </Button>
           </div>
-          {filteredN3Anchors.length === 0 && (
-            <div className="rounded-xl border border-dashed border-border bg-card p-8 text-center text-sm text-muted-foreground">
-              Không tìm thấy bài ngữ pháp N3 phù hợp với &ldquo;{query}&rdquo;.
-            </div>
+
+          {n3Mode === 'vocab' ? (
+            !n3VocabCourse ? (
+              <div className="py-12 text-center text-sm text-muted-foreground">
+                Đang tải học phần từ vựng JLPT N3...
+              </div>
+            ) : (
+              <>
+                <div className="grid gap-2.5 sm:grid-cols-[repeat(2,minmax(0,1fr))]">
+                  {filteredN3VocabLessons.map((lesson) => {
+                    const hskCount = lesson.vocab.filter((v) => Boolean(v.hskId)).length;
+                    return (
+                      <button
+                        key={lesson.lesson}
+                        type="button"
+                        onClick={() => {
+                          setActiveN3VocabLesson(lesson.lesson);
+                          window.scrollTo({ top: 0 });
+                        }}
+                        className="group flex min-h-16 w-full min-w-0 items-center justify-between gap-3 overflow-hidden rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-ja-border hover:bg-ja-soft/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                      >
+                        <div className="min-w-0">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="shrink-0 whitespace-nowrap text-sm font-extrabold text-foreground group-hover:text-ja">
+                              Bài {String(lesson.lesson).padStart(2, '0')}
+                            </span>
+                            <span className="text-xs text-muted-foreground tabular-nums">
+                              {lesson.vocab.length} từ · {lesson.grammar.length} ngữ pháp
+                            </span>
+                          </div>
+                          <p className="mt-1 truncate text-xs text-muted-foreground">{lesson.titleEn}</p>
+                        </div>
+                        <div className="flex shrink-0 items-center gap-2">
+                          {hskCount > 0 && (
+                            <Badge variant="zh" className="tabular-nums">
+                              {hskCount} chung HSK
+                            </Badge>
+                          )}
+                          <ArrowRight className="size-4 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-ja" />
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+                {filteredN3VocabLessons.length === 0 && (
+                  <div className="rounded-xl border border-dashed border-border bg-card p-8 text-center text-sm text-muted-foreground">
+                    Không tìm thấy bài từ vựng N3 phù hợp với &ldquo;{query}&rdquo;.
+                  </div>
+                )}
+              </>
+            )
+          ) : (
+            <>
+              <div className="grid gap-2.5 sm:grid-cols-[repeat(2,minmax(0,1fr))]">
+                {filteredN3Anchors.map((anchor) => {
+                  const linkedCount = anchor.grammarIds.filter(
+                    (gid) => (hskGrammarByJlptId.get(gid)?.length ?? 0) > 0,
+                  ).length;
+                  return (
+                    <button
+                      key={anchor.id}
+                      type="button"
+                      onClick={() => {
+                        setActiveN3Id(anchor.id);
+                        window.scrollTo({ top: 0 });
+                      }}
+                      className="group flex min-h-16 w-full min-w-0 items-center justify-between gap-3 overflow-hidden rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-ja-border hover:bg-ja-soft/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    >
+                      <div className="min-w-0">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span className="shrink-0 whitespace-nowrap text-sm font-extrabold text-foreground group-hover:text-ja">
+                            {anchor.ch === 10 ? anchor.lesson : `Bài ${anchor.lesson}`}
+                          </span>
+                          <span className="text-xs text-muted-foreground tabular-nums">
+                            {anchor.grammarIds.length} ngữ pháp
+                          </span>
+                        </div>
+                        <p className="mt-1 truncate text-xs text-muted-foreground">{anchor.title}</p>
+                      </div>
+                      <div className="flex shrink-0 items-center gap-2">
+                        {linkedCount > 0 && (
+                          <Badge variant="zh" className="tabular-nums">
+                            {linkedCount} map HSK
+                          </Badge>
+                        )}
+                        <ArrowRight className="size-4 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-ja" />
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+              {filteredN3Anchors.length === 0 && (
+                <div className="rounded-xl border border-dashed border-border bg-card p-8 text-center text-sm text-muted-foreground">
+                  Không tìm thấy bài ngữ pháp N3 phù hợp với &ldquo;{query}&rdquo;.
+                </div>
+              )}
+            </>
           )}
-        </>
+        </div>
       ) : (
         <>
           <div className="grid gap-2.5 sm:grid-cols-[repeat(2,minmax(0,1fr))]">

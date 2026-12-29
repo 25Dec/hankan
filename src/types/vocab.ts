@@ -1,5 +1,6 @@
 export type HskLevel = 'HSK 1' | 'HSK 2' | 'HSK 3' | 'HSK 4' | 'HSK 5' | 'HSK 6';
-export type JlptLevel = 'N5' | 'N4';
+export type MinnaJlptLevel = 'N5' | 'N4';
+export type JlptLevel = 'N5' | 'N4' | 'N3';
 export type JlptGrammarLevel = 'N5' | 'N4' | 'N3';
 export type KanjiJlptLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1';
 export type MappingStatus = 'mapped' | 'unmapped';
@@ -39,7 +40,8 @@ export interface YouTubeSourceRef {
     | 'PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5'
     | 'PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn'
     | 'local-n3-dung-mori'
-    | 'local-n3-suki-part1';
+    | 'local-n3-suki-part1'
+    | 'udemy-n3-vocab';
   playlistTitle: string;
   jlptLevel: JlptGrammarLevel;
   kind: 'vocab' | 'grammar';
@@ -50,7 +52,7 @@ export interface YouTubeSourceRef {
   minnaLesson?: number;
   channel?: string;
   timestamp?: string;
-  extractionMethod: 'transcript' | 'captions+normalized' | 'description' | 'video_frames';
+  extractionMethod: 'transcript' | 'captions+normalized' | 'description' | 'video_frames' | 'pdf_textbook';
 }
 
 export interface HskWord {
@@ -181,6 +183,46 @@ export interface GrammarMapping {
   kind: 'equivalent' | 'partial' | 'contrast';
   score: number;
   note?: string;
+}
+
+export interface N3VocabCourseItem {
+  n: number;
+  w: string;
+  r: string;
+  pos: string;
+  m: string;
+  mEn: string;
+  hskId?: string;
+}
+
+export interface N3VocabCourseGrammarItem {
+  n: number;
+  t: string;
+  mEn: string;
+  m: string;
+}
+
+export interface N3VocabCourseLesson {
+  lesson: number;
+  titleJa: string;
+  titleEn: string;
+  vocab: N3VocabCourseItem[];
+  grammar: N3VocabCourseGrammarItem[];
+}
+
+export interface N3VocabCourseDataset {
+  generatedAt: string;
+  source: {
+    courseTitle: string;
+    provider: string;
+    courseUrl: string;
+    rawFiles: string[];
+  };
+  totalLessons: number;
+  totalVocab: number;
+  totalGrammar: number;
+  hskLinkedVocab: number;
+  lessons: N3VocabCourseLesson[];
 }
 
 export interface HankanDataset {
@@ -324,11 +366,21 @@ export interface CurriculumStage {
 
 export interface JlptPathAnchor {
   minnaLesson: number;
-  jlptLevel: JlptLevel;
+  jlptLevel: MinnaJlptLevel;
   afterHskLessonId: string;
   sharedVocab: number;
   sharedGrammar: number;
   samplePairs: string[];
+}
+
+export interface N3VocabPathAnchor {
+  id: string;
+  lesson: number;
+  titleJa: string;
+  titleEn: string;
+  afterHskLessonId: string;
+  vocabCount: number;
+  mappedHskCount: number;
 }
 
 export interface N3PathAnchor {
@@ -354,5 +406,6 @@ export interface CurriculumDataset {
   totalUnmappedGrammar: number;
   stages: CurriculumStage[];
   jlptAnchors?: JlptPathAnchor[];
+  n3VocabAnchors?: N3VocabPathAnchor[];
   n3Anchors?: N3PathAnchor[];
 }

@@ -156,7 +156,7 @@ export function LinearPathUnit({
         {/* Inline Unit Bridge Overview Drawer */}
         {showOverview && (
           <div className="border-t border-border-subtle bg-muted/35 px-4 py-3.5 text-xs sm:px-5">
-            {unit.anchors.length === 0 && unit.n3Anchors.length === 0 ? (
+            {unit.anchors.length === 0 && unit.n3VocabAnchors.length === 0 && unit.n3Anchors.length === 0 ? (
               <p className="text-muted-foreground">
                 Unit này gồm {unit.hskCount} bài giảng thuần HSK (chưa có bài JLPT gắn trực tiếp).
               </p>
@@ -185,6 +185,24 @@ export function LinearPathUnit({
                           {anchor.samplePairs.length > 0 ? ` (${anchor.samplePairs.join(', ')})` : ''}
                         </span>
                       )}
+                    </li>
+                  ))}
+                  {unit.n3VocabAnchors.map(({ anchor, hskLesson }) => (
+                    <li
+                      key={anchor.id}
+                      className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 text-muted-foreground"
+                    >
+                      <span className="font-semibold text-zh">
+                        {stripLessonPrefix(hskLesson.title)}
+                      </span>
+                      <span>→</span>
+                      <span className="font-semibold text-ja">
+                        Từ vựng N3 · Bài {anchor.lesson} (Udemy)
+                      </span>
+                      <span className="tabular-nums text-[11px]">
+                        · {anchor.vocabCount} từ
+                        {anchor.mappedHskCount > 0 ? ` (${anchor.mappedHskCount} map HSK)` : ''}
+                      </span>
                     </li>
                   ))}
                   {unit.n3Anchors.map(({ anchor, hskLesson }) => (
@@ -259,7 +277,7 @@ export function LinearPathUnit({
             const isDone = progressMap.has(node.id);
             const isActive = node.id === activeNodeId;
             const isHsk = node.kind === 'hsk';
-            const isDiamond = node.kind === 'jlpt_vocab';
+            const isDiamond = node.kind === 'jlpt_vocab' || node.kind === 'jlpt_n3_vocab';
 
             // Active node gets HeyChina-inspired concentric print ring in its language ink
             const outerRingCls = isActive
@@ -282,7 +300,7 @@ export function LinearPathUnit({
               ? Check
               : node.kind === 'hsk'
                 ? BookOpen
-                : node.kind === 'jlpt_vocab'
+                : node.kind === 'jlpt_vocab' || node.kind === 'jlpt_n3_vocab'
                   ? Languages
                   : Sparkles;
 
@@ -304,6 +322,10 @@ export function LinearPathUnit({
                   return `${jlptLevel} · chung ${anchor.sharedVocab} từ${anchor.sharedGrammar > 0 ? `, ${anchor.sharedGrammar} NP` : ''}`;
                 }
                 return `${jlptLevel} · Bài ${anchor.minnaLesson}`;
+              }
+              if (node.n3VocabStep) {
+                const { anchor } = node.n3VocabStep;
+                return `N3 · ${anchor.vocabCount} từ${anchor.mappedHskCount > 0 ? ` · ${anchor.mappedHskCount} map HSK` : ''}`;
               }
               if (node.n3Step) {
                 const { anchor } = node.n3Step;

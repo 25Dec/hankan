@@ -1,0 +1,5983 @@
+{
+  "generatedAt": "2026-12-29T14:27:16.851Z",
+  "source": {
+    "courseTitle": "Online Japanese N3 Course (All 10 lessons)",
+    "provider": "Udemy · Attain Corporation",
+    "courseUrl": "https://www.udemy.com/course/japanese-n3-course/",
+    "rawFiles": [
+      "data/raw/udemy/n3/N3_Course_Vocabulary_List.pdf",
+      "data/raw/udemy/n3/N3_Course_Grammar_List.pdf",
+      "data/raw/udemy/n3/textbooks/N3-1.pdf..N3-10.pdf"
+    ]
+  },
+  "totalLessons": 10,
+  "totalVocab": 648,
+  "totalGrammar": 94,
+  "hskLinkedVocab": 126,
+  "lessons": [
+    {
+      "lesson": 1,
+      "titleJa": "第1課 こちらの本を借りたいんですが、貸し出しは可能でしょうか。",
+      "titleEn": "I'd like to borrow this book, is it possible?",
+      "vocab": [
+        {
+          "n": 1,
+          "w": "完了",
+          "r": "かんりょう",
+          "pos": "n./vi.",
+          "m": "sự xong xuôi; sự kết thúc; sự hoàn thành",
+          "mEn": "completion / to finish"
+        },
+        {
+          "n": 2,
+          "w": "手続き",
+          "r": "てつづき",
+          "pos": "n.",
+          "m": "thủ tục",
+          "mEn": "procedure"
+        },
+        {
+          "n": 3,
+          "w": "返却",
+          "r": "へんきゃく",
+          "pos": "n./vt.",
+          "m": "trả lại (sách, đồ mượn)",
+          "mEn": "return / to return"
+        },
+        {
+          "n": 4,
+          "w": "貸し出し",
+          "r": "かしだし",
+          "pos": "n.",
+          "m": "sự cho vay; sự cho mượn; cho vay",
+          "mEn": "lending"
+        },
+        {
+          "n": 5,
+          "w": "発行",
+          "r": "はっこう",
+          "pos": "n./vt.",
+          "m": "sự phát hành",
+          "mEn": "issue / to issue"
+        },
+        {
+          "n": 6,
+          "w": "再発行",
+          "r": "さいはっこう",
+          "pos": "n./vt.",
+          "m": "cấp lại, phát hành lại",
+          "mEn": "reissue / to reissue"
+        },
+        {
+          "n": 7,
+          "w": "可能",
+          "r": "かのう",
+          "pos": "n./な-adj.",
+          "m": "có thể; khả năng",
+          "mEn": "possibility / possible",
+          "hskId": "zh:可能"
+        },
+        {
+          "n": 8,
+          "w": "状況",
+          "r": "じょうきょう",
+          "pos": "n.",
+          "m": "bối cảnh; tình huống; tình trạng",
+          "mEn": "situation"
+        },
+        {
+          "n": 9,
+          "w": "可笑しい",
+          "r": "おかしい",
+          "pos": "い-adj.",
+          "m": "kỳ lạ, buồn cười, vô lý",
+          "mEn": "strange / funny / weird / odd / ridiculous"
+        },
+        {
+          "n": 10,
+          "w": "開館",
+          "r": "かいかん",
+          "pos": "n./vi.",
+          "m": "mở cửa (thư viện, bảo tàng)",
+          "mEn": "start of business hours / to be open"
+        },
+        {
+          "n": 11,
+          "w": "閉館",
+          "r": "へいかん",
+          "pos": "n./vi.",
+          "m": "đóng cửa (thư viện, bảo tàng)",
+          "mEn": "end of business hours / to be closed"
+        },
+        {
+          "n": 12,
+          "w": "休館",
+          "r": "きゅうかん",
+          "pos": "n./vi.",
+          "m": "đóng cửa nghỉ (thư viện, bảo tàng)",
+          "mEn": "closed period / to be closed for the day"
+        },
+        {
+          "n": 13,
+          "w": "休館日",
+          "r": "きゅうかんび",
+          "pos": "n.",
+          "m": "ngày nghỉ đóng cửa (thư viện, bảo tàng)",
+          "mEn": "days closed"
+        },
+        {
+          "n": 14,
+          "w": "平日",
+          "r": "へいじつ",
+          "pos": "n.",
+          "m": "ngày thường",
+          "mEn": "weekdays"
+        },
+        {
+          "n": 15,
+          "w": "祝日",
+          "r": "しゅくじつ",
+          "pos": "n.",
+          "m": "ngày lễ",
+          "mEn": "national holiday"
+        },
+        {
+          "n": 16,
+          "w": "年末年始",
+          "r": "ねんまつねんし",
+          "pos": "n.",
+          "m": "dịp cuối năm và đầu năm mới",
+          "mEn": "Year-end and New Year holidays"
+        },
+        {
+          "n": 17,
+          "w": "案内",
+          "r": "あんない",
+          "pos": "n./vt.",
+          "m": "hướng dẫn; dẫn đường; chỉ dẫn",
+          "mEn": "guidance / to guide"
+        },
+        {
+          "n": 18,
+          "w": "翌日",
+          "r": "よくじつ",
+          "pos": "n.",
+          "m": "ngày hôm sau",
+          "mEn": "the next day"
+        },
+        {
+          "n": 19,
+          "w": "前日",
+          "r": "ぜんじつ",
+          "pos": "n.",
+          "m": "ngày hôm trước",
+          "mEn": "the previous day"
+        },
+        {
+          "n": 20,
+          "w": "使用",
+          "r": "しよう",
+          "pos": "n./vt.",
+          "m": "sự sử dụng; sử dụng",
+          "mEn": "use / to use",
+          "hskId": "zh:使用"
+        },
+        {
+          "n": 21,
+          "w": "内容",
+          "r": "ないよう",
+          "pos": "n.",
+          "m": "nội dung",
+          "mEn": "content"
+        },
+        {
+          "n": 22,
+          "w": "児童",
+          "r": "じどう",
+          "pos": "n.",
+          "m": "nhi đồng; thiếu nhi",
+          "mEn": "child"
+        },
+        {
+          "n": 23,
+          "w": "大人",
+          "r": "おとな",
+          "pos": "n.",
+          "m": "người lớn",
+          "mEn": "adult"
+        },
+        {
+          "n": 24,
+          "w": "都市",
+          "r": "とし",
+          "pos": "n.",
+          "m": "đô thị; thành; thành phố",
+          "mEn": "city"
+        },
+        {
+          "n": 25,
+          "w": "市民",
+          "r": "しみん",
+          "pos": "n.",
+          "m": "thị dân; dân thành phố",
+          "mEn": "citizen"
+        },
+        {
+          "n": 26,
+          "w": "なお",
+          "r": "なお",
+          "pos": "conj./adv.",
+          "m": "hơn nữa, ngoài ra; vẫn còn",
+          "mEn": "furthermore / yet"
+        },
+        {
+          "n": 27,
+          "w": "ただし",
+          "r": "ただし",
+          "pos": "conj.",
+          "m": "tuy nhiên, nhưng mà (điều kiện ngoại lệ)",
+          "mEn": "however"
+        },
+        {
+          "n": 28,
+          "w": "ただ",
+          "r": "ただ",
+          "pos": "n./adv./conj.",
+          "m": "miễn phí; bình thường; chỉ; nhưng",
+          "mEn": "free of charge / ordinary / only / but"
+        },
+        {
+          "n": 29,
+          "w": "工事",
+          "r": "こうじ",
+          "pos": "n.",
+          "m": "công sự; công trường xây dựng; công trường",
+          "mEn": "construction"
+        },
+        {
+          "n": 30,
+          "w": "用紙",
+          "r": "ようし",
+          "pos": "n.",
+          "m": "mẫu giấy trắng; form trắng",
+          "mEn": "form"
+        },
+        {
+          "n": 31,
+          "w": "記入",
+          "r": "きにゅう",
+          "pos": "n./vt.",
+          "m": "sự ghi vào; sự điền vào; sự viết vào",
+          "mEn": "filling out / to fill out"
+        },
+        {
+          "n": 32,
+          "w": "連絡先",
+          "r": "れんらくさき",
+          "pos": "n.",
+          "m": "thông tin liên lạc",
+          "mEn": "contact information"
+        },
+        {
+          "n": 33,
+          "w": "提出",
+          "r": "ていしゅつ",
+          "pos": "n./vt.",
+          "m": "sự nộp",
+          "mEn": "submission / to submit"
+        },
+        {
+          "n": 34,
+          "w": "窓口",
+          "r": "まどぐち",
+          "pos": "n.",
+          "m": "cửa bán vé",
+          "mEn": "counter"
+        },
+        {
+          "n": 35,
+          "w": "や",
+          "r": "や",
+          "pos": "particle",
+          "m": "và, hay là (liệt kê không đầy đủ)",
+          "mEn": "and"
+        },
+        {
+          "n": 36,
+          "w": "預かる",
+          "r": "あずかる",
+          "pos": "vt.",
+          "m": "nhận trông; giữ hộ; phụ trách",
+          "mEn": "keep / to look after something"
+        },
+        {
+          "n": 37,
+          "w": "預ける",
+          "r": "あずける",
+          "pos": "vt.",
+          "m": "giao cho; giao phó; gửi",
+          "mEn": "to leave something in somebody's care"
+        },
+        {
+          "n": 38,
+          "w": "変更",
+          "r": "へんこう",
+          "pos": "n./vt.",
+          "m": "sự biến đổi; sự cải biến; sự thay đổi",
+          "mEn": "change / to change"
+        },
+        {
+          "n": 39,
+          "w": "変換",
+          "r": "へんかん",
+          "pos": "n./vt.",
+          "m": "chuyển đổi, biến đổi",
+          "mEn": "conversion / to convert"
+        },
+        {
+          "n": 40,
+          "w": "開発",
+          "r": "かいはつ",
+          "pos": "n./vt.",
+          "m": "sự phát triển; lập trình; phát triển phần mềm",
+          "mEn": "development / to develop"
+        },
+        {
+          "n": 41,
+          "w": "身分",
+          "r": "みぶん",
+          "pos": "n.",
+          "m": "vị trí xã hội",
+          "mEn": "one's identity"
+        },
+        {
+          "n": 42,
+          "w": "身分証明書",
+          "r": "みぶんしょうめいしょ",
+          "pos": "n.",
+          "m": "giấy tờ tùy thân (CCCD/hộ chiếu)",
+          "mEn": "identity document (ID)"
+        },
+        {
+          "n": 43,
+          "w": "塩",
+          "r": "しお",
+          "pos": "n.",
+          "m": "muối",
+          "mEn": "salt"
+        },
+        {
+          "n": 44,
+          "w": "報告",
+          "r": "ほうこく",
+          "pos": "n.",
+          "m": "báo cáo; sự báo cáo",
+          "mEn": "report",
+          "hskId": "zh:报告"
+        },
+        {
+          "n": 45,
+          "w": "報告書",
+          "r": "ほうこくしょ",
+          "pos": "n.",
+          "m": "bản báo cáo (văn bản)",
+          "mEn": "a written report"
+        },
+        {
+          "n": 46,
+          "w": "鉄",
+          "r": "てつ",
+          "pos": "n.",
+          "m": "sắt thép; sắt; thép",
+          "mEn": "iron"
+        },
+        {
+          "n": 47,
+          "w": "打つ",
+          "r": "うつ",
+          "pos": "vt.",
+          "m": "đánh",
+          "mEn": "to strike / to hit / to beat"
+        },
+        {
+          "n": 48,
+          "w": "追いかける",
+          "r": "おいかける",
+          "pos": "vt.",
+          "m": "săn; săn đuổi; theo đuổi",
+          "mEn": "to chase"
+        },
+        {
+          "n": 49,
+          "w": "来店",
+          "r": "らいてん",
+          "pos": "n./vi.",
+          "m": "đến cửa hàng / nhà hàng",
+          "mEn": "coming to a store or a restaurant"
+        },
+        {
+          "n": 50,
+          "w": "誠に",
+          "r": "まことに",
+          "pos": "adv.",
+          "m": "thực sự; thực tế; chân thực",
+          "mEn": "greatly / indeed"
+        },
+        {
+          "n": 51,
+          "w": "ポスト",
+          "r": "ポスト",
+          "pos": "n.",
+          "m": "hộp thư, hòm thư",
+          "mEn": "mailbox"
+        }
+      ],
+      "grammar": [
+        {
+          "n": 1,
+          "t": "縮約形",
+          "mEn": "Contraction",
+          "m": "Dạng rút gọn (khẩu ngữ: じゃ、やってた...)"
+        },
+        {
+          "n": 2,
+          "t": "V[ない-form]なきゃ ／ V[ない-form]なきゃいけない",
+          "mEn": "have to do…",
+          "m": "Phải làm... (khẩu ngữ của なければならない)"
+        },
+        {
+          "n": 3,
+          "t": "V（さ）せてもらう / V（さ）せてくれる ／ V（さ）せていただく / V（さ）せてくださる",
+          "mEn": "allow me to do something",
+          "m": "Xin phép được làm / cho phép tôi làm..."
+        },
+        {
+          "n": 4,
+          "t": "V[て-form]もらってもいいですか ／ V[て-form]いただきたいんですが",
+          "mEn": "Could you please …?",
+          "m": "Bạn có thể làm giúp tôi... được không?"
+        },
+        {
+          "n": 5,
+          "t": "･･･うちに",
+          "mEn": "within / before / when",
+          "m": "Trong lúc / tranh thủ khi..."
+        },
+        {
+          "n": 6,
+          "t": "お/ご･･･いただく ／ お/ご…くださる",
+          "mEn": "a polite way to say \"…てもらう\" and \"…てくれる\"",
+          "m": "Kính ngữ / khiêm nhường ngữ của ～てもらう / ～てくれる"
+        }
+      ]
+    },
+    {
+      "lesson": 2,
+      "titleJa": "第2課 通販の靴はたいてい返品と交換ができるはずだよ。",
+      "titleEn": "You should be able to return or exchange the shoes you bought via mail order.",
+      "vocab": [
+        {
+          "n": 1,
+          "w": "宅配便",
+          "r": "たくはいびん",
+          "pos": "n.",
+          "m": "dịch vụ chuyển phát tận nhà",
+          "mEn": "home delivery"
+        },
+        {
+          "n": 2,
+          "w": "届け物",
+          "r": "とどけもの",
+          "pos": "n.",
+          "m": "đồ gửi đến, bưu phẩm giao tới",
+          "mEn": "delivered goods"
+        },
+        {
+          "n": 3,
+          "w": "商品",
+          "r": "しょうひん",
+          "pos": "n.",
+          "m": "hàng; phần thưởng; sản phẩm",
+          "mEn": "product",
+          "hskId": "zh:商品"
+        },
+        {
+          "n": 4,
+          "w": "販売",
+          "r": "はんばい",
+          "pos": "n./vt.",
+          "m": "việc bán; bán hàng",
+          "mEn": "sale / to sell"
+        },
+        {
+          "n": 5,
+          "w": "通信販売",
+          "r": "つうしんはんばい",
+          "pos": "n.",
+          "m": "bán hàng qua mạng / đặt hàng từ xa",
+          "mEn": "mail order"
+        },
+        {
+          "n": 6,
+          "w": "配達",
+          "r": "はいたつ",
+          "pos": "n./vt.",
+          "m": "sự đưa cho; sự chuyển cho; sự phân phát",
+          "mEn": "delivery / to deliver"
+        },
+        {
+          "n": 7,
+          "w": "ハイヒール",
+          "r": "ハイヒール",
+          "pos": "n.",
+          "m": "giày cao gót",
+          "mEn": "high heels"
+        },
+        {
+          "n": 8,
+          "w": "スニーカー",
+          "r": "スニーカー",
+          "pos": "n.",
+          "m": "giày thể thao (sneaker)",
+          "mEn": "sneakers"
+        },
+        {
+          "n": 9,
+          "w": "ブーツ",
+          "r": "ブーツ",
+          "pos": "n.",
+          "m": "giày cao cổ; giày bốt; giầy ống",
+          "mEn": "boots"
+        },
+        {
+          "n": 10,
+          "w": "気付く",
+          "r": "きづく",
+          "pos": "vi.",
+          "m": "nhận ra, phát hiện ra",
+          "mEn": "to notice"
+        },
+        {
+          "n": 11,
+          "w": "気になる",
+          "r": "きになる",
+          "pos": "vi.",
+          "m": "lo lắng, để tâm, bận lòng",
+          "mEn": "to be anxious / to worry"
+        },
+        {
+          "n": 12,
+          "w": "気にする",
+          "r": "きにする",
+          "pos": "vt.",
+          "m": "để ý, bận tâm, lo lắng",
+          "mEn": "to mind / to worry"
+        },
+        {
+          "n": 13,
+          "w": "気に入る",
+          "r": "きにいる",
+          "pos": "vi.",
+          "m": "yêu thích; ưa thích",
+          "mEn": "to be pleased with"
+        },
+        {
+          "n": 14,
+          "w": "思い出す",
+          "r": "おもいだす",
+          "pos": "vt.",
+          "m": "nhìn lại; nhớ; nhớ về",
+          "mEn": "to remember"
+        },
+        {
+          "n": 15,
+          "w": "きつい",
+          "r": "きつい",
+          "pos": "い-adj.",
+          "m": "chặt chẽ; nghiêm trọng; chật chội",
+          "mEn": "hard / strong / stern / tight"
+        },
+        {
+          "n": 16,
+          "w": "汚れる",
+          "r": "よごれる",
+          "pos": "vi.",
+          "m": "bẩn; nhiễm bẩn; 賄賂のお金は汚れた金です:đồng tiền hối lộ là đồng tiền bẩn thỉu",
+          "mEn": "to become dirty"
+        },
+        {
+          "n": 17,
+          "w": "汚れ",
+          "r": "よごれ",
+          "pos": "n.",
+          "m": "bẩn; vệt bẩn; sự ô uế",
+          "mEn": "dirty"
+        },
+        {
+          "n": 18,
+          "w": "返品",
+          "r": "へんぴん",
+          "pos": "n./vt.",
+          "m": "trả hàng, hoàn trả sản phẩm",
+          "mEn": "returns / to return (goods)"
+        },
+        {
+          "n": 19,
+          "w": "交換",
+          "r": "こうかん",
+          "pos": "n./vt.",
+          "m": "chuyển đổi; giao hoán; sự trao đổi",
+          "mEn": "exchange / to exchange (goods)",
+          "hskId": "zh:交换"
+        },
+        {
+          "n": 20,
+          "w": "ニューヨーク",
+          "r": "ニューヨーク",
+          "pos": "n.",
+          "m": "New York",
+          "mEn": "New York"
+        },
+        {
+          "n": 21,
+          "w": "自由の女神",
+          "r": "じゆうのめがみ",
+          "pos": "n.",
+          "m": "Tượng Nữ thần Tự do",
+          "mEn": "Statue of Liberty"
+        },
+        {
+          "n": 22,
+          "w": "浮かぶ",
+          "r": "うかぶ",
+          "pos": "vi.",
+          "m": "nổi; trôi nổi; nổi lên",
+          "mEn": "to float"
+        },
+        {
+          "n": 23,
+          "w": "箱根",
+          "r": "はこね",
+          "pos": "n.",
+          "m": "Hakone (thị trấn suối nước nóng ở Nhật)",
+          "mEn": "Hakone (a town in Japan known for its hot springs)"
+        },
+        {
+          "n": 24,
+          "w": "相手",
+          "r": "あいて",
+          "pos": "n.",
+          "m": "đối phương",
+          "mEn": "opponent"
+        },
+        {
+          "n": 25,
+          "w": "解決",
+          "r": "かいけつ",
+          "pos": "n./vt.",
+          "m": "sự giải quyết; sự xử lý êm đẹp; sự được giải quyết",
+          "mEn": "resolution / to solve",
+          "hskId": "zh:解决"
+        },
+        {
+          "n": 26,
+          "w": "信じる",
+          "r": "しんじる",
+          "pos": "vt.",
+          "m": "sùng tín; tin tưởng; tin vào",
+          "mEn": "to believe"
+        },
+        {
+          "n": 27,
+          "w": "信頼",
+          "r": "しんらい",
+          "pos": "n./vt.",
+          "m": "đức tin; sự tin cậy; sự tín nhiệm",
+          "mEn": "trust / to trust / to rely on"
+        },
+        {
+          "n": 28,
+          "w": "信用",
+          "r": "しんよう",
+          "pos": "n./vt.",
+          "m": "đức tin; lòng tin; sự tin tưởng",
+          "mEn": "trust / to trust / to confide in"
+        },
+        {
+          "n": 29,
+          "w": "秘密",
+          "r": "ひみつ",
+          "pos": "n.",
+          "m": "bí mật; có tính bí mật; diệu",
+          "mEn": "secret",
+          "hskId": "zh:秘密"
+        },
+        {
+          "n": 30,
+          "w": "教科書",
+          "r": "きょうかしょ",
+          "pos": "n.",
+          "m": "giáo trình; sách giáo khoa",
+          "mEn": "textbook"
+        },
+        {
+          "n": 31,
+          "w": "日常",
+          "r": "にちじょう",
+          "pos": "n.",
+          "m": "ngày thường; thường ngày",
+          "mEn": "ordinary / everyday",
+          "hskId": "zh:日常"
+        },
+        {
+          "n": 32,
+          "w": "食材",
+          "r": "しょくざい",
+          "pos": "n.",
+          "m": "nguyên liệu nấu ăn, thực phẩm",
+          "mEn": "ingredients"
+        },
+        {
+          "n": 33,
+          "w": "まるで",
+          "r": "まるで",
+          "pos": "adv.",
+          "m": "hệt như, cứ như thể; hoàn toàn",
+          "mEn": "quite / almost"
+        },
+        {
+          "n": 34,
+          "w": "人形",
+          "r": "にんぎょう",
+          "pos": "n.",
+          "m": "búp bê",
+          "mEn": "doll"
+        },
+        {
+          "n": 35,
+          "w": "落ち込む",
+          "r": "おちこむ",
+          "pos": "vi.",
+          "m": "buồn bã; suy sụp; hạ",
+          "mEn": "to feel down"
+        },
+        {
+          "n": 36,
+          "w": "甘える",
+          "r": "あまえる",
+          "pos": "vi.",
+          "m": "làm nũng; nhõng nhẽo; nhận lòng tốt của người khác",
+          "mEn": "to depend on"
+        },
+        {
+          "n": 37,
+          "w": "たとえ",
+          "r": "たとえ",
+          "pos": "n.",
+          "m": "ví dụ, phép so sánh; cho dù",
+          "mEn": "example"
+        },
+        {
+          "n": 38,
+          "w": "真夏",
+          "r": "まなつ",
+          "pos": "n.",
+          "m": "giữa mùa hè, chính hạ",
+          "mEn": "midsummer"
+        },
+        {
+          "n": 39,
+          "w": "真冬",
+          "r": "まふゆ",
+          "pos": "n.",
+          "m": "giữa mùa đông, chính đông",
+          "mEn": "midwinter"
+        },
+        {
+          "n": 40,
+          "w": "牛",
+          "r": "うし",
+          "pos": "n.",
+          "m": "con bò; chòm sao mục phu",
+          "mEn": "cow"
+        },
+        {
+          "n": 41,
+          "w": "兔",
+          "r": "うさぎ",
+          "pos": "n.",
+          "m": "con thỏ",
+          "mEn": "rabbit"
+        },
+        {
+          "n": 42,
+          "w": "鼠",
+          "r": "ねずみ",
+          "pos": "n.",
+          "m": "con chuột",
+          "mEn": "mouse"
+        },
+        {
+          "n": 43,
+          "w": "猿",
+          "r": "さる",
+          "pos": "n.",
+          "m": "con khỉ",
+          "mEn": "monkey"
+        },
+        {
+          "n": 44,
+          "w": "鬼",
+          "r": "おに",
+          "pos": "n.",
+          "m": "sao quỷ; sự ác độc; sự gian xảo",
+          "mEn": "demon / ghost"
+        },
+        {
+          "n": 45,
+          "w": "恐ろしい",
+          "r": "おそろしい",
+          "pos": "い-adj.",
+          "m": "đáng sợ; kinh khủng; sợ",
+          "mEn": "frightening"
+        },
+        {
+          "n": 46,
+          "w": "恐れる",
+          "r": "おそれる",
+          "pos": "vi.",
+          "m": "e; e lệ; ghê",
+          "mEn": "to fear"
+        },
+        {
+          "n": 47,
+          "w": "不満",
+          "r": "ふまん",
+          "pos": "n./な-adj.",
+          "m": "bất bình; bất mãn; sự bất bình",
+          "mEn": "dissatisfaction / dissatisfied"
+        },
+        {
+          "n": 48,
+          "w": "満足",
+          "r": "まんぞく",
+          "pos": "n./vi./な-adj.",
+          "m": "lạc thú; mãn ý; sự thỏa mãn",
+          "mEn": "satisfaction / to satisfy"
+        },
+        {
+          "n": 49,
+          "w": "条件",
+          "r": "じょうけん",
+          "pos": "n.",
+          "m": "điều kiện; điều khoản",
+          "mEn": "conditions / terms",
+          "hskId": "zh:条件"
+        },
+        {
+          "n": 50,
+          "w": "満たす",
+          "r": "みたす",
+          "pos": "vt.",
+          "m": "đáp ứng; làm thỏa mãn; làm đầy",
+          "mEn": "to satisfy / to fulfill"
+        },
+        {
+          "n": 51,
+          "w": "について",
+          "r": "について",
+          "pos": "collocation",
+          "m": "về, liên quan đến",
+          "mEn": "about / regarding"
+        },
+        {
+          "n": 52,
+          "w": "異なる",
+          "r": "ことなる",
+          "pos": "vi.",
+          "m": "dị chất; khác; khác với",
+          "mEn": "to differ"
+        },
+        {
+          "n": 53,
+          "w": "休憩",
+          "r": "きゅうけい",
+          "pos": "n./vi.",
+          "m": "sự nghỉ ngơi",
+          "mEn": "a break / to have a rest"
+        },
+        {
+          "n": 54,
+          "w": "給料",
+          "r": "きゅうりょう",
+          "pos": "n.",
+          "m": "lương",
+          "mEn": "salary"
+        },
+        {
+          "n": 55,
+          "w": "タグ",
+          "r": "タグ",
+          "pos": "n.",
+          "m": "nhãn mác, thẻ gắn (tag)",
+          "mEn": "tag"
+        },
+        {
+          "n": 56,
+          "w": "理由",
+          "r": "りゆう",
+          "pos": "n.",
+          "m": "lý do",
+          "mEn": "reason",
+          "hskId": "zh:理由"
+        },
+        {
+          "n": 57,
+          "w": "結果",
+          "r": "けっか",
+          "pos": "n.",
+          "m": "kết cuộc; kết quả; thành quả",
+          "mEn": "result",
+          "hskId": "zh:结果"
+        },
+        {
+          "n": 58,
+          "w": "含む",
+          "r": "ふくむ",
+          "pos": "vt.",
+          "m": "ngậm; chứa; bao gồm",
+          "mEn": "to contain"
+        },
+        {
+          "n": 59,
+          "w": "納品",
+          "r": "のうひん",
+          "pos": "n./vt.",
+          "m": "giao hàng, nhập hàng",
+          "mEn": "delivery of goods / to deliver goods to"
+        },
+        {
+          "n": 60,
+          "w": "納品書",
+          "r": "のうひんしょ",
+          "pos": "n.",
+          "m": "phiếu giao hàng",
+          "mEn": "statement of delivery"
+        },
+        {
+          "n": 61,
+          "w": "あるいは",
+          "r": "あるいは",
+          "pos": "adv./conj.",
+          "m": "hoặc là, có lẽ",
+          "mEn": "possibly / or"
+        },
+        {
+          "n": 62,
+          "w": "限る",
+          "r": "かぎる",
+          "pos": "vt./vi.",
+          "m": "giới hạn; hạn chế; chỉ có",
+          "mEn": "to limit"
+        },
+        {
+          "n": 63,
+          "w": "高画質",
+          "r": "こうがしつ",
+          "pos": "n.",
+          "m": "độ phân giải cao, chất lượng hình ảnh cao",
+          "mEn": "high resolution"
+        },
+        {
+          "n": 64,
+          "w": "コーチ",
+          "r": "コーチ",
+          "pos": "n.",
+          "m": "huấn luyện viên; xe ô tô liên tỉnh",
+          "mEn": "coach"
+        },
+        {
+          "n": 65,
+          "w": "胸",
+          "r": "むね",
+          "pos": "n.",
+          "m": "ngực; lòng; tâm can",
+          "mEn": "chest",
+          "hskId": "zh:胸"
+        },
+        {
+          "n": 66,
+          "w": "入社",
+          "r": "にゅうしゃ",
+          "pos": "n./vi.",
+          "m": "việc vào công ty làm",
+          "mEn": "entering a company / to enter a company"
+        }
+      ],
+      "grammar": [
+        {
+          "n": 1,
+          "t": "…かと思った",
+          "mEn": "I thought that …",
+          "m": "Cứ tưởng rằng..."
+        },
+        {
+          "n": 2,
+          "t": "N というと / といえば / といったら",
+          "mEn": "Speaking of …",
+          "m": "Nói đến... thì..."
+        },
+        {
+          "n": 3,
+          "t": "N って",
+          "mEn": "to introduce a topic",
+          "m": "Nói về N / cái gọi là N (khẩu ngữ)"
+        },
+        {
+          "n": 4,
+          "t": "…んじゃない",
+          "mEn": "It is used to give another person your opinion in a tactful way.",
+          "m": "Chẳng phải là... sao / có lẽ là..."
+        },
+        {
+          "n": 5,
+          "t": "…ばかり",
+          "mEn": "only / just",
+          "m": "Toàn là / chỉ toàn..."
+        },
+        {
+          "n": 6,
+          "t": "…はずだ ／ …はずがない / はずはない",
+          "mEn": "It should be … / It is impossible to be …",
+          "m": "Chắc chắn là... / Không đời nào..."
+        },
+        {
+          "n": 7,
+          "t": "…みたい",
+          "mEn": "be like",
+          "m": "Giống như / có vẻ như... (khẩu ngữ)"
+        },
+        {
+          "n": 8,
+          "t": "…ようだ / ような / ように",
+          "mEn": "be like",
+          "m": "Như thể / dường như..."
+        }
+      ]
+    },
+    {
+      "lesson": 3,
+      "titleJa": "第3課 アルバイトを通して、自分の日本語をもっと上達させたいと思います。",
+      "titleEn": "By doing a part-time job, I want to improve my Japanese.",
+      "vocab": [
+        {
+          "n": 1,
+          "w": "広告",
+          "r": "こうこく",
+          "pos": "n./vt.",
+          "m": "quảng cáo",
+          "mEn": "advertisement / to advertise"
+        },
+        {
+          "n": 2,
+          "w": "論文",
+          "r": "ろんぶん",
+          "pos": "n.",
+          "m": "luận văn",
+          "mEn": "thesis / essay",
+          "hskId": "zh:论文"
+        },
+        {
+          "n": 3,
+          "w": "発表",
+          "r": "はっぴょう",
+          "pos": "n./vt.",
+          "m": "phát biểu",
+          "mEn": "announcement / to announce"
+        },
+        {
+          "n": 4,
+          "w": "履歴書",
+          "r": "りれきしょ",
+          "pos": "n.",
+          "m": "sơ yếu lý lịch (CV)",
+          "mEn": "résumé"
+        },
+        {
+          "n": 5,
+          "w": "面接",
+          "r": "めんせつ",
+          "pos": "n./vt.",
+          "m": "sự phỏng vấn",
+          "mEn": "interview / to interview"
+        },
+        {
+          "n": 6,
+          "w": "応じる",
+          "r": "おうじる",
+          "pos": "vi.",
+          "m": "đăng ký; đáp ứng; trả lời",
+          "mEn": "to respond / to accept / to comply"
+        },
+        {
+          "n": 7,
+          "w": "上達",
+          "r": "じょうたつ",
+          "pos": "n./vi.",
+          "m": "sự tiến bộ; sự tiến triển",
+          "mEn": "improvement / to improve / to progress"
+        },
+        {
+          "n": 8,
+          "w": "担当",
+          "r": "たんとう",
+          "pos": "n./vt.",
+          "m": "chịu trách nhiệm; đảm đương",
+          "mEn": "in charge / to be in charge"
+        },
+        {
+          "n": 9,
+          "w": "正社員",
+          "r": "せいしゃいん",
+          "pos": "n.",
+          "m": "nhân viên chính thức",
+          "mEn": "full time employee"
+        },
+        {
+          "n": 10,
+          "w": "インターンシップ",
+          "r": "インターンシップ",
+          "pos": "n.",
+          "m": "thực tập (internship)",
+          "mEn": "internship"
+        },
+        {
+          "n": 11,
+          "w": "営業",
+          "r": "えいぎょう",
+          "pos": "n./vi.",
+          "m": "kinh doanh",
+          "mEn": "business / trade / sales / to do business"
+        },
+        {
+          "n": 12,
+          "w": "時給",
+          "r": "じきゅう",
+          "pos": "n.",
+          "m": "lương theo giờ",
+          "mEn": "hourly wage"
+        },
+        {
+          "n": 13,
+          "w": "相談",
+          "r": "そうだん",
+          "pos": "n./vi.",
+          "m": "cuộc trao đổi; sự trao đổi",
+          "mEn": "consultation / to consult"
+        },
+        {
+          "n": 14,
+          "w": "応募",
+          "r": "おうぼ",
+          "pos": "n./vi.",
+          "m": "đăng ký; ứng tuyển",
+          "mEn": "application / to apply / to subscribe"
+        },
+        {
+          "n": 15,
+          "w": "募集",
+          "r": "ぼしゅう",
+          "pos": "n./vt.",
+          "m": "sự chiêu tập; sự chiêu mộ; sự tuyển mộ",
+          "mEn": "recruitment / to recruit"
+        },
+        {
+          "n": 16,
+          "w": "業務",
+          "r": "ぎょうむ",
+          "pos": "n.",
+          "m": "nhiệm vụ; nghiệp vụ; hoạt động",
+          "mEn": "business / work",
+          "hskId": "zh:业务"
+        },
+        {
+          "n": 17,
+          "w": "勤務",
+          "r": "きんむ",
+          "pos": "n./vi.",
+          "m": "cần vụ; công việc",
+          "mEn": "service / duty / to serve"
+        },
+        {
+          "n": 18,
+          "w": "勤務地",
+          "r": "きんむち",
+          "pos": "n.",
+          "m": "địa điểm làm việc",
+          "mEn": "workplace"
+        },
+        {
+          "n": 19,
+          "w": "資格",
+          "r": "しかく",
+          "pos": "n.",
+          "m": "bằng cấp; địa vị; thân phận",
+          "mEn": "status / privilege / qualifications",
+          "hskId": "zh:资格"
+        },
+        {
+          "n": 20,
+          "w": "経験",
+          "r": "けいけん",
+          "pos": "n./vt.",
+          "m": "kinh nghiệm",
+          "mEn": "experience / to experience"
+        },
+        {
+          "n": 21,
+          "w": "経験者",
+          "r": "けいけんしゃ",
+          "pos": "n.",
+          "m": "người có kinh nghiệm",
+          "mEn": "experienced person"
+        },
+        {
+          "n": 22,
+          "w": "初心者",
+          "r": "しょしんしゃ",
+          "pos": "n.",
+          "m": "người mới bắt đầu",
+          "mEn": "beginner"
+        },
+        {
+          "n": 23,
+          "w": "歓迎",
+          "r": "かんげい",
+          "pos": "n./vt.",
+          "m": "sự hoan nghênh; sự nghênh đón nhiệt tình; tiếp đón",
+          "mEn": "welcome / to welcome"
+        },
+        {
+          "n": 24,
+          "w": "語学",
+          "r": "ごがく",
+          "pos": "n.",
+          "m": "ngôn ngữ học; ngữ học",
+          "mEn": "language study"
+        },
+        {
+          "n": 25,
+          "w": "素敵",
+          "r": "すてき",
+          "pos": "な-adj.",
+          "m": "đáng yêu; như trong mơ; đẹp đẽ",
+          "mEn": "lovely / great / fantastic"
+        },
+        {
+          "n": 26,
+          "w": "おかげ",
+          "r": "おかげ",
+          "pos": "n.",
+          "m": "nhờ có, ơn huệ",
+          "mEn": "grace of / favor / thanks to"
+        },
+        {
+          "n": 27,
+          "w": "せい",
+          "r": "せい",
+          "pos": "n.",
+          "m": "tại vì, nguyên nhân (tiêu cực)",
+          "mEn": "cause"
+        },
+        {
+          "n": 28,
+          "w": "政治",
+          "r": "せいじ",
+          "pos": "n.",
+          "m": "chính trị",
+          "mEn": "politics",
+          "hskId": "zh:政治"
+        },
+        {
+          "n": 29,
+          "w": "議論",
+          "r": "ぎろん",
+          "pos": "n./vt.",
+          "m": "sự thảo luận; thảo luận; tranh luận",
+          "mEn": "argument / debate / to argue / to debate",
+          "hskId": "zh:议论"
+        },
+        {
+          "n": 30,
+          "w": "教授",
+          "r": "きょうじゅ",
+          "pos": "n./vt.",
+          "m": "giảng viên; giáo sư; giáo thụ",
+          "mEn": "professor / to teach",
+          "hskId": "zh:教授"
+        },
+        {
+          "n": 31,
+          "w": "発見",
+          "r": "はっけん",
+          "pos": "n./vt.",
+          "m": "sự phát hiện",
+          "mEn": "discovery / to discover"
+        },
+        {
+          "n": 32,
+          "w": "免許",
+          "r": "めんきょ",
+          "pos": "n.",
+          "m": "sự cho phép; giấy phép",
+          "mEn": "license"
+        },
+        {
+          "n": 33,
+          "w": "地域",
+          "r": "ちいき",
+          "pos": "n.",
+          "m": "cõi; khu vực; vành đai",
+          "mEn": "area / region"
+        },
+        {
+          "n": 34,
+          "w": "気候",
+          "r": "きこう",
+          "pos": "n.",
+          "m": "khí hậu; thời tiết; thủy thổ",
+          "mEn": "climate"
+        },
+        {
+          "n": 35,
+          "w": "一生",
+          "r": "いっしょう",
+          "pos": "n.",
+          "m": "cả đời; suốt đời; một đời",
+          "mEn": "lifetime / one's whole time",
+          "hskId": "zh:一生"
+        },
+        {
+          "n": 36,
+          "w": "管理",
+          "r": "かんり",
+          "pos": "n./vt.",
+          "m": "sự quản lí; sự bảo quản; quản lý",
+          "mEn": "management / to manage",
+          "hskId": "zh:管理"
+        },
+        {
+          "n": 37,
+          "w": "応援",
+          "r": "おうえん",
+          "pos": "n./vt.",
+          "m": "cổ vũ; hỗ trợ; ủng hộ",
+          "mEn": "aid / support / to aid / to support"
+        },
+        {
+          "n": 38,
+          "w": "優勝",
+          "r": "ゆうしょう",
+          "pos": "n./vi.",
+          "m": "sự chiến thắng tất cả; chức vô địch; vô địch",
+          "mEn": "victory / to win"
+        },
+        {
+          "n": 39,
+          "w": "チョコレート",
+          "r": "チョコレート",
+          "pos": "n.",
+          "m": "sô cô la",
+          "mEn": "chocolate"
+        },
+        {
+          "n": 40,
+          "w": "気温",
+          "r": "きおん",
+          "pos": "n.",
+          "m": "nhiệt độ",
+          "mEn": "temperature (weather)"
+        },
+        {
+          "n": 41,
+          "w": "こっそり",
+          "r": "こっそり",
+          "pos": "adv.",
+          "m": "giấm giúi; lẻn; thầm",
+          "mEn": "secretly"
+        },
+        {
+          "n": 42,
+          "w": "マイカー",
+          "r": "マイカー",
+          "pos": "n.",
+          "m": "xe ô tô riêng",
+          "mEn": "one's own car"
+        },
+        {
+          "n": 43,
+          "w": "感動",
+          "r": "かんどう",
+          "pos": "n./vi.",
+          "m": "sự cảm động; cảm động; sự xúc động",
+          "mEn": "to be impressed / to be touched"
+        },
+        {
+          "n": 44,
+          "w": "記憶",
+          "r": "きおく",
+          "pos": "n./vt.",
+          "m": "kí ức; trí nhớ; ký ức",
+          "mEn": "memory / recollection / to remember / to memorize",
+          "hskId": "zh:记忆"
+        },
+        {
+          "n": 45,
+          "w": "観光",
+          "r": "かんこう",
+          "pos": "n./vi.",
+          "m": "sự du lãm; sự thăm quan; du lãm",
+          "mEn": "sightseeing / tourism / to tour"
+        },
+        {
+          "n": 46,
+          "w": "観光客",
+          "r": "かんこうきゃく",
+          "pos": "n.",
+          "m": "khách du lịch",
+          "mEn": "tourist"
+        },
+        {
+          "n": 47,
+          "w": "素晴らしい",
+          "r": "すばらしい",
+          "pos": "い-adj.",
+          "m": "tuyệt vời; tráng lệ; nguy nga",
+          "mEn": "wonderful / splendid"
+        },
+        {
+          "n": 48,
+          "w": "退屈",
+          "r": "たいくつ",
+          "pos": "n./な-adj./vi.",
+          "m": "mệt mỏi; chán chường; buồn tẻ",
+          "mEn": "boredom / boring / to be bored"
+        },
+        {
+          "n": 49,
+          "w": "意外",
+          "r": "いがい",
+          "pos": "n./な-adj.",
+          "m": "ngạc nhiên; không như đã tính; ngoài dự tính",
+          "mEn": "unexpected",
+          "hskId": "zh:意外"
+        },
+        {
+          "n": 50,
+          "w": "贅沢",
+          "r": "ぜいたく",
+          "pos": "n./な-adj./vi.",
+          "m": "sự xa xỉ; xa hoa; xa xỉ",
+          "mEn": "luxury / luxurious / to be extravagant"
+        },
+        {
+          "n": 51,
+          "w": "感じ",
+          "r": "かんじ",
+          "pos": "n.",
+          "m": "tri giác; cảm giác",
+          "mEn": "feeling / sense"
+        },
+        {
+          "n": 52,
+          "w": "感じる",
+          "r": "かんじる",
+          "pos": "vt.",
+          "m": "cảm giác; cảm thấy",
+          "mEn": "to feel / to sense"
+        },
+        {
+          "n": 53,
+          "w": "似合う",
+          "r": "にあう",
+          "pos": "vi.",
+          "m": "hợp; tương xứng; vừa",
+          "mEn": "to suit (something / someone)"
+        },
+        {
+          "n": 54,
+          "w": "伸びる",
+          "r": "のびる",
+          "pos": "vi.",
+          "m": "nuôi; để dài; kéo dài",
+          "mEn": "to grow / to stretch / to expand"
+        },
+        {
+          "n": 55,
+          "w": "伸ばす",
+          "r": "のばす",
+          "pos": "vt.",
+          "m": "giăng; hoãn; mở rộng",
+          "mEn": "to grow / to stretch / to expand"
+        },
+        {
+          "n": 56,
+          "w": "まだまだ",
+          "r": "まだまだ",
+          "pos": "adv.",
+          "m": "vẫn còn chưa, còn lâu mới",
+          "mEn": "not yet / still / still more"
+        },
+        {
+          "n": 57,
+          "w": "高価",
+          "r": "こうか",
+          "pos": "n./な-adj.",
+          "m": "đắt; đắt đỏ; đắt giá",
+          "mEn": "high price / expensive"
+        },
+        {
+          "n": 58,
+          "w": "汚染",
+          "r": "おせん",
+          "pos": "n./vt.",
+          "m": "sự ô nhiễm",
+          "mEn": "pollution / to pollute"
+        },
+        {
+          "n": 59,
+          "w": "影響",
+          "r": "えいきょう",
+          "pos": "n./vi.",
+          "m": "ảnh hưởng; sự ảnh hưởng; cái ảnh hưởng",
+          "mEn": "influence / effect / to influence / to affect",
+          "hskId": "zh:影响"
+        },
+        {
+          "n": 60,
+          "w": "与える",
+          "r": "あたえる",
+          "pos": "vt.",
+          "m": "cho; trao; giao",
+          "mEn": "to give / to award / to bestow"
+        },
+        {
+          "n": 61,
+          "w": "健康",
+          "r": "けんこう",
+          "pos": "n./な-adj.",
+          "m": "sức khỏe",
+          "mEn": "health / healthy",
+          "hskId": "zh:健康"
+        },
+        {
+          "n": 62,
+          "w": "不健康",
+          "r": "ふけんこう",
+          "pos": "n./な-adj.",
+          "m": "không khỏe mạnh, thiếu lành mạnh",
+          "mEn": "poor health / unhealthy"
+        },
+        {
+          "n": 63,
+          "w": "理論",
+          "r": "りろん",
+          "pos": "n.",
+          "m": "lý luận; thuyết; lý thuyết",
+          "mEn": "theory",
+          "hskId": "zh:理论"
+        },
+        {
+          "n": 64,
+          "w": "会計",
+          "r": "かいけい",
+          "pos": "n./vt.",
+          "m": "kế toán",
+          "mEn": "account / bill (payment)"
+        },
+        {
+          "n": 65,
+          "w": "環境",
+          "r": "かんきょう",
+          "pos": "n.",
+          "m": "hoàn cảnh; môi trường",
+          "mEn": "environment",
+          "hskId": "zh:环境"
+        },
+        {
+          "n": 66,
+          "w": "不動産",
+          "r": "ふどうさん",
+          "pos": "n.",
+          "m": "bất động sản",
+          "mEn": "real estate"
+        },
+        {
+          "n": 67,
+          "w": "実際",
+          "r": "じっさい",
+          "pos": "n./adv.",
+          "m": "sự thực; thật; thực tế",
+          "mEn": "reality / fact / really / in fact"
+        },
+        {
+          "n": 68,
+          "w": "地球環境",
+          "r": "ちきゅうかんきょう",
+          "pos": "n.",
+          "m": "môi trường toàn cầu",
+          "mEn": "global environment"
+        },
+        {
+          "n": 69,
+          "w": "物理",
+          "r": "ぶつり",
+          "pos": "n.",
+          "m": "vật lý",
+          "mEn": "physics",
+          "hskId": "zh:物理"
+        },
+        {
+          "n": 70,
+          "w": "文章",
+          "r": "ぶんしょう",
+          "pos": "n.",
+          "m": "bài văn; đoạn văn; văn bản",
+          "mEn": "sentence / composition / writing",
+          "hskId": "zh:文章"
+        },
+        {
+          "n": 71,
+          "w": "発明",
+          "r": "はつめい",
+          "pos": "n./vt.",
+          "m": "sự phát minh",
+          "mEn": "invention / to invent"
+        }
+      ],
+      "grammar": [
+        {
+          "n": 1,
+          "t": "…おかげで / おかげだ",
+          "mEn": "Thanks to …",
+          "m": "Nhờ có... mà..."
+        },
+        {
+          "n": 2,
+          "t": "…せいで / せいだ / せいか",
+          "mEn": "Because of …",
+          "m": "Tại vì... mà... (kết quả xấu)"
+        },
+        {
+          "n": 3,
+          "t": "V[ます-form]そうもない / そうにない",
+          "mEn": "It is very unlikely that …",
+          "m": "Chẳng có vẻ gì là sẽ..."
+        },
+        {
+          "n": 4,
+          "t": "V[て-form]いく",
+          "mEn": "to show the direction of motion",
+          "m": "Tiếp tục tiến triển / đi dần về tương lai"
+        },
+        {
+          "n": 5,
+          "t": "だろうと思う",
+          "mEn": "I think it may … / I am afraid that …",
+          "m": "Tôi nghĩ có lẽ là..."
+        },
+        {
+          "n": 6,
+          "t": "N なんか",
+          "mEn": "things like … / or something like that … (often derogatory or humble)",
+          "m": "Cỡ như / những thứ như... (khiêm nhường hoặc xem nhẹ)"
+        },
+        {
+          "n": 7,
+          "t": "に違いない",
+          "mEn": "I am sure that …",
+          "m": "Chắc chắn không sai vào đâu được"
+        },
+        {
+          "n": 8,
+          "t": "N について / N についての",
+          "mEn": "About …",
+          "m": "Về (vấn đề)..."
+        },
+        {
+          "n": 9,
+          "t": "N を通じて ／ N を通して",
+          "mEn": "Through …",
+          "m": "Thông qua..."
+        }
+      ]
+    },
+    {
+      "lesson": 4,
+      "titleJa": "第4課 不動産屋の広告でよくDKとか、LDKとかを見ますが、あれはどういう意味ですか。",
+      "titleEn": "I often see DK and LDK in the real estate advertisements. What do they mean?",
+      "vocab": [
+        {
+          "n": 1,
+          "w": "オーストラリア",
+          "r": "オーストラリア",
+          "pos": "n.",
+          "m": "nước Úc (Australia)",
+          "mEn": "Australia"
+        },
+        {
+          "n": 2,
+          "w": "寮",
+          "r": "りょう",
+          "pos": "n.",
+          "m": "kí túc xá",
+          "mEn": "dormitory"
+        },
+        {
+          "n": 3,
+          "w": "マンション",
+          "r": "マンション",
+          "pos": "n.",
+          "m": "nhà chung cư",
+          "mEn": "(modern) apartment / condominium"
+        },
+        {
+          "n": 4,
+          "w": "アパート",
+          "r": "アパート",
+          "pos": "n.",
+          "m": "phòng trọ",
+          "mEn": "(cheap / small) apartment"
+        },
+        {
+          "n": 5,
+          "w": "高層ビル",
+          "r": "こうそうビル",
+          "pos": "n.",
+          "m": "tòa nhà cao tầng, nhà chọc trời",
+          "mEn": "skyscraper"
+        },
+        {
+          "n": 6,
+          "w": "規則",
+          "r": "きそく",
+          "pos": "n.",
+          "m": "quy tắc",
+          "mEn": "rule",
+          "hskId": "zh:规则"
+        },
+        {
+          "n": 7,
+          "w": "中心",
+          "r": "ちゅうしん",
+          "pos": "n.",
+          "m": "lòng; tâm; trung tâm",
+          "mEn": "center",
+          "hskId": "zh:中心"
+        },
+        {
+          "n": 8,
+          "w": "数",
+          "r": "かず",
+          "pos": "n.",
+          "m": "số; chữ số; thường xuyên",
+          "mEn": "number",
+          "hskId": "zh:数"
+        },
+        {
+          "n": 9,
+          "w": "種類",
+          "r": "しゅるい",
+          "pos": "n.",
+          "m": "loại; chủng loại; kiểu",
+          "mEn": "kind / variety",
+          "hskId": "zh:种类"
+        },
+        {
+          "n": 10,
+          "w": "代理",
+          "r": "だいり",
+          "pos": "n.",
+          "m": "đại diện",
+          "mEn": "proxy / representation",
+          "hskId": "zh:代理"
+        },
+        {
+          "n": 11,
+          "w": "向き",
+          "r": "むき",
+          "pos": "n.",
+          "m": "chiều hướng; sự ngả theo hướng; đi theo chiều hướng",
+          "mEn": "direction"
+        },
+        {
+          "n": 12,
+          "w": "向く",
+          "r": "むく",
+          "pos": "vi.",
+          "m": "đối diện với; quay mặt về phía; hướng đến",
+          "mEn": "to turn toward"
+        },
+        {
+          "n": 13,
+          "w": "向ける",
+          "r": "むける",
+          "pos": "vi./vt.",
+          "m": "chỉ mặt; chĩa về phía; hướng về phía",
+          "mEn": "to turn something toward"
+        },
+        {
+          "n": 14,
+          "w": "梅雨",
+          "r": "つゆ",
+          "pos": "n.",
+          "m": "mùa mưa",
+          "mEn": "rainy season"
+        },
+        {
+          "n": 15,
+          "w": "大雨",
+          "r": "おおあめ",
+          "pos": "n.",
+          "m": "mưa lớn, mưa to",
+          "mEn": "heavy rain"
+        },
+        {
+          "n": 16,
+          "w": "大雪",
+          "r": "おおゆき",
+          "pos": "n.",
+          "m": "tuyết rơi dày, tuyết lớn",
+          "mEn": "heavy snow"
+        },
+        {
+          "n": 17,
+          "w": "支払い",
+          "r": "しはらい",
+          "pos": "n.",
+          "m": "sự thanh toán; sự chi trả",
+          "mEn": "payment"
+        },
+        {
+          "n": 18,
+          "w": "支払う",
+          "r": "しはらう",
+          "pos": "vt.",
+          "m": "chi trả; thanh toán",
+          "mEn": "to pay"
+        },
+        {
+          "n": 19,
+          "w": "住民",
+          "r": "じゅうみん",
+          "pos": "n.",
+          "m": "dân cư; người ở; người cư trú",
+          "mEn": "resident"
+        },
+        {
+          "n": 20,
+          "w": "不安",
+          "r": "ふあん",
+          "pos": "な-adj./n.",
+          "m": "không yên tâm; bất an; sự không yên tâm",
+          "mEn": "anxious / anxiety",
+          "hskId": "zh:不安"
+        },
+        {
+          "n": 21,
+          "w": "バス",
+          "r": "バス",
+          "pos": "n.",
+          "m": "xe buýt; bồn tắm",
+          "mEn": "bathtub / bathroom"
+        },
+        {
+          "n": 22,
+          "w": "無料",
+          "r": "むりょう",
+          "pos": "な-adj./n.",
+          "m": "miễn phí",
+          "mEn": "free"
+        },
+        {
+          "n": 23,
+          "w": "有料",
+          "r": "ゆうりょう",
+          "pos": "な-adj./n.",
+          "m": "sự phải trả chi phí",
+          "mEn": "charged / fee"
+        },
+        {
+          "n": 24,
+          "w": "植物",
+          "r": "しょくぶつ",
+          "pos": "n.",
+          "m": "cỏ cây; thảo mộc; thực vật",
+          "mEn": "plant",
+          "hskId": "zh:植物"
+        },
+        {
+          "n": 25,
+          "w": "成長",
+          "r": "せいちょう",
+          "pos": "n./vi.",
+          "m": "sự trưởng thành; sự tăng trưởng; sự phát triển",
+          "mEn": "growth / to grow",
+          "hskId": "zh:成长"
+        },
+        {
+          "n": 26,
+          "w": "急に",
+          "r": "きゅうに",
+          "pos": "adv.",
+          "m": "đột nhiên",
+          "mEn": "suddenly"
+        },
+        {
+          "n": 27,
+          "w": "飛び出す",
+          "r": "とびだす",
+          "pos": "vi.",
+          "m": "bùng khỏi; chuồn khỏi; chạy ra",
+          "mEn": "to fly out / to spring out / to run out"
+        },
+        {
+          "n": 28,
+          "w": "飛ぶ",
+          "r": "とぶ",
+          "pos": "vi.",
+          "m": "bay nhảy; bay tán loạn; bay lả tả",
+          "mEn": "to fly"
+        },
+        {
+          "n": 29,
+          "w": "飛ばす",
+          "r": "とばす",
+          "pos": "vt.",
+          "m": "bắn; phóng; bay la đà",
+          "mEn": "to fly something / to throw"
+        },
+        {
+          "n": 30,
+          "w": "津波",
+          "r": "つなみ",
+          "pos": "n.",
+          "m": "sóng thần",
+          "mEn": "tsunami (seismic sea waves)"
+        },
+        {
+          "n": 31,
+          "w": "飲酒",
+          "r": "いんしゅ",
+          "pos": "n./vi.",
+          "m": "uống rượu bia",
+          "mEn": "drinking / to drink"
+        },
+        {
+          "n": 32,
+          "w": "禁煙",
+          "r": "きんえん",
+          "pos": "n./vi.",
+          "m": "cấm hút thuốc",
+          "mEn": "prohibition of smoking / to quit smoking"
+        },
+        {
+          "n": 33,
+          "w": "売上",
+          "r": "うりあげ",
+          "pos": "n.",
+          "m": "doanh thu, doanh số bán hàng",
+          "mEn": "sales / amount"
+        },
+        {
+          "n": 34,
+          "w": "重要",
+          "r": "じゅうよう",
+          "pos": "な-adj.",
+          "m": "sự trọng yếu; sự quan trọng; trọng yếu",
+          "mEn": "important",
+          "hskId": "zh:重要"
+        },
+        {
+          "n": 35,
+          "w": "成年",
+          "r": "せいねん",
+          "pos": "n.",
+          "m": "thành niên; sang tuổi trở thành người lớn",
+          "mEn": "legal adult"
+        },
+        {
+          "n": 36,
+          "w": "未成年",
+          "r": "みせいねん",
+          "pos": "n.",
+          "m": "vị thành niên (chưa đủ tuổi trưởng thành)",
+          "mEn": "minor (someone who is underage)"
+        },
+        {
+          "n": 37,
+          "w": "安定",
+          "r": "あんてい",
+          "pos": "n./vi.",
+          "m": "sự ổn định; sự yên ổn; sự ổn thoả",
+          "mEn": "stability / be stabilized / become stable"
+        },
+        {
+          "n": 38,
+          "w": "守る",
+          "r": "まもる",
+          "pos": "vt.",
+          "m": "bảo vệ; giữ; tuân giữ",
+          "mEn": "to protect / to defend"
+        },
+        {
+          "n": 39,
+          "w": "ボーナス",
+          "r": "ボーナス",
+          "pos": "n.",
+          "m": "thưởng",
+          "mEn": "bonus"
+        },
+        {
+          "n": 40,
+          "w": "金額",
+          "r": "きんがく",
+          "pos": "n.",
+          "m": "số tiền",
+          "mEn": "amount of money"
+        },
+        {
+          "n": 41,
+          "w": "機材",
+          "r": "きざい",
+          "pos": "n.",
+          "m": "máy móc thiết bị, khí tài",
+          "mEn": "mechanical equipment and materials"
+        },
+        {
+          "n": 42,
+          "w": "生産",
+          "r": "せいさん",
+          "pos": "n./vt.",
+          "m": "sản xuất; sinh sản; sự sản xuất",
+          "mEn": "production / to produce"
+        },
+        {
+          "n": 43,
+          "w": "すべて",
+          "r": "すべて",
+          "pos": "n./adv.",
+          "m": "tất cả, toàn bộ",
+          "mEn": "all"
+        },
+        {
+          "n": 44,
+          "w": "協力",
+          "r": "きょうりょく",
+          "pos": "n./vi.",
+          "m": "chung sức; sự hợp tác; hợp tác",
+          "mEn": "cooperation / to cooperate"
+        },
+        {
+          "n": 45,
+          "w": "大会",
+          "r": "たいかい",
+          "pos": "n.",
+          "m": "hội thi",
+          "mEn": "contest / large meeting"
+        },
+        {
+          "n": 46,
+          "w": "設計",
+          "r": "せっけい",
+          "pos": "n./vt.",
+          "m": "sự thiết kế; thiết kế",
+          "mEn": "design / to design",
+          "hskId": "zh:设计"
+        },
+        {
+          "n": 47,
+          "w": "老人",
+          "r": "ろうじん",
+          "pos": "n.",
+          "m": "bô lão; lão nhân; lão ông",
+          "mEn": "old person"
+        },
+        {
+          "n": 48,
+          "w": "肩",
+          "r": "かた",
+          "pos": "n.",
+          "m": "vai; bờ vai",
+          "mEn": "shoulder(s)"
+        },
+        {
+          "n": 49,
+          "w": "快復",
+          "r": "かいふく",
+          "pos": "n./vi.",
+          "m": "hồi phục sức khỏe, bình phục",
+          "mEn": "recovery / to recover"
+        },
+        {
+          "n": 50,
+          "w": "渋滞",
+          "r": "じゅうたい",
+          "pos": "n./vi.",
+          "m": "sự kẹt xe; sự tắc nghẽn giao thông",
+          "mEn": "traffic jam / to be jammed up"
+        },
+        {
+          "n": 51,
+          "w": "貯金",
+          "r": "ちょきん",
+          "pos": "n./vi.",
+          "m": "tiền tiết kiệm gửi ngân hàng; số trận thắng trừ đi số trận bị thua",
+          "mEn": "saving money / savings / to save money"
+        },
+        {
+          "n": 52,
+          "w": "家賃",
+          "r": "やちん",
+          "pos": "n.",
+          "m": "tiền thuê nhà",
+          "mEn": "house rent / apartment rent"
+        },
+        {
+          "n": 53,
+          "w": "敷金",
+          "r": "しききん",
+          "pos": "n.",
+          "m": "tiền đặt cọc (thuê nhà ở Nhật)",
+          "mEn": "security deposit (paid by the tenant to the landlord)"
+        },
+        {
+          "n": 54,
+          "w": "礼金",
+          "r": "れいきん",
+          "pos": "n.",
+          "m": "tiền lễ cảm ơn chủ nhà (thuê nhà ở Nhật)",
+          "mEn": "key money (rewards paid by the tenant to the landlord)"
+        },
+        {
+          "n": 55,
+          "w": "管理費",
+          "r": "かんりひ",
+          "pos": "n.",
+          "m": "phí quản lý chung cư",
+          "mEn": "service charge of an apartment"
+        },
+        {
+          "n": 56,
+          "w": "規模",
+          "r": "きぼ",
+          "pos": "n.",
+          "m": "qui mô; quy mô",
+          "mEn": "scale",
+          "hskId": "zh:规模"
+        },
+        {
+          "n": 57,
+          "w": "間取り",
+          "r": "まどり",
+          "pos": "n.",
+          "m": "bố cục phòng ốc, sơ đồ căn hộ",
+          "mEn": "layout of a house"
+        },
+        {
+          "n": 58,
+          "w": "キッチン",
+          "r": "キッチン",
+          "pos": "n.",
+          "m": "nhà bếp",
+          "mEn": "kitchen"
+        },
+        {
+          "n": 59,
+          "w": "ダイニングキッチン",
+          "r": "ダイニングキッチン",
+          "pos": "n.",
+          "m": "bếp kèm phòng ăn",
+          "mEn": "eat-in kitchen"
+        },
+        {
+          "n": 60,
+          "w": "リビング（ルーム）",
+          "r": "リビング（ルーム）",
+          "pos": "n.",
+          "m": "phòng khách",
+          "mEn": "living room"
+        },
+        {
+          "n": 61,
+          "w": "玄関",
+          "r": "げんかん",
+          "pos": "n.",
+          "m": "lối vào nhà",
+          "mEn": "entrance / entrance hall"
+        },
+        {
+          "n": 62,
+          "w": "ベランダ",
+          "r": "ベランダ",
+          "pos": "n.",
+          "m": "ban công",
+          "mEn": "veranda"
+        },
+        {
+          "n": 63,
+          "w": "ペット",
+          "r": "ペット",
+          "pos": "n.",
+          "m": "thú cưng",
+          "mEn": "pet (animal)"
+        },
+        {
+          "n": 64,
+          "w": "付き",
+          "r": "つき",
+          "pos": "n.",
+          "m": "sự đính kèm; sự kèm theo; cảnh sát",
+          "mEn": "including / with"
+        },
+        {
+          "n": 65,
+          "w": "築",
+          "r": "ちく",
+          "pos": "n.",
+          "m": "tuổi nhà / xây dựng được (bao nhiêu năm)",
+          "mEn": "(years) since construction"
+        },
+        {
+          "n": 66,
+          "w": "物件",
+          "r": "ぶっけん",
+          "pos": "n.",
+          "m": "bất động sản, căn hộ cho thuê/bán",
+          "mEn": "property (real estate / possessions)"
+        },
+        {
+          "n": 67,
+          "w": "徒歩",
+          "r": "とほ",
+          "pos": "n.",
+          "m": "sự đi bộ",
+          "mEn": "going on foot"
+        },
+        {
+          "n": 68,
+          "w": "部分",
+          "r": "ぶぶん",
+          "pos": "n.",
+          "m": "bộ phận; phần; phận",
+          "mEn": "part",
+          "hskId": "zh:部分"
+        },
+        {
+          "n": 69,
+          "w": "全体",
+          "r": "ぜんたい",
+          "pos": "n.",
+          "m": "cả người; toàn thể",
+          "mEn": "whole"
+        }
+      ],
+      "grammar": [
+        {
+          "n": 1,
+          "t": "V[ます-form]始める ／ V[ます-form]終わる",
+          "mEn": "start to do gradually / finish doing completely",
+          "m": "Bắt đầu làm... / Làm xong..."
+        },
+        {
+          "n": 2,
+          "t": "V[ます-form]続ける",
+          "mEn": "When an action is continuous.",
+          "m": "Tiếp tục làm..."
+        },
+        {
+          "n": 3,
+          "t": "V[ます-form]だす",
+          "mEn": "When something happens suddenly or someone makes something come out.",
+          "m": "Đột nhiên bắt đầu / làm ra..."
+        },
+        {
+          "n": 4,
+          "t": "N による / N によって / N により",
+          "mEn": "Depending on …",
+          "m": "Tùy theo / do / bằng..."
+        },
+        {
+          "n": 5,
+          "t": "N にとって",
+          "mEn": "To / For …",
+          "m": "Đối với (ai đó)..."
+        },
+        {
+          "n": 6,
+          "t": "N というのは / とは",
+          "mEn": "… means / indicates",
+          "m": "N gọi là / có nghĩa là..."
+        },
+        {
+          "n": 7,
+          "t": "…という N",
+          "mEn": "called / named",
+          "m": "N được gọi là..."
+        },
+        {
+          "n": 8,
+          "t": "…ということだ",
+          "mEn": "means / stands for / according to",
+          "m": "Có nghĩa là / nghe nói rằng..."
+        },
+        {
+          "n": 9,
+          "t": "…しかない",
+          "mEn": "There is nothing but …",
+          "m": "Chỉ còn cách / đành phải..."
+        }
+      ]
+    },
+    {
+      "lesson": 5,
+      "titleJa": "第5課 結果がどうなるかわからないから不安でしょうがないよ。",
+      "titleEn": "I can't help feeling anxious because I don't know what the result will be.",
+      "vocab": [
+        {
+          "n": 1,
+          "w": "責任",
+          "r": "せきにん",
+          "pos": "n.",
+          "m": "trách; trách nhiệm",
+          "mEn": "responsibility",
+          "hskId": "zh:责任"
+        },
+        {
+          "n": 2,
+          "w": "締め切り",
+          "r": "しめきり",
+          "pos": "n.",
+          "m": "hạn chót",
+          "mEn": "deadline / due date"
+        },
+        {
+          "n": 3,
+          "w": "日程",
+          "r": "にってい",
+          "pos": "n.",
+          "m": "hành trình; lịch; nhật trình",
+          "mEn": "day's program / schedule",
+          "hskId": "zh:日程"
+        },
+        {
+          "n": 4,
+          "w": "不足",
+          "r": "ふそく",
+          "pos": "n./vi.",
+          "m": "thiếu hụt, không đủ",
+          "mEn": "lack / to be lacking",
+          "hskId": "zh:不足"
+        },
+        {
+          "n": 5,
+          "w": "存在",
+          "r": "そんざい",
+          "pos": "n./vi.",
+          "m": "sự tồn tại; tồn; tồn tại",
+          "mEn": "existence / to exist",
+          "hskId": "zh:存在"
+        },
+        {
+          "n": 6,
+          "w": "悔しい",
+          "r": "くやしい",
+          "pos": "い-adj.",
+          "m": "đáng tiếc; đáng ân hận; tiếc nuối",
+          "mEn": "frustrated / regrettable / upset"
+        },
+        {
+          "n": 7,
+          "w": "うるさい",
+          "r": "うるさい",
+          "pos": "い-adj.",
+          "m": "ồn ào",
+          "mEn": "noisy / annoying"
+        },
+        {
+          "n": 8,
+          "w": "痒い",
+          "r": "かゆい",
+          "pos": "い-adj.",
+          "m": "ngứa",
+          "mEn": "itchy"
+        },
+        {
+          "n": 9,
+          "w": "通信",
+          "r": "つうしん",
+          "pos": "n./vi.",
+          "m": "hãng thông tấn; sự đưa tin; truyền tin",
+          "mEn": "correspondence / communication / to correspond / to communicate"
+        },
+        {
+          "n": 10,
+          "w": "ホームページ",
+          "r": "ホームページ",
+          "pos": "n.",
+          "m": "trang chủ (homepage)",
+          "mEn": "homepage"
+        },
+        {
+          "n": 11,
+          "w": "ウェブサイト",
+          "r": "ウェブサイト",
+          "pos": "n.",
+          "m": "trang web (website)",
+          "mEn": "website"
+        },
+        {
+          "n": 12,
+          "w": "溜まる",
+          "r": "たまる",
+          "pos": "vi.",
+          "m": "tích tụ, chất đống, đọng lại",
+          "mEn": "to accumulate / to pile up"
+        },
+        {
+          "n": 13,
+          "w": "溜める",
+          "r": "ためる",
+          "pos": "vt.",
+          "m": "đọng lại; ứ lại; dồn lại",
+          "mEn": "to accumulate something / to pile up something"
+        },
+        {
+          "n": 14,
+          "w": "不思議",
+          "r": "ふしぎ",
+          "pos": "な-adj.",
+          "m": "lạ, kỳ lạ",
+          "mEn": "mysterious / strange / odd / miraculous"
+        },
+        {
+          "n": 15,
+          "w": "腹が立つ",
+          "r": "はらがたつ",
+          "pos": "vi.",
+          "m": "tức giận, nổi cáu",
+          "mEn": "to get angry / to get offended"
+        },
+        {
+          "n": 16,
+          "w": "俳優",
+          "r": "はいゆう",
+          "pos": "n.",
+          "m": "diễn viên",
+          "mEn": "actor"
+        },
+        {
+          "n": 17,
+          "w": "女優",
+          "r": "じょゆう",
+          "pos": "n.",
+          "m": "nữ diễn viên điện ảnh; nữ nghệ sĩ; nữ kịch sĩ",
+          "mEn": "actress"
+        },
+        {
+          "n": 18,
+          "w": "新人",
+          "r": "しんじん",
+          "pos": "n.",
+          "m": "gương mặt mới; người mới",
+          "mEn": "newcomer / new face"
+        },
+        {
+          "n": 19,
+          "w": "劇団",
+          "r": "げきだん",
+          "pos": "n.",
+          "m": "đoàn kịch; kịch đoàn; phường chèo",
+          "mEn": "theater company"
+        },
+        {
+          "n": 20,
+          "w": "芸能",
+          "r": "げいのう",
+          "pos": "n.",
+          "m": "nghệ thuật",
+          "mEn": "entertainment"
+        },
+        {
+          "n": 21,
+          "w": "芸能人",
+          "r": "げいのうじん",
+          "pos": "n.",
+          "m": "nghệ sĩ, người nổi tiếng giới giải trí",
+          "mEn": "performer / celebrity"
+        },
+        {
+          "n": 22,
+          "w": "芝居",
+          "r": "しばい",
+          "pos": "n.",
+          "m": "kịch; mánh khóe; bịp bợm",
+          "mEn": "play (drama)"
+        },
+        {
+          "n": 23,
+          "w": "解ける",
+          "r": "とける",
+          "pos": "vi.",
+          "m": "tuột; buông lỏng; tan ra",
+          "mEn": "to be solved / to come untied"
+        },
+        {
+          "n": 24,
+          "w": "どうしても",
+          "r": "どうしても",
+          "pos": "adv.",
+          "m": "bằng mọi giá, kiểu gì cũng; dù sao cũng không",
+          "mEn": "at any cost / by any means"
+        },
+        {
+          "n": 25,
+          "w": "減る",
+          "r": "へる",
+          "pos": "vi.",
+          "m": "giảm; suy giảm; giảm bớt",
+          "mEn": "to decrease"
+        },
+        {
+          "n": 26,
+          "w": "減らす",
+          "r": "へらす",
+          "pos": "vt.",
+          "m": "làm giảm; giảm bớt; thu nhỏ",
+          "mEn": "to decrease something"
+        },
+        {
+          "n": 27,
+          "w": "拾う",
+          "r": "ひろう",
+          "pos": "vt.",
+          "m": "nhặt; lượm; chọn lựa",
+          "mEn": "to pick up"
+        },
+        {
+          "n": 28,
+          "w": "ダイエット",
+          "r": "ダイエット",
+          "pos": "n./vi.",
+          "m": "ăn kiêng, giảm cân",
+          "mEn": "diet / to go on a diet"
+        },
+        {
+          "n": 29,
+          "w": "祭り",
+          "r": "まつり",
+          "pos": "n.",
+          "m": "lễ hội",
+          "mEn": "festival"
+        },
+        {
+          "n": 30,
+          "w": "歩道",
+          "r": "ほどう",
+          "pos": "n.",
+          "m": "hè; lề; lề đường",
+          "mEn": "sidewalk"
+        },
+        {
+          "n": 31,
+          "w": "登山",
+          "r": "とざん",
+          "pos": "n./vi.",
+          "m": "sự leo núi",
+          "mEn": "mountain climbing / to climb a mountain"
+        },
+        {
+          "n": 32,
+          "w": "土地",
+          "r": "とち",
+          "pos": "n.",
+          "m": "vùng đất; đất liền; mảnh đất",
+          "mEn": "land",
+          "hskId": "zh:土地"
+        },
+        {
+          "n": 33,
+          "w": "ベンチ",
+          "r": "ベンチ",
+          "pos": "n.",
+          "m": "ghế băng dài; ghế dài; ghế ngồi",
+          "mEn": "bench"
+        },
+        {
+          "n": 34,
+          "w": "花木",
+          "r": "かぼく",
+          "pos": "n.",
+          "m": "hoa cỏ cây cối",
+          "mEn": "trees and flowers"
+        },
+        {
+          "n": 35,
+          "w": "生物",
+          "r": "せいぶつ",
+          "pos": "n.",
+          "m": "đồ ăn sống; sinh vật",
+          "mEn": "creature",
+          "hskId": "zh:生物"
+        },
+        {
+          "n": 36,
+          "w": "製品",
+          "r": "せいひん",
+          "pos": "n.",
+          "m": "sản phẩm",
+          "mEn": "product"
+        },
+        {
+          "n": 37,
+          "w": "傷",
+          "r": "きず",
+          "pos": "n.",
+          "m": "vết thương, xước",
+          "mEn": "scratch / wound / injury / scar"
+        },
+        {
+          "n": 38,
+          "w": "傷つく",
+          "r": "きずつく",
+          "pos": "vi.",
+          "m": "bị thương; bị tổn thương; bị hư hỏng",
+          "mEn": "to get injured / to get hurt"
+        },
+        {
+          "n": 39,
+          "w": "乗り入れ",
+          "r": "のりいれ",
+          "pos": "n.",
+          "m": "lái xe đi thẳng vào (khu vực/tuyến khác)",
+          "mEn": "act of going somewhere without getting out of your vehicle"
+        },
+        {
+          "n": 40,
+          "w": "注意事項",
+          "r": "ちゅういじこう",
+          "pos": "n.",
+          "m": "những điều cần lưu ý, hạng mục chú ý",
+          "mEn": "important points / precaution"
+        },
+        {
+          "n": 41,
+          "w": "早め",
+          "r": "はやめ",
+          "pos": "n./な-adj.",
+          "m": "sớm hơn một chút",
+          "mEn": "early / fast"
+        },
+        {
+          "n": 42,
+          "w": "遅め",
+          "r": "おそめ",
+          "pos": "n./な-adj.",
+          "m": "muộn hơn một chút",
+          "mEn": "late / slow"
+        },
+        {
+          "n": 43,
+          "w": "納得",
+          "r": "なっとく",
+          "pos": "n./vi.",
+          "m": "thuyết phục; chấp nhận; hiểu",
+          "mEn": "agreement / understanding / to agree / to understand"
+        },
+        {
+          "n": 44,
+          "w": "提出",
+          "r": "ていしゅつ",
+          "pos": "n./vt.",
+          "m": "sự nộp",
+          "mEn": "submission / to submit"
+        },
+        {
+          "n": 45,
+          "w": "色々",
+          "r": "いろいろ",
+          "pos": "adv./な-adj.",
+          "m": "nhiều loại, đa dạng, đủ thứ",
+          "mEn": "various"
+        },
+        {
+          "n": 46,
+          "w": "諦める",
+          "r": "あきらめる",
+          "pos": "vt.",
+          "m": "từ bỏ; bỏ cuộc",
+          "mEn": "to give up"
+        },
+        {
+          "n": 47,
+          "w": "問題点",
+          "r": "もんだいてん",
+          "pos": "n.",
+          "m": "vấn đề tồn tại, điểm mấu chốt cần giải quyết",
+          "mEn": "problem / point at issue"
+        },
+        {
+          "n": 48,
+          "w": "論じる",
+          "r": "ろんじる",
+          "pos": "vt.",
+          "m": "bàn đến; tranh luận; tranh cãi",
+          "mEn": "to explain / to discuss / to argue"
+        },
+        {
+          "n": 49,
+          "w": "花火",
+          "r": "はなび",
+          "pos": "n.",
+          "m": "pháo hoa",
+          "mEn": "fireworks"
+        },
+        {
+          "n": 50,
+          "w": "飼い主",
+          "r": "かいぬし",
+          "pos": "n.",
+          "m": "chủ nuôi thú cưng",
+          "mEn": "pet owner"
+        },
+        {
+          "n": 51,
+          "w": "体操",
+          "r": "たいそう",
+          "pos": "n.",
+          "m": "môn thể dục; bài tập thể dục; tập thể dục",
+          "mEn": "physical exercise / gymnastics"
+        },
+        {
+          "n": 52,
+          "w": "空き缶",
+          "r": "あきかん",
+          "pos": "n.",
+          "m": "lon rỗng, vỏ lon",
+          "mEn": "empty can"
+        },
+        {
+          "n": 53,
+          "w": "空き瓶",
+          "r": "あきびん",
+          "pos": "n.",
+          "m": "chai rỗng, vỏ chai",
+          "mEn": "empty bottle"
+        },
+        {
+          "n": 54,
+          "w": "危険",
+          "r": "きけん",
+          "pos": "n./な-adj.",
+          "m": "nguy hiểm",
+          "mEn": "danger / dangerous"
+        },
+        {
+          "n": 55,
+          "w": "放置",
+          "r": "ほうち",
+          "pos": "n./vt.",
+          "m": "đặt để tự do không để ý đến vị trí; vứt bỏ; bỏ mặc",
+          "mEn": "neglect / to leave something / to neglect something"
+        },
+        {
+          "n": 56,
+          "w": "迷惑",
+          "r": "めいわく",
+          "pos": "n./な-adj./vi.",
+          "m": "phiền; sự phiền hà; sự quấy rầy",
+          "mEn": "trouble / nuisance / to be troubled",
+          "hskId": "zh:迷惑"
+        },
+        {
+          "n": 57,
+          "w": "放す",
+          "r": "はなす",
+          "pos": "vt.",
+          "m": "buông tay; rời tay; dừng tay",
+          "mEn": "to let something go / to let something off"
+        },
+        {
+          "n": 58,
+          "w": "放し飼い",
+          "r": "はなしがい",
+          "pos": "n./vt.",
+          "m": "thả rông (thú cưng, vật nuôi)",
+          "mEn": "to let a pet or an animal run loose"
+        },
+        {
+          "n": 59,
+          "w": "広場",
+          "r": "ひろば",
+          "pos": "n.",
+          "m": "quảng trường",
+          "mEn": "square / plaza / open space"
+        },
+        {
+          "n": 60,
+          "w": "ゴルフ",
+          "r": "ゴルフ",
+          "pos": "n.",
+          "m": "gôn",
+          "mEn": "golf"
+        },
+        {
+          "n": 61,
+          "w": "ローラースケート",
+          "r": "ローラースケート",
+          "pos": "n.",
+          "m": "trượt patin (roller skates)",
+          "mEn": "roller skates / roller skating"
+        },
+        {
+          "n": 62,
+          "w": "キックボード",
+          "r": "キックボード",
+          "pos": "n.",
+          "m": "xe trượt scooter (kickboard)",
+          "mEn": "kickboard / kickboarding"
+        },
+        {
+          "n": 63,
+          "w": "スケートボード",
+          "r": "スケートボード",
+          "pos": "n.",
+          "m": "ván trượt (skateboard)",
+          "mEn": "skateboard / skateboarding"
+        },
+        {
+          "n": 64,
+          "w": "試す",
+          "r": "ためす",
+          "pos": "vt.",
+          "m": "thử; thử nghiệm",
+          "mEn": "to try"
+        },
+        {
+          "n": 65,
+          "w": "もったいない",
+          "r": "もったいない",
+          "pos": "い-adj.",
+          "m": "lãng phí, uổng phí",
+          "mEn": "wasteful"
+        },
+        {
+          "n": 66,
+          "w": "現象",
+          "r": "げんしょう",
+          "pos": "n.",
+          "m": "hiện tượng",
+          "mEn": "phenomenon",
+          "hskId": "zh:现象"
+        },
+        {
+          "n": 67,
+          "w": "紐",
+          "r": "ひも",
+          "pos": "n.",
+          "m": "dây; sợi dây",
+          "mEn": "string / cord"
+        }
+      ],
+      "grammar": [
+        {
+          "n": 1,
+          "t": "V dictionary form べき",
+          "mEn": "should do … / ought to do …",
+          "m": "Nên làm / đáng lẽ phải làm..."
+        },
+        {
+          "n": 2,
+          "t": "…てしかた(が)ない / てしょうがない",
+          "mEn": "I can't help but … / I can't help …",
+          "m": "...không chịu nổi / vô cùng..."
+        },
+        {
+          "n": 3,
+          "t": "…てたまらない",
+          "mEn": "be dying to do … / I can't stand …",
+          "m": "...đến phát điên / vô cùng..."
+        },
+        {
+          "n": 4,
+          "t": "N なんて",
+          "mEn": "things like … / or something like that …",
+          "m": "Những thứ như / chuyện như..."
+        },
+        {
+          "n": 5,
+          "t": "…なさそうだ",
+          "mEn": "It does not seem …",
+          "m": "Có vẻ không..."
+        },
+        {
+          "n": 6,
+          "t": "…たら（どう）",
+          "mEn": "How about …?",
+          "m": "Làm thử... xem sao?"
+        },
+        {
+          "n": 7,
+          "t": "V[ます-form]かけだ / かける / かけの",
+          "mEn": "haven't finished what you started doing and leave it",
+          "m": "Đang làm dở / sắp..."
+        },
+        {
+          "n": 8,
+          "t": "…ば…ほど",
+          "mEn": "The more …, the more …",
+          "m": "Càng... càng..."
+        },
+        {
+          "n": 9,
+          "t": "…としても",
+          "mEn": "even if / even though",
+          "m": "Cho dù có... đi nữa"
+        }
+      ]
+    },
+    {
+      "lesson": 6,
+      "titleJa": "第6課 工場の生産効率が上昇するにつれて、コストが削減できました。",
+      "titleEn": "As factory production efficiency rose, the cost could be reduced.",
+      "vocab": [
+        {
+          "n": 1,
+          "w": "輸出",
+          "r": "ゆしゅつ",
+          "pos": "n./vt.",
+          "m": "xuất khẩu; vận chuyển ra ngoài",
+          "mEn": "export / to export"
+        },
+        {
+          "n": 2,
+          "w": "輸入",
+          "r": "ゆにゅう",
+          "pos": "n./vt.",
+          "m": "việc nhập khẩu; việc xâm nhập; việc mang từ ngoài vào",
+          "mEn": "import / to import",
+          "hskId": "zh:输入"
+        },
+        {
+          "n": 3,
+          "w": "輸出入",
+          "r": "ゆしゅつにゅう",
+          "pos": "n.",
+          "m": "xuất nhập khẩu",
+          "mEn": "export and import"
+        },
+        {
+          "n": 4,
+          "w": "手持ち",
+          "r": "てもち",
+          "pos": "n.",
+          "m": "có sẵn trong tay (tiền, hàng)",
+          "mEn": "on hand"
+        },
+        {
+          "n": 5,
+          "w": "わが",
+          "r": "わが",
+          "pos": "participial adj.",
+          "m": "của tôi, của chúng ta (văn viết)",
+          "mEn": "my / our"
+        },
+        {
+          "n": 6,
+          "w": "ここ",
+          "r": "ここ",
+          "pos": "pron.",
+          "m": "chỗ này, đây (phía này)",
+          "mEn": "these (time)"
+        },
+        {
+          "n": 7,
+          "w": "特製",
+          "r": "とくせい",
+          "pos": "n./vt.",
+          "m": "đặc chế, sản xuất đặc biệt",
+          "mEn": "specially manufactured / to specially manufacture"
+        },
+        {
+          "n": 8,
+          "w": "述べる",
+          "r": "のべる",
+          "pos": "vt.",
+          "m": "bày tỏ; tỏ bày; tuyên bố",
+          "mEn": "to indicate / to state / to describe"
+        },
+        {
+          "n": 9,
+          "w": "急激",
+          "r": "きゅうげき",
+          "pos": "な-adj.",
+          "m": "kịch liệt; quyết liệt; nhanh",
+          "mEn": "dramatic / sudden"
+        },
+        {
+          "n": 10,
+          "w": "最も",
+          "r": "もっとも",
+          "pos": "adv.",
+          "m": "vô cùng; cực kỳ; cực độ",
+          "mEn": "most"
+        },
+        {
+          "n": 11,
+          "w": "要因",
+          "r": "よういん",
+          "pos": "n.",
+          "m": "nguyên nhân chủ yếu; nguyên nhân chính; nhân tố",
+          "mEn": "cause / factor"
+        },
+        {
+          "n": 12,
+          "w": "成果",
+          "r": "せいか",
+          "pos": "n.",
+          "m": "thành quả; kết quả",
+          "mEn": "achievement",
+          "hskId": "zh:成果"
+        },
+        {
+          "n": 13,
+          "w": "上昇",
+          "r": "じょうしょう",
+          "pos": "n./vi.",
+          "m": "sự tăng lên cao; sự tiến lên",
+          "mEn": "rise / to rise"
+        },
+        {
+          "n": 14,
+          "w": "減少",
+          "r": "げんしょう",
+          "pos": "n./vi.",
+          "m": "giảm bớt, suy giảm",
+          "mEn": "decrease / to decrease",
+          "hskId": "zh:减少"
+        },
+        {
+          "n": 15,
+          "w": "増加",
+          "r": "ぞうか",
+          "pos": "n./vi.",
+          "m": "sự gia tăng; sự thêm vào; sự tăng lên",
+          "mEn": "increase / to increase"
+        },
+        {
+          "n": 16,
+          "w": "円高",
+          "r": "えんだか",
+          "pos": "n.",
+          "m": "đồng yên tăng giá",
+          "mEn": "strong yen"
+        },
+        {
+          "n": 17,
+          "w": "円安",
+          "r": "えんやす",
+          "pos": "n.",
+          "m": "đồng yên mất giá",
+          "mEn": "weak yen"
+        },
+        {
+          "n": 18,
+          "w": "注目",
+          "r": "ちゅうもく",
+          "pos": "n./vi.",
+          "m": "sự chú ý",
+          "mEn": "attention / to pay attention"
+        },
+        {
+          "n": 19,
+          "w": "総額",
+          "r": "そうがく",
+          "pos": "n.",
+          "m": "tổng số tiền, tổng giá trị",
+          "mEn": "sum of money"
+        },
+        {
+          "n": 20,
+          "w": "表",
+          "r": "ひょう",
+          "pos": "n.",
+          "m": "mặt phải",
+          "mEn": "chart / list / table"
+        },
+        {
+          "n": 21,
+          "w": "図",
+          "r": "ず",
+          "pos": "n.",
+          "m": "hình vẽ minh họa",
+          "mEn": "diagram / chart / graph"
+        },
+        {
+          "n": 22,
+          "w": "削減",
+          "r": "さくげん",
+          "pos": "n./vt.",
+          "m": "sự cắt giảm",
+          "mEn": "cut / reduction / to reduce"
+        },
+        {
+          "n": 23,
+          "w": "透明",
+          "r": "とうめい",
+          "pos": "n./な-adj.",
+          "m": "sự trong suốt; trong suốt",
+          "mEn": "transparent",
+          "hskId": "zh:透明"
+        },
+        {
+          "n": 24,
+          "w": "茶色",
+          "r": "ちゃいろ",
+          "pos": "n.",
+          "m": "màu nâu",
+          "mEn": "brown"
+        },
+        {
+          "n": 25,
+          "w": "時期",
+          "r": "じき",
+          "pos": "n.",
+          "m": "thời kỳ, giai đoạn",
+          "mEn": "time / period",
+          "hskId": "zh:时期"
+        },
+        {
+          "n": 26,
+          "w": "契約",
+          "r": "けいやく",
+          "pos": "n./vt.",
+          "m": "giao kèo; hợp đồng; khế ước",
+          "mEn": "contract"
+        },
+        {
+          "n": 27,
+          "w": "結ぶ",
+          "r": "むすぶ",
+          "pos": "vt.",
+          "m": "kết lại; kết; buộc",
+          "mEn": "to tie / to unite / to connect / to make (a contract)"
+        },
+        {
+          "n": 28,
+          "w": "明治",
+          "r": "めいじ",
+          "pos": "n.",
+          "m": "thời Minh Trị (Meiji)",
+          "mEn": "Meiji"
+        },
+        {
+          "n": 29,
+          "w": "大正",
+          "r": "たいしょう",
+          "pos": "n.",
+          "m": "thời Đại Chính (Taisho)",
+          "mEn": "Taisho"
+        },
+        {
+          "n": 30,
+          "w": "昭和",
+          "r": "しょうわ",
+          "pos": "n.",
+          "m": "thời Chiêu Hòa (Showa)",
+          "mEn": "Showa"
+        },
+        {
+          "n": 31,
+          "w": "平成",
+          "r": "へいせい",
+          "pos": "n.",
+          "m": "thời Bình Thành (Heisei)",
+          "mEn": "Heisei"
+        },
+        {
+          "n": 32,
+          "w": "分析",
+          "r": "ぶんせき",
+          "pos": "n./vt.",
+          "m": "sự phân tích",
+          "mEn": "analysis / to analyze",
+          "hskId": "zh:分析"
+        },
+        {
+          "n": 33,
+          "w": "新規",
+          "r": "しんき",
+          "pos": "n./な-adj.",
+          "m": "mới, hạng mục mới",
+          "mEn": "new"
+        },
+        {
+          "n": 34,
+          "w": "パートナー",
+          "r": "パートナー",
+          "pos": "n.",
+          "m": "đối tác, bạn đồng hành",
+          "mEn": "partner"
+        },
+        {
+          "n": 35,
+          "w": "量",
+          "r": "りょう",
+          "pos": "n.",
+          "m": "lượng",
+          "mEn": "amount"
+        },
+        {
+          "n": 36,
+          "w": "主流",
+          "r": "しゅりゅう",
+          "pos": "n.",
+          "m": "xu hướng chính, dòng chủ lưu",
+          "mEn": "mainstream",
+          "hskId": "zh:主流"
+        },
+        {
+          "n": 37,
+          "w": "調整",
+          "r": "ちょうせい",
+          "pos": "n./vt.",
+          "m": "điều chỉnh; sự điều chỉnh",
+          "mEn": "adjustment / to adjust",
+          "hskId": "zh:调整"
+        },
+        {
+          "n": 38,
+          "w": "詳しい",
+          "r": "くわしい",
+          "pos": "い-adj.",
+          "m": "cụ thể, chi tiết",
+          "mEn": "detailed"
+        },
+        {
+          "n": 39,
+          "w": "各…",
+          "r": "かく",
+          "pos": "prefix",
+          "m": "mỗi..., từng... (tiền tố)",
+          "mEn": "each"
+        },
+        {
+          "n": 40,
+          "w": "読書",
+          "r": "どくしょ",
+          "pos": "n./vi.",
+          "m": "đọc sách; sự đọc sách; việc đọc sách",
+          "mEn": "reading / to read a book"
+        },
+        {
+          "n": 41,
+          "w": "活動",
+          "r": "かつどう",
+          "pos": "n./vi.",
+          "m": "hoạt động; sự hoạt động",
+          "mEn": "activity / to act",
+          "hskId": "zh:活动"
+        },
+        {
+          "n": 42,
+          "w": "ボランティア",
+          "r": "ボランティア",
+          "pos": "n.",
+          "m": "tình nguyện viên",
+          "mEn": "volunteer"
+        },
+        {
+          "n": 43,
+          "w": "一気に",
+          "r": "いっきに",
+          "pos": "adv.",
+          "m": "một mạch, ngay lập tức, liền một lúc",
+          "mEn": "immediately / without stopping"
+        },
+        {
+          "n": 44,
+          "w": "一定",
+          "r": "いってい",
+          "pos": "n.",
+          "m": "sự cố định; sự nhất định; có quy tắc",
+          "mEn": "fixed / constant",
+          "hskId": "zh:一定"
+        },
+        {
+          "n": 45,
+          "w": "一時的",
+          "r": "いちじてき",
+          "pos": "な-adj.",
+          "m": "tạm thời, nhất thời",
+          "mEn": "temporary"
+        },
+        {
+          "n": 46,
+          "w": "徐々に",
+          "r": "じょじょに",
+          "pos": "adv.",
+          "m": "dần dần, từng chút một",
+          "mEn": "gradually"
+        },
+        {
+          "n": 47,
+          "w": "大幅",
+          "r": "おおはば",
+          "pos": "n.",
+          "m": "khá; tương đối; lớn",
+          "mEn": "large / substantial"
+        },
+        {
+          "n": 48,
+          "w": "ますます",
+          "r": "ますます",
+          "pos": "adv.",
+          "m": "ngày càng, càng ngày càng",
+          "mEn": "more and more / increasingly"
+        },
+        {
+          "n": 49,
+          "w": "説明書",
+          "r": "せつめいしょ",
+          "pos": "n.",
+          "m": "sách hướng dẫn",
+          "mEn": "instructions"
+        },
+        {
+          "n": 50,
+          "w": "薬局",
+          "r": "やっきょく",
+          "pos": "n.",
+          "m": "tiệm thuốc; dược khoa; khoa bào chế",
+          "mEn": "drug store"
+        },
+        {
+          "n": 51,
+          "w": "違反",
+          "r": "いはん",
+          "pos": "n./vi.",
+          "m": "vi phạm",
+          "mEn": "disobedience / to disobey (a promise, rule)",
+          "hskId": "zh:违反"
+        },
+        {
+          "n": 52,
+          "w": "検討",
+          "r": "けんとう",
+          "pos": "n./vt.",
+          "m": "thảo luận; bàn luận; bàn thảo",
+          "mEn": "consideration / to consider"
+        },
+        {
+          "n": 53,
+          "w": "日米",
+          "r": "にちべい",
+          "pos": "n.",
+          "m": "Nhật - Mỹ",
+          "mEn": "Japan and the US"
+        },
+        {
+          "n": 54,
+          "w": "関係",
+          "r": "かんけい",
+          "pos": "n./vi.",
+          "m": "quan hệ",
+          "mEn": "relation / to be related"
+        },
+        {
+          "n": 55,
+          "w": "互い",
+          "r": "たがい",
+          "pos": "n.",
+          "m": "cả hai bên; song phương",
+          "mEn": "each other"
+        },
+        {
+          "n": 56,
+          "w": "体重",
+          "r": "たいじゅう",
+          "pos": "n.",
+          "m": "cân nặng, trọng lượng cơ thể",
+          "mEn": "one's weight"
+        },
+        {
+          "n": 57,
+          "w": "身長",
+          "r": "しんちょう",
+          "pos": "n.",
+          "m": "chiều cao; vóc người; tầm vóc",
+          "mEn": "one's height"
+        },
+        {
+          "n": 58,
+          "w": "住宅",
+          "r": "じゅうたく",
+          "pos": "n.",
+          "m": "nhà ở; nơi sống",
+          "mEn": "residence / housing",
+          "hskId": "zh:住宅"
+        },
+        {
+          "n": 59,
+          "w": "教材",
+          "r": "きょうざい",
+          "pos": "n.",
+          "m": "tài liệu giảng dạy; giáo trình; giáo trình giảng dạy",
+          "mEn": "teaching material",
+          "hskId": "zh:教材"
+        },
+        {
+          "n": 60,
+          "w": "提供",
+          "r": "ていきょう",
+          "pos": "n./vt.",
+          "m": "tài trợ; tặng; hiến",
+          "mEn": "offer / provision / to offer / to provide"
+        },
+        {
+          "n": 61,
+          "w": "割合",
+          "r": "わりあい",
+          "pos": "n.",
+          "m": "tỷ lệ",
+          "mEn": "rate / ratio"
+        },
+        {
+          "n": 62,
+          "w": "占める",
+          "r": "しめる",
+          "pos": "vt.",
+          "m": "bao gồm; chiếm; giải thích",
+          "mEn": "to occupy / to hold / to rank / to account for"
+        },
+        {
+          "n": 63,
+          "w": "消費税",
+          "r": "しょうひぜい",
+          "pos": "n.",
+          "m": "thuế tiêu dùng",
+          "mEn": "consumption tax"
+        },
+        {
+          "n": 64,
+          "w": "税金",
+          "r": "ぜいきん",
+          "pos": "n.",
+          "m": "sắc thuế; thuế má; thuế",
+          "mEn": "tax"
+        },
+        {
+          "n": 65,
+          "w": "節約",
+          "r": "せつやく",
+          "pos": "n./vt.",
+          "m": "sự tiết kiệm; tiết kiệm",
+          "mEn": "saving / to save (money, water, electricity, etc.)",
+          "hskId": "zh:节约"
+        },
+        {
+          "n": 66,
+          "w": "業界",
+          "r": "ぎょうかい",
+          "pos": "n.",
+          "m": "giới ngành nghề, lĩnh vực kinh doanh",
+          "mEn": "industry"
+        }
+      ],
+      "grammar": [
+        {
+          "n": 1,
+          "t": "…一方(で)、…",
+          "mEn": "on the other hand / while / at the same time",
+          "m": "Mặt khác / trong khi đó..."
+        },
+        {
+          "n": 2,
+          "t": "V dictionary form 一方だ",
+          "mEn": "go on … / keep on …",
+          "m": "Ngày càng... (theo một chiều hướng)"
+        },
+        {
+          "n": 3,
+          "t": "…上で（の）",
+          "mEn": "After …",
+          "m": "Sau khi... rồi mới..."
+        },
+        {
+          "n": 4,
+          "t": "…結果、…",
+          "mEn": "As a result of …",
+          "m": "Kết quả là..."
+        },
+        {
+          "n": 5,
+          "t": "V[ます-form]あう",
+          "mEn": "multiple people do something together / with each other",
+          "m": "Cùng nhau / lẫn nhau..."
+        },
+        {
+          "n": 6,
+          "t": "V[て-form]以来、…",
+          "mEn": "Since …",
+          "m": "Kể từ sau khi... đến nay"
+        },
+        {
+          "n": 7,
+          "t": "…につれて",
+          "mEn": "As …",
+          "m": "Cùng với việc... thì..."
+        },
+        {
+          "n": 8,
+          "t": "…によると / よれば",
+          "mEn": "According to …",
+          "m": "Theo như..."
+        },
+        {
+          "n": 9,
+          "t": "N 向きだ / 向きに / 向きの",
+          "mEn": "be suited to / fit …",
+          "m": "Phù hợp với..."
+        },
+        {
+          "n": 10,
+          "t": "N 向けだ / 向けに / 向けの",
+          "mEn": "intended for …",
+          "m": "Hướng tới / dành riêng cho..."
+        }
+      ]
+    },
+    {
+      "lesson": 7,
+      "titleJa": "第7課 難しくたって、音楽の道に挑戦してみたいと思う。",
+      "titleEn": "Even if it is difficult, I want to attempt to go into music.",
+      "vocab": [
+        {
+          "n": 1,
+          "w": "断る",
+          "r": "ことわる",
+          "pos": "vt.",
+          "m": "cảnh cáo; nói rõ; từ chối",
+          "mEn": "to refuse / to turn down"
+        },
+        {
+          "n": 2,
+          "w": "同時",
+          "r": "どうじ",
+          "pos": "n.",
+          "m": "cùng một lúc; cùng lúc; đồng thời",
+          "mEn": "simultaneously / the same time",
+          "hskId": "zh:同时"
+        },
+        {
+          "n": 3,
+          "w": "グラウンド",
+          "r": "グラウンド",
+          "pos": "n.",
+          "m": "sân vận động, sân tập thể thao",
+          "mEn": "sports field"
+        },
+        {
+          "n": 4,
+          "w": "周",
+          "r": "しゅう",
+          "pos": "suffix",
+          "m": "vùng xung quanh; chu vi",
+          "mEn": "counter for laps, circuits or rounds"
+        },
+        {
+          "n": 5,
+          "w": "立場",
+          "r": "たちば",
+          "pos": "n.",
+          "m": "lập trường",
+          "mEn": "position / situation",
+          "hskId": "zh:立场"
+        },
+        {
+          "n": 6,
+          "w": "視点",
+          "r": "してん",
+          "pos": "n.",
+          "m": "điểm nhìn; quan điểm",
+          "mEn": "point of view"
+        },
+        {
+          "n": 7,
+          "w": "現状",
+          "r": "げんじょう",
+          "pos": "n.",
+          "m": "hiện trạng; tình trạng hiện tại; tình trạng",
+          "mEn": "present condition / status"
+        },
+        {
+          "n": 8,
+          "w": "誤解",
+          "r": "ごかい",
+          "pos": "n./vt.",
+          "m": "sự hiểu lầm; sự hiểu sai; hiểu lầm",
+          "mEn": "misunderstanding / to misunderstand",
+          "hskId": "zh:误解"
+        },
+        {
+          "n": 9,
+          "w": "秘書",
+          "r": "ひしょ",
+          "pos": "n.",
+          "m": "thư ký",
+          "mEn": "secretary"
+        },
+        {
+          "n": 10,
+          "w": "幹事",
+          "r": "かんじ",
+          "pos": "n.",
+          "m": "người phụ trách tổ chức (tiệc, sự kiện)",
+          "mEn": "executive secretary / coordinator"
+        },
+        {
+          "n": 11,
+          "w": "異動",
+          "r": "いどう",
+          "pos": "n./vi.",
+          "m": "sự thay đổi",
+          "mEn": "change / to change / to transfer"
+        },
+        {
+          "n": 12,
+          "w": "音楽家",
+          "r": "おんがくか",
+          "pos": "n.",
+          "m": "nhạc sĩ",
+          "mEn": "musician"
+        },
+        {
+          "n": 13,
+          "w": "歌手",
+          "r": "かしゅ",
+          "pos": "n.",
+          "m": "ca sĩ",
+          "mEn": "singer"
+        },
+        {
+          "n": 14,
+          "w": "訳",
+          "r": "わけ",
+          "pos": "n.",
+          "m": "lý do; nguyên nhân",
+          "mEn": "reason / cause"
+        },
+        {
+          "n": 15,
+          "w": "就職",
+          "r": "しゅうしょく",
+          "pos": "n./vi.",
+          "m": "nhận việc; bắt đầu làm việc",
+          "mEn": "employment / to find employment",
+          "hskId": "zh:就职"
+        },
+        {
+          "n": 16,
+          "w": "プロ",
+          "r": "プロ",
+          "pos": "n.",
+          "m": "chuyên nghiệp",
+          "mEn": "professional"
+        },
+        {
+          "n": 17,
+          "w": "挑戦",
+          "r": "ちょうせん",
+          "pos": "n./vi.",
+          "m": "thách thức; sự thách thức",
+          "mEn": "challenge / to challenge"
+        },
+        {
+          "n": 18,
+          "w": "父親",
+          "r": "ちちおや",
+          "pos": "n.",
+          "m": "bố; cha",
+          "mEn": "father",
+          "hskId": "zh:父亲"
+        },
+        {
+          "n": 19,
+          "w": "母親",
+          "r": "ははおや",
+          "pos": "n.",
+          "m": "mẹ",
+          "mEn": "mother"
+        },
+        {
+          "n": 20,
+          "w": "指導",
+          "r": "しどう",
+          "pos": "n./vt.",
+          "m": "hướng dẫn; sự chỉ giáo; sự chỉ đạo",
+          "mEn": "guidance / coaching / to guide / to coach / to instruct",
+          "hskId": "zh:指导"
+        },
+        {
+          "n": 21,
+          "w": "価値",
+          "r": "かち",
+          "pos": "n.",
+          "m": "giá trị",
+          "mEn": "value"
+        },
+        {
+          "n": 22,
+          "w": "反対",
+          "r": "はんたい",
+          "pos": "n./な-adj./vi.",
+          "m": "phản đối",
+          "mEn": "opposition / opposite / to reverse"
+        },
+        {
+          "n": 23,
+          "w": "苦労",
+          "r": "くろう",
+          "pos": "n./vi.",
+          "m": "gian khổ; cam go; mang tính thử thách",
+          "mEn": "hardship / to go through hardship"
+        },
+        {
+          "n": 24,
+          "w": "いきなり",
+          "r": "いきなり",
+          "pos": "adv.",
+          "m": "đột ngột, bất thình lình",
+          "mEn": "suddenly"
+        },
+        {
+          "n": 25,
+          "w": "考え",
+          "r": "かんがえ",
+          "pos": "n.",
+          "m": "suy nghĩ; ý kiến; ý tưởng",
+          "mEn": "thoughts / ideas"
+        },
+        {
+          "n": 26,
+          "w": "意志",
+          "r": "いし",
+          "pos": "n.",
+          "m": "tâm chí; ý chí; mong muốn",
+          "mEn": "will / intent",
+          "hskId": "zh:意志"
+        },
+        {
+          "n": 27,
+          "w": "感覚",
+          "r": "かんかく",
+          "pos": "n.",
+          "m": "cảm giác",
+          "mEn": "sense / feeling"
+        },
+        {
+          "n": 28,
+          "w": "はがき",
+          "r": "はがき",
+          "pos": "n.",
+          "m": "bưu thiếp",
+          "mEn": "postcard"
+        },
+        {
+          "n": 29,
+          "w": "会費",
+          "r": "かいひ",
+          "pos": "n.",
+          "m": "hội phí, phí thành viên",
+          "mEn": "membership fee"
+        },
+        {
+          "n": 30,
+          "w": "学費",
+          "r": "がくひ",
+          "pos": "n.",
+          "m": "học phí",
+          "mEn": "tuition"
+        },
+        {
+          "n": 31,
+          "w": "香り",
+          "r": "かおり",
+          "pos": "n.",
+          "m": "hương cảng; hương thơm; mùi thơm",
+          "mEn": "aroma"
+        },
+        {
+          "n": 32,
+          "w": "拝啓",
+          "r": "はいけい",
+          "pos": "n.",
+          "m": "kính gửi",
+          "mEn": "Dear Sir / Madam (written in a letter)"
+        },
+        {
+          "n": 33,
+          "w": "敬具",
+          "r": "けいぐ",
+          "pos": "n.",
+          "m": "kính thư",
+          "mEn": "Sincerely yours (written in a letter)"
+        },
+        {
+          "n": 34,
+          "w": "経過",
+          "r": "けいか",
+          "pos": "n./vi.",
+          "m": "kinh qua; luồng; quá trình",
+          "mEn": "passage of time / to pass"
+        },
+        {
+          "n": 35,
+          "w": "制作",
+          "r": "せいさく",
+          "pos": "n./vt.",
+          "m": "sự chế tác; sự làm",
+          "mEn": "production / to produce",
+          "hskId": "zh:制作"
+        },
+        {
+          "n": 36,
+          "w": "地元",
+          "r": "じもと",
+          "pos": "n.",
+          "m": "địa phương; trong vùng",
+          "mEn": "local"
+        },
+        {
+          "n": 37,
+          "w": "アトリエ",
+          "r": "アトリエ",
+          "pos": "n.",
+          "m": "xưởng vẽ, phòng sáng tác (atelier)",
+          "mEn": "studio / workshop"
+        },
+        {
+          "n": 38,
+          "w": "言葉",
+          "r": "ことば",
+          "pos": "n.",
+          "m": "câu nói; ngôn ngữ; tiếng nói",
+          "mEn": "word"
+        },
+        {
+          "n": 39,
+          "w": "訪れる",
+          "r": "おとずれる",
+          "pos": "vi.",
+          "m": "ghé thăm; thăm; ghé chơi",
+          "mEn": "to visit"
+        },
+        {
+          "n": 40,
+          "w": "励む",
+          "r": "はげむ",
+          "pos": "vi.",
+          "m": "cố gắng; phấn đấu",
+          "mEn": "to strive"
+        },
+        {
+          "n": 41,
+          "w": "励ます",
+          "r": "はげます",
+          "pos": "vt.",
+          "m": "cổ vũ; làm phấn khởi; khích lệ",
+          "mEn": "to encourage"
+        },
+        {
+          "n": 42,
+          "w": "目まぐるしい",
+          "r": "めまぐるしい",
+          "pos": "い-adj.",
+          "m": "chóng mặt, quay cuồng, bận rộn dồn dập",
+          "mEn": "hectic / dizzy"
+        },
+        {
+          "n": 43,
+          "w": "新学期",
+          "r": "しんがっき",
+          "pos": "n.",
+          "m": "học kỳ mới",
+          "mEn": "new semester"
+        },
+        {
+          "n": 44,
+          "w": "勤しむ",
+          "r": "いそしむ",
+          "pos": "vi.",
+          "m": "chăm chỉ, nỗ lực hết mình",
+          "mEn": "to endeavor / to devote"
+        },
+        {
+          "n": 45,
+          "w": "具合",
+          "r": "ぐあい",
+          "pos": "n.",
+          "m": "tình trạng",
+          "mEn": "condition / state"
+        },
+        {
+          "n": 46,
+          "w": "建設",
+          "r": "けんせつ",
+          "pos": "n./vt.",
+          "m": "sự kiến thiết; sự xây dựng; xây dựng",
+          "mEn": "construction / to construct / to establish",
+          "hskId": "zh:建设"
+        },
+        {
+          "n": 47,
+          "w": "後悔",
+          "r": "こうかい",
+          "pos": "n./vt.",
+          "m": "cải hối; sự hối hận; sự ăn năn",
+          "mEn": "regret / to regret",
+          "hskId": "zh:后悔"
+        },
+        {
+          "n": 48,
+          "w": "別れ",
+          "r": "わかれ",
+          "pos": "n.",
+          "m": "sự chia tay; sự chia ly; sự vĩnh biệt",
+          "mEn": "separation / farewell"
+        },
+        {
+          "n": 49,
+          "w": "心細い",
+          "r": "こころぼそい",
+          "pos": "い-adj.",
+          "m": "không có hi vọng; không hứa hẹn; không có sự giúp đỡ",
+          "mEn": "helpless / hopeless"
+        },
+        {
+          "n": 50,
+          "w": "心強い",
+          "r": "こころづよい",
+          "pos": "い-adj.",
+          "m": "yên tâm; vững lòng; lý trí",
+          "mEn": "reassuring"
+        },
+        {
+          "n": 51,
+          "w": "夏バテ",
+          "r": "なつばて",
+          "pos": "n.",
+          "m": "mệt mỏi suy nhược vì nắng nóng mùa hè",
+          "mEn": "summer heat fatigue"
+        },
+        {
+          "n": 52,
+          "w": "初夏",
+          "r": "しょか",
+          "pos": "n.",
+          "m": "đầu mùa hè",
+          "mEn": "early summer"
+        },
+        {
+          "n": 53,
+          "w": "新春",
+          "r": "しんしゅん",
+          "pos": "n.",
+          "m": "đầu xuân, năm mới",
+          "mEn": "New Year"
+        },
+        {
+          "n": 54,
+          "w": "目上",
+          "r": "めうえ",
+          "pos": "n.",
+          "m": "cấp trên; bề trên",
+          "mEn": "one's superior"
+        },
+        {
+          "n": 55,
+          "w": "景気",
+          "r": "けいき",
+          "pos": "n.",
+          "m": "tình hình; tình trạng; tình hình kinh tế",
+          "mEn": "the economy / business conditions"
+        },
+        {
+          "n": 56,
+          "w": "要求",
+          "r": "ようきゅう",
+          "pos": "n./vt.",
+          "m": "sự yêu cầu; sự đòi hỏi; yêu cầu",
+          "mEn": "a request / to request",
+          "hskId": "zh:要求"
+        },
+        {
+          "n": 57,
+          "w": "希望",
+          "r": "きぼう",
+          "pos": "n./vt.",
+          "m": "sở nguyện; sự hy vọng; sự kỳ vọng",
+          "mEn": "hope / wish / to hope / to wish",
+          "hskId": "zh:希望"
+        },
+        {
+          "n": 58,
+          "w": "せめて",
+          "r": "せめて",
+          "pos": "adv.",
+          "m": "ít nhất thì, chí ít",
+          "mEn": "at least"
+        },
+        {
+          "n": 59,
+          "w": "夜ふかし",
+          "r": "よふかし",
+          "pos": "n./vi.",
+          "m": "thức khuya",
+          "mEn": "staying up late / to stay up late"
+        },
+        {
+          "n": 60,
+          "w": "随分",
+          "r": "ずいぶん",
+          "pos": "adv.",
+          "m": "khá là, rất nhiều, đáng kể",
+          "mEn": "very / quite"
+        },
+        {
+          "n": 61,
+          "w": "暦",
+          "r": "こよみ",
+          "pos": "n.",
+          "m": "niên lịch; niên giám; lịch",
+          "mEn": "calendar"
+        }
+      ],
+      "grammar": [
+        {
+          "n": 1,
+          "t": "V conditional form よかった ／ V[ない-form]なければよかった",
+          "mEn": "I wish I had done … / I shouldn't have done …",
+          "m": "Giá mà đã làm... / Đáng lẽ không nên..."
+        },
+        {
+          "n": 2,
+          "t": "…わけだ",
+          "mEn": "Of course / expected result",
+          "m": "Thảo nào / đương nhiên là..."
+        },
+        {
+          "n": 3,
+          "t": "…わけがない / わけはない",
+          "mEn": "There is no reason … / It is impossible …",
+          "m": "Không có lý nào / không thể nào..."
+        },
+        {
+          "n": 4,
+          "t": "…させられる",
+          "mEn": "Causative Passive form",
+          "m": "Thể sai khiến bị động (bị bắt phải làm...)"
+        },
+        {
+          "n": 5,
+          "t": "…こそ",
+          "mEn": "Just / Very … (emphasizes preceding word)",
+          "m": "Chính... mới là..."
+        },
+        {
+          "n": 6,
+          "t": "N から言うと / から言えば / から言って",
+          "mEn": "From someone's point of view",
+          "m": "Xét từ góc độ của..."
+        },
+        {
+          "n": 7,
+          "t": "…たって / だって",
+          "mEn": "Even if / No matter how",
+          "m": "Cho dù có... đi nữa (khẩu ngữ)"
+        },
+        {
+          "n": 8,
+          "t": "V[ない-form]ずに",
+          "mEn": "Without doing …",
+          "m": "Mà không làm..."
+        },
+        {
+          "n": 9,
+          "t": "N として",
+          "mEn": "As …",
+          "m": "Với tư cách là..."
+        },
+        {
+          "n": 10,
+          "t": "…たび（に）",
+          "mEn": "Every time …",
+          "m": "Mỗi lần... là lại..."
+        },
+        {
+          "n": 11,
+          "t": "…に比べ(て) / と比べ(て)",
+          "mEn": "Compared to / with …",
+          "m": "So với..."
+        }
+      ]
+    },
+    {
+      "lesson": 8,
+      "titleJa": "第8課 向こうはかなり怒っているらしくて、謝って済むとは思えないのですが…",
+      "titleEn": "It seems that they are really angry, and I don't think apologizing will help.",
+      "vocab": [
+        {
+          "n": 1,
+          "w": "トラブル",
+          "r": "トラブル",
+          "pos": "n.",
+          "m": "sự rắc rối; vật gây cản trở; vấn đề khúc mắc",
+          "mEn": "trouble"
+        },
+        {
+          "n": 2,
+          "w": "科学",
+          "r": "かがく",
+          "pos": "n.",
+          "m": "khoa học",
+          "mEn": "science",
+          "hskId": "zh:科学"
+        },
+        {
+          "n": 3,
+          "w": "現在",
+          "r": "げんざい",
+          "pos": "n./adv.",
+          "m": "bây giờ; hiện tại; hiện giờ",
+          "mEn": "the present time / at present",
+          "hskId": "zh:现在"
+        },
+        {
+          "n": 4,
+          "w": "従う",
+          "r": "したがう",
+          "pos": "vi.",
+          "m": "chiểu theo; căn cứ vào; men theo",
+          "mEn": "to follow / to obey"
+        },
+        {
+          "n": 5,
+          "w": "済む",
+          "r": "すむ",
+          "pos": "vi.",
+          "m": "kết thúc; hoàn tất",
+          "mEn": "to finish / to result in something / to be settled"
+        },
+        {
+          "n": 6,
+          "w": "わざわざ",
+          "r": "わざわざ",
+          "pos": "adv.",
+          "m": "cất công, cố tình, đặc biệt làm gì",
+          "mEn": "expressly / on purpose"
+        },
+        {
+          "n": 7,
+          "w": "幸い",
+          "r": "さいわい",
+          "pos": "n./な-adj.",
+          "m": "hân hạnh; hanh thông; hên",
+          "mEn": "fortunate / fortunately"
+        },
+        {
+          "n": 8,
+          "w": "不幸",
+          "r": "ふこう",
+          "pos": "n./な-adj.",
+          "m": "bất hạnh; không may mắn; nạn",
+          "mEn": "unfortunate / unfortunately"
+        },
+        {
+          "n": 9,
+          "w": "御社",
+          "r": "おんしゃ",
+          "pos": "n.",
+          "m": "quý công ty (kính ngữ dùng khi nói chuyện)",
+          "mEn": "your company (honorific expression)"
+        },
+        {
+          "n": 10,
+          "w": "損失",
+          "r": "そんしつ",
+          "pos": "n./vi.",
+          "m": "mất; thua lỗ; lỗ",
+          "mEn": "loss / to lose (profits)",
+          "hskId": "zh:损失"
+        },
+        {
+          "n": 11,
+          "w": "招く",
+          "r": "まねく",
+          "pos": "vt.",
+          "m": "gọi; mời; rủ",
+          "mEn": "to summon / to beckon / to invite / to bring about"
+        },
+        {
+          "n": 12,
+          "w": "案件",
+          "r": "あんけん",
+          "pos": "n.",
+          "m": "vụ việc, dự án, hạng mục công việc",
+          "mEn": "item / matter",
+          "hskId": "zh:案件"
+        },
+        {
+          "n": 13,
+          "w": "在庫",
+          "r": "ざいこ",
+          "pos": "n.",
+          "m": "lưu kho; tồn kho; hàng ở trong kho",
+          "mEn": "inventory / stock"
+        },
+        {
+          "n": 14,
+          "w": "発送",
+          "r": "はっそう",
+          "pos": "n./vt.",
+          "m": "gửi hàng đi, phát hàng",
+          "mEn": "shipping / to ship"
+        },
+        {
+          "n": 15,
+          "w": "発注",
+          "r": "はっちゅう",
+          "pos": "n./vt.",
+          "m": "đặt hàng (từ phía công ty)",
+          "mEn": "order / to order"
+        },
+        {
+          "n": 16,
+          "w": "ただでさえ",
+          "r": "ただでさえ",
+          "pos": "adv.",
+          "m": "vốn dĩ bình thường đã... (huống chi)",
+          "mEn": "(even) under normal circumstances / in addition to…"
+        },
+        {
+          "n": 17,
+          "w": "再…",
+          "r": "さい…",
+          "pos": "prefix",
+          "m": "tái..., lại lần nữa (tiền tố)",
+          "mEn": "re… / again"
+        },
+        {
+          "n": 18,
+          "w": "割引",
+          "r": "わりびき",
+          "pos": "n./vt.",
+          "m": "giảm giá",
+          "mEn": "discount / to discount"
+        },
+        {
+          "n": 19,
+          "w": "取引先",
+          "r": "とりひきさき",
+          "pos": "n.",
+          "m": "khách hàng đối tác, công ty giao dịch",
+          "mEn": "customer / client (company)"
+        },
+        {
+          "n": 20,
+          "w": "きちんと",
+          "r": "きちんと",
+          "pos": "adv.",
+          "m": "ngay ngắn",
+          "mEn": "neatly / precisely"
+        },
+        {
+          "n": 21,
+          "w": "許す",
+          "r": "ゆるす",
+          "pos": "vt.",
+          "m": "tha thứ; cho phép; miễn",
+          "mEn": "to forgive"
+        },
+        {
+          "n": 22,
+          "w": "詫び",
+          "r": "わび",
+          "pos": "n.",
+          "m": "sự xin lỗi",
+          "mEn": "apology"
+        },
+        {
+          "n": 23,
+          "w": "対応",
+          "r": "たいおう",
+          "pos": "n./vi.",
+          "m": "sự đối ứng; sự tương đương",
+          "mEn": "correspondence / to correspond / to deal with"
+        },
+        {
+          "n": 24,
+          "w": "大型",
+          "r": "おおがた",
+          "pos": "n./な-adj.",
+          "m": "cỡ lớn, loại lớn",
+          "mEn": "large size / large-sized",
+          "hskId": "zh:大型"
+        },
+        {
+          "n": 25,
+          "w": "小型",
+          "r": "こがた",
+          "pos": "n./な-adj.",
+          "m": "cỡ nhỏ, loại nhỏ",
+          "mEn": "small size / small-sized"
+        },
+        {
+          "n": 26,
+          "w": "嫌う",
+          "r": "きらう",
+          "pos": "vt.",
+          "m": "chán ghét; ghét; không thích",
+          "mEn": "to dislike"
+        },
+        {
+          "n": 27,
+          "w": "調査",
+          "r": "ちょうさ",
+          "pos": "n./vt.",
+          "m": "sự điều tra; bản điều tra; cuộc điều tra",
+          "mEn": "investigation / inquiry / research / to investigate / to inquire / to examine"
+        },
+        {
+          "n": 28,
+          "w": "通学",
+          "r": "つうがく",
+          "pos": "n./vi.",
+          "m": "sự đi học",
+          "mEn": "school commute / to commute to school"
+        },
+        {
+          "n": 29,
+          "w": "通勤",
+          "r": "つうきん",
+          "pos": "n./vi.",
+          "m": "sự đi làm",
+          "mEn": "work commute / to commute to work"
+        },
+        {
+          "n": 30,
+          "w": "専門家",
+          "r": "せんもんか",
+          "pos": "n.",
+          "m": "chuyên gia",
+          "mEn": "specialist / expert"
+        },
+        {
+          "n": 31,
+          "w": "個人情報",
+          "r": "こじんじょうほう",
+          "pos": "n.",
+          "m": "thông tin cá nhân",
+          "mEn": "personal information"
+        },
+        {
+          "n": 32,
+          "w": "重大",
+          "r": "じゅうだい",
+          "pos": "な-adj.",
+          "m": "sự trọng đại; sự quan trọng; trọng đại",
+          "mEn": "serious / important",
+          "hskId": "zh:重大"
+        },
+        {
+          "n": 33,
+          "w": "例年",
+          "r": "れいねん",
+          "pos": "n.",
+          "m": "hàng năm, mọi năm",
+          "mEn": "average year / every year"
+        },
+        {
+          "n": 34,
+          "w": "感謝",
+          "r": "かんしゃ",
+          "pos": "n./vi.",
+          "m": "sự cảm tạ; sự cảm ơn; sự biết ơn",
+          "mEn": "thanks / gratitude / to thank"
+        },
+        {
+          "n": 35,
+          "w": "関心",
+          "r": "かんしん",
+          "pos": "n.",
+          "m": "sự quan tâm; quan tâm; tân tư",
+          "mEn": "interest / concern"
+        },
+        {
+          "n": 36,
+          "w": "関東",
+          "r": "かんとう",
+          "pos": "n.",
+          "m": "vùng kanto; kanto",
+          "mEn": "Kanto (eastern-central area of Japan's main island)"
+        },
+        {
+          "n": 37,
+          "w": "関西",
+          "r": "かんさい",
+          "pos": "n.",
+          "m": "vùng kansai; kansai",
+          "mEn": "Kansai (western-central area of Japan's main island)"
+        },
+        {
+          "n": 38,
+          "w": "九州",
+          "r": "きゅうしゅう",
+          "pos": "n.",
+          "m": "đảo Kyushu (miền Tây Nam Nhật Bản)",
+          "mEn": "Kyushu (Japan's third biggest island, located southwest of the main island)"
+        },
+        {
+          "n": 39,
+          "w": "愛情",
+          "r": "あいじょう",
+          "pos": "n.",
+          "m": "tình ái; tình duyên; tình thương",
+          "mEn": "love / affection",
+          "hskId": "zh:爱情"
+        },
+        {
+          "n": 40,
+          "w": "消息",
+          "r": "しょうそく",
+          "pos": "n.",
+          "m": "tin tức; tình hình",
+          "mEn": "contact (from someone) / whereabouts / news",
+          "hskId": "zh:消息"
+        },
+        {
+          "n": 41,
+          "w": "祈る",
+          "r": "いのる",
+          "pos": "vt.",
+          "m": "cầu nguyện; nguyện cầu",
+          "mEn": "to pray / to wish"
+        },
+        {
+          "n": 42,
+          "w": "無事",
+          "r": "ぶじ",
+          "pos": "n./な-adj.",
+          "m": "bình an; vô sự; không có công việc",
+          "mEn": "safety / peace / safely / peaceful"
+        },
+        {
+          "n": 43,
+          "w": "診る",
+          "r": "みる",
+          "pos": "vt.",
+          "m": "kiểm tra; khám; xem nhẹ",
+          "mEn": "to examine (medically)"
+        },
+        {
+          "n": 44,
+          "w": "診察",
+          "r": "しんさつ",
+          "pos": "n./vt.",
+          "m": "sự khám bệnh; khám bệnh",
+          "mEn": "medical examination / to examine"
+        },
+        {
+          "n": 45,
+          "w": "強気",
+          "r": "つよき",
+          "pos": "n./な-adj.",
+          "m": "sự vững chắc; sự kiên định; sự vững vàng",
+          "mEn": "aggressive attitude / confident / assured / firm"
+        },
+        {
+          "n": 46,
+          "w": "弱気",
+          "r": "よわき",
+          "pos": "n./な-adj.",
+          "m": "nhút nhát, yếu thế, thiếu tự tin",
+          "mEn": "timid / weak"
+        },
+        {
+          "n": 47,
+          "w": "勝手",
+          "r": "かって",
+          "pos": "n./な-adj.",
+          "m": "tự tiện, ích kỷ, theo ý mình",
+          "mEn": "one's own convenience / one's own way / selfish / self-willed"
+        },
+        {
+          "n": 48,
+          "w": "行動",
+          "r": "こうどう",
+          "pos": "n./vi.",
+          "m": "hành động; sự hành động; hành vi",
+          "mEn": "behavior / action / to take action",
+          "hskId": "zh:行动"
+        },
+        {
+          "n": 49,
+          "w": "泥",
+          "r": "どろ",
+          "pos": "n.",
+          "m": "bùn",
+          "mEn": "mud"
+        },
+        {
+          "n": 50,
+          "w": "埃",
+          "r": "ほこり",
+          "pos": "n.",
+          "m": "bụi bẩn",
+          "mEn": "dust"
+        },
+        {
+          "n": 51,
+          "w": "借金",
+          "r": "しゃっきん",
+          "pos": "n.",
+          "m": "khoản nợ; món nợ; nợ",
+          "mEn": "debt"
+        },
+        {
+          "n": 52,
+          "w": "全身",
+          "r": "ぜんしん",
+          "pos": "n.",
+          "m": "toàn thân",
+          "mEn": "the whole body",
+          "hskId": "zh:全身"
+        },
+        {
+          "n": 53,
+          "w": "悪化",
+          "r": "あっか",
+          "pos": "n./vi.",
+          "m": "sự trở nên xấu đi; tình trạng tồi đi",
+          "mEn": "deterioration / to deteriorate / to get worse"
+        },
+        {
+          "n": 54,
+          "w": "産む",
+          "r": "うむ",
+          "pos": "vt.",
+          "m": "sinh con, đẻ",
+          "mEn": "to give birth"
+        },
+        {
+          "n": 55,
+          "w": "少子化",
+          "r": "しょうしか",
+          "pos": "n.",
+          "m": "già hóa / giảm tỷ lệ sinh con",
+          "mEn": "decrease in the number of children"
+        },
+        {
+          "n": 56,
+          "w": "深刻",
+          "r": "しんこく",
+          "pos": "な-adj.",
+          "m": "sự nghiêm trọng; nghiêm trọng",
+          "mEn": "serious / severe",
+          "hskId": "zh:深刻"
+        },
+        {
+          "n": 57,
+          "w": "神経",
+          "r": "しんけい",
+          "pos": "n.",
+          "m": "thần kinh; dây thần kinh; nhạy cảm",
+          "mEn": "nerves"
+        },
+        {
+          "n": 58,
+          "w": "運動神経",
+          "r": "うんどうしんけい",
+          "pos": "n.",
+          "m": "năng khiếu thể thao, thần kinh vận động",
+          "mEn": "motor nerves / one's athletic ability"
+        },
+        {
+          "n": 59,
+          "w": "身体",
+          "r": "しんたい",
+          "pos": "n.",
+          "m": "mình mẩy; cơ thể; thân",
+          "mEn": "body",
+          "hskId": "zh:身体"
+        },
+        {
+          "n": 60,
+          "w": "体調",
+          "r": "たいちょう",
+          "pos": "n.",
+          "m": "tình trạng sức khỏe, thể trạng",
+          "mEn": "physical condition"
+        },
+        {
+          "n": 61,
+          "w": "問い合わせ",
+          "r": "といあわせ",
+          "pos": "n.",
+          "m": "nơi hướng dẫn; phòng hướng dẫn",
+          "mEn": "inquiry"
+        },
+        {
+          "n": 62,
+          "w": "回答",
+          "r": "かいとう",
+          "pos": "n./vi.",
+          "m": "câu trả lời",
+          "mEn": "reply / answer / to reply / to answer",
+          "hskId": "zh:回答"
+        },
+        {
+          "n": 63,
+          "w": "指定",
+          "r": "してい",
+          "pos": "n./vt.",
+          "m": "chỉ định; sự chỉ định",
+          "mEn": "designation / to appoint / to specify / to designate",
+          "hskId": "zh:指定"
+        },
+        {
+          "n": 64,
+          "w": "期日",
+          "r": "きじつ",
+          "pos": "n.",
+          "m": "ngày đã định; kì hạn",
+          "mEn": "fixed date / due date"
+        },
+        {
+          "n": 65,
+          "w": "およそ",
+          "r": "およそ",
+          "pos": "adv.",
+          "m": "khoảng chừng, xấp xỉ",
+          "mEn": "about / approximately"
+        },
+        {
+          "n": 66,
+          "w": "緊張",
+          "r": "きんちょう",
+          "pos": "n./vi.",
+          "m": "sự căng thẳng; căng thẳng",
+          "mEn": "tension / to be tense / to be nervous",
+          "hskId": "zh:紧张"
+        },
+        {
+          "n": 67,
+          "w": "改善",
+          "r": "かいぜん",
+          "pos": "n./vt.",
+          "m": "điêu luyện; sự cải thiện; việc cải thiện",
+          "mEn": "improvement / to improve",
+          "hskId": "zh:改善"
+        }
+      ],
+      "grammar": [
+        {
+          "n": 1,
+          "t": "お/ご…です",
+          "mEn": "a respectful way to refer to somebody's action",
+          "m": "Kính ngữ tôn kính hành động của đối phương"
+        },
+        {
+          "n": 2,
+          "t": "…さえ",
+          "mEn": "even …",
+          "m": "Ngay cả / đến cả..."
+        },
+        {
+          "n": 3,
+          "t": "…さえ…ば",
+          "mEn": "If only … / As long as …",
+          "m": "Chỉ cần... là đủ"
+        },
+        {
+          "n": 4,
+          "t": "…にしろ…にしろ ／ …にせよ…にせよ ／ …にしても…にしても",
+          "mEn": "whether … or …",
+          "m": "Dù là... hay là..."
+        },
+        {
+          "n": 5,
+          "t": "…て済む / で済む",
+          "mEn": "a problem is solved by doing something",
+          "m": "Chỉ cần... là xong / giải quyết ổn thỏa"
+        },
+        {
+          "n": 6,
+          "t": "V[て-form]はならない",
+          "mEn": "cannot do …",
+          "m": "Không được phép... (nghiêm cấm)"
+        },
+        {
+          "n": 7,
+          "t": "N だらけ",
+          "mEn": "full of / covered with",
+          "m": "Toàn là / đầy rẫy... (thường tiêu cực)"
+        },
+        {
+          "n": 8,
+          "t": "V dictionary form ばかりだ",
+          "mEn": "go on (doing something)",
+          "m": "Chỉ ngày càng... (chiều hướng xấu)"
+        },
+        {
+          "n": 9,
+          "t": "…だけでなく",
+          "mEn": "not only …",
+          "m": "Không chỉ... mà còn..."
+        },
+        {
+          "n": 10,
+          "t": "N に関して(は) / に関する",
+          "mEn": "In relation to … / As for …",
+          "m": "Liên quan đến..."
+        },
+        {
+          "n": 11,
+          "t": "…恐れがある",
+          "mEn": "It is likely that … / be in danger of",
+          "m": "Có nguy cơ / e rằng sẽ..."
+        },
+        {
+          "n": 12,
+          "t": "N を込めて",
+          "mEn": "to do something with an emotion of …",
+          "m": "Gửi gắm / chứa đựng tình cảm..."
+        }
+      ]
+    },
+    {
+      "lesson": 9,
+      "titleJa": "第9課 毎日日記を書いているわけではありません。",
+      "titleEn": "I don't necessarily write a diary every day.",
+      "vocab": [
+        {
+          "n": 1,
+          "w": "自然",
+          "r": "しぜん",
+          "pos": "n.",
+          "m": "tự nhiên",
+          "mEn": "nature",
+          "hskId": "zh:自然"
+        },
+        {
+          "n": 2,
+          "w": "景観",
+          "r": "けいかん",
+          "pos": "n.",
+          "m": "cảnh quan, phong cảnh",
+          "mEn": "landscape"
+        },
+        {
+          "n": 3,
+          "w": "恵まれる",
+          "r": "めぐまれる",
+          "pos": "vi.",
+          "m": "được ban cho",
+          "mEn": "to be blessed"
+        },
+        {
+          "n": 4,
+          "w": "両岸",
+          "r": "りょうがん",
+          "pos": "n.",
+          "m": "hai bên bờ (sông)",
+          "mEn": "river banks"
+        },
+        {
+          "n": 5,
+          "w": "印象",
+          "r": "いんしょう",
+          "pos": "n.",
+          "m": "ấn tượng",
+          "mEn": "impression",
+          "hskId": "zh:印象"
+        },
+        {
+          "n": 6,
+          "w": "象",
+          "r": "ぞう",
+          "pos": "n.",
+          "m": "con voi",
+          "mEn": "elephant"
+        },
+        {
+          "n": 7,
+          "w": "馬",
+          "r": "うま",
+          "pos": "n.",
+          "m": "ngựa",
+          "mEn": "horse",
+          "hskId": "zh:马"
+        },
+        {
+          "n": 8,
+          "w": "形",
+          "r": "かたち",
+          "pos": "n.",
+          "m": "hình dạng",
+          "mEn": "shape / form / figure"
+        },
+        {
+          "n": 9,
+          "w": "珍しい",
+          "r": "めずらしい",
+          "pos": "い-adj.",
+          "m": "hiếm",
+          "mEn": "rare / unique"
+        },
+        {
+          "n": 10,
+          "w": "岩",
+          "r": "いわ",
+          "pos": "n.",
+          "m": "đá; dốc đá; bờ đá",
+          "mEn": "rock"
+        },
+        {
+          "n": 11,
+          "w": "岩山",
+          "r": "いわやま",
+          "pos": "n.",
+          "m": "núi đá",
+          "mEn": "rocky mountain"
+        },
+        {
+          "n": 12,
+          "w": "詳しい",
+          "r": "くわしい",
+          "pos": "い-adj.",
+          "m": "cụ thể, chi tiết",
+          "mEn": "detailed / accurate"
+        },
+        {
+          "n": 13,
+          "w": "講演",
+          "r": "こうえん",
+          "pos": "n./vi.",
+          "m": "bài giảng; bài nói chuyện; diễn giảng",
+          "mEn": "lecture / speech / to lecture / to make a speech"
+        },
+        {
+          "n": 14,
+          "w": "実家",
+          "r": "じっか",
+          "pos": "n.",
+          "m": "nhà bố mẹ đẻ, nhà ở quê",
+          "mEn": "home (in your hometown)"
+        },
+        {
+          "n": 15,
+          "w": "数える",
+          "r": "かぞえる",
+          "pos": "vt.",
+          "m": "đếm; tính",
+          "mEn": "to count"
+        },
+        {
+          "n": 16,
+          "w": "数量",
+          "r": "すうりょう",
+          "pos": "n.",
+          "m": "số lượng",
+          "mEn": "quantity",
+          "hskId": "zh:数量"
+        },
+        {
+          "n": 17,
+          "w": "数字",
+          "r": "すうじ",
+          "pos": "n.",
+          "m": "chữ số; số liệu; con số",
+          "mEn": "number",
+          "hskId": "zh:数字"
+        },
+        {
+          "n": 18,
+          "w": "人数",
+          "r": "にんずう",
+          "pos": "n.",
+          "m": "số người",
+          "mEn": "number of people"
+        },
+        {
+          "n": 19,
+          "w": "ごろごろ",
+          "r": "ごろごろ",
+          "pos": "adv.",
+          "m": "lăn lông lốc; nằm ườn; sấm ầm ầm",
+          "mEn": "to roll / to lie around / thundering"
+        },
+        {
+          "n": 20,
+          "w": "別人",
+          "r": "べつじん",
+          "pos": "n.",
+          "m": "người khác hẳn",
+          "mEn": "someone else",
+          "hskId": "zh:别人"
+        },
+        {
+          "n": 21,
+          "w": "取得",
+          "r": "しゅとく",
+          "pos": "n./vt.",
+          "m": "đạt được, lấy được (bằng cấp, chứng chỉ)",
+          "mEn": "acquisition / to acquire",
+          "hskId": "zh:取得"
+        },
+        {
+          "n": 22,
+          "w": "完売",
+          "r": "かんばい",
+          "pos": "n./vt.",
+          "m": "bán hết sạch",
+          "mEn": "sold out / to be sold out"
+        },
+        {
+          "n": 23,
+          "w": "放課後",
+          "r": "ほうかご",
+          "pos": "n.",
+          "m": "sau giờ tan học",
+          "mEn": "after school"
+        },
+        {
+          "n": 24,
+          "w": "部活",
+          "r": "ぶかつ",
+          "pos": "n.",
+          "m": "hoạt động câu lạc bộ ở trường",
+          "mEn": "club activity"
+        },
+        {
+          "n": 25,
+          "w": "育てる",
+          "r": "そだてる",
+          "pos": "vt.",
+          "m": "nuôi; nuôi nấng; nuôi lớn",
+          "mEn": "to grow / to raise / to rear"
+        },
+        {
+          "n": 26,
+          "w": "委員会",
+          "r": "いいんかい",
+          "pos": "n.",
+          "m": "ủy ban, hội đồng",
+          "mEn": "committee"
+        },
+        {
+          "n": 27,
+          "w": "相変わらず",
+          "r": "あいかわらず",
+          "pos": "adv.",
+          "m": "như bình thường; như mọi khi",
+          "mEn": "as ever"
+        },
+        {
+          "n": 28,
+          "w": "聞き上手",
+          "r": "ききじょうず",
+          "pos": "な-adj.",
+          "m": "người biết lắng nghe",
+          "mEn": "good listener"
+        },
+        {
+          "n": 29,
+          "w": "つい",
+          "r": "つい",
+          "pos": "adv.",
+          "m": "lỡ, vô tình; vừa mới đây",
+          "mEn": "just recently / unintentionally"
+        },
+        {
+          "n": 30,
+          "w": "ついに",
+          "r": "ついに",
+          "pos": "adv.",
+          "m": "cuối cùng thì, rốt cuộc cũng",
+          "mEn": "finally / at last"
+        },
+        {
+          "n": 31,
+          "w": "羨ましい",
+          "r": "うらやましい",
+          "pos": "い-adj.",
+          "m": "ghen tị, ngưỡng mộ",
+          "mEn": "jealous"
+        },
+        {
+          "n": 32,
+          "w": "流行",
+          "r": "りゅうこう",
+          "pos": "n./vi.",
+          "m": "thịnh hành, hợp mốt; lan truyền",
+          "mEn": "fashionable / to be in fashion",
+          "hskId": "zh:流行"
+        },
+        {
+          "n": 33,
+          "w": "立派",
+          "r": "りっぱ",
+          "pos": "な-adj.",
+          "m": "sự tuyệt vời; sự tuyệt hảo; tuyệt vời",
+          "mEn": "splendid / fine / grand"
+        },
+        {
+          "n": 34,
+          "w": "理解",
+          "r": "りかい",
+          "pos": "n./vt.",
+          "m": "sự hiểu; sự lĩnh hội; sự tiếp thu",
+          "mEn": "understanding / to understand"
+        },
+        {
+          "n": 35,
+          "w": "間違い",
+          "r": "まちがい",
+          "pos": "n.",
+          "m": "lỗi lầm; nhầm lẫn",
+          "mEn": "mistake"
+        },
+        {
+          "n": 36,
+          "w": "真似",
+          "r": "まね",
+          "pos": "n./vi.",
+          "m": "sự bắt chước; sự mô phỏng",
+          "mEn": "imitation / behavior / to imitate / to mimic / to copy"
+        },
+        {
+          "n": 37,
+          "w": "ファッション",
+          "r": "ファッション",
+          "pos": "n.",
+          "m": "thời trang (fashion)",
+          "mEn": "fashion"
+        },
+        {
+          "n": 38,
+          "w": "内容",
+          "r": "ないよう",
+          "pos": "n.",
+          "m": "nội dung",
+          "mEn": "contents / details"
+        },
+        {
+          "n": 39,
+          "w": "中身",
+          "r": "なかみ",
+          "pos": "n.",
+          "m": "đồ ở trong",
+          "mEn": "contents / interior"
+        },
+        {
+          "n": 40,
+          "w": "激しい",
+          "r": "はげしい",
+          "pos": "い-adj.",
+          "m": "gắt; mãnh liệt",
+          "mEn": "fierce / intense / violent / strong"
+        },
+        {
+          "n": 41,
+          "w": "救う",
+          "r": "すくう",
+          "pos": "vt.",
+          "m": "cứu giúp; cứu tế; cứu trợ",
+          "mEn": "to save / to rescue"
+        },
+        {
+          "n": 42,
+          "w": "優れる",
+          "r": "すぐれる",
+          "pos": "vi.",
+          "m": "ưu; ưu việt; xuất sắc",
+          "mEn": "to excel / to be better than"
+        },
+        {
+          "n": 43,
+          "w": "請求",
+          "r": "せいきゅう",
+          "pos": "n./vt.",
+          "m": "sự thỉnh cầu; sự yêu cầu; lời thỉnh cầu",
+          "mEn": "claim / bill / to claim / to bill",
+          "hskId": "zh:请求"
+        },
+        {
+          "n": 44,
+          "w": "存在",
+          "r": "そんざい",
+          "pos": "n./vi.",
+          "m": "sự tồn tại; tồn; tồn tại",
+          "mEn": "existence / to exist",
+          "hskId": "zh:存在"
+        },
+        {
+          "n": 45,
+          "w": "滞在",
+          "r": "たいざい",
+          "pos": "n./vi.",
+          "m": "sự lưu lại; sự tạm trú",
+          "mEn": "stay / to stay"
+        },
+        {
+          "n": 46,
+          "w": "地位",
+          "r": "ちい",
+          "pos": "n.",
+          "m": "địa vị; vai; vị trí",
+          "mEn": "status (social)",
+          "hskId": "zh:地位"
+        },
+        {
+          "n": 47,
+          "w": "血",
+          "r": "ち",
+          "pos": "n.",
+          "m": "huyết; máu; máu tươi còn dính",
+          "mEn": "blood",
+          "hskId": "zh:血"
+        },
+        {
+          "n": 48,
+          "w": "長期",
+          "r": "ちょうき",
+          "pos": "n.",
+          "m": "đằng đẵng; lâu; thời gian dài",
+          "mEn": "long term"
+        },
+        {
+          "n": 49,
+          "w": "短期",
+          "r": "たんき",
+          "pos": "n.",
+          "m": "đoản kỳ; thời gian ngắn; ngắn hạn",
+          "mEn": "short term"
+        },
+        {
+          "n": 50,
+          "w": "程度",
+          "r": "ていど",
+          "pos": "n.",
+          "m": "chừng; mức; mức độ",
+          "mEn": "degree / amount",
+          "hskId": "zh:程度"
+        },
+        {
+          "n": 51,
+          "w": "鍋",
+          "r": "なべ",
+          "pos": "n.",
+          "m": "chõ; nồi; cái chảo",
+          "mEn": "pot",
+          "hskId": "zh:锅"
+        },
+        {
+          "n": 52,
+          "w": "波",
+          "r": "なみ",
+          "pos": "n.",
+          "m": "sóng",
+          "mEn": "wave"
+        },
+        {
+          "n": 53,
+          "w": "目的",
+          "r": "もくてき",
+          "pos": "n.",
+          "m": "mục đích",
+          "mEn": "purpose",
+          "hskId": "zh:目的"
+        },
+        {
+          "n": 54,
+          "w": "文字",
+          "r": "もじ",
+          "pos": "n.",
+          "m": "chữ; chữ cái; văn tự",
+          "mEn": "letter / character",
+          "hskId": "zh:文字"
+        },
+        {
+          "n": 55,
+          "w": "いらいら",
+          "r": "いらいら",
+          "pos": "adv./vi.",
+          "m": "bực bội, sốt ruột, cáu kỉnh",
+          "mEn": "frustrating / to be frustrated"
+        },
+        {
+          "n": 56,
+          "w": "いよいよ",
+          "r": "いよいよ",
+          "pos": "adv.",
+          "m": "cuối cùng cũng sắp; ngày càng",
+          "mEn": "more and more / finally / really"
+        },
+        {
+          "n": 57,
+          "w": "当然",
+          "r": "とうぜん",
+          "pos": "n./な-adj./adv.",
+          "m": "đương nhiên, tất nhiên",
+          "mEn": "natural / reasonable / naturally / justly",
+          "hskId": "zh:当然"
+        },
+        {
+          "n": 58,
+          "w": "地味",
+          "r": "じみ",
+          "pos": "な-adj.",
+          "m": "sự giản dị; sự đơn giản; sự không nổi bật",
+          "mEn": "plain / simple"
+        },
+        {
+          "n": 59,
+          "w": "決まる",
+          "r": "きまる",
+          "pos": "vi.",
+          "m": "quyết; quyết định",
+          "mEn": "to decide"
+        },
+        {
+          "n": 60,
+          "w": "決める",
+          "r": "きめる",
+          "pos": "vt.",
+          "m": "quyết định; quyết; ấn định",
+          "mEn": "to decide (something)"
+        },
+        {
+          "n": 61,
+          "w": "全員",
+          "r": "ぜんいん",
+          "pos": "n.",
+          "m": "đông đủ; tất cả các thành viên; tất cả mọi người",
+          "mEn": "all the members"
+        },
+        {
+          "n": 62,
+          "w": "突然",
+          "r": "とつぜん",
+          "pos": "な-adj./adv.",
+          "m": "đột nhiên, bất ngờ",
+          "mEn": "sudden / unexpected / suddenly / unexpectedly",
+          "hskId": "zh:突然"
+        },
+        {
+          "n": 63,
+          "w": "独身",
+          "r": "どくしん",
+          "pos": "n.",
+          "m": "độc thân",
+          "mEn": "bachelor / unmarried"
+        }
+      ],
+      "grammar": [
+        {
+          "n": 1,
+          "t": "…なんかない",
+          "mEn": "to emphasize that something is not true",
+          "m": "Làm gì có chuyện..."
+        },
+        {
+          "n": 2,
+          "t": "…わけではない",
+          "mEn": "It is not the case that …",
+          "m": "Không hẳn là / không phải là..."
+        },
+        {
+          "n": 3,
+          "t": "V dictionary form わけにはいかない",
+          "mEn": "… can't …",
+          "m": "Không thể nào... (vì lý do đạo đức/xã hội)"
+        },
+        {
+          "n": 4,
+          "t": "…間 / …間に",
+          "mEn": "During …",
+          "m": "Trong suốt khoảng thời gian / trong lúc..."
+        },
+        {
+          "n": 5,
+          "t": "V[ます-form]きる",
+          "mEn": "all done",
+          "m": "Làm hoàn toàn / làm hết sạch..."
+        },
+        {
+          "n": 6,
+          "t": "…くせに",
+          "mEn": "Though / In spite of",
+          "m": "Mặc dù... thế mà lại... (chỉ trích)"
+        },
+        {
+          "n": 7,
+          "t": "…ように見える",
+          "mEn": "looks like",
+          "m": "Trông có vẻ như..."
+        },
+        {
+          "n": 8,
+          "t": "…ようがない",
+          "mEn": "no way to …",
+          "m": "Không còn cách nào để..."
+        },
+        {
+          "n": 9,
+          "t": "…くらい / ぐらい",
+          "mEn": "about / so … that",
+          "m": "Khoảng / đến mức..."
+        },
+        {
+          "n": 10,
+          "t": "V[て-form]みせる",
+          "mEn": "am determined to",
+          "m": "Nhất định sẽ làm cho thấy..."
+        }
+      ]
+    },
+    {
+      "lesson": 10,
+      "titleJa": "第10課 時間が経つのは早いものですね。",
+      "titleEn": "Time flies so quickly!",
+      "vocab": [
+        {
+          "n": 1,
+          "w": "経つ",
+          "r": "たつ",
+          "pos": "vi.",
+          "m": "đã; đã qua; trải qua",
+          "mEn": "to pass / to lapse (time)"
+        },
+        {
+          "n": 2,
+          "w": "振り",
+          "r": "ふり",
+          "pos": "n.",
+          "m": "phong cách; tính cách; cá tính",
+          "mEn": "swing / behavior / pretense"
+        },
+        {
+          "n": 3,
+          "w": "運転",
+          "r": "うんてん",
+          "pos": "n./vt.",
+          "m": "sự lái; sự vận hành",
+          "mEn": "driving / to drive"
+        },
+        {
+          "n": 4,
+          "w": "人身事故",
+          "r": "じんしんじこ",
+          "pos": "n.",
+          "m": "tai nạn thương vong (thường do tàu hỏa/giao thông)",
+          "mEn": "an accident resulting in injury or death"
+        },
+        {
+          "n": 5,
+          "w": "見合わせる",
+          "r": "みあわせる",
+          "pos": "vt.",
+          "m": "nhìn nhau; quyết định không làm sau khi xem xét tình hình; so sánh với nhau",
+          "mEn": "to exchange glances / to compare / to postpone"
+        },
+        {
+          "n": 6,
+          "w": "焦る",
+          "r": "あせる",
+          "pos": "vi.",
+          "m": "sốt ruột; vội vàng; hấp tấp",
+          "mEn": "to be in a hurry / to be impatient"
+        },
+        {
+          "n": 7,
+          "w": "わがまま",
+          "r": "わがまま",
+          "pos": "n./な-adj.",
+          "m": "ích kỷ, bướng bỉnh, đòi hỏi theo ý mình",
+          "mEn": "selfishness / selfish"
+        },
+        {
+          "n": 8,
+          "w": "ゆっくり",
+          "r": "ゆっくり",
+          "pos": "adv.",
+          "m": "chậm, thong thả, thoải mái",
+          "mEn": "slowly"
+        },
+        {
+          "n": 9,
+          "w": "真剣",
+          "r": "しんけん",
+          "pos": "な-adj.",
+          "m": "nghiêm trang; đúng đắn; nghiêm chỉnh",
+          "mEn": "serious"
+        },
+        {
+          "n": 10,
+          "w": "叱る",
+          "r": "しかる",
+          "pos": "vt.",
+          "m": "mắng, la rầy, khiển trách",
+          "mEn": "to scold"
+        },
+        {
+          "n": 11,
+          "w": "進歩",
+          "r": "しんぽ",
+          "pos": "n./vi.",
+          "m": "sự tiến bộ; tiến bộ; tấn bộ",
+          "mEn": "progress / to progress"
+        },
+        {
+          "n": 12,
+          "w": "生け花",
+          "r": "いけばな",
+          "pos": "n.",
+          "m": "nghệ thuật cắm hoa",
+          "mEn": "(Japanese) flower arrangement"
+        },
+        {
+          "n": 13,
+          "w": "文句",
+          "r": "もんく",
+          "pos": "n.",
+          "m": "sự kêu ca; sự phàn nàn; sự than phiền",
+          "mEn": "complaint"
+        },
+        {
+          "n": 14,
+          "w": "悪口",
+          "r": "わるぐち",
+          "pos": "n.",
+          "m": "nói xấu; lăng mạ; xúc phạm",
+          "mEn": "insult / vilification"
+        },
+        {
+          "n": 15,
+          "w": "さすが",
+          "r": "さすが",
+          "pos": "な-adj./adv.",
+          "m": "quả nhiên, đúng là (khen ngợi)",
+          "mEn": "as expected"
+        },
+        {
+          "n": 16,
+          "w": "どうか",
+          "r": "どうか",
+          "pos": "adv.",
+          "m": "xin hãy, làm ơn",
+          "mEn": "please"
+        },
+        {
+          "n": 17,
+          "w": "犯人",
+          "r": "はんにん",
+          "pos": "n.",
+          "m": "tên tội phạm",
+          "mEn": "criminal / culprit"
+        },
+        {
+          "n": 18,
+          "w": "事件",
+          "r": "じけん",
+          "pos": "n.",
+          "m": "vụ án",
+          "mEn": "case / incident",
+          "hskId": "zh:事件"
+        },
+        {
+          "n": 19,
+          "w": "逃走",
+          "r": "とうそう",
+          "pos": "n./vi.",
+          "m": "sự đào tẩu; sự bỏ trốn",
+          "mEn": "escape / to escape"
+        },
+        {
+          "n": 20,
+          "w": "似合う",
+          "r": "にあう",
+          "pos": "vi.",
+          "m": "hợp; tương xứng; vừa",
+          "mEn": "to suit"
+        },
+        {
+          "n": 21,
+          "w": "喋る",
+          "r": "しゃべる",
+          "pos": "vt./vi.",
+          "m": "nói chuyện, tán gẫu, nói nhiều",
+          "mEn": "to talk / to chat / to speak"
+        },
+        {
+          "n": 22,
+          "w": "自信",
+          "r": "じしん",
+          "pos": "n.",
+          "m": "tự tin",
+          "mEn": "confidence",
+          "hskId": "zh:自信"
+        },
+        {
+          "n": 23,
+          "w": "第",
+          "r": "だい",
+          "pos": "prefix",
+          "m": "thứ",
+          "mEn": "ordinal number"
+        },
+        {
+          "n": 24,
+          "w": "博士",
+          "r": "はくし",
+          "pos": "n.",
+          "m": "chuyên gia; bác học; tiến sĩ",
+          "mEn": "doctorate / PhD / doctor / expert",
+          "hskId": "zh:博士"
+        },
+        {
+          "n": 25,
+          "w": "修士",
+          "r": "しゅうし",
+          "pos": "n.",
+          "m": "chương trình đào tạo thạc sĩ; thạc sĩ; phó tiến sĩ",
+          "mEn": "master's degree"
+        },
+        {
+          "n": 26,
+          "w": "学士",
+          "r": "がくし",
+          "pos": "n.",
+          "m": "cử nhân; người có bằng cấp",
+          "mEn": "bachelor's degree"
+        },
+        {
+          "n": 27,
+          "w": "宇宙",
+          "r": "うちゅう",
+          "pos": "n.",
+          "m": "vũ trụ",
+          "mEn": "universe / outer space",
+          "hskId": "zh:宇宙"
+        },
+        {
+          "n": 28,
+          "w": "国民",
+          "r": "こくみん",
+          "pos": "n.",
+          "m": "quốc dân; nhân dân; thứ dân",
+          "mEn": "nation / citizen"
+        },
+        {
+          "n": 29,
+          "w": "生命",
+          "r": "せいめい",
+          "pos": "n.",
+          "m": "bản mạng; bản mệnh; sinh mạng",
+          "mEn": "life",
+          "hskId": "zh:生命"
+        },
+        {
+          "n": 30,
+          "w": "一般",
+          "r": "いっぱん",
+          "pos": "n./な-adj.",
+          "m": "cái chung; cái thông thường; công chúng",
+          "mEn": "the public / general / ordinary / public",
+          "hskId": "zh:一般"
+        },
+        {
+          "n": 31,
+          "w": "常識",
+          "r": "じょうしき",
+          "pos": "n.",
+          "m": "kiến thức thông thường; sự bình thường; thường thức",
+          "mEn": "common sense",
+          "hskId": "zh:常识"
+        },
+        {
+          "n": 32,
+          "w": "人件費",
+          "r": "じんけんひ",
+          "pos": "n.",
+          "m": "chi phí nhân công",
+          "mEn": "personal expenses / labor costs"
+        },
+        {
+          "n": 33,
+          "w": "東南アジア",
+          "r": "とうなんあじあ",
+          "pos": "n.",
+          "m": "Đông Nam Á",
+          "mEn": "Southeast Asia"
+        },
+        {
+          "n": 34,
+          "w": "東アジア",
+          "r": "ひがしあじあ",
+          "pos": "n.",
+          "m": "Đông Á",
+          "mEn": "East Asia"
+        },
+        {
+          "n": 35,
+          "w": "態度",
+          "r": "たいど",
+          "pos": "n.",
+          "m": "thái độ",
+          "mEn": "attitude",
+          "hskId": "zh:态度"
+        },
+        {
+          "n": 36,
+          "w": "痩せる",
+          "r": "やせる",
+          "pos": "vi.",
+          "m": "ốm; trở nên gầy; gầy đi",
+          "mEn": "to lose weight / to get thin"
+        },
+        {
+          "n": 37,
+          "w": "太る",
+          "r": "ふとる",
+          "pos": "vi.",
+          "m": "béo; lên cân; mập",
+          "mEn": "to gain weight / to grow fat"
+        },
+        {
+          "n": 38,
+          "w": "動作",
+          "r": "どうさ",
+          "pos": "n.",
+          "m": "động tác; hành động",
+          "mEn": "action / movement",
+          "hskId": "zh:动作"
+        },
+        {
+          "n": 39,
+          "w": "個性",
+          "r": "こせい",
+          "pos": "n.",
+          "m": "cá tính; tính cách",
+          "mEn": "individuality / one's personality",
+          "hskId": "zh:个性"
+        },
+        {
+          "n": 40,
+          "w": "検索",
+          "r": "けんさく",
+          "pos": "n./vt.",
+          "m": "tìm kiếm, tra cứu",
+          "mEn": "reference / search / to look up / to search"
+        },
+        {
+          "n": 41,
+          "w": "動画",
+          "r": "どうが",
+          "pos": "n.",
+          "m": "video, đoạn phim",
+          "mEn": "video"
+        },
+        {
+          "n": 42,
+          "w": "玉",
+          "r": "たま",
+          "pos": "n.",
+          "m": "bóng; ngọc; ngọc trai",
+          "mEn": "ball / drop / gem",
+          "hskId": "zh:玉"
+        },
+        {
+          "n": 43,
+          "w": "けん玉",
+          "r": "けんだま",
+          "pos": "n.",
+          "m": "trò chơi kiếm cầu truyền thống Nhật (Kendama)",
+          "mEn": "kendama (Japanese ball and cup game)"
+        },
+        {
+          "n": 44,
+          "w": "想像",
+          "r": "そうぞう",
+          "pos": "n./vt.",
+          "m": "sự tưởng tượng",
+          "mEn": "imagination / to imagine"
+        },
+        {
+          "n": 45,
+          "w": "今後",
+          "r": "こんご",
+          "pos": "n.",
+          "m": "sau này; trong tương lai; từ nay",
+          "mEn": "from now on"
+        },
+        {
+          "n": 46,
+          "w": "期待",
+          "r": "きたい",
+          "pos": "n./vt.",
+          "m": "sự kỳ vọng; sự hy vọng",
+          "mEn": "an expectation / to expect",
+          "hskId": "zh:期待"
+        },
+        {
+          "n": 47,
+          "w": "発想",
+          "r": "はっそう",
+          "pos": "n./vt.",
+          "m": "sáng tạo; ý tưởng",
+          "mEn": "an idea / to come up with (an idea)"
+        },
+        {
+          "n": 48,
+          "w": "進化",
+          "r": "しんか",
+          "pos": "n./vi.",
+          "m": "sự tiến hoá; tiến hoá",
+          "mEn": "evolution / to evolve",
+          "hskId": "zh:进化"
+        },
+        {
+          "n": 49,
+          "w": "現代",
+          "r": "げんだい",
+          "pos": "n.",
+          "m": "đời này; hiện đại; mốt",
+          "mEn": "modern era / nowadays",
+          "hskId": "zh:现代"
+        },
+        {
+          "n": 50,
+          "w": "近年",
+          "r": "きんねん",
+          "pos": "n.",
+          "m": "những năm gần đây",
+          "mEn": "recent years"
+        },
+        {
+          "n": 51,
+          "w": "ブーム",
+          "r": "ブーム",
+          "pos": "n.",
+          "m": "sự bùng nổ; sự thịnh hành; trào lưu",
+          "mEn": "boom / fad"
+        },
+        {
+          "n": 52,
+          "w": "記事",
+          "r": "きじ",
+          "pos": "n.",
+          "m": "phóng sự; văn ký sự; tin tức báo chí",
+          "mEn": "article / news story"
+        },
+        {
+          "n": 53,
+          "w": "戦う",
+          "r": "たたかう",
+          "pos": "vi.",
+          "m": "chiến đấu; chọi; đánh nhau",
+          "mEn": "to battle / to fight"
+        },
+        {
+          "n": 54,
+          "w": "当たる",
+          "r": "あたる",
+          "pos": "vi.",
+          "m": "trúng; đúng; đối diện với",
+          "mEn": "to strike / to hit / to be correct (with a prediction) / to win (in a lottery or a raffle)"
+        },
+        {
+          "n": 55,
+          "w": "当てる",
+          "r": "あてる",
+          "pos": "vt.",
+          "m": "đánh trúng; bắn trúng",
+          "mEn": "to hit (the target) / to expose / to put something to"
+        },
+        {
+          "n": 56,
+          "w": "浴びる",
+          "r": "あびる",
+          "pos": "vt.",
+          "m": "rơi vào; ngập chìm; tắm",
+          "mEn": "to take (a shower) / to bathe / to be exposed to"
+        },
+        {
+          "n": 57,
+          "w": "専攻",
+          "r": "せんこう",
+          "pos": "n.",
+          "m": "chuyên môn; chuyên ngành",
+          "mEn": "major (field of study)"
+        },
+        {
+          "n": 58,
+          "w": "騒音",
+          "r": "そうおん",
+          "pos": "n.",
+          "m": "tiếng động; tiếng ồn",
+          "mEn": "noise / din"
+        },
+        {
+          "n": 59,
+          "w": "注ぐ",
+          "r": "そそぐ",
+          "pos": "vt.",
+          "m": "chuốc; rót; dội",
+          "mEn": "to pour"
+        },
+        {
+          "n": 60,
+          "w": "理想",
+          "r": "りそう",
+          "pos": "n.",
+          "m": "lý tưởng",
+          "mEn": "ideal",
+          "hskId": "zh:理想"
+        },
+        {
+          "n": 61,
+          "w": "開始",
+          "r": "かいし",
+          "pos": "n./vt./vi.",
+          "m": "sự khởi đầu; việc khởi đầu; việc bắt đầu",
+          "mEn": "start / commencement / to start / to commence",
+          "hskId": "zh:开始"
+        },
+        {
+          "n": 62,
+          "w": "決心",
+          "r": "けっしん",
+          "pos": "n./vt.",
+          "m": "sự quyết tâm; quyết tâm; quyết chí",
+          "mEn": "resolution / determination / to make up one's mind / to determine",
+          "hskId": "zh:决心"
+        },
+        {
+          "n": 63,
+          "w": "正直",
+          "r": "しょうじき",
+          "pos": "n./な-adj.",
+          "m": "trung thực; thật thà; thành thật",
+          "mEn": "honesty / honest"
+        },
+        {
+          "n": 64,
+          "w": "人類",
+          "r": "じんるい",
+          "pos": "n.",
+          "m": "loài người; nhân loại",
+          "mEn": "humanity",
+          "hskId": "zh:人类"
+        },
+        {
+          "n": 65,
+          "w": "調子",
+          "r": "ちょうし",
+          "pos": "n.",
+          "m": "tình trạng (sức khỏe, máy móc)",
+          "mEn": "health / energy / condition"
+        },
+        {
+          "n": 66,
+          "w": "盛り上がり",
+          "r": "もりあがり",
+          "pos": "n.",
+          "m": "cao trào, sự sôi nổi hào hứng",
+          "mEn": "climax"
+        },
+        {
+          "n": 67,
+          "w": "若者",
+          "r": "わかもの",
+          "pos": "n.",
+          "m": "giới trẻ, thanh niên",
+          "mEn": "young people"
+        }
+      ],
+      "grammar": [
+        {
+          "n": 1,
+          "t": "…っけ",
+          "mEn": "…, is it?",
+          "m": "...nhỉ? / ...ấy nhỉ? (xác nhận trí nhớ)"
+        },
+        {
+          "n": 2,
+          "t": "もの / もん",
+          "mEn": "Because …",
+          "m": "Tại vì... mà (biện minh, thân mật)"
+        },
+        {
+          "n": 3,
+          "t": "ものだ",
+          "mEn": "common things or a natural condition",
+          "m": "Vốn dĩ là / thường là (chân lý tự nhiên)"
+        },
+        {
+          "n": 4,
+          "t": "…やら…やら",
+          "mEn": "such as … and …",
+          "m": "Nào là... nào là..."
+        },
+        {
+          "n": 5,
+          "t": "…てもしかた(が)ない / てもしょうがない",
+          "mEn": "It is no use that …",
+          "m": "Có làm... cũng vô ích thôi"
+        },
+        {
+          "n": 6,
+          "t": "…ぶり",
+          "mEn": "after an interval of / one's way of",
+          "m": "Sau bao lâu mới lại... / cung cách..."
+        },
+        {
+          "n": 7,
+          "t": "N にかわって / にかわり",
+          "mEn": "instead of / on behalf of",
+          "m": "Thay mặt / thay thế cho..."
+        },
+        {
+          "n": 8,
+          "t": "N において / における",
+          "mEn": "at / on / in this case",
+          "m": "Tại / ở / trong (văn viết)"
+        },
+        {
+          "n": 9,
+          "t": "…に対して / に対する",
+          "mEn": "towards / regarding / in contrast with",
+          "m": "Đối với / trái ngược với..."
+        },
+        {
+          "n": 10,
+          "t": "…がる",
+          "mEn": "somebody wants to do something",
+          "m": "Tỏ ra / có vẻ muốn... (ngôi thứ 3)"
+        }
+      ]
+    }
+  ]
+}

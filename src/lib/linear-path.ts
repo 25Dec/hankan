@@ -3,15 +3,17 @@ import type {
   CurriculumLesson,
   CurriculumStage,
   CurriculumStageId,
-  JlptLevel,
   JlptPathAnchor,
+  MinnaJlptLevel,
   N3PathAnchor,
+  N3VocabCourseDataset,
+  N3VocabPathAnchor,
   N5CourseDataset,
 } from '../types/vocab';
 import type { LessonProgressRecord } from './db';
 import { groupStageByModules, stripLessonPrefix } from './curriculum.ts';
 
-export type PathNodeKind = 'hsk' | 'jlpt_vocab' | 'jlpt_grammar' | 'jlpt_n3_grammar';
+export type PathNodeKind = 'hsk' | 'jlpt_vocab' | 'jlpt_grammar' | 'jlpt_n3_vocab' | 'jlpt_n3_grammar';
 
 export interface PathNode {
   id: string;
@@ -23,10 +25,14 @@ export interface PathNode {
   badge: string; // e.g. 'HSK 1' | 'N5' | 'N4' | 'N3'
   hskLesson?: CurriculumLesson;
   jlptStep?: {
-    jlptLevel: JlptLevel;
+    jlptLevel: MinnaJlptLevel;
     minnaLesson: number;
     step: 'vocab' | 'grammar';
     anchor: JlptPathAnchor;
+    anchorHskLesson: CurriculumLesson;
+  };
+  n3VocabStep?: {
+    anchor: N3VocabPathAnchor;
     anchorHskLesson: CurriculumLesson;
   };
   n3Step?: {
@@ -44,6 +50,7 @@ export interface PathUnit {
   hskCount: number;
   jlptCount: number;
   anchors: Array<{ anchor: JlptPathAnchor; hskLesson: CurriculumLesson }>;
+  n3VocabAnchors: Array<{ anchor: N3VocabPathAnchor; hskLesson: CurriculumLesson }>;
   n3Anchors: Array<{ anchor: N3PathAnchor; hskLesson: CurriculumLesson }>;
 }
 
@@ -54,7 +61,7 @@ export interface StagePathBundle {
   totalCoreNodes: number;
 }
 
-export function makeJlptNodeId(jlptLevel: JlptLevel, minnaLesson: number, step: 'vocab' | 'grammar'): string {
+export function makeJlptNodeId(jlptLevel: MinnaJlptLevel, minnaLesson: number, step: 'vocab' | 'grammar'): string {
   return `jlpt:${jlptLevel.toLowerCase()}:${minnaLesson}:${step}`;
 }
 
@@ -69,12 +76,19 @@ export function buildStagePathUnits(
   stage: CurriculumStage,
   jlptAnchors: JlptPathAnchor[] = [],
   n3Anchors: N3PathAnchor[] = [],
+  n3VocabAnchors: N3VocabPathAnchor[] = [],
 ): StagePathBundle {
   const anchorsByHskId = new Map<string, JlptPathAnchor[]>();
   for (const a of jlptAnchors) {
     const arr = anchorsByHskId.get(a.afterHskLessonId) ?? [];
     arr.push(a);
     anchorsByHskId.set(a.afterHskLessonId, arr);
+  }
+  const n3VocabByHskId = new Map<string, N3VocabPathAnchor[]>();
+  for (const a of n3VocabAnchors) {
+    const arr = n3VocabByHskId.get(a.afterHskLessonId) ?? [];
+    arr.push(a);
+    n3VocabByHskId.set(a.afterHskLessonId, arr);
   }
   const n3ByHskId = new Map<string, N3PathAnchor[]>();
   for (const a of n3Anchors) {
@@ -96,6 +110,7 @@ export function buildStagePathUnits(
     const code = mod.partLabel ? `${mod.partLabel} · M${mod.moduleIndex}` : `M${mod.moduleIndex}`;
     const nodes: PathNode[] = [];
     const unitAnchors: Array<{ anchor: JlptPathAnchor; hskLesson: CurriculumLesson }> = [];
+    const unitN3VocabAnchors: Array<{ anchor: N3VocabPathAnchor; hskLesson: CurriculumLesson }> = [];
     const unitN3Anchors: Array<{ anchor: N3PathAnchor; hskLesson: CurriculumLesson }> = [];
     let hskCount = 0;
     let jlptCount = 0;
@@ -154,6 +169,29 @@ export function buildStagePathUnits(
         }
       }
 
+      // Always insert N3 Vocab before N3 Grammar when both attach to the same HSK anchor lesson
+      const attachedN3Vocab = n3VocabByHskId.get(lesson.id);
+      if (attachedN3Vocab) {
+        for (const n3v of attachedN3Vocab) {
+          unitN3VocabAnchors.push({ anchor: n3v, hskLesson: lesson });
+          const shortTitle = `Từ vựng N3 · Bài ${n3v.lesson}`;
+          nodes.push({
+            id: n3v.id,
+            kind: 'jlpt_n3_vocab',
+            stageId: stage.id,
+            unitKey: mod.key,
+            title: `${shortTitle} — ${n3v.titleEn}`,
+            shortTitle,
+            badge: 'N3',
+            n3VocabStep: {
+              anchor: n3v,
+              anchorHskLesson: lesson,
+            },
+          });
+          jlptCount += 1;
+        }
+      }
+
       const attachedN3 = n3ByHskId.get(lesson.id);
       if (attachedN3) {
         for (const n3Anchor of attachedN3) {
@@ -187,6 +225,7 @@ export function buildStagePathUnits(
       hskCount,
       jlptCount,
       anchors: unitAnchors,
+      n3VocabAnchors: unitN3VocabAnchors,
       n3Anchors: unitN3Anchors,
     });
   }
@@ -207,7 +246,8 @@ export function buildFullLinearPath(curriculum: CurriculumDataset): {
 } {
   const anchors = curriculum.jlptAnchors ?? [];
   const n3Anchors = curriculum.n3Anchors ?? [];
-  const bundles = curriculum.stages.map((st) => buildStagePathUnits(st, anchors, n3Anchors));
+  const n3VocabAnchors = curriculum.n3VocabAnchors ?? [];
+  const bundles = curriculum.stages.map((st) => buildStagePathUnits(st, anchors, n3Anchors, n3VocabAnchors));
   const allCoreNodes = bundles.flatMap((b) => b.units.flatMap((u) => u.nodes));
   const nodeById = new Map<string, { node: PathNode; index: number }>();
   allCoreNodes.forEach((node, index) => nodeById.set(node.id, { node, index }));
@@ -237,14 +277,14 @@ export function pickNextPathNode(
 }
 
 // Shared module-level cache for Minna N5 / N4 datasets across MinnaN5View & PathJlptLessonView
-const minnaCourseCache: Partial<Record<JlptLevel, N5CourseDataset>> = {};
-const minnaCourseInflight: Partial<Record<JlptLevel, Promise<N5CourseDataset>>> = {};
+const minnaCourseCache: Partial<Record<MinnaJlptLevel, N5CourseDataset>> = {};
+const minnaCourseInflight: Partial<Record<MinnaJlptLevel, Promise<N5CourseDataset>>> = {};
 
-export function getCachedMinnaCourse(level: JlptLevel): N5CourseDataset | null {
+export function getCachedMinnaCourse(level: MinnaJlptLevel): N5CourseDataset | null {
   return minnaCourseCache[level] ?? null;
 }
 
-export function loadMinnaCourse(level: JlptLevel): Promise<N5CourseDataset> {
+export function loadMinnaCourse(level: MinnaJlptLevel): Promise<N5CourseDataset> {
   if (minnaCourseCache[level]) return Promise.resolve(minnaCourseCache[level]!);
   if (!minnaCourseInflight[level]) {
     const url = level === 'N4' ? '/data/n4-course.json' : '/data/n5-course.json';
@@ -263,4 +303,32 @@ export function loadMinnaCourse(level: JlptLevel): Promise<N5CourseDataset> {
       });
   }
   return minnaCourseInflight[level]!;
+}
+
+let n3VocabCache: N3VocabCourseDataset | null = null;
+let n3VocabInflight: Promise<N3VocabCourseDataset> | null = null;
+
+export function getCachedN3VocabCourse(): N3VocabCourseDataset | null {
+  return n3VocabCache;
+}
+
+export function loadN3VocabCourse(): Promise<N3VocabCourseDataset> {
+  if (n3VocabCache) return Promise.resolve(n3VocabCache);
+  if (!n3VocabInflight) {
+    const url = '/data/n3-vocab-course.json';
+    n3VocabInflight = fetch(url)
+      .then((r) => {
+        if (!r.ok) throw new Error(`Không tải được ${url} (HTTP ${r.status})`);
+        return r.json() as Promise<N3VocabCourseDataset>;
+      })
+      .then((data) => {
+        n3VocabCache = data;
+        return data;
+      })
+      .catch((err) => {
+        n3VocabInflight = null;
+        throw err;
+      });
+  }
+  return n3VocabInflight;
 }

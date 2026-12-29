@@ -223,7 +223,7 @@ export function LookupView({
             <option value="semantic">Cùng nghĩa (Semantic)</option>
             {customCount > 0 && <option value="custom">Tùy chỉnh</option>}
             <option value="unmapped_hsk">Chưa map — HSK</option>
-            <option value="unmapped_jlpt">Chưa map — JLPT N5–N4</option>
+            <option value="unmapped_jlpt">Chưa map — JLPT N5–N3</option>
           </select>
 
           {hasFilters && (
@@ -263,7 +263,7 @@ export function LookupView({
         <div className="overflow-hidden rounded-xl border border-border bg-card">
           <div className="hidden grid-cols-2 border-b border-border bg-muted/60 text-[11px] font-semibold uppercase tracking-wide md:grid">
             <div className="px-4 py-2.5 text-zh">Tiếng Trung · HSK</div>
-            <div className="border-l border-border-subtle px-4 py-2.5 text-ja">Tiếng Nhật · JLPT N5–N4</div>
+            <div className="border-l border-border-subtle px-4 py-2.5 text-ja">Tiếng Nhật · JLPT N5–N3</div>
           </div>
 
           <div className="divide-y divide-border-subtle">

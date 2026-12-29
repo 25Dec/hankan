@@ -18,6 +18,12 @@ import {
   VOCAB_MAPPING_SCORE_OVERRIDES,
 } from './audit-overrides.ts';
 import {
+  N3_COGNATE_NUANCE_NOTES,
+  N3_COGNATE_VI_SYNONYMS,
+  N3_FALSE_FRIEND_NOTES,
+  N3_VOCAB_ANCHOR_PLANS,
+} from './n3-vocab-mappings.ts';
+import {
   COURSERA_RESTORED_OCCURRENCES,
   HSK_MULTI_OCC_WORD_FIXES,
   LESSON_SENSE_OVERRIDES,
@@ -36,7 +42,8 @@ import {
 } from './n3-grammar-data.ts';
 
 type HskLevel = 'HSK 1' | 'HSK 2' | 'HSK 3' | 'HSK 4' | 'HSK 5' | 'HSK 6';
-type JlptLevel = 'N5' | 'N4';
+type MinnaJlptLevel = 'N5' | 'N4';
+type JlptLevel = 'N5' | 'N4' | 'N3';
 type JlptGrammarLevel = 'N5' | 'N4' | 'N3';
 type MappingStatus = 'mapped' | 'unmapped';
 type UnmappedReason = 'outside_n5_n4_scope' | 'no_n5_n4_equivalent';
@@ -106,7 +113,8 @@ interface YouTubeSourceRef {
     | 'PLbBhikLbVlB3B1O2UU8Fn_cBIbBddxSa5'
     | 'PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn'
     | 'local-n3-dung-mori'
-    | 'local-n3-suki-part1';
+    | 'local-n3-suki-part1'
+    | 'udemy-n3-vocab';
   playlistTitle: string;
   jlptLevel: JlptGrammarLevel;
   kind: 'vocab' | 'grammar';
@@ -117,7 +125,7 @@ interface YouTubeSourceRef {
   minnaLesson?: number;
   channel?: string;
   timestamp?: string;
-  extractionMethod: 'transcript' | 'captions+normalized' | 'description' | 'video_frames';
+  extractionMethod: 'transcript' | 'captions+normalized' | 'description' | 'video_frames' | 'pdf_textbook';
 }
 
 interface RawCourseraData {
@@ -360,11 +368,21 @@ interface CurriculumStage {
 
 interface JlptPathAnchor {
   minnaLesson: number;
-  jlptLevel: JlptLevel;
+  jlptLevel: MinnaJlptLevel;
   afterHskLessonId: string;
   sharedVocab: number;
   sharedGrammar: number;
   samplePairs: string[];
+}
+
+interface N3VocabPathAnchor {
+  id: string;
+  lesson: number;
+  titleJa: string;
+  titleEn: string;
+  afterHskLessonId: string;
+  vocabCount: number;
+  mappedHskCount: number;
 }
 
 interface N3PathAnchor {
@@ -390,6 +408,7 @@ interface CurriculumDataset {
   totalUnmappedGrammar: number;
   stages: CurriculumStage[];
   jlptAnchors: JlptPathAnchor[];
+  n3VocabAnchors: N3VocabPathAnchor[];
   n3Anchors: N3PathAnchor[];
 }
 
@@ -408,7 +427,7 @@ const COURSE_ORDER: Record<CourseraSourceRef['courseSlug'], number> = {
   'chinese-for-hsk5': 6,
   'chinese-for-hsk-6': 7,
 };
-const JLPT_ORDER: Record<JlptLevel, number> = { N5: 1, N4: 2 };
+const JLPT_ORDER: Record<JlptLevel, number> = { N5: 1, N4: 2, N3: 3 };
 const CJK_RE = /[\u3400-\u9fff\uf900-\ufaff]/;
 
 const SHINJITAI_TO_TRAD: Record<string, string> = {
@@ -1769,6 +1788,47 @@ async function main() {
     });
   }
 
+  // Ingest Udemy Online Japanese N3 Course vocabulary (additive: preserve existing N5/N4 IDs & levels)
+  const udemyN3Course = JSON.parse(await readFile(join(OUT_DIR, 'n3-vocab-course.json'), 'utf8')) as {
+    source: { courseTitle: string; courseUrl: string };
+    lessons: Array<{
+      lesson: number;
+      titleJa: string;
+      titleEn: string;
+      vocab: Array<{ n: number; w: string; r: string; pos: string; m: string; mEn: string; hskId?: string }>;
+    }>;
+  };
+
+  if (udemyN3Course) {
+    for (const lesson of udemyN3Course.lessons) {
+      const srcRef: YouTubeSourceRef = {
+        playlistId: 'udemy-n3-vocab',
+        playlistTitle: udemyN3Course.source.courseTitle,
+        jlptLevel: 'N3',
+        kind: 'vocab',
+        videoIndex: lesson.lesson,
+        videoId: `udemy-n3-l${lesson.lesson}`,
+        videoTitle: `Online Japanese N3 · Bài ${lesson.lesson}`,
+        videoUrl: udemyN3Course.source.courseUrl,
+        channel: 'Attain Corporation (Udemy)',
+        extractionMethod: 'pdf_textbook',
+      };
+      for (const v of lesson.vocab) {
+        const w = v.w.trim();
+        if (!w || jlptByWord.has(w)) continue;
+        jlptByWord.set(w, {
+          id: `ja:${w}`,
+          w,
+          r: v.r.trim(),
+          hv: computeJlptHanViet(w, kanjiMap, rawHanzi, toSimpChar),
+          m: v.m.trim(),
+          level: 'N3',
+          sources: [srcRef],
+        });
+      }
+    }
+  }
+
   const hskList = [...hskByWord.values()];
   const jlptList = [...jlptByWord.values()];
 
@@ -1835,15 +1895,20 @@ async function main() {
       if (VOCAB_MAPPING_DENYLIST.has(`${h.w}|${j.w}`)) continue;
       hasTier1 = true;
       const pairKey = `${h.w}|${j.w}`;
+      const forcedFalseFriend =
+        FALSE_FRIEND_FORCE.has(pairKey) || Boolean(N3_FALSE_FRIEND_NOTES[pairKey]);
       const viConfirms =
-        !FALSE_FRIEND_FORCE.has(pairKey) &&
-        (hasViSemanticOverlap(h.m, j.m) || COGNATE_VI_SYNONYMS.has(pairKey));
+        !forcedFalseFriend &&
+        (hasViSemanticOverlap(h.m, j.m) ||
+          COGNATE_VI_SYNONYMS.has(pairKey) ||
+          N3_COGNATE_VI_SYNONYMS.has(pairKey));
       const exactChars = cleanWordKey(h.w) === j.w;
       const kind: MappingKind = viConfirms ? 'cognate' : 'false_friend';
       const note =
         kind === 'false_friend'
-          ? `TQ (${h.p}): ${shortGloss(h.m)} ≠ Nhật (${j.r}): ${shortGloss(j.m)}`
-          : undefined;
+          ? N3_FALSE_FRIEND_NOTES[pairKey] ??
+            `TQ (${h.p}): ${shortGloss(h.m)} ≠ Nhật (${j.r}): ${shortGloss(j.m)}`
+          : N3_COGNATE_NUANCE_NOTES[pairKey];
       addVocabMapping({
         id: `m:${h.id}|${j.id}`,
         hskId: h.id,
@@ -1855,11 +1920,11 @@ async function main() {
       });
     }
 
-    // Tier 2: m_ja match confirmed by Vietnamese semantic overlap or curated synonym
+    // Tier 2: m_ja match confirmed by Vietnamese semantic overlap or curated synonym (N5-N4 only; N3 uses strict Tier-1 Hanzi/Shinjitai)
     let tier2Hits = 0;
     for (const tok of jaTokens) {
       const ej = jlptByExact.get(tok) ?? jlptByKanaReading.get(tok)?.[0];
-      if (!ej || mappingMap.has(`m:${h.id}|${ej.id}`)) continue;
+      if (!ej || ej.level === 'N3' || mappingMap.has(`m:${h.id}|${ej.id}`)) continue;
       if (VOCAB_MAPPING_DENYLIST.has(`${h.w}|${ej.w}`)) continue;
       const viOk = hasViSemanticOverlap(h.m, ej.m);
       const curOk = SEMANTIC_MJA_SYNONYMS.has(`${h.w}|${ej.w}`);
@@ -1892,6 +1957,7 @@ async function main() {
       }
       const unique = [...new Map(candidates.map((c) => [c.id, c])).values()]
         .filter((j) => {
+          if (j.level === 'N3') return false;
           if (VOCAB_MAPPING_DENYLIST.has(`${h.w}|${j.w}`)) return false;
           // Guard epistemic adverbs ("có lẽ", "maybe/perhaps") against matching feasibility "可能"
           if (j.w === '可能' && (/\bcó lẽ\b|\bbiết đâu\b/i.test(h.m) || /\bmaybe\b|\bperhaps\b|\bprobably\b/i.test(h.mEn ?? ''))) {
@@ -2894,6 +2960,26 @@ async function main() {
     });
   }
 
+  const n3VocabAnchors: N3VocabPathAnchor[] = [];
+  if (udemyN3Course) {
+    const mappedJlptIds = new Set(mappings.map((m) => m.jlptId));
+    const n3LessonByNum = new Map(udemyN3Course.lessons.map((l) => [l.lesson, l]));
+    for (const plan of N3_VOCAB_ANCHOR_PLANS) {
+      const ul = n3LessonByNum.get(plan.lesson);
+      assert.ok(ul, `Missing Udemy N3 lesson ${plan.lesson}`);
+      const mappedCount = ul.vocab.filter((v) => mappedJlptIds.has(`ja:${v.w.trim()}`)).length;
+      n3VocabAnchors.push({
+        id: plan.id,
+        lesson: ul.lesson,
+        titleJa: ul.titleJa,
+        titleEn: ul.titleEn,
+        afterHskLessonId: plan.afterHskLessonId,
+        vocabCount: ul.vocab.length,
+        mappedHskCount: mappedCount,
+      });
+    }
+  }
+
   const curriculumDataset: CurriculumDataset = {
     version: 2,
     generatedAt,
@@ -2906,6 +2992,7 @@ async function main() {
     totalUnmappedGrammar,
     stages,
     jlptAnchors,
+    n3VocabAnchors,
     n3Anchors,
   };
 
@@ -3048,7 +3135,7 @@ async function main() {
   const curriculumJson = JSON.stringify(curriculumDataset);
   const grammarJson = JSON.stringify(grammarList);
   const hskGrammarJson = JSON.stringify(hskGrammarList);
-  const buildMinnaCourse = (lvl: JlptLevel) => {
+  const buildMinnaCourse = (lvl: MinnaJlptLevel) => {
     const list = ytLessons.filter((l) => l.jlptLevel === lvl).sort((a, b) => a.minnaLesson - b.minnaLesson);
     return {
       version: 1,

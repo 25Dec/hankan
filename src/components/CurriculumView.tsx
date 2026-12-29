@@ -29,6 +29,7 @@ import { LessonView } from '@/components/LessonView';
 import { LinearPathUnit } from '@/components/LinearPathUnit';
 import { PathJlptLessonView } from '@/components/PathJlptLessonView';
 import { PathN3GrammarView } from '@/components/PathN3GrammarView';
+import { PathN3VocabView } from '@/components/PathN3VocabView';
 
 export interface CurriculumViewProps {
   curriculum: CurriculumDataset;
@@ -134,6 +135,23 @@ export function CurriculumView({
     if (coreHit) {
       const { node, index: nodeIdx } = coreHit;
       const nextLinearNode = pathData.allCoreNodes[nodeIdx + 1] ?? null;
+
+      if (node.kind === 'jlpt_n3_vocab' && node.n3VocabStep) {
+        return (
+          <PathN3VocabView
+            node={node}
+            nextNode={nextLinearNode}
+            index={index}
+            mappings={allMappingsList}
+            srsMap={srsMap}
+            progress={progressMap.get(node.id)}
+            onBack={() => onActiveLessonChange(null)}
+            onToggleSrs={onToggleSrs}
+            onCompleteStep={onCompletePathStep}
+            onOpenNode={openNode}
+          />
+        );
+      }
 
       if (node.kind === 'jlpt_n3_grammar' && node.n3Step) {
         return (

@@ -12,7 +12,7 @@ import type {
 import { kanaToRomaji, stripDiacritics } from './text.ts';
 
 export const HSK_LEVELS: HskLevel[] = ['HSK 1', 'HSK 2', 'HSK 3', 'HSK 4', 'HSK 5', 'HSK 6'];
-export const JLPT_LEVELS: JlptLevel[] = ['N5', 'N4'];
+export const JLPT_LEVELS: JlptLevel[] = ['N5', 'N4', 'N3'];
 export const JLPT_GRAMMAR_LEVELS: JlptGrammarLevel[] = ['N5', 'N4', 'N3'];
 export const KANJI_JLPT_LEVELS: KanjiJlptLevel[] = ['N5', 'N4', 'N3', 'N2', 'N1'];
 export const SELECT_CLS =

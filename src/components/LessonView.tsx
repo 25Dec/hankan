@@ -421,7 +421,7 @@ export function LessonView({
                   <div className="overflow-hidden rounded-xl border border-border bg-card">
                     <div className="hidden grid-cols-2 border-b border-border bg-muted/60 text-[11px] font-bold uppercase tracking-wider md:grid">
                       <div className="border-r border-border px-5 py-2.5 text-zh">Tiếng Trung · {lesson.hskLevel}</div>
-                      <div className="px-5 py-2.5 text-ja">Tiếng Nhật · JLPT N5–N4</div>
+                      <div className="px-5 py-2.5 text-ja">Tiếng Nhật · JLPT N5–N3</div>
                     </div>
 
                     <div className="divide-y divide-border">
