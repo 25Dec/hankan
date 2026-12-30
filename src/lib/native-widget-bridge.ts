@@ -1,5 +1,5 @@
 import { Capacitor, registerPlugin } from '@capacitor/core';
-import type { HskWord, JlptWord, VocabMapping } from '@/types/vocab';
+import type { CurriculumDataset, HskWord, JlptWord, SlideDialogueLine, VocabMapping } from '@/types/vocab';
 import type { SrsRecord } from '@/lib/db';
 import { isDue } from '@/lib/srs';
 
@@ -100,6 +100,31 @@ export function saveWidgetSettings(settings: WidgetSettings): void {
   }
 }
 
+function collectDialogueLines(curriculum?: CurriculumDataset | null): SlideDialogueLine[] {
+  if (!curriculum) return [];
+  const out: SlideDialogueLine[] = [];
+  for (const stage of curriculum.stages) {
+    for (const lesson of stage.lessons) {
+      for (const dlg of lesson.slideDialogues ?? []) {
+        for (const line of dlg.lines ?? []) {
+          if (line.zh && line.zh.length <= 32) out.push(line);
+        }
+      }
+    }
+  }
+  return out;
+}
+
+function resolveContextExample(h: HskWord, dialogueLines: SlideDialogueLine[]): string | undefined {
+  if (h.example?.trim()) return h.example.trim();
+  if (!h.w || dialogueLines.length === 0) return undefined;
+  const hit = dialogueLines.find((line) => line.zh.includes(h.w));
+  if (!hit) return undefined;
+  const gloss = hit.vi?.trim() || hit.en?.trim() || '';
+  const second = [hit.p?.trim(), gloss].filter(Boolean).join(' — ');
+  return second ? `${hit.zh}\n${second}` : hit.zh;
+}
+
 export function buildWidgetQueue(
   hskMap: Map<string, HskWord>,
   jlptMap: Map<string, JlptWord>,
@@ -108,21 +133,18 @@ export function buildWidgetQueue(
   srsCards: SrsRecord[],
   settings: WidgetSettings,
   now = new Date(),
+  curriculum?: CurriculumDataset | null,
 ): { cards: WidgetCardPayload[]; dueCount: number } {
   const cards: WidgetCardPayload[] = [];
   const seen = new Set<string>();
+  const dialogueLines = collectDialogueLines(curriculum);
 
-  // 1. Prioritize due SRS cards sorted by earliest due timestamp
-  const dueSrs = srsCards
-    .filter((c) => isDue(c, now))
-    .sort((a, b) => a.card.due.getTime() - b.card.due.getTime());
-
-  for (const rec of dueSrs) {
-    if (cards.length >= 25) break;
+  const pushSrsRecord = (rec: SrsRecord, dueFlag: boolean) => {
     const h = hskMap.get(rec.hskId);
-    if (!h) continue;
+    if (!h || seen.has(rec.mappingId)) return;
     const j = rec.jlptId ? jlptMap.get(rec.jlptId) : undefined;
     const m = mappingMap.get(rec.mappingId);
+    const example = resolveContextExample(h, dialogueLines);
     seen.add(rec.mappingId);
     cards.push({
       mappingId: rec.mappingId,
@@ -134,52 +156,83 @@ export function buildWidgetQueue(
       r: j?.r ?? '',
       m: h.m,
       ...(h.mEn ? { mEn: h.mEn } : {}),
-      ...(h.example ? { example: h.example } : {}),
+      ...(example ? { example } : {}),
       kind: m?.kind ?? 'unmapped',
       ...(m?.note ? { note: m.note } : {}),
       hskLevel: h.level,
       jlptLevel: j ? `JLPT ${j.level}` : 'HSK',
-      isDue: true,
+      isDue: dueFlag,
     });
+  };
+
+  // 1. Prioritize due SRS cards sorted by earliest due timestamp
+  const dueSrs = srsCards
+    .filter((c) => isDue(c, now))
+    .sort((a, b) => a.card.due.getTime() - b.card.due.getTime());
+
+  for (const rec of dueSrs) {
+    if (cards.length >= 25) break;
+    pushSrsRecord(rec, true);
   }
 
-  // 2. Fill remaining slots (up to 40 total) with fallback pairs matching chosen JLPT scope
-  const targetLevel =
-    settings.fallbackScope === 'n5'
-      ? 'N5'
-      : settings.fallbackScope === 'n4'
-        ? 'N4'
-        : settings.fallbackScope === 'n3'
-          ? 'N3'
-          : settings.fallbackScope === 'n2'
-            ? 'N2'
-            : null;
+  // 2. Wagotabi i+1 immersion: fill remaining slots with other studied SRS cards (soonest due first)
+  const studiedSrs = srsCards
+    .filter((c) => !isDue(c, now))
+    .sort((a, b) => a.card.due.getTime() - b.card.due.getTime());
 
-  for (const m of effectiveMappings) {
+  for (const rec of studiedSrs) {
     if (cards.length >= 40) break;
-    if (seen.has(m.id)) continue;
-    const h = hskMap.get(m.hskId);
-    const j = jlptMap.get(m.jlptId);
-    if (!h || !j) continue;
-    if (targetLevel && j.level !== targetLevel) continue;
-    seen.add(m.id);
-    cards.push({
-      mappingId: m.id,
-      hskId: h.id,
-      jlptId: j.id,
-      zh: h.w,
-      p: h.p,
-      ja: j.w,
-      r: j.r,
-      m: h.m,
-      ...(h.mEn ? { mEn: h.mEn } : {}),
-      ...(h.example ? { example: h.example } : {}),
-      kind: m.kind,
-      ...(m.note ? { note: m.note } : {}),
-      hskLevel: h.level,
-      jlptLevel: `JLPT ${j.level}`,
-      isDue: false,
-    });
+    pushSrsRecord(rec, false);
+  }
+
+  // 3. Fallback to beginner pairs ONLY for new users (< 5 SRS cards), preferring items with real context
+  if (cards.length < 5) {
+    const targetLevel =
+      settings.fallbackScope === 'n5'
+        ? 'N5'
+        : settings.fallbackScope === 'n4'
+          ? 'N4'
+          : settings.fallbackScope === 'n3'
+            ? 'N3'
+            : settings.fallbackScope === 'n2'
+              ? 'N2'
+              : null;
+
+    const fallbackCandidates: Array<{ m: VocabMapping; h: HskWord; j: JlptWord; example?: string }> = [];
+    for (const m of effectiveMappings) {
+      if (seen.has(m.id)) continue;
+      const h = hskMap.get(m.hskId);
+      const j = jlptMap.get(m.jlptId);
+      if (!h || !j) continue;
+      if (targetLevel && j.level !== targetLevel) continue;
+      const example = resolveContextExample(h, dialogueLines);
+      fallbackCandidates.push({ m, h, j, example });
+      if (fallbackCandidates.length >= 60) break;
+    }
+
+    fallbackCandidates.sort((a, b) => Number(Boolean(b.example)) - Number(Boolean(a.example)));
+
+    for (const item of fallbackCandidates) {
+      if (cards.length >= 20) break;
+      seen.add(item.m.id);
+      cards.push({
+        mappingId: item.m.id,
+        hskId: item.h.id,
+        jlptId: item.j.id,
+        zh: item.h.w,
+        p: item.h.p,
+        ja: item.j.w,
+        r: item.j.r,
+        m: item.h.m,
+        ...(item.h.mEn ? { mEn: item.h.mEn } : {}),
+        ...(item.example ? { example: item.example } : {}),
+        kind: item.m.kind,
+        ...(item.m.note ? { note: item.m.note } : {}),
+        hskLevel: item.h.level,
+        jlptLevel: `JLPT ${item.j.level}`,
+        isDue: false,
+      });
+    }
   }
 
   return { cards, dueCount: dueSrs.length };

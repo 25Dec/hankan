@@ -300,9 +300,11 @@ export function HankanApp() {
       effectiveMappings,
       validSrsCards,
       widgetSettings,
+      new Date(),
+      curriculum,
     );
     void syncWidgetQueueToNative(cards, dCount, widgetSettings);
-  }, [isAndroidNative, index, mappingMap, effectiveMappings, validSrsCards, widgetSettings]);
+  }, [isAndroidNative, index, mappingMap, effectiveMappings, validSrsCards, widgetSettings, curriculum]);
 
   useEffect(() => {
     if (!isAndroidNative || !dataset) return;

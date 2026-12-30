@@ -2,9 +2,6 @@
 <resources>
     <color name="widget_bg">#1E1E1E</color>
     <color name="widget_border">#363636</color>
-    <color name="widget_btn_bg">#2A2D2B</color>
-    <color name="widget_primary_bg">#5ECE9B</color>
-    <color name="widget_primary_fg">#0D1F16</color>
     <color name="widget_ink">#DADADA</color>
     <color name="widget_muted">#9A9F9C</color>
     <color name="widget_zh">#F08B7C</color>

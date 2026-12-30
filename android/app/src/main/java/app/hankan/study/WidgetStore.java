@@ -4,12 +4,7 @@ import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
-import android.content.res.ColorStateList;
-import android.graphics.Color;
 import android.net.Uri;
-import android.os.Build;
-import android.view.View;
-import android.widget.RemoteViews;
 import org.json.JSONArray;
 import org.json.JSONObject;
 import java.util.Calendar;
@@ -23,9 +18,8 @@ public final class WidgetStore {
     private static final String KEY_REVEALED = "meaning_revealed";
     private static final String KEY_PENDING_GRADES = "pending_grades_json";
     private static final String KEY_PENDING_OPEN_WORD = "pending_open_word";
-    private static final String KEY_WIDGET_THEME = "widget_theme";
-    private static final String KEY_WIDGET_OPACITY = "widget_opacity";
-    private static final String KEY_WIDGET_BG_ENABLED = "widget_bg_enabled";
+    private static final String KEY_LAST_ROTATED_AT = "last_rotated_at";
+    private static final long AUTO_ROTATE_INTERVAL_MS = 30L * 60L * 1000L;
 
     private WidgetStore() {}
 
@@ -41,82 +35,6 @@ public final class WidgetStore {
             return word;
         }
         return "";
-    }
-
-    public static void saveWidgetAppearance(Context ctx, String themeMode, int opacityPct) {
-        saveWidgetAppearance(ctx, true, themeMode, opacityPct);
-    }
-
-    public static void saveWidgetAppearance(Context ctx, boolean bgEnabled, String themeMode, int opacityPct) {
-        String mode = ("light".equals(themeMode) || "dark".equals(themeMode)) ? themeMode : "system";
-        int clamped = Math.max(0, Math.min(100, opacityPct));
-        prefs(ctx).edit()
-            .putBoolean(KEY_WIDGET_BG_ENABLED, bgEnabled)
-            .putString(KEY_WIDGET_THEME, mode)
-            .putInt(KEY_WIDGET_OPACITY, clamped)
-            .apply();
-    }
-
-    public static boolean isWidgetBgEnabled(Context ctx) {
-        return prefs(ctx).getBoolean(KEY_WIDGET_BG_ENABLED, true);
-    }
-
-    public static String getWidgetThemeMode(Context ctx) {
-        return prefs(ctx).getString(KEY_WIDGET_THEME, "system");
-    }
-
-    public static int getWidgetOpacity(Context ctx) {
-        return prefs(ctx).getInt(KEY_WIDGET_OPACITY, 40);
-    }
-
-    /** Maps 0..100 slider to alpha [26..255]: keeps 0..99% strictly in 1..254 for One UI blur hook. */
-    public static int mapOpacityToAlpha(int opacityPct) {
-        int clamped = Math.max(0, Math.min(100, opacityPct));
-        if (clamped >= 100) return 255;
-        return 26 + Math.round(clamped * 2.28f);
-    }
-
-    public static boolean resolveWidgetIsDark(Context ctx) {
-        String mode = getWidgetThemeMode(ctx);
-        if ("dark".equals(mode)) return true;
-        if ("light".equals(mode)) return false;
-        int nightMask = ctx.getResources().getConfiguration().uiMode
-            & android.content.res.Configuration.UI_MODE_NIGHT_MASK;
-        return nightMask == android.content.res.Configuration.UI_MODE_NIGHT_YES;
-    }
-
-    public static boolean applyWidgetBg(Context ctx, RemoteViews views) {
-        boolean bgEnabled = isWidgetBgEnabled(ctx);
-        boolean isDark = bgEnabled ? resolveWidgetIsDark(ctx) : true;
-        if (!bgEnabled) {
-            views.setViewVisibility(android.R.id.background, View.INVISIBLE);
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-                views.setColorStateList(
-                    android.R.id.background,
-                    "setBackgroundTintList",
-                    ColorStateList.valueOf(Color.TRANSPARENT)
-                );
-            } else {
-                views.setInt(android.R.id.background, "setBackgroundColor", Color.TRANSPARENT);
-            }
-            return true;
-        }
-
-        views.setViewVisibility(android.R.id.background, View.VISIBLE);
-        int alpha = mapOpacityToAlpha(getWidgetOpacity(ctx));
-        int argb = isDark
-            ? Color.argb(alpha, 0x1E, 0x1E, 0x1E)
-            : Color.argb(alpha, 0xFF, 0xFF, 0xFF);
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            views.setColorStateList(
-                android.R.id.background,
-                "setBackgroundTintList",
-                ColorStateList.valueOf(argb)
-            );
-        } else {
-            views.setInt(android.R.id.background, "setBackgroundColor", argb);
-        }
-        return isDark;
     }
 
     public static PendingIntent buildOpenWordPendingIntent(Context ctx, String word, int reqCode) {
@@ -213,6 +131,21 @@ public final class WidgetStore {
         prefs(ctx).edit().putBoolean(KEY_REVEALED, revealed).apply();
     }
 
+    public static void maybeAutoRotate(Context ctx) {
+        SharedPreferences p = prefs(ctx);
+        JSONArray arr = parseArray(p.getString(KEY_CARDS, "[]"));
+        if (arr.length() <= 1) return;
+        long now = System.currentTimeMillis();
+        long last = p.getLong(KEY_LAST_ROTATED_AT, 0L);
+        if (last == 0L) {
+            p.edit().putLong(KEY_LAST_ROTATED_AT, now).apply();
+            return;
+        }
+        if (now - last >= AUTO_ROTATE_INTERVAL_MS) {
+            advanceCard(ctx);
+        }
+    }
+
     public static void advanceCard(Context ctx) {
         SharedPreferences p = prefs(ctx);
         JSONArray arr = parseArray(p.getString(KEY_CARDS, "[]"));
@@ -221,6 +154,7 @@ public final class WidgetStore {
         p.edit()
             .putInt(KEY_INDEX, next)
             .putBoolean(KEY_REVEALED, false)
+            .putLong(KEY_LAST_ROTATED_AT, System.currentTimeMillis())
             .apply();
     }
 
