@@ -24,6 +24,7 @@ public class LockscreenStudyReceiver extends BroadcastReceiver {
         }
         HankanWidgetProvider.refreshAll(context);
         HankanCompactWidgetProvider.refreshAll(context);
+        HankanLargeWidgetProvider.refreshAll(context);
         if (WidgetStore.isLockscreenEnabled(context)) {
             LockscreenStudyHelper.showOrUpdate(context, true);
         }

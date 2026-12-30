@@ -28,6 +28,7 @@ public class HankanWidgetPlugin extends Plugin {
         WidgetStore.saveQueue(getContext(), cardsJson, dueCount, settingsJson);
         HankanWidgetProvider.refreshAll(getContext());
         HankanCompactWidgetProvider.refreshAll(getContext());
+        HankanLargeWidgetProvider.refreshAll(getContext());
 
         if (WidgetStore.isLockscreenEnabled(getContext())) {
             StudyRotationWorker.schedule(getContext(), WidgetStore.getIntervalMinutes(getContext()));
@@ -44,6 +45,14 @@ public class HankanWidgetPlugin extends Plugin {
         String gradesJson = WidgetStore.consumePendingGrades(getContext());
         JSObject ret = new JSObject();
         ret.put("gradesJson", gradesJson);
+        call.resolve(ret);
+    }
+
+    @PluginMethod
+    public void consumePendingOpenWord(PluginCall call) {
+        String word = WidgetStore.consumePendingOpenWord(getContext());
+        JSObject ret = new JSObject();
+        ret.put("word", word);
         call.resolve(ret);
     }
 

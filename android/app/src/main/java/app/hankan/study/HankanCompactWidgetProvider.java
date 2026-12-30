@@ -29,14 +29,22 @@ public class HankanCompactWidgetProvider extends AppWidgetProvider {
 
     private static void updateOne(Context ctx, AppWidgetManager mgr, int widgetId) {
         RemoteViews views = new RemoteViews(ctx.getPackageName(), R.layout.widget_hankan_4x1);
-        JSONObject card = WidgetStore.getCurrentCard(ctx);
+        boolean isDark = WidgetStore.applyWidgetBg(ctx, views);
+        int ink = isDark ? 0xFFD7E3DC : 0xFF1B2922;
+        int muted = isDark ? 0xFF8EB09F : 0xFF4C6256;
+        int btnBg = isDark ? R.drawable.widget_btn_bg_dark : R.drawable.widget_btn_bg_light;
+        views.setTextColor(R.id.txt_compact_pair, ink);
+        views.setTextColor(R.id.txt_compact_meaning, muted);
+        views.setTextColor(R.id.btn_compact_next, ink);
+        views.setInt(R.id.btn_compact_next, "setBackgroundResource", btnBg);
 
-        Intent openIntent = new Intent(ctx, MainActivity.class);
-        openIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
-        PendingIntent openPi = PendingIntent.getActivity(
-            ctx, 300, openIntent, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE
+        JSONObject card = WidgetStore.getCurrentCard(ctx);
+        String zhWord = card != null ? card.optString("zh", "") : "";
+
+        views.setOnClickPendingIntent(
+            R.id.compact_body,
+            WidgetStore.buildOpenWordPendingIntent(ctx, zhWord, 300)
         );
-        views.setOnClickPendingIntent(R.id.compact_body, openPi);
 
         Intent nextIntent = new Intent(ctx, LockscreenStudyReceiver.class);
         nextIntent.setAction(LockscreenStudyReceiver.ACTION_NEXT);

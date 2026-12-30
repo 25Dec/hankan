@@ -38,6 +38,8 @@ import type { LessonProgressRecord } from '../src/lib/db.ts';
 
 // 1. Text & Romaji search normalization
 assert.equal(stripDiacritics('Điện thoại diànhuà'), 'dien thoai dianhua');
+assert.equal(stripDiacritics('べんきょう'), 'べんきょう');
+assert.equal(stripDiacritics('がっこう・パソコン'), 'がっこう・パソコン');
 assert.equal(kanaToRomaji('でんわ'), 'denwa');
 assert.equal(kanaToRomaji('べんきょう'), 'benkyou');
 assert.equal(kanaToRomaji('きっぷ'), 'kippu');

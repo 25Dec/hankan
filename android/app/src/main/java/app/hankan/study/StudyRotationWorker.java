@@ -24,6 +24,7 @@ public class StudyRotationWorker extends Worker {
             WidgetStore.advanceCard(ctx);
             HankanWidgetProvider.refreshAll(ctx);
             HankanCompactWidgetProvider.refreshAll(ctx);
+            HankanLargeWidgetProvider.refreshAll(ctx);
             if (WidgetStore.isLockscreenEnabled(ctx)) {
                 LockscreenStudyHelper.showOrUpdate(ctx, false);
             }

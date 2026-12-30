@@ -4,4 +4,31 @@
     <string name="title_activity_main">Hankan</string>
     <string name="package_name">app.hankan.study</string>
     <string name="custom_url_scheme">app.hankan.study</string>
+
+    <!-- Widget & Config Strings -->
+    <string name="widget_config_title">Cài đặt Widget Hankan</string>
+    <string name="widget_config_subtitle">Tùy chỉnh màu nền theo chế độ Samsung và độ trong suốt của Widget.</string>
+    <string name="widget_config_bg_label">Màu nền Widget</string>
+    <string name="widget_config_mode_system">Theo chế độ Sáng/Tối của thiết bị (Khuyên dùng)</string>
+    <string name="widget_config_mode_light">Luôn Sáng (Giấy trúc ấm)</string>
+    <string name="widget_config_mode_dark">Luôn Tối (Rừng thông OLED)</string>
+    <string name="widget_config_opacity_label">Độ mờ nền (Opacity)</string>
+    <string name="widget_config_opacity_default">95%</string>
+    <string name="widget_config_opacity_pct">%1$d%%</string>
+    <string name="widget_config_save">Lưu &amp; Áp dụng</string>
+
+    <string name="widget_preview_zh">学习</string>
+    <string name="widget_preview_p">xuéxí</string>
+    <string name="widget_preview_ja">勉強</string>
+    <string name="widget_preview_r">べんきょう</string>
+    <string name="widget_preview_meaning">Học tập</string>
+    <string name="widget_preview_pair">学习 (xuéxí) ↔ 勉強 (べんきょう)</string>
+    <string name="widget_preview_meta">HSK 1 · JLPT N5</string>
+    <string name="widget_preview_meta_large">HSK 1 · JLPT N5 · Đồng gốc</string>
+    <string name="widget_due_review">Ôn tập</string>
+    <string name="widget_hint_reveal">Chạm \"Hiện nghĩa\" để kiểm tra</string>
+    <string name="widget_hint_reveal_large">Chạm \"Hiện nghĩa\" để kiểm tra trí nhớ</string>
+    <string name="widget_btn_reveal">Hiện nghĩa</string>
+    <string name="widget_btn_remembered">Đã nhớ</string>
+    <string name="widget_btn_next">Từ tiếp</string>
 </resources>

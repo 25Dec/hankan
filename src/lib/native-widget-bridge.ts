@@ -12,6 +12,8 @@ export interface WidgetCardPayload {
   ja: string;
   r: string;
   m: string;
+  mEn?: string;
+  example?: string;
   kind: string;
   note?: string;
   hskLevel: string;
@@ -37,6 +39,7 @@ export interface PendingWidgetGrade {
 interface HankanWidgetPluginInterface {
   syncQueue(options: { cardsJson: string; dueCount: number; settingsJson: string }): Promise<void>;
   consumePendingGrades(): Promise<{ gradesJson: string }>;
+  consumePendingOpenWord(): Promise<{ word: string }>;
   requestNotificationPermission(): Promise<{ granted: boolean }>;
   showLockscreenNow(): Promise<void>;
 }
@@ -126,6 +129,8 @@ export function buildWidgetQueue(
       ja: j?.w ?? '',
       r: j?.r ?? '',
       m: h.m,
+      ...(h.mEn ? { mEn: h.mEn } : {}),
+      ...(h.example ? { example: h.example } : {}),
       kind: m?.kind ?? 'unmapped',
       ...(m?.note ? { note: m.note } : {}),
       hskLevel: h.level,
@@ -161,6 +166,8 @@ export function buildWidgetQueue(
       ja: j.w,
       r: j.r,
       m: h.m,
+      ...(h.mEn ? { mEn: h.mEn } : {}),
+      ...(h.example ? { example: h.example } : {}),
       kind: m.kind,
       ...(m.note ? { note: m.note } : {}),
       hskLevel: h.level,
@@ -197,6 +204,16 @@ export async function consumePendingWidgetGradesFromNative(): Promise<PendingWid
     return Array.isArray(parsed) ? (parsed as PendingWidgetGrade[]) : [];
   } catch {
     return [];
+  }
+}
+
+export async function consumePendingOpenWordFromNative(): Promise<string> {
+  if (!isAndroidNativeApp()) return '';
+  try {
+    const res = await HankanWidgetBridge.consumePendingOpenWord();
+    return typeof res.word === 'string' ? res.word.trim() : '';
+  } catch {
+    return '';
   }
 }
 

@@ -1,7 +1,11 @@
 package app.hankan.study;
 
+import android.app.PendingIntent;
 import android.content.Context;
+import android.content.Intent;
 import android.content.SharedPreferences;
+import android.net.Uri;
+import android.widget.RemoteViews;
 import org.json.JSONArray;
 import org.json.JSONObject;
 import java.util.Calendar;
@@ -14,8 +18,74 @@ public final class WidgetStore {
     private static final String KEY_INDEX = "current_index";
     private static final String KEY_REVEALED = "meaning_revealed";
     private static final String KEY_PENDING_GRADES = "pending_grades_json";
+    private static final String KEY_PENDING_OPEN_WORD = "pending_open_word";
+    private static final String KEY_WIDGET_THEME = "widget_theme";
+    private static final String KEY_WIDGET_OPACITY = "widget_opacity";
 
     private WidgetStore() {}
+
+    public static void setPendingOpenWord(Context ctx, String word) {
+        prefs(ctx).edit().putString(KEY_PENDING_OPEN_WORD, word != null ? word.trim() : "").apply();
+    }
+
+    public static String consumePendingOpenWord(Context ctx) {
+        SharedPreferences p = prefs(ctx);
+        String word = p.getString(KEY_PENDING_OPEN_WORD, "");
+        if (word != null && !word.isEmpty()) {
+            p.edit().remove(KEY_PENDING_OPEN_WORD).apply();
+            return word;
+        }
+        return "";
+    }
+
+    public static void saveWidgetAppearance(Context ctx, String themeMode, int opacityPct) {
+        String mode = ("light".equals(themeMode) || "dark".equals(themeMode)) ? themeMode : "system";
+        int clamped = Math.max(0, Math.min(100, opacityPct));
+        prefs(ctx).edit()
+            .putString(KEY_WIDGET_THEME, mode)
+            .putInt(KEY_WIDGET_OPACITY, clamped)
+            .apply();
+    }
+
+    public static String getWidgetThemeMode(Context ctx) {
+        return prefs(ctx).getString(KEY_WIDGET_THEME, "system");
+    }
+
+    public static int getWidgetOpacity(Context ctx) {
+        return prefs(ctx).getInt(KEY_WIDGET_OPACITY, 95);
+    }
+
+    public static boolean resolveWidgetIsDark(Context ctx) {
+        String mode = getWidgetThemeMode(ctx);
+        if ("dark".equals(mode)) return true;
+        if ("light".equals(mode)) return false;
+        int nightMask = ctx.getResources().getConfiguration().uiMode
+            & android.content.res.Configuration.UI_MODE_NIGHT_MASK;
+        return nightMask == android.content.res.Configuration.UI_MODE_NIGHT_YES;
+    }
+
+    public static boolean applyWidgetBg(Context ctx, RemoteViews views) {
+        boolean isDark = resolveWidgetIsDark(ctx);
+        int opacity = getWidgetOpacity(ctx);
+        views.setInt(R.id.widget_bg_img, "setColorFilter", isDark ? 0xFF16231D : 0xFFF7F8F3);
+        views.setInt(R.id.widget_bg_img, "setImageAlpha", Math.round(opacity * 2.55f));
+        return isDark;
+    }
+
+    public static PendingIntent buildOpenWordPendingIntent(Context ctx, String word, int reqCode) {
+        Intent openIntent = new Intent(ctx, MainActivity.class);
+        openIntent.setFlags(
+            Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP
+        );
+        if (word != null && !word.trim().isEmpty()) {
+            String trimmed = word.trim();
+            openIntent.setData(Uri.parse("hankan://lookup?word=" + Uri.encode(trimmed)));
+            openIntent.putExtra(MainActivity.EXTRA_OPEN_WORD, trimmed);
+        }
+        return PendingIntent.getActivity(
+            ctx, reqCode, openIntent, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE
+        );
+    }
 
     private static SharedPreferences prefs(Context ctx) {
         return ctx.getApplicationContext().getSharedPreferences(PREFS, Context.MODE_PRIVATE);

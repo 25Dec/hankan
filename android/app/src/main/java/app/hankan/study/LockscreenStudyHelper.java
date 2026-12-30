@@ -64,6 +64,7 @@ public final class LockscreenStudyHelper {
         String ja = card.optString("ja", "");
         String r = card.optString("r", "");
         String m = card.optString("m", "");
+        String example = card.optString("example", "");
         String kind = card.optString("kind", "");
         String note = card.optString("note", "");
         String hskLevel = card.optString("hskLevel", "HSK");
@@ -78,6 +79,9 @@ public final class LockscreenStudyHelper {
         StringBuilder body = new StringBuilder();
         if (revealed) {
             body.append(m);
+            if (!example.isEmpty()) {
+                body.append("\n").append(example);
+            }
             if ("false_friend".equals(kind)) {
                 body.append("\n⚠ Bẫy chữ");
                 if (!note.isEmpty()) body.append(": ").append(note);
@@ -89,14 +93,7 @@ public final class LockscreenStudyHelper {
         String subText = hskLevel + (jlptLevel.isEmpty() ? "" : " · " + jlptLevel)
             + (dueCount > 0 ? " · " + dueCount + " đến hạn" : "");
 
-        Intent openIntent = new Intent(ctx, MainActivity.class);
-        openIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
-        PendingIntent openPi = PendingIntent.getActivity(
-            ctx,
-            100,
-            openIntent,
-            PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE
-        );
+        PendingIntent openPi = WidgetStore.buildOpenWordPendingIntent(ctx, zh, 100);
 
         NotificationCompat.Builder builder = new NotificationCompat.Builder(ctx, CHANNEL_ID)
             .setSmallIcon(R.mipmap.ic_launcher)

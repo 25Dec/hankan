@@ -5,6 +5,7 @@ export function stripDiacritics(input: string): string {
     .replace(/đ/g, 'd')
     .replace(/Đ/g, 'D')
     .replace(/ü/gi, 'u')
+    .normalize('NFC')
     .toLowerCase();
 }
 

@@ -35,6 +35,7 @@ import { buildSearchIndex, hydrateHankanDataset, mergeMappings } from '@/lib/sea
 import { applyGrade, createSrsRecord, isDue } from '@/lib/srs';
 import {
   buildWidgetQueue,
+  consumePendingOpenWordFromNative,
   consumePendingWidgetGradesFromNative,
   DEFAULT_WIDGET_SETTINGS,
   isAndroidNativeApp,
@@ -323,10 +324,35 @@ export function HankanApp() {
     };
     void applyPendingGrades();
     const onVis = () => {
-      if (document.visibilityState === 'visible') void applyPendingGrades();
+      if (document.visibilityState === 'visible') {
+        void applyPendingGrades();
+        void consumePendingOpenWordFromNative().then((word) => {
+          if (word) {
+            setLookupJump({ word, seq: Date.now() });
+            setTab('lookup');
+          }
+        });
+      }
     };
+    const onOpenWord = (e: Event) => {
+      const word = (e as CustomEvent<string>).detail;
+      if (typeof word === 'string' && word.trim()) {
+        setLookupJump({ word: word.trim(), seq: Date.now() });
+        setTab('lookup');
+      }
+    };
+    void consumePendingOpenWordFromNative().then((word) => {
+      if (word) {
+        setLookupJump({ word, seq: Date.now() });
+        setTab('lookup');
+      }
+    });
     document.addEventListener('visibilitychange', onVis);
-    return () => document.removeEventListener('visibilitychange', onVis);
+    window.addEventListener('hankan:open-word', onOpenWord);
+    return () => {
+      document.removeEventListener('visibilitychange', onVis);
+      window.removeEventListener('hankan:open-word', onOpenWord);
+    };
   }, [isAndroidNative, dataset]);
 
   const handleUpdateWidgetSettings = async (patch: Partial<WidgetSettings>) => {
