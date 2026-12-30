@@ -169,12 +169,13 @@ function buildStagePathUnits(
         }
       }
 
-      // Always insert N3 Vocab before N3 Grammar when both attach to the same HSK anchor lesson
+      // Always insert N3/N2 Vocab before N3 Grammar when both attach to the same HSK anchor lesson
       const attachedN3Vocab = n3VocabByHskId.get(lesson.id);
       if (attachedN3Vocab) {
         for (const n3v of attachedN3Vocab) {
+          const lvl = n3v.jlptLevel ?? 'N3';
           unitN3VocabAnchors.push({ anchor: n3v, hskLesson: lesson });
-          const shortTitle = `Từ vựng N3 · Bài ${n3v.lesson}`;
+          const shortTitle = `Từ vựng ${lvl} · Bài ${n3v.lesson}`;
           nodes.push({
             id: n3v.id,
             kind: 'jlpt_n3_vocab',
@@ -182,7 +183,7 @@ function buildStagePathUnits(
             unitKey: mod.key,
             title: `${shortTitle} — ${n3v.titleEn}`,
             shortTitle,
-            badge: 'N3',
+            badge: lvl,
             n3VocabStep: {
               anchor: n3v,
               anchorHskLesson: lesson,
@@ -307,6 +308,8 @@ export function loadMinnaCourse(level: MinnaJlptLevel): Promise<N5CourseDataset>
 
 let n3VocabCache: N3VocabCourseDataset | null = null;
 let n3VocabInflight: Promise<N3VocabCourseDataset> | null = null;
+let n2VocabCache: N3VocabCourseDataset | null = null;
+let n2VocabInflight: Promise<N3VocabCourseDataset> | null = null;
 
 export function getCachedN3VocabCourse(): N3VocabCourseDataset | null {
   return n3VocabCache;
@@ -331,4 +334,29 @@ export function loadN3VocabCourse(): Promise<N3VocabCourseDataset> {
       });
   }
   return n3VocabInflight;
+}
+
+export function getCachedN2VocabCourse(): N3VocabCourseDataset | null {
+  return n2VocabCache;
+}
+
+export function loadN2VocabCourse(): Promise<N3VocabCourseDataset> {
+  if (n2VocabCache) return Promise.resolve(n2VocabCache);
+  if (!n2VocabInflight) {
+    const url = '/data/n2-vocab-course.json';
+    n2VocabInflight = fetch(url)
+      .then((r) => {
+        if (!r.ok) throw new Error(`Không tải được ${url} (HTTP ${r.status})`);
+        return r.json() as Promise<N3VocabCourseDataset>;
+      })
+      .then((data) => {
+        n2VocabCache = data;
+        return data;
+      })
+      .catch((err) => {
+        n2VocabInflight = null;
+        throw err;
+      });
+  }
+  return n2VocabInflight;
 }

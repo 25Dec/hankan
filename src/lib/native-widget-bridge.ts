@@ -23,10 +23,11 @@ export interface WidgetCardPayload {
 
 export interface WidgetSettings {
   lockscreenEnabled: boolean;
+  remindOnScreenOn: boolean;
   intervalMinutes: 30 | 60 | 120;
   quietHoursEnabled: boolean;
   hideMeaningByDefault: boolean;
-  fallbackScope: 'all' | 'n5' | 'n4' | 'n3';
+  fallbackScope: 'all' | 'n5' | 'n4' | 'n3' | 'n2';
 }
 
 export interface PendingWidgetGrade {
@@ -50,6 +51,7 @@ const WIDGET_SETTINGS_KEY = 'hankan_widget_settings';
 
 export const DEFAULT_WIDGET_SETTINGS: WidgetSettings = {
   lockscreenEnabled: false,
+  remindOnScreenOn: false,
   intervalMinutes: 60,
   quietHoursEnabled: true,
   hideMeaningByDefault: true,
@@ -68,6 +70,7 @@ export function loadWidgetSettings(): WidgetSettings {
     const parsed = JSON.parse(raw) as Partial<WidgetSettings>;
     return {
       lockscreenEnabled: Boolean(parsed.lockscreenEnabled),
+      remindOnScreenOn: Boolean(parsed.remindOnScreenOn),
       intervalMinutes:
         parsed.intervalMinutes === 30 || parsed.intervalMinutes === 60 || parsed.intervalMinutes === 120
           ? parsed.intervalMinutes
@@ -78,6 +81,7 @@ export function loadWidgetSettings(): WidgetSettings {
         parsed.fallbackScope === 'n5' ||
         parsed.fallbackScope === 'n4' ||
         parsed.fallbackScope === 'n3' ||
+        parsed.fallbackScope === 'n2' ||
         parsed.fallbackScope === 'all'
           ? parsed.fallbackScope
           : 'all',
@@ -147,7 +151,9 @@ export function buildWidgetQueue(
         ? 'N4'
         : settings.fallbackScope === 'n3'
           ? 'N3'
-          : null;
+          : settings.fallbackScope === 'n2'
+            ? 'N2'
+            : null;
 
   for (const m of effectiveMappings) {
     if (cards.length >= 40) break;

@@ -14,12 +14,19 @@ import {
 import type { N3VocabCourseDataset, VocabMapping } from '@/types/vocab';
 import type { LessonProgressRecord, SrsRecord } from '@/lib/db';
 import type { SearchIndex } from '@/lib/search';
-import { getCachedN3VocabCourse, loadN3VocabCourse, type PathNode } from '@/lib/linear-path';
+import {
+  getCachedN2VocabCourse,
+  getCachedN3VocabCourse,
+  loadN2VocabCourse,
+  loadN3VocabCourse,
+  type PathNode,
+} from '@/lib/linear-path';
 import { stripLessonPrefix } from '@/lib/curriculum';
 import { speakText } from '@/lib/text';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { HanziStrokeLink } from '@/components/HanziStrokeLink';
+import { N3LessonExtras } from '@/components/N3LessonExtras';
 
 export interface PathN3VocabViewProps {
   node: PathNode;
@@ -48,16 +55,25 @@ export function PathN3VocabView({
 }: PathN3VocabViewProps) {
   const stepInfo = node.n3VocabStep!;
   const { anchor, anchorHskLesson } = stepInfo;
+  const level = anchor.jlptLevel ?? 'N3';
+  const isN2 = level === 'N2';
 
-  const [course, setCourse] = useState<N3VocabCourseDataset | null>(() => getCachedN3VocabCourse());
+  const [course, setCourse] = useState<N3VocabCourseDataset | null>(() =>
+    isN2 ? getCachedN2VocabCourse() : getCachedN3VocabCourse(),
+  );
   const [loadError, setLoadError] = useState<string | null>(null);
   const [completing, setCompleting] = useState(false);
 
   useEffect(() => {
     window.scrollTo({ top: 0 });
-    if (course) return;
+    const cached = isN2 ? getCachedN2VocabCourse() : getCachedN3VocabCourse();
+    if (cached) {
+      setCourse(cached);
+      return;
+    }
+    setCourse(null);
     let alive = true;
-    loadN3VocabCourse()
+    (isN2 ? loadN2VocabCourse() : loadN3VocabCourse())
       .then((data) => {
         if (alive) setCourse(data);
       })
@@ -67,7 +83,7 @@ export function PathN3VocabView({
     return () => {
       alive = false;
     };
-  }, [course]);
+  }, [isN2]);
 
   const mappingsByJlpt = useMemo(() => {
     const map = new Map<string, VocabMapping[]>();
@@ -92,7 +108,7 @@ export function PathN3VocabView({
           Quay lại Lộ trình
         </Button>
         <div role="alert" className="rounded-xl border border-zh-border bg-zh-soft p-4 text-sm text-zh">
-          Lỗi tải bài Từ vựng N3: {loadError}
+          Lỗi tải bài Từ vựng {level}: {loadError}
         </div>
       </div>
     );
@@ -101,7 +117,7 @@ export function PathN3VocabView({
   if (!lesson) {
     return (
       <div className="py-16 text-center text-sm text-muted-foreground">
-        Đang nạp Từ vựng N3 · Bài {anchor.lesson}...
+        Đang nạp Từ vựng {level} · Bài {anchor.lesson}...
       </div>
     );
   }
@@ -133,13 +149,13 @@ export function PathN3VocabView({
           </Button>
           <div className="min-w-0 space-y-1">
             <div className="flex flex-wrap items-center gap-2">
-              <Badge variant="ja">JLPT N3</Badge>
+              <Badge variant="ja">JLPT {level}</Badge>
               <span className="text-xs font-medium text-muted-foreground">
                 Sau {anchorHskLesson.hskLevel}: {stripLessonPrefix(anchorHskLesson.title)}
               </span>
             </div>
             <h1 className="text-xl font-extrabold tracking-tight text-foreground sm:text-2xl">
-              Từ vựng N3 · Bài {lesson.lesson}
+              Từ vựng {level} · Bài {lesson.lesson}
             </h1>
             <p className="text-xs font-medium text-ja">{lesson.titleJa}</p>
             <p className="text-xs text-muted-foreground tabular-nums">
@@ -149,13 +165,13 @@ export function PathN3VocabView({
         </div>
 
         <a
-          href={course?.source.courseUrl ?? 'https://www.udemy.com/course/japanese-n3-course/'}
+          href={course?.source.courseUrl ?? (isN2 ? 'https://www.udemy.com/course/japanese-n2-course/' : 'https://www.udemy.com/course/japanese-n3-course/')}
           target="_blank"
           rel="noreferrer"
           className="inline-flex min-h-9 shrink-0 items-center gap-1.5 self-start rounded-md border border-ja-border bg-ja-soft px-3 text-xs font-semibold text-ja hover:bg-ja-soft/75 sm:self-center"
         >
           <ExternalLink className="size-3.5" />
-          Khóa Udemy N3
+          Khóa Udemy {level}
         </a>
       </header>
 
@@ -237,6 +253,8 @@ export function PathN3VocabView({
           })}
         </div>
       </section>
+
+      <N3LessonExtras lesson={lesson} startSectionNumber={2} />
 
       <footer className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-border bg-card p-4">
         <div className="text-xs text-muted-foreground">

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:46:37.448Z",
+  "generatedAt": "2026-12-30T06:57:13.986Z",
   "source": {
     "courseTitle": "Online Japanese N3 Course (All 10 lessons)",
     "provider": "Udemy · Attain Corporation",
@@ -13,6 +13,8 @@
   "totalLessons": 10,
   "totalVocab": 648,
   "totalGrammar": 94,
+  "totalDialogueLines": 132,
+  "totalExamples": 316,
   "hskLinkedVocab": 126,
   "lessons": [
     {
@@ -437,37 +439,231 @@
           "n": 1,
           "t": "縮約形",
           "mEn": "Contraction",
-          "m": "Dạng rút gọn (khẩu ngữ: じゃ、やってた...)"
+          "m": "Dạng rút gọn (khẩu ngữ: じゃ、やってた...)",
+          "examples": [
+            {
+              "ja": "荷物はテーブルの下に置いといてください。",
+              "en": "Please leave your baggage under the table.",
+              "vi": "Hãy để sẵn hành lý ở dưới bàn nhé."
+            },
+            {
+              "ja": "説明しなきゃ、わからないよ。",
+              "en": "You have to explain, I don't understand.",
+              "vi": "Phải giải thích thì tôi mới hiểu được chứ."
+            },
+            {
+              "ja": "うちの子は風邪を引いたから、今部屋で寝てる。",
+              "en": "My child caught a cold, so he is sleeping in his room now.",
+              "vi": "Con tôi bị cảm nên bây giờ đang ngủ trong phòng."
+            }
+          ]
         },
         {
           "n": 2,
           "t": "V[ない-form]なきゃ ／ V[ない-form]なきゃいけない",
           "mEn": "have to do…",
-          "m": "Phải làm... (khẩu ngữ của なければならない)"
+          "m": "Phải làm... (khẩu ngữ của なければならない)",
+          "examples": [
+            {
+              "ja": "明日図書館は閉館日だから、今日本を返さなきゃ。",
+              "en": "Tomorrow the library will be closed, so I have to return the book today.",
+              "vi": "Ngày mai thư viện đóng cửa nên hôm nay tôi phải trả sách."
+            },
+            {
+              "ja": "これはわたしが担当しているプロジェクトだから、がんばらなきゃいけない。",
+              "en": "This is the project I am in charge of, so I have to do my best.",
+              "vi": "Đây là dự án mà tôi phụ trách nên tôi phải cố gắng hết sức."
+            },
+            {
+              "ja": "会議の時間を変更する場合は、みなさんに連絡しなきゃいけないよ。",
+              "en": "If the meeting time changes, you have to tell all the people about that.",
+              "vi": "Trường hợp thay đổi thời gian họp thì phải liên lạc với mọi người đấy nhé."
+            }
+          ]
         },
         {
           "n": 3,
           "t": "V（さ）せてもらう / V（さ）せてくれる ／ V（さ）せていただく / V（さ）せてくださる",
           "mEn": "allow me to do something",
-          "m": "Xin phép được làm / cho phép tôi làm..."
+          "m": "Xin phép được làm / cho phép tôi làm...",
+          "examples": [
+            {
+              "ja": "両親に何度もお願いして、やっと留学に行かせてもらいました。",
+              "en": "I begged my parents so many times, and finally they let me go to study abroad.",
+              "vi": "Tôi đã nài nỉ bố mẹ rất nhiều lần và cuối cùng cũng được cho phép đi du học."
+            },
+            {
+              "ja": "時間になったので、会議を始めさせていただきます。",
+              "en": "It is time for the meeting, so let me start.",
+              "vi": "Đã đến giờ rồi nên tôi xin phép bắt đầu cuộc họp."
+            },
+            {
+              "ja": "昨日から風邪がひどいので、課長にお願いして、休ませていただきました。",
+              "en": "Yesterday I caught a bad cold, I asked my section manager to let me rest.",
+              "vi": "Từ hôm qua tôi bị cảm nặng nên đã xin phép trưởng phòng cho nghỉ."
+            }
+          ]
         },
         {
           "n": 4,
           "t": "V[て-form]もらってもいいですか ／ V[て-form]いただきたいんですが",
           "mEn": "Could you please …?",
-          "m": "Bạn có thể làm giúp tôi... được không?"
+          "m": "Bạn có thể làm giúp tôi... được không?",
+          "examples": [
+            {
+              "ja": "社長、この報告書を読んでいただきたいんですが、お時間はありますか。",
+              "en": "President, if you have time, could you please read this report?",
+              "vi": "Thưa giám đốc, tôi muốn nhờ ngài đọc bản báo cáo này, không biết ngài có thời gian không ạ?"
+            },
+            {
+              "ja": "A:お父さん、あそこの塩を取ってもらってもいい？\nB:はい。",
+              "en": "Dad, could you pass me the salt?\nSure.",
+              "vi": "A: Bố ơi, bố lấy giúp con lọ muối đằng kia được không?\nB: Ừ."
+            },
+            {
+              "ja": "目が悪いから、この手紙の内容を読んでもらってもいいですか。",
+              "en": "I have poor eye sight, so could you please read this letter?",
+              "vi": "Vì mắt tôi kém nên nhờ bạn đọc giúp nội dung bức thư này được không?"
+            }
+          ]
         },
         {
           "n": 5,
           "t": "･･･うちに",
           "mEn": "within / before / when",
-          "m": "Trong lúc / tranh thủ khi..."
+          "m": "Trong lúc / tranh thủ khi...",
+          "examples": [
+            {
+              "ja": "野球の練習をしているうちに雨が降り出した。",
+              "en": "It rained suddenly while I was practicing baseball.",
+              "vi": "Trong lúc đang tập bóng chày thì trời bất ngờ đổ mưa."
+            },
+            {
+              "ja": "鉄は熱いうちに打て。",
+              "en": "Strike while the iron is hot.",
+              "vi": "Rèn sắt khi còn nóng."
+            },
+            {
+              "ja": "魚は新鮮なうちに食べてね。",
+              "en": "Please eat the fish while it is fresh.",
+              "vi": "Hãy ăn cá khi còn tươi nhé."
+            },
+            {
+              "ja": "学生のうちに一生懸命夢を追いかけたほうがいいよ。",
+              "en": "It is better to try your best to chase your dream while you are a student.",
+              "vi": "Khi còn là học sinh/sinh viên thì nên cố gắng hết mình theo đuổi ước mơ đấy."
+            }
+          ]
         },
         {
           "n": 6,
           "t": "お/ご･･･いただく ／ お/ご…くださる",
           "mEn": "a polite way to say \"…てもらう\" and \"…てくれる\"",
-          "m": "Kính ngữ / khiêm nhường ngữ của ～てもらう / ～てくれる"
+          "m": "Kính ngữ / khiêm nhường ngữ của ～てもらう / ～てくれる",
+          "examples": [
+            {
+              "ja": "ご来店くださいまして、誠にありがとうございます。",
+              "en": "Thank you very much for coming to our store.",
+              "vi": "Xin chân thành cảm ơn quý khách đã đến cửa hàng chúng tôi."
+            },
+            {
+              "ja": "商品をご注文いただき、ありがとうございました。",
+              "en": "Thank you for your order.",
+              "vi": "Xin cảm ơn quý khách đã đặt mua sản phẩm."
+            },
+            {
+              "ja": "ただいま満席になっておりまして、少々お待ちいただけませんか。",
+              "en": "We are currently full, would you mind waiting for a bit?",
+              "vi": "Hiện tại chỗ đã kín hết rồi, xin quý khách vui lòng đợi một chút được không ạ?"
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "安藤",
+          "ja": "すみません、この本を返却したいのですが…",
+          "vi": "Xin lỗi, tôi muốn trả cuốn sách này..."
+        },
+        {
+          "speaker": "図書館の人",
+          "ja": "はい、わかりました。はい、これで返却の手続きが完了しました。ありがとうございました。",
+          "vi": "Vâng, tôi hiểu rồi. Vâng, thủ tục trả sách đã hoàn tất rồi ạ. Xin cảm ơn quý khách."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "こちらの本を借りたいんですが、貸し出しは可能でしょうか。",
+          "vi": "Tôi muốn mượn cuốn sách này, không biết có thể cho mượn được không ạ?"
+        },
+        {
+          "speaker": "図書館の人",
+          "ja": "はい、予約状況を調べますので、少々お待ちいただけますか。",
+          "vi": "Vâng, tôi sẽ kiểm tra tình trạng đặt trước nên xin vui lòng đợi một chút được không ạ?"
+        },
+        {
+          "speaker": "安藤",
+          "ja": "はい。",
+          "vi": "Vâng."
+        },
+        {
+          "speaker": "図書館の人",
+          "ja": "えっと、ただいま、予約が入っていないので、大丈夫ですよ。では、図書館カードを見せてもらえますか。",
+          "vi": "À, hiện tại chưa có ai đặt trước nên được ạ. Vậy cho tôi xem thẻ thư viện được không ạ?"
+        },
+        {
+          "speaker": "安藤",
+          "ja": "はい。あれ、おかしいなあー。さっき持ってたのに。",
+          "vi": "Vâng. Ủa, lạ quá nhỉ. Rõ ràng lúc nãy mình còn cầm theo mà."
+        },
+        {
+          "speaker": "図書館の人",
+          "ja": "どうかしましたか。",
+          "vi": "Có chuyện gì vậy ạ?"
+        },
+        {
+          "speaker": "安藤",
+          "ja": "すみません、カードが見つからなくて…",
+          "vi": "Xin lỗi, tôi không tìm thấy thẻ..."
+        },
+        {
+          "speaker": "図書館の人",
+          "ja": "図書館カードがないと、貸し出しできないことになっているんですが…。",
+          "vi": "Theo quy định thì nếu không có thẻ thư viện sẽ không thể mượn sách được ạ..."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "じゃあ、探さなきゃ。この本は預かってもらってもいいですか。",
+          "vi": "Vậy thì tôi phải đi tìm mới được. Nhờ anh/chị giữ giúp tôi cuốn sách này được không ạ?"
+        },
+        {
+          "speaker": "図書館の人",
+          "ja": "はい。",
+          "vi": "Vâng ạ."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "どこにもないですね。どうしよう。この小説はとても人気なので、今のうちに借りないと、すぐ予約が入りそうですね。",
+          "vi": "Tìm đâu cũng không thấy cả. Làm sao bây giờ. Cuốn tiểu thuyết này rất nổi tiếng nên nếu không mượn ngay lúc này thì có vẻ sắp có người đặt trước mất."
+        },
+        {
+          "speaker": "図書館の人",
+          "ja": "どうしても今日中に借りたいなら、今から、図書館カードの再発行の手続きをしましょうか。ただ、もうすぐ閉館の時間になるので、お急ぎください。",
+          "vi": "Nếu nhất định muốn mượn trong hôm nay thì bây giờ tôi làm thủ tục cấp lại thẻ thư viện cho nhé? Tuy nhiên, sắp đến giờ đóng cửa rồi nên xin vui lòng nhanh lên ạ."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "わかりました。再発行をお願いします。",
+          "vi": "Tôi hiểu rồi. Nhờ anh/chị cấp lại thẻ giúp tôi ạ."
+        },
+        {
+          "speaker": "図書館の人",
+          "ja": "では、この用紙に名前や住所、連絡先などを記入してください。",
+          "vi": "Vậy xin vui lòng điền tên, địa chỉ, thông tin liên lạc vào tờ giấy này ạ."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "はい。",
+          "vi": "Vâng."
         }
       ]
     },
@@ -1019,49 +1215,272 @@
           "n": 1,
           "t": "…かと思った",
           "mEn": "I thought that …",
-          "m": "Cứ tưởng rằng..."
+          "m": "Cứ tưởng rằng...",
+          "examples": [
+            {
+              "ja": "あの子どもが転んだ。泣くかと思った。",
+              "en": "That child fell down. I thought he would cry (but he didn't).",
+              "vi": "Đứa bé kia bị ngã. Tôi cứ tưởng nó sẽ khóc."
+            },
+            {
+              "ja": "先生は優しい人かと思っていたが、最近はよく怒られる。",
+              "en": "I thought my teacher was gentle, but recently, I am often scolded by him.",
+              "vi": "Tôi cứ tưởng thầy giáo là người hiền lành, nhưng gần đây tôi lại hay bị thầy mắng."
+            },
+            {
+              "ja": "駅の周りは昔のように静かかと思ったけれど、久しぶりにふるさとに帰ると、今はとても賑やかになっていた。",
+              "en": "I thought the station area would be quiet as before. When I went back to my hometown after a long time, I found it became very lively now.",
+              "vi": "Tôi cứ tưởng xung quanh nhà ga vẫn yên tĩnh như ngày xưa, nhưng khi lâu rồi mới về thăm quê thì bây giờ đã trở nên rất náo nhiệt."
+            },
+            {
+              "ja": "この前胸がとても苦しくなった。病気かと思って病院に行ったらストレスだった。",
+              "en": "A few days ago, my chest was in pain. I thought it was an illness, but when I went to the hospital, it was stress.",
+              "vi": "Hôm trước ngực tôi bỗng rất tức và khó thở. Tưởng bị bệnh nên tôi đi bệnh viện thì hóa ra là do căng thẳng."
+            }
+          ]
         },
         {
           "n": 2,
           "t": "N というと / といえば / といったら",
           "mEn": "Speaking of …",
-          "m": "Nói đến... thì..."
+          "m": "Nói đến... thì...",
+          "examples": [
+            {
+              "ja": "ニューヨークというと、自由の女神がすぐに頭に浮かぶ。",
+              "en": "Speaking of New York, the Statue of Liberty comes to mind.",
+              "vi": "Nói đến New York là nghĩ ngay tới tượng Nữ thần Tự do."
+            },
+            {
+              "ja": "山田さんといえば、弁護士になったらしいよ。",
+              "en": "Speaking of Mr. Yamada, it seems that he became a lawyer.",
+              "vi": "Nhắc đến anh Yamada, nghe nói anh ấy đã trở thành luật sư rồi đấy."
+            },
+            {
+              "ja": "箱根といったら、やっぱり温泉でしょう。",
+              "en": "Speaking of Hakone, the hot spring will certainly come to our mind.",
+              "vi": "Nói đến Hakone thì quả nhiên vẫn là suối nước nóng nhỉ."
+            }
+          ]
         },
         {
           "n": 3,
           "t": "N って",
           "mEn": "to introduce a topic",
-          "m": "Nói về N / cái gọi là N (khẩu ngữ)"
+          "m": "Nói về N / cái gọi là N (khẩu ngữ)",
+          "examples": [
+            {
+              "ja": "A:山田さんって、どんな人ですか。\nB:やさしくて親切な人です。",
+              "en": "What kind of person is Mr. Yamada?\nHe's very gentle and kind.",
+              "vi": "A: Anh Yamada là người như thế nào vậy?\nB: Là người hiền lành và tốt bụng."
+            },
+            {
+              "ja": "A:ABCグローバル株式会社って、有名な会社なの？\nB:ええ、とても有名だよ。",
+              "en": "Is ABC Global Company a famous company?\nYeah, it's very famous.",
+              "vi": "A: Công ty cổ phần ABC Global là công ty nổi tiếng à?\nB: Ừ, rất nổi tiếng đấy."
+            },
+            {
+              "ja": "ワンさんって、今日本語能力試験の準備で忙しいでしょう。",
+              "en": "Miss Wang is very busy with preparing for the JLPT now, isn't she?",
+              "vi": "Bạn Vương hiện tại chắc đang bận chuẩn bị cho kỳ thi năng lực tiếng Nhật JLPT nhỉ?"
+            }
+          ]
         },
         {
           "n": 4,
           "t": "…んじゃない",
           "mEn": "It is used to give another person your opinion in a tactful way.",
-          "m": "Chẳng phải là... sao / có lẽ là..."
+          "m": "Chẳng phải là... sao / có lẽ là...",
+          "examples": [
+            {
+              "ja": "A:田中さんは今日来ないのですか。\nB:田中さんは大阪に出張に行ったんじゃない？",
+              "en": "Won't Mr. Tanaka come today?\nMr. Tanaka has been in Osaka on business, hasn't he?",
+              "vi": "A: Anh Tanaka hôm nay không đến ạ?\nB: Chẳng phải anh Tanaka đi công tác ở Osaka rồi sao?"
+            },
+            {
+              "ja": "早く出かけたほうがいいんじゃない？",
+              "en": "Isn't it better to leave early?",
+              "vi": "Chẳng phải là nên ra ngoài sớm hơn thì tốt hơn sao?"
+            },
+            {
+              "ja": "A:アルバイトの高橋さんは、若いですね。\nB:彼は、まだ学生なんじゃない？",
+              "en": "The part-time worker Mr. Takahashi is so young.\nHe's still a student, isn't he?",
+              "vi": "A: Bạn làm thêm Takahashi trẻ thật đấy.\nB: Chẳng phải cậu ấy vẫn còn là sinh viên sao?"
+            }
+          ]
         },
         {
           "n": 5,
           "t": "…ばかり",
           "mEn": "only / just",
-          "m": "Toàn là / chỉ toàn..."
+          "m": "Toàn là / chỉ toàn...",
+          "examples": [
+            {
+              "ja": "あの子は、肉ばかり食べて、野菜は全然食べません。",
+              "en": "That child only eats meat, and doesn't eat vegetables at all.",
+              "vi": "Đứa bé đó chỉ toàn ăn thịt, chẳng ăn rau chút nào."
+            },
+            {
+              "ja": "父は、毎日仕事をしてばかりで、いっしょに遊んでくれない。",
+              "en": "My father works every day, and doesn't play with me.",
+              "vi": "Bố tôi ngày nào cũng chỉ toàn làm việc, chẳng chịu chơi cùng tôi."
+            },
+            {
+              "ja": "泣いてばかりいても、何も解決しないよ。",
+              "en": "Just crying won't solve anything.",
+              "vi": "Chỉ ngồi khóc mãi thì cũng chẳng giải quyết được gì đâu."
+            }
+          ]
         },
         {
           "n": 6,
           "t": "…はずだ ／ …はずがない / はずはない",
           "mEn": "It should be … / It is impossible to be …",
-          "m": "Chắc chắn là... / Không đời nào..."
+          "m": "Chắc chắn là... / Không đời nào...",
+          "examples": [
+            {
+              "ja": "あのことは秘密だから、彼が知っているはずがない。",
+              "en": "That is a secret, so he shouldn't know.",
+              "vi": "Chuyện đó là bí mật nên không thể nào anh ấy biết được."
+            },
+            {
+              "ja": "夫は朝早く家を出た。今頃は出張先に着いたはずだ。",
+              "en": "My husband left home early in the morning. He should arrive at his business trip destination now.",
+              "vi": "Chồng tôi đã ra khỏi nhà từ sáng sớm. Tầm này chắc hẳn anh ấy đã đến nơi công tác rồi."
+            },
+            {
+              "ja": "そんなはずはないよ。",
+              "en": "That's impossible!",
+              "vi": "Không thể nào có chuyện đó được đâu!"
+            }
+          ]
         },
         {
           "n": 7,
           "t": "…みたい",
           "mEn": "be like",
-          "m": "Giống như / có vẻ như... (khẩu ngữ)"
+          "m": "Giống như / có vẻ như... (khẩu ngữ)",
+          "examples": [
+            {
+              "ja": "田中:どうして山田さんはそんなに落ち込んでるの？\n高橋:会議に遅れて、社長に注意されたみたいよ。",
+              "en": "Why does Mr. Yamada look so upset?\nI heard that he was late for the meeting and was warned by the company president.",
+              "vi": "Tanaka: Sao anh Yamada trông chán nản thế?\nTakahashi: Hình như anh ấy bị trễ cuộc họp nên bị giám đốc nhắc nhở đấy."
+            },
+            {
+              "ja": "山田さんは富士山みたいな高い山に登るのが好きで、休みの日はよく登山に行きます。",
+              "en": "Mr. Yamada likes climbing high mountains like Mt. Fuji, so he often goes climbing on his days off.",
+              "vi": "Anh Yamada thích leo những ngọn núi cao như núi Phú Sĩ nên vào ngày nghỉ anh ấy thường đi leo núi."
+            },
+            {
+              "ja": "あの子猫は赤ちゃんみたいな声で鳴いている。",
+              "en": "That kitten's cry sounds like a baby.",
+              "vi": "Con mèo con kia đang kêu bằng giọng giống như em bé vậy."
+            }
+          ]
         },
         {
           "n": 8,
           "t": "…ようだ / ような / ように",
           "mEn": "be like",
-          "m": "Như thể / dường như..."
+          "m": "Như thể / dường như...",
+          "examples": [
+            {
+              "ja": "彼の手は、氷のように冷たい。",
+              "en": "His hand is cold as ice.",
+              "vi": "Tay anh ấy lạnh như băng."
+            },
+            {
+              "ja": "山田さんのカメラが一番高画質のようなので、旅行の時にそれを使いましょう。",
+              "en": "Mr. Yamada's camera seems to have the highest picture quality, so let's use that when we travel.",
+              "vi": "Máy ảnh của anh Yamada dường như có chất lượng hình ảnh cao nhất, nên khi đi du lịch chúng ta hãy dùng cái đó nhé."
+            },
+            {
+              "ja": "チームのコーチは、鬼のように恐ろしいです。",
+              "en": "Our team coach is scary like a devil.",
+              "vi": "Huấn luyện viên của đội đáng sợ như quỷ vậy."
+            },
+            {
+              "ja": "わたしのクラスに渡辺さんのような頭がいい子は少ない。",
+              "en": "There are few students in my class who are as smart as Watanabe.",
+              "vi": "Trong lớp tôi có rất ít bạn thông minh như bạn Watanabe."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "宅配便の人",
+          "ja": "宅配便です。お届け物です。",
+          "vi": "Dịch vụ chuyển phát nhanh đây ạ. Có hàng giao đến ạ."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "はい。",
+          "vi": "Vâng."
+        },
+        {
+          "speaker": "宅配便の人",
+          "ja": "こちらにサインをお願いします。ありがとうございました。",
+          "vi": "Xin vui lòng ký vào đây ạ. Xin cảm ơn."
+        },
+        {
+          "speaker": "みのり",
+          "ja": "あれ、宅配便？お母さんかと思った。",
+          "vi": "Ủa, chuyển phát nhanh à? Em tưởng là mẹ chứ."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "お母さんは仕事が終わったばかりだから、こんなに早く着くはずがないよ。",
+          "vi": "Mẹ vừa mới tan làm thôi nên không thể về sớm thế này được đâu."
+        },
+        {
+          "speaker": "みのり",
+          "ja": "それもそうだね。何が届いたの？",
+          "vi": "Cũng phải ha. Có gì gửi tới vậy chị?"
+        },
+        {
+          "speaker": "安藤",
+          "ja": "通販で買った靴だよ。",
+          "vi": "Giày chị đặt mua qua mạng đấy."
+        },
+        {
+          "speaker": "みのり",
+          "ja": "おねえちゃんが買う靴といったら、またハイヒールでしょう。気に入ったハイヒールはすぐ買っちゃうんだから。",
+          "vi": "Nói đến giày mà chị mua thì lại là giày cao gót chứ gì. Hễ thấy đôi giày cao gót nào ưng ý là chị mua ngay lập tức mà."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "今回は違うよ。スニーカーにしたの。今まではデザインがきれいで足が細く見えるような靴ばかりを買ってきたけど、この間、会社から帰る途中で、ヒールが折れてしまって、歩くのが大変だったの。その時に気づいたんだ。靴ってやっぱり歩きやすくて、疲れにくいのが一番だって。これからはスニーカーをはくようにするわ。",
+          "vi": "Lần này khác rồi nhé. Chị chọn giày thể thao đấy. Trước giờ chị toàn mua những đôi giày có thiết kế đẹp và trông thon chân, nhưng hôm nọ trên đường đi làm về, gót giày bị gãy khiến chị đi lại rất vất vả. Lúc đó chị mới nhận ra rằng, giày dép thì quả nhiên dễ đi và ít bị mỏi chân vẫn là nhất. Từ giờ trở đi chị sẽ cố gắng đi giày thể thao."
+        },
+        {
+          "speaker": "みのり",
+          "ja": "そうなんだ。どんなものを買ったのか気になるなあ。早く開けてみて。",
+          "vi": "Vậy à. Em tò mò không biết chị mua đôi thế nào đây. Chị mở nhanh xem đi."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "うーん、ちょっときついかも。サイズが合わないみたい。",
+          "vi": "Ừm, có lẽ hơi chật một chút. Hình như không vừa size rồi."
+        },
+        {
+          "speaker": "みのり",
+          "ja": "それに、白は汚れやすいよ、ほかの色はなかったの。",
+          "vi": "Với lại màu trắng dễ bẩn lắm đấy, không có màu khác à chị?"
+        },
+        {
+          "speaker": "安藤",
+          "ja": "灰色と黒があったよ。でも、色よりもサイズが合わないことのほうが問題だね。",
+          "vi": "Có màu xám với màu đen nữa. Nhưng so với màu sắc thì việc không vừa size mới là vấn đề đấy."
+        },
+        {
+          "speaker": "みのり",
+          "ja": "交換すればいいんじゃない。通販の靴はたいてい返品と交換ができるはずだよ。",
+          "vi": "Đổi lại là được mà. Giày mua qua mạng thường đều có thể trả hàng hoặc đổi hàng được đấy."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "そうね。じゃあ、ひとつ大きいサイズに交換しよう。",
+          "vi": "Ừ nhỉ. Vậy thì chị sẽ đổi sang size lớn hơn một cỡ."
         }
       ]
     },
@@ -1660,55 +2079,295 @@
           "n": 1,
           "t": "…おかげで / おかげだ",
           "mEn": "Thanks to …",
-          "m": "Nhờ có... mà..."
+          "m": "Nhờ có... mà...",
+          "examples": [
+            {
+              "ja": "君のおかげで成功できました。",
+              "en": "Thanks to you, I could succeed.",
+              "vi": "Nhờ có bạn mà tôi đã có thể thành công."
+            },
+            {
+              "ja": "私がいるのは父のおかげです。",
+              "en": "I owe what I am to my father.",
+              "vi": "Tôi có được ngày hôm nay là nhờ có cha tôi."
+            },
+            {
+              "ja": "みなさんが一生懸命応援してくれたおかげで、私たちは今年の野球大会で優勝できました。",
+              "en": "Thanks to all of your support, we won at the baseball tournament this year.",
+              "vi": "Nhờ có mọi người đã cổ vũ hết mình nên năm nay chúng tôi đã giành chức vô địch giải bóng chày."
+            }
+          ]
         },
         {
           "n": 2,
           "t": "…せいで / せいだ / せいか",
           "mEn": "Because of …",
-          "m": "Tại vì... mà... (kết quả xấu)"
+          "m": "Tại vì... mà... (kết quả xấu)",
+          "examples": [
+            {
+              "ja": "気温が高いせいで、ポケットの中のチョコレートが溶けた。",
+              "en": "Because it is so hot, the chocolate in my pocket melt.",
+              "vi": "Tại vì nhiệt độ cao nên sô-cô-la trong túi áo tôi bị chảy mất rồi."
+            },
+            {
+              "ja": "近所がうるさかったせいで、昨日は眠れなかった。",
+              "en": "Because the neighborhood was so noisy, I couldn't sleep yesterday.",
+              "vi": "Tại hàng xóm ồn ào quá nên hôm qua tôi không thể ngủ được."
+            },
+            {
+              "ja": "彼女は悲しいことを考えているせいか、あそこでこっそり泣いている。",
+              "en": "Because she is thinking about something sad, she is crying secretly over there.",
+              "vi": "Chắc tại cô ấy đang nghĩ chuyện buồn nên đang khóc thầm ở đằng kia."
+            },
+            {
+              "ja": "今回、試合に負けたのは、全部君のせいだ。",
+              "en": "It is all your fault that we lost this game.",
+              "vi": "Lần này thua trận hoàn toàn là lỗi tại cậu đấy."
+            }
+          ]
         },
         {
           "n": 3,
           "t": "V[ます-form]そうもない / そうにない",
           "mEn": "It is very unlikely that …",
-          "m": "Chẳng có vẻ gì là sẽ..."
+          "m": "Chẳng có vẻ gì là sẽ...",
+          "examples": [
+            {
+              "ja": "今日はこんなに晴れているから、雨は降りそうにないね。",
+              "en": "As it is so sunny today, there is no way it will rain.",
+              "vi": "Hôm nay trời nắng đẹp thế này nên chắc sẽ không mưa đâu nhỉ."
+            },
+            {
+              "ja": "車が好きですが、今の給料では、マイカーは買えそうもないです。",
+              "en": "I like cars, but there is no chance that I can afford my own car because of my low salary.",
+              "vi": "Tôi thích ô tô, nhưng với mức lương hiện tại thì có vẻ không thể mua được xe riêng."
+            },
+            {
+              "ja": "今日起きたら、ひどい熱があって、学校には行けそうもない。",
+              "en": "Today when I got up, I felt I had a bad fever. It is very unlikely that I can go to school.",
+              "vi": "Hôm nay lúc thức dậy tôi bị sốt nặng, có vẻ không thể đến trường được rồi."
+            }
+          ]
         },
         {
           "n": 4,
           "t": "V[て-form]いく",
           "mEn": "to show the direction of motion",
-          "m": "Tiếp tục tiến triển / đi dần về tương lai"
+          "m": "Tiếp tục tiến triển / đi dần về tương lai",
+          "examples": [
+            {
+              "ja": "明日工場見学をする時に、カメラを持って行きます。",
+              "en": "I will bring my camera when we go on the factory tour tomorrow.",
+              "vi": "Ngày mai khi đi tham quan nhà máy, tôi sẽ mang theo máy ảnh."
+            },
+            {
+              "ja": "こんなすばらしい日々をずっと続けていけたらいいなあ。",
+              "en": "It would be nice if such wonderful days could last forever.",
+              "vi": "Giá mà những ngày tháng tuyệt vời như thế này có thể tiếp tục mãi mãi thì tốt biết mấy."
+            },
+            {
+              "ja": "空気がなくては生きていけません。",
+              "en": "We cannot live without air.",
+              "vi": "Nếu không có không khí thì chúng ta không thể sống tiếp được."
+            }
+          ]
         },
         {
           "n": 5,
           "t": "だろうと思う",
           "mEn": "I think it may … / I am afraid that …",
-          "m": "Tôi nghĩ có lẽ là..."
+          "m": "Tôi nghĩ có lẽ là...",
+          "examples": [
+            {
+              "ja": "この映画は退屈だろうと思ったが、意外と面白かった。",
+              "en": "I thought this movie would be boring, but to my surprise it was interesting.",
+              "vi": "Tôi cứ nghĩ bộ phim này sẽ chán lắm, nhưng không ngờ lại thú vị."
+            },
+            {
+              "ja": "明日は会社が休みなので、歯医者に行けるだろうと思います。",
+              "en": "Because it is my day off tomorrow, I think I could go to see the dentist.",
+              "vi": "Ngày mai công ty nghỉ nên tôi nghĩ chắc là mình có thể đi khám nha khoa được."
+            },
+            {
+              "ja": "彼女のために服を買った。気に入るだろうと思った。",
+              "en": "I bought clothes for my girlfriend. I think that she will like them.",
+              "vi": "Tôi đã mua quần áo cho bạn gái. Tôi nghĩ chắc là cô ấy sẽ thích."
+            }
+          ]
         },
         {
           "n": 6,
           "t": "N なんか",
           "mEn": "things like … / or something like that … (often derogatory or humble)",
-          "m": "Cỡ như / những thứ như... (khiêm nhường hoặc xem nhẹ)"
+          "m": "Cỡ như / những thứ như... (khiêm nhường hoặc xem nhẹ)",
+          "examples": [
+            {
+              "ja": "彼は嘘なんかつくひとではない。",
+              "en": "He is not the kind of person who lies.",
+              "vi": "Anh ấy không phải là loại người nói dối đâu."
+            },
+            {
+              "ja": "休みの日に、ドラマなんかをよく見ます。",
+              "en": "I always watch dramas or something similar on my days off.",
+              "vi": "Vào ngày nghỉ, tôi thường xem những thứ như phim truyền hình."
+            },
+            {
+              "ja": "A:ドイツ語がお上手ですね。\nB:いいえ。わたしなんかまだまだです。",
+              "en": "You are so good at German.\nNo, I'm not quite good enough yet.",
+              "vi": "A: Tiếng Đức của bạn giỏi quá nhỉ.\nB: Không đâu. Cỡ như tôi thì vẫn còn kém lắm."
+            }
+          ]
         },
         {
           "n": 7,
           "t": "に違いない",
           "mEn": "I am sure that …",
-          "m": "Chắc chắn không sai vào đâu được"
+          "m": "Chắc chắn không sai vào đâu được",
+          "examples": [
+            {
+              "ja": "空気の汚染をこのままにしておくと、人々の健康に悪い影響を与えるに違いありません。",
+              "en": "If we leave the air pollution as it is, it must have a bad effect on people's health.",
+              "vi": "Nếu cứ để tình trạng ô nhiễm không khí như thế này thì chắc chắn sẽ gây ảnh hưởng xấu đến sức khỏe của mọi người."
+            },
+            {
+              "ja": "真夏だし、明日も晴れて暑いに違いない。",
+              "en": "It is mid-summer, so I'm sure it will be sunny and hot tomorrow as well.",
+              "vi": "Đang là giữa mùa hè nên ngày mai chắc chắn trời cũng sẽ nắng và nóng."
+            },
+            {
+              "ja": "不動産屋の人にこの辺りは夜は静かに違いないといわれましたが、実際はのら猫が多くて、とてもうるさい。",
+              "en": "I was told by the real estate staff that this area should be very quiet at night, but actually there are many wild cats around here, and it's very noisy.",
+              "vi": "Nhân viên bất động sản nói với tôi rằng khu vực này ban đêm chắc chắn yên tĩnh lắm, nhưng thực tế lại có rất nhiều mèo hoang và rất ồn ào."
+            },
+            {
+              "ja": "スーパーの前に立っている黒いコートの女の人は、わたしの母に違いありません。",
+              "en": "I am sure that the woman in the black coat who is standing in front of the supermarket is my mom.",
+              "vi": "Người phụ nữ mặc áo khoác đen đang đứng trước siêu thị chắc chắn là mẹ của tôi."
+            }
+          ]
         },
         {
           "n": 8,
           "t": "N について / N についての",
           "mEn": "About …",
-          "m": "Về (vấn đề)..."
+          "m": "Về (vấn đề)...",
+          "examples": [
+            {
+              "ja": "佐藤教授の、物理学の新しい発見についてのプレゼンは成功しました。",
+              "en": "The presentation about a new discovery in physics by Professor Sato was very successful.",
+              "vi": "Bài thuyết trình của giáo sư Sato về phát hiện mới trong vật lý học đã thành công tốt đẹp."
+            },
+            {
+              "ja": "大学院で日本語教育について研究したいと思っています。",
+              "en": "I'm thinking that I want to study about Japanese education in graduate school.",
+              "vi": "Tôi đang dự định muốn nghiên cứu về giáo dục tiếng Nhật ở bậc cao học."
+            },
+            {
+              "ja": "図書館の利用状況について調査させていただきたいのですが…。",
+              "en": "May I inquire about the use of the library?",
+              "vi": "Tôi xin phép được khảo sát về tình hình sử dụng thư viện được không ạ…."
+            }
+          ]
         },
         {
           "n": 9,
           "t": "N を通じて ／ N を通して",
           "mEn": "Through …",
-          "m": "Thông qua..."
+          "m": "Thông qua...",
+          "examples": [
+            {
+              "ja": "インターネットの広告を通じて貴社のサービスを知りました。",
+              "en": "I knew your company's service through the internet advertisement.",
+              "vi": "Tôi biết đến dịch vụ của quý công ty thông qua quảng cáo trên internet."
+            },
+            {
+              "ja": "ここは年間を通して気候がいい。",
+              "en": "The climate here is nice throughout the year.",
+              "vi": "Nơi đây khí hậu dễ chịu suốt cả năm."
+            },
+            {
+              "ja": "わたしたちは、山田さんの紹介を通して知り合いました。",
+              "en": "We got to know each other through Mr. Yamada.",
+              "vi": "Chúng tôi quen biết nhau thông qua sự giới thiệu của anh Yamada."
+            },
+            {
+              "ja": "一生を通じて学び続けることが大事です。",
+              "en": "It is important to learn throughout your entire life.",
+              "vi": "Việc tiếp tục học hỏi suốt cả cuộc đời là rất quan trọng."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "吉田",
+          "ja": "わたしの会社のアルバイトの募集広告を持ってきましたよ。",
+          "vi": "Tôi đã mang quảng cáo tuyển dụng việc làm thêm của công ty tôi đến đây rồi đấy."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "ありがとうございます！吉田さんのおかげで、日本の会社でアルバイトをする機会が見つかりました。仕事はどんな内容ですか。",
+          "vi": "Cảm ơn anh! Nhờ có anh Yoshida mà tôi đã tìm được cơ hội làm thêm ở công ty Nhật Bản. Nội dung công việc là gì vậy ạ?"
+        },
+        {
+          "speaker": "吉田",
+          "ja": "日本語と中国語の翻訳と通訳です。日本語が読めて話せる留学生は応募可能です。",
+          "vi": "Là biên dịch và phiên dịch tiếng Nhật và tiếng Trung. Du học sinh có thể đọc và nói tiếng Nhật đều có thể ứng tuyển."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "会社で翻訳をやったことがないけど、私なんかで大丈夫かな。",
+          "vi": "Tôi chưa từng làm biên dịch ở công ty bao giờ, không biết người như tôi liệu có ổn không."
+        },
+        {
+          "speaker": "吉田",
+          "ja": "きっと大丈夫ですよ。ワンさんは日本語が上手ですし、しっかりできるに違いありません。",
+          "vi": "Chắc chắn là ổn thôi. Bạn Wang giỏi tiếng Nhật, nên nhất định sẽ làm tốt thôi."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "そういわれると、とてもうれしいです。アルバイトを通して、自分の日本語をもっと上達させたいと思います。",
+          "vi": "Nghe anh nói vậy tôi rất vui. Thông qua công việc làm thêm, tôi muốn nâng cao trình độ tiếng Nhật của mình hơn nữa."
+        },
+        {
+          "speaker": "吉田",
+          "ja": "週に何回ぐらい来られますか。",
+          "vi": "Một tuần bạn có thể đến khoảng mấy lần?"
+        },
+        {
+          "speaker": "ワン",
+          "ja": "えっと、普段は週2日アルバイトできると思いますが、今は日中メディアの比較についての論文発表の準備がとても忙しくて、今週中には終わりそうもないです。7月までは週1回でも大丈夫ですか。",
+          "vi": "À, bình thường thì tôi nghĩ mình có thể làm thêm 2 ngày một tuần, nhưng hiện tại tôi đang rất bận chuẩn bị cho bài thuyết trình luận văn về so sánh truyền thông Nhật - Trung, chắc trong tuần này không thể xong được. Cho đến tháng 7 thì làm 1 lần một tuần có được không ạ?"
+        },
+        {
+          "speaker": "吉田",
+          "ja": "広告には、時間応相談と書いてあるから、大丈夫だろうと思いますが、面接の時に、担当の人に聞いてみたらどうですか？",
+          "vi": "Trong quảng cáo có ghi là thời gian có thể trao đổi nên tôi nghĩ chắc sẽ ổn thôi, nhưng lúc phỏng vấn bạn thử hỏi người phụ trách xem sao?"
+        },
+        {
+          "speaker": "ワン",
+          "ja": "はい、そうします。ああ、面接の時に、何を持っていけばいいですか。",
+          "vi": "Vâng, tôi sẽ làm vậy. À, lúc đi phỏng vấn thì tôi nên mang theo những gì ạ?"
+        },
+        {
+          "speaker": "吉田",
+          "ja": "履歴書とペンぐらいだと思います。",
+          "vi": "Tôi nghĩ chỉ cần sơ yếu lý lịch và bút thôi."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "語学の資格の証明書を持っていく必要はありますか。",
+          "vi": "Có cần mang theo giấy chứng nhận năng lực ngoại ngữ không ạ?"
+        },
+        {
+          "speaker": "吉田",
+          "ja": "持って行かなくても大丈夫ですよ。",
+          "vi": "Không mang theo cũng không sao đâu."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "わかりました。すてきなアルバイトを紹介してくれて、本当にありがとうございます!",
+          "vi": "Tôi hiểu rồi. Thật sự cảm ơn anh vì đã giới thiệu cho tôi một công việc làm thêm tuyệt vời như vậy!"
         }
       ]
     },
@@ -2287,55 +2946,295 @@
           "n": 1,
           "t": "V[ます-form]始める ／ V[ます-form]終わる",
           "mEn": "start to do gradually / finish doing completely",
-          "m": "Bắt đầu làm... / Làm xong..."
+          "m": "Bắt đầu làm... / Làm xong...",
+          "examples": [
+            {
+              "ja": "山田さんは、4月から新しい会社で勤務し始めます。",
+              "en": "Mr. Yamada will start working at a new company from April.",
+              "vi": "Anh Yamada sẽ bắt đầu làm việc tại công ty mới từ tháng 4."
+            },
+            {
+              "ja": "植物が成長しはじめた。",
+              "en": "The plants started to grow.",
+              "vi": "Cây cối đã bắt đầu phát triển."
+            },
+            {
+              "ja": "晩ご飯を食べ終わったら、映画を見に行こう。",
+              "en": "After we finish eating dinner, let's go see a movie.",
+              "vi": "Sau khi ăn tối xong, chúng ta cùng đi xem phim nhé."
+            },
+            {
+              "ja": "事故の原因を調べ終わったら、みなさんにご報告します。",
+              "en": "After we finish investigating the cause of the accident, we will inform everyone.",
+              "vi": "Sau khi điều tra xong nguyên nhân vụ tai nạn, chúng tôi sẽ báo cáo cho mọi người."
+            }
+          ]
         },
         {
           "n": 2,
           "t": "V[ます-form]続ける",
           "mEn": "When an action is continuous.",
-          "m": "Tiếp tục làm..."
+          "m": "Tiếp tục làm...",
+          "examples": [
+            {
+              "ja": "わたしの先生はとても熱心です。学生が問題を理解するまで、ずっと説明し続けるのです。",
+              "en": "My teacher is very dedicated. He keeps explaining until his students understand the questions.",
+              "vi": "Thầy giáo của tôi rất nhiệt huyết. Thầy cứ tiếp tục giải thích mãi cho đến khi học sinh hiểu được vấn đề."
+            },
+            {
+              "ja": "あの人は、長い時間空を見続けた。",
+              "en": "That person kept looking at the sky for a long time.",
+              "vi": "Người đó đã nhìn lên bầu trời suốt một thời gian dài."
+            },
+            {
+              "ja": "あの野球選手は、引退しても野球関係の仕事をし続けています。",
+              "en": "Even though that baseball player has retired, he is still doing some work related to baseball.",
+              "vi": "Cầu thủ bóng chày đó dù đã giải nghệ nhưng vẫn tiếp tục làm công việc liên quan đến bóng chày."
+            }
+          ]
         },
         {
           "n": 3,
           "t": "V[ます-form]だす",
           "mEn": "When something happens suddenly or someone makes something come out.",
-          "m": "Đột nhiên bắt đầu / làm ra..."
+          "m": "Đột nhiên bắt đầu / làm ra...",
+          "examples": [
+            {
+              "ja": "赤ちゃんは急に泣き出した。",
+              "en": "The baby suddenly started to cry.",
+              "vi": "Em bé bỗng nhiên bật khóc."
+            },
+            {
+              "ja": "静かな図書室で、あの男の人が急に歌いだして、図書館員に注意されました。",
+              "en": "That man suddenly started to sing in a quiet library, and was warned by the librarian.",
+              "vi": "Trong phòng đọc sách yên tĩnh, người đàn ông đó bỗng nhiên cất tiếng hát và đã bị nhân viên thư viện nhắc nhở."
+            },
+            {
+              "ja": "最初に自動車を作り出した人はとてもすごいと思います。",
+              "en": "I think the person who made the first car was great.",
+              "vi": "Tôi nghĩ người đầu tiên chế tạo ra ô tô thật sự rất tuyệt vời."
+            }
+          ]
         },
         {
           "n": 4,
           "t": "N による / N によって / N により",
           "mEn": "Depending on …",
-          "m": "Tùy theo / do / bằng..."
+          "m": "Tùy theo / do / bằng...",
+          "examples": [
+            {
+              "ja": "警察によって市民の安全が守られている。",
+              "en": "Civilians' safety is protected by the police.",
+              "vi": "Sự an toàn của người dân được cảnh sát bảo vệ."
+            },
+            {
+              "ja": "これは開発したばかりの薬なので、薬による副作用はまだわかりません。",
+              "en": "The is a medicine which was just invented, so we don't know its side effects yet.",
+              "vi": "Đây là loại thuốc vừa mới được phát triển nên vẫn chưa rõ tác dụng phụ do thuốc gây ra."
+            },
+            {
+              "ja": "地震によって、電車が途中で止まってしまい、会社に遅れました。",
+              "en": "The train stopped on the way because of the earthquake, so I was late for work.",
+              "vi": "Do động đất nên tàu điện bị dừng giữa chừng, khiến tôi đi làm muộn."
+            },
+            {
+              "ja": "英会話の授業中は、英語だけで話すことにより、学生の英語の会話能力を上達させることができる。",
+              "en": "The students can improve their English speaking abilities by speaking only English in the English conversation class.",
+              "vi": "Trong giờ học giao tiếp tiếng Anh, bằng việc chỉ nói tiếng Anh, học sinh có thể nâng cao khả năng giao tiếp tiếng Anh của mình."
+            }
+          ]
         },
         {
           "n": 5,
           "t": "N にとって",
           "mEn": "To / For …",
-          "m": "Đối với (ai đó)..."
+          "m": "Đối với (ai đó)...",
+          "examples": [
+            {
+              "ja": "このおもちゃは、ほかの人から見ると、ただのおもちゃだと思われるかもしれないけど、わたしにとっては大事な思い出です。",
+              "en": "This toy may be just a toy to other people, but it holds a very precious memory for me.",
+              "vi": "Món đồ chơi này, nhìn từ góc độ người khác có lẽ chỉ là một món đồ chơi bình thường, nhưng đối với tôi nó là một kỷ niệm quý giá."
+            },
+            {
+              "ja": "会社にとって、どうやって売り上げを伸ばすかが重要だ。",
+              "en": "How to increase sales is important to the company.",
+              "vi": "Đối với công ty, việc làm thế nào để tăng doanh số là rất quan trọng."
+            },
+            {
+              "ja": "荷物を預かるサービスは、旅行者にとってとても便利です。",
+              "en": "The service of looking after luggage is very convenient for travelers.",
+              "vi": "Dịch vụ giữ hành lý rất tiện lợi đối với khách du lịch."
+            }
+          ]
         },
         {
           "n": 6,
           "t": "N というのは / とは",
           "mEn": "… means / indicates",
-          "m": "N gọi là / có nghĩa là..."
+          "m": "N gọi là / có nghĩa là...",
+          "examples": [
+            {
+              "ja": "「コンビニ」とは、コンビニエンスストアのことです。",
+              "en": "“コンビニ” means “convenience store”.",
+              "vi": "「Konbini」 có nghĩa là cửa hàng tiện lợi."
+            },
+            {
+              "ja": "「家賃」というのは、家を借りた料金ということです。",
+              "en": "“Rent” means the fee you pay for the rental house.",
+              "vi": "「Tiền thuê nhà」 có nghĩa là chi phí trả cho việc thuê nhà."
+            },
+            {
+              "ja": "消費税とは、何ですか。",
+              "en": "What is consumption tax?",
+              "vi": "Thuế tiêu dùng là gì vậy?"
+            }
+          ]
         },
         {
           "n": 7,
           "t": "…という N",
           "mEn": "called / named",
-          "m": "N được gọi là..."
+          "m": "N được gọi là...",
+          "examples": [
+            {
+              "ja": "わたしは、『老人と海』という小説がとても気に入っています。",
+              "en": "I really like the novel called \"The Old Man and the Sea\".",
+              "vi": "Tôi rất thích cuốn tiểu thuyết có tên là 「Ông già và biển cả」."
+            },
+            {
+              "ja": "山田さんが卒業後アメリカへ行くという話を聞きました。",
+              "en": "I heard that Mr. Yamada will go to the US after graduation.",
+              "vi": "Tôi nghe nói rằng anh Yamada sẽ đi Mỹ sau khi tốt nghiệp."
+            },
+            {
+              "ja": "スミスさんは、初めてすきやきという日本料理を食べました。",
+              "en": "Mr. Smith ate the Japanese food called “sukiyaki” for the first time.",
+              "vi": "Anh Smith lần đầu tiên ăn món ăn Nhật Bản gọi là “sukiyaki”."
+            }
+          ]
         },
         {
           "n": 8,
           "t": "…ということだ",
           "mEn": "means / stands for / according to",
-          "m": "Có nghĩa là / nghe nói rằng..."
+          "m": "Có nghĩa là / nghe nói rằng...",
+          "examples": [
+            {
+              "ja": "鈴木さんが、席にいないなら、外出しているということだ。",
+              "en": "If Mr. Suzuki is not at his desk, that means he is out of the office.",
+              "vi": "Nếu anh Suzuki không có ở chỗ ngồi thì có nghĩa là anh ấy đang đi ra ngoài."
+            },
+            {
+              "ja": "コーチの話によると、渡辺選手は右肩のけがはもう快復して、来週の大会に出られるということだ。",
+              "en": "According to the coach, Watanabe has recovered from the injury on his right shoulder and he is able to join the tournament next week.",
+              "vi": "Theo lời huấn luyện viên thì tuyển thủ Watanabe đã bình phục chấn thương vai phải và có thể tham dự giải đấu tuần tới."
+            },
+            {
+              "ja": "ラジさんから連絡があった。高速道路が渋滞していて、到着が遅れるということだ。",
+              "en": "I got a call from Raj. He says that he will arrive late because the highway is congested.",
+              "vi": "Tôi vừa nhận được liên lạc từ anh Raj. Anh ấy nói rằng vì đường cao tốc bị kẹt xe nên sẽ đến muộn."
+            }
+          ]
         },
         {
           "n": 9,
           "t": "…しかない",
           "mEn": "There is nothing but …",
-          "m": "Chỉ còn cách / đành phải..."
+          "m": "Chỉ còn cách / đành phải...",
+          "examples": [
+            {
+              "ja": "もう終電がなくなったから、タクシーで帰るしかない。",
+              "en": "The last train left, so I have no choice but to go back by taxi.",
+              "vi": "Chuyến tàu cuối đã hết rồi nên đành phải đi taxi về thôi."
+            },
+            {
+              "ja": "海外旅行でお金をたくさん使ったから、今、貯金は少ししかないです。",
+              "en": "I spent a lot of money while traveling abroad, so I have little savings now.",
+              "vi": "Vì đã tiêu nhiều tiền cho chuyến du lịch nước ngoài nên bây giờ tôi chỉ còn một ít tiền tiết kiệm thôi."
+            },
+            {
+              "ja": "君にとっては、これはただの手紙でしかないかもしれませんが、わたしにとっては大切な思い出です。",
+              "en": "It may be just a letter to you, but it is an important memory to me.",
+              "vi": "Đối với bạn, đây có lẽ chỉ là một bức thư bình thường, nhưng đối với tôi nó là một kỷ niệm quý giá."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "ワン",
+          "ja": "安藤さん、こちらは台湾から来た留学生リンさんです。",
+          "vi": "Anh Ando, đây là bạn Lin, du học sinh đến từ Đài Loan."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "はじめまして、安藤です。",
+          "vi": "Rất hân hạnh được làm quen, tôi là Ando."
+        },
+        {
+          "speaker": "リン",
+          "ja": "はじめまして、リンです。よろしくお願いします。",
+          "vi": "Rất hân hạnh được làm quen, tôi là Lin. Mong được anh giúp đỡ."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "リンさんは日本で住む部屋を探していて、安藤さんにいろいろ聞きたいことがあるらしいんですよ。",
+          "vi": "Bạn Lin đang tìm phòng để ở tại Nhật, hình như có nhiều điều muốn hỏi anh Ando đấy ạ."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "いいですよ。何でも聞いてください。",
+          "vi": "Được chứ. Bạn cứ hỏi bất cứ điều gì nhé."
+        },
+        {
+          "speaker": "リン",
+          "ja": "ありがとうございます。わたしは日本で生活をし始めてから、留学生用の寮に住んでいました。そこにずっと住み続けたいのですが、寮の規則によって、3年しか住めないことになっています。もうすぐ3年が経つので、引っ越しをするしかないんです。日本で部屋を借りた経験がないので、ちょっと不安です。",
+          "vi": "Cảm ơn anh. Từ khi bắt đầu cuộc sống ở Nhật, tôi đã sống ở ký túc xá dành cho du học sinh. Tôi muốn tiếp tục ở đó mãi, nhưng theo quy định của ký túc xá thì chỉ được ở 3 năm thôi. Sắp tròn 3 năm rồi nên tôi không còn cách nào khác ngoài việc phải chuyển nhà. Vì chưa có kinh nghiệm thuê phòng ở Nhật nên tôi hơi lo lắng."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "なるほど。確かに、外国人にとって、初めて部屋を探すのは大変なことですね。じゃあ、簡単に説明しますね。部屋を探すためには、まず不動産屋へ行ってください。不動産屋は駅前を中心にたくさんあります。1DK、2DKなどと書かれた部屋の広告が、ガラスにたくさん貼ってあるので、すぐ分かると思います。",
+          "vi": "Ra vậy. Đúng là đối với người nước ngoài, lần đầu tìm phòng là một việc khá vất vả đấy. Vậy tôi sẽ giải thích ngắn gọn nhé. Để tìm phòng, trước tiên bạn hãy đến công ty bất động sản. Có rất nhiều công ty bất động sản tập trung ở khu vực trước nhà ga. Trên cửa kính có dán rất nhiều quảng cáo phòng ghi 1DK, 2DK v.v., nên tôi nghĩ bạn sẽ nhận ra ngay thôi."
+        },
+        {
+          "speaker": "リン",
+          "ja": "じゃあ、不動産屋に行って、何を話せばいいですか。",
+          "vi": "Vậy khi đến công ty bất động sản, tôi nên nói những gì ạ?"
+        },
+        {
+          "speaker": "安藤",
+          "ja": "不動産屋に行く前に、毎月家賃はいくら払えるのか、どこに住みたいのか、いつから住むのかという三つのことを決めておいたほうがいいでしょう。そうしたら、不動産屋が、この三つの条件にあう部屋をすぐに探しだしてくれます。",
+          "vi": "Trước khi đến công ty bất động sản, bạn nên quyết định trước ba điều: mỗi tháng có thể trả bao nhiêu tiền thuê nhà, muốn sống ở đâu, và bắt đầu ở từ khi nào. Khi đó, công ty bất động sản sẽ nhanh chóng tìm ra cho bạn căn phòng phù hợp với ba điều kiện này."
+        },
+        {
+          "speaker": "リン",
+          "ja": "わかりました。じゃあ、この三つの条件に合う部屋が、いい部屋ということですか？",
+          "vi": "Tôi hiểu rồi. Vậy thì căn phòng phù hợp với ba điều kiện này chính là căn phòng tốt phải không ạ?"
+        },
+        {
+          "speaker": "安藤",
+          "ja": "う～ん。人によると思いますが、私なら部屋の向きも気にしますね。",
+          "vi": "Ừm… Tôi nghĩ còn tùy từng người, nhưng nếu là tôi thì tôi cũng sẽ để ý đến hướng phòng nữa."
+        },
+        {
+          "speaker": "リン",
+          "ja": "そうですか。ああ、あと、不動産屋の広告でよくDKとか、LDKとかを見ますが、あれはどういう意味ですか。",
+          "vi": "Vậy ạ. À, ngoài ra trong quảng cáo của công ty bất động sản tôi hay thấy ghi DK hay LDK, những ký hiệu đó có nghĩa là gì vậy ạ?"
+        },
+        {
+          "speaker": "安藤",
+          "ja": "LDKは部屋の数や種類を表しています。Kはキッチンという意味です。DKはダイニングキッチンという意味です。LDKはリビングとダイニングキッチンということです。たとえば、2DKとは、二つの部屋と一つのダイニングキッチンがあるということです。",
+          "vi": "LDK biểu thị số lượng và loại phòng. K có nghĩa là nhà bếp (Kitchen). DK có nghĩa là bếp kết hợp phòng ăn (Dining Kitchen). LDK có nghĩa là phòng khách cùng bếp và phòng ăn (Living Dining Kitchen). Ví dụ, 2DK có nghĩa là có hai phòng và một bếp kết hợp phòng ăn."
+        },
+        {
+          "speaker": "リン",
+          "ja": "なるほど。わかりやすく説明していただき、本当にありがとうございます。",
+          "vi": "Ra là vậy. Thật sự cảm ơn anh đã giải thích rất dễ hiểu."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "いいえ、どういたしまして。",
+          "vi": "Không có gì đâu."
         }
       ]
     },
@@ -2894,55 +3793,265 @@
           "n": 1,
           "t": "V dictionary form べき",
           "mEn": "should do … / ought to do …",
-          "m": "Nên làm / đáng lẽ phải làm..."
+          "m": "Nên làm / đáng lẽ phải làm...",
+          "examples": [
+            {
+              "ja": "ものが盗まれたら、警察に連絡すべきだ。",
+              "en": "If something was stolen, you should contact the police.",
+              "vi": "Nếu bị mất trộm đồ, bạn nên liên hệ với cảnh sát."
+            },
+            {
+              "ja": "この建物の中では、タバコを吸うべきではありません。",
+              "en": "In this building, you shouldn't smoke.",
+              "vi": "Bên trong tòa nhà này, bạn không nên hút thuốc."
+            },
+            {
+              "ja": "山下さんのせいで、今回のプロジェクトの完成は締め切りに間に合わなかった。彼は責任を取るべきだ。",
+              "en": "This project wasn't finished on time because of Mr. Yamashita. He should take responsibility for it.",
+              "vi": "Tại anh Yamashita mà dự án lần này đã không hoàn thành kịp thời hạn. Anh ấy phải chịu trách nhiệm."
+            }
+          ]
         },
         {
           "n": 2,
           "t": "…てしかた(が)ない / てしょうがない",
           "mEn": "I can't help but … / I can't help …",
-          "m": "...không chịu nổi / vô cùng..."
+          "m": "...không chịu nổi / vô cùng...",
+          "examples": [
+            {
+              "ja": "今回の全国サッカー大会で、私たちのチームはずっと勝ち続けたのに、最後の試合で負けるなんて、本当に悔しくて仕方がない。",
+              "en": "Our team has won every game so far in the national soccer tournament except this last game. I cannot help but feel greatly disappointed.",
+              "vi": "Trong giải bóng đá toàn quốc lần này, đội chúng tôi đã thắng liên tiếp suốt từ đầu thế mà lại thua ở trận cuối cùng, thật sự tiếc nuối không chịu nổi."
+            },
+            {
+              "ja": "わたしは車が大好きでしょうがないので、車の展示会があると、必ず見に行きます。",
+              "en": "I really like cars a lot, so if there are any car exhibitions, I have to go to them.",
+              "vi": "Tôi cực kỳ thích ô tô, nên hễ có triển lãm ô tô là nhất định tôi sẽ đi xem."
+            },
+            {
+              "ja": "昨日、バスで隣の人がわたしの足を踏んだのに、謝らなかった。本当にはらが立ってしょうがない。",
+              "en": "Yesterday, a person next to me on the bus stepped on my foot, but he didn't apologize. I cannot help but feel angry.",
+              "vi": "Hôm qua trên xe buýt, người bên cạnh giẫm lên chân tôi mà không thèm xin lỗi. Thật sự tức không chịu được."
+            }
+          ]
         },
         {
           "n": 3,
           "t": "…てたまらない",
           "mEn": "be dying to do … / I can't stand …",
-          "m": "...đến phát điên / vô cùng..."
+          "m": "...đến phát điên / vô cùng...",
+          "examples": [
+            {
+              "ja": "外は暑すぎて、冷たいものを飲みたくてたまらない。",
+              "en": "It is too hot outside, and I’m dying for a cold drink.",
+              "vi": "Ngoài trời nóng quá, tôi thèm uống đồ lạnh không chịu nổi."
+            },
+            {
+              "ja": "母の病気が心配でたまらない。",
+              "en": "I am filled with anxiety about my mom's illness.",
+              "vi": "Tôi lo lắng cho bệnh tình của mẹ không chịu nổi."
+            },
+            {
+              "ja": "昨日泊まっていたホテルは、きれいでアクセスもよく、便利だったけど、外の自動車の音がうるさくてたまらなかった。",
+              "en": "The hotel I stayed at yesterday was clean and had convenient access, but the cars were unbearably noisy outside.",
+              "vi": "Khách sạn tôi ở hôm qua vừa sạch sẽ vừa đi lại thuận tiện, nhưng tiếng ô tô bên ngoài ồn ào không chịu nổi."
+            }
+          ]
         },
         {
           "n": 4,
           "t": "N なんて",
           "mEn": "things like … / or something like that …",
-          "m": "Những thứ như / chuyện như..."
+          "m": "Những thứ như / chuyện như...",
+          "examples": [
+            {
+              "ja": "あの有名なバスケットボール選手に会えるなんて、思ってもみなかった。",
+              "en": "I never thought that I would meet that famous basketball player.",
+              "vi": "Tôi không ngờ mình lại có thể gặp được vận động viên bóng rổ nổi tiếng ấy."
+            },
+            {
+              "ja": "田中さんの誕生日のお祝いにかばんなんてどうですか。",
+              "en": "How about a bag or something like that for Miss Tanaka's birthday present?",
+              "vi": "Quà chúc mừng sinh nhật chị Tanaka thì túi xách chẳng hạn thế nào?"
+            },
+            {
+              "ja": "ぼくはお金なんていらない。ただ事故の原因をはっきりと説明して欲しいんだ。",
+              "en": "I don't need any money. I just want you to clearly explain the cause of the accident.",
+              "vi": "Tôi không cần tiền bạc gì cả. Tôi chỉ muốn anh giải thích rõ ràng nguyên nhân vụ tai nạn thôi."
+            }
+          ]
         },
         {
           "n": 5,
           "t": "…なさそうだ",
           "mEn": "It does not seem …",
-          "m": "Có vẻ không..."
+          "m": "Có vẻ không...",
+          "examples": [
+            {
+              "ja": "彼は芸能事務所に入ったばかりで、芝居をした経験はあまりなさそうだ。",
+              "en": "He just entered the entertainment company. It seems that he doesn't have much acting experience.",
+              "vi": "Anh ấy mới gia nhập công ty giải trí nên có vẻ chưa có nhiều kinh nghiệm diễn xuất."
+            },
+            {
+              "ja": "この刺身は、新鮮じゃなさそうだし、おいしくなさそうだ。",
+              "en": "This sashimi doesn't look fresh, so it doesn’t seem delicious.",
+              "vi": "Món sashimi này trông có vẻ không tươi, lại còn có vẻ không ngon nữa."
+            },
+            {
+              "ja": "A:山田くんは走るのが速いから、わたしたちのクラブに誘いませんか？\nB:彼は毎日学校が終わってからすぐ家に帰るので、クラブに入る人ではなさそうです。",
+              "en": "Mr. Yamada runs fast, so why don't we invite him to our club?\nHe goes straight home after school every day, so he doesn't seem like a person who would join a sports club.",
+              "vi": "A: Bạn Yamada chạy nhanh lắm, hay là chúng ta mời bạn ấy vào câu lạc bộ nhé?\nB: Ngày nào tan học bạn ấy cũng về nhà ngay, nên có vẻ không phải là người sẽ tham gia câu lạc bộ đâu."
+            }
+          ]
         },
         {
           "n": 6,
           "t": "…たら（どう）",
           "mEn": "How about …?",
-          "m": "Làm thử... xem sao?"
+          "m": "Làm thử... xem sao?",
+          "examples": [
+            {
+              "ja": "A:事務所の電話番号を知らない？\nB:さあ、学校のホームページで調べたら？",
+              "en": "Do you know the phone number of the office?\nHmm, how about searching our school's website?",
+              "vi": "A: Bạn có biết số điện thoại của văn phòng không?\nB: Chịu thôi, hay bạn thử tra trên trang chủ của trường xem?"
+            },
+            {
+              "ja": "A:この数学の問題がどうしても解けないなあ。\nB:先生に聞いてみたら？",
+              "en": "No matter how I try, I can't solve this math problem.\nHow about asking the teacher?",
+              "vi": "A: Bài toán này làm kiểu gì mình cũng không giải được.\nB: Hay là bạn thử hỏi thầy xem sao?"
+            },
+            {
+              "ja": "社長：みなさん、海外市場での商品の売上をあげる方法は何かありますか。\n部下：メディア広告にもっと力を入れたらいかがでしょうか。",
+              "en": "Everyone, are there any ways to increase product sales overseas?\nHow about putting more emphasis on media advertisements?",
+              "vi": "Giám đốc: Mọi người có cách nào để tăng doanh số sản phẩm ở thị trường nước ngoài không?\nCấp dưới: Hay là chúng ta đẩy mạnh hơn nữa việc quảng cáo trên truyền thông thì sao ạ?"
+            }
+          ]
         },
         {
           "n": 7,
           "t": "V[ます-form]かけだ / かける / かけの",
           "mEn": "haven't finished what you started doing and leave it",
-          "m": "Đang làm dở / sắp..."
+          "m": "Đang làm dở / sắp...",
+          "examples": [
+            {
+              "ja": "食べかけのケーキを冷蔵庫に入れて、また宿題をやり始めた。",
+              "en": "I put the half-eaten cake into the refrigerator, then started to do my homework again.",
+              "vi": "Tôi cất miếng bánh ngọt ăn dở vào tủ lạnh rồi lại bắt đầu làm bài tập về nhà."
+            },
+            {
+              "ja": "温かい春が来て、花が開きかけている。",
+              "en": "The warm spring came, and the flowers are opening.",
+              "vi": "Mùa xuân ấm áp đã đến, hoa bắt đầu hé nở."
+            },
+            {
+              "ja": "公園で死にかけていた猫を拾って、動物病院に連れていった。",
+              "en": "I picked up a dying cat in a park and took it to the hospital.",
+              "vi": "Tôi nhặt được một chú mèo sắp chết ở công viên rồi đưa đến bệnh viện thú y."
+            }
+          ]
         },
         {
           "n": 8,
           "t": "…ば…ほど",
           "mEn": "The more …, the more …",
-          "m": "Càng... càng..."
+          "m": "Càng... càng...",
+          "examples": [
+            {
+              "ja": "運動すればするほど、体が丈夫になります。",
+              "en": "The more you exercise, the stronger your body will be.",
+              "vi": "Càng vận động nhiều, cơ thể càng khỏe mạnh hơn."
+            },
+            {
+              "ja": "お客さんは多ければ多いほど良い。",
+              "en": "The more customers we have, the better it is.",
+              "vi": "Khách hàng càng đông càng tốt."
+            },
+            {
+              "ja": "お祭りは、賑やかなら賑やかなほど楽しいです。",
+              "en": "The more lively a festival is, the more fun it is.",
+              "vi": "Lễ hội càng náo nhiệt thì càng vui."
+            }
+          ]
         },
         {
           "n": 9,
           "t": "…としても",
           "mEn": "even if / even though",
-          "m": "Cho dù có... đi nữa"
+          "m": "Cho dù có... đi nữa",
+          "examples": [
+            {
+              "ja": "来週土曜日に雨が降ったとしても、テニス大会は予定通り行います。",
+              "en": "Even if it rains next Saturday, we will have the tennis tournament as planned.",
+              "vi": "Cho dù thứ Bảy tuần sau trời có mưa đi nữa, giải đấu quần vợt vẫn sẽ diễn ra đúng như dự kiến."
+            },
+            {
+              "ja": "仕事が忙しいとしても、ちゃんとご飯を食べなさいね。",
+              "en": "You have to eat well and regularly even though you are busy with your work.",
+              "vi": "Dù công việc có bận rộn đi nữa thì cũng nhớ ăn cơm đàng hoàng đấy nhé."
+            },
+            {
+              "ja": "たとえ今回の実験が失敗だとしても、今後の実験の成功のもとになると信じています。",
+              "en": "Even if this experiment fails this time, I believe it will become a stepping stone to the success of the following experiments.",
+              "vi": "Cho dù thí nghiệm lần này có thất bại đi nữa, tôi vẫn tin rằng nó sẽ trở thành nền tảng cho sự thành công của những thí nghiệm sau này."
+            },
+            {
+              "ja": "あの芸能人はいくら有名だとしても、この祭りに呼ぶべきではない。",
+              "en": "No matter how famous that celebrity is, we shouldn't invite him to this festival.",
+              "vi": "Người nổi tiếng đó dù có nổi tiếng đến đâu đi nữa thì cũng không nên mời đến lễ hội này."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "ワン",
+          "ja": "ああ、リンさん、卒業論文についての日程や注意事項が貼ってあるよ。",
+          "vi": "À, bạn Lin này, lịch trình và các lưu ý về luận văn tốt nghiệp đã được dán lên rồi đấy."
+        },
+        {
+          "speaker": "リン",
+          "ja": "本当？ テーマ変更の締め切りはいつ？",
+          "vi": "Thật không? Hạn chót thay đổi đề tài là khi nào vậy?"
+        },
+        {
+          "speaker": "ワン",
+          "ja": "えっと、9月20日って書いてあるよ。どうしたの？論文のテーマがまだ決まってないの？",
+          "vi": "À, thấy ghi là ngày 20 tháng 9 đấy. Sao thế? Bạn vẫn chưa quyết định được đề tài luận văn à?"
+        },
+        {
+          "speaker": "リン",
+          "ja": "いや、実は今ちょっと困ってるんだ。結構早めに研究をし始めたんだけど、結論が出かけたところで、色々な問題がでてきてしまって…。このテーマで続けるべきか、続けたとしても結果がどうなるかわからないから不安でしょうがないよ。",
+          "vi": "Không, thật ra bây giờ mình đang hơi gặp rắc rối. Mình đã bắt đầu nghiên cứu khá sớm, nhưng đúng lúc sắp ra kết luận thì lại phát sinh đủ thứ vấn đề... Không biết nên tiếp tục với đề tài này hay không, mà dù có tiếp tục cũng không biết kết quả sẽ ra sao nên mình lo lắng không chịu nổi."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "そうなんだ。時間をかけて研究したものを途中で諦めるなんて、とてももったいないよね。",
+          "vi": "Vậy à. Bỏ dở giữa chừng thứ mà bạn đã dành nhiều thời gian nghiên cứu thì thật lãng phí quá."
+        },
+        {
+          "speaker": "リン",
+          "ja": "今のテーマに決めてから3ヶ月もかけて研究してきたんだけど、研究すればするほど問題点が増えてしまって、このままでは、卒業論文の提出までに納得できそうな結果が出ないかも。",
+          "vi": "Từ khi chọn đề tài hiện tại mình đã dành tận 3 tháng để nghiên cứu, nhưng càng nghiên cứu lại càng phát sinh nhiều vấn đề, cứ đà này có lẽ đến hạn nộp luận văn tốt nghiệp cũng không ra được kết quả khiến mình hài lòng mất."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "じゃあ、今のうちに、ほかのテーマに変更したら？テーマ変更の締め切りまであと1週間あるから、間に合うと思うよ。",
+          "vi": "Vậy thì tranh thủ bây giờ đổi sang đề tài khác xem sao? Đến hạn chót đổi đề tài vẫn còn 1 tuần nữa nên mình nghĩ sẽ kịp đấy."
+        },
+        {
+          "speaker": "リン",
+          "ja": "1週間以内に、新しいテーマが決められるかどうか、とても心配だよ。今日先生に相談しようと思うんだ。",
+          "vi": "Mình rất lo không biết trong vòng 1 tuần có quyết định được đề tài mới hay không. Hôm nay mình định đi trao đổi với thầy."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "それがいいね。ああ、その前に、ここの注意事項も読んでおいたほうがいいと思うよ。",
+          "vi": "Thế thì hay đấy. À, trước đó mình nghĩ bạn cũng nên đọc kỹ các lưu ý ở đây nữa."
+        },
+        {
+          "speaker": "リン",
+          "ja": "わかった。ありがとう。",
+          "vi": "Mình hiểu rồi. Cảm ơn bạn nhé."
         }
       ]
     },
@@ -3499,61 +4608,293 @@
           "n": 1,
           "t": "…一方(で)、…",
           "mEn": "on the other hand / while / at the same time",
-          "m": "Mặt khác / trong khi đó..."
+          "m": "Mặt khác / trong khi đó...",
+          "examples": [
+            {
+              "ja": "彼は病院に勤める一方、地域でボランティア活動にも参加している。",
+              "en": "While he works in a hospital, he also participates in volunteer activities in the area.",
+              "vi": "Anh ấy vừa làm việc ở bệnh viện, vừa tham gia các hoạt động tình nguyện tại địa phương."
+            },
+            {
+              "ja": "マイクさんは勉強に熱心な一方で、友達とのつき合いも大切にしているようだ。",
+              "en": "It seems that Mike studies diligently, but at the same time, he values socializing with his friends.",
+              "vi": "Có vẻ như Mike rất chăm chỉ học tập, đồng thời cũng rất coi trọng việc giao lưu với bạn bè."
+            },
+            {
+              "ja": "消費税が大幅に増える一方で、給料は全然上がらないんだから、これからは生活費をもっと節約するしかないなあ。",
+              "en": "The consumption tax will increase a lot, but the salary doesn't rise at all. So I don't have a choice but to save more now for the cost of living.",
+              "vi": "Thuế tiêu dùng thì tăng mạnh trong khi lương chẳng tăng chút nào, nên từ giờ chỉ còn cách tiết kiệm chi phí sinh hoạt hơn nữa thôi."
+            }
+          ]
         },
         {
           "n": 2,
           "t": "V dictionary form 一方だ",
           "mEn": "go on … / keep on …",
-          "m": "Ngày càng... (theo một chiều hướng)"
+          "m": "Ngày càng... (theo một chiều hướng)",
+          "examples": [
+            {
+              "ja": "政府は経済の発展に集中してばかりで、環境問題を放置し、近年、空気や川の汚染がひどくなる一方だ。",
+              "en": "The government only focuses on economy development and leaves environmental problems alone, so the pollution of the air and rivers are getting worse and worse.",
+              "vi": "Chính phủ chỉ tập trung vào phát triển kinh tế mà bỏ mặc các vấn đề môi trường, khiến những năm gần đây tình trạng ô nhiễm không khí và sông ngòi ngày càng nghiêm trọng hơn."
+            },
+            {
+              "ja": "これからますますインターネットを使う人口が増える一方だろう。",
+              "en": "The population of those who use the Internet will keep increasing even more in future.",
+              "vi": "Từ nay về sau, số người sử dụng Internet chắc chắn sẽ ngày càng tăng lên."
+            },
+            {
+              "ja": "自分の店を開いてから、忙しくなる一方だ。",
+              "en": "Since I opened my own store, I've been getting busier and busier.",
+              "vi": "Từ khi mở cửa hàng riêng, tôi ngày càng bận rộn hơn."
+            }
+          ]
         },
         {
           "n": 3,
           "t": "…上で（の）",
           "mEn": "After …",
-          "m": "Sau khi... rồi mới..."
+          "m": "Sau khi... rồi mới...",
+          "examples": [
+            {
+              "ja": "説明書を読んだ上で、薬を飲んでください。",
+              "en": "Please take the medicine after reading the instructions.",
+              "vi": "Xin hãy uống thuốc sau khi đã đọc kỹ hướng dẫn sử dụng."
+            },
+            {
+              "ja": "A:この売上の数字は間違っていませんか。\nB:何度も計算した上での結果なので、あっていると思います。",
+              "en": "Isn't this sales number wrong?\nWe have already calculated the result many times, so I think it is correct.",
+              "vi": "A: Con số doanh thu này không bị nhầm đấy chứ?\nB: Đây là kết quả sau khi đã tính toán nhiều lần nên tôi nghĩ là chính xác ạ."
+            },
+            {
+              "ja": "みなさまのご意見を伺った上で、来年工場の生産量を決めていきたいと思います。",
+              "en": "I would like to decide the production quantity of the factory next year after hearing all of your opinions.",
+              "vi": "Sau khi lắng nghe ý kiến của quý vị, tôi muốn quyết định sản lượng của nhà máy vào năm tới."
+            }
+          ]
         },
         {
           "n": 4,
           "t": "…結果、…",
           "mEn": "As a result of …",
-          "m": "Kết quả là..."
+          "m": "Kết quả là...",
+          "examples": [
+            {
+              "ja": "昨日の夕方に起きた交通事故を調べた結果、スピード違反によることがわかりました。",
+              "en": "As a result of the investigation of the traffic accident that occurred yesterday in the early evening, we found out that it had been caused by speeding.",
+              "vi": "Kết quả điều tra vụ tai nạn giao thông xảy ra vào chiều tối hôm qua cho thấy nguyên nhân là do chạy quá tốc độ."
+            },
+            {
+              "ja": "商品の販売価格を上げた結果、注文数が徐々に減りました。販売価格について、もう一度検討しなければなりません。",
+              "en": "As a result of raising the sales price of our products, the amount of orders decreased. We have to reconsider the sales price.",
+              "vi": "Kết quả của việc tăng giá bán sản phẩm là số lượng đơn hàng đã giảm dần. Chúng ta phải xem xét lại giá bán."
+            },
+            {
+              "ja": "大学の先生との話し合いの結果、卒業論文は日米関係の変化というテーマにしました。",
+              "en": "After discussing with my professor, I decided my graduation thesis theme to changes in Japan and US relations.",
+              "vi": "Kết quả sau khi trao đổi với giảng viên đại học, tôi đã chọn đề tài luận văn tốt nghiệp là sự thay đổi trong quan hệ Nhật - Mỹ."
+            }
+          ]
         },
         {
           "n": 5,
           "t": "V[ます-form]あう",
           "mEn": "multiple people do something together / with each other",
-          "m": "Cùng nhau / lẫn nhau..."
+          "m": "Cùng nhau / lẫn nhau...",
+          "examples": [
+            {
+              "ja": "夫婦はお互いに理解しあい、助け合うべきだ。",
+              "en": "A married couple should understand each other and help each other.",
+              "vi": "Vợ chồng nên thấu hiểu lẫn nhau và giúp đỡ lẫn nhau."
+            },
+            {
+              "ja": "私は高校の友達と卒業してからもずっと連絡しあっています。",
+              "en": "My high school friends and I still contact each other even after graduation.",
+              "vi": "Tôi và các bạn cấp ba vẫn giữ liên lạc với nhau suốt từ sau khi tốt nghiệp đến nay."
+            },
+            {
+              "ja": "わが社はアメリカの会社と話し合い、3年間のパートナー契約を結びました。",
+              "en": "My company and an American company discussed together, and made a 3-year partnership agreement.",
+              "vi": "Công ty chúng tôi đã bàn bạc cùng với một công ty Mỹ và ký kết hợp đồng đối tác kéo dài 3 năm."
+            }
+          ]
         },
         {
           "n": 6,
           "t": "V[て-form]以来、…",
           "mEn": "Since …",
-          "m": "Kể từ sau khi... đến nay"
+          "m": "Kể từ sau khi... đến nay",
+          "examples": [
+            {
+              "ja": "わたしは日本に来て以来、ずっとアルバイトしながら、日本語学校に通っています。",
+              "en": "Since I came to Japan, I have kept going to a Japanese language school while working part time.",
+              "vi": "Kể từ khi đến Nhật, tôi vẫn vừa làm thêm vừa theo học tại trường tiếng Nhật."
+            },
+            {
+              "ja": "結婚して以来、体重が増え続けている。もうダイエットしなくちゃ。",
+              "en": "My weight has been increasing since I got married. I have to start losing weight.",
+              "vi": "Kể từ khi kết hôn, cân nặng của tôi cứ tăng liên tục. Phải ăn kiêng thôi."
+            },
+            {
+              "ja": "父は部長になって以来、土曜日もずっと会社で仕事をしています。",
+              "en": "Since my father became the manager of his company, he works long hours, even on Saturdays.",
+              "vi": "Kể từ khi bố tôi lên chức trưởng phòng, ngay cả thứ Bảy bố cũng làm việc ở công ty suốt."
+            }
+          ]
         },
         {
           "n": 7,
           "t": "…につれて",
           "mEn": "As …",
-          "m": "Cùng với việc... thì..."
+          "m": "Cùng với việc... thì...",
+          "examples": [
+            {
+              "ja": "この町は人口の増加につれて、住宅が不足するという問題が出てきました。",
+              "en": "As the population of this city increased, the problem of lack of housing came up.",
+              "vi": "Theo sự gia tăng dân số của thành phố này, vấn đề thiếu hụt nhà ở đã nảy sinh."
+            },
+            {
+              "ja": "クレジットカードが普及するにつれ、買い物はとても便利になりました。",
+              "en": "As the use of credit cards became widespread, shopping became very easy.",
+              "vi": "Cùng với việc thẻ tín dụng trở nên phổ biến, việc mua sắm đã trở nên rất tiện lợi."
+            },
+            {
+              "ja": "中国に帰国してからずっと中国語だけで仕事をしていたら、時間がたつにつれて日本語をだんだん忘れてしまった。",
+              "en": "I have been using only Chinese for my job since I came back to China, and I gradually forgot Japanese as time passed.",
+              "vi": "Sau khi về Trung Quốc, vì suốt ngày chỉ làm việc bằng tiếng Trung nên theo thời gian, tôi dần quên mất tiếng Nhật."
+            }
+          ]
         },
         {
           "n": 8,
           "t": "…によると / よれば",
           "mEn": "According to …",
-          "m": "Theo như..."
+          "m": "Theo như...",
+          "examples": [
+            {
+              "ja": "今朝の天気予報によると、午後は雨が降るそうです。",
+              "en": "According to the weather forecast this morning, it will rain this afternoon.",
+              "vi": "Theo dự báo thời tiết sáng nay thì buổi chiều trời sẽ mưa."
+            },
+            {
+              "ja": "先生によれば、山下さんは風邪をひいたので、学校を休んだそうだ。",
+              "en": "According to my teacher, Miss Yamashita took a day off school because she caught a cold.",
+              "vi": "Theo lời cô giáo thì bạn Yamashita bị cảm nên đã nghỉ học."
+            },
+            {
+              "ja": "地図によると、この辺に有名な寺があるらしい。",
+              "en": "According to the map, there is a famous temple around here.",
+              "vi": "Theo bản đồ thì hình như quanh đây có một ngôi chùa nổi tiếng."
+            }
+          ]
         },
         {
           "n": 9,
           "t": "N 向きだ / 向きに / 向きの",
           "mEn": "be suited to / fit …",
-          "m": "Phù hợp với..."
+          "m": "Phù hợp với...",
+          "examples": [
+            {
+              "ja": "この服はスキー向きだ。",
+              "en": "These clothes are suited for skiing.",
+              "vi": "Bộ quần áo này thích hợp để đi trượt tuyết."
+            },
+            {
+              "ja": "息子のために、小学校1年生向きの本を買いました。",
+              "en": "I bought my son a book suited for first-graders.",
+              "vi": "Tôi đã mua cho con trai một cuốn sách phù hợp với học sinh lớp 1 tiểu học."
+            },
+            {
+              "ja": "このテキストは日本語初心者向きにできている。",
+              "en": "This textbook is suited for beginners in Japanese.",
+              "vi": "Cuốn giáo trình này được biên soạn phù hợp cho người mới bắt đầu học tiếng Nhật."
+            }
+          ]
         },
         {
           "n": 10,
           "t": "N 向けだ / 向けに / 向けの",
           "mEn": "intended for …",
-          "m": "Hướng tới / dành riêng cho..."
+          "m": "Hướng tới / dành riêng cho...",
+          "examples": [
+            {
+              "ja": "あの女性向けの漫画はすごく売れている。",
+              "en": "That manga intended for females is selling very well.",
+              "vi": "Bộ truyện tranh dành cho nữ giới kia đang bán rất chạy."
+            },
+            {
+              "ja": "弊社は大学向けに語学の教材を提供しています。",
+              "en": "Our company offers language teaching materials for universities.",
+              "vi": "Công ty chúng tôi cung cấp giáo trình ngoại ngữ dành cho các trường đại học."
+            },
+            {
+              "ja": "このサービスは一般向けです。誰でも利用できます。",
+              "en": "This service is for the general public. Everybody can make use of it.",
+              "vi": "Dịch vụ này dành cho công chúng nói chung. Ai cũng có thể sử dụng."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "渡辺",
+          "ja": "続いては、わが社のガラスの輸出の状況についてです。吉田さん、お願いします。",
+          "vi": "Tiếp theo là về tình hình xuất khẩu kính của công ty chúng ta. Xin mời anh Yoshida."
+        },
+        {
+          "speaker": "吉田",
+          "ja": "はい、では、ここ十年のわが社で生産されている、ガラスの輸出状況について述べさせていただきます。みなさん、お手持ちの資料をご覧ください。わが社の特製ガラスは2005年に開発されて以来、すぐに海外の商社に注目されました。現在、主な貿易相手国はアメリカ、中国、タイ、ベトナムです。2010年までは中国への輸出が一番多かったのですが、2011年からアメリカへの輸出が急激に伸び、現在最も輸出額が多いのはアメリカとなりました。",
+          "vi": "Vâng, vậy tôi xin phép trình bày về tình hình xuất khẩu kính được sản xuất tại công ty chúng ta trong mười năm trở lại đây. Xin mời mọi người xem tài liệu trên tay. Kính đặc chế của công ty chúng ta kể từ khi được phát triển vào năm 2005 đã nhanh chóng thu hút sự chú ý của các công ty thương mại nước ngoài. Hiện nay, các quốc gia đối tác thương mại chính là Mỹ, Trung Quốc, Thái Lan và Việt Nam. Cho đến năm 2010, xuất khẩu sang Trung Quốc là nhiều nhất, nhưng từ năm 2011 xuất khẩu sang Mỹ tăng trưởng đột biến, và hiện tại Mỹ đã trở thành nước có kim ngạch xuất khẩu lớn nhất."
+        },
+        {
+          "speaker": "渡辺",
+          "ja": "どうしてアメリカへの輸出が急に伸びたのですか。",
+          "vi": "Tại sao xuất khẩu sang Mỹ lại tăng nhanh như vậy?"
+        },
+        {
+          "speaker": "吉田",
+          "ja": "要因を調べた結果、2011年に初めて出展した、アメリカでの展示会の成果が大きかったと考えられます。この業界の一番大きな展示会で、多くのアメリカの商社と工場にわが社の製品を知っていただき、多くの新規パートナーと契約を結ぶことができました。その後は、毎年安定した輸出が続いています。",
+          "vi": "Kết quả điều tra nguyên nhân cho thấy thành quả từ triển lãm tại Mỹ mà chúng ta lần đầu tham gia vào năm 2011 là rất lớn. Tại triển lãm lớn nhất trong ngành này, nhiều công ty thương mại và nhà máy của Mỹ đã biết đến sản phẩm của công ty chúng ta, giúp chúng ta ký kết hợp đồng với nhiều đối tác mới. Sau đó, lượng xuất khẩu duy trì ổn định qua từng năm."
+        },
+        {
+          "speaker": "加藤",
+          "ja": "しかし、この表によると、去年から注文数が少し減っていますよね。数字を間違えていませんか。",
+          "vi": "Tuy nhiên, theo bảng này thì từ năm ngoái số lượng đơn hàng có giảm đi một chút phải không? Có nhầm lẫn số liệu không đấy?"
+        },
+        {
+          "speaker": "吉田",
+          "ja": "いいえ、あっています。総額は全部円で計算しております。確かに注文数が少し減少しましたが、工場の生産効率が上昇するにつれて、コストが削減できました。また、円安の関係もあり、輸出総額は変わっていません。",
+          "vi": "Không, số liệu chính xác rồi ạ. Tổng kim ngạch đều được tính bằng đồng yên. Đúng là số lượng đơn hàng có giảm nhẹ, nhưng cùng với việc hiệu suất sản xuất của nhà máy tăng lên, chúng ta đã cắt giảm được chi phí. Ngoài ra cũng nhờ yếu tố đồng yên yếu, nên tổng kim ngạch xuất khẩu không thay đổi."
+        },
+        {
+          "speaker": "加藤",
+          "ja": "なるほど。わかりました。ありがとうございます。",
+          "vi": "Ra là vậy. Tôi hiểu rồi. Cảm ơn anh."
+        },
+        {
+          "speaker": "吉田",
+          "ja": "続いて、こちらのグラフをご覧ください。こちらの図はガラスの契約数を表しています。それぞれのガラスの色の契約数を分析した上で、今後工場の各色の生産量を調整したいと思います。",
+          "vi": "Tiếp theo, xin mời mọi người xem biểu đồ này. Biểu đồ này thể hiện số lượng hợp đồng kính. Sau khi phân tích số lượng hợp đồng của từng màu kính, tôi muốn điều chỉnh sản lượng của từng màu tại nhà máy trong thời gian tới."
+        },
+        {
+          "speaker": "渡辺",
+          "ja": "茶色のガラスは一時的に主流になっていましたね。",
+          "vi": "Kính màu nâu từng có thời điểm trở thành dòng chủ lực nhỉ."
+        },
+        {
+          "speaker": "吉田",
+          "ja": "はい、特に平成21年と22年にピークを迎えました。中国への輸出が一番多かった時期です。ただ、23年以降は徐々に減ってきました。一方、透明のガラスの契約数は徐々に増えていきました。こちらはアメリカからの注文が一番多くなっています。",
+          "vi": "Vâng, đặc biệt đạt đỉnh vào năm Bình Thành thứ 21 và 22. Đó là giai đoạn xuất khẩu sang Trung Quốc nhiều nhất. Tuy nhiên, từ năm 23 trở đi đã giảm dần. Ngược lại, số lượng hợp đồng kính trong suốt lại tăng dần lên. Loại này có đơn hàng từ Mỹ là nhiều nhất."
+        },
+        {
+          "speaker": "加藤",
+          "ja": "では、工場では今後はアメリカ向けの透明のガラスの生産に力を入れたほうがよろしいでしょうか。",
+          "vi": "Vậy trong thời gian tới, tại nhà máy chúng ta nên tập trung vào sản xuất kính trong suốt dành cho thị trường Mỹ phải không ạ?"
+        },
+        {
+          "speaker": "渡辺",
+          "ja": "そうですね。生産量の調整については、加藤さんのほうから各工場の担当と詳しく話し合ってください。",
+          "vi": "Đúng vậy. Về việc điều chỉnh sản lượng, nhờ anh Kato trao đổi chi tiết với người phụ trách của từng nhà máy nhé."
         }
       ]
     },
@@ -4068,67 +5409,331 @@
           "n": 1,
           "t": "V conditional form よかった ／ V[ない-form]なければよかった",
           "mEn": "I wish I had done … / I shouldn't have done …",
-          "m": "Giá mà đã làm... / Đáng lẽ không nên..."
+          "m": "Giá mà đã làm... / Đáng lẽ không nên...",
+          "examples": [
+            {
+              "ja": "友達は私の話に傷ついたみたい。あんなことを言わなきゃよかった。",
+              "en": "My words seem to have hurt my friend. I shouldn't have said that to him.",
+              "vi": "Có vẻ như bạn tôi đã bị tổn thương vì lời nói của tôi. Đáng lẽ tôi không nên nói những lời như thế."
+            },
+            {
+              "ja": "昨日の学園祭に来ればよかったのに。とても楽しかったよ。",
+              "en": "You should have come to our school festival. It was really fun.",
+              "vi": "Giá mà hôm qua bạn đến lễ hội trường thì tốt biết mấy. Vui lắm đấy."
+            },
+            {
+              "ja": "あんなに恐ろしい映画、見なければよかったなあ。",
+              "en": "I shouldn't have watched such a scary movie.",
+              "vi": "Đáng lẽ mình không nên xem một bộ phim đáng sợ như thế."
+            }
+          ]
         },
         {
           "n": 2,
           "t": "…わけだ",
           "mEn": "Of course / expected result",
-          "m": "Thảo nào / đương nhiên là..."
+          "m": "Thảo nào / đương nhiên là...",
+          "examples": [
+            {
+              "ja": "夫は仕事をしているが、子供が4人もいるので、私も毎日頑張って働いているわけです。",
+              "en": "Because we have four kids, even though my husband works, as you'd expect, I work really hard every day.",
+              "vi": "Chồng tôi có đi làm, nhưng vì có tới 4 đứa con nên đương nhiên ngày nào tôi cũng phải cố gắng làm việc."
+            },
+            {
+              "ja": "彼はアメリカで10年も働いていたから、英語が上手なわけです。",
+              "en": "He has been working in the USA for 10 years, so of course he can speak good English.",
+              "vi": "Anh ấy đã làm việc ở Mỹ tới 10 năm nên thảo nào tiếng Anh giỏi thế."
+            },
+            {
+              "ja": "消費税があがったので、物価が高いわけだ。",
+              "en": "Because the consumption tax is high, the price is high.",
+              "vi": "Vì thuế tiêu dùng tăng nên đương nhiên vật giá cũng cao."
+            },
+            {
+              "ja": "山田さんは毎月ブランドのカバンを買っている。金持ちなわけだ。",
+              "en": "Mr. Yamada buys branded bags every month. Certainly he is a rich man.",
+              "vi": "Anh Yamada tháng nào cũng mua túi hàng hiệu. Thảo nào anh ấy giàu thế."
+            },
+            {
+              "ja": "A:ラジさんはレポートは完成したのかな。 B:ラジさんなら、さっき帰りましたよ。ということは、レポートは完成したというわけですね。",
+              "en": "Did Raj finish the report? Raj went back home a little while ago, which means, he has already finished the report.",
+              "vi": "A: Không biết anh Raj đã làm xong báo cáo chưa nhỉ. B: Nếu là anh Raj thì anh ấy vừa mới về lúc nãy rồi. Có nghĩa là anh ấy đã hoàn thành báo cáo rồi nhỉ."
+            },
+            {
+              "ja": "彼はパーティーへの招待を3回も断った。つまり、彼はパーティーに行きたくないわけだ。",
+              "en": "He refused the invitation to party three times, which means, he doesn't want to go to party at all.",
+              "vi": "Anh ấy đã từ chối lời mời dự tiệc tới 3 lần. Nói cách khác, anh ấy không muốn đi dự tiệc."
+            },
+            {
+              "ja": "A:社長は韓国へ出張に行ったそうです。 B:ということは、明日の会議に出られないわけですね。",
+              "en": "It is said that our company president went to Korea for business. Then, he cannot attend the meeting tomorrow.",
+              "vi": "A: Nghe nói giám đốc đã đi công tác Hàn Quốc rồi. B: Vậy có nghĩa là ngày mai giám đốc không thể tham dự cuộc họp được nhỉ."
+            }
+          ]
         },
         {
           "n": 3,
           "t": "…わけがない / わけはない",
           "mEn": "There is no reason … / It is impossible …",
-          "m": "Không có lý nào / không thể nào..."
+          "m": "Không có lý nào / không thể nào...",
+          "examples": [
+            {
+              "ja": "今月うちの会社はいくつかのプロジェクトを同時に始めたから、暇なわけがない。",
+              "en": "Our company has begun some simultaneous projects this month, so it is impossible for us to have free time.",
+              "vi": "Tháng này công ty chúng tôi bắt đầu vài dự án cùng một lúc nên không thể nào có thời gian rảnh được."
+            },
+            {
+              "ja": "不動産屋が紹介してくれた物件は駅に近いし、広いので、安いわけがない。",
+              "en": "The house that the real estate agency introduced to me is near the station and is very big, so there is no way it's cheap.",
+              "vi": "Căn nhà mà công ty bất động sản giới thiệu vừa gần nhà ga lại vừa rộng nên không đời nào rẻ được."
+            },
+            {
+              "ja": "あの登山家は高い山が好きだから、富士山に登ったことがないわけはないよ。",
+              "en": "That climber likes high mountains, so he must have climbed Mt. Fuji.",
+              "vi": "Nhà leo núi đó thích những ngọn núi cao nên không thể nào mà chưa từng leo núi Phú Sĩ được."
+            }
+          ]
         },
         {
           "n": 4,
           "t": "…させられる",
           "mEn": "Causative Passive form",
-          "m": "Thể sai khiến bị động (bị bắt phải làm...)"
+          "m": "Thể sai khiến bị động (bị bắt phải làm...)",
+          "examples": [
+            {
+              "ja": "昨日野球の練習に行かなかったら、今日コーチにグラウンドを何周も走らされた。",
+              "en": "Because I didn't go to baseball practice yesterday, my coach made me run many laps around the field today.",
+              "vi": "Vì hôm qua tôi không đi tập bóng chày nên hôm nay bị huấn luyện viên bắt chạy quanh sân mấy vòng liền."
+            },
+            {
+              "ja": "ピーマンが大嫌いだけど、母に食べさせられた。",
+              "en": "I really hate green peppers, but my mom made me eat them.",
+              "vi": "Tôi cực kỳ ghét ớt chuông nhưng vẫn bị mẹ bắt ăn."
+            },
+            {
+              "ja": "彼氏と午前9時に約束したのですが、駅で2時間も待たされました。本当に腹が立ってしょうがない。",
+              "en": "I made a promise with my boyfriend to meet at 9:00 a.m., but he made me wait 2 hours for him at the station. I cannot help but to feel angry.",
+              "vi": "Tôi hẹn với bạn trai lúc 9 giờ sáng mà bị anh ấy bắt đợi ở nhà ga tận 2 tiếng đồng hồ. Thật sự tức điên lên được."
+            }
+          ]
         },
         {
           "n": 5,
           "t": "…こそ",
           "mEn": "Just / Very … (emphasizes preceding word)",
-          "m": "Chính... mới là..."
+          "m": "Chính... mới là...",
+          "examples": [
+            {
+              "ja": "今回の実験の成功は運じゃない。努力したからこそ、成功したんだ。",
+              "en": "The success of this experiment is not because of luck. It was attained as the result of efforts.",
+              "vi": "Thành công của thí nghiệm lần này không phải do may mắn. Chính vì đã nỗ lực nên mới thành công đấy."
+            },
+            {
+              "ja": "今年こそ試験に合格できるよう、頑張ります。",
+              "en": "I hope this will be the year that I can pass the exam. I will try my best.",
+              "vi": "Tôi sẽ cố gắng để nhất định năm nay có thể đỗ kỳ thi."
+            },
+            {
+              "ja": "この試合は、みなさんの応援があったからこそ勝つことができました。",
+              "en": "This game could be won based solely on everyone's support.",
+              "vi": "Trận đấu này có thể giành chiến thắng được chính là nhờ có sự cổ vũ của mọi người."
+            }
+          ]
         },
         {
           "n": 6,
           "t": "N から言うと / から言えば / から言って",
           "mEn": "From someone's point of view",
-          "m": "Xét từ góc độ của..."
+          "m": "Xét từ góc độ của...",
+          "examples": [
+            {
+              "ja": "この成績から言えば、国立大学は厳しいと思います。もっと頑張りなさい。",
+              "en": "Judging by your score, it will be hard to enter a national university. Please study harder.",
+              "vi": "Xét theo thành tích này thì tôi nghĩ vào đại học quốc lập khá là khó đấy. Hãy cố gắng học hơn nữa đi."
+            },
+            {
+              "ja": "今月の注文状況から言って、売上はかなり高くなるだろう。",
+              "en": "With this month's product orders, I think sales should be very high.",
+              "vi": "Xét theo tình hình đơn đặt hàng tháng này thì doanh thu chắc sẽ tăng khá cao đấy."
+            },
+            {
+              "ja": "客の立場から言うと、この店は商品の種類が少ないです。",
+              "en": "From the customer's viewpoint, there is a small number of product variations.",
+              "vi": "Xét từ lập trường của khách hàng thì cửa hàng này có ít chủng loại sản phẩm."
+            }
+          ]
         },
         {
           "n": 7,
           "t": "…たって / だって",
           "mEn": "Even if / No matter how",
-          "m": "Cho dù có... đi nữa (khẩu ngữ)"
+          "m": "Cho dù có... đi nữa (khẩu ngữ)",
+          "examples": [
+            {
+              "ja": "あの母親は子供のためなら、何だってするよ。",
+              "en": "That mother is willing to do anything for her child.",
+              "vi": "Người mẹ đó nếu vì con thì chuyện gì cũng làm."
+            },
+            {
+              "ja": "仕事が忙しくたって、ちゃんとご飯を食べようね。",
+              "en": "No matter how busy your work is, please eat well.",
+              "vi": "Dù công việc có bận rộn đi nữa thì cũng nhớ ăn cơm đàng hoàng nhé."
+            },
+            {
+              "ja": "誰だって、ほかの人に言えない秘密があるんだよ。",
+              "en": "Everyone has a secret that they can't tell to anyone.",
+              "vi": "Ai cũng đều có những bí mật không thể nói với người khác đấy."
+            }
+          ]
         },
         {
           "n": 8,
           "t": "V[ない-form]ずに",
           "mEn": "Without doing …",
-          "m": "Mà không làm..."
+          "m": "Mà không làm...",
+          "examples": [
+            {
+              "ja": "昨日急いで書いた報告書を、確認せずに部長に提出してしまった。",
+              "en": "I submitted the report to the manager, which I wrote in a hurry yesterday without checking.",
+              "vi": "Bản báo cáo viết vội hôm qua tôi đã lỡ nộp cho trưởng phòng mà không kiểm tra lại."
+            },
+            {
+              "ja": "あのカップルは誤解を解かずにそのまま別れてしまった。",
+              "en": "That couple broke up without resolving any misunderstandings.",
+              "vi": "Cặp đôi đó đã chia tay luôn mà không giải tỏa hiểu lầm."
+            },
+            {
+              "ja": "父は仕事が大変でとても疲れていたので、晩御飯を食べずにそのまま寝た。",
+              "en": "I think my father may be too tired with work, he went straight to bed without eating dinner.",
+              "vi": "Bố tôi vì công việc vất vả nên rất mệt, thế nên đã đi ngủ luôn mà không ăn cơm tối."
+            }
+          ]
         },
         {
           "n": 9,
           "t": "N として",
           "mEn": "As …",
-          "m": "Với tư cách là..."
+          "m": "Với tư cách là...",
+          "examples": [
+            {
+              "ja": "昨年まで、社長の秘書として貿易会社で働いていました。",
+              "en": "I had worked as the secretary to the president of a trading company until last year.",
+              "vi": "Cho đến năm ngoái, tôi làm việc tại một công ty thương mại với tư cách là thư ký của giám đốc."
+            },
+            {
+              "ja": "彼は野球選手としての人生を過ごしてきました。",
+              "en": "He has a life as a baseball player.",
+              "vi": "Anh ấy đã sống cuộc đời của một tuyển thủ bóng chày."
+            },
+            {
+              "ja": "皆さま、山田は海外出張へ行きましたので、本日はわたしが社長代理として会議の挨拶をさせていただきます。",
+              "en": "Everybody, our company president went on a business trip, so as deputy president, please allow me to make greetings at the meeting today.",
+              "vi": "Kính thưa quý vị, vì anh Yamada đã đi công tác nước ngoài nên hôm nay tôi xin phép thay mặt giám đốc phát biểu chào mừng tại cuộc họp."
+            }
+          ]
         },
         {
           "n": 10,
           "t": "…たび（に）",
           "mEn": "Every time …",
-          "m": "Mỗi lần... là lại..."
+          "m": "Mỗi lần... là lại...",
+          "examples": [
+            {
+              "ja": "卒業写真を見るたびに、高校時代の楽しい思い出が頭に浮かぶ。",
+              "en": "Every time I look at my graduation picture, that happy memory of my high school days comes to my mind.",
+              "vi": "Mỗi lần nhìn ảnh tốt nghiệp, những kỷ niệm vui thời cấp ba lại hiện lên trong đầu tôi."
+            },
+            {
+              "ja": "ランさんは、旅行のたびに、おみやげを買ってきてくれる。",
+              "en": "Lan buys me a souvenir every time she travels.",
+              "vi": "Chị Lan cứ mỗi lần đi du lịch lại mua quà lưu niệm về cho tôi."
+            },
+            {
+              "ja": "このたび、アメリカ支社へ異動することになりました。今まで本当にお世話になりました。",
+              "en": "This time, it has been decided that I will be transferred to the US branch. Thank you for everything you have done for me up to this point.",
+              "vi": "Lần này, tôi đã nhận quyết định chuyển sang chi nhánh Mỹ. Thời gian qua thực sự cảm ơn mọi người đã giúp đỡ rất nhiều."
+            }
+          ]
         },
         {
           "n": 11,
           "t": "…に比べ(て) / と比べ(て)",
           "mEn": "Compared to / with …",
-          "m": "So với..."
+          "m": "So với...",
+          "examples": [
+            {
+              "ja": "去年に比べて、身長が5センチも伸びました。",
+              "en": "Compared to last year, I am 5 centimeters taller.",
+              "vi": "So với năm ngoái, chiều cao đã tăng thêm tận 5 cm."
+            },
+            {
+              "ja": "地球は太陽に比べて小さい。",
+              "en": "The earth is small in comparison with the sun.",
+              "vi": "Trái Đất nhỏ hơn so với Mặt Trời."
+            },
+            {
+              "ja": "この町で石油が発見されてから、経済の発展はとても速かったです。5年前と比べてずいぶんにぎやかになりました。",
+              "en": "This city developed very quickly after oil was discovered. It has become quite livelier than it was five years ago.",
+              "vi": "Từ sau khi dầu mỏ được phát hiện ở thị trấn này, nền kinh tế đã phát triển rất nhanh. So với 5 năm trước, nơi đây đã trở nên nhộn nhịp hơn hẳn."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "みのり",
+          "ja": "お姉ちゃん、ちょっと話があるんだけど。",
+          "vi": "Chị ơi, em có chuyện muốn nói một chút."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "ええ、何？いきなり。",
+          "vi": "Hả, chuyện gì vậy? Đột ngột thế."
+        },
+        {
+          "speaker": "みのり",
+          "ja": "将来のことなんだけど。実は、大学を卒業したら、音楽の専門学校に行きたいの。将来、歌手になりたいと思って。でも、お父さんに何度相談しても、わたしの話を全然聞いてくれなかった。ひどいことばかり言われたの。相談しなきゃよかった。",
+          "vi": "Là chuyện tương lai ấy mà. Thật ra, sau khi tốt nghiệp đại học, em muốn học trường chuyên môn về âm nhạc. Em muốn tương lai trở thành ca sĩ. Nhưng dù em đã bàn bạc với bố bao nhiêu lần, bố cũng chẳng chịu nghe em nói chút nào. Bố chỉ toàn nói những lời nặng nề. Giá mà em đừng hỏi ý kiến bố thì hơn."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "お父さんにはなんて言われたの。",
+          "vi": "Bố đã nói gì với em vậy?"
+        },
+        {
+          "speaker": "みのり",
+          "ja": "そんなことできるわけがないとか、大学を卒業したらちゃんと就職しろとか。相談するたびに、がっかりさせられてばかり。",
+          "vi": "Nào là chuyện đó không thể nào làm được, nào là tốt nghiệp đại học xong thì phải đi làm đàng hoàng đi. Lần nào bàn bạc với bố em cũng chỉ bị làm cho thất vọng thôi."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "そっか。まあ、お父さんはみのりのことを心配しているからこそ、そういうことを言ってるんだと思うよ。音楽の専門学校を出たとしても、プロの歌手としてやっていける人は少ないから。",
+          "vi": "Vậy à. Chà, chị nghĩ chính vì bố lo lắng cho Minori nên mới nói như vậy đấy. Bởi vì ngay cả khi tốt nghiệp trường chuyên môn âm nhạc, số người có thể theo đuổi sự nghiệp ca sĩ chuyên nghiệp cũng rất ít."
+        },
+        {
+          "speaker": "みのり",
+          "ja": "難しくたって、音楽の道に挑戦してみたいと思うの。歌手になれなくても、せめて本当の音楽を勉強したい。努力せずに諦めるなんて自分が納得できないよ。",
+          "vi": "Dù khó khăn đi nữa, em vẫn muốn thử thách bản thân trên con đường âm nhạc. Ngay cả khi không thể trở thành ca sĩ, ít nhất em cũng muốn học âm nhạc thực thụ. Bỏ cuộc mà chưa từng nỗ lực thì chính bản thân em không thể chấp nhận được."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "みのりの気持ちはよく分かった。みのりの歌は本当に上手だし、プロの指導があれば、きっとさらにうまくなるから、挑戦してみる価値はあると思う。お姉ちゃんは応援するよ。",
+          "vi": "Chị hiểu rõ tâm trạng của Minori rồi. Giọng hát của em thực sự rất hay, và nếu có sự hướng dẫn của người chuyên nghiệp thì chắc chắn sẽ còn giỏi hơn nữa, nên chị nghĩ rất đáng để thử sức. Chị sẽ ủng hộ em."
+        },
+        {
+          "speaker": "みのり",
+          "ja": "そう言ってもらえて、安心した。みんなに反対されたら、どうしようと思って。でもお父さんはどうしよう。",
+          "vi": "Được chị nói vậy, em thấy yên tâm rồi. Em cứ lo nếu bị mọi người phản đối thì biết làm sao. Nhưng còn bố thì phải làm thế nào đây?"
+        },
+        {
+          "speaker": "安藤",
+          "ja": "そうね。親としては、自分の子供に苦労はしてほしくないだろうね。その気持ちもわかるけど。でも、お父さんともちゃんと話し合えば、きっとわかってもらえるはずだよ。手紙で自分の考えを伝えてもいいかも。",
+          "vi": "Ừ nhỉ. Là cha mẹ, chắc hẳn không muốn con cái mình phải chịu vất vả đâu. Chị cũng hiểu tâm trạng đó. Nhưng nếu nói chuyện thẳng thắn, đàng hoàng với bố, chắc chắn bố sẽ hiểu cho em thôi. Có lẽ em viết thư để truyền đạt suy nghĩ của mình cũng hay đấy."
+        },
+        {
+          "speaker": "みのり",
+          "ja": "手紙がいいね。そうするよ。",
+          "vi": "Viết thư hay đấy ạ. Em sẽ làm vậy."
         }
       ]
     },
@@ -4695,73 +6300,344 @@
           "n": 1,
           "t": "お/ご…です",
           "mEn": "a respectful way to refer to somebody's action",
-          "m": "Kính ngữ tôn kính hành động của đối phương"
+          "m": "Kính ngữ tôn kính hành động của đối phương",
+          "examples": [
+            {
+              "ja": "鈴木さん、社長がお呼びです。",
+              "en": "Mr. Suzuki, the company president wants to see you.",
+              "vi": "Anh Suzuki ơi, giám đốc đang gọi anh đấy ạ."
+            },
+            {
+              "ja": "山田教授、本日の会議の資料をお持ちですか。",
+              "en": "Professor Yamada, do you have the today's meeting materials?",
+              "vi": "Giáo sư Yamada ơi, giáo sư có mang theo tài liệu cuộc họp hôm nay không ạ?"
+            },
+            {
+              "ja": "アメリカのパートナー会社のスミスさんをご存知ですか。",
+              "en": "Do you know Mr. Smith, who is from our partner company in US?",
+              "vi": "Anh/Chị có biết anh Smith ở công ty đối tác bên Mỹ không ạ?"
+            }
+          ]
         },
         {
           "n": 2,
           "t": "…さえ",
           "mEn": "even …",
-          "m": "Ngay cả / đến cả..."
+          "m": "Ngay cả / đến cả...",
+          "examples": [
+            {
+              "ja": "彼は毎日朝から晩までとても忙しく、新聞を読むひまさえもない。",
+              "en": "He is so busy every day from morning to night that he doesn't even have time to read the newspaper.",
+              "vi": "Anh ấy ngày nào cũng bận từ sáng đến tối, đến cả thời gian đọc báo cũng không có."
+            },
+            {
+              "ja": "現代の科学でさえ、解明できない現象がたくさんある。",
+              "en": "Even by today's science, there are still many phenomena we cannot explain.",
+              "vi": "Ngay cả khoa học hiện đại cũng có rất nhiều hiện tượng chưa thể giải thích được."
+            },
+            {
+              "ja": "彼は私のパソコンを壊したのに、謝りさえしなかった。",
+              "en": "He broke my PC, but he didn't even apologize to me.",
+              "vi": "Anh ta làm hỏng máy tính của tôi vậy mà đến một lời xin lỗi cũng không thèm nói."
+            }
+          ]
         },
         {
           "n": 3,
           "t": "…さえ…ば",
           "mEn": "If only … / As long as …",
-          "m": "Chỉ cần... là đủ"
+          "m": "Chỉ cần... là đủ",
+          "examples": [
+            {
+              "ja": "工場見学の時には、何も言わずにガイドの後ろについていきさえすればよい。",
+              "en": "While visiting the factory, all you have to do is to follow the guide without talking.",
+              "vi": "Khi tham quan nhà máy, bạn chỉ cần không nói gì và đi theo sau người hướng dẫn là được."
+            },
+            {
+              "ja": "帰国しても、仕事が忙しくさえなければ、日本語の勉強を続けたいと思っています。",
+              "en": "As long as my job is not busy, I think I'd like to continue studying Japanese after I go back to my country.",
+              "vi": "Dù về nước rồi, chỉ cần công việc không bận rộn thì tôi vẫn muốn tiếp tục học tiếng Nhật."
+            },
+            {
+              "ja": "静かでさえあれば、部屋が狭くてもいい。",
+              "en": "As long as it is quiet, it's ok even it is a small room.",
+              "vi": "Chỉ cần yên tĩnh thôi thì phòng có chật một chút cũng không sao."
+            },
+            {
+              "ja": "8時に出発する電車にさえ間に合えば、何時に家を出てもかまいません。",
+              "en": "As long as we can catch the train that departs at 8:00, it doesn't matter what time we leave the house.",
+              "vi": "Chỉ cần kịp chuyến tàu khởi hành lúc 8 giờ thì mấy giờ ra khỏi nhà cũng được."
+            }
+          ]
         },
         {
           "n": 4,
           "t": "…にしろ…にしろ ／ …にせよ…にせよ ／ …にしても…にしても",
           "mEn": "whether … or …",
-          "m": "Dù là... hay là..."
+          "m": "Dù là... hay là...",
+          "examples": [
+            {
+              "ja": "このプロジェクト、続けるにしろ、続けないにしろ、社長が決めたことには従わなければいけません。",
+              "en": "Whether we continue this project or not, we have to obey what our company president decides.",
+              "vi": "Dự án này dù tiếp tục hay không tiếp tục thì cũng phải tuân theo quyết định của giám đốc."
+            },
+            {
+              "ja": "この試合に勝つにしろ負けるにしろ、3位以内に入れないことはわかっている。",
+              "en": "I know we cannot be in the top three no matter we win or lose this game.",
+              "vi": "Dù thắng hay thua trận đấu này thì tôi cũng biết chắc là không thể lọt vào top 3 được."
+            },
+            {
+              "ja": "好きにしても、嫌いにしても、健康のために、野菜を食べなければなりません。",
+              "en": "You have to eat vegetables for your health, whether you like it or not.",
+              "vi": "Dù thích hay ghét thì vì sức khỏe bạn cũng phải ăn rau."
+            },
+            {
+              "ja": "バスにしろ、電車にしろ、この大雪では動けないと思うよ。",
+              "en": "Whether you take the bus or train, I don't think they can move in this heavy snow.",
+              "vi": "Dù là xe buýt hay tàu điện thì trong trận tuyết lớn thế này tôi nghĩ đều không thể chạy được đâu."
+            }
+          ]
         },
         {
           "n": 5,
           "t": "…て済む / で済む",
           "mEn": "a problem is solved by doing something",
-          "m": "Chỉ cần... là xong / giải quyết ổn thỏa"
+          "m": "Chỉ cần... là xong / giải quyết ổn thỏa",
+          "examples": [
+            {
+              "ja": "A:交通事故に遭ったと聞きましたが、大丈夫でしたか。 B:ええ。幸い、軽い怪我で済みました。",
+              "en": "I heard you were in a traffic accident, are you okay? Yeah, fortunately I was just slightly injured.",
+              "vi": "A: Tôi nghe nói bạn bị tai nạn giao thông, bạn có sao không? B: Vâng. May mắn là chỉ bị thương nhẹ thôi."
+            },
+            {
+              "ja": "終電がなくなってしまいましたが、会社の近くに住んでいる友達のうちに泊まらせてもらったおかげで、ホテルに泊まらなくて済んだ。",
+              "en": "The last train was gone. Thanks to my friend, whose house is near to my company, he let me stay at his house, so I didn't need to stay in a hotel.",
+              "vi": "Tàu cuối đã hết mất rồi, nhưng nhờ người bạn sống gần công ty cho ngủ nhờ nên tôi đã không phải tốn tiền ở khách sạn."
+            },
+            {
+              "ja": "御社が生産した商品の問題のせいで、わが社に大きな損失を招いたんだ。これは謝って済むことじゃない。",
+              "en": "The problem caused by your company's product led to a big loss to my company. This is not a problem that can be solved by mere apologies.",
+              "vi": "Do lỗi sản phẩm mà quý công ty sản xuất đã gây ra tổn thất lớn cho công ty chúng tôi. Chuyện này không phải chỉ xin lỗi suông là xong đâu."
+            },
+            {
+              "ja": "A:市販の薬で済む病気だから、わざわざ病院に行かなくてもいいよ。 B:いや。やはりちゃんと医者に診察してもらいましょう。",
+              "en": "This is an illness which can be treated by an over-the-counter medicine. I don't need to go to the hospital for this. No. Please go to see a doctor and have it examined thoroughly",
+              "vi": "A: Đây là bệnh chỉ cần uống thuốc bán sẵn ngoài hiệu là khỏi thôi, không cần mất công đi bệnh viện đâu. B: Không. Tốt nhất vẫn nên đi khám bác sĩ cẩn thận đi."
+            }
+          ]
         },
         {
           "n": 6,
           "t": "V[て-form]はならない",
           "mEn": "cannot do …",
-          "m": "Không được phép... (nghiêm cấm)"
+          "m": "Không được phép... (nghiêm cấm)",
+          "examples": [
+            {
+              "ja": "君の勝手な行動で、みんなに大きな迷惑がかかりました。これからは、絶対にこのようなことをしてはなりません。",
+              "en": "Your selfish behavior brought about many troubles to others. You mustn't do such things again.",
+              "vi": "Hành động ích kỷ của cậu đã gây phiền phức lớn cho mọi người. Từ nay về sau, tuyệt đối không được làm những chuyện như thế này nữa."
+            },
+            {
+              "ja": "今回の失敗で、そんなに弱気になってはならないよ。",
+              "en": "You shouldn't become so timid because of this failure.",
+              "vi": "Đừng vì thất bại lần này mà trở nên yếu đuối như thế nhé."
+            },
+            {
+              "ja": "法律では、これは輸入してはならないものだ。",
+              "en": "This is forbidden to import according to the law.",
+              "vi": "Theo pháp luật, đây là mặt hàng cấm nhập khẩu."
+            }
+          ]
         },
         {
           "n": 7,
           "t": "N だらけ",
           "mEn": "full of / covered with",
-          "m": "Toàn là / đầy rẫy... (thường tiêu cực)"
+          "m": "Toàn là / đầy rẫy... (thường tiêu cực)",
+          "examples": [
+            {
+              "ja": "この部屋はほこりだらけだ。何年も人が住んでいないようだね。",
+              "en": "This room is covered with dust. It seems nobody has lived here for many years.",
+              "vi": "Căn phòng này đầy bụi bặm. Có vẻ như nhiều năm rồi không có người ở."
+            },
+            {
+              "ja": "救急車は全身傷だらけの子供を病院に運んで行った。",
+              "en": "The ambulance carried the child, who was covered all over with cuts and bruises, to the hospital.",
+              "vi": "Xe cứu thương đã chở đứa trẻ khắp người đầy vết thương tới bệnh viện."
+            },
+            {
+              "ja": "彼自身も借金だらけだから、あなたにお金を貸すわけがない。",
+              "en": "He is already full of debt, so there is no way for him to lend you money.",
+              "vi": "Bản thân anh ta cũng đang nợ nần chồng chất nên không đời nào cho bạn vay tiền được đâu."
+            }
+          ]
         },
         {
           "n": 8,
           "t": "V dictionary form ばかりだ",
           "mEn": "go on (doing something)",
-          "m": "Chỉ ngày càng... (chiều hướng xấu)"
+          "m": "Chỉ ngày càng... (chiều hướng xấu)",
+          "examples": [
+            {
+              "ja": "ここ数ヶ月円の価値が下がるばかりなので、輸入企業が大変苦しんでいます。",
+              "en": "The value of the Japanese yen is getting lower and lower these months, so the importing companies are at a loss.",
+              "vi": "Mấy tháng gần đây giá trị đồng Yên cứ giảm mãi nên các doanh nghiệp nhập khẩu đang gặp rất nhiều khó khăn."
+            },
+            {
+              "ja": "この島は観光開発がされて以来、観光客が増え続け、ビーチの環境は悪くなるばかりだ。",
+              "en": "Since this island developed tourism, with tourists increasing, the beach environment is becoming worse and worse.",
+              "vi": "Từ khi hòn đảo này được phát triển du lịch, khách du lịch tiếp tục tăng lên và môi trường bãi biển ngày càng xấu đi."
+            },
+            {
+              "ja": "若い夫婦が子供を産まないことによって、少子化の問題はますます深刻化するばかりだ。",
+              "en": "Because young couples don't have children, the problem of declining birth rates is becoming more and more serious.",
+              "vi": "Do các cặp vợ chồng trẻ không sinh con, vấn đề tỷ lệ sinh giảm ngày càng trở nên nghiêm trọng hơn."
+            }
+          ]
         },
         {
           "n": 9,
           "t": "…だけでなく",
           "mEn": "not only …",
-          "m": "Không chỉ... mà còn..."
+          "m": "Không chỉ... mà còn...",
+          "examples": [
+            {
+              "ja": "京都のもみじがとてもきれいで有名です。清水寺だけでなく、円山公園のもみじもとても素晴らしいです。",
+              "en": "The autumn leaves in Kyoto are very beautiful and famous. Not only in Kiyomizu temple but the maples in Maruyama Park are also amazing.",
+              "vi": "Lá phong mùa thu ở Kyoto rất đẹp và nổi tiếng. Không chỉ ở chùa Kiyomizu mà lá phong ở công viên Maruyama cũng vô cùng tuyệt vời."
+            },
+            {
+              "ja": "彼は運動神経がとてもよくて、野球やテニスだけでなく、サッカーも上手です。",
+              "en": "He is really good at sports. He is good at not only baseball and tennis but also soccer.",
+              "vi": "Anh ấy có năng khiếu thể thao rất tốt, không chỉ bóng chày hay quần vợt mà bóng đá cũng chơi rất giỏi."
+            },
+            {
+              "ja": "田中さんは真面目なだけでなく、とても親切である。",
+              "en": "Mr. Tanaka is not only serious but also very kind.",
+              "vi": "Anh Tanaka không chỉ nghiêm túc mà còn rất tốt bụng."
+            }
+          ]
         },
         {
           "n": 10,
           "t": "N に関して(は) / に関する",
           "mEn": "In relation to … / As for …",
-          "m": "Liên quan đến..."
+          "m": "Liên quan đến...",
+          "examples": [
+            {
+              "ja": "こちらは日本語教育の現状に関する報告書です。",
+              "en": "This is the report on the situations of Japanese language education.",
+              "vi": "Đây là bản báo cáo liên quan đến thực trạng giáo dục tiếng Nhật."
+            },
+            {
+              "ja": "この本は、国際政治に関しての専門の本です。",
+              "en": "This book is a specialized book about international politics.",
+              "vi": "Cuốn sách này là sách chuyên môn về chính trị quốc tế."
+            },
+            {
+              "ja": "あの人は、自分以外のことに関してはまったく興味ないです。",
+              "en": "He cares about nothing but himself.",
+              "vi": "Người đó hoàn toàn không quan tâm đến bất cứ chuyện gì ngoài bản thân mình."
+            }
+          ]
         },
         {
           "n": 11,
           "t": "…恐れがある",
           "mEn": "It is likely that … / be in danger of",
-          "m": "Có nguy cơ / e rằng sẽ..."
+          "m": "Có nguy cơ / e rằng sẽ...",
+          "examples": [
+            {
+              "ja": "会社はお客様の個人情報を守らないと、社会的信用を失う恐れがあります。",
+              "en": "If a company doesn't protect personal data, they are in danger of losing public credibility.",
+              "vi": "Nếu công ty không bảo vệ thông tin cá nhân của khách hàng thì có nguy cơ đánh mất uy tín xã hội."
+            },
+            {
+              "ja": "彼の運転の仕方は危ないです。一人で運転させると、事故を起こす恐れがある。",
+              "en": "The way he drives is dangerous. He may cause an accident if we let him drive by himself.",
+              "vi": "Cách lái xe của anh ta rất nguy hiểm. Nếu để anh ta lái xe một mình thì có nguy cơ gây ra tai nạn."
+            },
+            {
+              "ja": "台風8号は、今夜関東地方へ近づく恐れがあります。",
+              "en": "It is likely that Typhoon No.8 will approach the Kanto area tonight.",
+              "vi": "Cơn bão số 8 có nguy cơ tiến gần vào khu vực Kanto tối nay."
+            }
+          ]
         },
         {
           "n": 12,
           "t": "N を込めて",
           "mEn": "to do something with an emotion of …",
-          "m": "Gửi gắm / chứa đựng tình cảm..."
+          "m": "Gửi gắm / chứa đựng tình cảm...",
+          "examples": [
+            {
+              "ja": "感謝の気持ちを込めて、先生に手紙を書きました。",
+              "en": "I wrote a letter to my teacher with feelings of gratitude.",
+              "vi": "Tôi đã viết thư cho thầy/cô giáo bằng tất cả lòng biết ơn."
+            },
+            {
+              "ja": "妻は愛情を込めて夫のために弁当を作った。",
+              "en": "The wife made a boxed lunch for her husband with love.",
+              "vi": "Người vợ đã làm hộp cơm trưa cho chồng bằng tất cả tình yêu thương."
+            },
+            {
+              "ja": "先週からあの登山家は登山の途中で消息がわからなくなった。家族は心を込めて彼が無事に帰ることを祈っています。",
+              "en": "That climber's whereabouts have been unknown since last week when he was climbing the mountain. His family is sincerely praying every day for his safe return.",
+              "vi": "Từ tuần trước nhà leo núi đó đã mất tích giữa chừng khi đang leo núi. Gia đình đang thành tâm cầu nguyện cho anh ấy trở về bình an."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "吉田",
+          "ja": "渡辺さん、アメリカのグッドサプライ社から連絡があって、先週届くはずだった商品がまだ届いていないそうです。グッドサプライ社の担当の方をご存知ですか。",
+          "vi": "Chị Watanabe ơi, công ty Good Supply bên Mỹ vừa liên lạc báo rằng lô hàng lẽ ra phải giao từ tuần trước đến giờ vẫn chưa tới nơi. Chị có biết người phụ trách bên công ty Good Supply không ạ?"
+        },
+        {
+          "speaker": "渡辺",
+          "ja": "ええ、本当？あの案件は全部山下君に任せたんだけど山下君は？",
+          "vi": "Hả, thật không đấy? Toàn bộ vụ đó chị đã giao hết cho cậu Yamashita rồi mà, cậu Yamashita đâu rồi?"
+        },
+        {
+          "speaker": "吉田",
+          "ja": "在庫管理のミスで工場に行きました。",
+          "vi": "Cậu ấy đến nhà máy vì có sai sót trong khâu quản lý tồn kho ạ."
+        },
+        {
+          "speaker": "渡辺",
+          "ja": "在庫管理にしろ、商品発送にしろ、改善しなければならないことだらけ、困ったねえ。吉田さん、申し訳ないんだけど、今回のグッドサプライ社への対応をお願いしてもいい？",
+          "vi": "Từ quản lý tồn kho cho đến gửi hàng, toàn là những việc cần phải cải thiện, thật rắc rối quá. Cô Yoshida, xin lỗi cô nhưng lần này cô xử lý giúp tôi vụ công ty Good Supply được không?"
+        },
+        {
+          "speaker": "吉田",
+          "ja": "はい。急いで商品を再発送します。ただ、向こうはかなり怒っているらしくて、謝って済むとは思えないのですが…",
+          "vi": "Vâng ạ. Tôi sẽ khẩn trương gửi lại hàng ngay. Tuy nhiên, có vẻ phía bên kia đang rất tức giận, tôi không nghĩ chỉ xin lỗi là xong chuyện đâu ạ..."
+        },
+        {
+          "speaker": "渡辺",
+          "ja": "グッドサプライ社はわが社の大事な取引先だから、失ってはならないのよ。ただでさえ、ここ三ヶ月で海外部の売り上げは下がるばかりだし。連絡するときに、気持ちを込めて謝るだけじゃなくて、次回の注文を受けるときには特別に割引対応をしてね。",
+          "vi": "Công ty Good Supply là đối tác quan trọng của công ty mình nên tuyệt đối không thể để mất họ được. Bình thường suốt ba tháng nay doanh thu của bộ phận nước ngoài cũng đã liên tục giảm sút rồi. Khi liên lạc, ngoài việc xin lỗi một cách chân thành, hãy áp dụng giảm giá đặc biệt khi nhận đơn hàng lần tới nữa nhé."
+        },
+        {
+          "speaker": "吉田",
+          "ja": "そうですね。今回はうちのミスで、本当に向こうに大きな迷惑をかけてしまったので、きちんと謝ります。グッドサプライ社に許してもらえるといいのですが…。",
+          "vi": "Đúng vậy ạ. Lần này là lỗi của bên mình, thực sự đã gây phiền phức lớn cho họ nên tôi sẽ xin lỗi đàng hoàng. Mong là phía Good Supply sẽ bỏ qua cho chúng ta..."
+        },
+        {
+          "speaker": "渡辺",
+          "ja": "そうだね。私からも向こうにお詫びのメールを入れるから。",
+          "vi": "Ừ nhỉ. Chị cũng sẽ gửi email xin lỗi tới phía họ."
+        },
+        {
+          "speaker": "吉田",
+          "ja": "山下さんにも、このことを伝えなくてはなりませんね。",
+          "vi": "Chúng ta cũng phải báo chuyện này cho anh Yamashita nữa nhỉ."
+        },
+        {
+          "speaker": "渡辺",
+          "ja": "うん。山下君には今回の件に関してきちんと話をしないといけないね。今回のことで、会社に大きな損失を招くおそれもあるから、会社全体でも注意しないとね。",
+          "vi": "Ừ. Phải nói chuyện nghiêm túc với cậu Yamashita về sự việc lần này mới được. Chuyện lần này còn có nguy cơ gây ra tổn thất lớn cho công ty nữa, nên toàn công ty cũng phải chú ý cẩn thận hơn."
         }
       ]
     },
@@ -5298,61 +7174,328 @@
           "n": 1,
           "t": "…なんかない",
           "mEn": "to emphasize that something is not true",
-          "m": "Làm gì có chuyện..."
+          "m": "Làm gì có chuyện...",
+          "examples": [
+            {
+              "ja": "うそをついてなんかないですよ。信じてください。",
+              "en": "I'm really not lying. Please believe me.",
+              "vi": "Tôi thật sự không hề nói dối đâu. Xin hãy tin tôi."
+            },
+            {
+              "ja": "A:ずいぶん化学の本を持っていますね。化学にとても詳しいんでしょう。\nB:わたしは化学に詳しくなんかありません。この本は兄のものです。",
+              "en": "You have so many books about chemistry. You must know a lot about chemistry, right?\nI don't have much knowledge in chemistry. Those are my brother's books.",
+              "vi": "A: Bạn có nhiều sách về hóa học quá nhỉ. Chắc bạn rất am hiểu về hóa học đúng không?\nB: Tôi chẳng am hiểu gì về hóa học đâu. Những cuốn sách này là của anh trai tôi."
+            },
+            {
+              "ja": "この仕事は退屈なんかじゃないよ。",
+              "en": "This job is not boring at all.",
+              "vi": "Công việc này hoàn toàn không nhàm chán chút nào đâu."
+            },
+            {
+              "ja": "A:あのきれいな女性は、彼女なの？\nB:彼女なんかじゃないよ。ただの友達だよ。",
+              "en": "Is that beautiful girl your girlfriend?\nShe's not my girlfriend. She's just a friend.",
+              "vi": "A: Cô gái xinh đẹp kia là bạn gái của cậu à?\nB: Không phải bạn gái đâu. Chỉ là bạn bình thường thôi."
+            }
+          ]
         },
         {
           "n": 2,
           "t": "…わけではない",
           "mEn": "It is not the case that …",
-          "m": "Không hẳn là / không phải là..."
+          "m": "Không hẳn là / không phải là...",
+          "examples": [
+            {
+              "ja": "これらの果物が全部新鮮というわけではない。",
+              "en": "Not all of these fruits are fresh.",
+              "vi": "Không phải tất cả những loại trái cây này đều tươi."
+            },
+            {
+              "ja": "仕事が忙しいと言っても、英語を勉強する暇がまったくないわけではない。",
+              "en": "Even though my job is busy, it doesn't mean that I don't have any time to study English.",
+              "vi": "Dù nói là công việc bận rộn, nhưng không hẳn là hoàn toàn không có thời gian rảnh để học tiếng Anh."
+            },
+            {
+              "ja": "彼だけが特別なわけではありません。",
+              "en": "It's not the case that only he is special.",
+              "vi": "Không phải chỉ riêng anh ấy là đặc biệt đâu."
+            }
+          ]
         },
         {
           "n": 3,
           "t": "V dictionary form わけにはいかない",
           "mEn": "… can't …",
-          "m": "Không thể nào... (vì lý do đạo đức/xã hội)"
+          "m": "Không thể nào... (vì lý do đạo đức/xã hội)",
+          "examples": [
+            {
+              "ja": "今日学校の期末テストがあるから、遅刻するわけにはいかない。",
+              "en": "Because there is a school term exam today, I can't be late.",
+              "vi": "Hôm nay ở trường có bài kiểm tra cuối kỳ nên tôi không thể đi muộn được."
+            },
+            {
+              "ja": "ここまで頑張ってきたから、今諦めるわけにはいかない。",
+              "en": "I have worked so hard up to this point, so I can't give up now.",
+              "vi": "Đã cố gắng đến tận đây rồi nên bây giờ không thể bỏ cuộc được."
+            },
+            {
+              "ja": "彼女と海外旅行に行くと約束したから、彼女をがっかりさせるわけにはいかない。",
+              "en": "I promised my girlfriend we would go travel overseas, so I can't let her down.",
+              "vi": "Tôi đã hứa với bạn gái là sẽ đi du lịch nước ngoài cùng nhau rồi, nên không thể làm cô ấy thất vọng được."
+            }
+          ]
         },
         {
           "n": 4,
           "t": "…間 / …間に",
           "mEn": "During …",
-          "m": "Trong suốt khoảng thời gian / trong lúc..."
+          "m": "Trong suốt khoảng thời gian / trong lúc...",
+          "examples": [
+            {
+              "ja": "お母さんが買い物に行っている間、子供はテレビを見ていました。",
+              "en": "While the mother was shopping, her child had been watching television.",
+              "vi": "Trong suốt lúc mẹ đi mua sắm, đứa trẻ đã xem tivi."
+            },
+            {
+              "ja": "彼女を待っている間、ずっと本を読んでいました。",
+              "en": "While waiting for her, I have been reading a book.",
+              "vi": "Trong suốt thời gian chờ cô ấy, tôi cứ đọc sách mãi."
+            },
+            {
+              "ja": "山田さんと話している間に、彼の奥さんはお茶を入れてくれました。",
+              "en": "While I was talking with Mr. Yamada, his wife made tea for me.",
+              "vi": "Trong lúc tôi đang nói chuyện với anh Yamada, vợ anh ấy đã pha trà cho tôi."
+            },
+            {
+              "ja": "ゆうべ、寝ている間に、地震があった。",
+              "en": "While I was sleeping last night, an earthquake happened.",
+              "vi": "Tối qua, trong lúc tôi đang ngủ thì đã xảy ra động đất."
+            }
+          ]
         },
         {
           "n": 5,
           "t": "V[ます-form]きる",
           "mEn": "all done",
-          "m": "Làm hoàn toàn / làm hết sạch..."
+          "m": "Làm hoàn toàn / làm hết sạch...",
+          "examples": [
+            {
+              "ja": "こんなに大きなケーキだと思わなかった。一人では食べきれないよ。",
+              "en": "I didn't think it would be such a big cake. I can't eat it all by myself.",
+              "vi": "Tôi không ngờ cái bánh lại to thế này. Một mình tôi không ăn hết nổi đâu."
+            },
+            {
+              "ja": "トイレットペーパーを全部使いきってしまった。新しいのを買ってきてくれる？",
+              "en": "The toilet paper is all used up. Can you buy a new roll?",
+              "vi": "Giấy vệ sinh dùng hết sạch rồi. Bạn đi mua cuộn mới về giúp tôi được không?"
+            },
+            {
+              "ja": "試合が終わった時に選手たちはもう疲れきっていた。",
+              "en": "When the game was over, the players were already exhausted.",
+              "vi": "Khi trận đấu kết thúc, các cầu thủ đều đã mệt rã rời rồi."
+            }
+          ]
         },
         {
           "n": 6,
           "t": "…くせに",
           "mEn": "Though / In spite of",
-          "m": "Mặc dù... thế mà lại... (chỉ trích)"
+          "m": "Mặc dù... thế mà lại... (chỉ trích)",
+          "examples": [
+            {
+              "ja": "彼はこの問題を全然わかっていないくせに、先生の前だとわかったふりをしている。",
+              "en": "Though he doesn't understand this question at all, he pretends to understand it in front of the teacher.",
+              "vi": "Anh ta chẳng hiểu gì về câu hỏi này cả, thế mà trước mặt thầy giáo lại giả vờ như mình hiểu."
+            },
+            {
+              "ja": "この服は値段が高いくせに、デザインがあまりよくない。",
+              "en": "Despite the fact this clothe is expensive, its design is not so good.",
+              "vi": "Bộ quần áo này giá đắt thế mà thiết kế lại chẳng đẹp lắm."
+            },
+            {
+              "ja": "うちの息子は暇なくせに、アルバイトもしないし、勉強もしない、毎日家でごろごろしてる。本当に困ったなあ。",
+              "en": "Despite my son having so much free time, he doesn't work a part-time job, or study. He only idles his time away at home. I am really worried.",
+              "vi": "Con trai nhà tôi rõ ràng rảnh rỗi thế mà việc làm thêm cũng không làm, học cũng không học, ngày nào cũng nằm ườn ở nhà. Thật sự đau đầu quá đi."
+            },
+            {
+              "ja": "彼女は日本語の先生のくせに、敬語が正しく使えない。",
+              "en": "Though she is a Japanese language teacher, she cannot use honorific expressions correctly.",
+              "vi": "Cô ấy là giáo viên tiếng Nhật vậy mà lại không dùng kính ngữ cho đúng được."
+            }
+          ]
         },
         {
           "n": 7,
           "t": "…ように見える",
           "mEn": "looks like",
-          "m": "Trông có vẻ như..."
+          "m": "Trông có vẻ như...",
+          "examples": [
+            {
+              "ja": "彼はとても苦しんでいるように見えます。",
+              "en": "It looks like he is suffering.",
+              "vi": "Trông anh ấy có vẻ đang rất đau khổ."
+            },
+            {
+              "ja": "この問題は易しいように見えますが、実際はそうではありませんでした。",
+              "en": "This question looks very easy, but in fact, it's not so easy.",
+              "vi": "Câu hỏi này trông có vẻ dễ, nhưng thực tế lại không phải như vậy."
+            },
+            {
+              "ja": "ラジさんは日本語が苦手なように見えますが、明日の日本語のスピーチは大丈夫でしょうか。",
+              "en": "It looks like Raj is not good at Japanese. Will he be okay for tomorrow's Japanese speech?",
+              "vi": "Anh Raj trông có vẻ không giỏi tiếng Nhật lắm, không biết bài phát biểu tiếng Nhật ngày mai có ổn không nhỉ."
+            },
+            {
+              "ja": "彼は痩せたら、別人のように見えます。",
+              "en": "After he became thin, he looks like a different person.",
+              "vi": "Anh ấy gầy đi trông như một người khác hẳn."
+            }
+          ]
         },
         {
           "n": 8,
           "t": "…ようがない",
           "mEn": "no way to …",
-          "m": "Không còn cách nào để..."
+          "m": "Không còn cách nào để...",
+          "examples": [
+            {
+              "ja": "カメラが完全に壊れてしまって、直しようがない。",
+              "en": "This camera was damaged so completely, there is no way to repair it.",
+              "vi": "Máy ảnh bị hỏng hoàn toàn rồi, không có cách nào sửa được nữa."
+            },
+            {
+              "ja": "友達と真夜中までお酒を飲んで、電車やバスもなくなってしまって、帰りようがない。",
+              "en": "I drank with my friend until midnight. The trains and buses are all gone, so there is no way to go back home.",
+              "vi": "Tôi uống rượu với bạn đến tận nửa đêm, tàu điện với xe buýt cũng hết sạch cả rồi nên không có cách nào về nhà được."
+            },
+            {
+              "ja": "あなたが出した質問の意味が分からなかったので答えようがなかった。",
+              "en": "I didn’t understand the meaning of your question, so I can't answer it.",
+              "vi": "Tôi không hiểu ý nghĩa câu hỏi bạn đưa ra nên chẳng có cách nào trả lời được."
+            }
+          ]
         },
         {
           "n": 9,
           "t": "…くらい / ぐらい",
           "mEn": "about / so … that",
-          "m": "Khoảng / đến mức..."
+          "m": "Khoảng / đến mức...",
+          "examples": [
+            {
+              "ja": "この車はいくらぐらいしたの？",
+              "en": "About how much is this car?",
+              "vi": "Chiếc ô tô này giá khoảng bao nhiêu thế?"
+            },
+            {
+              "ja": "留学ビザを取得するには3ヶ月ぐらいかかりました。",
+              "en": "It takes about 3 months to get the study visa.",
+              "vi": "Để xin được visa du học đã mất khoảng 3 tháng."
+            },
+            {
+              "ja": "5年ぐらい日本に住んでいました。",
+              "en": "I have been living in Japan for about 5 years.",
+              "vi": "Tôi đã sống ở Nhật khoảng 5 năm."
+            },
+            {
+              "ja": "彼が書いた字は読めないぐらい汚い。",
+              "en": "His handwriting is so sloppy that we can't read it.",
+              "vi": "Chữ anh ấy viết xấu đến mức không đọc nổi."
+            },
+            {
+              "ja": "あの歌手はとても人気で、コンサートのチケットは販売し始めて1時間以内に完売したぐらいだった。",
+              "en": "That singer is so popular that his concert tickets were sold out within one hour.",
+              "vi": "Ca sĩ đó nổi tiếng đến mức vé buổi hòa nhạc đã bán sạch chỉ trong vòng 1 tiếng kể từ khi mở bán."
+            },
+            {
+              "ja": "このプロジェクトが始まってから忙しくて、毎日終電まで仕事をするぐらいだ。",
+              "en": "Since this project began, it's so busy every day that I work until the last train.",
+              "vi": "Từ khi dự án này bắt đầu thì bận rộn đến mức ngày nào tôi cũng làm việc tới tận chuyến tàu cuối cùng."
+            }
+          ]
         },
         {
           "n": 10,
           "t": "V[て-form]みせる",
           "mEn": "am determined to",
-          "m": "Nhất định sẽ làm cho thấy..."
+          "m": "Nhất định sẽ làm cho thấy...",
+          "examples": [
+            {
+              "ja": "実験は何度も失敗してきましたが、今度こそ成功してみせます。",
+              "en": "Even though the experiments have failed so many times, I will be successful this time.",
+              "vi": "Thí nghiệm đã thất bại nhiều lần rồi, nhưng lần này nhất định tôi sẽ làm thành công cho mà xem."
+            },
+            {
+              "ja": "今度こそ、絶対試験に合格してみせる。",
+              "en": "I will definitely pass the exam this time.",
+              "vi": "Lần này nhất định tôi sẽ thi đỗ cho xem."
+            },
+            {
+              "ja": "周りの人に、私は絶対に医者にはなれないと言われ続けていますが、絶対いつかりっぱな医者になってみせます。",
+              "en": "I was told by the people around me that I couldn't become a doctor at all. But I am determined to become a great doctor one day.",
+              "vi": "Những người xung quanh cứ luôn nói với tôi rằng tôi tuyệt đối không thể trở thành bác sĩ đâu, nhưng một ngày nào đó nhất định tôi sẽ trở thành một bác sĩ xuất sắc cho mà xem."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "ワン",
+          "ja": "こんばんは。中国のお土産を持ってきましたよ。",
+          "vi": "Chào buổi tối. Tôi có mang quà Trung Quốc đến đây."
+        },
+        {
+          "speaker": "吉田",
+          "ja": "わざわざ持ってきてくれてありがとうございます。どうぞ座ってください。",
+          "vi": "Cảm ơn bạn đã cất công mang đến nhé. Mời bạn ngồi."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "はい。",
+          "vi": "Vâng."
+        },
+        {
+          "speaker": "吉田",
+          "ja": "ああ、すみません。",
+          "vi": "À, xin lỗi nhé."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "何かの勉強中ですか。",
+          "vi": "Bạn đang học gì à?"
+        },
+        {
+          "speaker": "吉田",
+          "ja": "いいえ、日記を書いていたんです。",
+          "vi": "Không, tôi đang viết nhật ký đấy."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "ええ。すごいですね。毎日書いているんですか？",
+          "vi": "Ồ. Giỏi quá nhỉ. Bạn viết mỗi ngày à?"
+        },
+        {
+          "speaker": "吉田",
+          "ja": "すごくなんかないですよ。それに、毎日日記を書いているわけではありません。ただ、大事なことがあった時には、書くんです。ワンさんは日記を書いていますか。",
+          "vi": "Không có gì giỏi đâu. Hơn nữa, cũng không hẳn là ngày nào tôi cũng viết nhật ký. Chỉ là khi nào có chuyện quan trọng thì tôi mới viết thôi. Bạn Vương có viết nhật ký không?"
+        },
+        {
+          "speaker": "ワン",
+          "ja": "日本に留学に来る前は書いていましたよ。日本に来てから、毎日勉強とアルバイトが忙しくて、家に帰ってきても疲れきってしまって、なかなか書けなくなりました。でも、今回の夏休みは、帰国している間に少し書きましたよ。",
+          "vi": "Trước khi sang Nhật du học thì tôi có viết đấy. Từ khi sang Nhật, ngày nào việc học và làm thêm cũng bận rộn, về đến nhà thì mệt rã rời nên mãi chẳng viết được nữa. Nhưng kỳ nghỉ hè lần này, trong thời gian về nước tôi đã viết được một chút đấy."
+        },
+        {
+          "speaker": "吉田",
+          "ja": "帰国している間、何をしていたんですか。",
+          "vi": "Trong thời gian về nước, bạn đã làm gì thế?"
+        },
+        {
+          "speaker": "ワン",
+          "ja": "母と桂林というところに旅行に行きました。歴史、文化と自然景観に恵まれているところです。特に、船に乗っている時に両岸に見えた山が美しくて、とても印象に残っています。ある山は象の鼻のように見えたり、ある山は馬が走っているように見えたり、動物のような形をした珍しい岩山がたくさんありました。",
+          "vi": "Tôi đã đi du lịch cùng mẹ đến một nơi gọi là Quế Lâm. Đó là nơi được ưu đãi về lịch sử, văn hóa và cảnh quan thiên nhiên. Đặc biệt, khi đi thuyền, những ngọn núi nhìn thấy ở hai bên bờ sông rất đẹp, để lại ấn tượng rất sâu sắc trong tôi. Có ngọn núi trông giống như vòi voi, có ngọn núi lại trông như con ngựa đang chạy, có rất nhiều núi đá kỳ thú mang hình dáng giống các loài động vật."
+        },
+        {
+          "speaker": "吉田",
+          "ja": "ええ、素晴らしいところですね。わたしも行ってみたいです。",
+          "vi": "Ồ, đúng là một nơi tuyệt vời nhỉ. Tôi cũng muốn thử đến đó xem sao."
         }
       ]
     },
@@ -5921,61 +8064,368 @@
           "n": 1,
           "t": "…っけ",
           "mEn": "…, is it?",
-          "m": "...nhỉ? / ...ấy nhỉ? (xác nhận trí nhớ)"
+          "m": "...nhỉ? / ...ấy nhỉ? (xác nhận trí nhớ)",
+          "examples": [
+            {
+              "ja": "駅前のケーキ屋さんは何時までやってたっけ。",
+              "en": "Until what time is the cake shop in front of the station open?",
+              "vi": "Tiệm bánh ngọt trước nhà ga mở cửa đến mấy giờ nhỉ?"
+            },
+            {
+              "ja": "娘:お父さん、明日はまた一日中忙しいんだっけ。\n父:いいや、早く家に帰れると思うよ。",
+              "en": "Dad, did you say you were still going to be busy for the entire day tomorrow?\nNo, I think I can come back home early.",
+              "vi": "Con gái: Bố ơi, ngày mai bố lại bận cả ngày à?\nBố: Không đâu, bố nghĩ bố có thể về nhà sớm đấy."
+            },
+            {
+              "ja": "あの映画は退屈だったっけ。",
+              "en": "That is a boring movie, isn't it?",
+              "vi": "Bộ phim đó chán lắm đúng không nhỉ?"
+            },
+            {
+              "ja": "A:妹さんの美咲ちゃんは、今高校生だっけ？\nB:ええ。そうよ。",
+              "en": "Your younger sister Misaki is a high school student now, isn't she?\nYeah, she is.",
+              "vi": "A: Em gái cậu là bé Misaki bây giờ đang học cấp ba rồi nhỉ?\nB: Ừ, đúng rồi đấy."
+            }
+          ]
         },
         {
           "n": 2,
           "t": "もの / もん",
           "mEn": "Because …",
-          "m": "Tại vì... mà (biện minh, thân mật)"
+          "m": "Tại vì... mà (biện minh, thân mật)",
+          "examples": [
+            {
+              "ja": "A:どうして昨日の会議に参加しなかったの？\nB:だって、誰も知らせてくれなかったんだもの。",
+              "en": "Why didn't you attend the meeting yesterday?\nBecause nobody informed me about it.",
+              "vi": "A: Sao hôm qua cậu không tham gia cuộc họp thế?\nB: Tại vì chẳng có ai báo cho tớ biết cả."
+            },
+            {
+              "ja": "A:あの子のわがままを毎回許しちゃだめだよ。\nB:しょうがないよ。ただの子どもなんだもん。",
+              "en": "You can't ignore that child's selfish behavior every time.\nIt can't be helped. He's just a kid.",
+              "vi": "A: Lần nào cũng chiều theo tính ích kỷ của đứa bé đó là không được đâu.\nB: Đành chịu thôi. Nó chỉ là trẻ con thôi mà."
+            },
+            {
+              "ja": "A:あれ？今日はデートに行くんじゃないの？どうして家にいるの？\nB:デートはなくなったよ。だって昨日彼とけんかしたばかりだもん。",
+              "en": "Huh? You are going on a date today, aren't you? Why you are still at home?\nI canceled the date. Because I just had an argument with my boyfriend yesterday.",
+              "vi": "A: Ủa? Hôm nay cậu đi hẹn hò cơ mà? Sao lại ở nhà thế?\nB: Buổi hẹn hủy rồi. Tại hôm qua tớ mới cãi nhau với anh ấy xong mà."
+            }
+          ]
         },
         {
           "n": 3,
           "t": "ものだ",
           "mEn": "common things or a natural condition",
-          "m": "Vốn dĩ là / thường là (chân lý tự nhiên)"
+          "m": "Vốn dĩ là / thường là (chân lý tự nhiên)",
+          "examples": [
+            {
+              "ja": "日本の夏は暑いものだ。",
+              "en": "Summer in Japan is hot.",
+              "vi": "Mùa hè ở Nhật Bản vốn dĩ rất nóng."
+            },
+            {
+              "ja": "人に助けてもらった時は、お礼を言うものだ。",
+              "en": "It is natural to thank people when they help you.",
+              "vi": "Khi được người khác giúp đỡ thì đương nhiên phải nói lời cảm ơn."
+            },
+            {
+              "ja": "学校で先生に会ったら、挨拶するものだ。",
+              "en": "It is common to greet teachers when you meet them at school.",
+              "vi": "Ở trường khi gặp thầy cô giáo thì phải chào hỏi."
+            },
+            {
+              "ja": "子どものころは田舎にある家の近くの川でよく遊んだものだ。",
+              "en": "When I was a child, I used to play in the river near my home in the countryside.",
+              "vi": "Hồi còn nhỏ tôi thường hay chơi ở con sông gần nhà dưới quê."
+            },
+            {
+              "ja": "小学生の時、宿題をやらないで、よく母に叱られたものだ。",
+              "en": "When I was in elementary school, I was always scolded by my mom for not doing my homework.",
+              "vi": "Hồi tiểu học, vì không làm bài tập về nhà nên tôi thường xuyên bị mẹ mắng."
+            },
+            {
+              "ja": "学生時代に、よく友達とバスケットボールをしたものだ。今はバスケはまったくやっていないよ。",
+              "en": "In my school days, I used to play basketball with my friends. Now I don't play basketball at all.",
+              "vi": "Thời sinh viên tôi từng hay chơi bóng rổ cùng bạn bè lắm. Bây giờ thì chẳng chơi bóng rổ chút nào nữa."
+            },
+            {
+              "ja": "A:葵ちゃんは何歳になったの？\nB:もう5歳になったよ。\nA:ええ。時間が経つのは早いものだ。",
+              "en": "How old is Aoi now?\nShe is already 5 years old.\nWow! How fast the time goes!",
+              "vi": "A: Bé Aoi được mấy tuổi rồi nhỉ?\nB: Đã 5 tuổi rồi đấy.\nA: Ôi, thời gian trôi qua thật nhanh quá."
+            },
+            {
+              "ja": "ええ！この生け花、上手なものですね。さすが先生です。",
+              "en": "Wow! This flower arrangement is great! No wonder you're a flower arrangement teacher.",
+              "vi": "Ồ! Bình hoa cắm nghệ thuật này khéo thật đấy. Đúng là cô giáo có khác."
+            },
+            {
+              "ja": "あの人は自分ができないくせに、よく他の人の文句を言うもんだ。",
+              "en": "How dare that person often complain of other people though he cannot do it by himself!",
+              "vi": "Người đó bản thân chẳng làm được mà lại hay than phiền, chê trách người khác thật đấy!"
+            },
+            {
+              "ja": "どうにか私たちのプロジェクトを成功させたいものだ。",
+              "en": "I do wish our project success.",
+              "vi": "Tôi thật sự mong bằng mọi giá có thể làm cho dự án của chúng ta thành công."
+            },
+            {
+              "ja": "今年のクリスマスはドイツへ旅行に行きたいものだ。",
+              "en": "I really want to go travel to Germany this Christmas.",
+              "vi": "Giáng sinh năm nay tôi rất muốn đi du lịch sang Đức."
+            },
+            {
+              "ja": "あの事件の犯人はまだ逃走中だ。本当に早く捕まえてほしいものだ。",
+              "en": "That culprit is still on the run. I really hope he will be arrested soon.",
+              "vi": "Hung thủ của vụ án đó vẫn đang bỏ trốn. Thật sự mong hắn sớm bị bắt giữ."
+            }
+          ]
         },
         {
           "n": 4,
           "t": "…やら…やら",
           "mEn": "such as … and …",
-          "m": "Nào là... nào là..."
+          "m": "Nào là... nào là...",
+          "examples": [
+            {
+              "ja": "昨日双子の姉妹を見ました。どちらが姉やら妹やら全然わかりません。",
+              "en": "Yesterday I saw twin sisters. I cannot tell which one is the elder sister, and which one is the younger sister at all.",
+              "vi": "Hôm qua tôi đã thấy hai chị em sinh đôi. Chẳng thể nào phân biệt được ai là chị ai là em cả."
+            },
+            {
+              "ja": "昨日は久しぶりの同窓会だった。飲むやら歌うやらで大盛り上がりだったよ。",
+              "en": "For the first time in a long while, there was a class reunion yesterday. We drank and sang and it was a blast.",
+              "vi": "Hôm qua là buổi họp lớp sau bao lâu mới có. Nào uống nào hát, không khí sôi nổi lắm."
+            },
+            {
+              "ja": "あの夫婦は、テニスやらピアノやらを息子に習わせたいようだ。",
+              "en": "That couple seems to want to have their son learn things like tennis and piano.",
+              "vi": "Cặp vợ chồng đó có vẻ muốn cho con trai học nào là tennis nào là piano."
+            }
+          ]
         },
         {
           "n": 5,
           "t": "…てもしかた(が)ない / てもしょうがない",
           "mEn": "It is no use that …",
-          "m": "Có làm... cũng vô ích thôi"
+          "m": "Có làm... cũng vô ích thôi",
+          "examples": [
+            {
+              "ja": "もうトラブルになってしまったから、今後悔してもしかたがありません。きちんと対応しなければなりません。",
+              "en": "It already has become trouble, so it's no use feeling regret. You just have to deal with it.",
+              "vi": "Chuyện rắc rối cũng đã xảy ra rồi, bây giờ có hối hận cũng chẳng ích gì. Phải xử lý cho đàng hoàng thôi."
+            },
+            {
+              "ja": "高橋社長が決めたことだから、私がしゃべってもしょうがないと思って、会議で何も言わなかった。",
+              "en": "Since it was decided by company president Takahashi, I thought it Would be useless even if I spoke, so I didn't say anything in the meeting.",
+              "vi": "Vì đó là chuyện do giám đốc Takahashi đã quyết định rồi, nên tôi nghĩ mình có nói gì cũng vô ích và đã không phát biểu gì trong cuộc họp."
+            },
+            {
+              "ja": "母：うちの子が1人で留学に行って大丈夫かな。\n父：もう行くことが決まったのだから、心配してもしょうがない。あの子を信じて、応援してあげようよ。",
+              "en": "Mother: Will our child be okay going abroad to study by himself?\nFather: Since it's been decided that he will go, there is no point in worrying. Letʼs trust and support him.",
+              "vi": "Mẹ: Con nhà mình đi du học một mình liệu có ổn không nhỉ.\nBố: Việc đi đã quyết định rồi, có lo lắng cũng chẳng ích gì đâu. Hãy tin tưởng và ủng hộ con nhé."
+            }
+          ]
         },
         {
           "n": 6,
           "t": "…ぶり",
           "mEn": "after an interval of / one's way of",
-          "m": "Sau bao lâu mới lại... / cung cách..."
+          "m": "Sau bao lâu mới lại... / cung cách...",
+          "examples": [
+            {
+              "ja": "今年の夏休み、日本に留学しているラジさんは5年ぶりにインドに戻った。",
+              "en": "This summer vacation, Raj, who is studying in Japan, went back to India for the first time in 5 years.",
+              "vi": "Kỳ nghỉ hè năm nay, anh Raj đang du học tại Nhật đã trở về Ấn Độ lần đầu tiên sau 5 năm."
+            },
+            {
+              "ja": "山田さんは働きぶりがとてもよく、社長に褒められました。",
+              "en": "Mr. Yamada works very hard, so he was praised by the company president.",
+              "vi": "Anh Yamada làm việc rất tốt nên đã được giám đốc khen ngợi."
+            },
+            {
+              "ja": "彼の話しぶりが気に入らない。",
+              "en": "I don't like the way he talks.",
+              "vi": "Tôi không thích cách nói chuyện của anh ta."
+            }
+          ]
         },
         {
           "n": 7,
           "t": "N にかわって / にかわり",
           "mEn": "instead of / on behalf of",
-          "m": "Thay mặt / thay thế cho..."
+          "m": "Thay mặt / thay thế cho...",
+          "examples": [
+            {
+              "ja": "ただいま山下が外出しておりますので、山下にかわりまして、私が対応させていただきます。",
+              "en": "Mr. Yamashita is currently out of the office; please allow me to deal with it instead.",
+              "vi": "Hiện tại anh Yamashita đang đi ra ngoài, nên xin phép cho tôi thay mặt anh Yamashita tiếp nhận và xử lý ạ."
+            },
+            {
+              "ja": "部長にかわり、わたしが説明いたします。",
+              "en": "Let me explain it on behalf of the manager.",
+              "vi": "Thay mặt trưởng phòng, tôi xin phép được giải thích ạ."
+            },
+            {
+              "ja": "来週の出張は大阪にかわって、広島に行くことになったんだ。",
+              "en": "Next week's business trip destination was changed from Osaka to Hiroshima.",
+              "vi": "Chuyến công tác tuần tới đã đổi từ Osaka sang đi Hiroshima rồi."
+            }
+          ]
         },
         {
           "n": 8,
           "t": "N において / における",
           "mEn": "at / on / in this case",
-          "m": "Tại / ở / trong (văn viết)"
+          "m": "Tại / ở / trong (văn viết)",
+          "examples": [
+            {
+              "ja": "明日、営業部の会議は第1会議室において行われます。",
+              "en": "The sales department meeting will be held in meeting room No.1 tomorrow.",
+              "vi": "Ngày mai, cuộc họp của phòng kinh doanh sẽ được tổ chức tại phòng họp số 1."
+            },
+            {
+              "ja": "わが社が新開発した扇風機は、デザインにおいて、ほかの会社の扇風機よりずっと優れています。",
+              "en": "The new electric fan that our company recently developed is much better than other companies' ones in terms of design.",
+              "vi": "Chiếc quạt điện mà công ty chúng tôi mới phát triển vượt trội hơn hẳn quạt của các công ty khác về mặt thiết kế."
+            },
+            {
+              "ja": "わたしは博士課程で、宇宙における生命を研究しています。",
+              "en": "I am researching life in the universe for my doctoral studies.",
+              "vi": "Tôi đang nghiên cứu về sự sống trong vũ trụ ở bậc tiến sĩ."
+            }
+          ]
         },
         {
           "n": 9,
           "t": "…に対して / に対する",
           "mEn": "towards / regarding / in contrast with",
-          "m": "Đối với / trái ngược với..."
+          "m": "Đối với / trái ngược với...",
+          "examples": [
+            {
+              "ja": "あのレストランのウェイターはお客さんに対する態度がとても悪い。もう二度とあそこには行かない。",
+              "en": "The waiter in that restaurant has a very bad attitude to the customers. I will never go there.",
+              "vi": "Người phục vụ ở nhà hàng đó có thái độ đối với khách hàng rất tệ. Tôi sẽ không bao giờ quay lại đó nữa."
+            },
+            {
+              "ja": "兄がとても痩せているのに対して、弟はとても太っている。",
+              "en": "My elder brother is very thin, whereas my younger brother is fat.",
+              "vi": "Trong khi anh trai rất gầy thì em trai lại rất béo."
+            },
+            {
+              "ja": "今回の旅行代は1人に対して50,000円かかります。",
+              "en": "The travel fee this time is 50,000 yen per person.",
+              "vi": "Chi phí chuyến du lịch lần này tốn 50.000 yên cho mỗi người."
+            },
+            {
+              "ja": "親に対して、ずっと感謝の気持ちを持っています。",
+              "en": "I have always had feelings of gratitude to my parents.",
+              "vi": "Đối với cha mẹ, tôi luôn mang trong mình lòng biết ơn."
+            }
+          ]
         },
         {
           "n": 10,
           "t": "…がる",
           "mEn": "somebody wants to do something",
-          "m": "Tỏ ra / có vẻ muốn... (ngôi thứ 3)"
+          "m": "Tỏ ra / có vẻ muốn... (ngôi thứ 3)",
+          "examples": [
+            {
+              "ja": "うちの犬はテーブルの上に置いてある焼肉をほしがっている。",
+              "en": "My dog really wants the grilled meat on the table.",
+              "vi": "Con chó nhà tôi đang thèm món thịt nướng đặt trên bàn."
+            },
+            {
+              "ja": "あの子は箱の中身を見たがっている。",
+              "en": "That kid wants to see what is in the box.",
+              "vi": "Đứa bé kia đang muốn xem bên trong chiếc hộp có gì."
+            },
+            {
+              "ja": "何か質問があったら、恥ずかしがらずにわたしに聞いてください。",
+              "en": "If you have any questions, please ask me without feeling embarrassed.",
+              "vi": "Nếu có câu hỏi gì, xin đừng ngại ngùng mà hãy hỏi tôi nhé."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "安藤",
+          "ja": "前回リンさんといつ会いましたっけ。",
+          "vi": "Lần trước mình gặp Lin vào lúc nào nhỉ?"
+        },
+        {
+          "speaker": "ワン",
+          "ja": "一年前ですかね。時間が経つのは早いものですね。リンさんが台湾に戻ってからずっと会っていません。一年ぶりに会えるので嬉しいです。",
+          "vi": "Chắc là một năm trước nhỉ. Thời gian trôi qua thật nhanh quá. Từ khi Lin về Đài Loan đến giờ chúng ta vẫn chưa gặp lại. Lâu rồi mới được gặp lại sau một năm nên tôi vui lắm."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "リンさん、こっち、こっち。",
+          "vi": "Lin ơi, bên này, bên này."
+        },
+        {
+          "speaker": "リン",
+          "ja": "ああ、久しぶり！やっと会えたね。",
+          "vi": "À, lâu rồi không gặp! Cuối cùng cũng gặp được nhau rồi."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "リンさん、お久しぶりです。",
+          "vi": "Lin, lâu rồi không gặp chị ạ."
+        },
+        {
+          "speaker": "リン",
+          "ja": "待たせちゃってごめんなさい。電車が大幅に遅れちゃって。",
+          "vi": "Xin lỗi vì đã để mọi người phải đợi nhé. Tàu điện bị trễ khá lâu mất rồi."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "大丈夫ですよ。道に迷ったんじゃないかと思いました。",
+          "vi": "Không sao đâu ạ. Tôi cứ tưởng chị bị lạc đường chứ."
+        },
+        {
+          "speaker": "リン",
+          "ja": "ううん、人身事故の影響で電車が遅れてたんだ。",
+          "vi": "Không phải đâu, do ảnh hưởng của tai nạn đường sắt nên tàu bị trễ đấy."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "ああ、今朝のニュースで見たよ。その人身事故の影響で、一部運転見合わせみたいだね。",
+          "vi": "À, sáng nay tớ có xem trên tin tức đấy. Có vẻ như do ảnh hưởng của vụ tai nạn đó nên một số tuyến bị tạm ngừng chạy."
+        },
+        {
+          "speaker": "リン",
+          "ja": "私が電車に乗った時にはもう動いてたんだけど…。ただ、走るスピードがとても遅かったんだ。",
+          "vi": "Lúc tớ lên tàu thì tàu cũng chạy lại rồi, nhưng mà… chỉ có điều tốc độ chạy rất chậm."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "本当に電車が遅れると、困りますよね。でもそういう時は焦ってもしかたがありませんね。",
+          "vi": "Đúng là khi tàu điện bị trễ thì phiền phức thật đấy nhỉ. Nhưng những lúc như thế có sốt ruột cũng chẳng ích gì đâu."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "リンさんは台湾に戻ってから、どんな仕事をしているの。",
+          "vi": "Lin từ khi về Đài Loan đang làm công việc gì thế?"
+        },
+        {
+          "speaker": "リン",
+          "ja": "今は、日本語学校で日本語の教師をしてるんだ。先月は授業の準備やら生徒の日本語能力試験の復習やらですごく忙しかったんだけど、今月は休みをもらったから、わたしにかわって、ほかの先生が授業をしてくれてるよ。",
+          "vi": "Hiện tại mình đang làm giáo viên tiếng Nhật tại một trường tiếng Nhật. Tháng trước vừa chuẩn bị bài giảng vừa ôn tập kỳ thi năng lực tiếng Nhật cho học sinh nên bận rộn lắm, nhưng tháng này mình xin nghỉ phép nên có giáo viên khác dạy thay cho mình rồi."
+        },
+        {
+          "speaker": "安藤",
+          "ja": "そうなんですか。自分が勉強してきたことを他の人に伝えるのは本当に素敵な仕事だと思います。",
+          "vi": "Vậy ạ. Tôi nghĩ việc truyền đạt lại những điều mình đã học cho người khác thực sự là một công việc tuyệt vời."
+        },
+        {
+          "speaker": "リン",
+          "ja": "わたしもそう思う。生徒たちは日本に留学に行きたがってるよ。",
+          "vi": "Mình cũng nghĩ thế. Các học sinh đều rất muốn sang Nhật du học đấy."
+        },
+        {
+          "speaker": "ワン",
+          "ja": "そうなんだ。ああ、ずっとしゃべってばかりで、リンさんはまだ何も注文していなかったね。すみません…。",
+          "vi": "Ra là vậy. À, nãy giờ toàn mải nói chuyện mà Lin vẫn chưa gọi món gì cả nhỉ. Xin lỗi nhé…"
         }
       ]
     }

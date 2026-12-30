@@ -88,7 +88,7 @@ async function main() {
   }
 
   for (const j of hankan.jlpt) {
-    assert.ok(j.level === 'N5' || j.level === 'N4' || j.level === 'N3', `JLPT vocab out of N5-N3 scope: ${j.id} (${j.level})`);
+    assert.ok(j.level === 'N5' || j.level === 'N4' || j.level === 'N3' || j.level === 'N2', `JLPT vocab out of N5-N2 scope: ${j.id} (${j.level})`);
     assert.ok(Array.isArray(j.sources) && j.sources.length > 0, `JlptWord missing sources: ${j.id}`);
   }
   for (const jg of jlptGrammar) {
@@ -368,9 +368,11 @@ async function main() {
   assert.ok(/\byou\b/i.test(jlptMap.get('ja:あなた')?.mEn ?? ''), `Wrong/missing JMdict mEn on ja:あなた: ${jlptMap.get('ja:あなた')?.mEn}`);
   assert.ok(/\bfall\b/i.test(jlptMap.get('ja:降ります')?.mEn ?? '') && /\bdescend\b/i.test(jlptMap.get('ja:降ります')?.mEn ?? ''), `Missing multi-reading JMdict mEn on ja:降ります`);
   assert.ok(
-    Array.isArray(curriculum.n3VocabAnchors) && curriculum.n3VocabAnchors.length === 10,
-    `Expected 10 n3VocabAnchors, got ${curriculum.n3VocabAnchors?.length}`,
+    Array.isArray(curriculum.n3VocabAnchors) && curriculum.n3VocabAnchors.length === 20,
+    `Expected 20 n3VocabAnchors (10 N3 + 10 N2), got ${curriculum.n3VocabAnchors?.length}`,
   );
+  const n2VocabWords = hankan.jlpt.filter((j: any) => j.level === 'N2');
+  assert.ok(n2VocabWords.length >= 600, `Expected >=600 Udemy N2 vocab words, got ${n2VocabWords.length}`);
   const n3WordIdSet = new Set<string>(n3VocabWords.map((j: any) => j.id));
   const n3VocabMaps = hankan.mappings.filter((m: any) => n3WordIdSet.has(m.jlptId));
   assert.ok(n3VocabMaps.length >= 130, `Expected >=130 Tier-1 N3 vocab mappings, got ${n3VocabMaps.length}`);

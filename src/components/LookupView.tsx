@@ -193,7 +193,7 @@ export function LookupView({
           />
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="grid grid-cols-2 items-center gap-2 sm:flex sm:flex-wrap">
           <select
             aria-label="Lọc cấp độ HSK"
             value={hskFilter}
@@ -201,7 +201,7 @@ export function LookupView({
               setHskFilter(e.target.value as HskLevel | 'all');
               resetPaging();
             }}
-            className={SELECT_CLS}
+            className={`${SELECT_CLS} h-10 w-full sm:w-auto`}
           >
             <option value="all">HSK: Tất cả</option>
             {HSK_LEVELS.map((l) => (
@@ -218,7 +218,7 @@ export function LookupView({
               setJlptFilter(e.target.value as JlptLevel | 'all');
               resetPaging();
             }}
-            className={SELECT_CLS}
+            className={`${SELECT_CLS} h-10 w-full sm:w-auto`}
           >
             <option value="all">JLPT: Tất cả</option>
             {JLPT_LEVELS.map((l) => (
@@ -235,7 +235,7 @@ export function LookupView({
               setKindFilter(e.target.value as KindFilter);
               resetPaging();
             }}
-            className={SELECT_CLS}
+            className={`${SELECT_CLS} h-10 w-full sm:w-auto`}
           >
             <option value="all">Loại: Tất cả</option>
             <option value="cognate">Đồng gốc (Cognate)</option>
@@ -243,14 +243,27 @@ export function LookupView({
             <option value="semantic">Cùng nghĩa (Semantic)</option>
             {customCount > 0 && <option value="custom">Tùy chỉnh</option>}
             <option value="unmapped_hsk">Chưa map — HSK</option>
-            <option value="unmapped_jlpt">Chưa map — JLPT N5–N3</option>
+            <option value="unmapped_jlpt">Chưa map — JLPT N5–N2</option>
           </select>
+
+          {kindFilter !== 'unmapped_hsk' && kindFilter !== 'unmapped_jlpt' && unaddedMappings.length > 0 && (
+            <Button
+              type="button"
+              size="sm"
+              className="h-10 w-full justify-center sm:ml-auto sm:w-auto"
+              onClick={() => onBulkAddSrs(unaddedMappings.slice(0, 20))}
+            >
+              <Plus className="size-3.5" />
+              Thêm {Math.min(20, unaddedMappings.length)} SRS
+            </Button>
+          )}
 
           {hasFilters && (
             <Button
               type="button"
               size="sm"
               variant="ghost"
+              className="col-span-2 h-9 w-full justify-center sm:col-span-1 sm:w-auto"
               onClick={() => {
                 setQuery('');
                 setHskFilter('all');
@@ -263,18 +276,6 @@ export function LookupView({
               Xóa lọc
             </Button>
           )}
-
-          {kindFilter !== 'unmapped_hsk' && kindFilter !== 'unmapped_jlpt' && unaddedMappings.length > 0 && (
-            <Button
-              type="button"
-              size="sm"
-              className="ml-auto"
-              onClick={() => onBulkAddSrs(unaddedMappings.slice(0, 20))}
-            >
-              <Plus className="size-3.5" />
-              Thêm {Math.min(20, unaddedMappings.length)} SRS
-            </Button>
-          )}
         </div>
       </div>
 
@@ -283,7 +284,7 @@ export function LookupView({
         <div className="overflow-hidden rounded-xl border border-border bg-card">
           <div className="hidden grid-cols-2 border-b border-border bg-muted/60 text-[11px] font-semibold uppercase tracking-wide md:grid">
             <div className="px-4 py-2.5 text-zh">Tiếng Trung · HSK</div>
-            <div className="border-l border-border-subtle px-4 py-2.5 text-ja">Tiếng Nhật · JLPT N5–N3</div>
+            <div className="border-l border-border-subtle px-4 py-2.5 text-ja">Tiếng Nhật · JLPT N5–N2</div>
           </div>
 
           <div className="divide-y divide-border-subtle">

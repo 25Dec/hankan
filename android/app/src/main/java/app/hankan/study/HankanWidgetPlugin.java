@@ -30,11 +30,12 @@ public class HankanWidgetPlugin extends Plugin {
         HankanCompactWidgetProvider.refreshAll(getContext());
         HankanLargeWidgetProvider.refreshAll(getContext());
 
-        if (WidgetStore.isLockscreenEnabled(getContext())) {
-            StudyRotationWorker.schedule(getContext(), WidgetStore.getIntervalMinutes(getContext()));
+        StudyRotationWorker.schedule(getContext(), WidgetStore.getIntervalMinutes(getContext()));
+        ScreenOnStudyService.syncState(getContext());
+
+        if (WidgetStore.isLockscreenEnabled(getContext()) || WidgetStore.isRemindOnScreenOn(getContext())) {
             LockscreenStudyHelper.showOrUpdate(getContext(), false);
         } else {
-            StudyRotationWorker.schedule(getContext(), WidgetStore.getIntervalMinutes(getContext()));
             LockscreenStudyHelper.cancel(getContext());
         }
         call.resolve();

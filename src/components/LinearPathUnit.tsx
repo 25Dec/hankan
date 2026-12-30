@@ -234,7 +234,7 @@ export function LinearPathUnit({
                       </span>
                       <span>→</span>
                       <span className="font-semibold text-ja">
-                        Từ vựng N3 · Bài {anchor.lesson} (Udemy)
+                        Từ vựng {anchor.jlptLevel ?? 'N3'} · Bài {anchor.lesson} (Udemy)
                       </span>
                       <span className="tabular-nums text-[11px]">
                         · {anchor.vocabCount} từ
@@ -362,7 +362,7 @@ export function LinearPathUnit({
               }
               if (node.n3VocabStep) {
                 const { anchor } = node.n3VocabStep;
-                return `N3 · ${anchor.vocabCount} từ${anchor.mappedHskCount > 0 ? ` · ${anchor.mappedHskCount} map HSK` : ''}`;
+                return `${anchor.jlptLevel ?? 'N3'} · ${anchor.vocabCount} từ${anchor.mappedHskCount > 0 ? ` · ${anchor.mappedHskCount} map HSK` : ''}`;
               }
               if (node.n3Step) {
                 const { anchor } = node.n3Step;

@@ -18,6 +18,7 @@ import {
   VOCAB_MAPPING_SCORE_OVERRIDES,
 } from './audit-overrides.ts';
 import {
+  N2_VOCAB_ANCHOR_PLANS,
   N3_COGNATE_NUANCE_NOTES,
   N3_COGNATE_VI_SYNONYMS,
   N3_FALSE_FRIEND_NOTES,
@@ -43,8 +44,8 @@ import {
 
 type HskLevel = 'HSK 1' | 'HSK 2' | 'HSK 3' | 'HSK 4' | 'HSK 5' | 'HSK 6';
 type MinnaJlptLevel = 'N5' | 'N4';
-type JlptLevel = 'N5' | 'N4' | 'N3';
-type JlptGrammarLevel = 'N5' | 'N4' | 'N3';
+type JlptLevel = 'N5' | 'N4' | 'N3' | 'N2';
+type JlptGrammarLevel = 'N5' | 'N4' | 'N3' | 'N2';
 type MappingStatus = 'mapped' | 'unmapped';
 type UnmappedReason = 'outside_n5_n4_scope' | 'no_n5_n4_equivalent';
 type MappingKind = 'cognate' | 'false_friend' | 'semantic' | 'custom';
@@ -114,7 +115,8 @@ interface YouTubeSourceRef {
     | 'PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn'
     | 'local-n3-dung-mori'
     | 'local-n3-suki-part1'
-    | 'udemy-n3-vocab';
+    | 'udemy-n3-vocab'
+    | 'udemy-n2-vocab';
   playlistTitle: string;
   jlptLevel: JlptGrammarLevel;
   kind: 'vocab' | 'grammar';
@@ -379,6 +381,7 @@ interface JlptPathAnchor {
 interface N3VocabPathAnchor {
   id: string;
   lesson: number;
+  jlptLevel?: 'N3' | 'N2';
   titleJa: string;
   titleEn: string;
   afterHskLessonId: string;
@@ -428,7 +431,7 @@ const COURSE_ORDER: Record<CourseraSourceRef['courseSlug'], number> = {
   'chinese-for-hsk5': 6,
   'chinese-for-hsk-6': 7,
 };
-const JLPT_ORDER: Record<JlptLevel, number> = { N5: 1, N4: 2, N3: 3 };
+const JLPT_ORDER: Record<JlptLevel, number> = { N5: 1, N4: 2, N3: 3, N2: 4 };
 const CJK_RE = /[\u3400-\u9fff\uf900-\ufaff]/;
 
 const SHINJITAI_TO_TRAD: Record<string, string> = {
@@ -1837,6 +1840,54 @@ async function main() {
     }
   }
 
+  // Ingest Udemy Online Japanese N2 Course vocabulary (additive: preserve existing N5/N4/N3 IDs & levels)
+  const udemyN2Course = await readJsonIfExists<{
+    source: { courseTitle: string; courseUrl: string };
+    lessons: Array<{
+      lesson: number;
+      titleJa: string;
+      titleEn: string;
+      vocab: Array<{ n: number; w: string; r: string; pos: string; m: string; mEn: string; hskId?: string }>;
+    }>;
+  }>(join(OUT_DIR, 'n2-vocab-course.json'));
+
+  if (udemyN2Course) {
+    for (const lesson of udemyN2Course.lessons) {
+      const srcRef: YouTubeSourceRef = {
+        playlistId: 'udemy-n2-vocab',
+        playlistTitle: udemyN2Course.source.courseTitle,
+        jlptLevel: 'N2',
+        kind: 'vocab',
+        videoIndex: lesson.lesson,
+        videoId: `udemy-n2-l${lesson.lesson}`,
+        videoTitle: `Online Japanese N2 · Bài ${lesson.lesson}`,
+        videoUrl: udemyN2Course.source.courseUrl,
+        channel: 'Attain Corporation (Udemy)',
+        extractionMethod: 'pdf_textbook',
+      };
+      for (const v of lesson.vocab) {
+        const w = v.w.trim();
+        if (!w) continue;
+        const mEn = v.mEn?.trim() || '';
+        const existing = jlptByWord.get(w);
+        if (existing) {
+          if (mEn && !existing.mEn) existing.mEn = mEn;
+          continue;
+        }
+        jlptByWord.set(w, {
+          id: `ja:${w}`,
+          w,
+          r: v.r.trim(),
+          hv: computeJlptHanViet(w, kanjiMap, rawHanzi, toSimpChar),
+          m: v.m.trim(),
+          ...(mEn ? { mEn } : {}),
+          level: 'N2',
+          sources: [srcRef],
+        });
+      }
+    }
+  }
+
   // Backfill English glosses for remaining N5-N4 JLPT entries from compact JMdict map (EDRDG, CC BY-SA 4.0)
   const jmdictJlptEn = await readJsonIfExists<{ entries?: Record<string, string> }>(
     join(RAW_DIR, 'jmdict-jlpt-en.json'),
@@ -2992,6 +3043,27 @@ async function main() {
       n3VocabAnchors.push({
         id: plan.id,
         lesson: ul.lesson,
+        jlptLevel: 'N3',
+        titleJa: ul.titleJa,
+        titleEn: ul.titleEn,
+        afterHskLessonId: plan.afterHskLessonId,
+        vocabCount: ul.vocab.length,
+        mappedHskCount: mappedCount,
+      });
+    }
+  }
+
+  if (udemyN2Course) {
+    const mappedJlptIds = new Set(mappings.map((m) => m.jlptId));
+    const n2LessonByNum = new Map(udemyN2Course.lessons.map((l) => [l.lesson, l]));
+    for (const plan of N2_VOCAB_ANCHOR_PLANS) {
+      const ul = n2LessonByNum.get(plan.lesson);
+      assert.ok(ul, `Missing Udemy N2 lesson ${plan.lesson}`);
+      const mappedCount = ul.vocab.filter((v) => mappedJlptIds.has(`ja:${v.w.trim()}`)).length;
+      n3VocabAnchors.push({
+        id: plan.id,
+        lesson: ul.lesson,
+        jlptLevel: 'N2',
         titleJa: ul.titleJa,
         titleEn: ul.titleEn,
         afterHskLessonId: plan.afterHskLessonId,

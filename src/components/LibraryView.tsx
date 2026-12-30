@@ -356,7 +356,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
   );
 
   return (
-    <section className="flex min-w-0 max-w-full flex-col gap-5">
+    <section className="flex min-w-0 max-w-full flex-col gap-5 overflow-x-clip">
       <header className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
         <h1 className="text-2xl font-extrabold tracking-tight text-foreground">Thư viện</h1>
       </header>
@@ -449,9 +449,9 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
             </span>
           </div>
 
-          <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
             {filteredKanji.slice(0, visibleCount).map((k, idx) => (
-              <Card key={k.k} className={`flex flex-col gap-2 p-4 ${idx >= 12 ? 'deferred-card' : ''}`}>
+              <Card key={k.k} className={`flex min-w-0 flex-col gap-2 p-4 ${idx >= 12 ? 'deferred-card' : ''}`}>
                 <div className="flex items-start gap-3">
                   <a
                     href={kanjiStrokeOrderUrl(k.k)}
@@ -479,9 +479,9 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                   type="button"
                   onClick={() => setSelectedKanji(k)}
                   aria-label={`Xem chi tiết và ví dụ của Kanji ${k.k}`}
-                  className="-mx-1.5 rounded-md px-1.5 py-1 text-left transition-colors hover:bg-muted/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  className="-mx-1.5 min-w-0 rounded-md px-1.5 py-1 text-left transition-colors hover:bg-muted/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
-                  <p className="line-clamp-3 whitespace-pre-line text-xs leading-relaxed text-foreground/90">
+                  <p className="line-clamp-3 break-words whitespace-pre-line text-xs leading-relaxed text-foreground/90">
                     {k.d}
                   </p>
                 </button>
@@ -907,7 +907,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                 />
               </div>
 
-              <div className="grid gap-2 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                 {filteredTopicWords.slice(0, visibleCount).map((w, idx) => (
                   <Card
                     key={`${w.w}-${idx}`}
@@ -973,7 +973,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                 <h2 className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
                   Nhóm chuyên ngành ({specIndex.groups.length})
                 </h2>
-                <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
                   {specIndex.groups
                     .filter((g) => {
                       const q = stripDiacritics(specFilter.trim());
@@ -1028,7 +1028,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                 <h2 className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
                   Lĩnh vực học thuật &amp; nghề nghiệp ({specIndex.standalone.length})
                 </h2>
-                <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+                <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
                   {specIndex.standalone
                     .filter((it) => {
                       const q = stripDiacritics(specFilter.trim());
@@ -1108,7 +1108,7 @@ pnpm data:build`}
                 />
               </div>
 
-              <div className="grid gap-2 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                 {filteredPremWords.slice(0, visibleCount).map((w, idx) => (
                   <Card
                     key={`${w.w}-${idx}`}
@@ -1171,7 +1171,7 @@ pnpm data:build`}
                 </span>
               </div>
 
-              <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
                 {premIndex.topics
                   .filter((t) => {
                     const q = stripDiacritics(premFilter.trim());
@@ -1234,7 +1234,7 @@ pnpm data:build`}
             />
           </div>
 
-          <div className="grid gap-2.5 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
             {filteredExtras.slice(0, visibleCount).map((it, idx) => (
               <Card key={`${it.w}-${idx}`} className={`flex flex-col gap-1.5 p-3.5 ${idx >= 12 ? 'deferred-card' : ''}`}>
                 <div className="flex items-start justify-between gap-2">

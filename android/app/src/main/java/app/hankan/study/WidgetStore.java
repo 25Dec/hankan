@@ -116,6 +116,10 @@ public final class WidgetStore {
         return getSettings(ctx).optBoolean("lockscreenEnabled", false);
     }
 
+    public static boolean isRemindOnScreenOn(Context ctx) {
+        return getSettings(ctx).optBoolean("remindOnScreenOn", false);
+    }
+
     public static int getIntervalMinutes(Context ctx) {
         int mins = getSettings(ctx).optInt("intervalMinutes", 60);
         return Math.max(15, mins);

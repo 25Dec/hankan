@@ -1,7 +1,7 @@
 export type HskLevel = 'HSK 1' | 'HSK 2' | 'HSK 3' | 'HSK 4' | 'HSK 5' | 'HSK 6';
 export type MinnaJlptLevel = 'N5' | 'N4';
-export type JlptLevel = 'N5' | 'N4' | 'N3';
-export type JlptGrammarLevel = 'N5' | 'N4' | 'N3';
+export type JlptLevel = 'N5' | 'N4' | 'N3' | 'N2';
+export type JlptGrammarLevel = 'N5' | 'N4' | 'N3' | 'N2';
 export type KanjiJlptLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1';
 export type MappingStatus = 'mapped' | 'unmapped';
 export type UnmappedReason = 'outside_n5_n4_scope' | 'no_n5_n4_equivalent';
@@ -41,7 +41,8 @@ export interface YouTubeSourceRef {
     | 'PLbBhikLbVlB39YYHU_4J41fd4ZqtugdJn'
     | 'local-n3-dung-mori'
     | 'local-n3-suki-part1'
-    | 'udemy-n3-vocab';
+    | 'udemy-n3-vocab'
+    | 'udemy-n2-vocab';
   playlistTitle: string;
   jlptLevel: JlptGrammarLevel;
   kind: 'vocab' | 'grammar';
@@ -196,11 +197,24 @@ export interface N3VocabCourseItem {
   hskId?: string;
 }
 
+export interface N3DialogueLine {
+  speaker: string;
+  ja: string;
+  vi: string;
+}
+
+export interface N3ExampleSentence {
+  ja: string;
+  en: string;
+  vi: string;
+}
+
 export interface N3VocabCourseGrammarItem {
   n: number;
   t: string;
   mEn: string;
   m: string;
+  examples?: N3ExampleSentence[];
 }
 
 export interface N3VocabCourseLesson {
@@ -208,6 +222,7 @@ export interface N3VocabCourseLesson {
   titleJa: string;
   titleEn: string;
   vocab: N3VocabCourseItem[];
+  dialogue?: N3DialogueLine[];
   grammar: N3VocabCourseGrammarItem[];
 }
 
@@ -222,6 +237,8 @@ export interface N3VocabCourseDataset {
   totalLessons: number;
   totalVocab: number;
   totalGrammar: number;
+  totalDialogueLines?: number;
+  totalExamples?: number;
   hskLinkedVocab: number;
   lessons: N3VocabCourseLesson[];
 }
@@ -377,6 +394,7 @@ export interface JlptPathAnchor {
 export interface N3VocabPathAnchor {
   id: string;
   lesson: number;
+  jlptLevel?: 'N3' | 'N2';
   titleJa: string;
   titleEn: string;
   afterHskLessonId: string;

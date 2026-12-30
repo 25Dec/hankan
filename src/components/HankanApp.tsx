@@ -357,11 +357,15 @@ export function HankanApp() {
 
   const handleUpdateWidgetSettings = async (patch: Partial<WidgetSettings>) => {
     let next: WidgetSettings = { ...widgetSettings, ...patch };
-    if (patch.lockscreenEnabled) {
+    if (patch.lockscreenEnabled || patch.remindOnScreenOn) {
       const granted = await requestLockscreenNotificationPermission();
       if (!granted) {
         showToast('Cần cấp quyền thông báo để hiện thẻ học trên màn hình khóa.', { tone: 'error' });
-        next = { ...next, lockscreenEnabled: false };
+        next = {
+          ...next,
+          ...(patch.lockscreenEnabled ? { lockscreenEnabled: false } : {}),
+          ...(patch.remindOnScreenOn ? { remindOnScreenOn: false } : {}),
+        };
       }
     }
     setWidgetSettings(next);
@@ -592,7 +596,7 @@ export function HankanApp() {
       <aside className="hidden lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:border-r lg:border-rail-border lg:bg-rail lg:py-6 lg:pr-4 lg:pl-[max(1rem,env(safe-area-inset-left))] lg:pb-[max(1.5rem,env(safe-area-inset-bottom))] lg:text-rail-fg">
         <div className="border-b border-rail-border px-2 pb-4">
           <div className="text-xl font-extrabold tracking-tight text-white">漢缶 Hankan</div>
-          <div className="mt-0.5 whitespace-nowrap text-xs text-rail-muted">HSK 1–6 ↔ JLPT N5–N3</div>
+          <div className="mt-0.5 whitespace-nowrap text-xs text-rail-muted">HSK 1–6 ↔ JLPT N5–N2</div>
         </div>
 
         <nav aria-label="Điều hướng chính" className="mt-5 flex flex-col gap-1">
@@ -798,7 +802,7 @@ export function HankanApp() {
 
           {!dataset && !loadError && (
             <div role="status" aria-live="polite" className="py-20 text-center text-sm text-muted-foreground">
-              Đang nạp dữ liệu HSK 1–6 &amp; JLPT N5–N3...
+              Đang nạp dữ liệu HSK 1–6 &amp; JLPT N5–N2...
             </div>
           )}
 
@@ -991,6 +995,19 @@ export function HankanApp() {
 
             <label className="flex cursor-pointer items-center justify-between gap-3 rounded-lg border border-border-subtle bg-muted/40 px-3 py-2.5">
               <span>
+                <strong className="block text-foreground">Nhắc lại từ hiện tại khi bật màn hình</strong>
+                <span className="text-muted-foreground">Tự hiện lại từ đang học mỗi lần mở sáng màn hình</span>
+              </span>
+              <input
+                type="checkbox"
+                checked={widgetSettings.remindOnScreenOn}
+                onChange={(e) => void handleUpdateWidgetSettings({ remindOnScreenOn: e.target.checked })}
+                className="size-4 accent-primary"
+              />
+            </label>
+
+            <label className="flex cursor-pointer items-center justify-between gap-3 rounded-lg border border-border-subtle bg-muted/40 px-3 py-2.5">
+              <span>
                 <strong className="block text-foreground">Ẩn nghĩa mặc định</strong>
                 <span className="text-muted-foreground">Tự nhớ trước rồi bấm Hiện nghĩa kiểm tra</span>
               </span>
@@ -1047,11 +1064,12 @@ export function HankanApp() {
                   <option value="n5">Ưu tiên JLPT N5</option>
                   <option value="n4">Ưu tiên JLPT N4</option>
                   <option value="n3">Ưu tiên JLPT N3</option>
+                  <option value="n2">Ưu tiên JLPT N2</option>
                 </select>
               </div>
             </div>
 
-            {widgetSettings.lockscreenEnabled && (
+            {(widgetSettings.lockscreenEnabled || widgetSettings.remindOnScreenOn) && (
               <Button
                 type="button"
                 variant="outline"

@@ -241,6 +241,15 @@ async function main() {
     if (h.trad && !hskByForm.has(h.trad)) hskByForm.set(h.trad, { id: h.id, w: h.w, level: h.level });
   }
 
+  interface ExtractedLesson {
+    lesson: number;
+    dialogue?: Array<{ speaker: string; ja: string; vi: string }>;
+    grammar?: Array<{
+      n: number;
+      examples?: Array<{ ja: string; en: string; vi: string }>;
+    }>;
+  }
+
   interface UdemyLesson {
     lesson: number;
     titleJa: string;
@@ -254,11 +263,13 @@ async function main() {
       mEn: string;
       hskId?: string;
     }>;
+    dialogue?: Array<{ speaker: string; ja: string; vi: string }>;
     grammar: Array<{
       n: number;
       t: string;
       mEn: string;
       m: string;
+      examples?: Array<{ ja: string; en: string; vi: string }>;
     }>;
   }
 
@@ -322,6 +333,41 @@ async function main() {
   assert.equal(totalVocab, 648, `Expected 648 vocab items, got ${totalVocab}`);
   assert.equal(totalGrammar, 94, `Expected 94 grammar items, got ${totalGrammar}`);
 
+  let totalDialogueLines = 0;
+  let totalExamples = 0;
+  for (const lesson of lessons) {
+    const pad = String(lesson.lesson).padStart(2, '0');
+    const extracted = JSON.parse(
+      await readFile(resolve(`data/raw/udemy/n3/extracted/lesson-${pad}.json`), 'utf8'),
+    ) as ExtractedLesson;
+    if (Array.isArray(extracted.dialogue) && extracted.dialogue.length > 0) {
+      lesson.dialogue = extracted.dialogue.map((d) => ({
+        speaker: d.speaker.trim(),
+        ja: d.ja.trim(),
+        vi: d.vi.trim(),
+      }));
+      totalDialogueLines += lesson.dialogue.length;
+    }
+    const exByNum = new Map<number, Array<{ ja: string; en: string; vi: string }>>();
+    for (const g of extracted.grammar ?? []) {
+      if (Array.isArray(g.examples) && g.examples.length > 0) {
+        exByNum.set(
+          g.n,
+          g.examples.map((e) => ({ ja: e.ja.trim(), en: e.en.trim(), vi: e.vi.trim() })),
+        );
+      }
+    }
+    for (const g of lesson.grammar) {
+      const ex = exByNum.get(g.n);
+      if (ex && ex.length > 0) {
+        g.examples = ex;
+        totalExamples += ex.length;
+      }
+    }
+  }
+  assert.ok(totalDialogueLines >= 100, `Expected >=100 dialogue lines, got ${totalDialogueLines}`);
+  assert.ok(totalExamples >= 250, `Expected >=250 grammar examples, got ${totalExamples}`);
+
   const out = {
     generatedAt: new Date().toISOString(),
     source: {
@@ -337,6 +383,8 @@ async function main() {
     totalLessons: lessons.length,
     totalVocab,
     totalGrammar,
+    totalDialogueLines,
+    totalExamples,
     hskLinkedVocab: hskLinked,
     lessons,
   };
@@ -347,6 +395,8 @@ async function main() {
     lessons: out.totalLessons,
     totalVocab: out.totalVocab,
     totalGrammar: out.totalGrammar,
+    totalDialogueLines: out.totalDialogueLines,
+    totalExamples: out.totalExamples,
     hskLinkedVocab: out.hskLinkedVocab,
   });
 }
