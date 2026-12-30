@@ -10,7 +10,7 @@ const beVietnamPro = Be_Vietnam_Pro({
 });
 
 export const metadata: Metadata = {
-  title: 'Hankan — Học song song HSK 1–6 ↔ JLPT N5–N2',
+  title: 'Hankan',
   description: 'Lộ trình HSK 1–6 đối chiếu JLPT N5–N2, thứ tự nét chữ Hán và ôn tập SRS cục bộ.',
 };
 

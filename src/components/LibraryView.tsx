@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowRight, BookOpen, ChevronLeft, ExternalLink, Folder, Volume2 } from 'lucide-react';
+import { ArrowRight, BookOpen, ChevronDown, ChevronLeft, ExternalLink, Folder, Volume2 } from 'lucide-react';
 import type {
   GrammarEntry,
   HanziiPremiumIndex,
@@ -17,15 +17,6 @@ import type {
   SpecializedTopicMeta,
   SpecializedWord,
 } from '@/types/vocab';
-import {
-  HIRAGANA_DAKUON,
-  HIRAGANA_GOJUUON,
-  HIRAGANA_YOUON,
-  KATAKANA_DAKUON,
-  KATAKANA_GOJUUON,
-  KATAKANA_YOUON,
-  type KanaRow,
-} from '@/lib/kana';
 import { isHskStructureLine, loadGrammarBundle, previewHskGrammarLines } from '@/lib/curriculum';
 import { HSK_LEVELS, JLPT_GRAMMAR_LEVELS, KANJI_JLPT_LEVELS } from '@/lib/search';
 import { kanjiStrokeOrderUrl } from '@/lib/stroke-order';
@@ -39,7 +30,7 @@ import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } f
 import { Input } from '@/components/ui/input';
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
-type LibrarySubTab = 'kana' | 'kanji' | 'grammar' | 'hsk_grammar' | 'specialized' | 'hanzii_vip' | 'extras';
+type LibrarySubTab = 'kanji' | 'grammar' | 'hsk_grammar' | 'specialized' | 'hanzii_vip' | 'extras';
 type ExtraKind = 'opposite' | 'vi' | 'vt' | 'prt';
 
 const HSK_GRAMMAR_LEVELS: HskLevel[] = HSK_LEVELS;
@@ -76,8 +67,6 @@ export function LibraryView({ onLookupWord, onOpenAtlas }: LibraryViewProps) {
   const [subTab, setSubTab] = useState<LibrarySubTab>('kanji');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
-
-  const [kanaScript, setKanaScript] = useState<'hira' | 'kata'>('hira');
 
   const [kanjiList, setKanjiList] = useState<KanjiEntry[]>(kanjiCache ?? []);
   const [kanjiLevel, setKanjiLevel] = useState<KanjiJlptLevel | 'all'>('N5');
@@ -310,52 +299,6 @@ export function LibraryView({ onLookupWord, onOpenAtlas }: LibraryViewProps) {
     return indexedTopicWords.filter((x) => x.hay.includes(q)).map((x) => x.it);
   }, [topicWords, indexedTopicWords, topicQuery]);
 
-  const renderKanaTable = (title: string, rows: KanaRow[], cols: number) => (
-    <Card className="p-4">
-      <h2 className="mb-3 text-sm font-semibold">{title}</h2>
-      <div className="flex flex-col gap-2">
-        {rows.map((r, ri) => {
-          const rowText = r.cells.filter(Boolean).map((c) => c!.ch).join('、');
-          return (
-            <div key={`${r.label}-${ri}`} className="flex items-center gap-2">
-              <div
-                className="grid flex-1 gap-1.5"
-                style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}
-              >
-                {r.cells.map((cell, ci) =>
-                  cell ? (
-                    <button
-                      key={ci}
-                      type="button"
-                      aria-label={`Nghe phát âm ${cell.ch} (${cell.ro})`}
-                      onClick={() => speakText(cell.ch, 'ja-JP')}
-                      className="flex flex-col items-center rounded-lg border border-border bg-card py-2 transition-colors hover:border-ja-border hover:bg-ja-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-                    >
-                      <span className="text-xl font-bold text-ja">{cell.ch}</span>
-                      <span className="text-[11px] text-muted-foreground">{cell.ro}</span>
-                    </button>
-                  ) : (
-                    <div key={ci} />
-                  ),
-                )}
-              </div>
-              <Button
-                type="button"
-                size="icon"
-                variant="ghost"
-                className="text-ja hover:bg-ja-soft"
-                onClick={() => speakText(rowText, 'ja-JP')}
-                aria-label={`Phát hàng ${r.label}`}
-              >
-                <Volume2 className="size-4" />
-              </Button>
-            </div>
-          );
-        })}
-      </div>
-    </Card>
-  );
-
   return (
     <section className="flex min-w-0 max-w-full flex-col gap-5 overflow-x-clip">
       <header className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
@@ -365,7 +308,6 @@ export function LibraryView({ onLookupWord, onOpenAtlas }: LibraryViewProps) {
       <Tabs className="min-w-0 max-w-full" value={subTab} onValueChange={(v) => setSubTab(v as LibrarySubTab)}>
         <TabsList className="w-full justify-start">
           <TabsTrigger value="kanji">Hán tự</TabsTrigger>
-          <TabsTrigger value="kana">Kana</TabsTrigger>
           <TabsTrigger value="grammar">NP JLPT</TabsTrigger>
           <TabsTrigger value="hsk_grammar">NP HSK</TabsTrigger>
           <TabsTrigger value="specialized">Chuyên ngành</TabsTrigger>
@@ -386,35 +328,7 @@ export function LibraryView({ onLookupWord, onOpenAtlas }: LibraryViewProps) {
         </div>
       )}
 
-      {/* 1. KANA */}
-      {subTab === 'kana' && (
-        <div className="flex flex-col gap-4">
-          <div className="flex flex-wrap items-center gap-2">
-            <Button
-              type="button"
-              size="sm"
-              variant={kanaScript === 'hira' ? 'default' : 'outline'}
-              onClick={() => setKanaScript('hira')}
-            >
-              Hiragana (あ)
-            </Button>
-            <Button
-              type="button"
-              size="sm"
-              variant={kanaScript === 'kata' ? 'default' : 'outline'}
-              onClick={() => setKanaScript('kata')}
-            >
-              Katakana (ア)
-            </Button>
-            <span className="ml-auto text-xs text-muted-foreground">Bấm từng chữ để nghe phát âm</span>
-          </div>
-          {renderKanaTable('Gojuuon (Âm cơ bản)', kanaScript === 'hira' ? HIRAGANA_GOJUUON : KATAKANA_GOJUUON, 5)}
-          {renderKanaTable('Dakuon & Handakuon (Âm đục / bán đục)', kanaScript === 'hira' ? HIRAGANA_DAKUON : KATAKANA_DAKUON, 5)}
-          {renderKanaTable('Youon (Âm ghép)', kanaScript === 'hira' ? HIRAGANA_YOUON : KATAKANA_YOUON, 3)}
-        </div>
-      )}
-
-      {/* 2. KANJI JLPT */}
+      {/* 1. KANJI JLPT */}
       {subTab === 'kanji' && !loading && (
         <div className="flex flex-col gap-3">
           <div className="flex flex-wrap items-center gap-2">
@@ -989,7 +903,7 @@ export function LibraryView({ onLookupWord, onOpenAtlas }: LibraryViewProps) {
                 <h2 className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
                   Nhóm chuyên ngành ({specIndex.groups.length})
                 </h2>
-                <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="grid grid-cols-1 items-start gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
                   {specIndex.groups
                     .filter((g) => {
                       const q = stripDiacritics(specFilter.trim());
@@ -1000,32 +914,46 @@ export function LibraryView({ onLookupWord, onOpenAtlas }: LibraryViewProps) {
                       );
                     })
                     .map((g) => {
-                      const expanded = openGroupCode === g.code || Boolean(specFilter.trim());
+                      const q = stripDiacritics(specFilter.trim());
+                      const expanded = openGroupCode === g.code || Boolean(q);
+                      const visibleItems =
+                        q && !stripDiacritics(g.name).includes(q)
+                          ? g.items.filter((it) => stripDiacritics(it.name).includes(q))
+                          : g.items;
                       return (
-                        <Card key={g.code} className="p-3.5">
+                        <Card
+                          key={g.code}
+                          className={`p-3.5 transition-colors ${
+                            expanded ? 'sm:col-span-2 lg:col-span-3 border-primary/40' : ''
+                          }`}
+                        >
                           <button
                             type="button"
+                            aria-expanded={expanded}
                             onClick={() => setOpenGroupCode(openGroupCode === g.code ? null : g.code)}
                             className="flex w-full items-center justify-between gap-2 text-left"
                           >
-                            <span className="flex min-w-0 items-center gap-1.5 text-sm font-semibold">
-                              <Folder className="size-4 shrink-0 text-ja" />
+                            <span className="flex min-w-0 items-center gap-2 text-sm font-semibold">
+                              <Folder className={`size-4 shrink-0 ${expanded ? 'text-primary' : 'text-ja'}`} />
                               <span className="truncate">{g.name}</span>
                             </span>
-                            <span className="shrink-0 whitespace-nowrap text-xs text-muted-foreground tabular-nums">
-                              {g.items.length} mục
+                            <span className="flex shrink-0 items-center gap-1.5 whitespace-nowrap text-xs text-muted-foreground tabular-nums">
+                              <span>{g.items.length} mục</span>
+                              <ChevronDown
+                                className={`size-3.5 transition-transform duration-150 ${expanded ? 'rotate-180 text-primary' : ''}`}
+                              />
                             </span>
                           </button>
                           {expanded && (
-                            <ul className="mt-2.5 flex flex-col gap-1 border-t border-border-subtle pt-2">
-                              {g.items.map((it) => (
+                            <ul className="mt-3 grid grid-cols-1 gap-1.5 border-t border-border-subtle pt-3 sm:grid-cols-2 lg:grid-cols-3">
+                              {visibleItems.map((it) => (
                                 <li key={it.code}>
                                   <button
                                     type="button"
                                     onClick={() => void openSpecializedTopic(it)}
-                                    className="flex w-full items-center justify-between gap-2 rounded-md px-2 py-1 text-left text-xs hover:bg-muted"
+                                    className="flex w-full items-center justify-between gap-2 rounded-md border border-transparent bg-muted/40 px-2.5 py-1.5 text-left text-xs transition-colors hover:border-ja-border hover:bg-ja-soft/50"
                                   >
-                                    <span className="truncate">{it.name}</span>
+                                    <span className="truncate font-medium text-foreground/90">{it.name}</span>
                                     <span className="shrink-0 text-muted-foreground tabular-nums">
                                       {it.count}
                                     </span>

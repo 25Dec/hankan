@@ -13,6 +13,7 @@
     "n3:build": "node scripts/build-udemy-n3.ts",
     "n2:build": "node scripts/build-udemy-n2.ts",
     "atlas:build": "node scripts/build-kanji-atlas.ts",
+    "mochi:build": "node scripts/build-mochi-specialized.ts",
     "data:verify": "node scripts/verify-mapping-accuracy.ts",
     "check": "node scripts/verify-core.ts",
     "android:sync": "next build && cap sync android"
