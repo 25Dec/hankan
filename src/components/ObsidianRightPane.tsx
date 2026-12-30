@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { Archive, Bell, ArrowUpRight, Moon, Network, Sun } from 'lucide-react';
+import { Archive, Bell, ArrowUpRight, Moon, Sun } from 'lucide-react';
 import type { CurriculumStageId, JlptGrammarLevel, VocabMapping } from '@/types/vocab';
 import type { SearchIndex } from '@/lib/search';
 import type { AppNavTab } from '@/components/ObsidianSidebar';
@@ -89,9 +89,14 @@ export function ObsidianRightPane({
     const main = document.getElementById('main-content');
     if (!main) return;
 
+    let rafId = 0;
+    let lastSig = '';
+
     const scan = () => {
+      rafId = 0;
       const h1 = main.querySelector('h1');
-      if (h1?.textContent?.trim()) setPageTitle(h1.textContent.trim());
+      const nextTitle = h1?.textContent?.trim();
+      if (nextTitle) setPageTitle((prev) => (prev === nextTitle ? prev : nextTitle));
 
       const nodes = main.querySelectorAll<HTMLElement>(
         '[data-toc-label], section[id] > h2, section[id] > div > h2, h2[id]',
@@ -115,17 +120,24 @@ export function ObsidianRightPane({
         found.push({ id, label, depth: el.getAttribute('data-toc-depth') === '2' ? 2 : 1 });
       });
 
-      setTocItems(found.slice(0, 24));
-      if (found.length > 0) setActiveTocId((prev) => (prev && seen.has(prev) ? prev : found[0].id));
+      const capped = found.slice(0, 24);
+      const sig = capped.map((x) => `${x.id}|${x.label}|${x.depth}`).join('\n');
+      if (sig === lastSig) return;
+      lastSig = sig;
+      setTocItems(capped);
+      if (capped.length > 0) setActiveTocId((prev) => (prev && seen.has(prev) ? prev : capped[0].id));
     };
 
-    const raf = window.requestAnimationFrame(scan);
-    const mo = new MutationObserver(() => {
-      window.requestAnimationFrame(scan);
-    });
+    const scheduleScan = () => {
+      if (rafId) return;
+      rafId = window.requestAnimationFrame(scan);
+    };
+
+    scheduleScan();
+    const mo = new MutationObserver(scheduleScan);
     mo.observe(main, { childList: true, subtree: true });
     return () => {
-      window.cancelAnimationFrame(raf);
+      if (rafId) window.cancelAnimationFrame(rafId);
       mo.disconnect();
     };
   }, [activeTab, activeStage, activeJlptLevel]);
@@ -156,7 +168,11 @@ export function ObsidianRightPane({
           ? 'SRS'
           : activeTab === 'library'
             ? 'Thư viện'
-            : `HSK ${activeStage}`;
+            : activeTab === 'atlas'
+              ? 'Bản đồ'
+              : activeTab === 'lookup'
+                ? 'Tra cứu'
+                : `HSK ${activeStage}`;
 
     const centerNode: GraphNode = {
       id: 'center',
@@ -395,30 +411,23 @@ export function ObsidianRightPane({
         </button>
       </div>
 
-      {/* 2. Interactive Graph Card — Obsidian .graph-view-outer (no external header, floating corner controls) */}
-      <div className="relative overflow-hidden rounded-xl border border-border bg-background">
-        <div className="absolute top-2 right-2 z-10 flex items-center gap-0.5">
-          <button
-            type="button"
-            onClick={() => setGraphExpanded(true)}
-            aria-label="Xem đồ thị song ngữ"
-            title="Đồ thị song ngữ"
-            className="inline-flex size-6 items-center justify-center rounded text-muted-foreground/80 hover:bg-muted hover:text-foreground"
-          >
-            <Network className="size-3.5" />
-          </button>
-          <button
-            type="button"
-            onClick={() => setGraphExpanded(true)}
-            aria-label="Mở rộng đồ thị liên kết"
-            title="Mở rộng đồ thị"
-            className="inline-flex size-6 items-center justify-center rounded text-muted-foreground/80 hover:bg-muted hover:text-foreground"
-          >
-            <ArrowUpRight className="size-3.5" />
-          </button>
+      {/* 2. Interactive Graph Card — only on learning & atlas tabs (hidden on SRS/Library/Lookup) */}
+      {(activeTab === 'curriculum' || activeTab === 'hsk' || activeTab === 'n5' || activeTab === 'atlas') && (
+        <div className="relative overflow-hidden rounded-xl border border-border bg-background">
+          <div className="absolute top-2 right-2 z-10">
+            <button
+              type="button"
+              onClick={() => setGraphExpanded(true)}
+              aria-label="Mở rộng đồ thị liên kết"
+              title="Mở rộng đồ thị"
+              className="inline-flex size-6 items-center justify-center rounded text-muted-foreground/80 hover:bg-muted hover:text-foreground"
+            >
+              <ArrowUpRight className="size-3.5" />
+            </button>
+          </div>
+          {renderGraphSvg(false)}
         </div>
-        {renderGraphSvg(false)}
-      </div>
+      )}
 
       {/* 3. "Trên trang này" Outline TOC — Obsidian .outline-view-outer */}
       {tocItems.length > 0 && (

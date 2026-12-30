@@ -288,7 +288,7 @@ export function SrsView({
       {subTab === 'review' && (
         <div className="flex flex-col gap-4">
           {current && (
-            <div className="mx-auto flex w-full max-w-2xl flex-wrap items-center justify-between gap-2 text-xs">
+            <div className="flex w-full flex-wrap items-center justify-between gap-2 text-xs">
               <div className="flex flex-wrap items-center gap-1.5">
                 <span className="text-muted-foreground">Mặt trước:</span>
                 {([
@@ -337,7 +337,7 @@ export function SrsView({
               </div>
             </Card>
           ) : (
-            <Card className="mx-auto flex w-full max-w-2xl flex-col gap-5 overflow-hidden p-0">
+            <Card className="flex w-full flex-col gap-5 overflow-hidden p-0">
               {/* Top metadata strip */}
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border bg-muted/45 px-5 py-3 text-xs">
                 <div className="flex flex-wrap items-center gap-1.5">

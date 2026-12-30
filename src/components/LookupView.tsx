@@ -4,7 +4,6 @@ import { useEffect, useMemo, useState } from 'react';
 import {
   AlertTriangle,
   Check,
-  ExternalLink,
   Plus,
   Search,
   Volume2,
@@ -347,12 +346,7 @@ export function LookupView({
                           </Button>
                         </div>
                       </div>
-                      <p className="mt-0.5 text-sm leading-snug text-foreground">{h.m}</p>
-                      {h.mEn && (
-                        <p className="line-clamp-1 text-xs text-muted-foreground" title={h.mEn}>
-                          {h.mEn}
-                        </p>
-                      )}
+                      <p className="mt-0.5 text-sm leading-snug text-foreground">{h.m || h.mEn}</p>
                       {h.sources[0] && (
                         <p className="truncate text-[11px] text-muted-foreground">
                           {h.sources[0].courseName} · {h.sources[0].moduleTitle}
@@ -370,9 +364,11 @@ export function LookupView({
                               lang="ja"
                               className="text-[24px] font-bold leading-none tracking-tight text-ja"
                             />
-                            <span className="truncate text-xs font-medium text-foreground/80" title={j.r}>
-                              {j.r}
-                            </span>
+                            {j.r && j.r !== j.w && (
+                              <span className="truncate text-xs font-medium text-foreground/80" title={j.r}>
+                                {j.r}
+                              </span>
+                            )}
                             <span className="text-[11px] font-semibold text-ja/80">JLPT {j.level}</span>
                           </div>
                           <div className="mt-1 flex flex-wrap items-center gap-1.5">
@@ -393,24 +389,7 @@ export function LookupView({
                           <Volume2 className="size-3.5" />
                         </Button>
                       </div>
-                      <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-foreground">{j.m}</p>
-                      {j.mEn && (
-                        <p className="line-clamp-1 text-xs text-muted-foreground" title={j.mEn}>
-                          {j.mEn}
-                        </p>
-                      )}
-                      {j.sources[0] && (
-                        <a
-                          href={j.sources[0].videoUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex min-h-6 max-w-full min-w-0 items-center gap-1 py-0.5 text-[11px] text-ja hover:underline"
-                          title={j.sources[0].videoTitle}
-                        >
-                          <ExternalLink className="size-3 shrink-0" />
-                          <span className="min-w-0 truncate">{compactVideoLabel(j.sources[0].videoTitle)}</span>
-                        </a>
-                      )}
+                      <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-foreground">{j.m || j.mEn}</p>
                     </div>
                   </div>
 
@@ -465,12 +444,7 @@ export function LookupView({
                         Chưa map JLPT
                       </Badge>
                     </div>
-                    <p className="mt-1.5 text-sm text-foreground">{h.m}</p>
-                    {h.mEn && (
-                      <p className="line-clamp-1 text-xs text-muted-foreground" title={h.mEn}>
-                        {h.mEn}
-                      </p>
-                    )}
+                    <p className="mt-1.5 text-sm text-foreground">{h.m || h.mEn}</p>
                     {h.sources[0] && (
                       <p className="mt-0.5 truncate text-[11px] text-muted-foreground">
                         {h.sources[0].courseName} · {h.sources[0].lessonTitle}
@@ -520,19 +494,16 @@ export function LookupView({
               <div className="min-w-0">
                 <div className="flex flex-wrap items-baseline gap-2">
                   <HanziStrokeLink text={j.w} lang="ja" className="text-[22px] font-bold leading-none text-ja" />
-                  <span className="text-xs text-foreground/80">{j.r}</span>
+                  {j.r && j.r !== j.w && (
+                    <span className="text-xs text-foreground/80">{j.r}</span>
+                  )}
                 </div>
                 <div className="mt-1 flex flex-wrap items-center gap-1.5">
                   <Badge variant="ja" className="text-[11px]">
                     JLPT {j.level}
                   </Badge>
                 </div>
-                <p className="mt-1.5 line-clamp-2 text-sm text-foreground">{j.m}</p>
-                {j.mEn && (
-                  <p className="line-clamp-1 text-xs text-muted-foreground" title={j.mEn}>
-                    {j.mEn}
-                  </p>
-                )}
+                <p className="mt-1.5 line-clamp-2 text-sm text-foreground">{j.m || j.mEn}</p>
                 {j.sources[0] && (
                   <p className="mt-0.5 truncate text-[11px] text-muted-foreground" title={j.sources[0].videoTitle}>
                     {compactVideoLabel(j.sources[0].videoTitle)}

@@ -6,16 +6,18 @@
     <string name="custom_url_scheme">app.hankan.study</string>
 
     <!-- Widget & Config Strings -->
-    <string name="widget_config_title">Cài đặt Widget Hankan</string>
-    <string name="widget_config_subtitle">Tùy chỉnh màu nền theo chế độ Samsung và độ trong suốt của Widget.</string>
-    <string name="widget_config_bg_label">Màu nền Widget</string>
-    <string name="widget_config_mode_system">Theo chế độ Sáng/Tối của thiết bị (Khuyên dùng)</string>
-    <string name="widget_config_mode_light">Luôn Sáng (Obsidian Trắng)</string>
-    <string name="widget_config_mode_dark">Luôn Tối (Obsidian Than)</string>
-    <string name="widget_config_opacity_label">Độ mờ nền (Opacity)</string>
-    <string name="widget_config_opacity_default">95%</string>
+    <string name="widget_config_title">Cài đặt widget</string>
+    <string name="widget_config_cancel">Hủy</string>
+    <string name="widget_config_save">Lưu</string>
+    <string name="widget_config_bg_toggle">Nền</string>
+    <string name="widget_config_bg_hint">Làm mờ nền kiểu One UI khi bật; trong suốt hoàn toàn khi tắt</string>
+    <string name="widget_config_opacity_label">Độ mờ đục</string>
+    <string name="widget_config_opacity_default">40%</string>
     <string name="widget_config_opacity_pct">%1$d%%</string>
-    <string name="widget_config_save">Lưu &amp; Áp dụng</string>
+    <string name="widget_config_colours_label">Màu sắc</string>
+    <string name="widget_config_mode_system">Theo thiết bị</string>
+    <string name="widget_config_mode_light">Sáng</string>
+    <string name="widget_config_mode_dark">Tối</string>
 
     <string name="widget_preview_zh">学习</string>
     <string name="widget_preview_p">xuéxí</string>

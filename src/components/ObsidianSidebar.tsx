@@ -162,14 +162,16 @@ export function ObsidianSidebar({
             <Archive className="size-3.5" />
             Sao lưu
           </button>
-          <button
-            type="button"
-            onClick={onToggleTheme}
-            aria-label={isDarkRendered ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối'}
-            className="flex size-8 items-center justify-center rounded-md border border-border bg-background text-muted-foreground hover:bg-muted hover:text-foreground"
-          >
-            {isDarkRendered ? <Sun className="size-4" /> : <Moon className="size-4" />}
-          </button>
+          {!showUtilityFooter && (
+            <button
+              type="button"
+              onClick={onToggleTheme}
+              aria-label={isDarkRendered ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối'}
+              className="flex size-8 items-center justify-center rounded-md border border-border bg-background text-muted-foreground hover:bg-muted hover:text-foreground"
+            >
+              {isDarkRendered ? <Sun className="size-4" /> : <Moon className="size-4" />}
+            </button>
+          )}
         </div>
       </div>
     </div>

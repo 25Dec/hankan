@@ -364,13 +364,13 @@ export function LibraryView({ onLookupWord, onOpenAtlas }: LibraryViewProps) {
 
       <Tabs className="min-w-0 max-w-full" value={subTab} onValueChange={(v) => setSubTab(v as LibrarySubTab)}>
         <TabsList className="w-full justify-start">
-          <TabsTrigger value="kanji">Hán tự JLPT</TabsTrigger>
-          <TabsTrigger value="kana">Bảng chữ cái</TabsTrigger>
-          <TabsTrigger value="grammar">Ngữ pháp JLPT</TabsTrigger>
-          <TabsTrigger value="hsk_grammar">Ngữ pháp HSK</TabsTrigger>
-          <TabsTrigger value="specialized">Chuyên ngành Nhật</TabsTrigger>
-          <TabsTrigger value="hanzii_vip">Chuyên đề Hanzii</TabsTrigger>
-          <TabsTrigger value="extras">Trái nghĩa · Động từ</TabsTrigger>
+          <TabsTrigger value="kanji">Hán tự</TabsTrigger>
+          <TabsTrigger value="kana">Kana</TabsTrigger>
+          <TabsTrigger value="grammar">NP JLPT</TabsTrigger>
+          <TabsTrigger value="hsk_grammar">NP HSK</TabsTrigger>
+          <TabsTrigger value="specialized">Chuyên ngành</TabsTrigger>
+          <TabsTrigger value="hanzii_vip">Hanzii</TabsTrigger>
+          <TabsTrigger value="extras">Trái nghĩa</TabsTrigger>
         </TabsList>
       </Tabs>
 
@@ -648,37 +648,39 @@ export function LibraryView({ onLookupWord, onOpenAtlas }: LibraryViewProps) {
       {/* 3. GRAMMAR JLPT */}
       {subTab === 'grammar' && !loading && (
         <div className="flex flex-col gap-3">
-          <div className="flex flex-wrap items-center gap-2">
-            <Input
-              type="search"
-              aria-label="Tìm mẫu ngữ pháp JLPT"
-              value={grammarQuery}
-              onChange={(e) => {
-                setGrammarQuery(e.target.value);
-                setVisibleCount(PAGE_SIZE);
-              }}
-              placeholder="Tìm mẫu ngữ pháp (〜より, ながら, romaji, nghĩa Việt)..."
-              className="min-w-56 flex-1"
-            />
-            <div className="flex flex-wrap gap-1">
-              {(['all', ...JLPT_GRAMMAR_LEVELS] as Array<JlptGrammarLevel | 'all'>).map((lvl) => (
-                <Button
-                  key={lvl}
-                  type="button"
-                  size="sm"
-                  variant={grammarLevel === lvl ? 'default' : 'outline'}
-                  onClick={() => {
-                    setGrammarLevel(lvl);
-                    setVisibleCount(PAGE_SIZE);
-                  }}
-                >
-                  {lvl === 'all' ? 'Tất cả' : lvl}
-                </Button>
-              ))}
+          <div className="flex flex-col gap-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <Input
+                type="search"
+                aria-label="Tìm mẫu ngữ pháp JLPT"
+                value={grammarQuery}
+                onChange={(e) => {
+                  setGrammarQuery(e.target.value);
+                  setVisibleCount(PAGE_SIZE);
+                }}
+                placeholder="Tìm mẫu ngữ pháp (〜より, ながら, romaji, nghĩa Việt)..."
+                className="min-w-64 flex-1"
+              />
+              <div className="flex flex-wrap gap-1">
+                {(['all', ...JLPT_GRAMMAR_LEVELS] as Array<JlptGrammarLevel | 'all'>).map((lvl) => (
+                  <Button
+                    key={lvl}
+                    type="button"
+                    size="sm"
+                    variant={grammarLevel === lvl ? 'default' : 'outline'}
+                    onClick={() => {
+                      setGrammarLevel(lvl);
+                      setVisibleCount(PAGE_SIZE);
+                    }}
+                  >
+                    {lvl === 'all' ? 'Tất cả' : lvl}
+                  </Button>
+                ))}
+              </div>
+              <span className="text-xs text-muted-foreground tabular-nums">
+                {filteredGrammar.length.toLocaleString('vi-VN')} mẫu
+              </span>
             </div>
-            <span className="text-xs text-muted-foreground tabular-nums">
-              {filteredGrammar.length.toLocaleString('vi-VN')} mẫu
-            </span>
             <SentenceHighlightLegend lang="ja" />
           </div>
 

@@ -104,7 +104,7 @@ function firstMeaningLine(detail: string | undefined): string {
     .split(/\r?\n/)
     .map((l) => l.trim())
     .find((l) => l && !l.startsWith('VD:'));
-  return (first ?? '').replace(/^\d+\.\s*/, '').trim();
+  return (first ?? '').replace(/^\d+\.\s*/, '').replace(/\s*##\s*/g, '; ').trim();
 }
 
 function loadOpenCcMap(raw: unknown): Map<string, string> {

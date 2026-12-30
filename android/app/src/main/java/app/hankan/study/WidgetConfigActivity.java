@@ -2,31 +2,44 @@ package app.hankan.study;
 
 import android.appwidget.AppWidgetManager;
 import android.content.Intent;
+import android.content.res.Configuration;
 import android.graphics.Color;
+import android.graphics.RenderEffect;
+import android.graphics.Shader;
 import android.graphics.drawable.GradientDrawable;
+import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
-import android.widget.Button;
-import android.widget.RadioButton;
-import android.widget.RadioGroup;
 import android.widget.SeekBar;
 import android.widget.TextView;
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.widget.SwitchCompat;
+import androidx.core.content.ContextCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class WidgetConfigActivity extends AppCompatActivity {
     private int appWidgetId = AppWidgetManager.INVALID_APPWIDGET_ID;
+    private boolean bgEnabled = true;
     private String selectedMode = "system";
-    private int selectedOpacity = 95;
+    private int selectedOpacity = 40;
 
+    private View previewBlurBg;
     private View previewCard;
+    private View layoutBgControls;
+    private TextView previewMeta;
     private TextView previewZh;
+    private TextView previewP;
     private TextView previewJa;
+    private TextView previewR;
     private TextView previewMeaning;
     private TextView txtOpacityValue;
+    private TextView txtModeSummary;
+    private TextView btnModeSystem;
+    private TextView btnModeLight;
+    private TextView btnModeDark;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -55,28 +68,29 @@ public class WidgetConfigActivity extends AppCompatActivity {
             });
         }
 
+        bgEnabled = WidgetStore.isWidgetBgEnabled(this);
         selectedMode = WidgetStore.getWidgetThemeMode(this);
         selectedOpacity = WidgetStore.getWidgetOpacity(this);
 
+        previewBlurBg = findViewById(R.id.preview_blur_bg);
         previewCard = findViewById(R.id.preview_card);
+        layoutBgControls = findViewById(R.id.layout_bg_controls);
+        previewMeta = findViewById(R.id.preview_meta);
         previewZh = findViewById(R.id.preview_zh);
+        previewP = findViewById(R.id.preview_p);
         previewJa = findViewById(R.id.preview_ja);
+        previewR = findViewById(R.id.preview_r);
         previewMeaning = findViewById(R.id.preview_meaning);
         txtOpacityValue = findViewById(R.id.txt_opacity_value);
+        txtModeSummary = findViewById(R.id.txt_mode_summary);
+        btnModeSystem = findViewById(R.id.btn_mode_system);
+        btnModeLight = findViewById(R.id.btn_mode_light);
+        btnModeDark = findViewById(R.id.btn_mode_dark);
 
-        RadioGroup radioGroup = findViewById(R.id.radio_theme_mode);
-        RadioButton rbSystem = findViewById(R.id.rb_mode_system);
-        RadioButton rbLight = findViewById(R.id.rb_mode_light);
-        RadioButton rbDark = findViewById(R.id.rb_mode_dark);
-
-        if ("light".equals(selectedMode)) rbLight.setChecked(true);
-        else if ("dark".equals(selectedMode)) rbDark.setChecked(true);
-        else rbSystem.setChecked(true);
-
-        radioGroup.setOnCheckedChangeListener((group, checkedId) -> {
-            if (checkedId == R.id.rb_mode_light) selectedMode = "light";
-            else if (checkedId == R.id.rb_mode_dark) selectedMode = "dark";
-            else selectedMode = "system";
+        SwitchCompat switchBg = findViewById(R.id.switch_bg_enabled);
+        switchBg.setChecked(bgEnabled);
+        switchBg.setOnCheckedChangeListener((buttonView, isChecked) -> {
+            bgEnabled = isChecked;
             updatePreview();
         });
 
@@ -96,9 +110,25 @@ public class WidgetConfigActivity extends AppCompatActivity {
             public void onStopTrackingTouch(SeekBar seekBar) {}
         });
 
-        Button btnSave = findViewById(R.id.btn_save_widget_config);
+        btnModeSystem.setOnClickListener(v -> {
+            selectedMode = "system";
+            updatePreview();
+        });
+        btnModeLight.setOnClickListener(v -> {
+            selectedMode = "light";
+            updatePreview();
+        });
+        btnModeDark.setOnClickListener(v -> {
+            selectedMode = "dark";
+            updatePreview();
+        });
+
+        View btnCancel = findViewById(R.id.btn_cancel_widget_config);
+        btnCancel.setOnClickListener(v -> finish());
+
+        View btnSave = findViewById(R.id.btn_save_widget_config);
         btnSave.setOnClickListener(v -> {
-            WidgetStore.saveWidgetAppearance(this, selectedMode, selectedOpacity);
+            WidgetStore.saveWidgetAppearance(this, bgEnabled, selectedMode, selectedOpacity);
             HankanWidgetProvider.refreshAll(this);
             HankanCompactWidgetProvider.refreshAll(this);
             HankanLargeWidgetProvider.refreshAll(this);
@@ -113,33 +143,93 @@ public class WidgetConfigActivity extends AppCompatActivity {
     }
 
     private void updatePreview() {
+        layoutBgControls.setVisibility(bgEnabled ? View.VISIBLE : View.GONE);
         txtOpacityValue.setText(getString(R.string.widget_config_opacity_pct, selectedOpacity));
 
-        boolean isDark;
-        if ("dark".equals(selectedMode)) isDark = true;
-        else if ("light".equals(selectedMode)) isDark = false;
-        else {
-            int nightMask = getResources().getConfiguration().uiMode
-                & android.content.res.Configuration.UI_MODE_NIGHT_MASK;
-            isDark = nightMask == android.content.res.Configuration.UI_MODE_NIGHT_YES;
+        if ("light".equals(selectedMode)) {
+            txtModeSummary.setText(R.string.widget_config_mode_light);
+        } else if ("dark".equals(selectedMode)) {
+            txtModeSummary.setText(R.string.widget_config_mode_dark);
+        } else {
+            txtModeSummary.setText(R.string.widget_config_mode_system);
         }
 
-        int alpha = Math.round(selectedOpacity * 2.55f);
-        int bgColor = isDark
-            ? Color.argb(alpha, 0x1E, 0x1E, 0x1E)
-            : Color.argb(alpha, 0xFF, 0xFF, 0xFF);
-        int borderColor = isDark
-            ? Color.argb(Math.min(255, alpha + 40), 0x36, 0x36, 0x36)
-            : Color.argb(Math.min(255, alpha + 40), 0xE2, 0xE6, 0xE3);
+        styleModeButton(btnModeSystem, "system".equals(selectedMode));
+        styleModeButton(btnModeLight, "light".equals(selectedMode));
+        styleModeButton(btnModeDark, "dark".equals(selectedMode));
 
-        GradientDrawable gd = new GradientDrawable();
-        gd.setColor(bgColor);
-        gd.setCornerRadius(32f);
-        gd.setStroke(2, borderColor);
-        previewCard.setBackground(gd);
+        boolean isDark;
+        if (!bgEnabled) {
+            isDark = true;
+        } else if ("dark".equals(selectedMode)) {
+            isDark = true;
+        } else if ("light".equals(selectedMode)) {
+            isDark = false;
+        } else {
+            int nightMask = getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK;
+            isDark = nightMask == Configuration.UI_MODE_NIGHT_YES;
+        }
 
-        previewZh.setTextColor(isDark ? Color.parseColor("#F08B7C") : Color.parseColor("#A63222"));
-        previewJa.setTextColor(isDark ? Color.parseColor("#69C4DC") : Color.parseColor("#12576B"));
-        previewMeaning.setTextColor(isDark ? Color.parseColor("#DADADA") : Color.parseColor("#222222"));
+        if (!bgEnabled) {
+            previewBlurBg.setVisibility(View.GONE);
+            previewCard.setBackground(null);
+        } else {
+            int alpha = WidgetStore.mapOpacityToAlpha(selectedOpacity);
+            int bgColor = isDark
+                ? Color.argb(alpha, 0x1E, 0x1E, 0x1E)
+                : Color.argb(alpha, 0xFF, 0xFF, 0xFF);
+            int borderColor = isDark
+                ? Color.argb(Math.min(200, Math.max(48, alpha)), 0xFF, 0xFF, 0xFF)
+                : Color.argb(Math.min(220, Math.max(64, alpha)), 0xFF, 0xFF, 0xFF);
+
+            // Frosted blur layer under translucent preview card (mirrors One UI glass blur)
+            if (selectedOpacity < 100) {
+                previewBlurBg.setVisibility(View.VISIBLE);
+                GradientDrawable blurFill = new GradientDrawable();
+                blurFill.setColor(isDark ? Color.argb(72, 0x3A, 0x3F, 0x4E) : Color.argb(90, 0xE8, 0xE4, 0xDC));
+                blurFill.setCornerRadius(44f);
+                previewBlurBg.setBackground(blurFill);
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+                    previewBlurBg.setRenderEffect(RenderEffect.createBlurEffect(26f, 26f, Shader.TileMode.CLAMP));
+                }
+            } else {
+                previewBlurBg.setVisibility(View.GONE);
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+                    previewBlurBg.setRenderEffect(null);
+                }
+            }
+
+            GradientDrawable gd = new GradientDrawable();
+            gd.setColor(bgColor);
+            gd.setCornerRadius(44f);
+            gd.setStroke(2, borderColor);
+            previewCard.setBackground(gd);
+        }
+
+        int ink = isDark ? Color.parseColor("#FFFFFF") : Color.parseColor("#222222");
+        int muted = isDark ? Color.parseColor("#C7CCC9") : Color.parseColor("#5F6B64");
+        int zhColor = isDark ? Color.parseColor("#F08B7C") : Color.parseColor("#A63222");
+        int jaColor = isDark ? Color.parseColor("#69C4DC") : Color.parseColor("#12576B");
+
+        previewMeta.setTextColor(muted);
+        previewZh.setTextColor(zhColor);
+        previewP.setTextColor(muted);
+        previewJa.setTextColor(jaColor);
+        previewR.setTextColor(muted);
+        previewMeaning.setTextColor(ink);
+    }
+
+    private void styleModeButton(TextView btn, boolean selected) {
+        GradientDrawable bg = new GradientDrawable();
+        bg.setCornerRadius(24f);
+        if (selected) {
+            bg.setColor(ContextCompat.getColor(this, R.color.widget_primary_bg));
+            btn.setTextColor(ContextCompat.getColor(this, R.color.widget_primary_fg));
+        } else {
+            bg.setColor(ContextCompat.getColor(this, R.color.widget_btn_bg));
+            bg.setStroke(2, ContextCompat.getColor(this, R.color.widget_border));
+            btn.setTextColor(ContextCompat.getColor(this, R.color.widget_ink));
+        }
+        btn.setBackground(bg);
     }
 }

@@ -55,7 +55,7 @@ public class HankanCompactWidgetProvider extends AppWidgetProvider {
 
         if (card == null) {
             views.setTextViewText(R.id.txt_compact_pair, "Mở Hankan để đồng bộ");
-            views.setTextViewText(R.id.txt_compact_meaning, "HSK 1–6 ↔ JLPT N5–N3");
+            views.setTextViewText(R.id.txt_compact_meaning, "HSK 1–6 ↔ JLPT N5–N2");
         } else {
             String zh = card.optString("zh", "");
             String p = card.optString("p", "");

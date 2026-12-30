@@ -357,7 +357,7 @@ export function HanziAtlasView({
                       </span>
                       <span className="min-w-0 flex-1">
                         <span className="block truncate text-xs font-bold text-foreground">
-                          {target?.m || c.k}
+                          {(target?.m || c.k).replace(/\s*##\s*/g, '; ')}
                         </span>
                         <span className="block truncate text-[11px] text-muted-foreground">
                           {c.raw && c.raw !== c.k
@@ -402,7 +402,7 @@ export function HanziAtlasView({
               )}
             </div>
 
-            <p className="text-sm font-bold text-foreground">{current.m}</p>
+            <p className="text-sm font-bold text-foreground">{current.m.replace(/\s*##\s*/g, '; ')}</p>
 
             {/* Bilingual Readings */}
             <div className="mt-3 space-y-1 rounded-lg border border-border-subtle bg-muted/40 p-2.5 text-left text-xs">
@@ -528,7 +528,7 @@ export function HanziAtlasView({
                           </span>
                         </div>
                         <span className="truncate text-[11px] font-medium text-foreground/85">
-                          {child.m}
+                          {child.m.replace(/\s*##\s*/g, '; ')}
                         </span>
                         {edge.sharedOn && edge.sharedOn.length > 0 && (
                           <span

@@ -14,8 +14,6 @@
     "n2:build": "node scripts/build-udemy-n2.ts",
     "atlas:build": "node scripts/build-kanji-atlas.ts",
     "data:verify": "node scripts/verify-mapping-accuracy.ts",
-    "audit:build": "node scripts/generate-audit-ledgers.ts",
-    "audit:verify": "node scripts/verify-audit-ledgers.ts",
     "check": "node scripts/verify-core.ts",
     "android:sync": "next build && cap sync android"
   },
