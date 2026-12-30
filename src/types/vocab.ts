@@ -277,6 +277,45 @@ export interface KanjiEntry {
   ex: Array<{ w: string; p: string; m: string; h?: string }>;
 }
 
+export interface KanjiAtlasComp {
+  k: string;
+  hv?: string;
+  raw?: string;
+}
+
+export interface KanjiAtlasBuildEdge {
+  k: string;
+  sharedOn?: string[];
+}
+
+export interface KanjiAtlasEntry {
+  k: string;
+  simp?: string;
+  trad?: string;
+  hv: string;
+  l: KanjiJlptLevel;
+  st: number;
+  freq?: number;
+  on: string;
+  kun: string;
+  p?: string;
+  hskL?: HskLevel;
+  m: string;
+  d: string;
+  comps: KanjiAtlasComp[];
+  builds: KanjiAtlasBuildEdge[];
+  variants?: string[];
+}
+
+export interface KanjiAtlasDataset {
+  version: number;
+  generatedAt: string;
+  totalKanji: number;
+  rootRadicals: string[];
+  simpToKanji: Record<string, string>;
+  entries: KanjiAtlasEntry[];
+}
+
 export interface JpExtraWord {
   w: string;
   r: string;

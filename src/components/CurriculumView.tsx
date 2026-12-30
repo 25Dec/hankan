@@ -1,6 +1,6 @@
 'use client';
 
-import { useId, useMemo, useRef, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { AlertTriangle, ArrowRight, CheckCircle2, RotateCcw } from 'lucide-react';
 import type {
   CurriculumDataset,
@@ -40,6 +40,8 @@ export interface CurriculumViewProps {
   lessonProgress: LessonProgressRecord[];
   activeLessonId: string | null;
   onActiveLessonChange: (id: string | null) => void;
+  externalStageId?: CurriculumStageId;
+  onStageChange?: (id: CurriculumStageId) => void;
   onToggleSrs: (mapping: Pick<VocabMapping, 'id' | 'hskId' | 'jlptId'>) => void;
   onCompleteLesson: (
     lesson: CurriculumLesson,
@@ -60,6 +62,8 @@ export function CurriculumView({
   lessonProgress,
   activeLessonId,
   onActiveLessonChange,
+  externalStageId,
+  onStageChange,
   onToggleSrs,
   onCompleteLesson,
   onCompletePathStep,
@@ -89,9 +93,18 @@ export function CurriculumView({
     [pathData.allCoreNodes, progressMap],
   );
 
-  const [selectedStageId, setSelectedStageId] = useState<CurriculumStageId>(
-    () => nextNode?.stageId ?? 1,
+  const [selectedStageId, setSelectedStageIdState] = useState<CurriculumStageId>(
+    () => externalStageId ?? nextNode?.stageId ?? 1,
   );
+  const setSelectedStageId = (id: CurriculumStageId) => {
+    setSelectedStageIdState(id);
+    onStageChange?.(id);
+  };
+  useEffect(() => {
+    if (externalStageId && externalStageId !== selectedStageId) {
+      setSelectedStageIdState(externalStageId);
+    }
+  }, [externalStageId, selectedStageId]);
   const [resetOpen, setResetOpen] = useState(false);
   const [resetting, setResetting] = useState(false);
 

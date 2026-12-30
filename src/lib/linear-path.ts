@@ -4,6 +4,7 @@ import type {
   CurriculumStage,
   CurriculumStageId,
   JlptPathAnchor,
+  KanjiAtlasDataset,
   MinnaJlptLevel,
   N3PathAnchor,
   N3VocabCourseDataset,
@@ -359,4 +360,32 @@ export function loadN2VocabCourse(): Promise<N3VocabCourseDataset> {
       });
   }
   return n2VocabInflight;
+}
+
+let kanjiAtlasCache: KanjiAtlasDataset | null = null;
+let kanjiAtlasInflight: Promise<KanjiAtlasDataset> | null = null;
+
+export function getCachedKanjiAtlas(): KanjiAtlasDataset | null {
+  return kanjiAtlasCache;
+}
+
+export function loadKanjiAtlas(): Promise<KanjiAtlasDataset> {
+  if (kanjiAtlasCache) return Promise.resolve(kanjiAtlasCache);
+  if (!kanjiAtlasInflight) {
+    const url = '/data/kanji-atlas.json';
+    kanjiAtlasInflight = fetch(url)
+      .then((r) => {
+        if (!r.ok) throw new Error(`Không tải được ${url} (HTTP ${r.status})`);
+        return r.json() as Promise<KanjiAtlasDataset>;
+      })
+      .then((data) => {
+        kanjiAtlasCache = data;
+        return data;
+      })
+      .catch((err) => {
+        kanjiAtlasInflight = null;
+        throw err;
+      });
+  }
+  return kanjiAtlasInflight;
 }

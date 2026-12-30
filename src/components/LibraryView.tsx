@@ -69,9 +69,10 @@ async function fetchCached<T>(url: string): Promise<T> {
 
 export interface LibraryViewProps {
   onLookupWord: (word: string) => void;
+  onOpenAtlas?: (char: string) => void;
 }
 
-export function LibraryView({ onLookupWord }: LibraryViewProps) {
+export function LibraryView({ onLookupWord, onOpenAtlas }: LibraryViewProps) {
   const [subTab, setSubTab] = useState<LibrarySubTab>('kanji');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -449,7 +450,7 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
             </span>
           </div>
 
-          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
             {filteredKanji.slice(0, visibleCount).map((k, idx) => (
               <Card key={k.k} className={`flex min-w-0 flex-col gap-2 p-4 ${idx >= 12 ? 'deferred-card' : ''}`}>
                 <div className="flex items-start gap-3">
@@ -486,29 +487,42 @@ export function LibraryView({ onLookupWord }: LibraryViewProps) {
                   </p>
                 </button>
 
-                <div className="mt-auto flex items-center justify-between gap-2 border-t border-border-subtle pt-2.5 text-xs">
+                <div className="mt-auto flex flex-wrap items-center justify-between gap-x-2 gap-y-1.5 border-t border-border-subtle pt-2.5 text-xs">
                   <button
                     type="button"
                     data-touch-target=""
                     aria-haspopup="dialog"
                     onClick={() => setSelectedKanji(k)}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-border-subtle bg-muted/50 px-2.5 py-1 text-xs font-medium text-foreground/85 transition-colors hover:border-ja-border hover:bg-ja-soft hover:text-ja focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-border-subtle bg-muted/50 px-2.5 py-1 text-xs font-medium text-foreground/85 transition-colors hover:border-ja-border hover:bg-ja-soft hover:text-ja focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                   >
                     <BookOpen className="size-3.5 shrink-0" />
                     <span className="tabular-nums">
                       {k.ex.length > 0 ? `Chi tiết · ${k.ex.length} VD` : 'Chi tiết'}
                     </span>
                   </button>
-                  <Button
-                    type="button"
-                    size="sm"
-                    variant="link"
-                    className="min-h-8 px-1.5 py-1 text-xs"
-                    onClick={() => onLookupWord(k.k)}
-                  >
-                    Tra song song
-                    <ArrowRight className="size-3" />
-                  </Button>
+                  <div className="flex flex-wrap items-center gap-1">
+                    {onOpenAtlas && (
+                      <Button
+                        type="button"
+                        size="sm"
+                        variant="ghost"
+                        className="min-h-8 whitespace-nowrap px-2 py-1 text-xs text-primary"
+                        onClick={() => onOpenAtlas(k.k)}
+                      >
+                        Bản đồ
+                      </Button>
+                    )}
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant="link"
+                      className="min-h-8 whitespace-nowrap px-1.5 py-1 text-xs"
+                      onClick={() => onLookupWord(k.k)}
+                    >
+                      Tra song song
+                      <ArrowRight className="size-3 shrink-0" />
+                    </Button>
+                  </div>
                 </div>
               </Card>
             ))}

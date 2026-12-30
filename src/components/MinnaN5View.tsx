@@ -49,6 +49,8 @@ export interface MinnaN5ViewProps {
   srsIds: Set<string>;
   activeLessonNum: number | null;
   onActiveLessonChange: (lessonNum: number | null) => void;
+  externalLevel?: JlptGrammarLevel;
+  onLevelChange?: (level: JlptGrammarLevel) => void;
   onToggleSrs: (mapping: Pick<VocabMapping, 'id' | 'hskId' | 'jlptId'>) => void;
 }
 
@@ -60,11 +62,24 @@ export function MinnaN5View({
   srsIds,
   activeLessonNum,
   onActiveLessonChange,
+  externalLevel,
+  onLevelChange,
   onToggleSrs,
 }: MinnaN5ViewProps) {
-  const [selectedLevel, setSelectedLevel] = useState<JlptGrammarLevel>(() =>
-    activeLessonNum && activeLessonNum >= 26 ? 'N4' : 'N5',
+  const [selectedLevel, setSelectedLevelState] = useState<JlptGrammarLevel>(() =>
+    externalLevel ?? (activeLessonNum && activeLessonNum >= 26 ? 'N4' : 'N5'),
   );
+  const setSelectedLevel = (lvl: JlptGrammarLevel) => {
+    setSelectedLevelState(lvl);
+    onLevelChange?.(lvl);
+  };
+  useEffect(() => {
+    if (externalLevel && externalLevel !== selectedLevel) {
+      setSelectedLevelState(externalLevel);
+      setActiveN3Id(null);
+      setActiveN3VocabLesson(null);
+    }
+  }, [externalLevel, selectedLevel]);
   const [n3Mode, setN3Mode] = useState<'vocab' | 'grammar'>('vocab');
   const [activeN3VocabLesson, setActiveN3VocabLesson] = useState<number | null>(null);
   const [n3VocabCourse, setN3VocabCourse] = useState<N3VocabCourseDataset | null>(() => getCachedN3VocabCourse());
@@ -667,14 +682,6 @@ export function MinnaN5View({
         <div role="tablist" aria-label="Chọn cấp độ JLPT" className="hsk-tablist gap-1">
           {(['N5', 'N4', 'N3', 'N2'] as const).map((lvl) => {
             const active = selectedLevel === lvl;
-            const label =
-              lvl === 'N5'
-                ? 'N5 · Bài 1–25'
-                : lvl === 'N4'
-                  ? 'N4 · Bài 26–50'
-                  : lvl === 'N3'
-                    ? 'N3 · Từ vựng & NP'
-                    : 'N2 · 10 bài Udemy';
             return (
               <button
                 key={lvl}
@@ -692,7 +699,7 @@ export function MinnaN5View({
                   active ? 'text-ja' : 'text-muted-foreground hover:text-foreground'
                 }`}
               >
-                {label}
+                {lvl}
               </button>
             );
           })}

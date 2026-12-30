@@ -30,8 +30,8 @@ public class HankanCompactWidgetProvider extends AppWidgetProvider {
     private static void updateOne(Context ctx, AppWidgetManager mgr, int widgetId) {
         RemoteViews views = new RemoteViews(ctx.getPackageName(), R.layout.widget_hankan_4x1);
         boolean isDark = WidgetStore.applyWidgetBg(ctx, views);
-        int ink = isDark ? 0xFFD7E3DC : 0xFF1B2922;
-        int muted = isDark ? 0xFF8EB09F : 0xFF4C6256;
+        int ink = isDark ? 0xFFDADADA : 0xFF222222;
+        int muted = isDark ? 0xFF9A9F9C : 0xFF5F6B64;
         int btnBg = isDark ? R.drawable.widget_btn_bg_dark : R.drawable.widget_btn_bg_light;
         views.setTextColor(R.id.txt_compact_pair, ink);
         views.setTextColor(R.id.txt_compact_meaning, muted);

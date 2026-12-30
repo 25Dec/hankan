@@ -10,8 +10,8 @@
     <string name="widget_config_subtitle">Tùy chỉnh màu nền theo chế độ Samsung và độ trong suốt của Widget.</string>
     <string name="widget_config_bg_label">Màu nền Widget</string>
     <string name="widget_config_mode_system">Theo chế độ Sáng/Tối của thiết bị (Khuyên dùng)</string>
-    <string name="widget_config_mode_light">Luôn Sáng (Giấy trúc ấm)</string>
-    <string name="widget_config_mode_dark">Luôn Tối (Rừng thông OLED)</string>
+    <string name="widget_config_mode_light">Luôn Sáng (Obsidian Trắng)</string>
+    <string name="widget_config_mode_dark">Luôn Tối (Obsidian Than)</string>
     <string name="widget_config_opacity_label">Độ mờ nền (Opacity)</string>
     <string name="widget_config_opacity_default">95%</string>
     <string name="widget_config_opacity_pct">%1$d%%</string>

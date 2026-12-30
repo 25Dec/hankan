@@ -55,6 +55,8 @@ export interface HskCourseViewProps {
   srsIds: Set<string>;
   activeLessonId: string | null;
   onActiveLessonChange: (id: string | null) => void;
+  externalStageId?: CurriculumStageId;
+  onStageChange?: (id: CurriculumStageId) => void;
   onToggleSrs: (mapping: Pick<VocabMapping, 'id' | 'hskId' | 'jlptId'>) => void;
 }
 
@@ -72,13 +74,28 @@ export function HskCourseView({
   srsIds,
   activeLessonId,
   onActiveLessonChange,
+  externalStageId,
+  onStageChange,
   onToggleSrs,
 }: HskCourseViewProps) {
   const baseId = useId();
   const tablistRef = useRef<HTMLDivElement>(null);
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
 
-  const [selectedStageId, setSelectedStageId] = useState<CurriculumStageId>(1);
+  const [selectedStageId, setSelectedStageIdState] = useState<CurriculumStageId>(externalStageId ?? 1);
+  const setSelectedStageId = (id: CurriculumStageId) => {
+    setSelectedStageIdState(id);
+    onStageChange?.(id);
+  };
+  useEffect(() => {
+    if (externalStageId && externalStageId !== selectedStageId) {
+      setSelectedStageIdState(externalStageId);
+      const firstMod = groupStageByModules(
+        curriculum.stages.find((s) => s.id === externalStageId) ?? curriculum.stages[0],
+      )[0];
+      if (firstMod) setOpenModules(new Set([firstMod.key]));
+    }
+  }, [externalStageId, selectedStageId, curriculum.stages]);
   const [query, setQuery] = useState('');
   const setActiveLessonId = onActiveLessonChange;
   const [openModules, setOpenModules] = useState<Set<string>>(() => {

@@ -3,21 +3,21 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Rating, type Grade } from 'ts-fsrs';
 import {
-  Archive,
-  Bell,
-  BookMarked,
-  BookOpen,
-  Compass,
   Download,
-  Layers,
+  Menu,
   Moon,
-  Repeat,
-  Search,
   Sun,
   Upload,
   X,
 } from 'lucide-react';
-import type { CurriculumDataset, CurriculumLesson, HankanDataset, VocabMapping } from '@/types/vocab';
+import type {
+  CurriculumDataset,
+  CurriculumLesson,
+  CurriculumStageId,
+  HankanDataset,
+  JlptGrammarLevel,
+  VocabMapping,
+} from '@/types/vocab';
 import {
   clearLessonProgress,
   deleteSrsCard,
@@ -59,11 +59,14 @@ import { HskCourseView } from '@/components/HskCourseView';
 import { MinnaN5View } from '@/components/MinnaN5View';
 import { LookupView } from '@/components/LookupView';
 import { LibraryView } from '@/components/LibraryView';
+import { HanziAtlasView } from '@/components/HanziAtlasView';
 import { SrsView } from '@/components/SrsView';
+import { ObsidianSidebar } from '@/components/ObsidianSidebar';
+import { ObsidianRightPane } from '@/components/ObsidianRightPane';
 
-type Tab = 'curriculum' | 'hsk' | 'n5' | 'lookup' | 'library' | 'srs';
+type Tab = 'curriculum' | 'hsk' | 'n5' | 'lookup' | 'atlas' | 'library' | 'srs';
 
-const VALID_TABS = new Set<Tab>(['curriculum', 'hsk', 'n5', 'lookup', 'library', 'srs']);
+const VALID_TABS = new Set<Tab>(['curriculum', 'hsk', 'n5', 'lookup', 'atlas', 'library', 'srs']);
 const FONT_SCALES = [16, 18, 20] as const;
 const FONT_SCALE_LABELS = ['100%', '112%', '125%'] as const;
 const FONT_STORAGE_KEY = 'hankan_font_scale';
@@ -123,6 +126,10 @@ function writeUrlState(tab: Tab, lessonId: string | null) {
 
 export function HankanApp() {
   const [tab, setTab] = useState<Tab>('curriculum');
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [curriculumStage, setCurriculumStage] = useState<CurriculumStageId>(1);
+  const [hskStage, setHskStage] = useState<CurriculumStageId>(1);
+  const [jlptLevel, setJlptLevel] = useState<JlptGrammarLevel>('N5');
   const [curriculumLessonId, setCurriculumLessonId] = useState<string | null>(null);
   const [hskLessonId, setHskLessonId] = useState<string | null>(null);
   const [n5LessonNum, setN5LessonNum] = useState<number | null>(null);
@@ -142,6 +149,7 @@ export function HankanApp() {
   const [widgetSettings, setWidgetSettings] = useState<WidgetSettings>(DEFAULT_WIDGET_SETTINGS);
   const [pendingImport, setPendingImport] = useState<PendingImport | null>(null);
   const [lookupJump, setLookupJump] = useState<{ word: string; seq: number } | null>(null);
+  const [atlasChar, setAtlasChar] = useState<string | null>(null);
 
   const [mounted, setMounted] = useState(false);
   const [storedScheme, setStoredScheme] = useState<'light' | 'dark' | null>(null);
@@ -551,7 +559,20 @@ export function HankanApp() {
   function selectNavTab(nextTab: Tab) {
     if (nextTab === 'lookup') setLookupJump(null);
     setTab(nextTab);
+    setMobileMenuOpen(false);
   }
+
+  const handleQuickLookup = (word: string) => {
+    setLookupJump({ word, seq: Date.now() });
+    setTab('lookup');
+    setMobileMenuOpen(false);
+  };
+
+  const handleOpenAtlas = (char: string) => {
+    setAtlasChar(char);
+    setTab('atlas');
+    setMobileMenuOpen(false);
+  };
 
   const handleSetFontScale = (next: 0 | 1 | 2) => {
     setFontScale(next);
@@ -562,238 +583,116 @@ export function HankanApp() {
   };
 
   const isDarkRendered = mounted ? (storedScheme ? storedScheme === 'dark' : systemDark) : false;
-
-  const navItems: Array<{
-    id: Tab;
-    label: string;
-    mobileLabel: string;
-    icon: React.ComponentType<{ className?: string }>;
-    badge?: string;
-  }> = [
-    { id: 'curriculum', label: 'Lộ trình', mobileLabel: 'Lộ trình', icon: Compass },
-    { id: 'hsk', label: 'Học phần HSK', mobileLabel: 'HSK 1–6', icon: Layers },
-    { id: 'n5', label: 'Học phần JLPT', mobileLabel: 'JLPT', icon: BookOpen },
-    { id: 'lookup', label: 'Tra cứu', mobileLabel: 'Tra cứu', icon: Search },
-    { id: 'library', label: 'Thư viện', mobileLabel: 'Thư viện', icon: BookMarked },
-    {
-      id: 'srs',
-      label: 'Ôn tập SRS',
-      mobileLabel: 'SRS',
-      icon: Repeat,
-      badge: dueCount > 0 ? String(dueCount) : undefined,
-    },
-  ];
+  const dueBadge = dueCount > 0 ? String(dueCount) : undefined;
+  const activeStageForGraph = tab === 'hsk' ? hskStage : curriculumStage;
 
   return (
-    <div className="min-h-screen lg:grid lg:grid-cols-[240px_minmax(0,1fr)]">
+    <div className="min-h-screen bg-background lg:grid lg:grid-cols-[232px_minmax(0,1fr)] xl:grid-cols-[232px_minmax(0,1fr)_280px]">
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-primary focus:px-3.5 focus:py-2 focus:text-xs focus:font-semibold focus:text-primary-foreground focus:shadow-lg"
       >
         Bỏ qua đến nội dung chính
       </a>
-      {/* Persistent Desktop / Landscape-Tablet Ink-Navy Rail */}
-      <aside className="hidden lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:border-r lg:border-rail-border lg:bg-rail lg:py-6 lg:pr-4 lg:pl-[max(1rem,env(safe-area-inset-left))] lg:pb-[max(1.5rem,env(safe-area-inset-bottom))] lg:text-rail-fg">
-        <div className="border-b border-rail-border px-2 pb-4">
-          <div className="text-xl font-extrabold tracking-tight text-white">漢缶 Hankan</div>
-          <div className="mt-0.5 whitespace-nowrap text-xs text-rail-muted">HSK 1–6 ↔ JLPT N5–N2</div>
-        </div>
 
-        <nav aria-label="Điều hướng chính" className="mt-5 flex flex-col gap-1">
-          {navItems.map((item) => {
-            const Icon = item.icon;
-            const active = tab === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                aria-current={active ? 'page' : undefined}
-                onClick={() => selectNavTab(item.id)}
-                className={`flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2.5 text-left text-[13px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 ${
-                  active
-                    ? 'bg-rail-elevated text-white'
-                    : 'text-rail-muted hover:bg-rail-elevated/60 hover:text-white'
-                }`}
-              >
-                <span className="flex items-center gap-2.5">
-                  <Icon className="size-4 shrink-0" />
-                  <span>{item.label}</span>
-                </span>
-                {item.badge && (
-                  <span className="rounded-full bg-zh px-2 py-0.5 text-[11px] font-bold tabular-nums text-white">
-                    {item.badge}
-                  </span>
-                )}
-              </button>
-            );
-          })}
-        </nav>
+      {/* Left Minimalist Obsidian Sidebar (232px Seamless Desktop Column) */}
+      <aside className="hidden lg:sticky lg:top-0 lg:block lg:h-screen lg:bg-background">
+        <ObsidianSidebar
+          activeTab={tab}
+          dueBadge={dueBadge}
+          onSelectTab={selectNavTab}
+          isDarkRendered={isDarkRendered}
+          fontScale={fontScale}
+          fontScaleLabel={FONT_SCALE_LABELS[fontScale]}
+          isAndroidNative={isAndroidNative}
+          onToggleTheme={handleToggleTheme}
+          onSetFontScale={handleSetFontScale}
+          onOpenBackup={() => {
+            setPendingImport(null);
+            setBackupOpen(true);
+          }}
+          onOpenWidget={() => setWidgetOpen(true)}
+        />
+      </aside>
 
-        {/* Utility actions */}
-        <div className="mt-auto space-y-2 border-t border-rail-border pt-4">
-          <div className="flex h-8 items-center rounded-md border border-rail-border text-xs font-semibold text-rail-muted">
-            <button
-              type="button"
-              disabled={fontScale === 0}
-              onClick={() => handleSetFontScale(Math.max(0, fontScale - 1) as 0 | 1 | 2)}
-              aria-label="Giảm cỡ chữ"
-              className="flex h-full flex-1 items-center justify-center hover:bg-rail-elevated hover:text-white disabled:opacity-35"
-            >
-              A-
-            </button>
-            <span className="border-x border-rail-border px-2.5 tabular-nums text-[11px]">
-              {FONT_SCALE_LABELS[fontScale]}
+      {/* Mobile & Tablet (< lg) Obsidian Single-Row Top Bar + Hamburger Drawer */}
+      <header className="sticky top-0 z-30 border-b border-rail-border bg-rail pt-[env(safe-area-inset-top)] text-rail-fg lg:hidden">
+        <div className="flex h-14 items-center justify-between gap-3 px-4 pl-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))]">
+          <button
+            type="button"
+            onClick={() => selectNavTab('curriculum')}
+            className="flex items-center gap-2 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-md"
+          >
+            <span className="inline-flex size-6 items-center justify-center rounded-md bg-primary text-xs font-extrabold text-primary-foreground">
+              漢
             </span>
-            <button
-              type="button"
-              disabled={fontScale === 2}
-              onClick={() => handleSetFontScale(Math.min(2, fontScale + 1) as 0 | 1 | 2)}
-              aria-label="Tăng cỡ chữ"
-              className="flex h-full flex-1 items-center justify-center hover:bg-rail-elevated hover:text-white disabled:opacity-35"
-            >
-              A+
-            </button>
-          </div>
-
-          {isAndroidNative && (
-            <button
-              type="button"
-              onClick={() => setWidgetOpen(true)}
-              className="flex h-8 w-full items-center justify-center gap-1.5 rounded-md border border-rail-border px-2.5 text-xs font-medium text-rail-muted transition-colors hover:bg-rail-elevated hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
-            >
-              <Bell className="size-3.5" />
-              Widget &amp; Màn hình khóa
-            </button>
-          )}
+            <span className="text-[15px] font-extrabold tracking-tight text-rail-fg">
+              Hankan
+            </span>
+          </button>
 
           <div className="flex items-center gap-1.5">
             <button
               type="button"
-              onClick={() => {
-                setPendingImport(null);
-                setBackupOpen(true);
-              }}
-              className="flex h-9 flex-1 items-center justify-center gap-1.5 rounded-md border border-rail-border px-2.5 text-xs font-medium text-rail-muted transition-colors hover:bg-rail-elevated hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
-            >
-              <Archive className="size-3.5" />
-              Sao lưu
-            </button>
-            <button
-              type="button"
               onClick={handleToggleTheme}
               aria-label={isDarkRendered ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối'}
-              className="flex size-9 items-center justify-center rounded-md border border-rail-border text-rail-muted transition-colors hover:bg-rail-elevated hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
+              className="inline-flex size-9 items-center justify-center rounded-md border border-rail-border bg-background text-rail-muted hover:bg-muted hover:text-rail-fg"
             >
               {isDarkRendered ? <Sun className="size-4" /> : <Moon className="size-4" />}
             </button>
-          </div>
-        </div>
-      </aside>
-
-      {/* Mobile & Portrait-Tablet Sticky Ink-Navy Header */}
-      <header className="sticky top-0 z-20 border-b border-rail-border bg-rail pt-[env(safe-area-inset-top)] text-rail-fg lg:hidden">
-        <div className="flex items-center justify-between gap-3 px-4 py-2.5 pl-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))] md:py-3">
-          <span className="shrink-0 text-base font-extrabold tracking-tight text-white">漢缶 Hankan</span>
-
-          {/* Inline single-bar nav on portrait tablets (768px–1023px) */}
-          <nav aria-label="Điều hướng máy tính bảng" className="hidden items-center gap-0.5 md:flex">
-            {navItems.map((item) => {
-              const Icon = item.icon;
-              const active = tab === item.id;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  aria-current={active ? 'page' : undefined}
-                  onClick={() => selectNavTab(item.id)}
-                  className={`flex min-h-10 shrink-0 items-center gap-1 rounded-md px-2 text-xs font-semibold whitespace-nowrap transition-colors ${
-                    active ? 'bg-rail-elevated text-white' : 'text-rail-muted hover:bg-rail-elevated/60 hover:text-white'
-                  }`}
-                >
-                  <Icon className="size-3.5 shrink-0" />
-                  <span>{item.mobileLabel}</span>
-                  {item.badge && (
-                    <span className="rounded-full bg-zh px-1.5 py-0.5 text-[10px] font-bold text-white tabular-nums">
-                      {item.badge}
-                    </span>
-                  )}
-                </button>
-              );
-            })}
-          </nav>
-
-          <div className="flex shrink-0 items-center gap-1.5">
-            {isAndroidNative && (
-              <button
-                type="button"
-                onClick={() => setWidgetOpen(true)}
-                aria-label="Widget và Màn hình khóa"
-                className="inline-flex size-9 items-center justify-center rounded-md border border-rail-border text-rail-muted hover:bg-rail-elevated hover:text-white md:size-10"
-              >
-                <Bell className="size-4" />
-              </button>
-            )}
             <button
               type="button"
-              onClick={() => handleSetFontScale(((fontScale + 1) % 3) as 0 | 1 | 2)}
-              aria-label={`Đổi cỡ chữ (hiện tại ${FONT_SCALE_LABELS[fontScale]})`}
-              className="inline-flex h-9 items-center justify-center rounded-md border border-rail-border px-2 text-xs font-semibold tabular-nums text-rail-muted hover:bg-rail-elevated hover:text-white md:h-10"
+              onClick={() => setMobileMenuOpen((v) => !v)}
+              aria-expanded={mobileMenuOpen}
+              aria-label={mobileMenuOpen ? 'Đóng menu điều hướng' : 'Mở menu điều hướng'}
+              className="relative inline-flex size-9 items-center justify-center rounded-md border border-rail-border bg-background text-rail-fg hover:bg-muted"
             >
-              A{fontScale === 0 ? '' : fontScale === 1 ? '+' : '++'}
-            </button>
-            <button
-              type="button"
-              onClick={() => {
-                setPendingImport(null);
-                setBackupOpen(true);
-              }}
-              aria-label="Sao lưu"
-              className="inline-flex size-9 items-center justify-center rounded-md border border-rail-border text-rail-muted hover:bg-rail-elevated hover:text-white md:size-10"
-            >
-              <Archive className="size-4" />
-            </button>
-            <button
-              type="button"
-              onClick={handleToggleTheme}
-              aria-label={isDarkRendered ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối'}
-              className="inline-flex size-9 items-center justify-center rounded-md border border-rail-border text-rail-muted hover:bg-rail-elevated hover:text-white md:size-10"
-            >
-              {isDarkRendered ? <Sun className="size-4" /> : <Moon className="size-4" />}
+              {mobileMenuOpen ? <X className="size-4" /> : <Menu className="size-4" />}
+              {!mobileMenuOpen && dueBadge && (
+                <span className="absolute -top-1 -right-1 flex size-4 items-center justify-center rounded-full bg-zh text-[9px] font-bold text-white tabular-nums">
+                  {dueCount > 9 ? '9+' : dueCount}
+                </span>
+              )}
             </button>
           </div>
-        </div>
-
-        {/* Stacked compact nav strip on phones (< 768px) */}
-        <div className="border-t border-rail-border md:hidden">
-          <nav aria-label="Điều hướng chính di động" className="hsk-tablist gap-0.5 px-2 py-1">
-            {navItems.map((item) => {
-              const active = tab === item.id;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  aria-current={active ? 'page' : undefined}
-                  onClick={() => selectNavTab(item.id)}
-                  className={`flex min-h-10 shrink-0 items-center gap-1 rounded-md px-2 py-1.5 text-[11px] font-semibold whitespace-nowrap transition-colors ${
-                    active ? 'bg-rail-elevated text-white' : 'text-rail-muted hover:text-white'
-                  }`}
-                >
-                  <span>{item.mobileLabel}</span>
-                  {item.badge && (
-                    <span className="rounded-full bg-zh px-1.5 text-[10px] font-bold text-white tabular-nums">
-                      {item.badge}
-                    </span>
-                  )}
-                </button>
-              );
-            })}
-          </nav>
         </div>
       </header>
 
-      {/* Main Uncoated Paper Workspace */}
-      <main id="main-content" tabIndex={-1} className="min-w-0 py-6 pr-[max(1rem,env(safe-area-inset-right))] pb-[max(5rem,env(safe-area-inset-bottom))] pl-[max(1rem,env(safe-area-inset-left))] sm:px-5 lg:px-6 focus:outline-none">
-        <div className="mx-auto max-w-[1440px]">
+      {/* Mobile Full-Height Hamburger Navigation Drawer */}
+      {mobileMenuOpen && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Menu điều hướng Hankan"
+          className="fixed inset-x-0 top-[calc(3.5rem+env(safe-area-inset-top))] bottom-0 z-30 border-t border-rail-border bg-rail lg:hidden"
+        >
+          <ObsidianSidebar
+            activeTab={tab}
+            dueBadge={dueBadge}
+            onSelectTab={selectNavTab}
+            showUtilityFooter
+            isDarkRendered={isDarkRendered}
+            fontScale={fontScale}
+            fontScaleLabel={FONT_SCALE_LABELS[fontScale]}
+            isAndroidNative={isAndroidNative}
+            onToggleTheme={handleToggleTheme}
+            onSetFontScale={handleSetFontScale}
+            onOpenBackup={() => {
+              setMobileMenuOpen(false);
+              setPendingImport(null);
+              setBackupOpen(true);
+            }}
+            onOpenWidget={() => {
+              setMobileMenuOpen(false);
+              setWidgetOpen(true);
+            }}
+          />
+        </div>
+      )}
+
+      {/* Center Obsidian Reading & Study Column (Preserving S-Curve) */}
+      <main id="main-content" tabIndex={-1} className="min-w-0 py-6 pr-[max(1rem,env(safe-area-inset-right))] pb-[max(5rem,env(safe-area-inset-bottom))] pl-[max(1rem,env(safe-area-inset-left))] sm:px-6 lg:px-10 focus:outline-none">
+        <div className="mx-auto max-w-[960px]">
           {loadError && (
             <div role="alert" className="rounded-xl border border-zh-border bg-zh-soft p-4 text-sm text-zh">
               Lỗi tải dữ liệu: {loadError}
@@ -817,6 +716,8 @@ export function HankanApp() {
                 lessonProgress={lessonProgress}
                 activeLessonId={curriculumLessonId}
                 onActiveLessonChange={setCurriculumLessonId}
+                externalStageId={curriculumStage}
+                onStageChange={setCurriculumStage}
                 onToggleSrs={(m) => void handleToggleSrs(m)}
                 onCompleteLesson={handleCompleteLesson}
                 onCompletePathStep={handleCompletePathStep}
@@ -844,6 +745,8 @@ export function HankanApp() {
                 srsIds={srsIds}
                 activeLessonId={hskLessonId}
                 onActiveLessonChange={setHskLessonId}
+                externalStageId={hskStage}
+                onStageChange={setHskStage}
                 onToggleSrs={(m) => void handleToggleSrs(m)}
               />
             ) : (
@@ -865,6 +768,8 @@ export function HankanApp() {
               srsIds={srsIds}
               activeLessonNum={n5LessonNum}
               onActiveLessonChange={setN5LessonNum}
+              externalLevel={jlptLevel}
+              onLevelChange={setJlptLevel}
               onToggleSrs={(m) => void handleToggleSrs(m)}
             />
           )}
@@ -883,12 +788,22 @@ export function HankanApp() {
             />
           )}
 
+          {dataset && tab === 'atlas' && (
+            <HanziAtlasView
+              hskList={dataset.hsk}
+              jlptList={dataset.jlpt}
+              initialChar={atlasChar}
+              onLookupWord={handleQuickLookup}
+            />
+          )}
+
           {tab === 'library' && (
             <LibraryView
               onLookupWord={(w) => {
                 setLookupJump({ word: w, seq: Date.now() });
                 setTab('lookup');
               }}
+              onOpenAtlas={handleOpenAtlas}
             />
           )}
 
@@ -906,6 +821,27 @@ export function HankanApp() {
           )}
         </div>
       </main>
+
+      {/* Right Sidebar (Obsidian 268px xl+ Column: Utilities + Mini Graph + Outline TOC) */}
+      <ObsidianRightPane
+        activeTab={tab}
+        activeStage={activeStageForGraph}
+        activeJlptLevel={jlptLevel}
+        index={index}
+        mappings={effectiveMappings}
+        isDarkRendered={isDarkRendered}
+        fontScale={fontScale}
+        fontScaleLabel={FONT_SCALE_LABELS[fontScale]}
+        isAndroidNative={isAndroidNative}
+        onToggleTheme={handleToggleTheme}
+        onSetFontScale={handleSetFontScale}
+        onOpenBackup={() => {
+          setPendingImport(null);
+          setBackupOpen(true);
+        }}
+        onOpenWidget={() => setWidgetOpen(true)}
+        onLookupWord={handleQuickLookup}
+      />
 
       <Dialog
         open={backupOpen}

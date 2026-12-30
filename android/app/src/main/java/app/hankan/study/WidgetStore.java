@@ -67,7 +67,7 @@ public final class WidgetStore {
     public static boolean applyWidgetBg(Context ctx, RemoteViews views) {
         boolean isDark = resolveWidgetIsDark(ctx);
         int opacity = getWidgetOpacity(ctx);
-        views.setInt(R.id.widget_bg_img, "setColorFilter", isDark ? 0xFF16231D : 0xFFF7F8F3);
+        views.setInt(R.id.widget_bg_img, "setColorFilter", isDark ? 0xFF1E1E1E : 0xFFFFFFFF);
         views.setInt(R.id.widget_bg_img, "setImageAlpha", Math.round(opacity * 2.55f));
         return isDark;
     }

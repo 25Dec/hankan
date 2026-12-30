@@ -169,9 +169,6 @@ export function LookupView({
     <section className="flex flex-col gap-4">
       <header className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
         <h1 className="text-2xl font-extrabold tracking-tight text-foreground">Tra cứu</h1>
-        <span className="text-xs text-muted-foreground tabular-nums">
-          {totalShown.toLocaleString('vi-VN')} mục
-        </span>
       </header>
 
       <div className="flex flex-col gap-2.5">
@@ -201,7 +198,7 @@ export function LookupView({
               setHskFilter(e.target.value as HskLevel | 'all');
               resetPaging();
             }}
-            className={`${SELECT_CLS} h-10 w-full sm:w-auto`}
+            className={`${SELECT_CLS} w-full sm:w-auto`}
           >
             <option value="all">HSK: Tất cả</option>
             {HSK_LEVELS.map((l) => (
@@ -218,7 +215,7 @@ export function LookupView({
               setJlptFilter(e.target.value as JlptLevel | 'all');
               resetPaging();
             }}
-            className={`${SELECT_CLS} h-10 w-full sm:w-auto`}
+            className={`${SELECT_CLS} w-full sm:w-auto`}
           >
             <option value="all">JLPT: Tất cả</option>
             {JLPT_LEVELS.map((l) => (
@@ -235,7 +232,7 @@ export function LookupView({
               setKindFilter(e.target.value as KindFilter);
               resetPaging();
             }}
-            className={`${SELECT_CLS} h-10 w-full sm:w-auto`}
+            className={`${SELECT_CLS} w-full sm:w-auto`}
           >
             <option value="all">Loại: Tất cả</option>
             <option value="cognate">Đồng gốc (Cognate)</option>

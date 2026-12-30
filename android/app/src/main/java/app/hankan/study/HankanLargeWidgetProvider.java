@@ -118,11 +118,11 @@ public class HankanLargeWidgetProvider extends AppWidgetProvider {
     }
 
     private static void applyThemeColors(RemoteViews views, boolean isDark) {
-        int ink = isDark ? 0xFFD7E3DC : 0xFF1B2922;
-        int muted = isDark ? 0xFF8EB09F : 0xFF4C6256;
-        int zhColor = isDark ? 0xFFFF8A7A : 0xFFC81E1E;
+        int ink = isDark ? 0xFFDADADA : 0xFF222222;
+        int muted = isDark ? 0xFF9A9F9C : 0xFF5F6B64;
+        int zhColor = isDark ? 0xFFF08B7C : 0xFFA63222;
         int jaColor = isDark ? 0xFF69C4DC : 0xFF12576B;
-        int primaryFg = isDark ? 0xFF0A1A13 : 0xFFF5FAF7;
+        int primaryFg = isDark ? 0xFF0D1F16 : 0xFFF5FAF7;
         int btnBg = isDark ? R.drawable.widget_btn_bg_dark : R.drawable.widget_btn_bg_light;
         int primaryBg = isDark ? R.drawable.widget_primary_btn_bg_dark : R.drawable.widget_primary_btn_bg_light;
 

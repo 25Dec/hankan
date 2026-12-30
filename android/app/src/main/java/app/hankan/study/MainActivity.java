@@ -20,14 +20,17 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(HankanWidgetPlugin.class);
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
+        boolean isNight = (getResources().getConfiguration().uiMode
+            & android.content.res.Configuration.UI_MODE_NIGHT_MASK)
+            == android.content.res.Configuration.UI_MODE_NIGHT_YES;
         WindowInsetsControllerCompat insetsController =
             new WindowInsetsControllerCompat(getWindow(), getWindow().getDecorView());
-        insetsController.setAppearanceLightStatusBars(false);
+        insetsController.setAppearanceLightStatusBars(!isNight);
 
         // Apply system status/navigation bar insets so WebView content never overlaps OS bars
         View content = findViewById(android.R.id.content);
         if (content != null) {
-            content.setBackgroundColor(Color.parseColor("#112920"));
+            content.setBackgroundColor(Color.parseColor(isNight ? "#181818" : "#F7F8F7"));
             ViewCompat.setOnApplyWindowInsetsListener(content, (v, windowInsets) -> {
                 Insets bars = windowInsets.getInsets(
                     WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout()

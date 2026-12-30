@@ -128,7 +128,12 @@ export function LinearPathUnit({
     : TOP_Y + BASE_BOTTOM_PAD;
 
   return (
-    <section aria-label={`${unit.code} ${unit.title}`} className="space-y-3">
+    <section
+      id={`unit-${unit.key}`}
+      data-toc-label={`${unit.code} ${unit.title}`}
+      aria-label={`${unit.code} ${unit.title}`}
+      className="scroll-mt-20 space-y-3"
+    >
       {/* HeyChina-inspired collapsible Unit Header Banner styled in Hankan flat print tokens */}
       <div
         className={`overflow-hidden rounded-2xl border ${

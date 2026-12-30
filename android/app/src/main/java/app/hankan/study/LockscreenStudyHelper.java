@@ -111,6 +111,7 @@ public final class LockscreenStudyHelper {
 
         return new NotificationCompat.Builder(ctx, CHANNEL_ID)
             .setSmallIcon(R.mipmap.ic_launcher)
+            .setColor(0xFF156A46)
             .setContentTitle(title)
             .setContentText(collapsedText)
             .setSubText(subText)

@@ -126,11 +126,11 @@ public class WidgetConfigActivity extends AppCompatActivity {
 
         int alpha = Math.round(selectedOpacity * 2.55f);
         int bgColor = isDark
-            ? Color.argb(alpha, 0x16, 0x23, 0x1D)
-            : Color.argb(alpha, 0xF7, 0xF8, 0xF3);
+            ? Color.argb(alpha, 0x1E, 0x1E, 0x1E)
+            : Color.argb(alpha, 0xFF, 0xFF, 0xFF);
         int borderColor = isDark
-            ? Color.argb(Math.min(255, alpha + 40), 0x24, 0x3D, 0x32)
-            : Color.argb(Math.min(255, alpha + 40), 0xCD, 0xD8, 0xCD);
+            ? Color.argb(Math.min(255, alpha + 40), 0x36, 0x36, 0x36)
+            : Color.argb(Math.min(255, alpha + 40), 0xE2, 0xE6, 0xE3);
 
         GradientDrawable gd = new GradientDrawable();
         gd.setColor(bgColor);
@@ -138,8 +138,8 @@ public class WidgetConfigActivity extends AppCompatActivity {
         gd.setStroke(2, borderColor);
         previewCard.setBackground(gd);
 
-        previewZh.setTextColor(isDark ? Color.parseColor("#FF8A7A") : Color.parseColor("#C81E1E"));
+        previewZh.setTextColor(isDark ? Color.parseColor("#F08B7C") : Color.parseColor("#A63222"));
         previewJa.setTextColor(isDark ? Color.parseColor("#69C4DC") : Color.parseColor("#12576B"));
-        previewMeaning.setTextColor(isDark ? Color.parseColor("#D7E3DC") : Color.parseColor("#1B2922"));
+        previewMeaning.setTextColor(isDark ? Color.parseColor("#DADADA") : Color.parseColor("#222222"));
     }
 }
