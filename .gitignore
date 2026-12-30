@@ -13,4 +13,5 @@ data/raw/youtube/*
 !data/raw/jmdict-jlpt-en.json
 public/data/hanzii-premium
 *.har
+audit/
 .DS_Store
