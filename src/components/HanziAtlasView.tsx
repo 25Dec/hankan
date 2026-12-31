@@ -237,28 +237,36 @@ export function HanziAtlasView({
             </button>
           )}
 
-          {searchHits.length > 0 && (
+          {search.trim().length > 0 && (
             <div className="absolute top-full right-0 left-0 z-20 mt-1 max-h-72 overflow-y-auto rounded-lg border border-border bg-popover p-1 shadow-md">
-              {searchHits.map((hit) => (
-                <button
-                  key={hit.k}
-                  type="button"
-                  onClick={() => focusChar(hit.k, true)}
-                  className="flex w-full items-center justify-between gap-3 rounded-md px-3 py-2 text-left hover:bg-muted"
-                >
-                  <span className="flex min-w-0 items-baseline gap-2.5">
-                    <span className="text-xl font-bold text-ja">{hit.k}</span>
-                    {hit.simp && hit.simp !== hit.k && (
-                      <span className="text-sm font-semibold text-zh">({hit.simp})</span>
-                    )}
-                    <span className="truncate text-xs font-medium text-foreground">{hit.m}</span>
-                  </span>
-                  <span className="flex shrink-0 items-center gap-1.5 text-[11px] tabular-nums text-muted-foreground">
-                    {hit.hskL && <span className="font-semibold text-zh">{hit.hskL}</span>}
-                    <span className="font-semibold text-ja">{hit.l}</span>
-                  </span>
-                </button>
-              ))}
+              {searchHits.length === 0 ? (
+                <p className="px-3 py-2.5 text-xs text-muted-foreground">
+                  Không tìm thấy chữ Hán khớp từ khóa &ldquo;{search.trim()}&rdquo;.
+                </p>
+              ) : (
+                searchHits.map((hit) => (
+                  <button
+                    key={hit.k}
+                    type="button"
+                    onClick={() => focusChar(hit.k, true)}
+                    className="flex w-full items-center justify-between gap-3 rounded-md px-3 py-2 text-left hover:bg-muted"
+                  >
+                    <span className="flex min-w-0 items-baseline gap-2.5">
+                      <span className="text-xl font-bold text-ja">{hit.k}</span>
+                      {hit.simp && hit.simp !== hit.k && (
+                        <span className="text-sm font-semibold text-zh">({hit.simp})</span>
+                      )}
+                      <span className="truncate text-xs font-medium text-foreground">
+                        {hit.m.replace(/\s*##\s*/g, '; ')}
+                      </span>
+                    </span>
+                    <span className="flex shrink-0 items-center gap-1.5 text-[11px] tabular-nums text-muted-foreground">
+                      {hit.hskL && <span className="font-semibold text-zh">{hit.hskL}</span>}
+                      <span className="font-semibold text-ja">{hit.l}</span>
+                    </span>
+                  </button>
+                ))
+              )}
             </div>
           )}
         </div>

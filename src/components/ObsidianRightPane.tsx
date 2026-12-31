@@ -90,7 +90,7 @@ export function ObsidianRightPane({
     if (!main) return;
 
     let rafId = 0;
-    let lastSig = '';
+    let lastSig: string | null = null;
 
     const scan = () => {
       rafId = 0;
