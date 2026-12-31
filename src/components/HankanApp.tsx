@@ -308,40 +308,57 @@ export function HankanApp() {
 
   useEffect(() => {
     if (!isAndroidNative || !dataset) return;
+    let alive = true;
+    let syncing = false;
     const applyPendingGrades = async () => {
-      const pending = await consumePendingWidgetGradesFromNative();
-      if (pending.length === 0) return;
-      // Read fresh IndexedDB state so resuming from background never overwrites recently added cards
-      const latest = await loadUserState();
-      const byId = new Map(latest.srsCards.map((c) => [c.mappingId, c]));
-      const updated: SrsRecord[] = [];
-      for (const g of pending) {
-        const base =
-          byId.get(g.mappingId) ??
-          createSrsRecord(
-            { id: g.mappingId, hskId: g.hskId, jlptId: g.jlptId },
-            new Date(g.gradedAt),
-          );
-        const graded = applyGrade(base, Rating.Good, new Date(g.gradedAt));
-        byId.set(g.mappingId, graded);
-        updated.push(graded);
+      if (syncing) return;
+      syncing = true;
+      try {
+        const pending = await consumePendingWidgetGradesFromNative();
+        if (!alive || pending.length === 0) return;
+        // Read fresh IndexedDB state so resuming from background never overwrites recently added cards
+        const latest = await loadUserState();
+        if (!alive) return;
+        const byId = new Map(latest.srsCards.map((c) => [c.mappingId, c]));
+        const updated: SrsRecord[] = [];
+        for (const g of pending) {
+          const base =
+            byId.get(g.mappingId) ??
+            createSrsRecord(
+              { id: g.mappingId, hskId: g.hskId, jlptId: g.jlptId },
+              new Date(g.gradedAt),
+            );
+          const graded = applyGrade(base, Rating.Good, new Date(g.gradedAt));
+          byId.set(g.mappingId, graded);
+          updated.push(graded);
+        }
+        if (updated.length > 0) {
+          await putSrsCardsBatch(updated);
+          if (!alive) return;
+          setSrsCards([...byId.values()]);
+          showToast(`Đã đồng bộ ${updated.length} thẻ ôn từ Widget/Màn hình khóa.`);
+        }
+      } catch {
+        if (alive) showToast('Không thể đồng bộ kết quả từ Widget.', { tone: 'error' });
+      } finally {
+        syncing = false;
       }
-      if (updated.length > 0) {
-        await putSrsCardsBatch(updated);
-        setSrsCards([...byId.values()]);
-        showToast(`Đã đồng bộ ${updated.length} thẻ ôn từ Widget/Màn hình khóa.`);
-      }
+    };
+    const checkPendingOpenWord = () => {
+      void consumePendingOpenWordFromNative()
+        .then((word) => {
+          if (alive && word) {
+            setLookupJump({ word, seq: Date.now() });
+            setTab('lookup');
+          }
+        })
+        .catch(() => {});
     };
     void applyPendingGrades();
     const onVis = () => {
       if (document.visibilityState === 'visible') {
         void applyPendingGrades();
-        void consumePendingOpenWordFromNative().then((word) => {
-          if (word) {
-            setLookupJump({ word, seq: Date.now() });
-            setTab('lookup');
-          }
-        });
+        checkPendingOpenWord();
       }
     };
     const onOpenWord = (e: Event) => {
@@ -351,15 +368,11 @@ export function HankanApp() {
         setTab('lookup');
       }
     };
-    void consumePendingOpenWordFromNative().then((word) => {
-      if (word) {
-        setLookupJump({ word, seq: Date.now() });
-        setTab('lookup');
-      }
-    });
+    checkPendingOpenWord();
     document.addEventListener('visibilitychange', onVis);
     window.addEventListener('hankan:open-word', onOpenWord);
     return () => {
+      alive = false;
       document.removeEventListener('visibilitychange', onVis);
       window.removeEventListener('hankan:open-word', onOpenWord);
     };
@@ -399,36 +412,52 @@ export function HankanApp() {
   }
 
   async function handleToggleSrs(mapping: Pick<VocabMapping, 'id' | 'hskId' | 'jlptId'>) {
-    const existing = srsCards.find((c) => c.mappingId === mapping.id);
-    if (existing) {
-      await deleteSrsCard(mapping.id);
-      setSrsCards((prev) => prev.filter((c) => c.mappingId !== mapping.id));
-      showToast('Đã gỡ khỏi kho SRS', {
-        undo: async () => {
-          await putSrsCard(existing);
-          setSrsCards((prev) => [...prev.filter((c) => c.mappingId !== existing.mappingId), existing]);
-        },
-      });
-    } else {
-      const rec = createSrsRecord(mapping);
-      await putSrsCard(rec);
-      setSrsCards((prev) => [...prev, rec]);
-      showToast('Đã thêm vào kho SRS');
+    try {
+      const existing = srsCards.find((c) => c.mappingId === mapping.id);
+      if (existing) {
+        await deleteSrsCard(mapping.id);
+        setSrsCards((prev) => prev.filter((c) => c.mappingId !== mapping.id));
+        showToast('Đã gỡ khỏi kho SRS', {
+          undo: async () => {
+            try {
+              await putSrsCard(existing);
+              setSrsCards((prev) => [...prev.filter((c) => c.mappingId !== existing.mappingId), existing]);
+            } catch {
+              showToast('Không thể hoàn tác thẻ SRS.', { tone: 'error' });
+            }
+          },
+        });
+      } else {
+        const rec = createSrsRecord(mapping);
+        await putSrsCard(rec);
+        setSrsCards((prev) => [...prev.filter((c) => c.mappingId !== rec.mappingId), rec]);
+        showToast('Đã thêm vào kho SRS');
+      }
+    } catch {
+      showToast('Không thể lưu dữ liệu SRS vào thiết bị.', { tone: 'error' });
     }
   }
 
   async function handleBulkAddSrs(mappingsToAdd: Array<Pick<VocabMapping, 'id' | 'hskId' | 'jlptId'>>) {
     const fresh = mappingsToAdd.filter((m) => !srsIds.has(m.id)).map((m) => createSrsRecord(m));
     if (fresh.length === 0) return;
-    await putSrsCardsBatch(fresh);
-    setSrsCards((prev) => [...prev, ...fresh]);
-    const addedIds = new Set(fresh.map((r) => r.mappingId));
-    showToast(`Đã thêm ${fresh.length} thẻ vào SRS`, {
-      undo: async () => {
-        for (const id of addedIds) await deleteSrsCard(id);
-        setSrsCards((prev) => prev.filter((c) => !addedIds.has(c.mappingId)));
-      },
-    });
+    try {
+      await putSrsCardsBatch(fresh);
+      const addedIds = new Set(fresh.map((r) => r.mappingId));
+      setSrsCards((prev) => [...prev.filter((c) => !addedIds.has(c.mappingId)), ...fresh]);
+      showToast(`Đã thêm ${fresh.length} thẻ vào SRS`, {
+        undo: async () => {
+          try {
+            for (const id of addedIds) await deleteSrsCard(id);
+            setSrsCards((prev) => prev.filter((c) => !addedIds.has(c.mappingId)));
+          } catch {
+            showToast('Không thể hoàn tác thao tác thêm SRS.', { tone: 'error' });
+          }
+        },
+      });
+    } catch {
+      showToast('Không thể thêm hàng loạt vào SRS.', { tone: 'error' });
+    }
   }
 
   async function handleCompleteLesson(
@@ -437,24 +466,30 @@ export function HankanApp() {
     quizResult?: { score: number; total: number },
   ): Promise<{ addedSrs: number }> {
     const fresh = srsEntries.filter((m) => !srsIds.has(m.id)).map((m) => createSrsRecord(m));
-    if (fresh.length > 0) {
-      await putSrsCardsBatch(fresh);
-      setSrsCards((prev) => [...prev, ...fresh]);
+    try {
+      if (fresh.length > 0) {
+        await putSrsCardsBatch(fresh);
+        const addedIds = new Set(fresh.map((r) => r.mappingId));
+        setSrsCards((prev) => [...prev.filter((c) => !addedIds.has(c.mappingId)), ...fresh]);
+      }
+      const rec: LessonProgressRecord = {
+        lessonId: lesson.id,
+        completedAt: Date.now(),
+        ...(quizResult ? { quizScore: quizResult.score, quizTotal: quizResult.total } : {}),
+        addedSrsCount: fresh.length,
+      };
+      await putLessonProgress(rec);
+      setLessonProgress((prev) => [...prev.filter((p) => p.lessonId !== lesson.id), rec]);
+      showToast(
+        fresh.length > 0
+          ? `Hoàn thành bài & đã nạp ${fresh.length} thẻ vào SRS`
+          : 'Đã đánh dấu hoàn thành bài học',
+      );
+      return { addedSrs: fresh.length };
+    } catch {
+      showToast('Không thể lưu tiến độ bài học vào thiết bị.', { tone: 'error' });
+      return { addedSrs: 0 };
     }
-    const rec: LessonProgressRecord = {
-      lessonId: lesson.id,
-      completedAt: Date.now(),
-      ...(quizResult ? { quizScore: quizResult.score, quizTotal: quizResult.total } : {}),
-      addedSrsCount: fresh.length,
-    };
-    await putLessonProgress(rec);
-    setLessonProgress((prev) => [...prev.filter((p) => p.lessonId !== lesson.id), rec]);
-    showToast(
-      fresh.length > 0
-        ? `Hoàn thành bài & đã nạp ${fresh.length} thẻ vào SRS`
-        : 'Đã đánh dấu hoàn thành bài học',
-    );
-    return { addedSrs: fresh.length };
   }
 
   async function handleCompletePathStep(lessonId: string) {
@@ -462,59 +497,87 @@ export function HankanApp() {
       lessonId,
       completedAt: Date.now(),
     };
-    await putLessonProgress(rec);
-    setLessonProgress((prev) => [...prev.filter((p) => p.lessonId !== lessonId), rec]);
-    showToast('Đã đánh dấu hoàn thành bước học');
+    try {
+      await putLessonProgress(rec);
+      setLessonProgress((prev) => [...prev.filter((p) => p.lessonId !== lessonId), rec]);
+      showToast('Đã đánh dấu hoàn thành bước học');
+    } catch {
+      showToast('Không thể lưu tiến độ bước học.', { tone: 'error' });
+    }
   }
 
   async function handleResetProgress() {
     if (lessonProgress.length === 0) return;
     const snapshot = [...lessonProgress];
-    await clearLessonProgress();
-    setLessonProgress([]);
-    setCurriculumLessonId(null);
-    showToast(`Đã đặt lại tiến độ ${snapshot.length} bước học`, {
-      undo: async () => {
-        await putLessonProgressBatch(snapshot);
-        setLessonProgress(snapshot);
-      },
-    });
+    try {
+      await clearLessonProgress();
+      setLessonProgress([]);
+      setCurriculumLessonId(null);
+      showToast(`Đã đặt lại tiến độ ${snapshot.length} bước học`, {
+        undo: async () => {
+          try {
+            await putLessonProgressBatch(snapshot);
+            setLessonProgress(snapshot);
+          } catch {
+            showToast('Không thể khôi phục tiến độ.', { tone: 'error' });
+          }
+        },
+      });
+    } catch {
+      showToast('Không thể đặt lại tiến độ.', { tone: 'error' });
+    }
   }
 
   async function handleGrade(record: SrsRecord, grade: Grade) {
-    const updated = applyGrade(record, grade);
-    await putSrsCard(updated);
-    setSrsCards((prev) => prev.map((c) => (c.mappingId === updated.mappingId ? updated : c)));
+    try {
+      const updated = applyGrade(record, grade);
+      await putSrsCard(updated);
+      setSrsCards((prev) => prev.map((c) => (c.mappingId === updated.mappingId ? updated : c)));
+    } catch {
+      showToast('Không thể lưu kết quả ôn tập SRS.', { tone: 'error' });
+    }
   }
 
   async function handleRemoveSrs(mappingId: string) {
     const existing = srsCards.find((c) => c.mappingId === mappingId);
     if (!existing) return;
-    await deleteSrsCard(mappingId);
-    setSrsCards((prev) => prev.filter((c) => c.mappingId !== mappingId));
-    showToast('Đã xóa thẻ SRS', {
-      undo: async () => {
-        await putSrsCard(existing);
-        setSrsCards((prev) => [...prev.filter((c) => c.mappingId !== existing.mappingId), existing]);
-      },
-    });
+    try {
+      await deleteSrsCard(mappingId);
+      setSrsCards((prev) => prev.filter((c) => c.mappingId !== mappingId));
+      showToast('Đã xóa thẻ SRS', {
+        undo: async () => {
+          try {
+            await putSrsCard(existing);
+            setSrsCards((prev) => [...prev.filter((c) => c.mappingId !== existing.mappingId), existing]);
+          } catch {
+            showToast('Không thể hoàn tác xóa thẻ SRS.', { tone: 'error' });
+          }
+        },
+      });
+    } catch {
+      showToast('Không thể xóa thẻ SRS.', { tone: 'error' });
+    }
   }
 
   async function handleExportJson() {
-    const payload = await exportBackup();
-    if (index) {
-      payload.srsCards = payload.srsCards.filter(
-        (c) => index.hskMap.has(c.hskId) && (c.jlptId === '' || index.jlptMap.has(c.jlptId)),
-      );
+    try {
+      const payload = await exportBackup();
+      if (index) {
+        payload.srsCards = payload.srsCards.filter(
+          (c) => index.hskMap.has(c.hskId) && (c.jlptId === '' || index.jlptMap.has(c.jlptId)),
+        );
+      }
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `hankan-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      window.setTimeout(() => URL.revokeObjectURL(url), 10_000);
+      showToast('Đã tải xuống file sao lưu JSON');
+    } catch {
+      showToast('Không thể xuất file sao lưu JSON.', { tone: 'error' });
     }
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `hankan-backup-${new Date().toISOString().slice(0, 10)}.json`;
-    a.click();
-    URL.revokeObjectURL(url);
-    showToast('Đã tải xuống file sao lưu JSON');
   }
 
   async function handleImportFile(e: React.ChangeEvent<HTMLInputElement>) {

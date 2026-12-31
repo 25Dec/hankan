@@ -94,16 +94,19 @@ export function MinnaN5View({
   useEffect(() => {
     if (activeLessonNum) {
       const target = activeLessonNum >= 26 ? 'N4' : 'N5';
-      if (target !== selectedLevel) setSelectedLevel(target);
+      setSelectedLevel(target);
       setActiveN3Id(null);
       window.scrollTo({ top: 0 });
     }
-  }, [activeLessonNum, selectedLevel]);
+  }, [activeLessonNum]);
 
   useEffect(() => {
     if (selectedLevel === 'N2') {
       setLoadError(null);
-      if (n2VocabCourse) return;
+      if (getCachedN2VocabCourse()) {
+        setN2VocabCourse(getCachedN2VocabCourse());
+        return;
+      }
       let alive = true;
       loadN2VocabCourse()
         .then((data) => {
@@ -119,16 +122,14 @@ export function MinnaN5View({
     if (selectedLevel === 'N3') {
       setLoadError(null);
       let alive = true;
-      if (!grammarBundle) {
-        loadGrammarBundle()
-          .then((b) => {
-            if (alive) setGrammarBundle(b);
-          })
-          .catch((err) => {
-            if (alive) setLoadError(err instanceof Error ? err.message : String(err));
-          });
-      }
-      if (!n3VocabCourse) {
+      loadGrammarBundle()
+        .then((b) => {
+          if (alive) setGrammarBundle(b);
+        })
+        .catch((err) => {
+          if (alive) setLoadError(err instanceof Error ? err.message : String(err));
+        });
+      if (!getCachedN3VocabCourse()) {
         loadN3VocabCourse()
           .then((data) => {
             if (alive) setN3VocabCourse(data);
@@ -160,7 +161,7 @@ export function MinnaN5View({
     return () => {
       alive = false;
     };
-  }, [selectedLevel, grammarBundle, n3VocabCourse, n2VocabCourse]);
+  }, [selectedLevel]);
 
   const activeUdemyCourse = selectedLevel === 'N2' ? n2VocabCourse : n3VocabCourse;
   const filteredN3VocabLessons = useMemo(() => {
@@ -524,7 +525,7 @@ export function MinnaN5View({
     }
   }
 
-  if (selectedLevel !== 'N3' && !course) {
+  if ((selectedLevel === 'N5' || selectedLevel === 'N4') && !course) {
     return (
       <div role="status" aria-live="polite" className="py-20 text-center text-sm text-muted-foreground">
         Đang nạp 25 cặp bài Minna no Nihongo ({selectedLevel})...
@@ -532,7 +533,7 @@ export function MinnaN5View({
     );
   }
 
-  if (selectedLevel !== 'N3' && course && activeLesson) {
+  if ((selectedLevel === 'N5' || selectedLevel === 'N4') && course && activeLesson) {
     const minLesson = selectedLevel === 'N4' ? 26 : 1;
     const maxLesson = selectedLevel === 'N4' ? 50 : 25;
     const prevNum = activeLesson.minnaLesson > minLesson ? activeLesson.minnaLesson - 1 : null;

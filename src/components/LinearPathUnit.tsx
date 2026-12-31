@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useSyncExternalStore } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import {
   BookOpen,
   BookOpenText,
@@ -115,6 +115,10 @@ export function LinearPathUnit({
 }: LinearPathUnitProps) {
   const [open, setOpen] = useState(defaultOpen);
   const [showOverview, setShowOverview] = useState(false);
+
+  useEffect(() => {
+    if (defaultOpen) setOpen(true);
+  }, [defaultOpen]);
   const isWide = useSyncExternalStore(subscribeWide, getWideSnapshot, () => true);
   const layout = isWide ? WIDE_LAYOUT : COMPACT_LAYOUT;
 

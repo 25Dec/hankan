@@ -44,7 +44,8 @@ export function applyGrade(record: SrsRecord, grade: Grade, now = new Date()): S
 }
 
 export function isDue(record: SrsRecord, now = new Date()): boolean {
-  return new Date(record.card.due).getTime() <= now.getTime();
+  const ts = new Date(record.card.due).getTime();
+  return !Number.isFinite(ts) || ts <= now.getTime();
 }
 
 export function getLocalDateKey(ts: number): string {
@@ -56,7 +57,9 @@ export function getLocalDateKey(ts: number): string {
 }
 
 export function formatInterval(due: Date, now = new Date()): string {
-  const diffMin = Math.max(1, Math.round((due.getTime() - now.getTime()) / 60_000));
+  const ms = new Date(due).getTime() - now.getTime();
+  if (!Number.isFinite(ms)) return '1 phút';
+  const diffMin = Math.max(1, Math.round(ms / 60_000));
   if (diffMin < 60) return `${diffMin} phút`;
   const diffHr = Math.round(diffMin / 60);
   if (diffHr < 24) return `${diffHr} giờ`;

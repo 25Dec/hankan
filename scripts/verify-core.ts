@@ -8,7 +8,7 @@ import {
   tokenizeJapaneseSentence,
 } from '../src/lib/sentence-highlight.ts';
 import { alignChineseWithPinyin } from '../src/lib/pinyin-align.ts';
-import { applyGrade, buildAnkiTsv, createSrsRecord, isDue, unmappedSrsId } from '../src/lib/srs.ts';
+import { applyGrade, buildAnkiTsv, createSrsRecord, formatInterval, isDue, unmappedSrsId } from '../src/lib/srs.ts';
 import { isHanziChar, kanjiStrokeOrderUrl, strokeOrderUrl } from '../src/lib/stroke-order.ts';
 import {
   countLessonsCompletedToday,
@@ -492,5 +492,11 @@ assert.deepEqual(
   ],
 );
 assert.deepEqual(splitUsageClauses('Ví dụ (a; b) giữ nguyên.'), ['Ví dụ (a; b) giữ nguyên.']);
+
+// 13. SRS Invalid Date resilience
+const corruptDueRec = createSrsRecord({ id: 'm:corrupt', hskId: 'hsk:1', jlptId: 'ja:1' });
+corruptDueRec.card.due = new Date('invalid-date');
+assert.equal(isDue(corruptDueRec, new Date()), true);
+assert.equal(formatInterval(new Date('invalid-date'), new Date()), '1 phút');
 
 console.log('All core frontend self-checks PASSED.');

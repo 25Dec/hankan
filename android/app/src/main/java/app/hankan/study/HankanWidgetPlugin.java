@@ -1,6 +1,7 @@
 package app.hankan.study;
 
 import android.Manifest;
+import android.content.Context;
 import android.os.Build;
 import com.getcapacitor.JSObject;
 import com.getcapacitor.PermissionState;
@@ -21,29 +22,52 @@ public class HankanWidgetPlugin extends Plugin {
 
     @PluginMethod
     public void syncQueue(PluginCall call) {
+        Context rawCtx = getContext();
+        if (rawCtx == null) {
+            call.reject("Context unavailable");
+            return;
+        }
+        Context ctx = rawCtx.getApplicationContext();
         String cardsJson = call.getString("cardsJson", "[]");
         int dueCount = call.getInt("dueCount", 0);
         String settingsJson = call.getString("settingsJson", "{}");
 
-        WidgetStore.saveQueue(getContext(), cardsJson, dueCount, settingsJson);
-        HankanWidgetProvider.refreshAll(getContext());
-        HankanCompactWidgetProvider.refreshAll(getContext());
-        HankanLargeWidgetProvider.refreshAll(getContext());
+        WidgetStore.saveQueue(ctx, cardsJson, dueCount, settingsJson);
+        HankanWidgetProvider.refreshAll(ctx);
+        HankanCompactWidgetProvider.refreshAll(ctx);
+        HankanLargeWidgetProvider.refreshAll(ctx);
 
-        StudyRotationWorker.schedule(getContext(), WidgetStore.getIntervalMinutes(getContext()));
-        ScreenOnStudyService.syncState(getContext());
+        boolean needsWorker =
+            WidgetStore.isLockscreenEnabled(ctx)
+                || WidgetStore.isRemindOnScreenOn(ctx)
+                || HankanWidgetProvider.hasWidgets(ctx)
+                || HankanCompactWidgetProvider.hasWidgets(ctx)
+                || HankanLargeWidgetProvider.hasWidgets(ctx);
 
-        if (WidgetStore.isLockscreenEnabled(getContext()) || WidgetStore.isRemindOnScreenOn(getContext())) {
-            LockscreenStudyHelper.showOrUpdate(getContext(), false);
+        if (needsWorker) {
+            StudyRotationWorker.schedule(ctx, WidgetStore.getIntervalMinutes(ctx));
         } else {
-            LockscreenStudyHelper.cancel(getContext());
+            StudyRotationWorker.cancel(ctx);
+        }
+
+        ScreenOnStudyService.syncState(ctx);
+
+        if (WidgetStore.isLockscreenEnabled(ctx) || WidgetStore.isRemindOnScreenOn(ctx)) {
+            LockscreenStudyHelper.showOrUpdate(ctx, false);
+        } else {
+            LockscreenStudyHelper.cancel(ctx);
         }
         call.resolve();
     }
 
     @PluginMethod
     public void consumePendingGrades(PluginCall call) {
-        String gradesJson = WidgetStore.consumePendingGrades(getContext());
+        Context rawCtx = getContext();
+        if (rawCtx == null) {
+            call.reject("Context unavailable");
+            return;
+        }
+        String gradesJson = WidgetStore.consumePendingGrades(rawCtx.getApplicationContext());
         JSObject ret = new JSObject();
         ret.put("gradesJson", gradesJson);
         call.resolve(ret);
@@ -51,7 +75,12 @@ public class HankanWidgetPlugin extends Plugin {
 
     @PluginMethod
     public void consumePendingOpenWord(PluginCall call) {
-        String word = WidgetStore.consumePendingOpenWord(getContext());
+        Context rawCtx = getContext();
+        if (rawCtx == null) {
+            call.reject("Context unavailable");
+            return;
+        }
+        String word = WidgetStore.consumePendingOpenWord(rawCtx.getApplicationContext());
         JSObject ret = new JSObject();
         ret.put("word", word);
         call.resolve(ret);
@@ -84,7 +113,12 @@ public class HankanWidgetPlugin extends Plugin {
 
     @PluginMethod
     public void showLockscreenNow(PluginCall call) {
-        LockscreenStudyHelper.showOrUpdate(getContext(), true);
+        Context rawCtx = getContext();
+        if (rawCtx == null) {
+            call.reject("Context unavailable");
+            return;
+        }
+        LockscreenStudyHelper.showOrUpdate(rawCtx.getApplicationContext(), true);
         call.resolve();
     }
 }

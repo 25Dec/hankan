@@ -11,22 +11,52 @@ public class HankanCompactWidgetProvider extends AppWidgetProvider {
 
     @Override
     public void onUpdate(Context context, AppWidgetManager appWidgetManager, int[] appWidgetIds) {
-        WidgetStore.maybeAutoRotate(context);
+        if (WidgetStore.maybeAutoRotate(context)) {
+            HankanWidgetProvider.refreshAll(context);
+            HankanLargeWidgetProvider.refreshAll(context);
+            if (WidgetStore.isLockscreenEnabled(context) || WidgetStore.isRemindOnScreenOn(context)) {
+                LockscreenStudyHelper.showOrUpdate(context, false);
+            }
+        }
+        if (appWidgetIds == null) return;
         for (int appWidgetId : appWidgetIds) {
             updateOne(context, appWidgetManager, appWidgetId);
         }
     }
 
+    public static boolean hasWidgets(Context ctx) {
+        try {
+            AppWidgetManager mgr = AppWidgetManager.getInstance(ctx);
+            if (mgr == null) return false;
+            int[] ids = mgr.getAppWidgetIds(new ComponentName(ctx, HankanCompactWidgetProvider.class));
+            return ids != null && ids.length > 0;
+        } catch (Throwable ignored) {
+            return false;
+        }
+    }
+
     public static void refreshAll(Context ctx) {
-        AppWidgetManager mgr = AppWidgetManager.getInstance(ctx);
-        ComponentName cn = new ComponentName(ctx, HankanCompactWidgetProvider.class);
-        int[] ids = mgr.getAppWidgetIds(cn);
-        for (int id : ids) {
-            updateOne(ctx, mgr, id);
+        try {
+            AppWidgetManager mgr = AppWidgetManager.getInstance(ctx);
+            if (mgr == null) return;
+            ComponentName cn = new ComponentName(ctx, HankanCompactWidgetProvider.class);
+            int[] ids = mgr.getAppWidgetIds(cn);
+            if (ids == null) return;
+            for (int id : ids) {
+                updateOne(ctx, mgr, id);
+            }
+        } catch (Throwable ignored) {
         }
     }
 
     private static void updateOne(Context ctx, AppWidgetManager mgr, int widgetId) {
+        try {
+            updateOneInternal(ctx, mgr, widgetId);
+        } catch (Throwable ignored) {
+        }
+    }
+
+    private static void updateOneInternal(Context ctx, AppWidgetManager mgr, int widgetId) {
         RemoteViews views = new RemoteViews(ctx.getPackageName(), R.layout.widget_hankan_4x1);
 
         JSONObject card = WidgetStore.getCurrentCard(ctx);

@@ -83,9 +83,19 @@ export function ObsidianRightPane({
   const [pageTitle, setPageTitle] = useState<string>('Hankan');
   const [graphExpanded, setGraphExpanded] = useState(false);
   const [hoveredNodeId, setHoveredNodeId] = useState<string | null>(null);
+  const [isXlViewport, setIsXlViewport] = useState(false);
 
-  // Auto-discover H1 + sections inside #main-content for "Trên trang này" TOC
   useEffect(() => {
+    const mq = window.matchMedia('(min-width: 1280px)');
+    const sync = () => setIsXlViewport(mq.matches);
+    sync();
+    mq.addEventListener('change', sync);
+    return () => mq.removeEventListener('change', sync);
+  }, []);
+
+  // Auto-discover H1 + sections inside #main-content for "Trên trang này" TOC (xl desktop only)
+  useEffect(() => {
+    if (!isXlViewport) return;
     const main = document.getElementById('main-content');
     if (!main) return;
 
@@ -140,11 +150,11 @@ export function ObsidianRightPane({
       if (rafId) window.cancelAnimationFrame(rafId);
       mo.disconnect();
     };
-  }, [activeTab, activeStage, activeJlptLevel]);
+  }, [isXlViewport, activeTab, activeStage, activeJlptLevel]);
 
   // Track active TOC heading on scroll
   useEffect(() => {
-    if (tocItems.length === 0) return;
+    if (!isXlViewport || tocItems.length === 0) return;
     const io = new IntersectionObserver(
       (entries) => {
         const visible = entries.find((e) => e.isIntersecting);

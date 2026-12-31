@@ -11,10 +11,12 @@ import android.os.Build;
 import android.os.IBinder;
 import android.os.SystemClock;
 import androidx.annotation.Nullable;
+import androidx.core.app.ServiceCompat;
 import androidx.core.content.ContextCompat;
 
 public class ScreenOnStudyService extends Service {
     private static final long DEBOUNCE_MS = 5_000L;
+    private static volatile boolean running = false;
     private long lastScreenOnMs = 0L;
     private boolean receiverRegistered = false;
 
@@ -33,15 +35,24 @@ public class ScreenOnStudyService extends Service {
         Context appCtx = ctx.getApplicationContext();
         Intent svcIntent = new Intent(appCtx, ScreenOnStudyService.class);
         if (WidgetStore.isRemindOnScreenOn(appCtx) && LockscreenStudyHelper.hasNotificationPermission(appCtx)) {
-            ContextCompat.startForegroundService(appCtx, svcIntent);
-        } else {
-            appCtx.stopService(svcIntent);
+            if (running) return;
+            try {
+                ContextCompat.startForegroundService(appCtx, svcIntent);
+            } catch (Exception ignored) {
+                // Android 12+ may throw ForegroundServiceStartNotAllowedException if app just backgrounded
+            }
+        } else if (running) {
+            try {
+                appCtx.stopService(svcIntent);
+            } catch (Exception ignored) {
+            }
         }
     }
 
     @Override
     public void onCreate() {
         super.onCreate();
+        running = true;
         IntentFilter filter = new IntentFilter(Intent.ACTION_SCREEN_ON);
         ContextCompat.registerReceiver(this, screenOnReceiver, filter, ContextCompat.RECEIVER_NOT_EXPORTED);
         receiverRegistered = true;
@@ -49,31 +60,47 @@ public class ScreenOnStudyService extends Service {
 
     @Override
     public int onStartCommand(Intent intent, int flags, int startId) {
+        try {
+            Notification notif = LockscreenStudyHelper.buildNotification(this, true);
+            if (notif != null) {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+                    startForeground(
+                        LockscreenStudyHelper.NOTIFICATION_ID,
+                        notif,
+                        ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE
+                    );
+                } else {
+                    startForeground(LockscreenStudyHelper.NOTIFICATION_ID, notif);
+                }
+            }
+        } catch (Exception e) {
+            stopSelf();
+            return START_NOT_STICKY;
+        }
         if (!WidgetStore.isRemindOnScreenOn(this) || !LockscreenStudyHelper.hasNotificationPermission(this)) {
             stopSelf();
             return START_NOT_STICKY;
         }
-        Notification notif = LockscreenStudyHelper.buildNotification(this, true);
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
-            startForeground(
-                LockscreenStudyHelper.NOTIFICATION_ID,
-                notif,
-                ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE
-            );
-        } else {
-            startForeground(LockscreenStudyHelper.NOTIFICATION_ID, notif);
-        }
-        return START_STICKY;
+        // START_NOT_STICKY prevents Android 12+ from crashing on illegal background FGS auto-restart
+        return START_NOT_STICKY;
     }
 
     @Override
     public void onDestroy() {
+        running = false;
         if (receiverRegistered) {
             try {
                 unregisterReceiver(screenOnReceiver);
             } catch (Exception ignored) {
             }
             receiverRegistered = false;
+        }
+        // Detach rather than remove notification 7001 if periodic lockscreen study is still enabled
+        if (WidgetStore.isLockscreenEnabled(this)) {
+            try {
+                ServiceCompat.stopForeground(this, ServiceCompat.STOP_FOREGROUND_DETACH);
+            } catch (Exception ignored) {
+            }
         }
         super.onDestroy();
     }

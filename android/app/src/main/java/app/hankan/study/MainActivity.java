@@ -1,9 +1,12 @@
 package app.hankan.study;
 
 import android.content.Intent;
+import android.content.res.Configuration;
 import android.graphics.Color;
+import android.net.Uri;
 import android.os.Bundle;
 import android.view.View;
+import android.webkit.WebView;
 import androidx.activity.EdgeToEdge;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -20,20 +23,16 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(HankanWidgetPlugin.class);
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
-        boolean isNight = (getResources().getConfiguration().uiMode
-            & android.content.res.Configuration.UI_MODE_NIGHT_MASK)
-            == android.content.res.Configuration.UI_MODE_NIGHT_YES;
-        WindowInsetsControllerCompat insetsController =
-            new WindowInsetsControllerCompat(getWindow(), getWindow().getDecorView());
-        insetsController.setAppearanceLightStatusBars(!isNight);
+        applySystemBarTheme();
 
-        // Apply system status/navigation bar insets so WebView content never overlaps OS bars
+        // Include IME insets so Android 15-16 edge-to-edge software keyboard never covers inputs
         View content = findViewById(android.R.id.content);
         if (content != null) {
-            content.setBackgroundColor(Color.parseColor(isNight ? "#181818" : "#F7F8F7"));
             ViewCompat.setOnApplyWindowInsetsListener(content, (v, windowInsets) -> {
                 Insets bars = windowInsets.getInsets(
-                    WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout()
+                    WindowInsetsCompat.Type.systemBars()
+                        | WindowInsetsCompat.Type.displayCutout()
+                        | WindowInsetsCompat.Type.ime()
                 );
                 v.setPadding(bars.left, bars.top, bars.right, bars.bottom);
                 return WindowInsetsCompat.CONSUMED;
@@ -41,6 +40,26 @@ public class MainActivity extends BridgeActivity {
         }
 
         handleOpenWordIntent(getIntent(), false);
+    }
+
+    @Override
+    public void onConfigurationChanged(Configuration newConfig) {
+        super.onConfigurationChanged(newConfig);
+        applySystemBarTheme();
+    }
+
+    private void applySystemBarTheme() {
+        boolean isNight = (getResources().getConfiguration().uiMode
+            & Configuration.UI_MODE_NIGHT_MASK)
+            == Configuration.UI_MODE_NIGHT_YES;
+        WindowInsetsControllerCompat insetsController =
+            new WindowInsetsControllerCompat(getWindow(), getWindow().getDecorView());
+        insetsController.setAppearanceLightStatusBars(!isNight);
+        insetsController.setAppearanceLightNavigationBars(!isNight);
+        View content = findViewById(android.R.id.content);
+        if (content != null) {
+            content.setBackgroundColor(Color.parseColor(isNight ? "#1E1E1E" : "#FFFFFF"));
+        }
     }
 
     @Override
@@ -52,17 +71,32 @@ public class MainActivity extends BridgeActivity {
 
     private void handleOpenWordIntent(Intent intent, boolean dispatchImmediately) {
         if (intent == null) return;
-        String word = intent.getStringExtra(EXTRA_OPEN_WORD);
-        if (word == null && intent.getData() != null) {
-            word = intent.getData().getQueryParameter("word");
+        String word = null;
+        try {
+            word = intent.getStringExtra(EXTRA_OPEN_WORD);
+            if (word == null) {
+                Uri data = intent.getData();
+                if (data != null && data.isHierarchical()) {
+                    word = data.getQueryParameter("word");
+                }
+            }
+        } catch (Exception ignored) {
+            return;
         }
         if (word == null || word.trim().isEmpty()) return;
         final String clean = word.trim();
         WidgetStore.setPendingOpenWord(this, clean);
-        if (dispatchImmediately && getBridge() != null && getBridge().getWebView() != null) {
-            String js = "window.dispatchEvent(new CustomEvent('hankan:open-word',{detail:"
-                + JSONObject.quote(clean) + "}));";
-            getBridge().getWebView().post(() -> getBridge().getWebView().evaluateJavascript(js, null));
+        if (dispatchImmediately && getBridge() != null) {
+            final WebView wv = getBridge().getWebView();
+            if (wv != null) {
+                final String js = "window.dispatchEvent(new CustomEvent('hankan:open-word',{detail:"
+                    + JSONObject.quote(clean) + "}));";
+                wv.post(() -> {
+                    if (!isFinishing() && !isDestroyed()) {
+                        wv.evaluateJavascript(js, null);
+                    }
+                });
+            }
         }
     }
 }

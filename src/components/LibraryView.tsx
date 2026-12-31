@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, BookOpen, ChevronDown, ChevronLeft, ExternalLink, Folder, Volume2 } from 'lucide-react';
 import type {
   GrammarEntry,
@@ -101,9 +101,19 @@ export function LibraryView({ onLookupWord, onOpenAtlas }: LibraryViewProps) {
   const [premQuery, setPremQuery] = useState('');
 
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const topicReqIdRef = useRef(0);
+  const mountedRef = useRef(true);
+
+  useEffect(() => {
+    mountedRef.current = true;
+    return () => {
+      mountedRef.current = false;
+    };
+  }, []);
 
   useEffect(() => {
     let alive = true;
+    topicReqIdRef.current += 1;
     setError(null);
     setVisibleCount(PAGE_SIZE);
 
@@ -164,6 +174,7 @@ export function LibraryView({ onLookupWord, onOpenAtlas }: LibraryViewProps) {
   }, [subTab]);
 
   async function openSpecializedTopic(meta: SpecializedTopicMeta) {
+    const reqId = ++topicReqIdRef.current;
     setActiveTopic(meta);
     setTopicQuery('');
     setVisibleCount(PAGE_SIZE);
@@ -171,21 +182,25 @@ export function LibraryView({ onLookupWord, onOpenAtlas }: LibraryViewProps) {
     const cached = specTopicCache.get(meta.code);
     if (cached) {
       setTopicWords(cached);
+      setLoading(false);
       return;
     }
     setLoading(true);
     try {
       const data = await fetchCached<SpecializedWord[]>(`/data/specialized/${meta.code}.json`);
       specTopicCache.set(meta.code, data);
-      setTopicWords(data);
+      if (mountedRef.current && reqId === topicReqIdRef.current) setTopicWords(data);
     } catch (err) {
-      setError(err instanceof Error ? err.message : String(err));
+      if (mountedRef.current && reqId === topicReqIdRef.current) {
+        setError(err instanceof Error ? err.message : String(err));
+      }
     } finally {
-      setLoading(false);
+      if (mountedRef.current && reqId === topicReqIdRef.current) setLoading(false);
     }
   }
 
   async function openPremTopic(meta: HanziiPremiumTopicMeta) {
+    const reqId = ++topicReqIdRef.current;
     setActivePremTopic(meta);
     setPremQuery('');
     setVisibleCount(PAGE_SIZE);
@@ -193,17 +208,20 @@ export function LibraryView({ onLookupWord, onOpenAtlas }: LibraryViewProps) {
     const cached = hanziiPremTopicCache.get(meta.slug);
     if (cached) {
       setPremWords(cached);
+      setLoading(false);
       return;
     }
     setLoading(true);
     try {
       const data = await fetchCached<HanziiPremiumWord[]>(`/data/hanzii-premium/${meta.slug}.json`);
       hanziiPremTopicCache.set(meta.slug, data);
-      setPremWords(data);
+      if (mountedRef.current && reqId === topicReqIdRef.current) setPremWords(data);
     } catch (err) {
-      setError(err instanceof Error ? err.message : String(err));
+      if (mountedRef.current && reqId === topicReqIdRef.current) {
+        setError(err instanceof Error ? err.message : String(err));
+      }
     } finally {
-      setLoading(false);
+      if (mountedRef.current && reqId === topicReqIdRef.current) setLoading(false);
     }
   }
 

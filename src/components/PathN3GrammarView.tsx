@@ -169,6 +169,8 @@ export function PathN3GrammarView({
   }, [node.id]);
 
   useEffect(() => {
+    if (bundle) return;
+    setLoadError(null);
     let alive = true;
     loadGrammarBundle()
       .then((b) => {
@@ -180,7 +182,7 @@ export function PathN3GrammarView({
     return () => {
       alive = false;
     };
-  }, []);
+  }, [node.id, bundle]);
 
   const entries = useMemo(() => {
     if (!bundle) return [];

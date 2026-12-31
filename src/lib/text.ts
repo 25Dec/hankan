@@ -69,16 +69,27 @@ export function kanaToRomaji(input: string): string {
 }
 
 export function speakText(text: string, lang: 'zh-CN' | 'ja-JP'): void {
-  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-  const synth = window.speechSynthesis;
-  synth.cancel();
-  const utter = new SpeechSynthesisUtterance(text);
-  utter.lang = lang;
-  const voices = synth.getVoices();
-  const prefix = lang.slice(0, 2).toLowerCase();
-  const match =
-    voices.find((v) => v.lang.toLowerCase() === lang.toLowerCase()) ??
-    voices.find((v) => v.lang.toLowerCase().startsWith(prefix));
-  if (match) utter.voice = match;
-  synth.speak(utter);
+  if (
+    !text?.trim() ||
+    typeof window === 'undefined' ||
+    !window.speechSynthesis ||
+    typeof SpeechSynthesisUtterance === 'undefined'
+  ) {
+    return;
+  }
+  try {
+    const synth = window.speechSynthesis;
+    synth.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = lang;
+    const voices = synth.getVoices?.() ?? [];
+    const prefix = lang.slice(0, 2).toLowerCase();
+    const match =
+      voices.find((v) => v.lang?.toLowerCase() === lang.toLowerCase()) ??
+      voices.find((v) => v.lang?.toLowerCase().startsWith(prefix));
+    if (match) utter.voice = match;
+    synth.speak(utter);
+  } catch {
+    // Ignore Android WebView / browser TTS restrictions
+  }
 }

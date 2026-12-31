@@ -269,8 +269,10 @@ export function LessonView({
   useEffect(() => {
     if (step !== 'quiz' || !currentQ) return;
     const onKey = (e: KeyboardEvent) => {
-      const tag = (e.target as HTMLElement | null)?.tagName;
-      if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const el = e.target as HTMLElement | null;
+      const tag = el?.tagName;
+      if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA' || tag === 'BUTTON' || tag === 'A' || el?.isContentEditable) return;
       if (document.querySelector('[role="dialog"]')) return;
       if (selectedOptId === null) {
         const idx = Number(e.key) - 1;

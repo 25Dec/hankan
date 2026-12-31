@@ -19,31 +19,41 @@ public class StudyRotationWorker extends Worker {
     @NonNull
     @Override
     public Result doWork() {
-        Context ctx = getApplicationContext();
-        if (!WidgetStore.isQuietHoursNow(ctx)) {
-            WidgetStore.advanceCard(ctx);
-            HankanWidgetProvider.refreshAll(ctx);
-            HankanCompactWidgetProvider.refreshAll(ctx);
-            HankanLargeWidgetProvider.refreshAll(ctx);
-            if (WidgetStore.isLockscreenEnabled(ctx) || WidgetStore.isRemindOnScreenOn(ctx)) {
-                LockscreenStudyHelper.showOrUpdate(ctx, false);
+        try {
+            Context ctx = getApplicationContext();
+            if (!WidgetStore.isQuietHoursNow(ctx)) {
+                WidgetStore.advanceCard(ctx);
+                HankanWidgetProvider.refreshAll(ctx);
+                HankanCompactWidgetProvider.refreshAll(ctx);
+                HankanLargeWidgetProvider.refreshAll(ctx);
+                if (WidgetStore.isLockscreenEnabled(ctx) || WidgetStore.isRemindOnScreenOn(ctx)) {
+                    LockscreenStudyHelper.showOrUpdate(ctx, false);
+                }
             }
+        } catch (Throwable ignored) {
+            // Never crash the app process from a periodic background worker
         }
         return Result.success();
     }
 
     public static void schedule(Context ctx, int intervalMinutes) {
-        long clamped = Math.max(15, intervalMinutes);
-        PeriodicWorkRequest req = new PeriodicWorkRequest.Builder(
-            StudyRotationWorker.class,
-            clamped,
-            TimeUnit.MINUTES
-        ).build();
-        WorkManager.getInstance(ctx.getApplicationContext())
-            .enqueueUniquePeriodicWork(WORK_NAME, ExistingPeriodicWorkPolicy.UPDATE, req);
+        try {
+            long clamped = Math.max(15, intervalMinutes);
+            PeriodicWorkRequest req = new PeriodicWorkRequest.Builder(
+                StudyRotationWorker.class,
+                clamped,
+                TimeUnit.MINUTES
+            ).build();
+            WorkManager.getInstance(ctx.getApplicationContext())
+                .enqueueUniquePeriodicWork(WORK_NAME, ExistingPeriodicWorkPolicy.UPDATE, req);
+        } catch (Exception ignored) {
+        }
     }
 
     public static void cancel(Context ctx) {
-        WorkManager.getInstance(ctx.getApplicationContext()).cancelUniqueWork(WORK_NAME);
+        try {
+            WorkManager.getInstance(ctx.getApplicationContext()).cancelUniqueWork(WORK_NAME);
+        } catch (Exception ignored) {
+        }
     }
 }

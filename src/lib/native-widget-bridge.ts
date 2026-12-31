@@ -45,7 +45,15 @@ interface HankanWidgetPluginInterface {
   showLockscreenNow(): Promise<void>;
 }
 
-const HankanWidgetBridge = registerPlugin<HankanWidgetPluginInterface>('HankanWidgetBridge');
+const GLOBAL_BRIDGE_KEY = '__hankanWidgetBridge';
+
+function getWidgetBridge(): HankanWidgetPluginInterface {
+  const g = globalThis as Record<string, unknown>;
+  if (!g[GLOBAL_BRIDGE_KEY]) {
+    g[GLOBAL_BRIDGE_KEY] = registerPlugin<HankanWidgetPluginInterface>('HankanWidgetBridge');
+  }
+  return g[GLOBAL_BRIDGE_KEY] as HankanWidgetPluginInterface;
+}
 
 const WIDGET_SETTINGS_KEY = 'hankan_widget_settings';
 
@@ -168,7 +176,7 @@ export function buildWidgetQueue(
   // 1. Prioritize due SRS cards sorted by earliest due timestamp
   const dueSrs = srsCards
     .filter((c) => isDue(c, now))
-    .sort((a, b) => a.card.due.getTime() - b.card.due.getTime());
+    .sort((a, b) => new Date(a.card.due).getTime() - new Date(b.card.due).getTime());
 
   for (const rec of dueSrs) {
     if (cards.length >= 25) break;
@@ -178,7 +186,7 @@ export function buildWidgetQueue(
   // 2. Wagotabi i+1 immersion: fill remaining slots with other studied SRS cards (soonest due first)
   const studiedSrs = srsCards
     .filter((c) => !isDue(c, now))
-    .sort((a, b) => a.card.due.getTime() - b.card.due.getTime());
+    .sort((a, b) => new Date(a.card.due).getTime() - new Date(b.card.due).getTime());
 
   for (const rec of studiedSrs) {
     if (cards.length >= 40) break;
@@ -245,7 +253,7 @@ export async function syncWidgetQueueToNative(
 ): Promise<void> {
   if (!isAndroidNativeApp()) return;
   try {
-    await HankanWidgetBridge.syncQueue({
+    await getWidgetBridge().syncQueue({
       cardsJson: JSON.stringify(cards),
       dueCount,
       settingsJson: JSON.stringify(settings),
@@ -258,9 +266,27 @@ export async function syncWidgetQueueToNative(
 export async function consumePendingWidgetGradesFromNative(): Promise<PendingWidgetGrade[]> {
   if (!isAndroidNativeApp()) return [];
   try {
-    const res = await HankanWidgetBridge.consumePendingGrades();
+    const res = await getWidgetBridge().consumePendingGrades();
     const parsed = JSON.parse(res.gradesJson || '[]');
-    return Array.isArray(parsed) ? (parsed as PendingWidgetGrade[]) : [];
+    if (!Array.isArray(parsed)) return [];
+    return parsed
+      .filter(
+        (g): g is PendingWidgetGrade =>
+          Boolean(
+            g &&
+              typeof g === 'object' &&
+              typeof (g as PendingWidgetGrade).mappingId === 'string' &&
+              (g as PendingWidgetGrade).mappingId.trim() &&
+              typeof (g as PendingWidgetGrade).hskId === 'string' &&
+              (g as PendingWidgetGrade).hskId.trim(),
+          ),
+      )
+      .map((g) => ({
+        mappingId: g.mappingId.trim(),
+        hskId: g.hskId.trim(),
+        jlptId: typeof g.jlptId === 'string' ? g.jlptId.trim() : '',
+        gradedAt: typeof g.gradedAt === 'number' && Number.isFinite(g.gradedAt) ? g.gradedAt : Date.now(),
+      }));
   } catch {
     return [];
   }
@@ -269,7 +295,7 @@ export async function consumePendingWidgetGradesFromNative(): Promise<PendingWid
 export async function consumePendingOpenWordFromNative(): Promise<string> {
   if (!isAndroidNativeApp()) return '';
   try {
-    const res = await HankanWidgetBridge.consumePendingOpenWord();
+    const res = await getWidgetBridge().consumePendingOpenWord();
     return typeof res.word === 'string' ? res.word.trim() : '';
   } catch {
     return '';
@@ -279,7 +305,7 @@ export async function consumePendingOpenWordFromNative(): Promise<string> {
 export async function requestLockscreenNotificationPermission(): Promise<boolean> {
   if (!isAndroidNativeApp()) return false;
   try {
-    const res = await HankanWidgetBridge.requestNotificationPermission();
+    const res = await getWidgetBridge().requestNotificationPermission();
     return Boolean(res.granted);
   } catch {
     return false;
@@ -289,7 +315,7 @@ export async function requestLockscreenNotificationPermission(): Promise<boolean
 export async function showLockscreenStudyNow(): Promise<void> {
   if (!isAndroidNativeApp()) return;
   try {
-    await HankanWidgetBridge.showLockscreenNow();
+    await getWidgetBridge().showLockscreenNow();
   } catch {
     // Ignore
   }

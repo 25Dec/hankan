@@ -23,8 +23,10 @@ public final class LockscreenStudyHelper {
     public static void ensureChannel(Context ctx) {
         NotificationManager nm = ctx.getSystemService(NotificationManager.class);
         if (nm == null) return;
-        // Remove legacy IMPORTANCE_LOW channel that collapsed notifications under Silent
-        nm.deleteNotificationChannel("hankan_lockscreen_study");
+        // Remove legacy IMPORTANCE_LOW channel once if still present
+        if (nm.getNotificationChannel("hankan_lockscreen_study") != null) {
+            nm.deleteNotificationChannel("hankan_lockscreen_study");
+        }
         NotificationChannel ch = new NotificationChannel(
             CHANNEL_ID,
             "Học từ vựng trên màn hình khóa",
@@ -44,7 +46,10 @@ public final class LockscreenStudyHelper {
     }
 
     public static void cancel(Context ctx) {
-        NotificationManagerCompat.from(ctx).cancel(NOTIFICATION_ID);
+        try {
+            NotificationManagerCompat.from(ctx).cancel(NOTIFICATION_ID);
+        } catch (Exception ignored) {
+        }
     }
 
     public static Notification buildNotification(Context ctx, boolean forceFallback) {
@@ -153,7 +158,10 @@ public final class LockscreenStudyHelper {
 
         Notification notif = buildNotification(ctx, false);
         if (notif == null) return;
-        NotificationManagerCompat.from(ctx).notify(NOTIFICATION_ID, notif);
+        try {
+            NotificationManagerCompat.from(ctx).notify(NOTIFICATION_ID, notif);
+        } catch (RuntimeException ignored) {
+        }
     }
 
     public static void showScreenOnReminder(Context ctx) {
@@ -165,7 +173,10 @@ public final class LockscreenStudyHelper {
         }
         Notification notif = buildNotification(ctx, false);
         if (notif == null) return;
-        NotificationManagerCompat.from(ctx).notify(NOTIFICATION_ID, notif);
+        try {
+            NotificationManagerCompat.from(ctx).notify(NOTIFICATION_ID, notif);
+        } catch (RuntimeException ignored) {
+        }
     }
 
     private static PendingIntent actionPi(Context ctx, String action, int reqCode) {

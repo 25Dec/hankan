@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { State, type Grade } from 'ts-fsrs';
 import { AlertTriangle, Download, ExternalLink, SlidersHorizontal, Trash2, Volume2, X } from 'lucide-react';
 import type { HskLevel, JlptLevel, MappingKind, VocabMapping } from '@/types/vocab';
@@ -114,11 +114,18 @@ export function SrsView({
     return previewGrades(current, new Date());
   }, [current, revealed]);
 
+  const gradingRef = useRef(false);
+
   const handleGrade = useCallback(
     async (grade: Grade) => {
-      if (!current) return;
+      if (!current || gradingRef.current) return;
+      gradingRef.current = true;
       setRevealed(false);
-      await onGrade(current, grade);
+      try {
+        await onGrade(current, grade);
+      } finally {
+        gradingRef.current = false;
+      }
     },
     [current, onGrade],
   );
@@ -126,8 +133,10 @@ export function SrsView({
   useEffect(() => {
     if (subTab !== 'review' || !current) return;
     const onKey = (e: KeyboardEvent) => {
-      const tag = (e.target as HTMLElement | null)?.tagName;
-      if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const el = e.target as HTMLElement | null;
+      const tag = el?.tagName;
+      if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA' || tag === 'BUTTON' || tag === 'A' || el?.isContentEditable) return;
       if (document.querySelector('[role="dialog"]')) return;
       if (!revealed && (e.code === 'Space' || e.key === 'Enter')) {
         e.preventDefault();
@@ -152,7 +161,7 @@ export function SrsView({
     a.href = url;
     a.download = `hankan-anki-${new Date().toISOString().slice(0, 10)}.tsv`;
     a.click();
-    URL.revokeObjectURL(url);
+    window.setTimeout(() => URL.revokeObjectURL(url), 10_000);
   }
 
   return (

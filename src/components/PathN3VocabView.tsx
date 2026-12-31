@@ -66,6 +66,10 @@ export function PathN3VocabView({
 
   useEffect(() => {
     window.scrollTo({ top: 0 });
+  }, [node.id]);
+
+  useEffect(() => {
+    setLoadError(null);
     const cached = isN2 ? getCachedN2VocabCourse() : getCachedN3VocabCourse();
     if (cached) {
       setCourse(cached);
@@ -83,7 +87,7 @@ export function PathN3VocabView({
     return () => {
       alive = false;
     };
-  }, [isN2]);
+  }, [isN2, node.id]);
 
   const mappingsByJlpt = useMemo(() => {
     const map = new Map<string, VocabMapping[]>();
