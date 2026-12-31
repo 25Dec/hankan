@@ -54,7 +54,7 @@ public final class LockscreenStudyHelper {
             if (!forceFallback) return null;
             PendingIntent openPi = WidgetStore.buildOpenWordPendingIntent(ctx, "", 100);
             return new NotificationCompat.Builder(ctx, CHANNEL_ID)
-                .setSmallIcon(R.mipmap.ic_launcher)
+                .setSmallIcon(R.drawable.ic_stat_hankan)
                 .setContentTitle("Hankan · HSK ↔ JLPT")
                 .setContentText("Mở ứng dụng Hankan để đồng bộ từ vựng")
                 .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
@@ -110,7 +110,7 @@ public final class LockscreenStudyHelper {
         PendingIntent openPi = WidgetStore.buildOpenWordPendingIntent(ctx, zh, 100);
 
         return new NotificationCompat.Builder(ctx, CHANNEL_ID)
-            .setSmallIcon(R.mipmap.ic_launcher)
+            .setSmallIcon(R.drawable.ic_stat_hankan)
             .setColor(0xFF156A46)
             .setContentTitle(title)
             .setContentText(collapsedText)
