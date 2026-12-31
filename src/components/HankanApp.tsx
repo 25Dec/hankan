@@ -1029,7 +1029,7 @@ export function HankanApp() {
           className={`fixed right-5 bottom-[max(1.25rem,env(safe-area-inset-bottom))] z-50 flex max-w-[min(90vw,28rem)] items-center gap-3 rounded-lg border px-4 py-2.5 text-xs font-semibold ${
             toast.tone === 'error'
               ? 'border-zh-border bg-zh-soft text-zh'
-              : 'border-rail-border bg-rail text-white'
+              : 'border-border bg-foreground text-background shadow-md'
           }`}
         >
           <span className="min-w-0 flex-1">{toast.msg}</span>

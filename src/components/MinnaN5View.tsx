@@ -33,7 +33,6 @@ import {
 } from '@/lib/linear-path';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { SentenceHighlightLegend } from '@/components/HighlightedSentence';
 import { MinnaGrammarCards, MinnaVocabSheet } from '@/components/MinnaLessonBody';
