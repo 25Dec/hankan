@@ -408,6 +408,8 @@ export interface CurriculumLesson {
   leadChars: string[];
   vocabItems: CurriculumVocabItem[];
   grammarItems: CurriculumGrammarItem[];
+  vocabCount?: number;
+  grammarCount?: number;
   hanzi: CurriculumHanziCard[];
   slideDialogues?: SlideDialogue[];
 }

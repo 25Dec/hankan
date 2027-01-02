@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
+import dynamic from 'next/dynamic';
 import { AlertTriangle, ArrowRight, CheckCircle2, RotateCcw } from 'lucide-react';
 import type {
   CurriculumDataset,
@@ -25,15 +26,35 @@ import {
   DialogHeader,
   DialogTitle,
 } from '@/components/ui/dialog';
-import { LessonView } from '@/components/LessonView';
 import { LinearPathUnit } from '@/components/LinearPathUnit';
-import { PathJlptLessonView } from '@/components/PathJlptLessonView';
-import { PathN3GrammarView } from '@/components/PathN3GrammarView';
-import { PathN3VocabView } from '@/components/PathN3VocabView';
+
+const LessonLoadingFallback = () => (
+  <div role="status" aria-live="polite" className="py-20 text-center text-sm text-muted-foreground">
+    Đang nạp nội dung bài học...
+  </div>
+);
+
+const LessonView = dynamic(
+  () => import('@/components/LessonView').then((m) => m.LessonView),
+  { loading: LessonLoadingFallback },
+);
+const PathJlptLessonView = dynamic(
+  () => import('@/components/PathJlptLessonView').then((m) => m.PathJlptLessonView),
+  { loading: LessonLoadingFallback },
+);
+const PathN3GrammarView = dynamic(
+  () => import('@/components/PathN3GrammarView').then((m) => m.PathN3GrammarView),
+  { loading: LessonLoadingFallback },
+);
+const PathN3VocabView = dynamic(
+  () => import('@/components/PathN3VocabView').then((m) => m.PathN3VocabView),
+  { loading: LessonLoadingFallback },
+);
 
 export interface CurriculumViewProps {
   curriculum: CurriculumDataset;
-  index: SearchIndex;
+  fullCurriculumReady?: boolean;
+  index: SearchIndex | null;
   mappingMap: Map<string, VocabMapping>;
   grammarMappingMap: Map<string, GrammarMapping>;
   srsCards: SrsRecord[];
@@ -55,6 +76,7 @@ export interface CurriculumViewProps {
 
 export function CurriculumView({
   curriculum,
+  fullCurriculumReady = true,
   index,
   mappingMap,
   grammarMappingMap,
@@ -144,6 +166,9 @@ export function CurriculumView({
 
   // Active lesson routing: JLPT step OR core HSK node OR HSK 5-6 m14 appendix
   if (activeLessonId) {
+    if (!index || !fullCurriculumReady) {
+      return <LessonLoadingFallback />;
+    }
     const coreHit = pathData.nodeById.get(activeLessonId);
     if (coreHit) {
       const { node, index: nodeIdx } = coreHit;

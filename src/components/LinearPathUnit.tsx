@@ -358,8 +358,8 @@ export function LinearPathUnit({
 
             const bridgeText = (() => {
               if (node.kind === 'hsk' && node.hskLesson) {
-                const v = node.hskLesson.vocabItems.length;
-                const g = node.hskLesson.grammarItems.length;
+                const v = node.hskLesson.vocabCount ?? node.hskLesson.vocabItems.length;
+                const g = node.hskLesson.grammarCount ?? node.hskLesson.grammarItems.length;
                 return `${node.badge} · ${v} từ${g > 0 ? ` · ${g} NP` : ''}`;
               }
               if (node.jlptStep) {

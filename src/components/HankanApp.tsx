@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
+import dynamic from 'next/dynamic';
 import { Rating, type Grade } from 'ts-fsrs';
 import {
   Download,
@@ -55,14 +56,39 @@ import {
   DialogTitle,
 } from '@/components/ui/dialog';
 import { CurriculumView } from '@/components/CurriculumView';
-import { HskCourseView } from '@/components/HskCourseView';
-import { MinnaN5View } from '@/components/MinnaN5View';
-import { LookupView } from '@/components/LookupView';
-import { LibraryView } from '@/components/LibraryView';
-import { HanziAtlasView } from '@/components/HanziAtlasView';
-import { SrsView } from '@/components/SrsView';
 import { ObsidianSidebar } from '@/components/ObsidianSidebar';
 import { ObsidianRightPane } from '@/components/ObsidianRightPane';
+
+const TabLoadingFallback = () => (
+  <div role="status" aria-live="polite" className="py-20 text-center text-sm text-muted-foreground">
+    Đang tải giao diện...
+  </div>
+);
+
+const HskCourseView = dynamic(
+  () => import('@/components/HskCourseView').then((m) => m.HskCourseView),
+  { loading: TabLoadingFallback },
+);
+const MinnaN5View = dynamic(
+  () => import('@/components/MinnaN5View').then((m) => m.MinnaN5View),
+  { loading: TabLoadingFallback },
+);
+const LookupView = dynamic(
+  () => import('@/components/LookupView').then((m) => m.LookupView),
+  { loading: TabLoadingFallback },
+);
+const LibraryView = dynamic(
+  () => import('@/components/LibraryView').then((m) => m.LibraryView),
+  { loading: TabLoadingFallback },
+);
+const HanziAtlasView = dynamic(
+  () => import('@/components/HanziAtlasView').then((m) => m.HanziAtlasView),
+  { loading: TabLoadingFallback },
+);
+const SrsView = dynamic(
+  () => import('@/components/SrsView').then((m) => m.SrsView),
+  { loading: TabLoadingFallback },
+);
 
 type Tab = 'curriculum' | 'hsk' | 'n5' | 'lookup' | 'atlas' | 'library' | 'srs';
 
@@ -135,6 +161,7 @@ export function HankanApp() {
   const [n5LessonNum, setN5LessonNum] = useState<number | null>(null);
   const [dataset, setDataset] = useState<HankanDataset | null>(null);
   const [curriculum, setCurriculum] = useState<CurriculumDataset | null>(null);
+  const [fullCurriculumReady, setFullCurriculumReady] = useState(false);
   const [loadError, setLoadError] = useState<string | null>(null);
 
   const [srsCards, setSrsCards] = useState<SrsRecord[]>([]);
@@ -235,6 +262,25 @@ export function HankanApp() {
 
   useEffect(() => {
     let active = true;
+
+    // Stage 1 (fast boot ~200 KB): unlock Lộ trình & user progress immediately
+    Promise.all([
+      fetch('/data/curriculum-boot.json')
+        .then((r) => (r.ok ? (r.json() as Promise<CurriculumDataset>) : null))
+        .catch(() => null),
+      loadUserState().catch(() => null),
+    ]).then(([bootCurr, userState]) => {
+      if (!active) return;
+      if (bootCurr) setCurriculum((prev) => prev ?? bootCurr);
+      if (userState) {
+        setSrsCards(userState.srsCards);
+        setCustomMappings(userState.customMappings);
+        setHiddenMappings(userState.hiddenMappings);
+        setLessonProgress(userState.lessonProgress);
+      }
+    });
+
+    // Stage 2 (background full payload): stream full dictionary + full curriculum without blocking first paint
     Promise.all([
       fetch('/data/hankan.json').then((r) => {
         if (!r.ok) throw new Error(`Không tải được dữ liệu (HTTP ${r.status})`);
@@ -243,16 +289,14 @@ export function HankanApp() {
       fetch('/data/curriculum.json')
         .then((r) => (r.ok ? (r.json() as Promise<CurriculumDataset>) : null))
         .catch(() => null),
-      loadUserState(),
     ])
-      .then(([data, curr, userState]) => {
+      .then(([data, fullCurr]) => {
         if (!active) return;
         setDataset(data);
-        setCurriculum(curr);
-        setSrsCards(userState.srsCards);
-        setCustomMappings(userState.customMappings);
-        setHiddenMappings(userState.hiddenMappings);
-        setLessonProgress(userState.lessonProgress);
+        if (fullCurr) {
+          setCurriculum(fullCurr);
+          setFullCurriculumReady(true);
+        }
       })
       .catch((err) => {
         if (!active) return;
@@ -764,43 +808,37 @@ export function HankanApp() {
             </div>
           )}
 
-          {!dataset && !loadError && (
-            <div role="status" aria-live="polite" className="py-20 text-center text-sm text-muted-foreground">
-              Đang nạp dữ liệu HSK 1–6 &amp; JLPT N5–N2...
-            </div>
-          )}
-
-          {dataset && index && tab === 'curriculum' && (
-            curriculum ? (
-              <CurriculumView
-                curriculum={curriculum}
-                index={index}
-                mappingMap={mappingMap}
-                grammarMappingMap={grammarMappingMap}
-                srsCards={validSrsCards}
-                lessonProgress={lessonProgress}
-                activeLessonId={curriculumLessonId}
-                onActiveLessonChange={setCurriculumLessonId}
-                externalStageId={curriculumStage}
-                onStageChange={setCurriculumStage}
-                onToggleSrs={(m) => void handleToggleSrs(m)}
-                onCompleteLesson={handleCompleteLesson}
-                onCompletePathStep={handleCompletePathStep}
-                onResetProgress={handleResetProgress}
-                onGoSrs={() => setTab('srs')}
-              />
-            ) : (
-              <div className="rounded-xl border border-dashed border-border bg-card p-10 text-center text-sm text-muted-foreground">
-                <p>Không tải được dữ liệu Lộ trình (`public/data/curriculum.json`). Hãy chạy <code>pnpm data:build</code>.</p>
-                <Button type="button" variant="outline" size="sm" className="mt-3" onClick={() => selectNavTab('lookup')}>
-                  Chuyển sang Tra cứu
-                </Button>
+          {!loadError &&
+            ((tab === 'curriculum' && !curriculum) ||
+              (tab !== 'curriculum' && tab !== 'library' && !dataset)) && (
+              <div role="status" aria-live="polite" className="py-20 text-center text-sm text-muted-foreground">
+                Đang nạp dữ liệu HSK 1–6 &amp; JLPT N5–N2...
               </div>
-            )
+            )}
+
+          {tab === 'curriculum' && curriculum && (
+            <CurriculumView
+              curriculum={curriculum}
+              fullCurriculumReady={fullCurriculumReady}
+              index={index}
+              mappingMap={mappingMap}
+              grammarMappingMap={grammarMappingMap}
+              srsCards={validSrsCards}
+              lessonProgress={lessonProgress}
+              activeLessonId={curriculumLessonId}
+              onActiveLessonChange={setCurriculumLessonId}
+              externalStageId={curriculumStage}
+              onStageChange={setCurriculumStage}
+              onToggleSrs={(m) => void handleToggleSrs(m)}
+              onCompleteLesson={handleCompleteLesson}
+              onCompletePathStep={handleCompletePathStep}
+              onResetProgress={handleResetProgress}
+              onGoSrs={() => setTab('srs')}
+            />
           )}
 
           {dataset && index && tab === 'hsk' && (
-            curriculum ? (
+            curriculum && fullCurriculumReady ? (
               <HskCourseView
                 curriculum={curriculum}
                 index={index}
@@ -815,11 +853,8 @@ export function HankanApp() {
                 onToggleSrs={(m) => void handleToggleSrs(m)}
               />
             ) : (
-              <div className="rounded-xl border border-dashed border-border bg-card p-10 text-center text-sm text-muted-foreground">
-                <p>Không tải được dữ liệu Học phần HSK (`public/data/curriculum.json`). Hãy chạy <code>pnpm data:build</code>.</p>
-                <Button type="button" variant="outline" size="sm" className="mt-3" onClick={() => selectNavTab('lookup')}>
-                  Chuyển sang Tra cứu
-                </Button>
+              <div role="status" aria-live="polite" className="py-20 text-center text-sm text-muted-foreground">
+                Đang nạp học phần HSK 1–6...
               </div>
             )
           )}
@@ -887,13 +922,11 @@ export function HankanApp() {
         </div>
       </main>
 
-      {/* Right Sidebar (Obsidian 268px xl+ Column: Utilities + Mini Graph + Outline TOC) */}
+      {/* Right Sidebar (Obsidian xl+ Column: Utilities + Outline TOC) */}
       <ObsidianRightPane
         activeTab={tab}
         activeStage={activeStageForGraph}
         activeJlptLevel={jlptLevel}
-        index={index}
-        mappings={effectiveMappings}
         isDarkRendered={isDarkRendered}
         fontScale={fontScale}
         fontScaleLabel={FONT_SCALE_LABELS[fontScale]}
@@ -905,7 +938,6 @@ export function HankanApp() {
           setBackupOpen(true);
         }}
         onOpenWidget={() => setWidgetOpen(true)}
-        onLookupWord={handleQuickLookup}
       />
 
       <Dialog

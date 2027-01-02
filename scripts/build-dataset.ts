@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { mkdir, readdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import {
@@ -16,6 +17,7 @@ import {
   HSK_WORD_FIXES,
   VOCAB_MAPPING_NOTES,
   VOCAB_MAPPING_SCORE_OVERRIDES,
+  type HskWordFix,
 } from './audit-overrides.ts';
 import {
   N2_VOCAB_ANCHOR_PLANS,
@@ -24,23 +26,57 @@ import {
   N3_FALSE_FRIEND_NOTES,
   N3_VOCAB_ANCHOR_PLANS,
 } from './n3-vocab-mappings.ts';
-import {
+
+function loadScriptJson<T>(name: string): T {
+  return JSON.parse(readFileSync(resolve('scripts/data', name), 'utf8')) as T;
+}
+
+const {
   COURSERA_RESTORED_OCCURRENCES,
   HSK_MULTI_OCC_WORD_FIXES,
   LESSON_SENSE_OVERRIDES,
-} from './hsk-occurrence-overrides.ts';
-import {
-  HANZII_LINE_PATCHES,
-  HANZII_META_PATCHES,
-} from './hanzii-grammar-overrides.ts';
-import {
+} = loadScriptJson<{
+  COURSERA_RESTORED_OCCURRENCES: Array<{
+    w: string;
+    targetLessonId: string;
+    hskLevel: HskLevel;
+    courseSlug: 'hsk-1' | 'hsk-2' | 'hsk-3' | 'hsk-3-part2' | 'hsk-4' | 'chinese-for-hsk5' | 'chinese-for-hsk-6';
+    courseName: string;
+    moduleIndex: number;
+    moduleTitle: string;
+    lessonIndex: number;
+    lessonTitle: string;
+    itemId: string;
+    itemUrl: string;
+    p: string;
+    m: string;
+    mEn?: string;
+    reason: string;
+  }>;
+  HSK_MULTI_OCC_WORD_FIXES: Record<string, HskWordFix>;
+  LESSON_SENSE_OVERRIDES: Record<string, { p?: string; m?: string; mEn?: string }>;
+}>('hsk-occurrence-overrides.json');
+
+const { HANZII_LINE_PATCHES, HANZII_META_PATCHES } = loadScriptJson<{
+  HANZII_LINE_PATCHES: Array<{ id: string; lineIndex: number; before: string; fix: string }>;
+  HANZII_META_PATCHES: Array<{ id: string; field: 't' | 'kw' | 'use'; before: string; fix: string }>;
+}>('hanzii-grammar-overrides.json');
+
+const {
   DM_LESSON_TITLES,
   DM_SLIDE_PATCHES,
   DM_TO_SUKI_ENRICHMENT,
   DM_VI_TRANSLATIONS,
   N3_GRAMMAR_MAPPINGS,
   SUKI_EXTRA_GROUPS,
-} from './n3-grammar-data.ts';
+} = loadScriptJson<{
+  DM_LESSON_TITLES: Record<string, string>;
+  DM_SLIDE_PATCHES: Record<string, { t?: string; syn?: string; exJa?: string; exVi?: string; noteAppend?: string }>;
+  DM_TO_SUKI_ENRICHMENT: Record<string, string[]>;
+  DM_VI_TRANSLATIONS: Record<string, string>;
+  N3_GRAMMAR_MAPPINGS: Array<{ hskGrammarId: string; n3Ref: string; kind: 'equivalent' | 'partial' | 'contrast'; score: number; note?: string }>;
+  SUKI_EXTRA_GROUPS: Array<{ slug: string; ch: number; lesson: string; title: string; keys: string[] }>;
+}>('n3-grammar-data.json');
 
 type HskLevel = 'HSK 1' | 'HSK 2' | 'HSK 3' | 'HSK 4' | 'HSK 5' | 'HSK 6';
 type MinnaJlptLevel = 'N5' | 'N4';
@@ -3280,9 +3316,39 @@ async function main() {
   const n5CourseJson = JSON.stringify(buildMinnaCourse('N5'));
   const n4CourseJson = JSON.stringify(buildMinnaCourse('N4'));
 
+  const curriculumBootJson = JSON.stringify({
+    ...curriculumDataset,
+    stages: curriculumDataset.stages.map((s) => ({
+      ...s,
+      lessons: s.lessons.map((l) => ({
+        id: l.id,
+        stage: l.stage,
+        hskLevel: l.hskLevel,
+        title: l.title,
+        subtitle: '',
+        source: {
+          courseSlug: l.source.courseSlug,
+          courseName: l.source.courseName,
+          moduleIndex: l.source.moduleIndex,
+          moduleTitle: l.source.moduleTitle,
+          lessonIndex: l.source.lessonIndex,
+          lessonTitle: l.source.lessonTitle,
+          itemUrl: '',
+        },
+        leadChars: [],
+        vocabItems: [],
+        grammarItems: [],
+        vocabCount: l.vocabItems.length,
+        grammarCount: l.grammarItems.length,
+        hanzi: [],
+      })),
+    })),
+  });
+
   await Promise.all([
     writeFile(join(OUT_DIR, 'hankan.json'), hankanJson),
     writeFile(join(OUT_DIR, 'curriculum.json'), curriculumJson),
+    writeFile(join(OUT_DIR, 'curriculum-boot.json'), curriculumBootJson),
     writeFile(join(OUT_DIR, 'grammar.json'), grammarJson),
     writeFile(join(OUT_DIR, 'hsk-grammar.json'), hskGrammarJson),
     writeFile(join(OUT_DIR, 'n5-course.json'), n5CourseJson),
